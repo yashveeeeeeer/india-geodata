@@ -1,0 +1,31 @@
+{
+  "collection": "tcpd",
+  "contests": 64649,
+  "verified_winners": 64415,
+  "unresolved_results": 234,
+  "geometry_status_counts": {
+    "verified_polygon": 48374,
+    "not_available": 16266,
+    "not_applicable_nonterritorial": 9
+  },
+  "earliest_year": 1961.0,
+  "latest_year": 2023.0,
+  "source_files": {
+    "All_States_AE.csv.gz": {
+      "source_rows": 483565,
+      "contests": 56358,
+      "source_sha256": "0d60bb94f150faf379dbe3a82b43799376dc33f76ef640ce66cd7f24a9252dfa"
+    },
+    "All_States_GE.csv.gz": {
+      "source_rows": 91669,
+      "contests": 8291,
+      "source_sha256": "a2bb900e95d3b138162138372d2925e8ddd882cdad7024dc3a3bc224b4e4cdc1"
+    }
+  },
+  "csv": {
+    "filename": "results.csv",
+    "sha256": "0d98263a877a6fbfe66a45b8a1ae46488f7ec365a04d6d1e73f674917f024aa3",
+    "bytes": 13039754
+  },
+  "checks": "Every source contest appears once; source names, years, seat codes, parties and votes checked; eligible vote maxima, unique winners and source ranks checked independently; unresolved winners blank; geometry IDs match verified GIS outputs; CSV round-trip checked."
+}

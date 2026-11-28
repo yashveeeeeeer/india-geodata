@@ -25,6 +25,21 @@ review = load_script('review-electoral-joins')
 
 
 class ElectoralGISTests(unittest.TestCase):
+    def test_dadra_merger_preserves_extent_but_not_the_old_seat_code(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path=Path(temp)/'pc.parquet'
+            gpd.GeoDataFrame(dict(ST_NAME=['DADRA & NAGAR HAVELI'],PC_CODE=[1],PC_NAME=['DADRA & NAGAR HAVELI']),
+                geometry=[Polygon([(73,20),(74,20),(74,21),(73,20)])],crs=4326).to_parquet(path)
+            boundary=gis.Boundaries({'pc-2019':path},reviewed_path=None)
+            row=dict(state='Dadra and Nagar Haveli',year=2019,level='PC',seat_no=1,
+                     constituency='DADRA AND NAGAR HAVELI',delim_id=4)
+            self.assertEqual(boundary.match(row)[0]['boundary_seat'],1)
+            self.assertEqual(boundary.match({**row,'year':2014,'constituency':'DADAR & NAGAR HAVELI'})[0]['boundary_seat'],1)
+            row.update(state='Dadra & Nagar Haveli And Daman & Diu',year=2021,seat_no=2)
+            self.assertEqual(boundary.match(row)[0]['boundary_id'],'pc-2019:dadranagarhaveli:1')
+            for change in [{'year':2019},{'year':2020},{'seat_no':1},{'constituency':'Daman and Diu'},{'level':'AC'}]:
+                self.assertIsNone(boundary.match({**row,**change})[0])
+
     def test_sangha_is_retained_without_geometry_and_not_counted_as_a_missing_boundary(self):
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp)

@@ -43,7 +43,7 @@ test('all five collections and every file resolve through their actual filters',
       assert.ok(nodes.resultsFile.children.some(option => option.value === file.id));
       nodes.resultsFile.change(file.id);
       assert.equal(nodes.resultsDownload.href, file.download_url);
-      assert.equal(nodes.resultsNote.textContent, file.coverage_note || '');
+      assert.equal(nodes.resultsNote.textContent, (file.coverage_note || '').split('.')[0]);
       assert.equal(nodes.resultsMetadata.href, collection.metadata_url);
       assert.equal(nodes.resultsLicense.href, file.terms_url || collection.license.url);
       assert.ok(nodes.resultsCoverage.textContent.includes(file.region));
@@ -90,7 +90,16 @@ test('picker metadata and manifests match canonical records; every download has 
       assert.ok(fs.readFileSync(path.join(directory, 'SHA256SUMS'), 'utf8').includes(file.sha256 + '  ' + file.filename));
     }
   }
-  assert.equal(ids.size, 19);
+  assert.equal(ids.size, 21);
+  for (const slug of ['tcpd','bhavnani']) {
+    const collection=payload.collections.find(c => c.collection_id===slug);
+    const complete=collection.files.find(f => f.table_role==='complete_contests');
+    const audit=JSON.parse(fs.readFileSync(path.join(root,'data/electoral/results',slug,'csv-audit.json'),'utf8'));
+    assert.equal(complete.download_kind,'CSV results');
+    assert.equal(complete.row_count,audit.contests);
+    assert.equal(complete.sha256,audit.csv.sha256);
+    assert.equal(complete.coordinate_system,null);
+  }
   const sage = payload.collections.find(c => c.collection_id === 'sage');
   assert.equal(sage.files.find(f => f.filename === 'sage-india-returns-v5.parquet').row_count, 14730288);
   assert.equal(sage.files.find(f => f.filename === 'sage-india-geometries-v5.parquet').coordinate_system, 'EPSG:3857');
@@ -104,6 +113,7 @@ test('direct-download fallback, navigation and metadata export use the same inde
   const page = fs.readFileSync(path.join(root, 'docs/electoral/results/index.html'), 'utf8');
   assert.ok(page.includes('for collection in site.data.electoral_results.collections'));
   assert.ok(page.includes('file.download_url | escape'));
+  assert.ok(page.includes('csv_files | concat: gis_files | concat: other_files'));
   assert.ok(page.includes('collection.credit_short | escape'));
   assert.ok(!page.includes('Credits, metadata &amp; checks'));
   assert.ok(!page.includes('resultsChecksum'));
@@ -112,10 +122,17 @@ test('direct-download fallback, navigation and metadata export use the same inde
   assert.ok(fs.readFileSync(path.join(root, 'docs/electoral/index.html'), 'utf8').includes('/electoral/results/'));
 });
 
-test('every collection defaults to a GIS download and original files remain selectable', () => {
+test('CSV downloads come first when available, followed by GIS; originals remain selectable', () => {
   for (const collection of payload.collections) {
     const { nodes } = picker('#' + collection.name);
-    assert.equal(nodes.resultsKind.value, 'GIS data');
+    const csv = collection.files.find(file => file.format === 'csv' || file.format === 'csv.gz');
+    assert.equal(nodes.resultsFile.value, csv ? csv.id : collection.files.find(file => file.download_kind === 'GIS data').id);
+    const kinds = nodes.resultsKind.children;
+    const gisIndex = kinds.findIndex(option => option.value === 'GIS data');
+    assert.equal(kinds[gisIndex].textContent, collection.collection_id === 'sage' ? 'GIS points' : 'GIS boundaries');
+    for (const file of collection.files.filter(file => file.format === 'csv' || file.format === 'csv.gz')) {
+      assert.ok(kinds.findIndex(option => option.value === file.download_kind) < gisIndex);
+    }
     assert.ok(collection.files.some(f => f.download_kind === 'Original data'));
     assert.equal(collection.files[0].coordinate_system, 'EPSG:4326');
     assert.ok(collection.files[0].coverage_note);

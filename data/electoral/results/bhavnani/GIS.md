@@ -2,7 +2,7 @@
 
 Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
 
-38,403 of 39,702 territorial contests mapped. 8 non-territorial Sangha results included separately. Community boundaries are approximate.
+38,405 of 39,702 territorial contests mapped. 8 non-territorial Sangha results included separately. Community boundaries are approximate.
 
 ## Use the data
 
@@ -13,6 +13,8 @@ The boundaries layer stores each geometry once. The results table retains source
 Winners exclude NOTA. Ambiguous votes or ranks remain unresolved. Source-declared or individually verified uncontested outcomes have result_status=unopposed; their original missing or zero vote values are preserved. A targeted correction for the duplicate date-string candidate in Andipatti 2019 retains the genuine candidate row, with result_status=verified_source_correction. Missing outcomes are not invented. Cross-archive name evidence is in verified-joins.csv; both original and boundary names are retained. These are research maps, not certified legal or survey boundaries.
 
 Sangha has no geographical boundary, as confirmed by the Chief Electoral Officer, Sikkim. Its results are retained in the nonterritorial_results GeoPackage attribute table and nonterritorial-results.csv, with geometry_status=not_applicable_nonterritorial and no boundary_id. They are counted separately from missing boundaries. See SANGHA.md and sangha-provenance.json for the official evidence. No state polygon, monastery footprint or point is substituted for this electorate.
+
+results.csv contains every constituency-election contest in this archive, including mapped winners, unresolved outcomes, missing boundaries and non-territorial Sangha. It is also offered as a separate CSV download. geometry_status distinguishes verified_polygon, not_available and not_applicable_nonterritorial. A verified polygon does not imply a verified winner: check result_status and result_issue. boundary_id links available geometry to this package. Original candidate-level files remain available separately; the CSV is a derived contest summary. Historical source state labels and fractional election years are preserved. See csv-audit.json for the source accounting and CSV checks.
 
 ## Credits and reuse
 
@@ -45,6 +47,7 @@ The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author citation an
 - Additional assembly geometry: DataMeet Trust, CC BY 2.5 India. Reviewed missing seats only; matching multipart features are dissolved.
 - Pre-enclave-transfer parliamentary geometry for West Bengal seats 1, 2 and 3: Raphael Susewind (2014), DOI 10.4119/unibi/2674065; CC BY-NC-SA 4.0.
 - Parliamentary geometry: DataMeet Trust.
+- Retained Dadra and Nagar Haveli parliamentary extent: ECI confirms the 2008 boundary framework continues after the UT merger in its 16 March 2024 election schedule, section 17(A): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2015227 . The 2021 successor seat 2 links to the existing DataMeet predecessor seat 1 after name verification. Original result codes remain unchanged.
 
 Result attributes and boundary components retain their respective source terms. No blanket licence is asserted for this collection. The GeoPackage keeps the boundary and result tables separate; source restrictions on results do not remove rights granted for the boundary components.
 

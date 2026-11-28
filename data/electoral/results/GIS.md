@@ -9,6 +9,14 @@ Each ZIP includes GIS files, a README with source credits and component terms,
 an audit, checksums and records that could not safely receive geometry. Original
 source downloads remain available and unchanged.
 
+TCPD and Bhavnani also offer a complete contest CSV under **CSV results**.
+Every source contest is retained, including those without polygons. Verified
+winner fields are preserved; unresolved winner fields remain blank and carry
+a reason. `geometry_status` records `verified_polygon`, `not_available` or
+`not_applicable_nonterritorial`. `boundary_id` links available geometry to the
+GIS package. The CSV is a contest summary; original candidate-level downloads
+remain separate. Missing historical polygons do not block CSV publication.
+
 ## Boundary matching
 
 The build requires a unique boundary key, an eligible edition and an agreeing
@@ -82,6 +90,13 @@ The five Assam by-elections of November 2024 retain their old boundaries, as
 specified by ECI/PN/150/2024. DataMeet fills reviewed missing Susewind polygons
 only; matching multipart features are dissolved by state and seat number.
 
+The Dadra and Nagar Haveli parliamentary boundary retains its 2008 extent after
+the UT merger, confirmed by ECI's 16 March 2024 schedule, section 17(A).
+Successor seat 2 in the 2021 by-election therefore links to the existing
+DataMeet predecessor seat 1, with its constituency name independently checked.
+The source state and seat codes are preserved. See the
+[current CSV and polygon review](CSV_AND_GIS_REVIEW.md).
+
 Display-only areas are excluded. Invalid polygons are repaired in derived copies
 with Shapely `make_valid`, retaining polygonal components. Source files are not
 edited. Valid geometry does not establish positional or legal accuracy; these
@@ -134,6 +149,11 @@ are in each collection's `gis-audit.json` and `GIS.md`. A successful audit does
 not certify that all original election data or boundaries are error-free.
 
 ## Rebuild
+
+`python scripts/build-electoral-csv.py --collections tcpd bhavnani` rebuilds
+the complete contest CSVs from verified GIS packages and checks every source
+contest and result value. Packaging runs this check automatically and provides
+both a standalone CSV and `results.csv` inside the GIS ZIP.
 
 Install `requirements-electoral-gis.txt`. Download the original result files
 listed in each collection's manifest to `.cache/electoral-results/<collection>/`.

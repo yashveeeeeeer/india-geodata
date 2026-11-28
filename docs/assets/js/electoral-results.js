@@ -5,6 +5,9 @@
   let collections;
   try { collections = JSON.parse(dataNode.textContent).collections; } catch (_) { return; }
   if (!Array.isArray(collections) || !collections.length) return;
+  const isCsv = file => file.format === 'csv' || file.format === 'csv.gz';
+  const downloadOrder = file => isCsv(file) ? 0 : file.download_kind === 'GIS data' ? 1 : 2;
+  collections.forEach(collection => collection.files.sort((a, b) => downloadOrder(a) - downloadOrder(b)));
   const el = name => document.getElementById('results' + name);
   const controls = ['Kind', 'Election', 'Region', 'Edition'];
   const fields = ['download_kind', 'election_type', 'region', 'edition'];
@@ -28,7 +31,7 @@
     el('Download').href = file.download_url;
     el('Download').textContent = 'Download ' + (formats[file.format] || file.format);
     el('Size').textContent = file.size;
-    el('Note').textContent = file.coverage_note || '';
+    el('Note').textContent = (file.coverage_note || '').split('.')[0];
     el('Credit').replaceChildren(link(collection.sources[0].url, collection.credit_short));
     el('Metadata').href = collection.metadata_url;
     el('License').href = file.terms_url || collection.license.url;
@@ -45,7 +48,16 @@
     controls.forEach((name, index) => {
       if (index >= start) {
         const values = [...new Set(files.map(f => f[fields[index]]))];
-        options(el(name), values.map(value => [value, value]), requestedFile && requestedFile[fields[index]]);
+        options(el(name), values.map(value => {
+          let label = value;
+          if (name === 'Kind') {
+            const group = files.filter(file => file.download_kind === value);
+            if (value === 'GIS data') label = collection.collection_id === 'sage' ? 'GIS points' : 'GIS boundaries';
+            else if (value === 'Original data' && group.every(isCsv)) label = 'Source CSV';
+            else if (value === 'Derived tables' && group.every(isCsv)) label = 'CSV winners';
+          }
+          return [value, label];
+        }), requestedFile && requestedFile[fields[index]]);
         el(name + 'Label').hidden = values.length < 2;
       }
       files = files.filter(f => f[fields[index]] === el(name).value);
