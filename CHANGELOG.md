@@ -2,6 +2,13 @@
 
 All notable changes to this dataset repository will be documented here.
 
+## 2026-11-28
+
+### Added
+- Five election-result collections: in-rolls, ECI/OGD, TCPD, SAGE and Bhavnani, with 14 downloadable files, dated release snapshots, source credits, reuse terms and SHA-256 manifests.
+- Electoral Data navigation with separate Boundaries and Results & votes tabs, collection/file selectors and direct-download fallbacks.
+- A reproducible 542-seat Lok Sabha 2024 winners extract, with Surat's exclusion stated explicitly, and checks for source-file integrity and download selection.
+
 ## [1.1.0] - 2026-09-09
 
 ### Added

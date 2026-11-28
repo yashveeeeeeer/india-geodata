@@ -1,0 +1,110 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const root = path.join(__dirname, '..');
+const payload = JSON.parse(fs.readFileSync(path.join(root, 'docs/_data/electoral_results.json'), 'utf8'));
+const source = fs.readFileSync(path.join(root, 'docs/assets/js/electoral-results.js'), 'utf8');
+
+function picker(hash = '') {
+  const nodes = {};
+  function element() {
+    return { value: '', hidden: true, textContent: '', children: [], events: {},
+      replaceChildren() { this.children = []; this.value = ''; },
+      appendChild(child) { this.children.push(child); if (this.children.length === 1) this.value = child.value; },
+      addEventListener(name, fn) { this.events[name] = fn; },
+      change(value) { this.value = value; this.events.change(); }
+    };
+  }
+  const document = { getElementById(id) { return nodes[id] || (nodes[id] = element()); }, createElement: element };
+  document.getElementById('resultsData').textContent = JSON.stringify(payload);
+  const location = { hash, pathname: '/india-geodata/electoral/results/', search: '' };
+  const events = {};
+  vm.runInNewContext(source, { document, location,
+    window: { addEventListener(name, fn) { events[name] = fn; } },
+    history: { replaceState(a, b, value) { location.hash = value.startsWith('#') ? value : ''; } }
+  });
+  return { nodes, location, events };
+}
+
+test('all five collections and every file resolve through their actual filters', () => {
+  const { nodes, location } = picker();
+  assert.equal(nodes.resultsPicker.hidden, false);
+  assert.equal(nodes.resultsSelection.hidden, true);
+  assert.equal(payload.collections.length, 5);
+  for (const collection of payload.collections) {
+    for (const file of collection.files) {
+      nodes.resultsCollection.change(collection.name);
+      nodes.resultsElection.change(file.election_type);
+      nodes.resultsRegion.change(file.region);
+      nodes.resultsEdition.change(file.edition);
+      assert.ok(nodes.resultsFile.children.some(option => option.value === file.id));
+      nodes.resultsFile.change(file.id);
+      assert.equal(nodes.resultsDownload.href, file.download_url);
+      assert.equal(nodes.resultsChecksum.textContent, file.sha256);
+      assert.equal(nodes.resultsTerms.textContent, collection.terms_summary);
+      assert.equal(nodes.resultsCitation.textContent, collection.citation);
+      assert.ok(nodes.resultsCoverage.textContent.includes(file.region));
+      assert.equal(nodes.resultsSelection.hidden, false);
+      assert.equal(location.hash, '#' + file.id);
+    }
+  }
+  nodes.resultsCollection.change('');
+  assert.equal(nodes.resultsSelection.hidden, true, 'a stale download is hidden when cleared');
+});
+
+test('file and collection hashes restore the right selection; back navigation handles unknown hashes', () => {
+  for (const collection of payload.collections) {
+    assert.equal(picker('#' + collection.name).nodes.resultsCollection.value, collection.name);
+    for (const file of collection.files) {
+      const { nodes } = picker('#' + file.id);
+      assert.equal(nodes.resultsDownload.href, file.download_url);
+      assert.equal(nodes.resultsElection.value, file.election_type);
+      assert.equal(nodes.resultsRegion.value, file.region);
+      assert.equal(nodes.resultsEdition.value, file.edition);
+    }
+  }
+  const { nodes, location, events } = picker('#' + payload.collections[0].files[0].id);
+  location.hash = '#unknown'; events.hashchange();
+  assert.equal(nodes.resultsSelection.hidden, true);
+});
+
+test('picker metadata and manifests match canonical records; every download has provenance and a digest', () => {
+  const ids = new Set();
+  for (const collection of payload.collections) {
+    const directory = path.join(root, 'data/electoral/results', collection.collection_id);
+    const canonical = JSON.parse(fs.readFileSync(path.join(directory, 'metadata.json'), 'utf8'));
+    assert.deepEqual(collection, canonical);
+    assert.deepEqual(JSON.parse(fs.readFileSync(path.join(directory, 'manifest.json'), 'utf8')).files, collection.files);
+    assert.ok(collection.sources.length && collection.citation && collection.terms_summary && collection.limitations.length);
+    assert.ok(collection.join_guidance && collection.checked_on);
+    for (const file of collection.files) {
+      assert.ok(!ids.has(file.id)); ids.add(file.id);
+      assert.match(file.download_url, /^https:\/\/github\.com\/yashveeeeeeer\/india-geodata\/releases\/download\//);
+      assert.match(file.sha256, /^[a-f0-9]{64}$/);
+      assert.match(file.source_url, /^https:\/\//);
+      assert.ok(file.size_bytes > 0 && file.region && file.edition && file.election_type);
+      assert.equal(file.download_url.split('/').at(-1), encodeURIComponent(file.filename));
+      assert.ok(fs.readFileSync(path.join(directory, 'SHA256SUMS'), 'utf8').includes(file.sha256 + '  ' + file.filename));
+    }
+  }
+  assert.equal(ids.size, 14);
+  const sage = payload.collections.find(c => c.collection_id === 'sage');
+  assert.equal(sage.files[0].row_count, 14730288);
+  assert.equal(sage.files[1].coordinate_system, 'EPSG:3857');
+  assert.equal(sage.files[0].located_station_count, 658615);
+  const eci = payload.collections.find(c => c.collection_id === 'eci');
+  assert.equal(eci.files.find(f => f.derived).row_count, 542);
+  assert.ok(eci.limitations.some(text => text.includes('Surat')));
+});
+
+test('direct-download fallback, navigation and metadata export use the same index', () => {
+  const page = fs.readFileSync(path.join(root, 'docs/electoral/results/index.html'), 'utf8');
+  assert.ok(page.includes('for collection in site.data.electoral_results.collections'));
+  assert.ok(page.includes('file.download_url | escape'));
+  assert.ok(page.includes('collection.terms_summary | escape'));
+  assert.ok(page.includes('aria-current="page">Results &amp; votes'));
+  assert.ok(fs.readFileSync(path.join(root, 'docs/electoral/results/catalog.json'), 'utf8').includes('site.data.electoral_results | jsonify'));
+  assert.ok(fs.readFileSync(path.join(root, 'docs/electoral/index.html'), 'utf8').includes('/electoral/results/'));
+});

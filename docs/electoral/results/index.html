@@ -1,0 +1,80 @@
+---
+layout: default
+title: India election results and vote downloads
+description: "Download Indian election results from ECI, in-rolls, TCPD, SAGE and Bhavnani. Candidate votes, winning parties and polling-station locations, with source credits and reuse terms."
+---
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/electoral.css">
+<section class="electoral-page container">
+  <a href="{{ site.baseurl }}/#electoral">&larr; All datasets</a>
+  <nav class="electoral-tabs" aria-label="Electoral data">
+    <a href="{{ site.baseurl }}/electoral/">Boundaries</a>
+    <a href="{{ site.baseurl }}/electoral/results/" aria-current="page">Results &amp; votes</a>
+  </nav>
+  <h1>Election results &amp; votes</h1>
+  <p>Five source collections, with candidate votes, parties and election identifiers. SAGE includes polling-station locations; the other collections are tables you can join to an appropriate boundary edition.</p>
+  <p class="results-intro">Downloads are hosted in India Geodata’s GitHub Releases. Credit the original publishers and check each collection’s reuse terms. Region and edition choices select whole source files; they do not crop or filter the downloaded data.</p>
+
+  <div id="resultsPicker" hidden>
+    <div class="results-filters">
+      <label class="results-collection">Collection<select id="resultsCollection"><option value="">Choose a collection</option></select></label>
+      <label id="resultsElectionLabel" hidden>Election<select id="resultsElection"></select></label>
+      <label id="resultsRegionLabel" hidden>Region covered<select id="resultsRegion"></select></label>
+      <label id="resultsEditionLabel" hidden>Edition<select id="resultsEdition"></select></label>
+    </div>
+    <div id="resultsSelection" class="boundary-selection" hidden aria-live="polite">
+      <h2 id="resultsTitle"></h2>
+      <p id="resultsDescription"></p>
+      <p id="resultsCoverage"></p>
+      <p id="resultsGeography" class="results-geography"></p>
+      <div class="boundary-download">
+        <label>File<select id="resultsFile"></select></label>
+        <a id="resultsDownload" class="btn btn-download">Download</a>
+        <span id="resultsSize"></span>
+      </div>
+      <p id="resultsFileDetails"></p>
+      <p id="resultsTerms" class="boundary-caution"></p>
+      <ul id="resultsLimitations"></ul>
+      <details>
+        <summary>Credits, metadata &amp; checks</summary>
+        <p id="resultsCitation"></p>
+        <p id="resultsSources"></p>
+        <p id="resultsJoin"></p>
+        <p><a id="resultsMetadata">Collection metadata (JSON)</a> · <a id="resultsLicense">Publisher terms</a> · <a id="resultsSourceFile">Source file</a></p>
+        <p class="boundary-checksum">SHA-256: <code id="resultsChecksum"></code></p>
+      </details>
+    </div>
+  </div>
+
+  <details class="boundary-reference" open>
+    <summary>All collections &amp; direct downloads</summary>
+    <p>These links also work without JavaScript. Files are preserved as supplied, apart from the labelled ECI winners extract.</p>
+    {% for collection in site.data.electoral_results.collections %}
+    <article id="{{ collection.name }}" class="results-reference">
+      <h2>{{ collection.title | escape }}</h2>
+      <p>{{ collection.description | escape }}</p>
+      <p><strong>{{ collection.geographic_status | escape }}</strong> · {{ collection.coverage.temporal | escape }}</p>
+      <p class="boundary-caution">{{ collection.terms_summary | escape }}</p>
+      <ul>{% for limitation in collection.limitations %}<li>{{ limitation | escape }}</li>{% endfor %}</ul>
+      <div class="boundary-table-wrap">
+        <table class="boundary-table">
+          <caption class="sr-only">{{ collection.title | escape }} downloads</caption>
+          <thead><tr><th scope="col">File / coverage</th><th scope="col">Records</th><th scope="col">Download</th></tr></thead>
+          <tbody>{% for file in collection.files %}
+            <tr><td>{{ file.label | escape }}<small>{{ file.region | escape }} · {{ file.edition | escape }}</small></td><td>{{ file.row_count | default: "—" }}<small>{{ file.row_unit | escape }}</small></td><td><a href="{{ file.download_url | escape }}">Download {{ file.format | upcase | escape }}</a><small>{{ file.size | escape }}</small></td></tr>
+          {% endfor %}</tbody>
+        </table>
+      </div>
+      <details>
+        <summary>Source credits &amp; metadata</summary>
+        <p>{{ collection.citation | escape }}</p>
+        <p>{% for source in collection.sources %}<a href="{{ source.url | escape }}">{{ source.name | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+        <p>{{ collection.join_guidance | escape }}</p>
+        <p><a href="{{ collection.metadata_url | escape }}">Metadata &amp; checksums (JSON)</a> · <a href="{{ collection.license.url | escape }}">Publisher terms</a></p>
+      </details>
+    </article>
+    {% endfor %}
+  </details>
+  <p class="boundary-audit-date">Checked {{ site.data.electoral_results.checked_on }} · <a href="catalog.json">Download index (JSON)</a> · <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/results">Source notes &amp; verification</a></p>
+</section>
+<script id="resultsData" type="application/json">{{ site.data.electoral_results | jsonify }}</script>
+<script src="{{ site.baseurl }}/assets/js/electoral-results.js"></script>

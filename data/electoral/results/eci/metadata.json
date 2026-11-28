@@ -1,0 +1,143 @@
+{
+  "name": "electoral-results-eci",
+  "title": "Lok Sabha 2024 Results — ECI / OGD",
+  "description": "Official 2024 candidate votes for 542 parliamentary constituencies, preserved as an archived CSV, plus a separate extract of winning candidates, parties and margins. Surat’s uncontested result is excluded by the source.",
+  "category": "electoral",
+  "dataset_kind": "election-results",
+  "level": "parliamentary-constituency",
+  "coverage": {
+    "spatial": "India — 542 reported parliamentary constituencies, excluding Surat",
+    "temporal": "2024 Lok Sabha general election"
+  },
+  "sources": [
+    {
+      "name": "Election Commission of India / OGD Platform",
+      "url": "https://www.data.gov.in/resource/constituency-wise-detailed-result-during-2024",
+      "authority": "Election Commission of India",
+      "role": "primary results authority and open-data catalogue"
+    },
+    {
+      "name": "in-rolls source archive",
+      "url": "https://github.com/in-rolls/eci_results/blob/c4d63a03323898c9471bac982ab773448caadd59/data/source.json",
+      "authority": "in-rolls",
+      "role": "CSV snapshot custodian"
+    },
+    {
+      "name": "ECI statistical report coverage announcement",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2088064",
+      "authority": "Election Commission of India / Press Information Bureau",
+      "role": "coverage reference"
+    }
+  ],
+  "license": {
+    "id": "GODL-India",
+    "name": "Government Open Data License – India",
+    "url": "https://www.data.gov.in/Godl"
+  },
+  "formats": [
+    "csv"
+  ],
+  "coordinate_system": null,
+  "storage": {
+    "repo_files": false,
+    "release_tag": "electoral-results-eci-2026-11-28"
+  },
+  "guide_url": "/electoral/results/#electoral-results-eci",
+  "checked_on": "2026-11-28",
+  "citation": "Election Commission of India, 2025, Constituency-wise Detailed Result during 2024, Open Government Data Platform India, updated 30/01/2025, https://www.data.gov.in/resource/constituency-wise-detailed-result-during-2024. Published under Government Open Data License – India: https://www.data.gov.in/Godl. CSV snapshot archived by in-rolls; the winners extract is an India Geodata derivative.",
+  "geographic_status": "Tables — no geometry",
+  "row_unit": "See each file; source tables are not necessarily winners-only",
+  "limitations": [
+    "Surat was uncontested and is absent; neither download represents all 543 seats.",
+    "The archived CSV has 8,901 candidate/NOTA rows plus eight footer/blank records.",
+    "The archive did not record the original ECI download URL. Its provenance records a 2025-08-23 in-rolls/wasted_votes snapshot and LF line endings; no claim of a fresh direct ECI download is made.",
+    "The winners extract excludes NOTA, selects the highest candidate vote total per state and constituency, and computes the margin against the next candidate. It is a derivative, not an official ECI winners report."
+  ],
+  "collection_id": "eci",
+  "terms_summary": "Government Open Data License – India (GODL-India), as published for datasets on the OGD Platform under NDSAP. Retain the ECI/OGD attribution and licence link, identify changes, avoid misleading presentation and do not imply endorsement. No warranty. The source statistical report is for academic and research use; statutory returns remain authoritative.",
+  "source_snapshot": "2026-11-28",
+  "guide_label": "Choose files & download",
+  "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/eci/metadata.json",
+  "files": [
+    {
+      "filename": "33-Constituency-Wise-Detailed-Result.csv",
+      "source_url": "https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/raw/eci_reports/lok_sabha_2024/33-Constituency-Wise-Detailed-Result.csv",
+      "size_bytes": 1076637,
+      "sha256": "09739d5f3dc204286f25a596879bc469df330934ba21424920e13ba2b3d64b9a",
+      "id": "eci-1",
+      "label": "Detailed results — original archived CSV",
+      "election_type": "Lok Sabha",
+      "edition": "2024",
+      "region": "India — 542 reported constituencies",
+      "format": "csv",
+      "storage": "release",
+      "release_tag": "electoral-results-eci-2026-11-28",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-eci-2026-11-28/33-Constituency-Wise-Detailed-Result.csv",
+      "checked_on": "2026-11-28",
+      "coordinate_system": null,
+      "row_unit": "candidate/NOTA plus source footer records",
+      "description": "Detailed results — original archived CSV",
+      "row_count": 8909,
+      "columns": [
+        "State Name",
+        "PC Name",
+        "Candidate Name",
+        "Gender",
+        "Age",
+        "Category",
+        "Party Name",
+        "Party Symbol",
+        "Total Votes Polled In\nThe Constituency",
+        "Valid Votes",
+        "General",
+        "Postal",
+        "Total",
+        "Over Total Electors In Constituency",
+        "Over Total Votes Polled In Constituency",
+        "Over Total Valid Votes Polled In Constituency",
+        "Total Electors",
+        "Unnamed: 17",
+        "Unnamed: 18",
+        "Unnamed: 19"
+      ],
+      "candidate_rows": 8901,
+      "size": "1.0 MB"
+    },
+    {
+      "filename": "eci-lok-sabha-2024-winners-542.csv",
+      "source_url": "https://www.data.gov.in/resource/constituency-wise-detailed-result-during-2024",
+      "size_bytes": 50445,
+      "sha256": "c26c32115a55ff1a005a52b496093bf872c7f9a3c7e60305943c3d8f1d3af7af",
+      "derived": true,
+      "id": "eci-2",
+      "label": "Winning candidates and parties — derived CSV",
+      "election_type": "Lok Sabha",
+      "edition": "2024",
+      "region": "India — 542 reported constituencies",
+      "format": "csv",
+      "storage": "release",
+      "release_tag": "electoral-results-eci-2026-11-28",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-eci-2026-11-28/eci-lok-sabha-2024-winners-542.csv",
+      "checked_on": "2026-11-28",
+      "coordinate_system": null,
+      "row_unit": "reported constituency winner",
+      "description": "Winning candidates and parties — derived CSV",
+      "row_count": 542,
+      "columns": [
+        "year",
+        "state",
+        "constituency",
+        "candidate",
+        "party",
+        "votes",
+        "runner_up_candidate",
+        "runner_up_party",
+        "runner_up_votes",
+        "margin"
+      ],
+      "candidate_rows": 542,
+      "size": "49.3 KB"
+    }
+  ],
+  "join_guidance": "The raw report identifies states and constituencies by name. Validate a name-to-code crosswalk against the 2024 parliamentary boundary edition before mapping. No coordinates or automatic join are supplied."
+}

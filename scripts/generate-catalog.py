@@ -22,6 +22,7 @@ import json
 import os
 import subprocess
 import sys
+from urllib.parse import quote
 
 try:
     import yaml
@@ -97,6 +98,8 @@ def human_size(size_bytes):
 def get_format_from_filename(filename):
     """Determine the format from a filename extension."""
     lower = filename.lower()
+    if lower.endswith(".csv.gz"):
+        return "csv.gz"
     if lower.endswith(".geojsonl.7z"):
         return "geojsonl.7z"
     if lower.endswith(".geojson"):
@@ -191,11 +194,15 @@ def build_file_list(metadata, dataset_dir, dataset_rel_path):
             }
             if f.get("description"):
                 entry["description"] = f["description"]
+            for key in ("label", "size_bytes", "sha256", "source_url", "row_count",
+                        "election_type", "region", "edition", "coordinate_system", "derived"):
+                if key in f:
+                    entry[key] = f[key]
 
             file_storage = f.get("storage", "repo")
             file_release_tag = f.get("release_tag", release_tag)
             if file_storage == "release" and file_release_tag:
-                entry["download_url"] = f"{RELEASE_BASE}/{file_release_tag}/{fname}"
+                entry["download_url"] = f"{RELEASE_BASE}/{file_release_tag}/{quote(fname)}"
             elif file_storage == "repo":
                 entry["download_url"] = f"{RAW_BASE}/{dataset_rel_path}/{fname}"
 
@@ -280,6 +287,10 @@ def process_metadata_file(filepath, repo_root):
 
     if metadata.get("guide_url"):
         entry["guide_url"] = metadata["guide_url"]
+    for key in ("guide_label", "dataset_kind", "geographic_status", "sources",
+                "citation", "terms_summary", "coverage", "checked_on", "metadata_url"):
+        if key in metadata:
+            entry[key] = metadata[key]
     if isinstance(license_info, dict) and license_info.get("url"):
         entry["license_url"] = license_info["url"]
 
@@ -350,6 +361,20 @@ def main():
 
     with open(output_path, "w", encoding="utf-8") as f:
         yaml.dump(catalog, f, default_flow_style=False, allow_unicode=True, sort_keys=False)
+
+    # The picker and downloadable JSON use the same source metadata as the cards.
+    results = []
+    for slug in ("in-rolls", "eci", "tcpd", "sage", "bhavnani"):
+        path = os.path.join(data_dir, "electoral", "results", slug, "metadata.json")
+        if os.path.isfile(path):
+            with open(path, encoding="utf-8") as stream:
+                results.append(json.load(stream))
+    if results and args.output == os.path.join("docs", "_data", "catalog.yml"):
+        results_path = os.path.join(repo_root, "docs", "_data", "electoral_results.json")
+        with open(results_path, "w", encoding="utf-8") as stream:
+            json.dump({"checked_on": max(d["checked_on"] for d in results),
+                       "collections": results}, stream, ensure_ascii=False, indent=2)
+            stream.write("\n")
 
     print(f"Catalog written to {os.path.relpath(output_path, start=os.getcwd())}")
     print(f"  {len(catalog)} dataset(s), {total_files} file(s) indexed, {skipped} skipped.")

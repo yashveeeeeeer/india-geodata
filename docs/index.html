@@ -1,17 +1,17 @@
 ---
 layout: default
 title: "Download India's Open Geospatial Data"
-description: "Browse and download 55+ open-licensed GIS datasets for India — administrative boundaries, electoral maps, census data, forest cover, soil classification, flood inventory, flood atlas, seismic zones, DEM, land cover, NDVI, rainfall, rivers, lakes, watersheds, irrigation, wetlands, urban/Microsoft/Google building footprints, nighttime lights, roads, railways, airports, healthcare, education, population density, and more. Free Parquet, GeoJSON, Shapefile, PMTiles, and GeoTIFF formats."
+description: "Browse and download geospatial datasets and election results for India — administrative boundaries, electoral maps, census data, forest cover, soil classification, flood inventory, flood atlas, seismic zones, DEM, land cover, NDVI, rainfall, rivers, lakes, watersheds, irrigation, wetlands, urban/Microsoft/Google building footprints, nighttime lights, roads, railways, airports, healthcare, education, population density, and more. Free Parquet, GeoJSON, Shapefile, PMTiles, and GeoTIFF formats."
 ---
 
 {% assign cats = "administrative,electoral,census,environment,water,infrastructure,energy,urban,postal,police,healthcare,education,survey-of-india,remote-sensing,external" | split: "," %}
 
-{% assign cat_labels = "Administrative Boundaries,Electoral Boundaries,Census,Environment,Water & Hydrology,Infrastructure,Energy,Urban,Postal,Police,Healthcare,Education,Survey of India,Remote Sensing,External Datasets" | split: "," %}
+{% assign cat_labels = "Administrative Boundaries,Electoral Data,Census,Environment,Water & Hydrology,Infrastructure,Energy,Urban,Postal,Police,Healthcare,Education,Survey of India,Remote Sensing,External Datasets" | split: "," %}
 
 
 <section class="hero">
   <div class="hero-inner">
-    <p class="hero-subtitle">A unified collection of India's openly-licensed geospatial data — ready to download.</p>
+    <p class="hero-subtitle">India's geospatial data and geographically linked datasets — with source credits and reuse terms.</p>
     <div class="hero-stats">
       <div class="stat-item">
         <span class="stat-number">{{ site.data.catalog | size }}</span>
@@ -48,6 +48,9 @@ description: "Browse and download 55+ open-licensed GIS datasets for India — a
       {% if cat_items.size > 0 %}
       <div class="category-group" data-group="{{ cat }}" id="{{ cat }}">
         <h2 class="category-heading">{{ cat_labels[forloop.index0] }}</h2>
+        {% if cat == "electoral" %}
+        <p class="electoral-catalog-links"><a href="{{ site.baseurl }}/electoral/">Boundaries</a> · <a href="{{ site.baseurl }}/electoral/results/">Results &amp; votes</a></p>
+        {% endif %}
 
         {% for item in cat_items %}
         <div class="dataset-card" id="{{ item.name }}"
@@ -59,6 +62,7 @@ description: "Browse and download 55+ open-licensed GIS datasets for India — a
             <div>
               <h3 class="dataset-title">{{ item.title }}</h3>
               <p class="dataset-desc">{{ item.description }}</p>
+              {% if item.dataset_kind == "election-results" %}<p class="dataset-desc"><strong>{{ item.geographic_status | escape }}</strong></p>{% endif %}
               <div class="dataset-tags">
                 {% for fmt in item.formats %}
                 <span class="tag tag-{{ fmt | replace: '.', '' | replace: ' ', '-' }}">{{ fmt }}</span>
@@ -79,7 +83,7 @@ description: "Browse and download 55+ open-licensed GIS datasets for India — a
               {% endif %}
             {% else %}
               {% if item.guide_url %}
-              <a href="{{ item.guide_url | relative_url }}" class="btn btn-download">Choose version &amp; download</a>
+              <a href="{{ item.guide_url | relative_url }}" class="btn btn-download">{{ item.guide_label | default: "Choose version & download" | escape }}</a>
               {% else %}
               <button class="btn btn-download expand-card-btn" type="button">Download ▾</button>
               {% endif %}
@@ -91,6 +95,9 @@ description: "Browse and download 55+ open-licensed GIS datasets for India — a
           </div>
 
           <div class="dataset-files">
+            {% if item.dataset_kind == "election-results" %}
+            <p class="file-help">{{ item.terms_summary | escape }}<br>Credit: {{ item.citation | escape }}<br><a href="{{ item.metadata_url | escape }}">Metadata, sources &amp; checksums (JSON)</a></p>
+            {% endif %}
             {% if item.storage == "external" %}
             <div class="external-notice">
               <p>This dataset is hosted externally. Click "Download Portal" above to access the data from the original provider.</p>
@@ -153,7 +160,7 @@ description: "Browse and download 55+ open-licensed GIS datasets for India — a
   "@context": "https://schema.org",
   "@type": "DataCatalog",
   "name": "India Geodata",
-  "description": "A unified collection of India's openly-licensed geospatial data — administrative boundaries, electoral maps, census geometries, environmental zones, infrastructure networks, and more. Ready to download in Parquet, GeoJSON, Shapefile, and PMTiles formats.",
+  "description": "India's geospatial data and geographically linked datasets, including electoral boundaries, candidate votes and polling-station locations, with source credits and reuse terms.",
   "url": "https://yashveeeeeeer.github.io/india-geodata/",
   "creator": {
     "@type": "Person",
@@ -170,8 +177,8 @@ description: "Browse and download 55+ open-licensed GIS datasets for India — a
     {% for item in site.data.catalog %}
     {
       "@type": "Dataset",
-      "name": "{{ item.title | escape }}",
-      "description": "{{ item.description | escape }}",
+      "name": {{ item.title | jsonify }},
+      "description": {{ item.description | jsonify }},
       {% if item.license_url %}"license": {{ item.license_url | jsonify }},{% endif %}
       "spatialCoverage": {
         "@type": "Place",

@@ -3,7 +3,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Data validation](https://img.shields.io/badge/metadata-validated-brightgreen.svg)](.github/workflows/validate-metadata.yml)
 
-A unified, structured collection of India's openly-licensed geospatial data — administrative boundaries, electoral maps, census geometries, environmental zones, water resources, infrastructure networks, healthcare, education, urban municipal data, and more.
+A unified, structured collection of India's geospatial data and geographically linked datasets — administrative boundaries, electoral maps and results, census geometries, environmental zones, water resources, infrastructure networks, healthcare, education, urban municipal data, and more. Reuse terms are recorded for each source.
 
 Browse and download at **[india-geodata](https://yashveeeeeeer.github.io/india-geodata)**
 
@@ -28,7 +28,7 @@ Browse and download at **[india-geodata](https://yashveeeeeeer.github.io/india-g
 | Category | Coverage | Formats | Size |
 |---|---|---|---|
 | [Administrative boundaries](data/administrative/) | Country, States, Districts, Subdistricts, Blocks, Panchayats, Villages, Habitations | Parquet, PMTiles, GeoJSONL, Shapefile | ~27 GB |
-| [Electoral boundaries](data/electoral/) | Assembly Constituencies, Parliamentary Constituencies | Shapefile, GeoJSON, Parquet, PMTiles | ~300 MB |
+| [Electoral data](data/electoral/) | Assembly and parliamentary boundaries; [five election-result collections](data/electoral/results/) | Shapefile, GeoJSON, Parquet, PMTiles, CSV, Stata | Boundaries ~300 MB; results ~163 MB |
 | [Census](data/census/) | 2011 admin units, Historical districts (1941–2024) | Parquet, PMTiles, CSV | ~1.1 GB |
 | [Environment](data/environment/) | Forests, Coastal zones, Land use, Soil classification, Flood inventory, Flood atlas | Parquet, PMTiles, GeoJSON, JSON | ~8 GB |
 | [Water & Hydrology](data/water/) | Rivers, Streams, Lakes, Reservoirs, Tanks, Watersheds, Irrigation, Wetlands, Water Body Census, Urban Water, Natural Features | Parquet, PMTiles, GeoJSONL | ~18.5 GB |
@@ -85,7 +85,7 @@ python scripts/download-releases.py
 data/
   administrative/     States, Districts, Subdistricts, Blocks, Panchayats,
                       Villages, Habitations, Divisions
-  electoral/          Assembly and Parliamentary Constituencies
+  electoral/          Constituency boundaries and election results
   census/             Census 2011 boundaries, Historical district series
   environment/        Forests, Coastal zones, Land use, Soil classification,
                       Flood inventory, Flood atlas
@@ -215,7 +215,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 For official political maps of India, the Survey of India maps are the
 authoritative reference. This repository aggregates publicly available
-geospatial data under open licenses and is intended for research,
+geospatial data and election tables under their source-specific terms and is intended for research,
 analysis, and educational purposes.
 
 Relevant policy documents:

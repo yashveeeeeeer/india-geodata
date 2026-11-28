@@ -12,6 +12,20 @@
   storage: release
   release_tag: admin/blocks
   url: data/administrative/blocks
+  sources:
+  - name: Local Government Directory
+    url: https://lgdirectory.gov.in/
+    authority: Ministry of Panchayati Raj
+  - name: PMGSY (OMMAS)
+    url: https://omms.nic.in/
+    authority: Ministry of Rural Development
+  - name: Bhuvan
+    url: https://bhuvan.nrsc.gov.in/
+    authority: ISRO/NRSC
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: 4
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: bhuvan_blocks.geojsonl.7z
@@ -72,6 +86,14 @@
   storage: repo
   release_tag: null
   url: data/administrative/country
+  sources:
+  - name: DataMeet
+    url: https://github.com/datameet/maps
+    authority: DataMeet Community
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: 0
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: india-composite.geojson
@@ -129,6 +151,23 @@
   storage: both
   release_tag: admin/districts
   url: data/administrative/districts
+  sources:
+  - name: Local Government Directory
+    url: https://lgdirectory.gov.in/
+    authority: Ministry of Panchayati Raj
+  - name: Survey of India
+    url: https://onlinemaps.surveyofindia.gov.in/
+    authority: Survey of India
+  - name: Bhuvan
+    url: https://bhuvan.nrsc.gov.in/
+    authority: ISRO/NRSC
+  - name: DataMeet
+    url: https://github.com/datameet/maps
+    authority: DataMeet Community
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: 2
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: census-2001/2001_Dist.dbf
@@ -209,6 +248,14 @@
   storage: repo
   release_tag: null
   url: data/administrative/divisions
+  sources:
+  - name: DataMeet
+    url: https://github.com/datameet/maps
+    authority: DataMeet Community
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: 2
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: assam.topo.json
@@ -305,6 +352,20 @@
   storage: release
   release_tag: admin/habitations
   url: data/administrative/habitations
+  sources:
+  - name: PMGSY (OMMAS)
+    url: https://omms.nic.in/
+    authority: Ministry of Rural Development
+  - name: Bhuvan
+    url: https://bhuvan.nrsc.gov.in/
+    authority: ISRO/NRSC
+  - name: National Habitation Survey
+    url: https://habitation.gov.in/
+    authority: Ministry of Drinking Water and Sanitation
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: 7
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: ESRI_Sentinel2_10m_2023_Builtup_Area.geojsonl.7z
@@ -467,6 +528,20 @@
   storage: release
   release_tag: admin/panchayats
   url: data/administrative/panchayats
+  sources:
+  - name: Local Government Directory
+    url: https://lgdirectory.gov.in/
+    authority: Ministry of Panchayati Raj
+  - name: Bhuvan
+    url: https://bhuvan.nrsc.gov.in/
+    authority: ISRO/NRSC
+  - name: eGramSwaraj
+    url: https://egramswaraj.gov.in/
+    authority: Ministry of Panchayati Raj
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: 5
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: bhuvan_panchayats.geojsonl.7z
@@ -530,6 +605,23 @@
   storage: both
   release_tag: admin/states
   url: data/administrative/states
+  sources:
+  - name: Local Government Directory
+    url: https://lgdirectory.gov.in/
+    authority: Ministry of Panchayati Raj
+  - name: Survey of India
+    url: https://onlinemaps.surveyofindia.gov.in/
+    authority: Survey of India
+  - name: Bhuvan
+    url: https://bhuvan.nrsc.gov.in/
+    authority: ISRO/NRSC
+  - name: DataMeet
+    url: https://github.com/datameet/maps
+    authority: DataMeet Community
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: 1
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: datameet/Admin2.cpg
@@ -572,6 +664,17 @@
   storage: release
   release_tag: admin/subdistricts
   url: data/administrative/subdistricts
+  sources:
+  - name: Local Government Directory
+    url: https://lgdirectory.gov.in/
+    authority: Ministry of Panchayati Raj
+  - name: Survey of India
+    url: https://onlinemaps.surveyofindia.gov.in/
+    authority: Survey of India
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: 3
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: LGD_Subdistricts.geojsonl.7z
@@ -619,6 +722,20 @@
   storage: release
   release_tag: admin/villages
   url: data/administrative/villages
+  sources:
+  - name: Local Government Directory
+    url: https://lgdirectory.gov.in/
+    authority: Ministry of Panchayati Raj
+  - name: Survey of India
+    url: https://onlinemaps.surveyofindia.gov.in/
+    authority: Survey of India
+  - name: Bhuvan
+    url: https://bhuvan.nrsc.gov.in/
+    authority: ISRO/NRSC
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: 6
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bhuvan_JK_Villages.geojsonl.7z
@@ -712,6 +829,17 @@
   storage: release
   release_tag: census/2011
   url: data/census/census-2011
+  sources:
+  - name: Census of India 2011
+    url: https://censusindia.gov.in/
+    authority: Registrar General and Census Commissioner
+  - name: SHRUG
+    url: https://www.devdatalab.org/shrug
+    authority: Development Data Lab
+  coverage:
+    spatial: India (national)
+    temporal: '2011'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Census_Villages.geojsonl.7z
@@ -829,6 +957,14 @@
   storage: both
   release_tag: census/historical
   url: data/census/historical
+  sources:
+  - name: Census of India
+    url: https://censusindia.gov.in/
+    authority: Registrar General and Census Commissioner
+  coverage:
+    spatial: India (national)
+    temporal: 1951-2001
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: District_Timeseries_1951-2024.csv
@@ -865,6 +1001,14 @@
   storage: both
   release_tag: education/facilities
   url: data/education/facilities
+  sources:
+  - name: Humanitarian OpenStreetMap Team (HOT)
+    url: https://data.humdata.org/dataset/hotosm_ind_education_facilities
+    authority: OpenStreetMap contributors
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://opendatacommons.org/licenses/odbl/
   files:
   - name: INDIA_EDUCATION_FACILITIES_POINTS.geojson
@@ -896,6 +1040,20 @@
   release_tag: electoral/constituencies
   url: data/electoral/assembly-constituencies
   guide_url: /electoral/#susewind-ac
+  sources:
+  - name: Election Commission of India
+    url: https://eci.gov.in/
+    authority: Election Commission of India
+  - name: DataMeet
+    url: https://github.com/datameet/maps
+    authority: DataMeet Community
+  - name: Local Government Directory
+    url: https://lgdirectory.gov.in/
+    authority: Ministry of Panchayati Raj
+  coverage:
+    spatial: India (national)
+    temporal: Multiple editions; see version index
+    admin_level: null
   license_url: https://yashveeeeeeer.github.io/india-geodata/electoral/
   files:
   - name: Susewind_Assembly_Constituencies_2014.parquet
@@ -967,6 +1125,20 @@
   release_tag: electoral/constituencies
   url: data/electoral/parliamentary-constituencies
   guide_url: /electoral/#datameet-pc
+  sources:
+  - name: Election Commission of India
+    url: https://eci.gov.in/
+    authority: Election Commission of India
+  - name: DataMeet
+    url: https://github.com/datameet/maps
+    authority: DataMeet Community
+  - name: Local Government Directory
+    url: https://lgdirectory.gov.in/
+    authority: Ministry of Panchayati Raj
+  coverage:
+    spatial: India (national)
+    temporal: Multiple editions; see version index
+    admin_level: null
   license_url: https://yashveeeeeeer.github.io/india-geodata/electoral/
   files:
   - name: Susewind_Parliament_Constituencies_2014.parquet
@@ -1023,6 +1195,435 @@
       coordinates and vintage before spatial joins.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/eci_historical_pc_crs_unresolved.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral/constituencies
+- name: electoral-results-bhavnani
+  title: Historical Election Results — Bhavnani, 1977–2015
+  description: Candidate-level results for India's national and state legislatures
+    from the India National and State Election Dataset. Includes separate national
+    and state files with documentation.
+  category: electoral
+  level: constituency
+  formats:
+  - dta
+  - pdf
+  license_id: CC0-1.0
+  storage: release
+  release_tag: electoral-results-bhavnani-2026-11-28
+  url: data/electoral/results/bhavnani
+  guide_url: /electoral/results/#electoral-results-bhavnani
+  guide_label: Choose files & download
+  dataset_kind: election-results
+  geographic_status: Tables — no geometry
+  sources:
+  - name: India National and State Election Dataset
+    url: https://doi.org/10.7910/DVN/26526
+    authority: Rikhil R. Bhavnani / Harvard Dataverse
+    role: compiler and distributor
+  citation: Bhavnani, Rikhil R., 2014, India National and State Election Dataset,
+    https://doi.org/10.7910/DVN/26526, Harvard Dataverse, V4.
+  terms_summary: The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author
+    citation and dataset DOI as requested by Dataverse community norms. Original Stata
+    and PDF bytes are unchanged; only the download filenames have been shortened.
+  coverage:
+    spatial: India; see file-specific coverage
+    temporal: 1977–2015 (dataset-level coverage; inspect per-file coverage)
+  checked_on: '2026-11-28'
+  metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/bhavnani/metadata.json
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  files:
+  - name: bhavnani-national-v2.dta
+    format: dta
+    size: 15.3 MB
+    storage: release
+    description: National election candidates — Stata v2
+    label: National election candidates — Stata v2
+    size_bytes: 16080570
+    sha256: 4c15e5357057d321d020f50273257517bce1b3d332885ea99f78d00e79f67055
+    source_url: https://dataverse.harvard.edu/api/access/datafile/:persistentId?persistentId=doi:10.7910/DVN/26526/HBE7JL&format=original
+    row_count: 73081
+    election_type: Lok Sabha
+    region: India — source coverage
+    edition: 1977–2014 — national file v2
+    coordinate_system: null
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-bhavnani-2026-11-28/bhavnani-national-v2.dta
+  - name: bhavnani-state-v3.dta
+    format: dta
+    size: 69.3 MB
+    storage: release
+    description: State election candidates — Stata v3
+    label: State election candidates — Stata v3
+    size_bytes: 72662460
+    sha256: 1ab0d6949e216e8f837b9a371ecf9f2f8372789e1f6245a88673fce883a11412
+    source_url: https://dataverse.harvard.edu/api/access/datafile/:persistentId?persistentId=doi:10.7910/DVN/26526/MGOGME&format=original
+    row_count: 327294
+    election_type: Vidhan Sabha
+    region: India — source coverage
+    edition: 1977–2015 — state file v3
+    coordinate_system: null
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-bhavnani-2026-11-28/bhavnani-state-v3.dta
+  - name: bhavnani-codebook-v2.pdf
+    format: pdf
+    size: 71.5 KB
+    storage: release
+    description: Dataset documentation — PDF
+    label: Dataset documentation — PDF
+    size_bytes: 73177
+    sha256: 01ca1b0237526b67bcf7547f11e22b2f6fb00664dd497172288c8d29b128f3cc
+    source_url: https://dataverse.harvard.edu/api/access/datafile/:persistentId?persistentId=doi:10.7910/DVN/26526/WCQF1B
+    election_type: Documentation
+    region: India — source coverage
+    edition: Codebook v2
+    coordinate_system: null
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-bhavnani-2026-11-28/bhavnani-codebook-v2.pdf
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-bhavnani-2026-11-28
+- name: electoral-results-eci
+  title: Lok Sabha 2024 Results — ECI / OGD
+  description: Official 2024 candidate votes for 542 parliamentary constituencies,
+    preserved as an archived CSV, plus a separate extract of winning candidates, parties
+    and margins. Surat’s uncontested result is excluded by the source.
+  category: electoral
+  level: parliamentary-constituency
+  formats:
+  - csv
+  license_id: GODL-India
+  storage: release
+  release_tag: electoral-results-eci-2026-11-28
+  url: data/electoral/results/eci
+  guide_url: /electoral/results/#electoral-results-eci
+  guide_label: Choose files & download
+  dataset_kind: election-results
+  geographic_status: Tables — no geometry
+  sources:
+  - name: Election Commission of India / OGD Platform
+    url: https://www.data.gov.in/resource/constituency-wise-detailed-result-during-2024
+    authority: Election Commission of India
+    role: primary results authority and open-data catalogue
+  - name: in-rolls source archive
+    url: https://github.com/in-rolls/eci_results/blob/c4d63a03323898c9471bac982ab773448caadd59/data/source.json
+    authority: in-rolls
+    role: CSV snapshot custodian
+  - name: ECI statistical report coverage announcement
+    url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2088064
+    authority: Election Commission of India / Press Information Bureau
+    role: coverage reference
+  citation: 'Election Commission of India, 2025, Constituency-wise Detailed Result
+    during 2024, Open Government Data Platform India, updated 30/01/2025, https://www.data.gov.in/resource/constituency-wise-detailed-result-during-2024.
+    Published under Government Open Data License – India: https://www.data.gov.in/Godl.
+    CSV snapshot archived by in-rolls; the winners extract is an India Geodata derivative.'
+  terms_summary: Government Open Data License – India (GODL-India), as published for
+    datasets on the OGD Platform under NDSAP. Retain the ECI/OGD attribution and licence
+    link, identify changes, avoid misleading presentation and do not imply endorsement.
+    No warranty. The source statistical report is for academic and research use; statutory
+    returns remain authoritative.
+  coverage:
+    spatial: India — 542 reported parliamentary constituencies, excluding Surat
+    temporal: 2024 Lok Sabha general election
+  checked_on: '2026-11-28'
+  metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/eci/metadata.json
+  license_url: https://www.data.gov.in/Godl
+  files:
+  - name: 33-Constituency-Wise-Detailed-Result.csv
+    format: csv
+    size: 1.0 MB
+    storage: release
+    description: Detailed results — original archived CSV
+    label: Detailed results — original archived CSV
+    size_bytes: 1076637
+    sha256: 09739d5f3dc204286f25a596879bc469df330934ba21424920e13ba2b3d64b9a
+    source_url: https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/raw/eci_reports/lok_sabha_2024/33-Constituency-Wise-Detailed-Result.csv
+    row_count: 8909
+    election_type: Lok Sabha
+    region: India — 542 reported constituencies
+    edition: '2024'
+    coordinate_system: null
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-eci-2026-11-28/33-Constituency-Wise-Detailed-Result.csv
+  - name: eci-lok-sabha-2024-winners-542.csv
+    format: csv
+    size: 49.3 KB
+    storage: release
+    description: Winning candidates and parties — derived CSV
+    label: Winning candidates and parties — derived CSV
+    size_bytes: 50445
+    sha256: c26c32115a55ff1a005a52b496093bf872c7f9a3c7e60305943c3d8f1d3af7af
+    source_url: https://www.data.gov.in/resource/constituency-wise-detailed-result-during-2024
+    row_count: 542
+    election_type: Lok Sabha
+    region: India — 542 reported constituencies
+    edition: '2024'
+    coordinate_system: null
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-eci-2026-11-28/eci-lok-sabha-2024-winners-542.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-eci-2026-11-28
+- name: electoral-results-inrolls
+  title: Recent Election Results — in-rolls
+  description: Candidate-level results for the 2024 Lok Sabha and 20 assembly elections
+    held from November 2023 to May 2026. Includes parties, votes, positions and margins,
+    with separate by-election and adjourned-poll files.
+  category: electoral
+  level: constituency
+  formats:
+  - csv.gz
+  license_id: Non-commercial / source terms
+  storage: release
+  release_tag: electoral-results-in-rolls-2026-11-28
+  url: data/electoral/results/in-rolls
+  guide_url: /electoral/results/#electoral-results-inrolls
+  guide_label: Choose files & download
+  dataset_kind: election-results
+  geographic_status: Tables — no geometry
+  sources:
+  - name: in-rolls / eci_results
+    url: https://github.com/in-rolls/eci_results
+    authority: in-rolls
+    role: compiler
+  - name: Election Commission of India
+    url: https://www.eci.gov.in/statistical-reports/
+    authority: Election Commission of India
+    role: primary results authority
+  - name: TCPD election and party data
+    url: https://github.com/tcpd/tcpd-ld-data-archive
+    authority: Trivedi Centre for Political Data, Ashoka University
+    role: derived party labels and seat facts
+  citation: Election Commission of India; in-rolls, eci_results, revision c4d63a03323898c9471bac982ab773448caadd59.
+    Ananay Agarwal, Neelesh Agrawal, Saloni Bhogale, Sudheendra Hangal, Francesca
+    Refsum Jensenius, Mohit Kumar, Chinmay Narayan, Basim U Nissa, Priyamvada Trivedi,
+    and Gilles Verniers. 2021. TCPD Indian Elections Data v2.0. Trivedi Centre for
+    Political Data, Ashoka University. Also cite TCPD Political Parties of India Dataset
+    (TCPD-PPI), 1962–2021.
+  terms_summary: The compiler licenses its code under MIT, not the combined data.
+    Retain ECI attribution and TCPD citations. TCPD-derived party labels and seat
+    facts carry TCPD non-commercial terms. No endorsement is implied. Check the linked
+    source terms before commercial use.
+  coverage:
+    spatial: India; see file-specific coverage
+    temporal: 'Main files: Lok Sabha 2024; assemblies November 2023–May 2026. Separate
+      supplements cover earlier polls.'
+  checked_on: '2026-11-28'
+  metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/in-rolls/metadata.json
+  license_url: https://github.com/in-rolls/eci_results#citation-and-terms
+  files:
+  - name: GE_2024.csv.gz
+    format: csv.gz
+    size: 249.2 KB
+    storage: release
+    description: Lok Sabha 2024 candidate results
+    label: Lok Sabha 2024 candidate results
+    size_bytes: 255176
+    sha256: 0b3d27bd13e6747f6fc90a2090a70ec8cf6195ef87c90781d927c679bf325c5f
+    source_url: https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/GE_2024.csv.gz
+    row_count: 8901
+    election_type: Lok Sabha
+    region: India — 542 reported constituencies
+    edition: '2024'
+    coordinate_system: null
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-in-rolls-2026-11-28/GE_2024.csv.gz
+  - name: AE_2023_2026.csv.gz
+    format: csv.gz
+    size: 1007.0 KB
+    storage: release
+    description: Assembly candidate results
+    label: Assembly candidate results
+    size_bytes: 1031214
+    sha256: 770a2ca235dee333758f43bb3c12cff34cb3a969fdc25c7608941eb94a352cc3
+    source_url: https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/AE_2023_2026.csv.gz
+    row_count: 34198
+    election_type: Vidhan Sabha
+    region: 20 state/UT assembly elections
+    edition: November 2023–May 2026
+    coordinate_system: null
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-in-rolls-2026-11-28/AE_2023_2026.csv.gz
+  - name: GE_byelections_2022_2026.csv.gz
+    format: csv.gz
+    size: 4.8 KB
+    storage: release
+    description: Lok Sabha by-election results
+    label: Lok Sabha by-election results
+    size_bytes: 4925
+    sha256: c150c5ca3d1395ee9680da00e6d3641978f97767cb9e5bdd8c6b664649d46c67
+    source_url: https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/GE_byelections_2022_2026.csv.gz
+    row_count: 127
+    election_type: Lok Sabha — by-elections
+    region: Selected constituencies across 6 states
+    edition: 2022–2026
+    coordinate_system: null
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-in-rolls-2026-11-28/GE_byelections_2022_2026.csv.gz
+  - name: AE_byelections_2022_2026.csv.gz
+    format: csv.gz
+    size: 59.9 KB
+    storage: release
+    description: Assembly by-election results
+    label: Assembly by-election results
+    size_bytes: 61333
+    sha256: c3a1bb3f7726cf06537cf7ab0a7fcb5c03e168d033ce98da21cfa0196e5a67f6
+    source_url: https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/AE_byelections_2022_2026.csv.gz
+    row_count: 1863
+    election_type: Vidhan Sabha — by-elections
+    region: Selected constituencies across 29 states/UTs
+    edition: 2022–2026
+    coordinate_system: null
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-in-rolls-2026-11-28/AE_byelections_2022_2026.csv.gz
+  - name: AE_adjourned_2016_2023.csv.gz
+    format: csv.gz
+    size: 3.1 KB
+    storage: release
+    description: Adjourned assembly poll results
+    label: Adjourned assembly poll results
+    size_bytes: 3187
+    sha256: adc02ab8a6d618d930f3d679b2bbfc73d435c0168365d058f0b5b166203c0d12
+    source_url: https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/AE_adjourned_2016_2023.csv.gz
+    row_count: 94
+    election_type: Vidhan Sabha — adjourned polls
+    region: Selected constituencies across 4 states
+    edition: 2016–2023
+    coordinate_system: null
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-in-rolls-2026-11-28/AE_adjourned_2016_2023.csv.gz
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-in-rolls-2026-11-28
+- name: electoral-results-sage
+  title: Polling-station Votes & Locations — SAGE
+  description: 'India’s 2019 Lok Sabha polling-station returns from SAGE Dataverse
+    V5: 14,730,288 candidate-vote rows and 1,020,235 station records. Coordinates
+    are available for 658,615 stations (64.56%). Separate returns and geometry downloads.'
+  category: electoral
+  level: polling-station
+  formats:
+  - parquet
+  - geoparquet
+  license_id: CC0-1.0
+  storage: release
+  release_tag: electoral-results-sage-2026-11-28
+  url: data/electoral/results/sage
+  guide_url: /electoral/results/#electoral-results-sage
+  guide_label: Choose files & download
+  dataset_kind: election-results
+  geographic_status: Partially geocoded polling stations
+  sources:
+  - name: SAGE — Harvard Dataverse V5
+    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGJR1L&version=5.0
+    authority: Noah Dasanaike
+    role: publisher and CC0 licence record
+  - name: SAGE India documentation
+    url: https://sage-elections.com/india/
+    authority: Noah Dasanaike
+    role: methodology; website edition may differ
+  citation: Dasanaike, Noah, 2026, The Small-Area Global Elections (SAGE) Dataset,
+    https://doi.org/10.7910/DVN/YGJR1L, Harvard Dataverse, V5. India files published
+    4 November 2026.
+  terms_summary: The Harvard Dataverse V5 deposit declares CC0 1.0. These two India
+    files come from that deposit, not a newer website export. Please cite Noah Dasanaike
+    and the dataset DOI. Source geometry is incomplete and is not an official constituency
+    boundary.
+  coverage:
+    spatial: 34 reported states/UTs; 1,020,235 stations, 658,615 located
+    temporal: 2019 Lok Sabha; Dataverse V5, files published 2026-11-04
+  checked_on: '2026-11-28'
+  metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/sage/metadata.json
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  files:
+  - name: sage-india-returns-v5.parquet
+    format: parquet
+    size: 33.5 MB
+    storage: release
+    description: Polling-station candidate votes and coordinates
+    label: Polling-station candidate votes and coordinates
+    size_bytes: 35125184
+    sha256: 6aa65bb75fcd9f9a761003679f76fa907cb17d9ab3b25bae8b2b03aac5d06b5c
+    source_url: https://dataverse.harvard.edu/api/access/datafile/14398065
+    row_count: 14730288
+    election_type: Lok Sabha
+    region: India — 34 reported states/UTs; partial geocoding
+    edition: 2019 — Dataverse V5
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-sage-2026-11-28/sage-india-returns-v5.parquet
+  - name: sage-india-geometries-v5.parquet
+    format: geoparquet
+    size: 15.3 MB
+    storage: release
+    description: Polling-station geometries — WKB GeoParquet
+    label: Polling-station geometries — WKB GeoParquet
+    size_bytes: 16033949
+    sha256: 5b2a0c9b97efcb294853ed80c8639a85b54e90df984dca2e2b6a112f0a3df743
+    source_url: https://dataverse.harvard.edu/api/access/datafile/14398128
+    row_count: 1020235
+    election_type: Lok Sabha
+    region: India — 34 reported states/UTs; partial geocoding
+    edition: 2019 — Dataverse V5
+    coordinate_system: EPSG:3857
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-sage-2026-11-28/sage-india-geometries-v5.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-sage-2026-11-28
+- name: electoral-results-tcpd
+  title: Historical Election Results — TCPD / Lok Dhaba
+  description: Historical Lok Sabha and assembly candidate results from the June 2023
+    TCPD archive, including parties, votes, positions and election identifiers. Parliamentary
+    observations span 1962–2021; assembly observations span 1961–2023.
+  category: electoral
+  level: constituency
+  formats:
+  - csv.gz
+  license_id: TCPD non-commercial terms
+  storage: release
+  release_tag: electoral-results-tcpd-2026-11-28
+  url: data/electoral/results/tcpd
+  guide_url: /electoral/results/#electoral-results-tcpd
+  guide_label: Choose files & download
+  dataset_kind: election-results
+  geographic_status: Tables — no geometry
+  sources:
+  - name: TCPD Lok Dhaba data archive
+    url: https://github.com/tcpd/tcpd-ld-data-archive/tree/main/downloads/All_States
+    authority: Trivedi Centre for Political Data, Ashoka University
+    role: compiler and distributor
+  - name: ECI statistical reports
+    url: https://www.eci.gov.in/statistical-reports/
+    authority: Election Commission of India
+    role: primary results authority
+  citation: 'Ananay Agarwal, Neelesh Agrawal, Saloni Bhogale, Sudheendra Hangal, Francesca
+    Refsum Jensenius, Mohit Kumar, Chinmay Narayan, Basim U Nissa, Priyamvada Trivedi,
+    and Gilles Verniers. 2021. TCPD Indian Elections Data v2.0. Trivedi Centre for
+    Political Data, Ashoka University. Codebook: the same authors, 2021, TCPD Indian
+    Election Data Codebook v2.0. Archive revision a194c0681699582e31f2760796ccf89278979660.'
+  terms_summary: TCPD permits free non-commercial downloading, display and inclusion
+    in other products with the required data and codebook citations. Do not imply
+    endorsement or use TCPD trademarks. The data is supplied without warranty; use
+    acknowledges TCPD terms. This is a source-specific agreement, not a Creative Commons
+    licence.
+  coverage:
+    spatial: India; historical state/UT names and source coverage
+    temporal: GE observations 1962–2021 (general elections through 2019); AE observations
+      1961–2023
+  checked_on: '2026-11-28'
+  metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/tcpd/metadata.json
+  license_url: https://lokdhaba.ashoka.edu.in/static/media/2022Feb12LokDhabaCodebook.21040cf7.pdf
+  files:
+  - name: All_States_GE.csv.gz
+    format: csv.gz
+    size: 3.1 MB
+    storage: release
+    description: Historical Lok Sabha candidate results
+    label: Historical Lok Sabha candidate results
+    size_bytes: 3281576
+    sha256: a2bb900e95d3b138162138372d2925e8ddd882cdad7024dc3a3bc224b4e4cdc1
+    source_url: https://raw.githubusercontent.com/tcpd/tcpd-ld-data-archive/a194c0681699582e31f2760796ccf89278979660/downloads/All_States/All_States_GE.csv.gz
+    row_count: 91669
+    election_type: Lok Sabha
+    region: India — historical state/UT labels
+    edition: Archive June 2023 — observations 1962–2021
+    coordinate_system: null
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-tcpd-2026-11-28/All_States_GE.csv.gz
+  - name: All_States_AE.csv.gz
+    format: csv.gz
+    size: 16.4 MB
+    storage: release
+    description: Historical assembly candidate results
+    label: Historical assembly candidate results
+    size_bytes: 17225856
+    sha256: 0d60bb94f150faf379dbe3a82b43799376dc33f76ef640ce66cd7f24a9252dfa
+    source_url: https://raw.githubusercontent.com/tcpd/tcpd-ld-data-archive/a194c0681699582e31f2760796ccf89278979660/downloads/All_States/All_States_AE.csv.gz
+    row_count: 483565
+    election_type: Vidhan Sabha
+    region: India — historical state/UT labels
+    edition: Archive June 2023 — observations 1961–2023
+    coordinate_system: null
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-tcpd-2026-11-28/All_States_AE.csv.gz
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-tcpd-2026-11-28
 - name: energy-power-plants
   title: Power Plants
   description: Point locations of power plants across India — coal, diesel, and hydroelectric
@@ -1035,6 +1636,17 @@
   storage: repo
   release_tag: null
   url: data/energy/power-plants
+  sources:
+  - name: Central Electricity Authority (CEA)
+    url: https://cea.nic.in/
+    authority: Ministry of Power
+  - name: INDIAN-SHAPEFILES
+    url: https://github.com/datta07/INDIAN-SHAPEFILES
+    authority: datta07
+  coverage:
+    spatial: India (national)
+    temporal: '2019'
+    admin_level: null
   files:
   - name: INDIA_ENERGY_PLANTS.geojson
     format: geojson
@@ -1057,6 +1669,20 @@
   storage: repo
   release_tag: null
   url: data/air-quality
+  sources:
+  - name: Continuous Ambient Air Quality Monitoring network
+    url: https://airquality.cpcb.gov.in/
+    authority: Central Pollution Control Board
+  - name: India Air Quality Database
+    url: https://airquality.xkdr.org/
+    authority: XKDR Forum
+  - name: Local Government Directory boundaries
+    url: https://lgdirectory.gov.in/
+    authority: Ministry of Panchayati Raj
+  coverage:
+    spatial: India (national)
+    temporal: '2026'
+    admin_level: 3
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: monitor-coverage.csv
@@ -1078,6 +1704,17 @@
   storage: release
   release_tag: environment/coastal
   url: data/environment/coastal
+  sources:
+  - name: National Centre for Sustainable Coastal Management
+    url: https://ncscm.res.in/
+    authority: Ministry of Environment, Forest and Climate Change
+  - name: Bharatmaps
+    url: https://bharatmaps.gov.in/
+    authority: National Informatics Centre
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bharatmaps_Parivesh_CRZ2019_Regulatory_Lines.geojsonl.7z
@@ -1199,6 +1836,13 @@
   storage: external
   release_tag: null
   url: data/environment/dem
+  sources:
+  - name: ALOS World 3D-30m
+    url: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm
+    authority: JAXA Earth Observation Research Center
+  coverage:
+    spatial: India (national)
+    temporal: '2021'
   license_url: https://earth.jaxa.jp/policy/en.html
   external_url: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm
   external_docs: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/aw3d30v3.2_product_e_e1.2.pdf
@@ -1216,6 +1860,16 @@
   storage: repo
   release_tag: null
   url: data/environment/flood-atlas
+  sources:
+  - name: India Flood Atlas
+    url: https://github.com/wcl-iitgn/india-flood-atlas-data
+    authority: Water and Climate Lab, IIT Gandhinagar
+  citation: 'Vegad, U., Pokhrel, Y., and Mishra, V.: Flood risk assessment for Indian
+    sub-continental river basins, Hydrology and Earth System Sciences, 28, 1107-1126,
+    2024. https://doi.org/10.5194/hess-28-1107-2024'
+  coverage:
+    spatial: India (national)
+    temporal: 1901-2020
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: District_Wise_annual_flood_area.json
@@ -1276,6 +1930,16 @@
   storage: release
   release_tag: environment/flood-inventory
   url: data/environment/flood-inventory
+  sources:
+  - name: India Flood Inventory (IFI)
+    url: https://github.com/hydrosenselab/India-Flood-Inventory
+    authority: HydroSense Lab, IIT Delhi (Saharia et al.)
+  citation: 'Saharia, M., Jain, A., Baishya, R.R. et al. India flood inventory: creation
+    of a multi-source national geospatial database to facilitate comprehensive flood
+    research. Nat Hazards 108, 619-633 (2021). https://doi.org/10.1007/s11069-021-04698-6'
+  coverage:
+    spatial: India (national)
+    temporal: 1960s-2020
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: INDIA_FLOOD_INVENTORY_V3.geojson
@@ -1298,6 +1962,23 @@
   storage: release
   release_tag: environment/forests
   url: data/environment/forests
+  sources:
+  - name: Forest Survey of India
+    url: https://fsi.nic.in/
+    authority: Ministry of Environment, Forest and Climate Change
+  - name: Bharatmaps
+    url: https://bharatmaps.gov.in/
+    authority: National Informatics Centre
+  - name: PM GatiShakti
+    url: https://pmgatishakti.gov.in/
+    authority: DPIIT
+  - name: Survey of India
+    url: https://onlinemaps.surveyofindia.gov.in/
+    authority: Survey of India
+  coverage:
+    spatial: India (national)
+    temporal: 2021-2024
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bharatmaps_Parivesh_Eco_Sensitive_Zones.geojsonl.7z
@@ -1510,6 +2191,13 @@
   storage: external
   release_tag: null
   url: data/environment/imd-rainfall
+  sources:
+  - name: IMD Pune Gridded Data
+    url: https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html
+    authority: India Meteorological Department
+  coverage:
+    spatial: India (national)
+    temporal: 1901-present
   license_url: https://www.imdpune.gov.in/
   external_url: https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html
   external_docs: https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html
@@ -1527,6 +2215,17 @@
   storage: repo
   release_tag: null
   url: data/environment/landuse
+  sources:
+  - name: GHMC / HMDA (Hyderabad Metropolitan Development Authority)
+    url: https://www.hmda.gov.in/
+    authority: Telangana State Government
+  - name: ArcGIS Online
+    url: https://www.arcgis.com/
+    authority: Esri (community-contributed layer)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/licenses/by-sa/2.5/
   files:
   - name: hyderabad/Hyderabad_Landuse.geojson
@@ -1558,6 +2257,13 @@
   storage: external
   release_tag: null
   url: data/environment/seismic-zones
+  sources:
+  - name: National Disaster Management Authority / Bureau of Indian Standards
+    url: https://data.gov.in/resource/seismic-zones-india
+    authority: Bureau of Indian Standards (BIS)
+  coverage:
+    spatial: India (national)
+    temporal: '2016'
   license_url: https://data.gov.in/government-open-data-license-india
   external_url: https://data.gov.in/resource/seismic-zones-india
   external_docs: https://ndma.gov.in/Natural-Hazards/Earthquakes
@@ -1576,6 +2282,14 @@
   storage: repo
   release_tag: null
   url: data/environment/soil
+  sources:
+  - name: FAO/UNESCO Digital Soil Map of the World (DSMW)
+    url: https://data.apps.fao.org/map/catalog/srv/search?keyword=DSMW
+    authority: Food and Agriculture Organization / UNESCO
+  coverage:
+    spatial: India (national)
+    temporal: '1995'
+    admin_level: null
   license_url: https://www.fao.org/land-water/land/land-governance/land-resources-planning-toolbox/category/details/en/c/1026564/
   files:
   - name: INDIA_SOIL_MAP_FAO.geojson
@@ -1597,6 +2311,13 @@
   storage: external
   release_tag: null
   url: data/environment/worldcover
+  sources:
+  - name: ESA WorldCover
+    url: https://worldcover2021.esa.int/downloader
+    authority: European Space Agency
+  coverage:
+    spatial: India (national)
+    temporal: '2021'
   license_url: https://creativecommons.org/licenses/by/4.0/
   external_url: https://worldcover2021.esa.int/downloader
   external_docs: https://esa-worldcover.org/en/data-access
@@ -1617,6 +2338,14 @@
   storage: external
   release_tag: null
   url: data/external/shrug
+  sources:
+  - name: Development Data Lab
+    url: https://www.devdatalab.org/
+    authority: Sam Asher (Johns Hopkins SAIS) & Paul Novosad (Dartmouth College)
+  coverage:
+    spatial: India — 500,000+ villages, 8,000+ towns, all districts
+    temporal: 1991–present (varies by module)
+    admin_level: village, town, subdistrict, district, constituency
   license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
   external_url: https://www.devdatalab.org/shrug_download/
   external_docs: https://docs.devdatalab.org/
@@ -1635,6 +2364,17 @@
   storage: release
   release_tag: healthcare/facilities
   url: data/healthcare/facilities
+  sources:
+  - name: National Health Mission
+    url: https://nhm.gov.in/
+    authority: Ministry of Health and Family Welfare
+  - name: NIC HealthGIS
+    url: https://healthgis.in/
+    authority: National Informatics Centre
+  coverage:
+    spatial: India (national)
+    temporal: '2023'
+    admin_level: null
   license_url: https://data.gov.in/government-open-data-license-india
   files:
   - name: INDIA_HEALTH_FACILITIES_NIC.geojson
@@ -1659,6 +2399,13 @@
   storage: external
   release_tag: null
   url: data/infrastructure/indian_communications
+  sources:
+  - name: ramSeraph / indian_communications
+    url: https://github.com/ramSeraph/indian_communications
+    authority: Upstream community dataset
+  coverage:
+    spatial: India
+    temporal: varies by release
   external_url: https://github.com/yashveeeeeeer/indian_communications/releases
   external_docs: https://github.com/yashveeeeeeer/indian_communications/blob/main/README.md
   files: []
@@ -1677,6 +2424,20 @@
   storage: release
   release_tag: infra/inland-waterways
   url: data/infrastructure/inland-waterways
+  sources:
+  - name: Water Resources Information System (WRIS)
+    url: https://indiawris.gov.in/
+    authority: Central Water Commission
+  - name: Survey of India (indiamaps.gov.in)
+    url: https://indiamaps.gov.in/
+    authority: Survey of India
+  - name: ramSeraph/indian_transport
+    url: https://github.com/ramSeraph/indian_transport
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: SOI_Ferries.geojsonl.7z
@@ -1829,6 +2590,20 @@
   storage: release
   release_tag: infra/ml-roads
   url: data/infrastructure/ml-roads
+  sources:
+  - name: Microsoft Road Detections
+    url: https://github.com/microsoft/RoadDetections
+    authority: Microsoft
+  - name: Facebook MapWithAI
+    url: https://github.com/facebookmicrosites/Open-Mapping-At-Facebook
+    authority: Meta
+  - name: ramSeraph/indian_transport
+    url: https://github.com/ramSeraph/indian_transport
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2023'
+    admin_level: null
   license_url: https://opendatacommons.org/licenses/odbl/1-0/
   files:
   - name: fb_roads_india.geojsonl.7z
@@ -1878,6 +2653,20 @@
   storage: release
   release_tag: infra/national-highways
   url: data/infrastructure/national-highways
+  sources:
+  - name: Ministry of Road Transport and Highways (MoRTH) via GatiShakti
+    url: https://bharatmaps.gov.in/
+    authority: MoRTH
+  - name: INDIAN-SHAPEFILES
+    url: https://github.com/datta07/INDIAN-SHAPEFILES
+    authority: datta07
+  - name: ramSeraph/indian_transport
+    url: https://github.com/ramSeraph/indian_transport
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: GatiShakti_MORTH_MMLP_lines.geojsonl.7z
@@ -1961,6 +2750,17 @@
   storage: release
   release_tag: infra/nic-roads
   url: data/infrastructure/nic-roads
+  sources:
+  - name: National Informatics Centre (NIC) Bharatmaps
+    url: https://bharatmaps.gov.in/
+    authority: NIC
+  - name: ramSeraph/indian_transport
+    url: https://github.com/ramSeraph/indian_transport
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: NIC_Roads.00.parquet
@@ -2004,6 +2804,20 @@
   storage: release
   release_tag: infra/pmgsy-roads
   url: data/infrastructure/pmgsy-roads
+  sources:
+  - name: PMGSY GeoSadak Open Data
+    url: https://geosadak-pmgsy.nic.in/OpenData
+    authority: Ministry of Rural Development
+  - name: GatiShakti
+    url: https://bharatmaps.gov.in/
+    authority: DPIIT
+  - name: ramSeraph/indian_transport
+    url: https://github.com/ramSeraph/indian_transport
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://data.gov.in/government-open-data-license-india
   files:
   - name: GatiShakti_MORD_Bridges.geojsonl.7z
@@ -2143,6 +2957,29 @@
   storage: release
   release_tag: infra/railways
   url: data/infrastructure/railways
+  sources:
+  - name: Indian Railways GeoPortal
+    url: https://gis.indianrailways.gov.in/
+    authority: Indian Railways
+  - name: Survey of India (indiamaps.gov.in)
+    url: https://indiamaps.gov.in/
+    authority: Survey of India
+  - name: PM GatiShakti
+    url: https://bharatmaps.gov.in/
+    authority: DPIIT
+  - name: ISRO Bhuvan
+    url: https://bhuvan.nrsc.gov.in/
+    authority: ISRO
+  - name: INDIAN-SHAPEFILES
+    url: https://github.com/datta07/INDIAN-SHAPEFILES
+    authority: datta07
+  - name: ramSeraph/indian_transport
+    url: https://github.com/ramSeraph/indian_transport
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bhuvan_Railway_bridges.geojsonl.7z
@@ -2359,6 +3196,14 @@
   storage: both
   release_tag: infra/rural-roads-large
   url: data/infrastructure/rural-roads
+  sources:
+  - name: Ministry of Rural Development (OMMAS/PMGSY)
+    url: https://omms.nic.in/
+    authority: Ministry of Rural Development
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://data.gov.in/government-open-data-license-india
   files:
   - name: block-boundaries/AndhraPradesh.zip
@@ -3077,6 +3922,17 @@
   storage: release
   release_tag: infra/soi-roads
   url: data/infrastructure/soi-roads
+  sources:
+  - name: Survey of India (indiamaps.gov.in)
+    url: https://indiamaps.gov.in/
+    authority: Survey of India
+  - name: ramSeraph/indian_transport
+    url: https://github.com/ramSeraph/indian_transport
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: SOI_Bridges.geojsonl.7z
@@ -3239,6 +4095,23 @@
   storage: release
   release_tag: infra/urban-roads
   url: data/infrastructure/urban-roads
+  sources:
+  - name: AMRUT / Bhuvan
+    url: https://bhuvan.nrsc.gov.in/
+    authority: ISRO / MoHUA
+  - name: Bhuvan NUIS
+    url: https://bhuvan.nrsc.gov.in/
+    authority: ISRO
+  - name: Telangana CDMA
+    url: https://cdma.telangana.gov.in/
+    authority: CDMA Telangana
+  - name: ramSeraph/indian_transport
+    url: https://github.com/ramSeraph/indian_transport
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (select cities and states)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: AMRUT_Bridges_and_Flyovers.geojsonl.7z
@@ -3315,6 +4188,17 @@
   storage: repo
   release_tag: null
   url: data/transport/airports
+  sources:
+  - name: Airports Authority of India (AAI)
+    url: https://www.aai.aero/
+    authority: Ministry of Civil Aviation
+  - name: Humanitarian OpenStreetMap Team (HOT)
+    url: https://data.humdata.org/dataset/hotosm_ind_airports
+    authority: OpenStreetMap contributors
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://opendatacommons.org/licenses/odbl/
   files:
   - name: INDIA_AIRPORTS_POINTS.geojson
@@ -3343,6 +4227,14 @@
   storage: release
   release_tag: police/jurisdictions
   url: data/police
+  sources:
+  - name: State GIS Portals
+    url: https://bharatmaps.gov.in/
+    authority: Various State Police Departments
+  coverage:
+    spatial: India (select states)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: stations/INDIA_POLICE_STATIONS.geojson
@@ -3363,6 +4255,17 @@
   storage: repo
   release_tag: null
   url: data/police/stations
+  sources:
+  - name: Bureau of Police Research and Development (BPR&D)
+    url: https://bprd.nic.in/
+    authority: Ministry of Home Affairs
+  - name: INDIAN-SHAPEFILES
+    url: https://github.com/datta07/INDIAN-SHAPEFILES
+    authority: datta07
+  coverage:
+    spatial: India (national)
+    temporal: '2019'
+    admin_level: null
   files:
   - name: INDIA_POLICE_STATIONS.geojson
     format: geojson
@@ -3384,6 +4287,23 @@
   storage: both
   release_tag: postal/boundaries
   url: data/postal
+  sources:
+  - name: DataMeet
+    url: https://github.com/datameet/maps
+    authority: DataMeet Community
+  - name: data.gov.in
+    url: https://data.gov.in/
+    authority: National Informatics Centre
+  - name: Geo-Spatial Delhi Limited (GSDL)
+    url: https://gsdl.org.in/
+    authority: Delhi Government
+  - name: India Post PostalGIS, via ramSeraph/indian_admin_boundaries
+    url: https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/postal
+    authority: Department of Posts
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: pincodes-datameet/india_pincodes.cpg.zip
@@ -3467,6 +4387,22 @@
   storage: repo
   release_tag: null
   url: data/remote-sensing/nightlights-dmsp-viirs
+  sources:
+  - name: Harmonization of DMSP and VIIRS nighttime light data, 1992-2024 (Li, Zhou,
+      Zhao & Zhao 2020, v10)
+    url: https://doi.org/10.6084/m9.figshare.9828827.v10
+    authority: Li et al., Scientific Data 7, 168 (2020)
+  - name: Global NPP-VIIRS-like nighttime light data, Version 2, 1992-2025 (Chen et
+      al.)
+    url: https://doi.org/10.7910/DVN/YGIVCD
+    authority: Chen et al., Earth System Science Data 13, 889-906 (2021)
+  - name: DataMeet District Boundaries (Census 2011)
+    url: https://github.com/datameet/maps
+    authority: DataMeet community
+  coverage:
+    spatial: India — 641 districts, 35 states/UTs
+    temporal: 1992–2025 (annual)
+    admin_level: district (Census 2011 boundaries)
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: nightlights_dmsp_viirs_district_panel.csv
@@ -3490,6 +4426,20 @@
   storage: both
   release_tag: remote-sensing/nightlights
   url: data/remote-sensing/nightlights
+  sources:
+  - name: NOAA VIIRS DNB Monthly Composites
+    url: https://eogdata.mines.edu/products/vnl/
+    authority: NOAA / Earth Observation Group
+  - name: DataMeet District Boundaries (Census 2011)
+    url: https://github.com/datameet/maps
+    authority: DataMeet community
+  - name: india-district-nightlights-viirs pipeline
+    url: https://github.com/yashveeeeeer/india-district-nightlights-viirs
+    authority: yashveeeeeer
+  coverage:
+    spatial: India — 641 districts, 35 states/UTs
+    temporal: 2012–2024 (annual)
+    admin_level: district (Census 2011 boundaries)
   license_url: https://opensource.org/licenses/MIT
   files:
   - name: nightlights_district_panel.csv
@@ -3598,6 +4548,14 @@
   storage: release
   release_tag: remote-sensing/population-density
   url: data/remote-sensing/population-density
+  sources:
+  - name: WorldPop
+    url: https://hub.worldpop.org/geodata/summary?id=41746
+    authority: WorldPop / University of Southampton
+  coverage:
+    spatial: India (national)
+    temporal: '2020'
+    admin_level: null
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: ind_pd_2020_1km.tif
@@ -3621,6 +4579,13 @@
   storage: external
   release_tag: null
   url: data/remote-sensing/ndvi
+  sources:
+  - name: Bhuvan NDVI Portal
+    url: https://bhuvan-app1.nrsc.gov.in/thematic/thematic/index.php
+    authority: ISRO / National Remote Sensing Centre
+  coverage:
+    spatial: India (national)
+    temporal: 2011-2021
   license_url: https://data.gov.in/government-open-data-license-india
   external_url: https://bhuvan-app1.nrsc.gov.in/thematic/thematic/index.php
   external_docs: https://bhuvan.nrsc.gov.in/home/index.php
@@ -3638,6 +4603,17 @@
   storage: repo
   release_tag: null
   url: data/survey-of-india
+  sources:
+  - name: Survey of India
+    url: https://onlinemaps.surveyofindia.gov.in/
+    authority: Survey of India
+  - name: DataMeet
+    url: https://github.com/datameet/maps
+    authority: DataMeet Community
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: India-Districts-2011Census.dbf
@@ -4105,6 +5081,16 @@
   storage: release
   release_tag: buildings/google
   url: data/buildings/google
+  sources:
+  - name: Google Open Buildings V3
+    url: https://sites.research.google/open-buildings/
+    authority: Google Research
+  - name: ramSeraph/indian_buildings
+    url: https://github.com/ramSeraph/indian_buildings/releases/tag/GOBI-2023
+    authority: ramSeraph (aggregated from upstream sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2023'
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: google-open-buildings-india-2023-part0000.pmtiles
@@ -4358,6 +5344,16 @@
   storage: release
   release_tag: buildings/microsoft
   url: data/buildings/microsoft
+  sources:
+  - name: Microsoft GlobalMLBuildingFootprints
+    url: https://github.com/microsoft/GlobalMLBuildingFootprints
+    authority: Microsoft
+  - name: ramSeraph/indian_buildings
+    url: https://github.com/ramSeraph/indian_buildings/releases/tag/MSBI
+    authority: ramSeraph (aggregated from upstream sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2023'
   license_url: https://opendatacommons.org/licenses/odbl/1-0/
   files:
   - name: ms_buildings_india-part0000.pmtiles
@@ -4431,6 +5427,25 @@
   storage: release
   release_tag: buildings/urban
   url: data/buildings/urban
+  sources:
+  - name: AMRUT / Bhuvan
+    url: https://bhuvan.nrsc.gov.in/
+    authority: Ministry of Housing & Urban Affairs / ISRO
+  - name: Geo-Spatial Delhi Limited (GSDL)
+    url: https://gsdl.org.in/
+    authority: Delhi Government
+  - name: VEDAS (Vegetation Dynamics & Analysis System)
+    url: https://vedas.sac.gov.in/
+    authority: ISRO Space Applications Centre
+  - name: NESDR (North Eastern Space Data Repository)
+    url: https://nesdr.gov.in/
+    authority: North Eastern Council / ISRO
+  - name: ramSeraph/indian_buildings
+    url: https://github.com/ramSeraph/indian_buildings/releases/tag/urban
+    authority: ramSeraph (aggregated from upstream sources)
+  coverage:
+    spatial: India (urban areas, states/UTs)
+    temporal: '2024'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: AN_AMRUT_Buildings.geojsonl.7z
@@ -4868,6 +5883,17 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/localities
+  sources:
+  - name: Geo-Spatial Delhi Limited (GSDL)
+    url: https://gsdl.org.in/
+    authority: Delhi Government
+  - name: AMRUT
+    url: https://amrut.gov.in/
+    authority: Ministry of Housing and Urban Affairs
+  coverage:
+    spatial: India (select cities)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: BBMP_Bangalore_Slum_Boundaries.geojsonl.7z
@@ -5125,6 +6151,14 @@
   storage: repo
   release_tag: null
   url: data/urban/municipal-boundaries
+  sources:
+  - name: DataMeet
+    url: https://github.com/datameet/maps
+    authority: DataMeet Community
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: ahmedabad/AMC Facilities.kml
@@ -5852,6 +6886,20 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/slums
+  sources:
+  - name: Municipal GIS Portals
+    url: https://smartcities.gov.in/
+    authority: Various Municipal Corporations
+  - name: Census of India 2011
+    url: https://censusindia.gov.in/
+    authority: Registrar General and Census Commissioner
+  - name: National Building Organisation
+    url: https://mohua.gov.in/
+    authority: Ministry of Housing and Urban Affairs
+  coverage:
+    spatial: India (select cities)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: BBMP_Bangalore_Slum_Boundaries.geojsonl.7z
@@ -6109,6 +7157,20 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/wards
+  sources:
+  - name: Swachh Bharat Mission (SBM)
+    url: https://sbm.gov.in/
+    authority: Ministry of Housing and Urban Affairs
+  - name: AMRUT
+    url: https://amrut.gov.in/
+    authority: Ministry of Housing and Urban Affairs
+  - name: ArcGIS Living Atlas
+    url: https://livingatlas.arcgis.com/
+    authority: Esri
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: BBMP_Bangalore_Slum_Boundaries.geojsonl.7z
@@ -6367,6 +7429,20 @@
   storage: release
   release_tag: water/hydro-boundaries
   url: data/water/hydro-boundaries
+  sources:
+  - name: India-WRIS
+    url: https://indiawris.gov.in/
+    authority: Ministry of Jal Shakti
+  - name: SLUSI (Soil and Land Use Survey of India)
+    url: https://slusi.dacnet.nic.in/
+    authority: Dept of Agriculture
+  - name: ramSeraph/indian_water_features
+    url: https://github.com/ramSeraph/indian_water_features
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: SLUSI_MicroWatersheds.geojsonl.7z
@@ -6460,6 +7536,23 @@
   storage: release
   release_tag: water/irrigation
   url: data/water/irrigation
+  sources:
+  - name: Survey of India (indiamaps.gov.in)
+    url: https://indiamaps.gov.in/
+    authority: Survey of India
+  - name: PM GatiShakti (BharatMaps)
+    url: https://bharatmaps.gov.in/
+    authority: DPIIT
+  - name: India-WRIS
+    url: https://indiawris.gov.in/
+    authority: Ministry of Jal Shakti
+  - name: ramSeraph/indian_water_features
+    url: https://github.com/ramSeraph/indian_water_features
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bharatmaps_Canals.geojsonl.7z
@@ -6733,6 +7826,23 @@
   storage: release
   release_tag: water/natural
   url: data/water/natural
+  sources:
+  - name: Survey of India (indiamaps.gov.in)
+    url: https://indiamaps.gov.in/
+    authority: Survey of India
+  - name: ISRO Bhuvan
+    url: https://bhuvan.nrsc.gov.in/
+    authority: ISRO
+  - name: NGDR (Bhukosh)
+    url: https://bhukosh.gsi.gov.in/
+    authority: Geological Survey of India
+  - name: ramSeraph/indian_water_features
+    url: https://github.com/ramSeraph/indian_water_features
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bhuvan_Islands.geojsonl.7z
@@ -6826,6 +7936,23 @@
   storage: release
   release_tag: water/rivers
   url: data/water/rivers
+  sources:
+  - name: India-WRIS
+    url: https://indiawris.gov.in/
+    authority: Ministry of Jal Shakti
+  - name: Survey of India (indiamaps.gov.in)
+    url: https://indiamaps.gov.in/
+    authority: Survey of India
+  - name: NCOG
+    url: https://bharatmaps.gov.in/
+    authority: NCOG
+  - name: ramSeraph/indian_water_features
+    url: https://github.com/ramSeraph/indian_water_features
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: NCOG_SOI_Streams.00.parquet
@@ -6959,6 +8086,20 @@
   storage: release
   release_tag: water/urban-water
   url: data/water/urban-water
+  sources:
+  - name: Swachh Bharat Mission (SBM)
+    url: https://sbm.gov.in/
+    authority: Ministry of Housing & Urban Affairs
+  - name: AMRUT
+    url: https://amrut.gov.in/
+    authority: Ministry of Housing & Urban Affairs
+  - name: ramSeraph/indian_water_features
+    url: https://github.com/ramSeraph/indian_water_features
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://data.gov.in/government-open-data-license-india
   files:
   - name: SBM_Ghats.geojsonl.7z
@@ -7052,6 +8193,23 @@
   storage: release
   release_tag: water/waterbodies
   url: data/water/waterbodies
+  sources:
+  - name: India-WRIS
+    url: https://indiawris.gov.in/
+    authority: Ministry of Jal Shakti
+  - name: Survey of India (indiamaps.gov.in)
+    url: https://indiamaps.gov.in/
+    authority: Survey of India
+  - name: Amrit Sarovar Water Observatory
+    url: https://amritsarovar.gov.in/
+    authority: Ministry of Jal Shakti
+  - name: ramSeraph/indian_water_features
+    url: https://github.com/ramSeraph/indian_water_features
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Amrit_Sarovar_Water_Observatory_Ponds.geojsonl.7z
@@ -7180,6 +8338,17 @@
   storage: release
   release_tag: water/waterbody-census
   url: data/water/waterbody-census
+  sources:
+  - name: Jal Dharohar (National Water Body Census)
+    url: https://jaldhrohar.gov.in/
+    authority: Ministry of Jal Shakti
+  - name: ramSeraph/indian_water_features
+    url: https://github.com/ramSeraph/indian_water_features
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://data.gov.in/government-open-data-license-india
   files:
   - name: JalDharohar_Waterbody_Census.geojsonl.7z
@@ -7213,6 +8382,23 @@
   storage: release
   release_tag: water/wetlands
   url: data/water/wetlands
+  sources:
+  - name: BharatMaps / Parivesh
+    url: https://parivesh.nic.in/
+    authority: MoEFCC
+  - name: Survey of India (indiamaps.gov.in)
+    url: https://indiamaps.gov.in/
+    authority: Survey of India
+  - name: NCOG
+    url: https://bharatmaps.gov.in/
+    authority: NCOG
+  - name: ramSeraph/indian_water_features
+    url: https://github.com/ramSeraph/indian_water_features
+    authority: ramSeraph (aggregated from government sources)
+  coverage:
+    spatial: India (national)
+    temporal: '2024'
+    admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bharatmaps_Parivesh_Ramsar_Wetlands.geojsonl.7z

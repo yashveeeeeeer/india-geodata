@@ -2,6 +2,8 @@
 
 [Choose a version and download](https://yashveeeeeeer.github.io/india-geodata/electoral/).
 
+For votes, parties and winning candidates, see [election results](results/) or the [Results & votes tab](https://yashveeeeeeer.github.io/india-geodata/electoral/results/). The boundary versions below remain separate from those source tables.
+
 These files cover different boundary editions. They are not a single current
 national map. Election years, source updates and delimitation dates are recorded
 separately. Original geometries remain unchanged.
