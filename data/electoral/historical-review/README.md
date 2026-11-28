@@ -2,7 +2,7 @@
 
 Checked 29 November 2026. Original archives and previously shared download URLs are unchanged.
 
-**Follow-up:** [Seven retained-framework PCs](remaining-31/README.md) and [three J&K PCs](remaining-24/README.md), each with matching nightlights, supplement the reconstructions below. Current research coverage is **522 of 543** identities in the 2004 roster, with **21 unverified gaps**. [Current coverage](remaining-24/current-coverage.csv) and [remaining work](remaining-24/assessment.csv) distinguish reconstructed geometry from later geometry representing a retained framework. The original audits remain unchanged for reproducibility. Identity coverage is not a measure of boundary accuracy.
+**Follow-up:** [Seven retained-framework PCs](remaining-31/README.md), [three J&K PCs](remaining-24/README.md) and [two Goa research reconstructions](goa-2004/README.md), each with matching nightlights, supplement the reconstructions below. Current research coverage is **524 of 543** identities in the 2004 roster, with **19 unverified gaps**. [Current coverage](goa-2004/current-coverage.csv) and [remaining work](geographic-followup-2026-11/assessment.csv) distinguish reconstructed geometry from later geometry representing a retained framework. The original audits remain unchanged for reproducibility. Identity coverage is not a measure of boundary accuracy.
 
 | Archive | Existing geographic alternative | Finding |
 |---|---|---|

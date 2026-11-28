@@ -3798,5 +3798,157 @@
     "partial_year": true,
     "period_start": "2026-01-01",
     "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-goa-2004",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-goa-2004_dmsp.csv",
+    "bytes": 21530,
+    "sha256": "8e1d651297ad3a67c3a3c15b6138c82c1cecb3596b1d15c96ceb1f8a7236a54c",
+    "rows": 68,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/nightlights_historical-pc-goa-2004_dmsp.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-goa-2004",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-goa-2004_dmsp.parquet",
+    "bytes": 18489,
+    "sha256": "a92d08929e61212666338365eb03a4cdf5c4b10cb2e64985623a2b163d32d2be",
+    "rows": 68,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/nightlights_historical-pc-goa-2004_dmsp.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-goa-2004",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-goa-2004_viirs.csv",
+    "bytes": 7871,
+    "sha256": "82c0d7df8696e767cd7116e9be98b70a8eb2d800da0516633978d7e2cacbd4f3",
+    "rows": 28,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/nightlights_historical-pc-goa-2004_viirs.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-goa-2004",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-goa-2004_viirs.parquet",
+    "bytes": 15944,
+    "sha256": "1fa911bafa6c5cd73b6cf17a410b1588e7bb600b32a0fe7b332e2430d76bd697",
+    "rows": 28,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/nightlights_historical-pc-goa-2004_viirs.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-goa-2004",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-goa-2004_harmonized.csv",
+    "bytes": 27304,
+    "sha256": "fd478afeb777b5ef2cb79a2488a7262a7a53cf580979df409e772e431fbb2f3d",
+    "rows": 68,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/nightlights_historical-pc-goa-2004_harmonized.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-goa-2004",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-goa-2004_harmonized.parquet",
+    "bytes": 25114,
+    "sha256": "a688981199b79a16399d65fe66649123a0b10d1279bcdaa44c1701641dcf1adf",
+    "rows": 68,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/nightlights_historical-pc-goa-2004_harmonized.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-goa-2004",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-goa-2004_viirs-monthly-2026.csv",
+    "bytes": 8736,
+    "sha256": "21ebd1084d077471d2763d29a33a7b4084ae4288a565eb3f85e51deb4a82a2f7",
+    "rows": 20,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/nightlights_historical-pc-goa-2004_viirs-monthly-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-goa-2004",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-goa-2004_viirs-monthly-2026.parquet",
+    "bytes": 19975,
+    "sha256": "0e4bdc70aab74a805d8b470827b77071c806a85a317f6670c7e9b64e4d032d67",
+    "rows": 20,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/nightlights_historical-pc-goa-2004_viirs-monthly-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-goa-2004",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-goa-2004_viirs-partial-2026.csv",
+    "bytes": 1396,
+    "sha256": "25c895ba6ccc95b32de52b14cbc1792a26d73b794aa074c255cf180b5e9e3b97",
+    "rows": 2,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/nightlights_historical-pc-goa-2004_viirs-partial-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-goa-2004",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-goa-2004_viirs-partial-2026.parquet",
+    "bytes": 19060,
+    "sha256": "439947007651364470b9409660d305b4b569ab0b5745defa6a164996a921d062",
+    "rows": 2,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/nightlights_historical-pc-goa-2004_viirs-partial-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
   }
 ]

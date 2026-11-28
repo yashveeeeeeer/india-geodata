@@ -1,0 +1,110 @@
+{
+  "checked_on": "2026-11-29",
+  "lgd_copies": [
+    {
+      "name": "LAKSHADWEEP",
+      "lgd_datameet_iou": 0.9999896634390384,
+      "independent_evidence": false
+    },
+    {
+      "name": "PONDICHERRY",
+      "lgd_datameet_iou": 0.9999976200721257,
+      "independent_evidence": false
+    },
+    {
+      "name": "DAMAN & DIU",
+      "lgd_datameet_iou": 0.9999980673772099,
+      "independent_evidence": false
+    },
+    {
+      "name": "ANDAMAN & NICOBAR",
+      "lgd_datameet_iou": 0.999998791834736,
+      "independent_evidence": false
+    }
+  ],
+  "shrug_district_diagnostics": [
+    {
+      "pc11_s_id": "25",
+      "pc11_d_id": "494",
+      "area_km2": 37.77346877017954,
+      "parts": 1
+    },
+    {
+      "pc11_s_id": "25",
+      "pc11_d_id": "495",
+      "area_km2": 54.50267876674099,
+      "parts": 2
+    },
+    {
+      "pc11_s_id": "31",
+      "pc11_d_id": "587",
+      "area_km2": 82.9550207509372,
+      "parts": 28
+    },
+    {
+      "pc11_s_id": "34",
+      "pc11_d_id": "634",
+      "area_km2": 18.037015458295897,
+      "parts": 6
+    },
+    {
+      "pc11_s_id": "34",
+      "pc11_d_id": "635",
+      "area_km2": 297.68985878981283,
+      "parts": 12
+    },
+    {
+      "pc11_s_id": "34",
+      "pc11_d_id": "636",
+      "area_km2": 8.336722425023265,
+      "parts": 2
+    },
+    {
+      "pc11_s_id": "34",
+      "pc11_d_id": "637",
+      "area_km2": 161.65846954611013,
+      "parts": 4
+    },
+    {
+      "pc11_s_id": "35",
+      "pc11_d_id": "638",
+      "area_km2": 1716.5445785667841,
+      "parts": 21
+    },
+    {
+      "pc11_s_id": "35",
+      "pc11_d_id": "639",
+      "area_km2": 2861.241746019701,
+      "parts": 207
+    },
+    {
+      "pc11_s_id": "35",
+      "pc11_d_id": "640",
+      "area_km2": 2251.0750939239233,
+      "parts": 56
+    }
+  ],
+  "local_sources": [
+    {
+      "file": "census-2011/shrug-subdistrict-pc11.parquet",
+      "sha256": "fb5c496e316bb49397e20a8beaf2d8e4082c75c7bf48ef3de9a7f992ca18ec44",
+      "bytes": 35274269
+    },
+    {
+      "file": "coastal/NCSCM_CRZ_Regulation_Lines.parquet",
+      "sha256": "3b322d7c9aff12c26cbe6229a224818d9c8bc4bbb6c79fcd88237336e56c4ccf",
+      "bytes": 495187745
+    },
+    {
+      "file": "coastal/NCSCM_CRZ_Regulation_Zones.parquet",
+      "sha256": "4e776b27944b811165b8ea68fa3dc45a024262bd9eaf713c6956dad923735ae0",
+      "bytes": 326106839
+    },
+    {
+      "file": "constituencies/LGD_Parliament_Constituencies.parquet",
+      "sha256": "0dc8c719ec32d3987a33aabb80fa88a2beabffa63b9c04406a0044c49e62cc7a",
+      "bytes": 21059109
+    }
+  ],
+  "datameet_prepared_sha256": "00ed4ad7b610cf97dd3798265471af8bcee8fc59e631edd20f58f505c60f6693"
+}

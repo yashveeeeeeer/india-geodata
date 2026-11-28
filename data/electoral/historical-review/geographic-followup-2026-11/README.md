@@ -1,0 +1,27 @@
+# Geographic follow-up: 21 historical PCs
+
+Checked 29 November 2026. Existing files were checked first, including the downloaded 2004 Billion Ballots polygons, IRD's Lakshadweep layers and additional INDIA_GIS administrative/coastal data. **Two Goa PCs now have screened approximate research reconstructions; 19 remain unverified.** Current identity coverage is [524 of 543 seats](../goa-2004/current-coverage.csv), not a boundary-accuracy percentage. Original archives and previous panels remain unchanged.
+
+[Panaji and Mormugao boundaries and matching nightlights](https://github.com/yashveeeeeeer/india-geodata/releases/tag/historical-pc-goa-2026-11) reuse existing taluka and island polygons. The [Goa review](../goa-2004/README.md) records the official membership, positional limits and aggregation checks. No new hand-drawn geometry was used.
+
+## Exclusions
+
+| Seats | Evidence and remaining check |
+|---|---|
+| Delhi: New Delhi, South Delhi, Outer Delhi, East Delhi, Chandni Chowk, Delhi Sadar, Karol Bagh | The 2004 framework splits 13 ACs. The newly downloaded CEO 2009 report follows the 2008 framework. Historical internal partitions still need official polling-area/metropolitan-unit geometry or a map registered with held-out controls. |
+| Uttaranchal: Tehri Garhwal, Garhwal, Almora, Nainital, Hardwar | The official 2007 map supports the relative layout but has no coordinate grid. Seven ACs are split. Hardwar's whole-AC membership is known, but candidate placement still disagrees. Verify each partition before reusing or dissolving polygons. |
+| J&K: Baramulla, Jammu, Ladakh | Additional 1971 district maps and the 2019 ECI map include claimed/display territory. Some SOI references do too. They cannot alone establish administered electoral coverage. The 1971 maps also predate the 1972 Line of Control changes. Resolve geographic scope before clipping or selecting candidates. |
+| Andaman & Nicobar Islands | Later SHRUG, SOI and DataMeet outlines have different component coverage. The 2001 official maps and additional census volume do not by themselves settle every island's position or the pre-tsunami coastline. Verify a named-island inventory and label the chosen shoreline date. |
+| Daman & Diu | DataMeet/LGD omit Simbor. SHRUG Diu also omits it, and SHRUG Daman covers about 54.5 sq km. The official 2001 maps show the detached components. Verify Daman, Diu and Simbor separately using geographic controls. |
+| Lakshadweep | IRD's eight 2012 layers provide partial land coverage. Local NCSCM high-tide lines supply named-island references, but Kiltan's lines do not close and uninhabited-island coverage is incomplete. Bangaram conservation/preservation zones include water. Complete the land inventory; do not close lines or dissolve marine zones by assumption. |
+| Puducherry | Yanam remains unresolved: DataMeet/SOI IoU is about 0.574, while SHRUG contains about 18 sq km. The official 2001 municipality map (physical page 234) and 2011 district map (page 3) show the extent but no geographic grid. Register the maps with independent controls and check all four regions and detached parts. |
+
+The [21-seat assessment](assessment.csv) retains every numbered identity, its status and exact required checks. [Source receipts](sources.json) preserve URLs and SHA-256 hashes for the additional official documents. The earlier [individual source search](../source-search-2026-11/README.md), including DDL and FLAME, remains applicable.
+
+## Reference checks
+
+LGD's four UT PC polygons overlap DataMeet by more than 0.99998 IoU. These are effectively duplicate geometry and are **not independent confirmation**. The [local diagnostics](local-checks.json) also record SHRUG's district areas and component counts. Total area alone cannot validate a coastline: SHRUG's Lakshadweep union is about 83 sq km, while some other candidates omit small islands despite plausible totals.
+
+The downloaded IRD Bitra and Suheli land pieces disagree with the SOI/Datameet placements. Local NCSCM high-tide lines provide a further check for inhabited islands; differences in survey date and the incomplete small-island inventory remain unresolved. Existing coastal files can be used for research without representing them as a complete historical PC. No nightlights were built for the 19 excluded seats.
+
+The new maps are available from their original publishers, including [ECI's 2019 polling map, physical page 74](https://static.pib.gov.in/WriteReadData/userfiles/PN-23.pdf), [Yanam 2011](https://censusindia.gov.in/nada/index.php/catalog/981/download/36792/DH_2011_3401_PART_B_DCHB_YANAM.pdf) and [Delhi's 2009 report](https://ceodelhi.gov.in/WriteReadData/PastElections/Report%20and%20Statistical%20Details%20General%20Election-2009.pdf). Downloaded originals remain unchanged. Research access and permission to host a copy are recorded separately; neither a repeated source nor an uncertain outline is promoted to a verified boundary.

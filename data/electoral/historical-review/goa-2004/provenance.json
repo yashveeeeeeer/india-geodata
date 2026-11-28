@@ -1,0 +1,107 @@
+{
+  "checked_on": "2026-11-29",
+  "edition": "historical-pc-goa-2004",
+  "scope": "Two research land-footprint reconstructions of the 1989 framework, verified for the 2004 election roster. Later Census 2011 taluka research polygons and coastal archive island supplements. Not exact historical coastlines or certified boundaries.",
+  "inputs": {
+    "source-talukas.parquet": {
+      "sha256": "89653f36a8bd6eb2a6966e06ad7c1911ed11f5216f370026afd985093927a358",
+      "source_file": "shrug-subdistrict-pc11.parquet",
+      "source_sha256": "fb5c496e316bb49397e20a8beaf2d8e4082c75c7bf48ef3de9a7f992ca18ec44",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/census-2011/shrug-subdistrict-pc11.parquet",
+      "terms": "Development Data Lab SHRUG: CC BY-NC-SA 4.0"
+    },
+    "source-offshore.parquet": {
+      "sha256": "3385f0c41b16b98b89f944841e478a80c79aae5102e0aac61c9c04f434fc2396",
+      "source_file": "Bharatmaps_Parivesh_CRZ_Regulatory_Zones.parquet",
+      "source_sha256": "3ff83da5e3acf43b22df2a0c3dc82a0206e486c62b50b39b7f0e9cfab0379c25",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/Bharatmaps_Parivesh_CRZ_Regulatory_Zones.parquet",
+      "terms": "Bharatmaps/Parivesh coastal polygons, ramSeraph mirror CC0 attribution retained"
+    },
+    "reference-talukas.parquet": {
+      "sha256": "ad2234ae06882cbb61a304ff45eb26a21ae703e26e9746b493c90e054735a25e",
+      "source_file": "SOI_Subdistricts.parquet",
+      "source_sha256": "db1f2c3399b5116563d0a2e24a55032095601552b4d904bf64906ac1c769a44a",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/subdistricts/SOI_Subdistricts.parquet",
+      "terms": "Survey of India, ramSeraph mirror CC0 attribution retained"
+    },
+    "membership.csv": {
+      "sha256": "9d1b17b8a4f078a8d762ac14a1b34c7217bbd609f93ab3db93ac65bb0a57ad6b",
+      "source": "Official Goa Gazette, 31 January 1989, physical pages 1-4"
+    }
+  },
+  "sources": [
+    {
+      "id": "north-goa-2001",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27708/download/30877/DH_30_2001_NGOA.pdf",
+      "sha256": "64b784f2e482deaa0a1244ae2624fd3d7993e31578d963a408f786e6da0c7c3a",
+      "bytes": 2370995,
+      "physical_map_pages": [
+        15,
+        391
+      ]
+    },
+    {
+      "id": "south-goa-2001",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27709/download/30878/DH_30_2001_SGOA.pdf",
+      "sha256": "de0a659bad4be56980aca880dbcb93b4ad3c6598dbb7c31ea2eb1cea07b638fc",
+      "bytes": 1746707,
+      "physical_map_pages": [
+        15,
+        218,
+        262
+      ]
+    },
+    {
+      "id": "goa-atlas-2011",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/22/download/20/AA_2011_Goa.pdf",
+      "sha256": "057af65375e5031de41c3c032b9e0ab217d58d24fc68f59246db6a727f5d8c8b",
+      "bytes": 11804696,
+      "physical_map_pages": [
+        21,
+        22,
+        23,
+        25,
+        29,
+        35,
+        36,
+        40
+      ]
+    },
+    {
+      "id": "goa-1989-order",
+      "url": "https://www.goaprintingpress.gov.in/downloads/8889/8889-43-SI-EOG-1.pdf",
+      "sha256": "efa93773445cf2990a05defc0a115e0fb4420342ffea86f3c7a1e23f8e98008a",
+      "physical_pages": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "method": {
+    "taluka_membership": "All 40 AC descriptions group into 11 whole talukas; Panaji contains the five northern talukas, Mormugao contains Ponda and the five southern talukas.",
+    "offshore": "Replace one joined Sao Jorge component in SHRUG Mormugao with coastal CRZ_Poly objectids 9640-9644. This separates existing island outlines and restores Pequene. Retain Sao Jacinto and Anjadip from SHRUG. No hand-drawn boundary or coordinate shift.",
+    "original_error": "Original ECI PC_NO 1 Panaji is attached to the southern polygon; PC_NO 2 Mormugao is attached to the northern polygon. Originals unchanged. A label swap alone fails the independent geography check.",
+    "geometry_dates": "SHRUG describes Census 2011 locations. The local coastal mirror is a later archive, acquired before this review; precise survey date unavailable. Do not infer 2004 shoreline from either source."
+  },
+  "terms": "Derivative: CC BY-NC-SA 4.0, with credit to Development Data Lab, Census of India, Survey of India, Bharatmaps/Parivesh, DataMeet and ramSeraph. Source-specific raster terms continue to apply.",
+  "terms_url": "https://docs.devdatalab.org/Getting-Started/license/",
+  "limitations": [
+    "Census map positional registration has held-out residuals of 0.70-1.92 km and does not establish sub-kilometre accuracy.",
+    "SHRUG land coverage omits some river/water area included in administrative area figures; sea/lagoon areas are not a target of this research footprint.",
+    "Anjadip research land area is approximately 0.434 sq km against 0.34 sq km in the 2001 village table. This is retained as coastline uncertainty, not adjusted to match an area total.",
+    "SOI reference misassigns the Usgao/Gangem extent relative to the official Ponda map and omits some offshore islands. It is a broad placement comparison, not unquestioned ground truth.",
+    "Official Census maps and these research vectors may share base-map lineage; agreement is not an independent survey."
+  ],
+  "roster_evidence": {
+    "title": "ECI General Elections 2004, Volume I, List of Successful Candidates",
+    "pdf_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIsoA%2BXCXZnG6uydEggnVRZmGUymXljx52Ks9I6%2FE0G%2Bvsy%2FPaobJQQ78Lxwa6Q%2FNsnhE64UeF0L0Zo5BluaLP%2BtUpyGVFqMTjZoK%2FJnG4EEj",
+    "sha256": "62e99a3a663c6c908a64bb27a5e7c6a58d297b3b6d14aa0ae88a8e61a7c9e917",
+    "method": "Panaji is Goa PC 1 and Mormugao is PC 2 in the 2004 ECI roster, physical page 89.",
+    "physical_pages_used": [
+      89
+    ]
+  },
+  "map_registration_sha256": "a30ae73d451e48cf61909028bcaa5cdf111e2c26c698d5381f3f5bebc9f2b73a"
+}

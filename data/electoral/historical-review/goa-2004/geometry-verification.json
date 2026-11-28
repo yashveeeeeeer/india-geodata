@@ -1,0 +1,119 @@
+{
+  "checked_on": "2026-11-29",
+  "code_sha256": "4e26788e898c7a27595f059e43ac5dd9de8e2219652dcdbb3a51bc36f1dc3c0c",
+  "build_code_sha256": "fc987bd87e1e821c3cfb27f762de96d3a51f60dbbfa34af6182252c7bbf69fa2",
+  "provenance_sha256": "521af7d250c67430e6e9ddc4512bcdb33a84be2d0b22064973b3b66e4206031f",
+  "boundary_sha256": "c3e8b74a7e5a97b7e26d5a0d2a9caf617fd60e4d28fc174c9523a76f983e78c0",
+  "screening_scope": "Historical identity and broad geographic screening of approximate research land footprints",
+  "not_established": [
+    "certified boundary accuracy",
+    "exact 2004 coastline",
+    "sub-kilometre positional accuracy",
+    "legal marine jurisdiction"
+  ],
+  "independent_reference": "Official 1989 order and 2001 Census maps; separate SOI and coastal source checks",
+  "shared_lineage_warning": "Census maps and research vectors may share base-map lineage; this is not an independent survey.",
+  "checks": [
+    {
+      "pc_no": 1,
+      "pc_name": "Panaji",
+      "ac_count": 19,
+      "taluka_count": 5,
+      "area_km2": 1406.4198343632747,
+      "source_reconstruction_difference_square_degrees": 0.0,
+      "soi_iou": 0.9368431941569205,
+      "soi_centroid_distance_km": 0.779964772705577,
+      "candidate_outside_soi_km2": 10.84987439409343,
+      "soi_outside_candidate_km2": 83.23176226819254,
+      "parts": 1
+    },
+    {
+      "pc_no": 2,
+      "pc_name": "Mormugao",
+      "ac_count": 21,
+      "taluka_count": 6,
+      "area_km2": 2233.337045197028,
+      "source_reconstruction_difference_square_degrees": 0.0,
+      "soi_iou": 0.9610071664864771,
+      "soi_centroid_distance_km": 0.343893013279474,
+      "candidate_outside_soi_km2": 52.89612654072052,
+      "soi_outside_candidate_km2": 35.57519052352248,
+      "parts": 8
+    }
+  ],
+  "overlap_square_metres": 0.0,
+  "offshore_components": [
+    {
+      "source_objectid": 9644,
+      "bounds": [
+        73.793348,
+        15.3732458,
+        73.7989193,
+        15.3786237
+      ],
+      "area_km2": 0.25497142773916104
+    },
+    {
+      "source_objectid": 9642,
+      "bounds": [
+        73.7613479,
+        15.3505139,
+        73.7671715,
+        15.3540293
+      ],
+      "area_km2": 0.10921369224839098
+    },
+    {
+      "source_objectid": 9641,
+      "bounds": [
+        73.7640882,
+        15.3488654,
+        73.7642681,
+        15.3490411
+      ],
+      "area_km2": 0.00024539825594016877
+    },
+    {
+      "source_objectid": 9640,
+      "bounds": [
+        73.7602203,
+        15.3441064,
+        73.7603694,
+        15.3442382
+      ],
+      "area_km2": 0.0001488583264288175
+    },
+    {
+      "source_objectid": 9643,
+      "bounds": [
+        73.7688438,
+        15.3489857,
+        73.784248,
+        15.354989
+      ],
+      "area_km2": 0.46516433164857146
+    }
+  ],
+  "named_location_checks": [
+    "Panaji",
+    "Ponda",
+    "Usgao",
+    "Pequene",
+    "Sao Jacinto",
+    "Anjadip"
+  ],
+  "held_out_registration_residual_metres": [
+    695.8769013952174,
+    1345.557382319502,
+    1923.8606559099778
+  ],
+  "limitations": [
+    "Census map positional registration has held-out residuals of 0.70-1.92 km and does not establish sub-kilometre accuracy.",
+    "SHRUG land coverage omits some river/water area included in administrative area figures; sea/lagoon areas are not a target of this research footprint.",
+    "Anjadip research land area is approximately 0.434 sq km against 0.34 sq km in the 2001 village table. This is retained as coastline uncertainty, not adjusted to match an area total.",
+    "SOI reference misassigns the Usgao/Gangem extent relative to the official Ponda map and omits some offshore islands. It is a broad placement comparison, not unquestioned ground truth.",
+    "Official Census maps and these research vectors may share base-map lineage; agreement is not an independent survey."
+  ],
+  "geometry_review": "passed_research_screening",
+  "nightlights_review": "See the separate packaged verification.json"
+}

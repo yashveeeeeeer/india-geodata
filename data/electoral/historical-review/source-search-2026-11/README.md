@@ -1,5 +1,7 @@
 # Search for existing historical PC boundaries
 
+**Later geographic checks:** [Two Goa PCs now have research reconstructions and matching nightlights](../goa-2004/README.md); [19 remain unverified](../geographic-followup-2026-11/README.md). The search records below describe the candidates before that follow-up.
+
 Checked 29 November 2026. All **21 unresolved identities** in the 2004 roster were searched by name, including alternative spellings. [seat-search.csv](seat-search.csv) records each search and the next verification step; [sources.json](sources.json) distinguishes usable existing data, access leads, different boundary versions and unsuitable substitutes. This is a documented search, not proof that no other source exists.
 
 **No additional boundary passed verification in this search.** Coverage remains 522/543 identities, not 96.1% positional accuracy. Existing [boundary and nightlights releases](../remaining-24/README.md) are unchanged. No duplicate panel was calculated and no speculative download was added.
