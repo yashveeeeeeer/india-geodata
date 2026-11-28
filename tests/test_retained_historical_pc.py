@@ -83,6 +83,10 @@ class RetainedHistoricalTests(unittest.TestCase):
         self.assertEqual(report["independent_monthly_and_partial_checks"], 33)
         self.assertEqual(report["geometry_reuses"], 3)
         self.assertTrue(report["approximate_research_geometry"])
+        self.assertEqual(report["code_sha256"], hashlib.sha256((ROOT / "scripts/verify-reviewed-pc-reuse.py").read_bytes()).hexdigest())
+        build = json.loads((directory / "build.json").read_text(encoding="utf-8"))
+        self.assertEqual(build["code_sha256"], hashlib.sha256((ROOT / "scripts/package-reviewed-pc-reuse.py").read_bytes()).hexdigest())
+        self.assertEqual(report["build_receipt_sha256"], hashlib.sha256((directory / "build.json").read_bytes()).hexdigest())
 
 
 if __name__ == "__main__":
