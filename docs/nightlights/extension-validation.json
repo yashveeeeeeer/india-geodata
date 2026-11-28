@@ -1,0 +1,35 @@
+{
+  "checked_on": "2026-11-29",
+  "source_availability_checked_on": "2026-11-28",
+  "packaging_code_sha256": "1378adb0c12a3550e5855e3a11ed607573d637e891a31abfc754a29d0f9edce3",
+  "available_geographies": 21,
+  "unavailable_editions": [
+    "eci-archive-ac",
+    "eci-archive-pc"
+  ],
+  "new_annual_editions": 18,
+  "annual_source_rasters": 115,
+  "historical_pc_polygons_independently_checked": 338,
+  "current_ac_polygons_independently_checked": 420,
+  "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+  ],
+  "partial_year": true,
+  "period_end": "2026-10-31",
+  "new_data_files": 192,
+  "reused_data_files": 18,
+  "total_data_files": 210,
+  "independent_region_year_checks": 13225,
+  "independent_region_month_checks": 1419,
+  "csv_parquet_roundtrips": "passed",
+  "publication_gate": "passed"
+}

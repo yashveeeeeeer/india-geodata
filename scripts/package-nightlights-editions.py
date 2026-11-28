@@ -177,6 +177,7 @@ def main():
                "available_geographies": len(editions), "unavailable_editions": [e["id"] for e in registry["editions"] if not e["available"]],
                "new_annual_editions": len(new), "annual_source_rasters": len(annual),
                "historical_pc_polygons_independently_checked": historical["constituencies_checked"],
+               "current_ac_polygons_independently_checked": sum(e.get("published_geometry_comparison", {}).get("regions_checked", 0) for e in editions),
                "months": monthly["months"], "partial_year": True, "period_end": "2026-10-31",
                "new_data_files": len(files), "reused_data_files": len(reused), "total_data_files": len(all_files),
                "independent_region_year_checks": sum(len(c) for a in annual for c in a["independent_checks"].values()),

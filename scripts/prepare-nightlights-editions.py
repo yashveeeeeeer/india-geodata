@@ -110,6 +110,14 @@ def main():
             entry["input"] = {"kind": "original_build", "path": f"geometry/{level}_boundaries.parquet", "sha256": digest(path)}
         else:
             download = next((d for d in edition["downloads"] if d["format"] == "GeoParquet"), edition["downloads"][0])
+            published_copy = None
+            if eid.startswith("eci-2026-") and edition.get("original_download_url"):
+                # Retain the original input and verify it against the newer prepared download.
+                published_copy = download
+                original_name = edition["original_download_url"].rsplit("/", 1)[-1]
+                recent = json.loads((ROOT / "data/electoral/results/recent-ac-audit.json").read_text())
+                original = recent["editions"][eid.removeprefix("eci-2026-")]["files"][original_name]
+                download = {"url": edition["original_download_url"], **original}
             filename = download["url"].split("/")[-1]
             if eid in ("lgd-ac", "lgd-pc", "susewind-pc"):
                 relative = "indian_admin_boundaries/releases/constituencies/" + filename
@@ -163,6 +171,20 @@ def main():
                 keys, name, state = ["state_ut_code", "ls_seat_code"], "ls_seat_name", "state_ut_name"
             entry["key_columns"] = keys
             frame, lineage = prepare(frame, edition, keys, name, state)
+            if published_copy:
+                comparison_path = args.electoral_cache / "release" / published_copy["url"].rsplit("/", 1)[-1]
+                assert comparison_path.stat().st_size == published_copy["bytes"]
+                assert digest(comparison_path) == published_copy["sha256"]
+                reference = gpd.read_parquet(comparison_path)
+                lookup = frame.set_index("region_id").geometry
+                assert len(reference) == len(frame)
+                differences = []
+                for row in reference.itertuples():
+                    key = eid + ":" + identifier(row.ST_CODE) + ":" + identifier(row.AC_NO)
+                    differences.append(shapely.symmetric_difference(lookup[key], row.geometry).area)
+                assert max(differences) <= 1e-10
+                entry["published_geometry_comparison"] = {"url": published_copy["url"], "sha256": published_copy["sha256"],
+                    "regions_checked": len(reference), "maximum_symmetric_difference_square_degrees": max(differences)}
         destination = args.output / f"{eid}.parquet"
         frame.to_parquet(destination, index=False)
         frame.drop(columns="geometry").to_csv(args.output / f"{eid}-regions.csv", index=False)

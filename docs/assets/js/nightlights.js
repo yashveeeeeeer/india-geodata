@@ -7,6 +7,7 @@
   const format = get('nightlightsFormat');
   const levels = { ac: 'AC', pc: 'PC', district: 'District' };
   const defaults = { ac: 'susewind-ac', pc: 'datameet-pc', district: 'district-census2011' };
+  const label = boundary => (boundary.region && boundary.region !== 'India' ? boundary.region + ' · ' : '') + boundary.label;
   async function read(url) {
     const response = await fetch(url);
     if (!response.ok) throw new Error('Download index unavailable');
@@ -17,7 +18,7 @@
       const boundary = registry.editions.find(e => e.id === edition.value);
       const file = files.find(f => f.boundary_edition === edition.value && f.product === product.value && f.file.endsWith('.' + format.value));
       const link = get('nightlightsDownload');
-      get('nightlightsTitle').textContent = boundary.label;
+      get('nightlightsTitle').textContent = label(boundary);
       get('nightlightsBoundary').textContent = boundary.vintage;
       get('nightlightsCaution').textContent = boundary.available ? boundary.caution : boundary.reason;
       get('nightlightsTerms').textContent = 'Boundary terms: ' + boundary.license + '. Raster source terms also apply.';
@@ -31,11 +32,12 @@
         return;
       }
       const period = file.partial_year ? file.period_start + ' to ' + file.period_end + ' · partial-year' : file.years.join('–');
-      get('nightlightsTitle').textContent = boundary.label + ' · ' + period;
+      get('nightlightsTitle').textContent = label(boundary) + ' · ' + period;
       link.href = file.url;
       link.removeAttribute('aria-disabled');
       link.textContent = 'Download ' + format.value.toUpperCase();
-      get('nightlightsSize').textContent = (file.bytes / 1e6).toFixed(1) + ' MB';
+      get('nightlightsSize').textContent = file.bytes >= 1e6
+        ? (file.bytes / 1e6).toFixed(1) + ' MB' : (file.bytes / 1e3).toFixed(1) + ' KB';
       get('nightlightsRows').textContent = file.rows.toLocaleString('en-IN') + ' rows · ' + file.file;
       get('nightlightsChecksum').textContent = file.sha256;
     }
@@ -44,7 +46,7 @@
       registry.editions.filter(e => e.level === levels[geography.value]).forEach(boundary => {
         const option = document.createElement('option');
         option.value = boundary.id;
-        option.textContent = boundary.label + (boundary.available ? '' : ' (unavailable)');
+        option.textContent = label(boundary) + (boundary.available ? '' : ' (unavailable)');
         edition.appendChild(option);
       });
       edition.value = defaults[geography.value];

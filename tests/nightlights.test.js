@@ -41,6 +41,12 @@ test('picker selects every indexed file with its edition, period and checksum', 
     nodes.nightlightsFormat.change(file.file.split('.').at(-1));
     assert.equal(nodes.nightlightsDownload.href, file.url);
     assert.equal(nodes.nightlightsChecksum.textContent, file.sha256);
+    const boundary = read('boundary-editions.json').editions.find(e => e.id === file.boundary_edition);
+    if (boundary.region !== 'India') {
+      const option = nodes.nightlightsEdition.children.find(o => o.value === file.boundary_edition);
+      assert.ok(option.textContent.startsWith(boundary.region + ' · '));
+      assert.ok(nodes.nightlightsTitle.textContent.startsWith(boundary.region + ' · '));
+    }
     if (file.partial_year) {
       assert.match(nodes.nightlightsTitle.textContent, /partial-year/);
       assert.ok(nodes.nightlightsTitle.textContent.includes(file.period_end));
@@ -109,6 +115,7 @@ test('release checks cover the complete annual and partial-year extension', () =
   assert.equal(audit.new_annual_editions, 18);
   assert.equal(audit.annual_source_rasters, 115);
   assert.equal(audit.historical_pc_polygons_independently_checked, 338);
+  assert.equal(audit.current_ac_polygons_independently_checked, 420);
   assert.equal(audit.months.length, 10);
   assert.equal(audit.months.at(-1), '2026-10');
   assert.equal(audit.partial_year, true);

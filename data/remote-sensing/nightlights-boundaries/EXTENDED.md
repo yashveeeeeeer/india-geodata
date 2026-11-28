@@ -30,6 +30,6 @@ python scripts/build-viirs-partial-year.py --geometry .cache/extended/geometry -
 python scripts/package-nightlights-editions.py --build .cache/extended --original-release .cache/nightlights-release --output .cache/extended-release --release-url RELEASE_DOWNLOAD_URL
 ```
 
-Prepare monthly inputs using `scripts/export-viirs-monthly-2026.js`, `scripts/fetch-viirs-monthly.py` and `scripts/prepare-eog-monthly.py`; each exposes its required arguments with `--help`. The downloader uses Windows `curl.exe`. Authorized EOG downloads and an authorized Earth Engine project are required. Temporary export URLs stay outside Git.
+Prepare monthly inputs using `scripts/export-viirs-monthly-2026.js` in the Earth Engine Code Editor, then `scripts/fetch-viirs-monthly.py` and `scripts/prepare-eog-monthly.py`. The Python scripts expose their arguments with `--help`; the downloader uses Windows `curl.exe`. Authorized EOG downloads and an authorized Earth Engine project are required. Temporary export URLs stay outside Git.
 
 Checks cover tile CRCs, bitwise pixel copies, source and geometry hashes, independent Shapely membership, a separate temporal reduction, complete edition/year/month coverage and CSV/Parquet round trips. These verify the computation; they do not establish the legal accuracy of a boundary or validate a harmonization model. Raster and boundary source terms remain applicable, including non-commercial and share-alike restrictions where stated. The 2026 result-map mirrors have no declared reuse license; their geometry is not redistributed in this extension.
