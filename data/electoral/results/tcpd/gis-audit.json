@@ -1,12 +1,16 @@
 {
   "collection": "tcpd",
   "total_contests": 64649,
-  "mapped_winners": 46532,
+  "mapped_winners": 46545,
+  "territorial_contests": 64640,
+  "nonterritorial_contests": 9,
+  "nonterritorial_winners": 9,
+  "territorial_contests_without_geometry": 18022,
   "unresolved_results_with_geometry": 73,
-  "contests_with_geometry": 46605,
-  "contests_without_geometry": 18044,
-  "unmatched_contests": 18117,
-  "unique_boundaries": 9047,
+  "contests_with_geometry": 46618,
+  "contests_without_geometry": 18031,
+  "unmatched_contests": 18095,
+  "unique_boundaries": 9053,
   "crs": "EPSG:4326",
   "invalid_output_geometries": 0,
   "boundary_inputs": {
@@ -61,6 +65,14 @@
     "pc-pre2008": {
       "filename": "india-pc-pre2008-reconstructed.parquet",
       "sha256": "baf9c527f0d215cd91ef8fdbab306e92fdd2e6a998e2bb73f755306d45485fad"
+    },
+    "ac-assam2023": {
+      "filename": "assam-ac-2023-reference.parquet",
+      "sha256": "fbb079df4cae64944245cdf491a10430646fccfdb790eef8a3178d6de5bd15cf"
+    },
+    "ac-wb2016": {
+      "filename": "west-bengal-ac-2026-reference.parquet",
+      "sha256": "1e8a6aba3183c454ff8597ced7b8fdb09b8fdb3cff35a1182127e661c1a2cd75"
     }
   },
   "source_geometry_repairs": {
@@ -72,7 +84,9 @@
     "ac-sikkim2024": 0,
     "ac-datameet": 4,
     "pc-wb2014": 0,
-    "pc-pre2008": 0
+    "pc-pre2008": 0,
+    "ac-assam2023": 0,
+    "ac-wb2016": 0
   },
   "source_audit": {
     "All_States_AE.csv.gz": {
@@ -93,7 +107,7 @@
     }
   },
   "mapped_by_source": {
-    "All_States_AE.csv.gz": 41781,
+    "All_States_AE.csv.gz": 41794,
     "All_States_GE.csv.gz": 4751
   },
   "unmatched_reasons": {
@@ -105,8 +119,6 @@
     "contest has no positive vote total": 206,
     "pre-2002 hill constituency geometry not available": 154,
     "contest has missing or negative candidate votes": 26,
-    "2016 enclave boundary adjustments require a verified edition": 13,
-    "non-territorial constituency": 9,
     "name mismatch: boundary is Raindka": 8,
     "name mismatch: boundary is Sinkheda": 8,
     "name mismatch: boundary is Santirbazar": 8,
@@ -600,6 +612,12 @@
       "source": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
       "license": "Research use with credit to Sandip Sukhtankar and Manasa Patnam",
       "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data"
+    },
+    {
+      "edition": "ac-wb2016",
+      "source": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
+      "license": "Data licence not specified by the mirror; original source terms apply",
+      "license_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/RECENT_ASSEMBLY.md#credits-and-source-terms"
     },
     {
       "edition": "pc-2019",

@@ -2,15 +2,17 @@
 
 Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
 
-46,532 of 64,649 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.
+46,545 of 64,640 territorial contests mapped. 9 non-territorial Sangha results included separately. Community boundaries are approximate.
 
 ## Use the data
 
 Open election-results.gpkg and choose the winners layer. It is a registered spatial view joining results to boundaries by boundary_id, tested with GDAL. winners.parquet provides the same joined features as a GeoParquet file. Filter by level (AC or PC), year, state and source_file before mapping one election.
 
-The boundaries layer stores each geometry once. The results table retains source_file and source_row (one-based data row, excluding a CSV header) for traceability. Boundary IDs are edition-specific, not stable constituency identifiers across delimitation. unmatched.csv retains every contest excluded from winners and its reason. Where its boundary is verified, an unresolved contest also appears in unresolved-results.parquet and the unresolved_results GeoPackage layer, with candidate, party and votes blank. Bhavnani decimal election years are preserved, including 2005.1.
+The boundaries layer stores each geometry once. The results table retains source_file and source_row (one-based data row, excluding a CSV header) for traceability. Boundary IDs are edition-specific, not stable constituency identifiers across delimitation. unmatched.csv retains unresolved territorial contests and their reasons. Where its boundary is verified, an unresolved contest also appears in unresolved-results.parquet and the unresolved_results GeoPackage layer, with candidate, party and votes blank. Bhavnani decimal election years are preserved, including 2005.1.
 
 Winners exclude NOTA. Ambiguous votes or ranks remain unresolved. Source-declared or individually verified uncontested outcomes have result_status=unopposed; their original missing or zero vote values are preserved. A targeted correction for the duplicate date-string candidate in Andipatti 2019 retains the genuine candidate row, with result_status=verified_source_correction. Missing outcomes are not invented. Cross-archive name evidence is in verified-joins.csv; both original and boundary names are retained. These are research maps, not certified legal or survey boundaries.
+
+Sangha has no geographical boundary, as confirmed by the Chief Electoral Officer, Sikkim. Its results are retained in the nonterritorial_results GeoPackage attribute table and nonterritorial-results.csv, with geometry_status=not_applicable_nonterritorial and no boundary_id. They are counted separately from missing boundaries. See SANGHA.md and sangha-provenance.json for the official evidence. No state polygon, monastery footprint or point is substituted for this electorate.
 
 ## Credits and reuse
 
@@ -24,6 +26,8 @@ TCPD permits free non-commercial downloading, display and inclusion in other pro
   Terms: CC BY 2.5 India (https://creativecommons.org/licenses/by/2.5/in/).
 - ac-pre2008: https://uva.theopenscholar.com/sandip-sukhtankar/data
   Terms: Research use with credit to Sandip Sukhtankar and Manasa Patnam (https://uva.theopenscholar.com/sandip-sukhtankar/data).
+- ac-wb2016: https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03
+  Terms: Data licence not specified by the mirror; original source terms apply (https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/RECENT_ASSEMBLY.md#credits-and-source-terms).
 - pc-2019: https://github.com/datameet/maps/tree/master/parliamentary-constituencies
   Terms: CC BY-SA 2.5 India (https://creativecommons.org/licenses/by-sa/2.5/in/).
 - pc-pre2008: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/BOUNDARY_SOURCES.md
@@ -36,6 +40,7 @@ TCPD permits free non-commercial downloading, display and inclusion in other pro
 - Historical parliamentary geometry: reconstructed from Sandip Sukhtankar and Manasa Patnam assembly polygons using ECI's 1976 constituency composition. Research reuse with attribution; the author requests sharing improvements. The reconstruction covers 338 seats in 16 states and retains the approximate source geometry. See historical-pc-provenance.json and historical-pc-composition.csv in this download.
 - 2014 assembly geometry: Raphael Susewind (2014), GIS shapefiles for India’s parliamentary and assembly constituencies, DOI 10.4119/unibi/2674065. Converted by ramSeraph / indian_admin_boundaries; invalid polygons repaired in this derivative.
 - Additional assembly geometry: DataMeet Trust, CC BY 2.5 India. Reviewed missing seats only; matching multipart features are dissolved.
+- Recent Assam and West Bengal assembly references: Election Commission of India results maps, attributed and converted by saisantoshv3 / assemnbly_gis_files. The mirror does not specify a data licence; no CC or public-domain licence is asserted. Source links, immutable file hashes, official constituency evidence and limits of verification are in recent-ac-provenance.json. Assam uses the 2023 framework for 2026 results; the five November 2024 by-elections retain older geometry. West Bengal uses the 2026 map reference for the six affected post-2016 seats only. Invalid source polygons are repaired in these derivatives.
 - Pre-enclave-transfer parliamentary geometry for West Bengal seats 1, 2 and 3: Raphael Susewind (2014), DOI 10.4119/unibi/2674065; CC BY-NC-SA 4.0.
 - Parliamentary geometry: DataMeet Trust.
 

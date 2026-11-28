@@ -2,7 +2,8 @@
 
 This records the v2 release review. The subsequent
 [boundary source review](BOUNDARY_SOURCES.md) adds historical parliamentary
-coverage and reports the current totals.
+coverage; the [recent assembly update](RECENT_ASSEMBLY.md) reports the later
+Assam and West Bengal additions.
 
 Reviewed on 28 November 2026. This review distinguishes source defects,
 incomplete geographic coverage and mistakes in the original join rules.
@@ -36,7 +37,7 @@ included in the corresponding download's `unmatched.csv`.
 - West Bengal: the blanket exclusion from 2016 was too broad. The amendment
   affected ACs 1, 5, 6, 7, 8 and 9, plus PCs 1, 2 and 3. Other compatible ACs
   are restored. The affected PCs before 2016 now use the Susewind 2014 edition.
-  [ECI notification of 5 March 2016](https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIrhHcmH0H1zVwTA6nR%2Fy1iLt%2FSTLBOCP3SSlWCJGetsovlQU5tQA0dlOH5BqG1dRQEUznkVNb156eBYvAcmid8vH9E%2BzMSZp3eCfkWpn8FL9jBIaoSuPKgaynbi71NSIZkr2kkg88rye%2BcICxvvV2IgNpyRkZjEIXIazJLm8BDu6CHliT4wLqRGsNbsr%2Fd3YcQ%3D%3D).
+  [ECI final order of 15 March 2016](https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIrhHcmH0H1zVwTA6nR%2Fy1iLt%2FSTLBOCP3SSlWCJGetsovlQU5tQA0dlOH5BqG1dRQEUznkVNb156eBYvAcmid8vH9E%2BzMSZp3eCfkWpn8FL9jBIaoSuPKgaynbi71NSIZkr2kkg88rye%2BcICxvvV2IgNpyRkZjEIXIazJLm8BDu6CHliT4wLqRGsNbsr%2Fd3YcQ%3D%3D).
 - Assam: the five November 2024 assembly by-elections used the old constituencies.
   They are restored independently of the redelimited 2026 assembly seats.
   [ECI/PN/150/2024, electoral rolls paragraph III](https://ceowestbengal.wb.gov.in/Downloads/Election/Byeelec_Oct_2024/Press%20Note%20No.150.pdf).

@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-11-28",
+  "checked_on": "2026-11-29",
   "release_tag": "electoral-boundaries-2026-11",
   "editions": [
     {
@@ -545,7 +545,7 @@
       "vintage": "2008 framework; 2024 election reference",
       "source_url": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
       "license": "Unlicense (Shijith P. K.)",
-      "caution": "31 territorial seats. Sangha (32) has no territorial polygon.",
+      "caution": "31 territorial seats; Sangha (32) is non-territorial.",
       "details": "Community geometry, not a certified boundary survey. The author warns about image-georeferencing errors. Original geometry and all source attributes are retained; translated labels are unverified. Use is_constituency to exclude display-only areas. Geometric validity does not establish positional accuracy.",
       "downloads": [
         {
@@ -570,34 +570,53 @@
         "duplicate_extra_rows": 0,
         "crs": "EPSG:4326"
       },
-      "source_download_url": "https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/ea7b72fc761815bfd2392b19793d5af2deb52455/sikkim_assembly_updated.geojson"
+      "source_download_url": "https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/ea7b72fc761815bfd2392b19793d5af2deb52455/sikkim_assembly_updated.geojson",
+      "nonterritorial_constituencies": [
+        {
+          "number": 32,
+          "name": "Sangha",
+          "geometry": null,
+          "geometry_status": "not_applicable_nonterritorial",
+          "source_url": "https://ceo.sikkim.gov.in/Home/ElectionLinkDesc?EID=10013"
+        }
+      ]
     },
     {
       "id": "eci-2026-assam",
       "level": "AC",
       "region": "Assam",
-      "label": "2026 results reference -- external mirror",
-      "vintage": "Assam 2023 framework; 2026 results reference",
+      "label": "2023 framework -- 2026 results map",
+      "vintage": "Assam 2023 framework; ECI 2026 results-map reference",
       "source_url": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
-      "license": "No license declared in mirror; original ECI terms unresolved",
-      "caution": "External source; check geometry and reuse terms before analysis.",
-      "details": "The publisher identifies ECI's May 2026 results portal as the source. The primary Assam endpoint returned 404 during this audit. File year is not proof of delimitation year. We checked keys, geometry and counts, not every boundary segment. West Bengal's 2016 enclave adjustments require separate confirmation.",
+      "license": "Data licence not specified by the mirror; original source terms apply",
+      "caution": "126 constituencies. Approximate results-map geometry.",
+      "details": "Original mirror attributes geometry to ECI. Constituency keys and geometry validity checked; primary JS endpoints are no longer available for byte comparison. Original source bytes are preserved separately. Assembly results from 2026 with delimitation ID 5. The five November 2024 by-elections retain their older geometry.",
       "downloads": [
         {
-          "format": "GeoJSON · external mirror",
-          "url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/assam_S03/assam.geojson",
-          "bytes": 11431537,
-          "sha256": "2b3efc17aea2adedf25bb598dd0256f878ed01f74de5299a2e0b02790536fb25"
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/assam-ac-2023-reference.parquet",
+          "bytes": 3840059,
+          "sha256": "fbb079df4cae64944245cdf491a10430646fccfdb790eef8a3178d6de5bd15cf"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/assam-ac-2023-reference.geojson",
+          "bytes": 12431130,
+          "sha256": "2debe7746f9d1f1dbfa5abf092db1a650013418c8a079ba69cd3dc1bac38263a"
         }
       ],
       "validation": {
         "features": 126,
         "unique_keys": 126,
         "display_only_features": 0,
-        "invalid_geometries": 20,
+        "invalid_geometries": 0,
         "duplicate_extra_rows": 0,
         "crs": "EPSG:4326"
-      }
+      },
+      "license_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/RECENT_ASSEMBLY.md#credits-and-source-terms",
+      "credit": "Election Commission of India; GeoJSON conversion by saisantoshv3",
+      "source_download_url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/assam_S03/assam.geojson",
+      "original_download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/eci-2026-assam.geojson"
     },
     {
       "id": "eci-2026-kerala",
@@ -684,18 +703,24 @@
       "id": "eci-2026-west_bengal",
       "level": "AC",
       "region": "West Bengal",
-      "label": "2026 results reference -- external mirror",
-      "vintage": "2026 results reference; exact polygon vintage not independently established",
+      "label": "2016 amendment -- 2026 results map",
+      "vintage": "West Bengal March 2016 amendment; ECI 2026 results-map reference",
       "source_url": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
-      "license": "No license declared in mirror; original ECI terms unresolved",
-      "caution": "External source; check geometry and reuse terms before analysis.",
-      "details": "The publisher identifies ECI's May 2026 results portal as the source. The primary Assam endpoint returned 404 during this audit. File year is not proof of delimitation year. We checked keys, geometry and counts, not every boundary segment. West Bengal's 2016 enclave adjustments require separate confirmation.",
+      "license": "Data licence not specified by the mirror; original source terms apply",
+      "caution": "294 constituencies. Approximate results-map geometry.",
+      "details": "Original mirror attributes geometry to ECI. Constituency keys and geometry validity checked; primary JS endpoints are no longer available for byte comparison. Original source bytes are preserved separately. Only ACs 1, 5, 6, 7, 8 and 9 from 2016 onward, with delimitation ID 4 or absent. Other existing joins retain their geometry.",
       "downloads": [
         {
-          "format": "GeoJSON · external mirror",
-          "url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/west_bengal_S25/west_bengal.geojson",
-          "bytes": 8825360,
-          "sha256": "62755085e5d904d0985e06bdccbe664b7ba22de5bda5c671735a54d19e6eaf2c"
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/west-bengal-ac-2026-reference.parquet",
+          "bytes": 2241960,
+          "sha256": "1e8a6aba3183c454ff8597ced7b8fdb09b8fdb3cff35a1182127e661c1a2cd75"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/west-bengal-ac-2026-reference.geojson",
+          "bytes": 9685640,
+          "sha256": "3b8403ac963aad82b1ba8fcc89bcd8fdbee5a20e11a9377b836786dacefb268f"
         }
       ],
       "validation": {
@@ -705,7 +730,11 @@
         "invalid_geometries": 0,
         "duplicate_extra_rows": 0,
         "crs": "EPSG:4326"
-      }
+      },
+      "license_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/RECENT_ASSEMBLY.md#credits-and-source-terms",
+      "credit": "Election Commission of India; GeoJSON conversion by saisantoshv3",
+      "source_download_url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/west_bengal_S25/west_bengal.geojson",
+      "original_download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/eci-2026-west_bengal.geojson"
     }
   ]
 }

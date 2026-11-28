@@ -38,7 +38,7 @@
     "release_tag": "electoral-results-tcpd-2026-11-28"
   },
   "guide_url": "/electoral/results/#electoral-results-tcpd",
-  "checked_on": "2026-11-28",
+  "checked_on": "2026-11-29",
   "citation": "Ananay Agarwal, Neelesh Agrawal, Saloni Bhogale, Sudheendra Hangal, Francesca Refsum Jensenius, Mohit Kumar, Chinmay Narayan, Basim U Nissa, Priyamvada Trivedi, and Gilles Verniers. 2021. TCPD Indian Elections Data v2.0. Trivedi Centre for Political Data, Ashoka University. Codebook: the same authors, 2021, TCPD Indian Election Data Codebook v2.0. Archive revision a194c0681699582e31f2760796ccf89278979660.",
   "geographic_status": "Constituency polygons with winners",
   "row_unit": "See each file; source tables are not necessarily winners-only",
@@ -59,7 +59,7 @@
       "filename": "tcpd-electoral-gis.zip",
       "label": "Constituency winners and boundaries",
       "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
-      "coverage_note": "46,532 of 64,649 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+      "coverage_note": "46,545 of 64,640 territorial contests mapped. 9 non-territorial Sangha results included separately. Community boundaries are approximate.",
       "download_kind": "GIS data",
       "derived": true,
       "election_type": "Lok Sabha & Vidhan Sabha",
@@ -67,17 +67,17 @@
       "region": "India",
       "format": "zip",
       "coordinate_system": "EPSG:4326",
-      "row_count": 46532,
+      "row_count": 46545,
       "row_unit": "matched constituency election winner",
-      "size_bytes": 262879662,
-      "size": "250.7 MB",
-      "sha256": "34847bc1eee0187d36490097af2a9e7ba3a71c99385e244018143fe4ca9d1d17",
+      "size_bytes": 263146702,
+      "size": "251.0 MB",
+      "sha256": "d36ab37c7d0e36efcf3ddc4e318cf0ada6a0a12ac230780ac49e9b64082d2019",
       "storage": "release",
-      "release_tag": "electoral-gis-2026-11-28-v3",
-      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v3/tcpd-electoral-gis.zip",
+      "release_tag": "electoral-gis-2026-11-29-v5",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v5/tcpd-electoral-gis.zip",
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json",
       "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/GIS.md",
-      "checked_on": "2026-11-28"
+      "checked_on": "2026-11-29"
     },
     {
       "filename": "All_States_GE.csv.gz",
@@ -423,7 +423,7 @@
   "gis": {
     "file_id": "tcpd-gis",
     "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json",
-    "coverage_note": "46,532 of 64,649 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+    "coverage_note": "46,545 of 64,640 territorial contests mapped. 9 non-territorial Sangha results included separately. Community boundaries are approximate.",
     "boundary_sources": [
       {
         "edition": "ac-2014",
@@ -442,6 +442,12 @@
         "source": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
         "license": "Research use with credit to Sandip Sukhtankar and Manasa Patnam",
         "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data"
+      },
+      {
+        "edition": "ac-wb2016",
+        "source": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
+        "license": "Data licence not specified by the mirror; original source terms apply",
+        "license_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/RECENT_ASSEMBLY.md#credits-and-source-terms"
       },
       {
         "edition": "pc-2019",

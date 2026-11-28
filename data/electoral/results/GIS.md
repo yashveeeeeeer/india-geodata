@@ -29,6 +29,8 @@ The boundary inputs are the existing catalog editions:
 | ac-datameet | datameet-ac | Reviewed missing post-2008 assembly seats only |
 | pc-wb2014 | susewind-pc | West Bengal PCs 1, 2 and 3 before the 2016 enclave adjustment |
 | pc-pre2008 | pre2008-pc-reconstructed | 338 reconstructed PCs across 16 states, for 1977-2008 elections |
+| ac-assam2023 | eci-2026-assam | Assam 2026 AC results with delimitation ID 5; 2023 framework |
+| ac-wb2016 | eci-2026-west_bengal | Current reference for West Bengal ACs 1, 5, 6, 7, 8 and 9 from 2016 |
 
 State reorganisations require explicit handling. TCPD assembly records use
 successor Andhra Pradesh numbering from 2014, while its parliamentary archive
@@ -60,10 +62,13 @@ exception can only use that same numbered boundary. Both original source rows
 are independently verified before publication. No correction to a name alone
 can override a conflicting seat code or boundary edition.
 
-Unverified earlier vintages, the six changed West Bengal assembly seats from 2016,
-redelimited Assam assembly boundaries, missing shapes, unresolved names and
-non-territorial Sangha are excluded from polygon joins. Exclusions are recorded
-per contest. Lack of a join does not mean that the constituency did not exist.
+Unverified earlier vintages, incompatible delimitation IDs, missing shapes, unresolved names and
+non-territorial Sangha are excluded from polygon joins. Sangha results are retained
+in `nonterritorial-results.csv` and the `nonterritorial_results` GeoPackage attribute
+table, separately from unmatched territorial contests. The official source confirms
+that Sangha has no geographical boundary; see [its representation](SANGHA.md).
+Other exclusions are recorded per contest. Lack of a join does not mean that
+the constituency did not exist.
 The five Assam by-elections of November 2024 retain their old boundaries, as
 specified by ECI/PN/150/2024. DataMeet fills reviewed missing Susewind polygons
 only; matching multipart features are dissolved by state and seat number.
@@ -124,7 +129,7 @@ not certify that all original election data or boundaries are error-free.
 Install `requirements-electoral-gis.txt`. Download the original result files
 listed in each collection's manifest to `.cache/electoral-results/<collection>/`.
 Download the boundary inputs from `docs/electoral/editions.json`. Create a JSON
-object mapping the nine build IDs above to their local paths; use the 2019
+object mapping the eleven build IDs above to their local paths; use the 2019
 DataMeet Shapefile, the historical corrected Shapefile, and the catalog
 GeoParquet files for the other editions. `ac-datameet` uses the repository's
 `data/electoral/assembly-constituencies/national/India_AC.shp`;
@@ -133,6 +138,10 @@ only the three affected seats. Shapefile sidecars must be present.
 For `pc-pre2008`, download the reconstructed GeoParquet from the boundary catalog
 or rebuild it using `build-historical-pc.py` and the pinned historical assembly
 Shapefile. The reconstruction is limited to the 16 states in its provenance.
+The two recent assembly references use repaired GeoParquet files prepared by
+`prepare-recent-electoral-boundaries.py`. Its provenance pins the mirrored
+originals and records the official rosters, spelling reviews and source terms.
+The [recent assembly review](RECENT_ASSEMBLY.md) explains their join scope.
 
 ```text
 python scripts/build-electoral-gis.py --inputs boundary-inputs.json

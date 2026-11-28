@@ -35,3 +35,6 @@ docs/projects/district-to-ac/*.parquet -text whitespace=blank-at-eol,blank-at-eo
 # Preserve the historical composition bytes pinned by the reconstruction audit.
 data/electoral/results/historical-pc-*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/electoral/results/historical-pc-*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/electoral/results/assam-2023-roster.csv text eol=lf
+data/electoral/results/recent-ac-*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/electoral/results/recent-ac-*.csv text eol=lf

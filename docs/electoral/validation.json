@@ -1,10 +1,10 @@
 {
-  "checked_on": "2026-11-28",
+  "checked_on": "2026-11-29",
   "software": {
     "geopandas": "1.2.0",
     "shapely": "2.2.0"
   },
-  "method": "Full-file read; key uniqueness, nulls, geometry validity, CRS, bounds, per-state counts, SHA-256. No topology repair. No nationwide positional certification.",
+  "method": "Source and derived editions checked for key uniqueness, nulls, geometry validity, CRS, bounds and SHA-256. Derived geometry repairs are recorded per edition; original source bytes are preserved. No nationwide positional certification.",
   "editions": {
     "susewind-ac": {
       "features": 4076,
@@ -2743,122 +2743,149 @@
     },
     "eci-2026-assam": {
       "features": 126,
-      "constituency_features": 126,
-      "display_only_features": 0,
       "unique_keys": 126,
+      "display_only_features": 0,
+      "invalid_geometries": 0,
       "duplicate_extra_rows": 0,
-      "duplicate_keys": [],
-      "null_keys": 0,
-      "invalid_geometries": 20,
-      "invalid_keys": [
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "63"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "56"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "4"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "5"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "49"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "120"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "114"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "16"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "17"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "52"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "27"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "28"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "122"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "123"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "124"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "44"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "86"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "22"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "25"
-        },
-        {
-          "ST_CODE": "S03",
-          "AC_NO": "24"
-        }
-      ],
-      "empty_geometries": 0,
-      "null_geometries": 0,
-      "geometry_types": {
-        "Polygon": 124,
-        "MultiPolygon": 2
-      },
       "crs": "EPSG:4326",
-      "bounds": [
-        89.69858537802943,
-        24.136275087826174,
-        96.01676371059726,
-        27.97686549714453
-      ],
-      "bounds_within_india_extent": true,
-      "key_columns": [
-        "ST_CODE",
-        "AC_NO"
-      ],
-      "state_column": "ST_CODE",
-      "state_counts": {
-        "S03": 126
+      "constituency_features": 126,
+      "null_keys": 0,
+      "duplicate_keys": [],
+      "invalid_keys": [],
+      "source_invalid_geometries": 20,
+      "method": "Pinned source hash; complete unique state/seat roster; polygonal make_valid for invalid inputs; EPSG:4326 readback checks.",
+      "details": "See data/electoral/results/recent-ac-audit.json and recent-ac-provenance.json. Raw source files retain their original bytes.",
+      "original_source_validation": {
+        "features": 126,
+        "constituency_features": 126,
+        "display_only_features": 0,
+        "unique_keys": 126,
+        "duplicate_extra_rows": 0,
+        "duplicate_keys": [],
+        "null_keys": 0,
+        "invalid_geometries": 20,
+        "invalid_keys": [
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "63"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "56"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "4"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "5"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "49"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "120"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "114"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "16"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "17"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "52"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "27"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "28"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "122"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "123"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "124"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "44"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "86"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "22"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "25"
+          },
+          {
+            "ST_CODE": "S03",
+            "AC_NO": "24"
+          }
+        ],
+        "empty_geometries": 0,
+        "null_geometries": 0,
+        "geometry_types": {
+          "Polygon": 124,
+          "MultiPolygon": 2
+        },
+        "crs": "EPSG:4326",
+        "bounds": [
+          89.69858537802943,
+          24.136275087826174,
+          96.01676371059726,
+          27.97686549714453
+        ],
+        "bounds_within_india_extent": true,
+        "key_columns": [
+          "ST_CODE",
+          "AC_NO"
+        ],
+        "state_column": "ST_CODE",
+        "state_counts": {
+          "S03": 126
+        },
+        "inputs": [
+          {
+            "filename": "eci-2026-assam.geojson",
+            "sha256": "2b3efc17aea2adedf25bb598dd0256f878ed01f74de5299a2e0b02790536fb25",
+            "bytes": 11431537
+          }
+        ]
       },
       "inputs": [
         {
-          "filename": "eci-2026-assam.geojson",
-          "sha256": "2b3efc17aea2adedf25bb598dd0256f878ed01f74de5299a2e0b02790536fb25",
-          "bytes": 11431537
+          "filename": "assam-ac-2023-reference.parquet",
+          "bytes": 3840059,
+          "sha256": "fbb079df4cae64944245cdf491a10430646fccfdb790eef8a3178d6de5bd15cf"
+        },
+        {
+          "filename": "assam-ac-2023-reference.geojson",
+          "bytes": 12431130,
+          "sha256": "2debe7746f9d1f1dbfa5abf092db1a650013418c8a079ba69cd3dc1bac38263a"
         }
       ]
     },
@@ -2998,41 +3025,68 @@
     },
     "eci-2026-west_bengal": {
       "features": 294,
-      "constituency_features": 294,
-      "display_only_features": 0,
       "unique_keys": 294,
-      "duplicate_extra_rows": 0,
-      "duplicate_keys": [],
-      "null_keys": 0,
+      "display_only_features": 0,
       "invalid_geometries": 0,
-      "invalid_keys": [],
-      "empty_geometries": 0,
-      "null_geometries": 0,
-      "geometry_types": {
-        "Polygon": 275,
-        "MultiPolygon": 19
-      },
+      "duplicate_extra_rows": 0,
       "crs": "EPSG:4326",
-      "bounds": [
-        85.81344217695471,
-        21.539446368807724,
-        89.87754954318929,
-        27.22103163732586
-      ],
-      "bounds_within_india_extent": true,
-      "key_columns": [
-        "ST_CODE",
-        "AC_NO"
-      ],
-      "state_column": "ST_CODE",
-      "state_counts": {
-        "S25": 294
+      "constituency_features": 294,
+      "null_keys": 0,
+      "duplicate_keys": [],
+      "invalid_keys": [],
+      "source_invalid_geometries": 0,
+      "method": "Pinned source hash; complete unique state/seat roster; polygonal make_valid for invalid inputs; EPSG:4326 readback checks.",
+      "details": "See data/electoral/results/recent-ac-audit.json and recent-ac-provenance.json. Raw source files retain their original bytes.",
+      "original_source_validation": {
+        "features": 294,
+        "constituency_features": 294,
+        "display_only_features": 0,
+        "unique_keys": 294,
+        "duplicate_extra_rows": 0,
+        "duplicate_keys": [],
+        "null_keys": 0,
+        "invalid_geometries": 0,
+        "invalid_keys": [],
+        "empty_geometries": 0,
+        "null_geometries": 0,
+        "geometry_types": {
+          "Polygon": 275,
+          "MultiPolygon": 19
+        },
+        "crs": "EPSG:4326",
+        "bounds": [
+          85.81344217695471,
+          21.539446368807724,
+          89.87754954318929,
+          27.22103163732586
+        ],
+        "bounds_within_india_extent": true,
+        "key_columns": [
+          "ST_CODE",
+          "AC_NO"
+        ],
+        "state_column": "ST_CODE",
+        "state_counts": {
+          "S25": 294
+        },
+        "inputs": [
+          {
+            "filename": "eci-2026-west_bengal.geojson",
+            "sha256": "62755085e5d904d0985e06bdccbe664b7ba22de5bda5c671735a54d19e6eaf2c",
+            "bytes": 8825360
+          }
+        ]
       },
       "inputs": [
         {
-          "filename": "eci-2026-west_bengal.geojson",
-          "sha256": "62755085e5d904d0985e06bdccbe664b7ba22de5bda5c671735a54d19e6eaf2c",
-          "bytes": 8825360
+          "filename": "west-bengal-ac-2026-reference.parquet",
+          "bytes": 2241960,
+          "sha256": "1e8a6aba3183c454ff8597ced7b8fdb09b8fdb3cff35a1182127e661c1a2cd75"
+        },
+        {
+          "filename": "west-bengal-ac-2026-reference.geojson",
+          "bytes": 9685640,
+          "sha256": "3b8403ac963aad82b1ba8fcc89bcd8fdbee5a20e11a9377b836786dacefb268f"
         }
       ]
     },

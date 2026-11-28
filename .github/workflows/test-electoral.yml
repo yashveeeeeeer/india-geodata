@@ -12,6 +12,8 @@ on:
       - 'scripts/electoral_results.py'
       - 'scripts/build-electoral-gis.py'
       - 'scripts/build-historical-pc.py'
+      - 'scripts/prepare-recent-electoral-boundaries.py'
+      - 'tests/test_recent_electoral_boundaries.py'
       - 'tests/test_historical_pc.py'
       - 'scripts/build-sage-gis.py'
       - 'scripts/review-electoral-joins.py'
@@ -36,6 +38,8 @@ on:
       - 'scripts/electoral_results.py'
       - 'scripts/build-electoral-gis.py'
       - 'scripts/build-historical-pc.py'
+      - 'scripts/prepare-recent-electoral-boundaries.py'
+      - 'tests/test_recent_electoral_boundaries.py'
       - 'tests/test_historical_pc.py'
       - 'scripts/build-sage-gis.py'
       - 'scripts/review-electoral-joins.py'
@@ -63,3 +67,4 @@ jobs:
       - run: pip install -r requirements-electoral-gis.txt
       - run: python -m unittest discover -s tests -p test_electoral_gis.py
       - run: python -m unittest discover -s tests -p test_historical_pc.py
+      - run: python -m unittest discover -s tests -p test_recent_electoral_boundaries.py

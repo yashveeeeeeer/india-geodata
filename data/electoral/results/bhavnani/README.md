@@ -33,6 +33,6 @@ See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
 
 ## GIS download
 
-[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v3/bhavnani-electoral-gis.zip) (248.5 MB). 36,695 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.
+[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v5/bhavnani-electoral-gis.zip) (248.5 MB). 36,695 of 39,702 territorial contests mapped. 8 non-territorial Sangha results included separately. Community boundaries are approximate.
 
 See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).

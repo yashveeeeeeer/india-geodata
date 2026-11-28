@@ -1,0 +1,45 @@
+{
+  "checked_on": "2026-11-29",
+  "collections": {
+    "in-rolls": {
+      "source_records_traced": 1,
+      "nonterritorial_contests": 1,
+      "mapped_winners": 3491,
+      "unmatched_territorial_contests": 0,
+      "previous_spatial_file_hashes_unchanged": {
+        "winners.parquet": "475a5afe7e3f55ce8040d838957f1110ad32d50861c2d7a883c788e9bd6fa9e2",
+        "unresolved-results.parquet": "7e29f1cafe3189622e61edac1537c12f8c31274249dc9d6cc878bc49bfa874b9"
+      },
+      "nonterritorial_csv_sha256": "1092f1d843602d495e453326ad9187b58f63098389edaa2d7b64f6ee81c28806"
+    },
+    "tcpd": {
+      "source_records_traced": 9,
+      "nonterritorial_contests": 9,
+      "mapped_winners": 46545,
+      "unmatched_territorial_contests": 18095,
+      "previous_spatial_file_hashes_unchanged": {
+        "winners.parquet": "79ab686ade7a0c20f3bd29ce9f3cc6fc793b063207d802e4002605b1d54a03fa",
+        "unresolved-results.parquet": "44bab0b1efce9e45dae40dae6d84636cffb10c2ff4be587130d8846a11835c18"
+      },
+      "nonterritorial_csv_sha256": "de3d039091d12538c51fd8ad2e67e1ff0d9c3dd75aa84198770059da546613b0"
+    },
+    "bhavnani": {
+      "source_records_traced": 8,
+      "nonterritorial_contests": 8,
+      "mapped_winners": 36695,
+      "unmatched_territorial_contests": 3007,
+      "previous_spatial_file_hashes_unchanged": {
+        "winners.parquet": "6811297f6b5a8fbcaae1b2b126eb850872536a0333ad3fa46f624a1722315b06",
+        "unresolved-results.parquet": "b6cfe129901039e25eafecdbb06eb40e3a1107715114ff0376f6a82b4e0ad1ac"
+      },
+      "nonterritorial_csv_sha256": "8396ab525219310c3a63dcbc5c76390c5146026962ee2ac57d0cf6a98ee7d345"
+    }
+  },
+  "checks": [
+    "All 18 result records match original candidate, party and votes",
+    "Every previous polygon winner and unresolved spatial file is byte-identical",
+    "Only Sangha records moved out of unmatched; other records are unchanged",
+    "GeoPackage attribute table and CSV agree; no Sangha geometry or boundary_id is assigned",
+    "Territorial, non-territorial and total counts reconcile"
+  ]
+}
