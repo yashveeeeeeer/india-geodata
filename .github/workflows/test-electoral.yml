@@ -1,0 +1,33 @@
+name: Check electoral downloads
+on:
+  pull_request:
+    paths:
+      - 'data/electoral/**'
+      - 'docs/electoral/**'
+      - 'docs/_data/electoral_editions.json'
+      - 'docs/assets/js/electoral.js'
+      - 'scripts/audit-electoral-boundaries.py'
+      - 'tests/electoral.test.js'
+      - '.github/workflows/test-electoral.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'data/electoral/**'
+      - 'docs/electoral/**'
+      - 'docs/_data/electoral_editions.json'
+      - 'docs/assets/js/electoral.js'
+      - 'scripts/audit-electoral-boundaries.py'
+      - 'tests/electoral.test.js'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --test tests/electoral.test.js
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/validate-metadata.py

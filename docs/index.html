@@ -78,7 +78,11 @@ description: "Browse and download 55+ open-licensed GIS datasets for India — a
               <a href="{{ item.external_docs }}" class="btn btn-github" target="_blank" rel="noopener">Documentation</a>
               {% endif %}
             {% else %}
+              {% if item.guide_url %}
+              <a href="{{ item.guide_url | relative_url }}" class="btn btn-download">Choose version &amp; download</a>
+              {% else %}
               <button class="btn btn-download expand-card-btn" type="button">Download ▾</button>
+              {% endif %}
               <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/{{ item.url }}" class="btn btn-github" target="_blank" rel="noopener">Browse Files</a>
               {% if item.name == "nightlights-viirs" %}
               <a href="https://github.com/yashveeeeeeer/india-district-nightlights-viirs" class="btn btn-github" target="_blank" rel="noopener">Source Repo</a>
@@ -168,7 +172,7 @@ description: "Browse and download 55+ open-licensed GIS datasets for India — a
       "@type": "Dataset",
       "name": "{{ item.title | escape }}",
       "description": "{{ item.description | escape }}",
-      "license": "https://creativecommons.org/licenses/by/4.0/",
+      {% if item.license_url %}"license": {{ item.license_url | jsonify }},{% endif %}
       "spatialCoverage": {
         "@type": "Place",
         "name": "India"

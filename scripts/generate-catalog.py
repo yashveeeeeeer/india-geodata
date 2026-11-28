@@ -278,6 +278,11 @@ def process_metadata_file(filepath, repo_root):
         "url": dataset_rel_path,
     }
 
+    if metadata.get("guide_url"):
+        entry["guide_url"] = metadata["guide_url"]
+    if isinstance(license_info, dict) and license_info.get("url"):
+        entry["license_url"] = license_info["url"]
+
     if storage_mode == "external":
         entry["external_url"] = metadata.get("external_url", "")
         entry["external_docs"] = metadata.get("external_docs", "")

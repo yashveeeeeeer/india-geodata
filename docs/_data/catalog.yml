@@ -12,6 +12,7 @@
   storage: release
   release_tag: admin/blocks
   url: data/administrative/blocks
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: bhuvan_blocks.geojsonl.7z
     format: geojsonl.7z
@@ -71,6 +72,7 @@
   storage: repo
   release_tag: null
   url: data/administrative/country
+  license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: india-composite.geojson
     format: geojson
@@ -127,6 +129,7 @@
   storage: both
   release_tag: admin/districts
   url: data/administrative/districts
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: census-2001/2001_Dist.dbf
     format: shapefile
@@ -206,6 +209,7 @@
   storage: repo
   release_tag: null
   url: data/administrative/divisions
+  license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: assam.topo.json
     format: json
@@ -301,6 +305,7 @@
   storage: release
   release_tag: admin/habitations
   url: data/administrative/habitations
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: ESRI_Sentinel2_10m_2023_Builtup_Area.geojsonl.7z
     format: geojsonl.7z
@@ -384,7 +389,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/habitations/PMGSY_Habitations.geojsonl.7z
   - name: PMGSY_Habitations.parquet
     format: parquet
-    size: 28.4 MB
+    size: 28.5 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/habitations/PMGSY_Habitations.parquet
   - name: PMGSY_Habitations.pmtiles
@@ -462,6 +467,7 @@
   storage: release
   release_tag: admin/panchayats
   url: data/administrative/panchayats
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: bhuvan_panchayats.geojsonl.7z
     format: geojsonl.7z
@@ -485,7 +491,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/panchayats/egramswaraj_activities.geojsonl.7z
   - name: egramswaraj_activities.parquet
     format: parquet
-    size: 294.6 MB
+    size: 305.5 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/panchayats/egramswaraj_activities.parquet
   - name: egramswaraj_activities.pmtiles
@@ -524,6 +530,7 @@
   storage: both
   release_tag: admin/states
   url: data/administrative/states
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: datameet/Admin2.cpg
     format: shapefile
@@ -565,6 +572,7 @@
   storage: release
   release_tag: admin/subdistricts
   url: data/administrative/subdistricts
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: LGD_Subdistricts.geojsonl.7z
     format: geojsonl.7z
@@ -611,6 +619,7 @@
   storage: release
   release_tag: admin/villages
   url: data/administrative/villages
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bhuvan_JK_Villages.geojsonl.7z
     format: geojsonl.7z
@@ -703,6 +712,7 @@
   storage: release
   release_tag: census/2011
   url: data/census/census-2011
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Census_Villages.geojsonl.7z
     format: geojsonl.7z
@@ -819,6 +829,7 @@
   storage: both
   release_tag: census/historical
   url: data/census/historical
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: District_Timeseries_1951-2024.csv
     format: csv
@@ -854,6 +865,7 @@
   storage: both
   release_tag: education/facilities
   url: data/education/facilities
+  license_url: https://opendatacommons.org/licenses/odbl/
   files:
   - name: INDIA_EDUCATION_FACILITIES_POINTS.geojson
     format: geojson
@@ -870,8 +882,8 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/education/facilities
 - name: electoral-ac
   title: Assembly Constituencies
-  description: Polygon boundaries of state legislative assembly constituencies based
-    on the latest delimitation. From the Election Commission of India and DataMeet.
+  description: 'Assembly boundary editions: historical, mixed-vintage, 2014 reference
+    and recent state maps. Choose a version; coverage and source terms vary.'
   category: electoral
   level: assembly-constituency
   formats:
@@ -879,491 +891,70 @@
   - pmtiles
   - geojsonl.7z
   - shapefile
-  license_id: CC0-1.0 / CC-BY-4.0
+  license_id: Varies by file
   storage: both
   release_tag: electoral/constituencies
   url: data/electoral/assembly-constituencies
+  guide_url: /electoral/#susewind-ac
+  license_url: https://yashveeeeeeer.github.io/india-geodata/electoral/
   files:
-  - name: eci-statewise/S01_AC.dbf
-    format: shapefile
-    size: 90 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S01_AC.dbf
-  - name: eci-statewise/S01_AC.shp
-    format: shapefile
-    size: 917 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S01_AC.shp
-  - name: eci-statewise/S01_AC.shx
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S01_AC.shx
-  - name: eci-statewise/S02_AC.dbf
-    format: shapefile
-    size: 19 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S02_AC.dbf
-  - name: eci-statewise/S02_AC.shp
-    format: shapefile
-    size: 148 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S02_AC.shp
-  - name: eci-statewise/S02_AC.shx
-    format: shapefile
-    size: 580 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S02_AC.shx
-  - name: eci-statewise/S03_AC.dbf
-    format: shapefile
-    size: 39 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S03_AC.dbf
-  - name: eci-statewise/S03_AC.shp
-    format: shapefile
-    size: 253 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S03_AC.shp
-  - name: eci-statewise/S03_AC.shx
-    format: shapefile
-    size: 1 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S03_AC.shx
-  - name: eci-statewise/S04_AC.dbf
-    format: shapefile
-    size: 74 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S04_AC.dbf
-  - name: eci-statewise/S04_AC.shp
-    format: shapefile
-    size: 567 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S04_AC.shp
-  - name: eci-statewise/S04_AC.shx
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S04_AC.shx
-  - name: eci-statewise/S05_AC.dbf
-    format: shapefile
-    size: 13 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S05_AC.dbf
-  - name: eci-statewise/S05_AC.shp
-    format: shapefile
-    size: 79 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S05_AC.shp
-  - name: eci-statewise/S05_AC.shx
-    format: shapefile
-    size: 420 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S05_AC.shx
-  - name: eci-statewise/S06_AC.dbf
-    format: shapefile
-    size: 56 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S06_AC.dbf
-  - name: eci-statewise/S06_AC.shp
-    format: shapefile
-    size: 741 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S06_AC.shp
-  - name: eci-statewise/S06_AC.shx
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S06_AC.shx
-  - name: eci-statewise/S07_AC.dbf
-    format: shapefile
-    size: 28 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S07_AC.dbf
-  - name: eci-statewise/S07_AC.shp
-    format: shapefile
-    size: 212 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S07_AC.shp
-  - name: eci-statewise/S07_AC.shx
-    format: shapefile
-    size: 820 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S07_AC.shx
-  - name: eci-statewise/S08_AC.dbf
-    format: shapefile
-    size: 21 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S08_AC.dbf
-  - name: eci-statewise/S08_AC.shp
-    format: shapefile
-    size: 150 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S08_AC.shp
-  - name: eci-statewise/S08_AC.shx
-    format: shapefile
-    size: 644 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S08_AC.shx
-  - name: eci-statewise/S09_AC.dbf
-    format: shapefile
-    size: 24 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S09_AC.dbf
-  - name: eci-statewise/S09_AC.shp
-    format: shapefile
-    size: 121 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S09_AC.shp
-  - name: eci-statewise/S09_AC.shx
-    format: shapefile
-    size: 708 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S09_AC.shx
-  - name: eci-statewise/S10_AC.dbf
-    format: shapefile
-    size: 68 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S10_AC.dbf
-  - name: eci-statewise/S10_AC.shp
-    format: shapefile
-    size: 904 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S10_AC.shp
-  - name: eci-statewise/S10_AC.shx
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S10_AC.shx
-  - name: eci-statewise/S11_AC.dbf
-    format: shapefile
-    size: 43 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S11_AC.dbf
-  - name: eci-statewise/S11_AC.shp
-    format: shapefile
-    size: 246 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S11_AC.shp
-  - name: eci-statewise/S11_AC.shx
-    format: shapefile
-    size: 1 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S11_AC.shx
-  - name: eci-statewise/S12_AC.dbf
-    format: shapefile
-    size: 70 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S12_AC.dbf
-  - name: eci-statewise/S12_AC.shp
-    format: shapefile
-    size: 1.1 MB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S12_AC.shp
-  - name: eci-statewise/S12_AC.shx
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S12_AC.shx
-  - name: eci-statewise/S13_AC.dbf
-    format: shapefile
-    size: 88 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S13_AC.dbf
-  - name: eci-statewise/S13_AC.shp
-    format: shapefile
-    size: 989 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S13_AC.shp
-  - name: eci-statewise/S13_AC.shx
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S13_AC.shx
-  - name: eci-statewise/S14_AC.dbf
-    format: shapefile
-    size: 19 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S14_AC.dbf
-  - name: eci-statewise/S14_AC.shp
-    format: shapefile
-    size: 88 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S14_AC.shp
-  - name: eci-statewise/S14_AC.shx
-    format: shapefile
-    size: 580 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S14_AC.shx
-  - name: eci-statewise/S15_AC.dbf
-    format: shapefile
-    size: 19 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S15_AC.dbf
-  - name: eci-statewise/S15_AC.shp
-    format: shapefile
-    size: 88 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S15_AC.shp
-  - name: eci-statewise/S15_AC.shx
-    format: shapefile
-    size: 580 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S15_AC.shx
-  - name: eci-statewise/S16_AC.dbf
-    format: shapefile
-    size: 13 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S16_AC.dbf
-  - name: eci-statewise/S16_AC.shp
-    format: shapefile
-    size: 89 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S16_AC.shp
-  - name: eci-statewise/S16_AC.shx
-    format: shapefile
-    size: 420 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S16_AC.shx
-  - name: eci-statewise/S17_AC.dbf
-    format: shapefile
-    size: 19 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S17_AC.dbf
-  - name: eci-statewise/S17_AC.shp
-    format: shapefile
-    size: 76 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S17_AC.shp
-  - name: eci-statewise/S17_AC.shx
-    format: shapefile
-    size: 580 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S17_AC.shx
-  - name: eci-statewise/S18_AC.dbf
-    format: shapefile
-    size: 45 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S18_AC.dbf
-  - name: eci-statewise/S18_AC.shp
-    format: shapefile
-    size: 511 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S18_AC.shp
-  - name: eci-statewise/S18_AC.shx
-    format: shapefile
-    size: 1 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S18_AC.shx
-  - name: eci-statewise/S19_AC.dbf
-    format: shapefile
-    size: 36 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S19_AC.dbf
-  - name: eci-statewise/S19_AC.shp
-    format: shapefile
-    size: 265 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S19_AC.shp
-  - name: eci-statewise/S19_AC.shx
-    format: shapefile
-    size: 1 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S19_AC.shx
-  - name: eci-statewise/S20_AC.dbf
-    format: shapefile
-    size: 61 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S20_AC.dbf
-  - name: eci-statewise/S20_AC.shp
-    format: shapefile
-    size: 931 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S20_AC.shp
-  - name: eci-statewise/S20_AC.shx
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S20_AC.shx
-  - name: eci-statewise/S21_AC.dbf
-    format: shapefile
-    size: 10 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S21_AC.dbf
-  - name: eci-statewise/S21_AC.shp
-    format: shapefile
-    size: 77 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S21_AC.shp
-  - name: eci-statewise/S21_AC.shx
-    format: shapefile
-    size: 356 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S21_AC.shx
-  - name: eci-statewise/S22_AC.dbf
-    format: shapefile
-    size: 72 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S22_AC.dbf
-  - name: eci-statewise/S22_AC.shp
-    format: shapefile
-    size: 679 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S22_AC.shp
-  - name: eci-statewise/S22_AC.shx
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S22_AC.shx
-  - name: eci-statewise/S23_AC.dbf
-    format: shapefile
-    size: 19 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S23_AC.dbf
-  - name: eci-statewise/S23_AC.shp
-    format: shapefile
-    size: 85 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S23_AC.shp
-  - name: eci-statewise/S23_AC.shx
-    format: shapefile
-    size: 580 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S23_AC.shx
-  - name: eci-statewise/S24_AC.dbf
-    format: shapefile
-    size: 123 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S24_AC.dbf
-  - name: eci-statewise/S24_AC.shp
-    format: shapefile
-    size: 1.2 MB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S24_AC.shp
-  - name: eci-statewise/S24_AC.shx
-    format: shapefile
-    size: 3 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S24_AC.shx
-  - name: eci-statewise/S25_AC.dbf
-    format: shapefile
-    size: 90 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S25_AC.dbf
-  - name: eci-statewise/S25_AC.shp
-    format: shapefile
-    size: 545 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S25_AC.shp
-  - name: eci-statewise/S25_AC.shx
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S25_AC.shx
-  - name: eci-statewise/S26_AC.dbf
-    format: shapefile
-    size: 28 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S26_AC.dbf
-  - name: eci-statewise/S26_AC.shp
-    format: shapefile
-    size: 381 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S26_AC.shp
-  - name: eci-statewise/S26_AC.shx
-    format: shapefile
-    size: 820 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S26_AC.shx
-  - name: eci-statewise/S27_AC.dbf
-    format: shapefile
-    size: 25 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S27_AC.dbf
-  - name: eci-statewise/S27_AC.shp
-    format: shapefile
-    size: 391 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S27_AC.shp
-  - name: eci-statewise/S27_AC.shx
-    format: shapefile
-    size: 748 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S27_AC.shx
-  - name: eci-statewise/S28_AC.dbf
-    format: shapefile
-    size: 30 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S28_AC.dbf
-  - name: eci-statewise/S28_AC.shp
-    format: shapefile
-    size: 413 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S28_AC.shp
-  - name: eci-statewise/S28_AC.shx
-    format: shapefile
-    size: 660 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/S28_AC.shx
-  - name: eci-statewise/U05_AC.dbf
-    format: shapefile
-    size: 22 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/U05_AC.dbf
-  - name: eci-statewise/U05_AC.shp
-    format: shapefile
-    size: 100 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/U05_AC.shp
-  - name: eci-statewise/U05_AC.shx
-    format: shapefile
-    size: 660 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/U05_AC.shx
-  - name: eci-statewise/U07_AC.dbf
-    format: shapefile
-    size: 10 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/U07_AC.dbf
-  - name: eci-statewise/U07_AC.shp
-    format: shapefile
-    size: 26 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/U07_AC.shp
-  - name: eci-statewise/U07_AC.shx
-    format: shapefile
-    size: 340 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/eci-statewise/U07_AC.shx
-  - name: national/India_AC.dbf
-    format: shapefile
-    size: 5.5 MB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/national/India_AC.dbf
-  - name: national/India_AC.prj
-    format: shapefile
-    size: 143 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/national/India_AC.prj
-  - name: national/India_AC.shp
-    format: shapefile
-    size: 6.0 MB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/national/India_AC.shp
-  - name: national/India_AC.shp.xml
-    format: xml
-    size: 11 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/national/India_AC.shp.xml
-  - name: national/India_AC.shx
-    format: shapefile
-    size: 33 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/assembly-constituencies/national/India_AC.shx
+  - name: Susewind_Assembly_Constituencies_2014.parquet
+    format: parquet
+    size: 55.0 MB
+    storage: release
+    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Assembly_Constituencies_2014.parquet
+  - name: Susewind_Assembly_Constituencies_2014.geojsonl.7z
+    format: geojsonl.7z
+    size: 37.4 MB
+    storage: release
+    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Assembly_Constituencies_2014.geojsonl.7z
+  - name: Susewind_Assembly_Constituencies_2014.pmtiles
+    format: pmtiles
+    size: 14.8 MB
+    storage: release
+    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Assembly_Constituencies_2014.pmtiles
+  - name: LGD_Assembly_Constituencies.parquet
+    format: parquet
+    size: 37.8 MB
+    storage: release
+    description: Mixed vintage — LGD-labelled; Mixed boundary eras; not a current
+      national map.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Assembly_Constituencies.parquet
+  - name: LGD_Assembly_Constituencies.geojsonl.7z
+    format: geojsonl.7z
+    size: 33.5 MB
+    storage: release
+    description: Mixed vintage — LGD-labelled; Mixed boundary eras; not a current
+      national map.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Assembly_Constituencies.geojsonl.7z
+  - name: LGD_Assembly_Constituencies.pmtiles
+    format: pmtiles
+    size: 23.3 MB
+    storage: release
+    description: Mixed vintage — LGD-labelled; Mixed boundary eras; not a current
+      national map.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Assembly_Constituencies.pmtiles
+  - name: datameet_ac_mixed.zip
+    format: zip
+    size: 3.6 MB
+    storage: release
+    description: Mixed vintage — DataMeet; Mixed vintages and repeated seat IDs.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/datameet_ac_mixed.zip
+  - name: eci_historical_ac_crs_unresolved.zip
+    format: zip
+    size: 4.3 MB
+    storage: release
+    description: Historical ECI archive — CRS unresolved; No CRS. AC coordinates are
+      misplaced; unsuitable for spatial joins.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/eci_historical_ac_crs_unresolved.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral/constituencies
 - name: electoral-pc
   title: Parliamentary Constituencies
-  description: Polygon boundaries of all 543 Lok Sabha parliamentary constituencies
-    based on the latest delimitation. From the Election Commission of India and DataMeet.
+  description: 'Parliamentary boundary editions: historical, 2014, 2019 and 2024 references,
+    plus Assam and J&K updates. Choose a version before downloading.'
   category: electoral
   level: parliamentary-constituency
   formats:
@@ -1371,576 +962,66 @@
   - pmtiles
   - geojsonl.7z
   - shapefile
-  license_id: CC0-1.0 / CC-BY-4.0
+  license_id: Varies by file
   storage: both
   release_tag: electoral/constituencies
   url: data/electoral/parliamentary-constituencies
+  guide_url: /electoral/#datameet-pc
+  license_url: https://yashveeeeeeer.github.io/india-geodata/electoral/
   files:
-  - name: eci-statewise/S01_PC.dbf
-    format: shapefile
-    size: 9 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S01_PC.dbf
-  - name: eci-statewise/S01_PC.shp
-    format: shapefile
-    size: 165 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S01_PC.shp
-  - name: eci-statewise/S01_PC.shx
-    format: shapefile
-    size: 436 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S01_PC.shx
-  - name: eci-statewise/S02_PC.dbf
-    format: shapefile
-    size: 772 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S02_PC.dbf
-  - name: eci-statewise/S02_PC.shp
-    format: shapefile
-    size: 17 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S02_PC.shp
-  - name: eci-statewise/S02_PC.shx
-    format: shapefile
-    size: 116 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S02_PC.shx
-  - name: eci-statewise/S03_PC.dbf
-    format: shapefile
-    size: 3 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S03_PC.dbf
-  - name: eci-statewise/S03_PC.shp
-    format: shapefile
-    size: 67 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S03_PC.shp
-  - name: eci-statewise/S03_PC.shx
-    format: shapefile
-    size: 212 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S03_PC.shx
-  - name: eci-statewise/S04_PC.dbf
-    format: shapefile
-    size: 9 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S04_PC.dbf
-  - name: eci-statewise/S04_PC.shp
-    format: shapefile
-    size: 126 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S04_PC.shp
-  - name: eci-statewise/S04_PC.shx
-    format: shapefile
-    size: 420 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S04_PC.shx
-  - name: eci-statewise/S05_PC.dbf
-    format: shapefile
-    size: 772 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S05_PC.dbf
-  - name: eci-statewise/S05_PC.shp
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S05_PC.shp
-  - name: eci-statewise/S05_PC.shx
-    format: shapefile
-    size: 116 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S05_PC.shx
-  - name: eci-statewise/S06_PC.dbf
-    format: shapefile
-    size: 6 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S06_PC.dbf
-  - name: eci-statewise/S06_PC.shp
-    format: shapefile
-    size: 267 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S06_PC.shp
-  - name: eci-statewise/S06_PC.shx
-    format: shapefile
-    size: 308 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S06_PC.shx
-  - name: eci-statewise/S07_PC.dbf
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S07_PC.dbf
-  - name: eci-statewise/S07_PC.shp
-    format: shapefile
-    size: 72 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S07_PC.shp
-  - name: eci-statewise/S07_PC.shx
-    format: shapefile
-    size: 180 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S07_PC.shx
-  - name: eci-statewise/S08_PC.dbf
-    format: shapefile
-    size: 1 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S08_PC.dbf
-  - name: eci-statewise/S08_PC.shp
-    format: shapefile
-    size: 35 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S08_PC.shp
-  - name: eci-statewise/S08_PC.shx
-    format: shapefile
-    size: 132 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S08_PC.shx
-  - name: eci-statewise/S09_PC.dbf
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S09_PC.dbf
-  - name: eci-statewise/S09_PC.shp
-    format: shapefile
-    size: 61 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S09_PC.shp
-  - name: eci-statewise/S09_PC.shx
-    format: shapefile
-    size: 148 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S09_PC.shx
-  - name: eci-statewise/S10_PC.dbf
-    format: shapefile
-    size: 6 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S10_PC.dbf
-  - name: eci-statewise/S10_PC.shp
-    format: shapefile
-    size: 118 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S10_PC.shp
-  - name: eci-statewise/S10_PC.shx
-    format: shapefile
-    size: 324 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S10_PC.shx
-  - name: eci-statewise/S11_PC.dbf
-    format: shapefile
-    size: 4 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S11_PC.dbf
-  - name: eci-statewise/S11_PC.shp
-    format: shapefile
-    size: 90 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S11_PC.shp
-  - name: eci-statewise/S11_PC.shx
-    format: shapefile
-    size: 260 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S11_PC.shx
-  - name: eci-statewise/S12_PC.dbf
-    format: shapefile
-    size: 6 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S12_PC.dbf
-  - name: eci-statewise/S12_PC.shp
-    format: shapefile
-    size: 218 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S12_PC.shp
-  - name: eci-statewise/S12_PC.shx
-    format: shapefile
-    size: 332 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S12_PC.shx
-  - name: eci-statewise/S13_PC.dbf
-    format: shapefile
-    size: 10 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S13_PC.dbf
-  - name: eci-statewise/S13_PC.shp
-    format: shapefile
-    size: 226 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S13_PC.shp
-  - name: eci-statewise/S13_PC.shx
-    format: shapefile
-    size: 484 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S13_PC.shx
-  - name: eci-statewise/S14_PC.dbf
-    format: shapefile
-    size: 772 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S14_PC.dbf
-  - name: eci-statewise/S14_PC.shp
-    format: shapefile
-    size: 27 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S14_PC.shp
-  - name: eci-statewise/S14_PC.shx
-    format: shapefile
-    size: 116 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S14_PC.shx
-  - name: eci-statewise/S15_PC.dbf
-    format: shapefile
-    size: 772 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S15_PC.dbf
-  - name: eci-statewise/S15_PC.shp
-    format: shapefile
-    size: 13 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S15_PC.shp
-  - name: eci-statewise/S15_PC.shx
-    format: shapefile
-    size: 116 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S15_PC.shx
-  - name: eci-statewise/S16_PC.dbf
-    format: shapefile
-    size: 563 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S16_PC.dbf
-  - name: eci-statewise/S16_PC.shp
-    format: shapefile
-    size: 10 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S16_PC.shp
-  - name: eci-statewise/S16_PC.shx
-    format: shapefile
-    size: 108 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S16_PC.shx
-  - name: eci-statewise/S17_PC.dbf
-    format: shapefile
-    size: 563 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S17_PC.dbf
-  - name: eci-statewise/S17_PC.shp
-    format: shapefile
-    size: 11 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S17_PC.shp
-  - name: eci-statewise/S17_PC.shx
-    format: shapefile
-    size: 108 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S17_PC.shx
-  - name: eci-statewise/S18_PC.dbf
-    format: shapefile
-    size: 5 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S18_PC.dbf
-  - name: eci-statewise/S18_PC.shp
-    format: shapefile
-    size: 109 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S18_PC.shp
-  - name: eci-statewise/S18_PC.shx
-    format: shapefile
-    size: 268 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S18_PC.shx
-  - name: eci-statewise/S19_PC.dbf
-    format: shapefile
-    size: 3 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S19_PC.dbf
-  - name: eci-statewise/S19_PC.shp
-    format: shapefile
-    size: 74 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S19_PC.shp
-  - name: eci-statewise/S19_PC.shx
-    format: shapefile
-    size: 204 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S19_PC.shx
-  - name: eci-statewise/S20_PC.dbf
-    format: shapefile
-    size: 5 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S20_PC.dbf
-  - name: eci-statewise/S20_PC.shp
-    format: shapefile
-    size: 165 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S20_PC.shp
-  - name: eci-statewise/S20_PC.shx
-    format: shapefile
-    size: 300 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S20_PC.shx
-  - name: eci-statewise/S21_PC.dbf
-    format: shapefile
-    size: 563 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S21_PC.dbf
-  - name: eci-statewise/S21_PC.shp
-    format: shapefile
-    size: 6 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S21_PC.shp
-  - name: eci-statewise/S21_PC.shx
-    format: shapefile
-    size: 108 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S21_PC.shx
-  - name: eci-statewise/S22_PC.dbf
-    format: shapefile
-    size: 8 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S22_PC.dbf
-  - name: eci-statewise/S22_PC.shp
-    format: shapefile
-    size: 261 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S22_PC.shp
-  - name: eci-statewise/S22_PC.shx
-    format: shapefile
-    size: 412 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S22_PC.shx
-  - name: eci-statewise/S23_PC.dbf
-    format: shapefile
-    size: 772 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S23_PC.dbf
-  - name: eci-statewise/S23_PC.shp
-    format: shapefile
-    size: 9 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S23_PC.shp
-  - name: eci-statewise/S23_PC.shx
-    format: shapefile
-    size: 116 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S23_PC.shx
-  - name: eci-statewise/S24_PC.dbf
-    format: shapefile
-    size: 17 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S24_PC.dbf
-  - name: eci-statewise/S24_PC.shp
-    format: shapefile
-    size: 552 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S24_PC.shp
-  - name: eci-statewise/S24_PC.shx
-    format: shapefile
-    size: 740 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S24_PC.shx
-  - name: eci-statewise/S25_PC.dbf
-    format: shapefile
-    size: 9 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S25_PC.dbf
-  - name: eci-statewise/S25_PC.shp
-    format: shapefile
-    size: 175 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S25_PC.shp
-  - name: eci-statewise/S25_PC.shx
-    format: shapefile
-    size: 436 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S25_PC.shx
-  - name: eci-statewise/S26_PC.dbf
-    format: shapefile
-    size: 3 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S26_PC.dbf
-  - name: eci-statewise/S26_PC.shp
-    format: shapefile
-    size: 80 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S26_PC.shp
-  - name: eci-statewise/S26_PC.shx
-    format: shapefile
-    size: 188 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S26_PC.shx
-  - name: eci-statewise/S27_PC.dbf
-    format: shapefile
-    size: 3 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S27_PC.dbf
-  - name: eci-statewise/S27_PC.shp
-    format: shapefile
-    size: 83 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S27_PC.shp
-  - name: eci-statewise/S27_PC.shx
-    format: shapefile
-    size: 212 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S27_PC.shx
-  - name: eci-statewise/S28_PC.dbf
-    format: shapefile
-    size: 1 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S28_PC.dbf
-  - name: eci-statewise/S28_PC.shp
-    format: shapefile
-    size: 25 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S28_PC.shp
-  - name: eci-statewise/S28_PC.shx
-    format: shapefile
-    size: 140 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/S28_PC.shx
-  - name: eci-statewise/U01_PC.dbf
-    format: shapefile
-    size: 563 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U01_PC.dbf
-  - name: eci-statewise/U01_PC.shp
-    format: shapefile
-    size: 13 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U01_PC.shp
-  - name: eci-statewise/U01_PC.shx
-    format: shapefile
-    size: 108 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U01_PC.shx
-  - name: eci-statewise/U02_PC.dbf
-    format: shapefile
-    size: 563 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U02_PC.dbf
-  - name: eci-statewise/U02_PC.shp
-    format: shapefile
-    size: 15 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U02_PC.shp
-  - name: eci-statewise/U02_PC.shx
-    format: shapefile
-    size: 108 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U02_PC.shx
-  - name: eci-statewise/U03_PC.dbf
-    format: shapefile
-    size: 563 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U03_PC.dbf
-  - name: eci-statewise/U03_PC.shp
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U03_PC.shp
-  - name: eci-statewise/U03_PC.shx
-    format: shapefile
-    size: 108 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U03_PC.shx
-  - name: eci-statewise/U04_PC.dbf
-    format: shapefile
-    size: 563 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U04_PC.dbf
-  - name: eci-statewise/U04_PC.shp
-    format: shapefile
-    size: 1 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U04_PC.shp
-  - name: eci-statewise/U04_PC.shx
-    format: shapefile
-    size: 108 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U04_PC.shx
-  - name: eci-statewise/U05_PC.dbf
-    format: shapefile
-    size: 2 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U05_PC.dbf
-  - name: eci-statewise/U05_PC.shp
-    format: shapefile
-    size: 78 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U05_PC.shp
-  - name: eci-statewise/U05_PC.shx
-    format: shapefile
-    size: 156 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U05_PC.shx
-  - name: eci-statewise/U06_PC.dbf
-    format: shapefile
-    size: 563 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U06_PC.dbf
-  - name: eci-statewise/U06_PC.shp
-    format: shapefile
-    size: 4 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U06_PC.shp
-  - name: eci-statewise/U06_PC.shx
-    format: shapefile
-    size: 108 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U06_PC.shx
-  - name: eci-statewise/U07_PC.dbf
-    format: shapefile
-    size: 563 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U07_PC.dbf
-  - name: eci-statewise/U07_PC.shp
-    format: shapefile
-    size: 34 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U07_PC.shp
-  - name: eci-statewise/U07_PC.shx
-    format: shapefile
-    size: 108 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/eci-statewise/U07_PC.shx
-  - name: national/india_pc_2019.cpg
-    format: shapefile
-    size: 5 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/national/india_pc_2019.cpg
-  - name: national/india_pc_2019.dbf
-    format: shapefile
-    size: 276 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/national/india_pc_2019.dbf
-  - name: national/india_pc_2019.prj
-    format: shapefile
-    size: 145 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/national/india_pc_2019.prj
-  - name: national/india_pc_2019.sbn
-    format: sbn
-    size: 6 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/national/india_pc_2019.sbn
-  - name: national/india_pc_2019.sbx
-    format: sbx
-    size: 580 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/national/india_pc_2019.sbx
-  - name: national/india_pc_2019.shp
-    format: shapefile
-    size: 48.8 MB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/national/india_pc_2019.shp
-  - name: national/india_pc_2019.shx
-    format: shapefile
-    size: 4 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/national/india_pc_2019.shx
-  - name: national/india_pc_2019_simplified.geojson
-    format: geojson
-    size: 1.8 MB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson
+  - name: Susewind_Parliament_Constituencies_2014.parquet
+    format: parquet
+    size: 24.4 MB
+    storage: release
+    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Parliament_Constituencies_2014.parquet
+  - name: Susewind_Parliament_Constituencies_2014.geojsonl.7z
+    format: geojsonl.7z
+    size: 17.0 MB
+    storage: release
+    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Parliament_Constituencies_2014.geojsonl.7z
+  - name: Susewind_Parliament_Constituencies_2014.pmtiles
+    format: pmtiles
+    size: 7.2 MB
+    storage: release
+    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Parliament_Constituencies_2014.pmtiles
+  - name: LGD_Parliament_Constituencies.parquet
+    format: parquet
+    size: 20.1 MB
+    storage: release
+    description: Mixed vintage — LGD-labelled; state/PC-number pairs collide. Use
+      pc_id.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Parliament_Constituencies.parquet
+  - name: LGD_Parliament_Constituencies.geojsonl.7z
+    format: geojsonl.7z
+    size: 17.5 MB
+    storage: release
+    description: Mixed vintage — LGD-labelled; state/PC-number pairs collide. Use
+      pc_id.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Parliament_Constituencies.geojsonl.7z
+  - name: LGD_Parliament_Constituencies.pmtiles
+    format: pmtiles
+    size: 10.3 MB
+    storage: release
+    description: Mixed vintage — LGD-labelled; state/PC-number pairs collide. Use
+      pc_id.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Parliament_Constituencies.pmtiles
+  - name: datameet_pc_2019.zip
+    format: zip
+    size: 37.1 MB
+    storage: release
+    description: 2019 reference — DataMeet; 2019 boundaries; not the 2024 election
+      map.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/datameet_pc_2019.zip
+  - name: eci_historical_pc_crs_unresolved.zip
+    format: zip
+    size: 2.1 MB
+    storage: release
+    description: Historical ECI archive — CRS unresolved; No CRS declaration. Confirm
+      coordinates and vintage before spatial joins.
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/eci_historical_pc_crs_unresolved.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral/constituencies
 - name: energy-power-plants
   title: Power Plants
@@ -1976,6 +1057,7 @@
   storage: repo
   release_tag: null
   url: data/air-quality
+  license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: monitor-coverage.csv
     format: csv
@@ -1996,6 +1078,7 @@
   storage: release
   release_tag: environment/coastal
   url: data/environment/coastal
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bharatmaps_Parivesh_CRZ2019_Regulatory_Lines.geojsonl.7z
     format: geojsonl.7z
@@ -2116,6 +1199,7 @@
   storage: external
   release_tag: null
   url: data/environment/dem
+  license_url: https://earth.jaxa.jp/policy/en.html
   external_url: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm
   external_docs: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/aw3d30v3.2_product_e_e1.2.pdf
   files: []
@@ -2132,6 +1216,7 @@
   storage: repo
   release_tag: null
   url: data/environment/flood-atlas
+  license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: District_Wise_annual_flood_area.json
     format: json
@@ -2191,6 +1276,7 @@
   storage: release
   release_tag: environment/flood-inventory
   url: data/environment/flood-inventory
+  license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: INDIA_FLOOD_INVENTORY_V3.geojson
     format: geojson
@@ -2212,6 +1298,7 @@
   storage: release
   release_tag: environment/forests
   url: data/environment/forests
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bharatmaps_Parivesh_Eco_Sensitive_Zones.geojsonl.7z
     format: geojsonl.7z
@@ -2423,6 +1510,7 @@
   storage: external
   release_tag: null
   url: data/environment/imd-rainfall
+  license_url: https://www.imdpune.gov.in/
   external_url: https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html
   external_docs: https://www.imdpune.gov.in/cmpg/Griddata/Rainfall_25_NetCDF.html
   files: []
@@ -2439,6 +1527,7 @@
   storage: repo
   release_tag: null
   url: data/environment/landuse
+  license_url: https://creativecommons.org/licenses/by-sa/2.5/
   files:
   - name: hyderabad/Hyderabad_Landuse.geojson
     format: geojson
@@ -2469,6 +1558,7 @@
   storage: external
   release_tag: null
   url: data/environment/seismic-zones
+  license_url: https://data.gov.in/government-open-data-license-india
   external_url: https://data.gov.in/resource/seismic-zones-india
   external_docs: https://ndma.gov.in/Natural-Hazards/Earthquakes
   files: []
@@ -2486,6 +1576,7 @@
   storage: repo
   release_tag: null
   url: data/environment/soil
+  license_url: https://www.fao.org/land-water/land/land-governance/land-resources-planning-toolbox/category/details/en/c/1026564/
   files:
   - name: INDIA_SOIL_MAP_FAO.geojson
     format: geojson
@@ -2506,6 +1597,7 @@
   storage: external
   release_tag: null
   url: data/environment/worldcover
+  license_url: https://creativecommons.org/licenses/by/4.0/
   external_url: https://worldcover2021.esa.int/downloader
   external_docs: https://esa-worldcover.org/en/data-access
   files: []
@@ -2525,6 +1617,7 @@
   storage: external
   release_tag: null
   url: data/external/shrug
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
   external_url: https://www.devdatalab.org/shrug_download/
   external_docs: https://docs.devdatalab.org/
   files: []
@@ -2542,6 +1635,7 @@
   storage: release
   release_tag: healthcare/facilities
   url: data/healthcare/facilities
+  license_url: https://data.gov.in/government-open-data-license-india
   files:
   - name: INDIA_HEALTH_FACILITIES_NIC.geojson
     format: geojson
@@ -2583,6 +1677,7 @@
   storage: release
   release_tag: infra/inland-waterways
   url: data/infrastructure/inland-waterways
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: SOI_Ferries.geojsonl.7z
     format: geojsonl.7z
@@ -2734,6 +1829,7 @@
   storage: release
   release_tag: infra/ml-roads
   url: data/infrastructure/ml-roads
+  license_url: https://opendatacommons.org/licenses/odbl/1-0/
   files:
   - name: fb_roads_india.geojsonl.7z
     format: geojsonl.7z
@@ -2782,6 +1878,7 @@
   storage: release
   release_tag: infra/national-highways
   url: data/infrastructure/national-highways
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: GatiShakti_MORTH_MMLP_lines.geojsonl.7z
     format: geojsonl.7z
@@ -2864,6 +1961,7 @@
   storage: release
   release_tag: infra/nic-roads
   url: data/infrastructure/nic-roads
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: NIC_Roads.00.parquet
     format: parquet
@@ -2906,6 +2004,7 @@
   storage: release
   release_tag: infra/pmgsy-roads
   url: data/infrastructure/pmgsy-roads
+  license_url: https://data.gov.in/government-open-data-license-india
   files:
   - name: GatiShakti_MORD_Bridges.geojsonl.7z
     format: geojsonl.7z
@@ -3044,6 +2143,7 @@
   storage: release
   release_tag: infra/railways
   url: data/infrastructure/railways
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bhuvan_Railway_bridges.geojsonl.7z
     format: geojsonl.7z
@@ -3177,12 +2277,12 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/railways/IR_Track_POIs.geojsonl.7z
   - name: IR_Track_POIs.parquet
     format: parquet
-    size: 47.0 MB
+    size: 51.0 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/railways/IR_Track_POIs.parquet
   - name: IR_Track_POIs.pmtiles
     format: pmtiles
-    size: 98.2 MB
+    size: 97.8 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/railways/IR_Track_POIs.pmtiles
   - name: SOI_metros.geojsonl.7z
@@ -3259,6 +2359,7 @@
   storage: both
   release_tag: infra/rural-roads-large
   url: data/infrastructure/rural-roads
+  license_url: https://data.gov.in/government-open-data-license-india
   files:
   - name: block-boundaries/AndhraPradesh.zip
     format: zip
@@ -3976,6 +3077,7 @@
   storage: release
   release_tag: infra/soi-roads
   url: data/infrastructure/soi-roads
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: SOI_Bridges.geojsonl.7z
     format: geojsonl.7z
@@ -4137,6 +3239,7 @@
   storage: release
   release_tag: infra/urban-roads
   url: data/infrastructure/urban-roads
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: AMRUT_Bridges_and_Flyovers.geojsonl.7z
     format: geojsonl.7z
@@ -4212,6 +3315,7 @@
   storage: repo
   release_tag: null
   url: data/transport/airports
+  license_url: https://opendatacommons.org/licenses/odbl/
   files:
   - name: INDIA_AIRPORTS_POINTS.geojson
     format: geojson
@@ -4239,6 +3343,7 @@
   storage: release
   release_tag: police/jurisdictions
   url: data/police
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: stations/INDIA_POLICE_STATIONS.geojson
     format: geojson
@@ -4267,7 +3372,7 @@
 - name: postal-pincodes
   title: Postal PIN Code Boundaries
   description: Approximate polygon boundaries and point locations for India's 6-digit
-    postal PIN codes. From DataMeet and data.gov.in.
+    postal PIN codes. From DataMeet, data.gov.in, India Post's PostalGIS and GSDL.
   category: postal
   level: pincode
   formats:
@@ -4279,6 +3384,7 @@
   storage: both
   release_tag: postal/boundaries
   url: data/postal
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: pincodes-datameet/india_pincodes.cpg.zip
     format: zip
@@ -4361,6 +3467,7 @@
   storage: repo
   release_tag: null
   url: data/remote-sensing/nightlights-dmsp-viirs
+  license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: nightlights_dmsp_viirs_district_panel.csv
     format: csv
@@ -4383,6 +3490,7 @@
   storage: both
   release_tag: remote-sensing/nightlights
   url: data/remote-sensing/nightlights
+  license_url: https://opensource.org/licenses/MIT
   files:
   - name: nightlights_district_panel.csv
     format: csv
@@ -4490,6 +3598,7 @@
   storage: release
   release_tag: remote-sensing/population-density
   url: data/remote-sensing/population-density
+  license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: ind_pd_2020_1km.tif
     format: geotiff
@@ -4512,6 +3621,7 @@
   storage: external
   release_tag: null
   url: data/remote-sensing/ndvi
+  license_url: https://data.gov.in/government-open-data-license-india
   external_url: https://bhuvan-app1.nrsc.gov.in/thematic/thematic/index.php
   external_docs: https://bhuvan.nrsc.gov.in/home/index.php
   files: []
@@ -4528,6 +3638,7 @@
   storage: repo
   release_tag: null
   url: data/survey-of-india
+  license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: India-Districts-2011Census.dbf
     format: shapefile
@@ -4994,6 +4105,7 @@
   storage: release
   release_tag: buildings/google
   url: data/buildings/google
+  license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: google-open-buildings-india-2023-part0000.pmtiles
     format: pmtiles
@@ -5246,6 +4358,7 @@
   storage: release
   release_tag: buildings/microsoft
   url: data/buildings/microsoft
+  license_url: https://opendatacommons.org/licenses/odbl/1-0/
   files:
   - name: ms_buildings_india-part0000.pmtiles
     format: pmtiles
@@ -5318,6 +4431,7 @@
   storage: release
   release_tag: buildings/urban
   url: data/buildings/urban
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: AN_AMRUT_Buildings.geojsonl.7z
     format: geojsonl.7z
@@ -5754,6 +4868,7 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/localities
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: BBMP_Bangalore_Slum_Boundaries.geojsonl.7z
     format: geojsonl.7z
@@ -6010,6 +5125,7 @@
   storage: repo
   release_tag: null
   url: data/urban/municipal-boundaries
+  license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: ahmedabad/AMC Facilities.kml
     format: kml
@@ -6736,6 +5852,7 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/slums
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: BBMP_Bangalore_Slum_Boundaries.geojsonl.7z
     format: geojsonl.7z
@@ -6992,6 +6109,7 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/wards
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: BBMP_Bangalore_Slum_Boundaries.geojsonl.7z
     format: geojsonl.7z
@@ -7249,6 +6367,7 @@
   storage: release
   release_tag: water/hydro-boundaries
   url: data/water/hydro-boundaries
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: SLUSI_MicroWatersheds.geojsonl.7z
     format: geojsonl.7z
@@ -7341,6 +6460,7 @@
   storage: release
   release_tag: water/irrigation
   url: data/water/irrigation
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bharatmaps_Canals.geojsonl.7z
     format: geojsonl.7z
@@ -7589,12 +6709,12 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/water/irrigation/WRIS_LIFT_Stations.geojsonl.7z
   - name: WRIS_LIFT_Stations.parquet
     format: parquet
-    size: 58 KB
+    size: 67 KB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/water/irrigation/WRIS_LIFT_Stations.parquet
   - name: WRIS_LIFT_Stations.pmtiles
     format: pmtiles
-    size: 63 KB
+    size: 62 KB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/water/irrigation/WRIS_LIFT_Stations.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/water/irrigation
@@ -7613,6 +6733,7 @@
   storage: release
   release_tag: water/natural
   url: data/water/natural
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bhuvan_Islands.geojsonl.7z
     format: geojsonl.7z
@@ -7705,6 +6826,7 @@
   storage: release
   release_tag: water/rivers
   url: data/water/rivers
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: NCOG_SOI_Streams.00.parquet
     format: parquet
@@ -7837,6 +6959,7 @@
   storage: release
   release_tag: water/urban-water
   url: data/water/urban-water
+  license_url: https://data.gov.in/government-open-data-license-india
   files:
   - name: SBM_Ghats.geojsonl.7z
     format: geojsonl.7z
@@ -7929,6 +7052,7 @@
   storage: release
   release_tag: water/waterbodies
   url: data/water/waterbodies
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Amrit_Sarovar_Water_Observatory_Ponds.geojsonl.7z
     format: geojsonl.7z
@@ -8056,6 +7180,7 @@
   storage: release
   release_tag: water/waterbody-census
   url: data/water/waterbody-census
+  license_url: https://data.gov.in/government-open-data-license-india
   files:
   - name: JalDharohar_Waterbody_Census.geojsonl.7z
     format: geojsonl.7z
@@ -8088,6 +7213,7 @@
   storage: release
   release_tag: water/wetlands
   url: data/water/wetlands
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bharatmaps_Parivesh_Ramsar_Wetlands.geojsonl.7z
     format: geojsonl.7z

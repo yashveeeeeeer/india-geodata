@@ -1,55 +1,32 @@
-# Assembly Constituency Boundaries
+# Assembly constituency boundaries
 
-State Legislative Assembly constituency boundaries of India.
+[Choose version and format](https://yashveeeeeeer.github.io/india-geodata/electoral/#susewind-ac).
 
-## In-Repository Files
+| Edition | File contents | Terms |
+|---|---|---|
+| DataMeet national | Mixed pre/post-2008; 4,182 rows, 4,102 unique state/AC keys | CC BY 2.5 India |
+| LGD-labelled release | Mixed vintages; 4,177 rows, 4,103 unique state/AC keys | CC0 as distributed upstream; retain source attribution |
+| Susewind 2014 release | 2014 election reference; 4,076 features, incomplete | CC BY-NC-SA 4.0 |
+| Historical ECI state files | 4,109 rows; CRS missing, coordinates misplaced | Archive terms undocumented |
+| Corrected historical ACs | Pre-2008 reference; author's April 2012 file, 4,109 features | Research use; credit Sandip Sukhtankar and Manasa Patnam |
 
-### National
+The selector also lists J&K 2022, Sikkim's 2024-reference map and five external
+2026-reference state files including Assam's post-2023 framework.
 
-The `national/` subfolder contains a national-level shapefile from DataMeet:
+There was no nationwide 2014 delimitation. DataMeet and LGD retain 524 rows
+labelled `Pre delimitation`. Modern LGD codes do not establish the boundary year.
+The Susewind conversion has missing seats; [conversion notes](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_notes.txt)
+list 16 known losses, not an exhaustive missing-seat list.
 
-| File | Description |
-|------|-------------|
-| `national/India_AC.*` | All-India Assembly Constituencies shapefile |
+DataMeet national: EPSG:4326. Release Parquet: OGC:CRS84. Historical ECI state
+files: unknown CRS. Do not assign EPSG:4326 to the misplaced AC coordinates.
 
-### ECI State-wise
-
-The `eci-statewise/` subfolder contains per-state shapefiles sourced from the
-Election Commission of India.
-
-## Release Files
-
-Available under the GitHub release tag **`electoral/constituencies`**.
-
-| File | Source | Format |
-|------|--------|--------|
-| `LGD_Assembly_Constituencies.parquet` | Local Government Directory | Parquet |
-| `LGD_Assembly_Constituencies.pmtiles` | Local Government Directory | PMTiles |
-| `LGD_Assembly_Constituencies.geojsonl.7z` | Local Government Directory | GeoJSONL (7z) |
-| `Susewind_Assembly_Constituencies_2014.parquet` | Raphael Susewind | Parquet |
-| `Susewind_Assembly_Constituencies_2014.pmtiles` | Raphael Susewind | PMTiles |
-| `Susewind_Assembly_Constituencies_2014.geojsonl.7z` | Raphael Susewind | GeoJSONL (7z) |
-
-### Download
+Sources and checks: [edition index](../../../docs/electoral/editions.json),
+[full audit](../../../docs/electoral/validation.json),
+[DataMeet source](https://github.com/datameet/maps/tree/master/assembly-constituencies),
+[Susewind source](https://doi.org/10.4119/unibi/2674065).
 
 ```bash
-gh release download electoral/constituencies -R <owner>/india-geodata
+gh release download electoral/constituencies -R yashveeeeeeer/india-geodata --pattern '*Assembly*'
+gh release download electoral-boundaries-2026-11 -R yashveeeeeeer/india-geodata --pattern '*ac*'
 ```
-
-## Sources
-
-| Source | Description |
-|--------|-------------|
-| DataMeet | National assembly constituency shapefile |
-| ECI | Election Commission of India, state-wise shapefiles |
-| LGD | Local Government Directory, Ministry of Panchayati Raj |
-| Susewind | Raphael Susewind's 2014 delimitation boundaries |
-
-## Coordinate Reference System
-
-WGS 84 (EPSG:4326)
-
-## License
-
-- **DataMeet files**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Release files**: CC0 (Public Domain)
