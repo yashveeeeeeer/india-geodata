@@ -67,3 +67,10 @@ data/electoral/historical-review/remaining-31/*.csv -text whitespace=blank-at-eo
 data/electoral/historical-review/remaining-31/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/electoral/results/csv-gis-*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/electoral/results/csv-gis-*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+scripts/build-daman-diu-historical-pc.py text eol=lf
+scripts/verify-daman-diu-historical-pc.py text eol=lf
+scripts/package-daman-diu-historical-nightlights.py text eol=lf
+scripts/compare-daman-diu-footprints.py text eol=lf
+data/electoral/historical-review/daman-diu-2004/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/electoral/historical-review/daman-diu-2004/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

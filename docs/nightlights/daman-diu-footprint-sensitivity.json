@@ -1,0 +1,89 @@
+{
+  "checked_on": "2026-11-29",
+  "code_sha256": "00c17aa7a04c20d9ee345fbeecb49a08fba76a7571515e9115d58ec8c043e189",
+  "inputs": {
+    "nightlights_pc_dmsp.parquet": {
+      "sha256": "0d4fcffbf2a6041b060e71df5aac19072f4f3f6595a9cb61ac819db2718050f7",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_dmsp.parquet"
+    },
+    "nightlights_historical-pc-daman-diu-2004_dmsp.parquet": {
+      "sha256": "344680e3327ea4fe8446b1b9e2b15c354305bebbd7107e82e410e392fc677beb"
+    },
+    "nightlights_pc_viirs.parquet": {
+      "sha256": "a5985788fb0ac39866c372d5a67ce7eb7721213946a96674e93defeaac2f9beb",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_viirs.parquet"
+    },
+    "nightlights_historical-pc-daman-diu-2004_viirs.parquet": {
+      "sha256": "8a7973f4c317b31c59cf473d488e1c4189619cb0bd31f1bc21db901865f93944"
+    },
+    "nightlights_pc_harmonized.parquet": {
+      "sha256": "3e2c770faf44be41bc546450fd0b6572b7da87aea67164040d7fe20784097815",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_harmonized.parquet"
+    },
+    "nightlights_historical-pc-daman-diu-2004_harmonized.parquet": {
+      "sha256": "e1a5a844a3908e4e42d455c8345afd64fc30dbac480ac120b1ec5deae10bb923"
+    },
+    "nightlights_datameet-pc_viirs-monthly-2026.parquet": {
+      "sha256": "3cc64febeefd445ed53cd1d7faf4ea3a414420fd760a5d85d5e5738c47924a51",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-editions-2026-11/nightlights_datameet-pc_viirs-monthly-2026.parquet"
+    },
+    "nightlights_historical-pc-daman-diu-2004_viirs-monthly-2026.parquet": {
+      "sha256": "35d3549a81f942fa4ce911a52364f7e528c3d12fa7b015f1318cac6af0edf925"
+    },
+    "nightlights_datameet-pc_viirs-partial-2026.parquet": {
+      "sha256": "451bb02ac03b45207b15175adfb21644a1d0702ec8f585a2c03e625f3b11eff6",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-editions-2026-11/nightlights_datameet-pc_viirs-partial-2026.parquet"
+    },
+    "nightlights_historical-pc-daman-diu-2004_viirs-partial-2026.parquet": {
+      "sha256": "0f8579ba3f3f7f95d5b070f68e311a82a45e5b662157cfe6ec7e1403121dd848"
+    }
+  },
+  "rows": 126,
+  "csv_sha256": "2910025eea1a2dbf8b32ffdf0b6a6f88d7b51992db84b060c2844a800c349c1a",
+  "ranges": [
+    {
+      "product": "dmsp",
+      "metric": "sum",
+      "rows": 34,
+      "minimum_percent": 11.212624584717608,
+      "maximum_percent": 15.703621786010505
+    },
+    {
+      "product": "harmonized",
+      "metric": "dmsp_like_sum",
+      "rows": 33,
+      "minimum_percent": 10.804020100502512,
+      "maximum_percent": 15.60266793711291
+    },
+    {
+      "product": "harmonized",
+      "metric": "viirs_like_sum",
+      "rows": 34,
+      "minimum_percent": 0.5480467440924414,
+      "maximum_percent": 7.6692660053696615
+    },
+    {
+      "product": "viirs",
+      "metric": "sum",
+      "rows": 14,
+      "minimum_percent": 4.857842211267055,
+      "maximum_percent": 6.863112302375443
+    },
+    {
+      "product": "viirs-monthly-2026",
+      "metric": "sum",
+      "rows": 10,
+      "minimum_percent": 3.109485338365325,
+      "maximum_percent": 7.096473036165209
+    },
+    {
+      "product": "viirs-partial-2026",
+      "metric": "sum",
+      "rows": 1,
+      "minimum_percent": 6.252273211966323,
+      "maximum_percent": 6.252273211966323
+    }
+  ],
+  "interpretation": "Same source scales and years, different fixed footprints. Differences include tidal/water coverage and detached components, not temporal change or a test of sensor accuracy.",
+  "old_regions_recomputed": 0
+}

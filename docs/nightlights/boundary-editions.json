@@ -1,7 +1,7 @@
 {
-  "checked_on": "2026-11-28",
+  "checked_on": "2026-11-29",
   "code_sha256": "a5c0a02fc8dc3374399e204b14dccf6e20a67d7b20016af3cf5cceb815cd7049",
-  "published_boundary_index_sha256": "613b809a85ef19a1ef103b816728a95454d7bd959530a5dca6368b2a2b081ce9",
+  "published_boundary_index_sha256": "a2e835f36582f25af0ad447ef6653e2aabd8e0967c60f2dafd1f54001a386d3c",
   "geometry_rule": "Repair polygonal copies; union repeated seat keys before extraction; exclude non-seat and Sangha geometry.",
   "editions": [
     {
@@ -381,7 +381,7 @@
       "vintage": "2019 election reference; before Assam 2023 and J&K 2022",
       "source_url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
       "license": "CC BY-SA 2.5 India",
-      "caution": "2019 boundaries; not the 2024 election map. Island and enclave coverage varies; Daman & Diu omits Simbor. See the historical map review.",
+      "caution": "2019 reference, not the 2024 map. Daman & Diu omits Simbor and the mapped Pani Kotha location. Island coverage varies.",
       "details": "Original shapefile components are packaged unchanged. Feature counts are not a completeness certificate.",
       "downloads": [
         {
@@ -1436,6 +1436,50 @@
       "computed_regions": 2,
       "reused_regions": 0,
       "prepared_sha256": "26dc981e7bb71c815c7fdc6d25d590c7657e5d2bdbceb974702125b91d0dfc3e"
+    },
+    {
+      "id": "historical-pc-daman-diu-2004",
+      "level": "PC",
+      "region": "Daman & Diu (1 seat)",
+      "label": "2004 reference -- Daman & Diu research (1 PC)",
+      "vintage": "1987 whole-UT framework; later district and coastal research geometry",
+      "source_url": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1987.18.pdf",
+      "license": "Publisher mirror CC0; SOI and coastal attribution retained",
+      "license_url": "https://github.com/ramSeraph/indian_admin_boundaries/blob/main/LICENSE",
+      "caution": "Includes Simbor and tidal areas. Later research geometry, not an exact 2004 shoreline or certified boundary.",
+      "details": "Existing SOI districts plus a coastal Simbor fort outline. Checked against official maps and island references. Fixed extent for all years; coastal coverage affects nightlight sums.",
+      "downloads": [
+        {
+          "sha256": "49a7268461df50027ba5807486f66aefc1f2ccf7c2a6fc5fe4a4d39b42e88fba",
+          "bytes": 40052,
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/india-pc-daman-diu-2004-research.geojson"
+        },
+        {
+          "sha256": "d8bb5bd86acf6fc429099d4cb41e7980f31b8e6df806d4131c01de5fb52ac400",
+          "bytes": 36563,
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/india-pc-daman-diu-2004-research.parquet"
+        }
+      ],
+      "validation": {
+        "features": 1,
+        "unique_keys": 1,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "verified_election_year": 2004,
+        "geometry_status": "approximate research extent including tidal and water areas",
+        "geometry_review": "passed_research_screening",
+        "overlap_square_metres": 0
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/daman-diu-2004",
+      "available": true,
+      "rows": 1,
+      "computed_regions": 1,
+      "reused_regions": 0,
+      "prepared_sha256": "e3ee11c1d354790209bac8786a501ac8610341a8a322679a970379a3d14febb2"
     }
   ],
   "monthly_grid": {

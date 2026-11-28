@@ -1,0 +1,2906 @@
+{
+  "checked_on": "2026-11-29",
+  "publication_gate": "passed_for_approximate_research_use",
+  "packaging_code_sha256": "97d497dc8b0ace1eedddce8ff4f0e86cf8166b79a4ccaea68b144b4630ec3419",
+  "geometry_review": {
+    "checked_on": "2026-11-29",
+    "code_sha256": "cdcef55d45602f4ed8648ff43d8b3d352e656d3a61e5b3753a4d32f2ee8d572a",
+    "build_code_sha256": "95f41fdc8c769f5361fba714ba77dbfd65d907ae41c803693c1da1f18d05591d",
+    "provenance_sha256": "c89b20f9c1be8d978a27aa71dec20583ac27185dc9285b11729e84a118823d0b",
+    "boundary_sha256": "d8bb5bd86acf6fc429099d4cb41e7980f31b8e6df806d4131c01de5fb52ac400",
+    "geometry_review": "passed_research_screening",
+    "screening_scope": "Whole-UT 2004 identity and broad placement of a later generalized research extent, including tidal/water areas",
+    "source_conservation_difference_square_degrees": 0.0,
+    "district_overlap_square_degrees": 0,
+    "fort_supplement_square_metres": 336.8235184518999,
+    "components": [
+      {
+        "name": "Daman",
+        "bounds": [
+          72.8046029,
+          20.366417,
+          72.9041172,
+          20.47803
+        ],
+        "area_km2": 71.45940209580051
+      },
+      {
+        "name": "Diu and Ghoghla",
+        "bounds": [
+          70.870788,
+          20.6995065,
+          71.007381,
+          20.7431268
+        ],
+        "area_km2": 38.3260014858517
+      },
+      {
+        "name": "Simbor offshore envelope and fort",
+        "bounds": [
+          71.1498735,
+          20.7590634,
+          71.1554387,
+          20.7639262
+        ],
+        "area_km2": 0.1358135619647877
+      },
+      {
+        "name": "Simbor western bank envelope",
+        "bounds": [
+          71.1459188,
+          20.7582504,
+          71.1497605,
+          20.7714368
+        ],
+        "area_km2": 0.41344151864034995
+      }
+    ],
+    "simbor_coastal_polygons_covered": [
+      7084,
+      7085,
+      7086,
+      7087,
+      7088,
+      7089,
+      7090
+    ],
+    "grid_registration": {
+      "DD04": {
+        "heldout_grid_residual_metres": [
+          11.757086845864574,
+          7.447538163256948,
+          11.697979162345542,
+          7.461553163407537
+        ],
+        "manual_pixel_uncertainty": 2
+      },
+      "DD06": {
+        "heldout_grid_residual_metres": [
+          1.203490924686928,
+          1.147657779886618,
+          1.1489630437324165,
+          1.2020630584087235
+        ],
+        "manual_pixel_uncertainty": 2
+      }
+    },
+    "boundary_samples": [
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          478,
+          346
+        ],
+        "distance_metres": 77.57068563454165
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          470,
+          395
+        ],
+        "distance_metres": 18.726080964873812
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          520,
+          448
+        ],
+        "distance_metres": 21.22658928336208
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          462,
+          488
+        ],
+        "distance_metres": 34.786815470979164
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          401,
+          467
+        ],
+        "distance_metres": 236.20538873402873
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          398,
+          625
+        ],
+        "distance_metres": 25.32465727642217
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          426,
+          606
+        ],
+        "distance_metres": 97.1190047363211
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          476,
+          609
+        ],
+        "distance_metres": 16.702640012465316
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          494,
+          594
+        ],
+        "distance_metres": 45.345302500657084
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          533,
+          597
+        ],
+        "distance_metres": 36.75079558296304
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          559,
+          631
+        ],
+        "distance_metres": 33.78137096547467
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          572,
+          639
+        ],
+        "distance_metres": 31.43400288283193
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          559,
+          661
+        ],
+        "distance_metres": 49.17010363864501
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          565,
+          671
+        ],
+        "distance_metres": 71.24195072248934
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          558,
+          695
+        ],
+        "distance_metres": 13.270132492724507
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          527,
+          709
+        ],
+        "distance_metres": 178.31720513333778
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          478,
+          735
+        ],
+        "distance_metres": 47.14041024825987
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          441,
+          748
+        ],
+        "distance_metres": 9.19801999939179
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          449,
+          796
+        ],
+        "distance_metres": 79.38789206399791
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          481,
+          824
+        ],
+        "distance_metres": 128.67384769921952
+      },
+      {
+        "sheet": "DD04",
+        "kind": "Daman inland state boundary",
+        "pixel": [
+          529,
+          859
+        ],
+        "distance_metres": 28.43539794814573
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          397,
+          258
+        ],
+        "distance_metres": 151.04353826272614
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          432,
+          231
+        ],
+        "distance_metres": 164.97668901928049
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          510,
+          216
+        ],
+        "distance_metres": 93.2446476294505
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          555,
+          210
+        ],
+        "distance_metres": 222.52470072495558
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          599,
+          187
+        ],
+        "distance_metres": 37.88136444589313
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          645,
+          157
+        ],
+        "distance_metres": 109.57603706011797
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          665,
+          148
+        ],
+        "distance_metres": 56.74216119532167
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          685,
+          163
+        ],
+        "distance_metres": 93.25059580585675
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          700,
+          183
+        ],
+        "distance_metres": 83.96218984149515
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          728,
+          187
+        ],
+        "distance_metres": 57.50031489304904
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          767,
+          217
+        ],
+        "distance_metres": 211.03884026890185
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          793,
+          211
+        ],
+        "distance_metres": 15.747324199199074
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          855,
+          200
+        ],
+        "distance_metres": 19.01721187912886
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          912,
+          187
+        ],
+        "distance_metres": 2.372205230642382
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          936,
+          195
+        ],
+        "distance_metres": 21.563082829535567
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          945,
+          226
+        ],
+        "distance_metres": 1.336984494368538
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          980,
+          241
+        ],
+        "distance_metres": 125.86337917792395
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          1034,
+          261
+        ],
+        "distance_metres": 10.611204005715699
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          1055,
+          277
+        ],
+        "distance_metres": 50.79690296236245
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          1065,
+          242
+        ],
+        "distance_metres": 12.656964725572472
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          1076,
+          216
+        ],
+        "distance_metres": 32.691120678249
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          1110,
+          211
+        ],
+        "distance_metres": 149.1980243860612
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          1157,
+          171
+        ],
+        "distance_metres": 55.001924061566946
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu northern state boundary",
+        "pixel": [
+          1171,
+          151
+        ],
+        "distance_metres": 14.085235271845841
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          398,
+          348
+        ],
+        "distance_metres": 142.20054665779517
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          450,
+          353
+        ],
+        "distance_metres": 95.24529482178433
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          500,
+          376
+        ],
+        "distance_metres": 79.9818523777968
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          525,
+          413
+        ],
+        "distance_metres": 56.361791826520566
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          550,
+          415
+        ],
+        "distance_metres": 77.34725467443963
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          574,
+          415
+        ],
+        "distance_metres": 2.0003685031682292
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          605,
+          409
+        ],
+        "distance_metres": 4.113216648832993
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          649,
+          356
+        ],
+        "distance_metres": 83.57077983614907
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          700,
+          344
+        ],
+        "distance_metres": 1.1701138255392898
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          735,
+          351
+        ],
+        "distance_metres": 177.69953262292904
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          759,
+          365
+        ],
+        "distance_metres": 316.04705143879426
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          820,
+          377
+        ],
+        "distance_metres": 47.310643695377436
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          869,
+          389
+        ],
+        "distance_metres": 31.47025825997449
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          908,
+          377
+        ],
+        "distance_metres": 44.63859551138528
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          950,
+          372
+        ],
+        "distance_metres": 105.98842117376336
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          978,
+          372
+        ],
+        "distance_metres": 82.68114381775875
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          1006,
+          395
+        ],
+        "distance_metres": 6.904476147241492
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          1034,
+          409
+        ],
+        "distance_metres": 183.2361099654479
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          1084,
+          367
+        ],
+        "distance_metres": 108.0535209293578
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          1140,
+          344
+        ],
+        "distance_metres": 7.88857327117958
+      },
+      {
+        "sheet": "DD06",
+        "kind": "Diu southern shore",
+        "pixel": [
+          1157,
+          329
+        ],
+        "distance_metres": 0.6024472380551054
+      }
+    ],
+    "maximum_sample_distance_metres": 316.04705143879426,
+    "named_location_checks": [
+      {
+        "name": "Diu Island",
+        "code": "INDD006",
+        "lon": 70.9239,
+        "lat": 20.717,
+        "covered_by_polygon": true,
+        "distance_metres": 0.0
+      },
+      {
+        "name": "Pani Kotha",
+        "code": "INDD005",
+        "lon": 70.9957,
+        "lat": 20.718999999999998,
+        "covered_by_polygon": true,
+        "distance_metres": 0.0
+      },
+      {
+        "name": "Fort St. Anthony of Simbor",
+        "code": "INDD002",
+        "lon": 71.15100000000001,
+        "lat": 20.763,
+        "covered_by_polygon": false,
+        "distance_metres": 16.072475117207954
+      }
+    ],
+    "comparison": {
+      "datameet_iou": 0.8525534087382269,
+      "datameet_area_km2": 95.56665739161348,
+      "research_extent_area_km2": 110.33465866225737,
+      "research_outside_datameet_km2": 15.577947175609383,
+      "datameet_outside_research_km2": 0.8099459049653065,
+      "interpretation": "Different tidal extent plus Simbor and Pani Kotha coverage; do not interpret IoU as positional accuracy."
+    },
+    "limitations": [
+      "Survey date of the source vectors is not established. A 2004 identity does not make this a 2004 shoreline.",
+      "SOI/Census/CZMP materials can share base-map lineage. Separate checks are not an independent land survey.",
+      "Map samples test selected boundary positions, not every vertex. Manual image reading adds approximately 35-90 metres of uncertainty.",
+      "Daman includes a wider tidal foreshore than DataMeet. Diu and Simbor envelopes include generalized water/channel areas; do not use as a precise land-area or cadastral mask.",
+      "The published Simbor fort point lies slightly outside the mapped coastal polygon. Record its distance, without moving either the point or polygon.",
+      "Exact historical shoreline, legal marine jurisdiction, and certified positional accuracy are not established."
+    ],
+    "not_established": [
+      "exact 2004 coastline",
+      "land-only mask",
+      "legal marine jurisdiction",
+      "certified boundary accuracy"
+    ],
+    "nightlights_review": "Separate packaged verification required before download publication"
+  },
+  "prepared_geometry_sha256": "e3ee11c1d354790209bac8786a501ac8610341a8a322679a970379a3d14febb2",
+  "annual_source_rasters": 115,
+  "independent_annual_polygon_checks": 115,
+  "independent_monthly_and_partial_checks": 11,
+  "annual_audits_sha256": {
+    "dmsp_like_1992_": "f7ed382f5aea0b3dc6654a791da2655c1ed5d57cd359c691ba38a27f45383380",
+    "dmsp_like_1993_": "a74be629da3f2814cc0df3634ae58a8c13bc8762ef92160c2c78c685fddd7391",
+    "dmsp_like_1994_": "9bfd4f960278499442106e36a4bc2f0849b75474f0c804a9f1113689e16255b9",
+    "dmsp_like_1995_": "c1c00a618161ecd879c0239cdaf721dfd7d9cdbb09a5e10dca6418c4f6764fce",
+    "dmsp_like_1996_": "d46d857cf1d491fa490b08f9d5928eb9701a16cdc68c7df5c7d5079e500f5317",
+    "dmsp_like_1997_": "0d57b5ceea78409bf8b9388a6716bdb19239a251c182f2131a8d8b6a830e9573",
+    "dmsp_like_1998_": "9b8c5f4a7b22d409a62839cf598d95d9082d2729b568eb3fa0387a3f6ebe08d2",
+    "dmsp_like_1999_": "9937ffdd946f3c926ab6a6a9ec511aac963e92980b53871640e6b25f08f224eb",
+    "dmsp_like_2000_": "62b19a73bf02fa006e694ab00bf5c2e526f4539ca76abdc4721654de81e23fb2",
+    "dmsp_like_2001_": "9c3786dd4bc7ddb43f5a4aae5b25d233ae72dd7fa068428a96c3e0551715d15d",
+    "dmsp_like_2002_": "7af75557eae9c8ddb3d4123fe206f4094d1f47018ff106db0a44ea15f2900d6d",
+    "dmsp_like_2003_": "795d6fb27cddf21060f62c4646a41d8592b73c1db5fb7d488fe7be1d80cd8af1",
+    "dmsp_like_2004_": "c7995f85cfcd74b7e025c3ceab6a05801b88009f1d3cde3fc46277c913de03e9",
+    "dmsp_like_2005_": "aca4e41be7754b5e370afc561f40148d99e61fcd0e8ed9a2ead28cf37126e3b4",
+    "dmsp_like_2006_": "3cdce4c7e03358b677e6abb318310ec55135257367a9529a9f3b0fc35030b238",
+    "dmsp_like_2007_": "9e1217a6634416a5b9c8b05b5569de53a47c62f1844e66d626684b2a5ecc1527",
+    "dmsp_like_2008_": "eb5c3f9be2b63d0a9f68446b9161b3848eec59001689b4744fe8187968eaaf3d",
+    "dmsp_like_2009_": "0b443e3907b95f9cf47e447751d551f535845758630b4882d564dc9d458bef30",
+    "dmsp_like_2010_": "9ec26afcaea1fcfd30404aa1b45df85b7bc31f12084c6b348875af8ba5e75a84",
+    "dmsp_like_2011_": "ece7aa93fe8aea8e423c479355b8f0fe7fb6631d72a6aa7d274eed795218972b",
+    "dmsp_like_2012_": "f335ce07f876b7eb85008033197bcab401343fa5ca6807b7143a4648192e250c",
+    "dmsp_like_2013_": "697183bfa8ccd22112483103d9b85082abfc16a27ee0190e2f0c2f2a795ba373",
+    "dmsp_like_2014_": "2872ae2987034b1fe0fb036240081a8258522df267116430f368e2d0a0400a11",
+    "dmsp_like_2015_": "5abea0c05fc3ef433051c53067ae8188d35a362b348a7d1e54e9075a9cc05090",
+    "dmsp_like_2016_": "91cb2c575cfb76e9f89e1b1fc928f421b6776ec3b213f376420fe952d815f2f2",
+    "dmsp_like_2017_": "c2fb0c978e0cffa74e4995221139c8272225083f507a36756dfa0124f885a995",
+    "dmsp_like_2018_": "aba870bcb30de096987de9187fa05be1213aea9a2f6496a0223ab414e88e2588",
+    "dmsp_like_2019_": "5343039a27fe01bfa5eb773f77d47907a336f68aa5f5668a6402d1d1816878be",
+    "dmsp_like_2020_": "a435505dd8d1f49a8316132f53c86911af4179317606fbb08562fc7e65fdea9f",
+    "dmsp_like_2021_": "931f241010b9447c5e489e1c9b1b99803a22740db4b3ad82c4f22fb95af17671",
+    "dmsp_like_2022_": "70ad184af3856c0e55e73965de19cda7a4d94fdb4bfb09c15faaffbff9015984",
+    "dmsp_like_2023_": "b926acabdc0a74e5385736b6bf389888012d7aa9b14e68b624f00cfb2245d872",
+    "dmsp_like_2024_": "d7b273ed315036bf0783e3f444d559ffb1da25cf68b7ddf3f70954471329921b",
+    "viirs_like_1992_": "d02f931b9b1d1fba0d7f7617a8fd11ecc0af9f0be858efe8c59dcae30f08c3a5",
+    "viirs_like_1993_": "97ee7c34af69c662484155fa4227e9893afee35656a4cef028a0891088399d18",
+    "viirs_like_1994_": "9fe71a5953eea5d0e9fdc4c01fe1f62d1495329e1011cd84813d619765639e30",
+    "viirs_like_1995_": "40f34af5edec17d644cb42dd5b40e811f0cc93ea2eaea20482a7596e2eba71f8",
+    "viirs_like_1996_": "837aca27863062925aa4d7945634d5ffdfd8b0ba3179ae30fa90b1a54e6a1222",
+    "viirs_like_1997_": "e3482b22ec029447e840919d37b652b298aa58f510faf0444f08271c34119e11",
+    "viirs_like_1998_": "d826ae816087b5a8e943ae9c78dc3b23d7675a9ae4009337945debae432cefa0",
+    "viirs_like_1999_": "64a542128cbdfaf029de0c43dc8edcf08f587a86e7e1d9ff0a1f4db8081dff92",
+    "viirs_like_2000_": "75472fc19af5287d340c77ea545d61e8459c1ba5a5f59bc02ec854886fbc2c19",
+    "viirs_like_2001_": "d6b583dfcd5353fdb499327a2e2f2dbdbb1489e61599f6f6b8d9e8c7dcf140f8",
+    "viirs_like_2002_": "5d12f7f36f837a099a90139f56c1f55d6d901f2ff757272914e79309299b3b81",
+    "viirs_like_2003_": "7e88f3344f1f4d3317b2ed99c84aae5d33f0fae7c53f2892ca1a75cdf1355de7",
+    "viirs_like_2004_": "b48f922dd9874c7b8f0d5e053e35c954e38125551f9eafc9449475cf7bb09ed7",
+    "viirs_like_2005_": "6f38083fe16a103d60da05d7038c190a3e13df0b6ff433a2832ea3addf3f645b",
+    "viirs_like_2006_": "178a62b1e274afc3831acf4136a6bb686fd28ddc2a853f01eb07bf93da67c47f",
+    "viirs_like_2007_": "e392e14fff2598f5c2b5e7f8011eda5dc21cd473984bbaf1622a2856f74355d5",
+    "viirs_like_2008_": "a7bee450a10ee72f92f634b11b3d6e6b431d220ce3f2a64c6bf483505677c921",
+    "viirs_like_2009_": "d69de76e3945080a115ef853d4b28b2af0af0a2c970382088b4754d3dbf271cc",
+    "viirs_like_2010_": "60e152154290a50efd1c4661aa7ccb4192e36a3f65f5179358e59a9c3e55c64e",
+    "viirs_like_2011_": "7ec329836f89cf2c924182611fd4feb9499cbdb53d845bb5066ef4065b4052cb",
+    "viirs_like_2012_": "412a6f25fa8d816876195898487a058df23c9aa7a1836199d2284346922d6c8c",
+    "viirs_like_2013_": "8c257b2bdf8667313f81a3340340c9d17712338acd34bf59d16632a289e38746",
+    "viirs_like_2014_": "53867657be2af7a3690a035347bb7a51c38471ab136cbb3637597d8601110bbc",
+    "viirs_like_2015_": "a8bec0a15e1f6764d6e3527ed1770fd2ac722531b63e8cd7d3ece29e0a12d894",
+    "viirs_like_2016_": "7fadd51d2daef38604df01c17b92e8d266bdb54e93b21dd8f8514f4ccf849346",
+    "viirs_like_2017_": "8953e802582e7ebfc9c96650e6738caf4a2af2defae40292b4b6c852835d04cd",
+    "viirs_like_2018_": "75dcda1a200e74ac478ac2422d1128d7ed2d3315ca872f8dd9b269a1b328edf9",
+    "viirs_like_2019_": "9cd6bfb8711895edc701d9e7d2f59cad06773c88fc2e53617266c2f7c171c937",
+    "viirs_like_2020_": "b8f7c6f7d63cbd7bc8622ada13fa8823eb539cd244dda5184a3168bd75a92e24",
+    "viirs_like_2021_": "141962a577a1794f4a5d9fb857b5899917e26b671f39a7cf9c4e1c2d3128fed2",
+    "viirs_like_2022_": "811896bfdfcf1885df1578dc47d9f42edf28a4f1345fc50e991dfecf8c473371",
+    "viirs_like_2023_": "ba6829aee8ccd1372b49853b3a731c4c1c5d6f95acdf3b936edb33255744dec0",
+    "viirs_like_2024_": "59573b2b70ff901e084c8b5590f49fe2b46b3cf7418d408d224f91222c0bd948",
+    "viirs_like_2025_": "d0a3689d7d297f41d1b892ed43bfc1d421435ae1f8c0d32617eb35cec9d28e3c",
+    "viirs_2012_": "0496dbf3af364ce0ee9a38f34afd509459dedbcf7422671aa3d750e895909bf0",
+    "viirs_2013_": "4f62661fab01bf35b4bacc3e42df6e744c8da60bd0b4a6e5e8347e527e5952b4",
+    "viirs_2014_": "5e148c025a9e6bf94961f18a9bab59f515b444a232417852961bb0f42466b4d3",
+    "viirs_2015_": "10437a129ec821c379ef387dd5a30b7ea05d04ca6d3e80890cec2b190f313ef3",
+    "viirs_2016_": "270ba416af370d786c8034b5d09e9114a7c00624fb6983adce6707fccdef0dcf",
+    "viirs_2017_": "afdbec17e97b5b97516d003e8333f6127c68fe5be8019f853517c9713f965801",
+    "viirs_2018_": "8ab4c34326b64dbaa32a80486d52414742da0df17e0a56ab215b2c59d71437e9",
+    "viirs_2019_": "b13eee036a67779067b6f6f09cf26edcf0298fff7eeb9ecf637463de401ffefc",
+    "viirs_2020_": "8b9dfd076bd658314d29051d9d3fcac32319691a4793b50fd812627cdddefc40",
+    "viirs_2021_": "5d5e8f42702f4b29501fd148b92aa29416df51c40d5fc4e4dc2d8e988130e7a9",
+    "viirs_2022_": "95b3e31b90490362bca26f4d214c76a4ded6b2ad2182edcc0124bf32ba323eca",
+    "viirs_2023_": "f43f13c986db3a79e4cb6ecdce399825766817001b3feddb0e3cd3320dd1c41f",
+    "viirs_2024_": "b166ff25986202152a443643ed28487469ff754b9dc4d8bad0da3d79f89b4486",
+    "viirs_2025_": "f920b86528387df515470c80cca523ae1fc71a9bc1e9fa0c98f696f69a3a697f",
+    "dmsp_1992_F10": "6cd70ed0567ad4746e72adfddd4a06894e8eece9a56e1bcf44c25cabe355d1cd",
+    "dmsp_1993_F10": "348e3cb27fc012680762d5ec231511e6634c18192f384eb5b7f05d12631ab6d2",
+    "dmsp_1994_F10": "3e1fe551f38b8d1e46ce9010408f6afe9e3f7a79d3fa6fef8c4c551a73f0a9ff",
+    "dmsp_1994_F12": "76b51d148dbf0b1599b21a70d3137690df76812cc0168ee216ece7868e2fa30d",
+    "dmsp_1995_F12": "864896e3e3d2352f5da51c67cbdb70c09c7e521f187f8a08dd2513a8fe4b3582",
+    "dmsp_1996_F12": "649a4e05883e070d68ad7c053318efa1aba14dc223e85ed8e74a1929ba6f44d6",
+    "dmsp_1997_F12": "474026c609cd0c621dc58b838585c7be1acaa311a26aab7dd93ab41d37aea5d8",
+    "dmsp_1998_F12": "e2a6ba424c9667306804111f3a78c8de440f0a53f265a905bdd28377cfc577da",
+    "dmsp_1999_F12": "a6c0d1472b944d165aa29d04c7188df7d6f53796fab1326c0756a5856abd94af",
+    "dmsp_1997_F14": "4c0320dabc3c0c39c683824b192061925e561581bfe8fc9c9551d4680fec5ef0",
+    "dmsp_1998_F14": "42ea3eca3160d7233b9e295b57815cc09f1000105615e6c1366446d67d8105c6",
+    "dmsp_1999_F14": "bbae84522150a10acf9cc31b3bac3c6ecc74797f8b42a9daeb7af98c44f6bd8f",
+    "dmsp_2000_F14": "81c97fd0218bcada3b10aa2dba7a7b8f47104dceb425390799872301e8aeddc3",
+    "dmsp_2001_F14": "0e3f4d5fea25527011ad1cd7ba07464233c83098910da498de308d854019d529",
+    "dmsp_2002_F14": "24173b37c9e20d864404c145f50e905d4d89ce92844a9060bc12583c73e413e9",
+    "dmsp_2003_F14": "ba567fed78504cac8ea04ed4cccf3d7498b532bd1ef020cf05ddae5438914c2e",
+    "dmsp_2000_F15": "a4bdc4acea9a7c462c43161b7cf9df71c2ba8a7e3123faea2517020ef074dac7",
+    "dmsp_2001_F15": "cc6efcba719fe1006ce3b0594faf7017967cc108259b6255707721454d44887d",
+    "dmsp_2002_F15": "cc04cdae956435ba7db08878719f935d7a18dc5518a80e4369872a210a43add3",
+    "dmsp_2003_F15": "a76ba5b218e16b6710f54e37d45fd3be432b614756a1220f0da60229ed2afc65",
+    "dmsp_2004_F15": "c42c5c2947a271f7059cb0251f17635d423153675d0ac5d67f724439a163af82",
+    "dmsp_2005_F15": "7293f8c7cf74424ba22818fbb91b55bfa4fb7040f6d00492631afbaa5945e4a8",
+    "dmsp_2006_F15": "9e2f142466816969e3c6025cdac52a8907fd5870375af0bb5bd3eefde5727607",
+    "dmsp_2007_F15": "cdfb79a7d8bcd3cf63ad64715f997a56b908f61955b9751cac3e6253f1684fed",
+    "dmsp_2004_F16": "690ced10f80a4dddb8bc5a8c723155ea08c718e2a0c1d653bb3120eff7a61866",
+    "dmsp_2005_F16": "8b06465c2811c0ba61ac540b80de85760bf28f4b69f2f7f7d5b517e05a820720",
+    "dmsp_2006_F16": "f924608eae04a86ee63e9537792a83dbc00990b3ad07d3b4a4fd6ee98028cf0f",
+    "dmsp_2007_F16": "6a79ea4bc98f9c0994df42648491605131b1ca835d40465d39630f4a024db075",
+    "dmsp_2008_F16": "587f6f344e8f5ef49daa5aeea44e260c458f0c6b8c7552f31541ae660aeacdb5",
+    "dmsp_2009_F16": "c816f8999a78690eff8275ac5798390dc7e3f80ea2652be39d8a70a03ce9d46f",
+    "dmsp_2010_F18": "7110ab5211f45d3cddfb6b9e8913a3c4c443370856802215945eea093ddd637b",
+    "dmsp_2011_F18": "6ae579940f4342cebb54ea8dac7af161b43c3131ba0f5ca3b129c5dce8cd675f",
+    "dmsp_2012_F18": "9eb91cd48d6c1fb43be98953a7204c1634c171a7502dcfe9cd8aae47d5ead8cf",
+    "dmsp_2013_F18": "b52747a3c40326409b16cee2dbef1e26a18fc2f8569e42eea6663906d2e0fe6a"
+  },
+  "monthly_audit_sha256": "3b32e8ea5433a3e3ae9b961d656006e3c3a05a2e4854b25000b2c74be954287e",
+  "annual_checks": [
+    {
+      "series": "dmsp_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1870.0,
+          "production_sum": 1870.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1971.0,
+          "production_sum": 1971.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2213.0,
+          "production_sum": 2213.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2949.0,
+          "production_sum": 2949.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3254.0,
+          "production_sum": 3254.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3919.0,
+          "production_sum": 3919.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3636.0,
+          "production_sum": 3636.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3911.0,
+          "production_sum": 3911.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4266.0,
+          "production_sum": 4266.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4425.0,
+          "production_sum": 4425.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4958.0,
+          "production_sum": 4958.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4853.0,
+          "production_sum": 4853.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5033.0,
+          "production_sum": 5033.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4825.0,
+          "production_sum": 4825.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4813.0,
+          "production_sum": 4813.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5262.0,
+          "production_sum": 5262.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5358.0,
+          "production_sum": 5358.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 133,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5269.0,
+          "production_sum": 5269.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 133,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5461.0,
+          "production_sum": 5461.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 133,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5292.0,
+          "production_sum": 5292.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5730.0,
+          "production_sum": 5730.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6104.0,
+          "production_sum": 6104.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5159.0,
+          "production_sum": 5159.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5427.0,
+          "production_sum": 5427.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5432.0,
+          "production_sum": 5432.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5666.0,
+          "production_sum": 5666.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5776.0,
+          "production_sum": 5776.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5945.0,
+          "production_sum": 5945.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5523.0,
+          "production_sum": 5523.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5479.0,
+          "production_sum": 5479.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5889.0,
+          "production_sum": 5889.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6542.0,
+          "production_sum": 6542.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6614.0,
+          "production_sum": 6614.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 418.4979174658656,
+          "production_sum": 418.4979174658656
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 434.07708653993905,
+          "production_sum": 434.07708653993905
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 579.9317206703126,
+          "production_sum": 579.9317206703126
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 794.7548142652959,
+          "production_sum": 794.7548142652959
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1062.4790184684098,
+          "production_sum": 1062.4790184684098
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1313.377910912037,
+          "production_sum": 1313.377910912037
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1170.4475620137528,
+          "production_sum": 1170.4475620137528
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1348.5202727280557,
+          "production_sum": 1348.5202727280557
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1409.4666947573423,
+          "production_sum": 1409.4666947573423
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1545.9439352331683,
+          "production_sum": 1545.9439352331683
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1823.9682952830335,
+          "production_sum": 1823.9682952830335
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2040.894155564718,
+          "production_sum": 2040.894155564718
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1772.3323533370276,
+          "production_sum": 1772.3323533370276
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1885.6751329452673,
+          "production_sum": 1885.6751329452673
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1874.1516784941778,
+          "production_sum": 1874.1516784941778
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2196.363165200979,
+          "production_sum": 2196.363165200979
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2214.420254393015,
+          "production_sum": 2214.420254393015
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2436.286831733567,
+          "production_sum": 2436.286831733567
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2498.2385948449373,
+          "production_sum": 2498.2385948449373
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2560.994162584222,
+          "production_sum": 2560.994162584222
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2755.63430932723,
+          "production_sum": 2755.63430932723
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3046.9554945230484,
+          "production_sum": 3046.9554945230484
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3087.7651147842407,
+          "production_sum": 3087.7651147842407
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3105.711374282837,
+          "production_sum": 3105.711374282837
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3270.067741394043,
+          "production_sum": 3270.067741394043
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3211.5918768644333,
+          "production_sum": 3211.5918768644333
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3111.4600009918213,
+          "production_sum": 3111.4600009918213
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2858.0100046396255,
+          "production_sum": 2858.0100046396255
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2688.9249984025955,
+          "production_sum": 2688.9249984025955
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 475,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2531.8999985456467,
+          "production_sum": 2531.8999985456467
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 478,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3013.290006875992,
+          "production_sum": 3013.290006875992
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 479,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3553.7399883270264,
+          "production_sum": 3553.7399883270264
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 479,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3794.175013065338,
+          "production_sum": 3794.175013065338
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 479,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3702.834990978241,
+          "production_sum": 3702.834990978241
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3534.546706676483,
+          "production_sum": 3534.546706676483
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4125.495950430632,
+          "production_sum": 4125.495950430632
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3972.8252688646317,
+          "production_sum": 3972.8252688646317
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4143.0744779109955,
+          "production_sum": 4143.0744779109955
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4248.437768369913,
+          "production_sum": 4248.437768369913
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4279.076271057129,
+          "production_sum": 4279.076271057129
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4114.889521121979,
+          "production_sum": 4114.889521121979
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3929.1365451812744,
+          "production_sum": 3929.1365451812744
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3629.6521015763283,
+          "production_sum": 3629.6521015763283
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3299.2588656544685,
+          "production_sum": 3299.2588656544685
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3932.722591638565,
+          "production_sum": 3932.722591638565
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5027.829523742199,
+          "production_sum": 5027.829523742199
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5268.78419649601,
+          "production_sum": 5268.78419649601
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5420.50904160738,
+          "production_sum": 5420.50904160738
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1992,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1870.0,
+          "production_sum": 1870.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1993,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1971.0,
+          "production_sum": 1971.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2213.0,
+          "production_sum": 2213.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2630.0,
+          "production_sum": 2630.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1995,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2949.0,
+          "production_sum": 2949.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1996,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3254.0,
+          "production_sum": 3254.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3813.0,
+          "production_sum": 3813.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4175.0,
+          "production_sum": 4175.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4339.0,
+          "production_sum": 4339.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3199.0,
+          "production_sum": 3199.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2952.0,
+          "production_sum": 2952.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3211.0,
+          "production_sum": 3211.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3588.0,
+          "production_sum": 3588.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3746.0,
+          "production_sum": 3746.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4265.0,
+          "production_sum": 4265.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4185.0,
+          "production_sum": 4185.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4006.0,
+          "production_sum": 4006.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4017.0,
+          "production_sum": 4017.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4135.0,
+          "production_sum": 4135.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3606.0,
+          "production_sum": 3606.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3900.0,
+          "production_sum": 3900.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3935.0,
+          "production_sum": 3935.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4149.0,
+          "production_sum": 4149.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4083.0,
+          "production_sum": 4083.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4453.0,
+          "production_sum": 4453.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3855.0,
+          "production_sum": 3855.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4188.0,
+          "production_sum": 4188.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5027.0,
+          "production_sum": 5027.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2008,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5147.0,
+          "production_sum": 5147.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2009,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5382.0,
+          "production_sum": 5382.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2010,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6321.0,
+          "production_sum": 6321.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2011,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5749.0,
+          "production_sum": 5749.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2012,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5730.0,
+          "production_sum": 5730.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2013,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 141,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6104.0,
+          "production_sum": 6104.0
+        }
+      ]
+    }
+  ],
+  "monthly_checks": [
+    {
+      "period": "2026-01",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5173.310000061989,
+          "production_sum": 5173.310000061989
+        }
+      ]
+    },
+    {
+      "period": "2026-02",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5364.210002601147,
+          "production_sum": 5364.210002601147
+        }
+      ]
+    },
+    {
+      "period": "2026-03",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6169.4199976325035,
+          "production_sum": 6169.4199976325035
+        }
+      ]
+    },
+    {
+      "period": "2026-04",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6074.179995834827,
+          "production_sum": 6074.179995834827
+        }
+      ]
+    },
+    {
+      "period": "2026-05",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5260.509996473789,
+          "production_sum": 5260.509996473789
+        }
+      ]
+    },
+    {
+      "period": "2026-06",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5092.7799998521805,
+          "production_sum": 5092.7799998521805
+        }
+      ]
+    },
+    {
+      "period": "2026-07",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 631.3600043654442,
+          "production_sum": 631.3600043654442
+        }
+      ]
+    },
+    {
+      "period": "2026-08",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 829.9099959135056,
+          "production_sum": 829.9099959135056
+        }
+      ]
+    },
+    {
+      "period": "2026-09",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4915.8800011873245,
+          "production_sum": 4915.8800011873245
+        }
+      ]
+    },
+    {
+      "period": "2026-10",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5344.350013196468,
+          "production_sum": 5344.350013196468
+        }
+      ]
+    },
+    {
+      "period": "partial-year",
+      "checks": [
+        {
+          "region_id": "historical-pc-daman-diu-2004:U04:1",
+          "checked_pixels": 546,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5431.724180745743,
+          "production_sum": 5431.724180745743
+        }
+      ]
+    }
+  ],
+  "monthly_temporal_check": {
+    "sampled_pixels": 4096,
+    "differing_values": 0,
+    "reference": "Separate stacked month-by-pixel weighted reduction"
+  },
+  "csv_parquet_roundtrip": "passed",
+  "new_geometry_regions": 1,
+  "unchanged_editions_rebuilt": 0,
+  "boundaries": [
+    {
+      "file": "india-pc-daman-diu-2004-research.geojson",
+      "sha256": "49a7268461df50027ba5807486f66aefc1f2ccf7c2a6fc5fe4a4d39b42e88fba",
+      "bytes": 40052,
+      "format": "GeoJSON",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/india-pc-daman-diu-2004-research.geojson"
+    },
+    {
+      "file": "india-pc-daman-diu-2004-research.parquet",
+      "sha256": "d8bb5bd86acf6fc429099d4cb41e7980f31b8e6df806d4131c01de5fb52ac400",
+      "bytes": 36563,
+      "format": "GeoParquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/india-pc-daman-diu-2004-research.parquet"
+    }
+  ],
+  "files": [
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-daman-diu-2004",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-daman-diu-2004_dmsp.csv",
+      "bytes": 12349,
+      "sha256": "52cb8398da0f8f0704cf4f651e45563dada10a76109a490b15d510089c2dca4d",
+      "rows": 34,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/nightlights_historical-pc-daman-diu-2004_dmsp.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-daman-diu-2004",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-daman-diu-2004_dmsp.parquet",
+      "bytes": 17273,
+      "sha256": "344680e3327ea4fe8446b1b9e2b15c354305bebbd7107e82e410e392fc677beb",
+      "rows": 34,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/nightlights_historical-pc-daman-diu-2004_dmsp.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-daman-diu-2004",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-daman-diu-2004_viirs.csv",
+      "bytes": 4699,
+      "sha256": "60daaceb5f508940a4b9026ed865a2f1ed73bcd53d489104a2977cea1551e856",
+      "rows": 14,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/nightlights_historical-pc-daman-diu-2004_viirs.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-daman-diu-2004",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-daman-diu-2004_viirs.parquet",
+      "bytes": 15724,
+      "sha256": "8a7973f4c317b31c59cf473d488e1c4189619cb0bd31f1bc21db901865f93944",
+      "rows": 14,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/nightlights_historical-pc-daman-diu-2004_viirs.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-daman-diu-2004",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-daman-diu-2004_harmonized.csv",
+      "bytes": 15072,
+      "sha256": "db46998b5ad44ce8c1d16cca0d8119c51b23cff3455c90d13b07f0e3439c4786",
+      "rows": 34,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/nightlights_historical-pc-daman-diu-2004_harmonized.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-daman-diu-2004",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-daman-diu-2004_harmonized.parquet",
+      "bytes": 22826,
+      "sha256": "e1a5a844a3908e4e42d455c8345afd64fc30dbac480ac120b1ec5deae10bb923",
+      "rows": 34,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/nightlights_historical-pc-daman-diu-2004_harmonized.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-daman-diu-2004",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-daman-diu-2004_viirs-monthly-2026.csv",
+      "bytes": 4990,
+      "sha256": "60597b931660d8de0575f5831175918d463340c41109759479bf5995dbd6ba1f",
+      "rows": 10,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/nightlights_historical-pc-daman-diu-2004_viirs-monthly-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-daman-diu-2004",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-daman-diu-2004_viirs-monthly-2026.parquet",
+      "bytes": 19654,
+      "sha256": "35d3549a81f942fa4ce911a52364f7e528c3d12fa7b015f1318cac6af0edf925",
+      "rows": 10,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/nightlights_historical-pc-daman-diu-2004_viirs-monthly-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-daman-diu-2004",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-daman-diu-2004_viirs-partial-2026.csv",
+      "bytes": 946,
+      "sha256": "e13eeab9a86226e1aaa7bd1d5fb2058a587a707978622843a26c12c8c90f44e0",
+      "rows": 1,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/nightlights_historical-pc-daman-diu-2004_viirs-partial-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-daman-diu-2004",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-daman-diu-2004_viirs-partial-2026.parquet",
+      "bytes": 19197,
+      "sha256": "0f8579ba3f3f7f95d5b070f68e311a82a45e5b662157cfe6ec7e1403121dd848",
+      "rows": 1,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-daman-diu-2026-11/nightlights_historical-pc-daman-diu-2004_viirs-partial-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    }
+  ]
+}

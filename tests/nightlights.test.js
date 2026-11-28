@@ -73,8 +73,8 @@ test('each usable boundary has all five products in CSV and Parquet', () => {
   const files = read('downloads.json');
   const editions = read('boundary-editions.json').editions;
   const products = ['dmsp', 'viirs', 'harmonized', 'viirs-monthly-2026', 'viirs-partial-2026'];
-  assert.equal(editions.filter(e => e.available).length, 26);
-  assert.equal(files.length, 260);
+  assert.equal(editions.filter(e => e.available).length, 27);
+  assert.equal(files.length, 270);
   const keys = files.map(f => [f.boundary_edition, f.product, f.file.split('.').at(-1)].join('|'));
   assert.equal(new Set(keys).size, files.length);
   for (const edition of editions) {
@@ -186,4 +186,36 @@ test('Goa adds only reviewed research data and preserves all 250 previous record
     assert.equal(check.bytes, file.bytes);
     assert.equal(check.credentials_used, false);
   }
+});
+
+test('Daman and Diu includes reviewed detached territory and preserves all 260 previous files', () => {
+  const evidence = path.join(root, 'data/electoral/historical-review/daman-diu-2004');
+  const previous = JSON.parse(fs.readFileSync(path.join(evidence, 'baseline-downloads.json'), 'utf8'));
+  const current = read('downloads.json');
+  assert.equal(previous.length, 260);
+  assert.deepEqual(current.slice(0, 260), previous);
+  const added = current.filter(f => f.boundary_edition === 'historical-pc-daman-diu-2004');
+  assert.equal(added.length, 10);
+  const report = read('daman-diu-verification.json');
+  assert.equal(report.publication_gate, 'passed_for_approximate_research_use');
+  assert.equal(report.new_geometry_regions, 1);
+  assert.equal(report.unchanged_editions_rebuilt, 0);
+  assert.equal(report.independent_annual_polygon_checks, 115);
+  assert.equal(report.independent_monthly_and_partial_checks, 11);
+  assert.equal(report.geometry_review.components.length, 4);
+  assert.equal(report.geometry_review.boundary_samples.length, 66);
+  assert.deepEqual(report.geometry_review.simbor_coastal_polygons_covered, [7084, 7085, 7086, 7087, 7088, 7089, 7090]);
+  const remote = read('daman-diu-public-verification.json');
+  assert.equal(remote.all_checks_passed, true);
+  assert.equal(remote.files, 32);
+  for (const file of [...report.boundaries, ...added]) {
+    const check = remote.checks.find(c => c.url === file.url);
+    assert.ok(check);
+    assert.equal(check.sha256, file.sha256);
+    assert.equal(check.bytes, file.bytes);
+    assert.equal(check.credentials_used, false);
+  }
+  const sensitivity = read('daman-diu-footprint-sensitivity.json');
+  assert.equal(sensitivity.rows, 126);
+  assert.equal(sensitivity.old_regions_recomputed, 0);
 });

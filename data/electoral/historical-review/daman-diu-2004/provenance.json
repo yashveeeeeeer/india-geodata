@@ -1,0 +1,196 @@
+{
+  "checked_on": "2026-11-29",
+  "edition": "historical-pc-daman-diu-2004",
+  "scope": "One approximate research extent for the 2004 Daman & Diu PC identity. Later SOI district geometry includes tidal and water areas. It is not an exact 2004 shoreline, land-only mask, or certified boundary.",
+  "inputs": {
+    "source-districts.parquet": {
+      "sha256": "de6cd77aa0ea5bbfa67e1f9233f283411a309dd57e065313ff35577d8132115b",
+      "source_file": "districts/SOI_Districts.parquet",
+      "source_sha256": "adcd7d176fe32c41a6fd154432b674a848682ae405056c6e35c271c192889568",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/districts/SOI_Districts.parquet",
+      "terms": "Publisher mirror CC0; retain Survey of India or Bharatmaps/Parivesh source attribution"
+    },
+    "source-fort.parquet": {
+      "sha256": "1678cb69fe4d35f7a0b359d1c36ad6777997ca2ebee5abd9a0b01eaea6dc9633",
+      "source_file": "coastal/Bharatmaps_Parivesh_CRZ_Regulatory_Zones.parquet",
+      "source_sha256": "3ff83da5e3acf43b22df2a0c3dc82a0206e486c62b50b39b7f0e9cfab0379c25",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/Bharatmaps_Parivesh_CRZ_Regulatory_Zones.parquet",
+      "terms": "Publisher mirror CC0; retain Survey of India or Bharatmaps/Parivesh source attribution"
+    },
+    "reference-simbor-coast.parquet": {
+      "sha256": "a2545fff01935eee92cc18128dd1eeff0fa61a789d32400bac18efaa1b2d8976",
+      "source_file": "coastal/Bharatmaps_Parivesh_CRZ_Regulatory_Zones.parquet",
+      "source_sha256": "3ff83da5e3acf43b22df2a0c3dc82a0206e486c62b50b39b7f0e9cfab0379c25",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/Bharatmaps_Parivesh_CRZ_Regulatory_Zones.parquet",
+      "terms": "Publisher mirror CC0; retain Survey of India or Bharatmaps/Parivesh source attribution"
+    },
+    "reference-datameet.parquet": {
+      "sha256": "e34c5c69bdcee7c8a9ad3905bfadf7db5260ccba08b3811baa8288ae7d400e0f",
+      "source_url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+      "terms": "DataMeet CC BY-SA 2.5 India; comparison only, not included in the derivative"
+    },
+    "membership.csv": {
+      "sha256": "808c8010575b0f183012e53d73ea4de688c39f5c5d05b3753774b8d7965f1792"
+    },
+    "map-grid-controls.json": {
+      "sha256": "2ec5e19a6761961bbe45592861e50382f10485b988f5ee5ad48f597034513b92"
+    },
+    "map-boundary-samples.json": {
+      "sha256": "6f581140e4f1c0882bdcd32f6b75b1016f544a65fe49c12282cf9edd6008c320"
+    },
+    "named-location-evidence.json": {
+      "sha256": "277303a380b55191e278f80985cbc4ceacb9c5220b043e27a697f4b58fbac99f"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/07/202607081363482468.pdf",
+      "bytes": 1189095,
+      "sha256": "845316dcd5cb8e8f72bad59bc04cf67ec437aed376b1d8d75b99c7a0eff19cfe",
+      "id": "DD01",
+      "physical_pages": [
+        1
+      ],
+      "edition": "June 2026"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/07/202607081707936397.pdf",
+      "bytes": 985952,
+      "sha256": "52597dbd943ef55af513fb5bf6b79a8da63092a184be6dfb513cad3f03b61527",
+      "id": "DD02",
+      "physical_pages": [
+        1
+      ],
+      "edition": "June 2026"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/07/202607081336256117.pdf",
+      "bytes": 2690317,
+      "sha256": "68cd1c3523ceaf88f9f3e895d7c8b624ca66395c8dd4e413f7b9480ff1cba694",
+      "id": "DD03",
+      "physical_pages": [
+        1
+      ],
+      "edition": "June 2026"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/07/20260708936546967.pdf",
+      "bytes": 1277870,
+      "sha256": "23b547f79e6be69743a5852844e2b726543fbb15694b3de4e15c8ba58b8a4013",
+      "id": "DD04",
+      "physical_pages": [
+        1
+      ],
+      "edition": "June 2026"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/07/202607081585652355.pdf",
+      "bytes": 1790272,
+      "sha256": "59b25ac590e994247fd30444f92aa2460e046dbc82e9f00cd0e6c551be8835dd",
+      "id": "DD05",
+      "physical_pages": [
+        1
+      ],
+      "edition": "June 2026"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/07/20260708551846612.pdf",
+      "bytes": 2230549,
+      "sha256": "7ffd21319fd2b95eb318ce4526b9f53aad10af93cbe7d04b17475d363a1994c7",
+      "id": "DD06",
+      "physical_pages": [
+        1
+      ],
+      "edition": "June 2026"
+    },
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/07/20260708460041806.pdf",
+      "bytes": 1940320,
+      "sha256": "db7092f87af527af62c84029e78255df1ae23f9c4d93b354d37914f542eb9f98",
+      "id": "DD07",
+      "physical_pages": [
+        1
+      ],
+      "edition": "June 2026"
+    },
+    {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/367/download/1116/DH_2011_2501_PART_B_DCHB_DIU.pdf",
+      "sha256": "c3ad4f1ba1500191871559434fa2d515c7d5b9c12b11ed29dd8c1d348cbe7372",
+      "bytes": 4596404,
+      "id": "diu-2011",
+      "physical_pages": [
+        3,
+        19
+      ],
+      "evidence": "District map and unchanged district/taluka jurisdiction during 2001-2011"
+    },
+    {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/365/download/1108/DH_2011_2502_PART_B_DCHB_DAMAN.pdf",
+      "sha256": "7aa95a8f173e15eb195ca4b484ab751bb8a9364318467e5cd23f9c4818edb03c",
+      "bytes": 4498528,
+      "id": "daman-2011",
+      "physical_pages": [
+        3,
+        19
+      ],
+      "evidence": "District map and unchanged district/taluka jurisdiction during 2001-2011"
+    },
+    {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/21/download/19/AA_2011_Daman_Diu_Dadra_Nagar_Haveli.pdf",
+      "sha256": "6d9cd263adafc4b6ffd6800163aa27d558b914220f9108b786de3e8c52db5d97",
+      "bytes": 11143323,
+      "id": "dd-atlas-2011",
+      "physical_pages": [
+        21,
+        23
+      ],
+      "evidence": "Diu/Simbor and Daman maps"
+    },
+    {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27707/download/30876/DH_25_2001_DAM.pdf",
+      "bytes": 3269321,
+      "sha256": "6768362b1f98caaaefdc2f34c0264c35e6e4657d6de01db090349481b319666a",
+      "id": "daman-diu-2001",
+      "physical_pages": [
+        2,
+        3,
+        35
+      ]
+    },
+    {
+      "id": "reorganisation-act-1987",
+      "url": "https://bombayhighcourt.gov.in/bhc/libweb/legislation/actc/1987.18.pdf",
+      "physical_pages": [
+        4,
+        5
+      ],
+      "access": "Read from official public PDF in web source; local download unavailable",
+      "evidence": "Sections 4 and 9 identify the two districts and the single whole-UT PC; effective 30 May 1987."
+    }
+  ],
+  "roster_evidence": {
+    "title": "ECI General Elections 2004, Volume I, List of Successful Candidates",
+    "pdf_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIsoA%2BXCXZnG6uydEggnVRZmGUymXljx52Ks9I6%2FE0G%2Bvsy%2FPaobJQQ78Lxwa6Q%2FNsnhE64UeF0L0Zo5BluaLP%2BtUpyGVFqMTjZoK%2FJnG4EEj",
+    "sha256": "62e99a3a663c6c908a64bb27a5e7c6a58d297b3b6d14aa0ae88a8e61a7c9e917",
+    "method": "Daman & Diu is U04 PC 1 in the ECI 2004 successful-candidate roster.",
+    "physical_pages_used": [
+      100
+    ]
+  },
+  "method": {
+    "districts": "Union the unchanged DAMAN and DIU source district geometries. The DIU row has a main Diu/Ghoghla component and two generalized Simbor components.",
+    "fort": "Union the existing coastal CRZ_Poly objectid 7088 for the Simbor fort islet. It protrudes by up to about 13 metres beyond the generalized district outline. No tracing, coordinate shift, buffer expansion or fitted area target.",
+    "reference_inventory": "Seven existing small coastal polygons 7084-7090 check Simbor land coverage. All except part of 7088 already fall inside the district envelope. These polygons are filed under Gujrat in the coastal archive; that tag does not establish electoral membership.",
+    "historical_identity": "1987 Act sections 4/9, 2004 ECI roster and 2001/2011 Census jurisdiction notes. Only the 2004 identity is claimed; all nightlight years use the same later research geometry.",
+    "coastal_definition": "Retain the SOI administrative envelope, including its tidal foreshore and generalized channels. The large Daman discrepancy against DataMeet is chiefly coastal extent, not a uniform coordinate displacement."
+  },
+  "terms": "Derivative retains publisher mirror CC0 terms and attribution to Survey of India, Bharatmaps/Parivesh and ramSeraph. Source-specific raster terms remain applicable. DataMeet comparison is separate and retains CC BY-SA 2.5 India.",
+  "limitations": [
+    "Survey date of the source vectors is not established. A 2004 identity does not make this a 2004 shoreline.",
+    "SOI/Census/CZMP materials can share base-map lineage. Separate checks are not an independent land survey.",
+    "Map samples test selected boundary positions, not every vertex. Manual image reading adds approximately 35-90 metres of uncertainty.",
+    "Daman includes a wider tidal foreshore than DataMeet. Diu and Simbor envelopes include generalized water/channel areas; do not use as a precise land-area or cadastral mask.",
+    "The published Simbor fort point lies slightly outside the mapped coastal polygon. Record its distance, without moving either the point or polygon.",
+    "Exact historical shoreline, legal marine jurisdiction, and certified positional accuracy are not established."
+  ]
+}
