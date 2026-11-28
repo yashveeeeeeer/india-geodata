@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/main.css?v=16">
+  {% if page.url contains "/projects/district-to-ac/" or page.url contains "/nightlights/" %}<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/methods.css?v=1">{% endif %}
   {% if page.url contains "/projects/air-quality/" %}<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/aq.css?v={{ site.time | date: '%s' }}">
   <link rel="preload" as="fetch" crossorigin="anonymous" href="{{ site.baseurl }}/maps/data/states.topo.json">{% endif %}
@@ -27,6 +28,7 @@
           <a href="{{ site.baseurl }}/projects/">Projects<svg class="nav-caret" width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
           <span class="nav-drop-menu">
             <a href="{{ site.baseurl }}/projects/air-quality/">Air Quality</a>
+            <a href="{{ site.baseurl }}/projects/district-to-ac/">District to AC</a>
           </span>
         </span>
         <a href="{{ site.baseurl }}/about">About</a>

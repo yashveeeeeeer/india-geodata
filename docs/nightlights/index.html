@@ -1,0 +1,47 @@
+---
+layout: default
+title: Nightlights by district and constituency
+description: "Download native DMSP, native VIIRS and harmonized nightlights for fixed district, assembly and parliamentary boundaries."
+permalink: /nightlights/
+---
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/electoral.css">
+<section class="electoral-page container">
+  <a href="{{ site.baseurl }}/#remote-sensing">&larr; All datasets</a>
+  <h1>Nightlights by boundary</h1>
+  <p>Annual data on fixed boundary editions. Choose a geography and satellite product.</p>
+
+  <div id="nightlightsPicker" hidden>
+    <div class="boundary-filters">
+      <label>Geography<select id="nightlightsGeography"><option value="ac">Assembly (AC)</option><option value="pc">Parliamentary (PC)</option><option value="district">District</option></select></label>
+      <label>Product<select id="nightlightsProduct"><option value="harmonized">Harmonized: Li + Chen</option><option value="dmsp">Original DMSP</option><option value="viirs">Original VIIRS</option></select></label>
+      <label>Format<select id="nightlightsFormat"><option value="csv">CSV</option><option value="parquet">Parquet</option></select></label>
+    </div>
+    <div class="boundary-selection" aria-live="polite">
+      <h2 id="nightlightsTitle"></h2>
+      <p id="nightlightsBoundary"></p>
+      <p id="nightlightsCaution" class="boundary-caution"></p>
+      <p id="nightlightsTerms"></p>
+      <div class="boundary-download"><a id="nightlightsDownload" class="btn btn-download">Download</a><span id="nightlightsSize"></span></div>
+      <details><summary>File checks</summary><p id="nightlightsRows"></p><p class="boundary-checksum">SHA-256: <code id="nightlightsChecksum"></code></p></details>
+    </div>
+  </div>
+  <p id="nightlightsLoading">Loading the download index.</p>
+
+  <details class="boundary-reference">
+    <summary>What each product contains</summary>
+    <ul>
+      <li><strong>DMSP:</strong> EOG stable lights in digital numbers. Satellite-year composites remain separate. Native DMSP has saturation and calibration limits.</li>
+      <li><strong>VIIRS:</strong> EOG annual masked average radiance. The 2012 file covers April to December. Source versions and periods are recorded in the files.</li>
+      <li><strong>Harmonized:</strong> Li's DMSP-like series (1992–2024) and Chen's VIIRS-like series (1992–2025) in separate columns. These are two scales, not one spliced series. Chen's pre-2013 values are modelled; Li's post-2013 values are converted.</li>
+    </ul>
+    <p>Means describe source pixels whose centres fall inside each polygon. Pixels without observations are excluded. Sums add their values; they are not measures of radiant flux. Keep a single product and boundary edition when comparing years. Blank cells mean unavailable or excluded data.</p>
+  </details>
+  <details class="boundary-reference">
+    <summary>Boundary editions and limits</summary>
+    <p>Districts use DataMeet's Census 2011 geography: 640 district codes and an extra unassigned code 0 feature. ACs use the incomplete Susewind 2014 reference edition; Sangha is excluded as non-territorial. PCs use the full DataMeet 2019 file, with 543 polygons. Years in the panel do not change these boundaries.</p>
+    <p>Invalid geometry is repaired in prepared copies. Source maps have coverage and positional limitations. <a href="{{ site.baseurl }}/electoral/">Download boundary versions</a> or see the <a href="{{ site.baseurl }}/projects/district-to-ac/">district-to-AC methods project</a>.</p>
+  </details>
+  <p><a href="validation.json">Validation report</a> · <a href="viirs-source-verification.json">VIIRS source checks</a> · <a href="sources.json">Source files</a> · <a href="downloads.json">Download index</a> · <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/data/remote-sensing/nightlights-boundaries">Methods, code and terms</a></p>
+  <noscript><p>Use the <a href="downloads.json">download index</a> to find every file without JavaScript.</p></noscript>
+</section>
+<script src="{{ site.baseurl }}/assets/js/nightlights.js"></script>

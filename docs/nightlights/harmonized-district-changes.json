@@ -1,0 +1,44 @@
+{
+  "other_district_li_sums_unchanged": true,
+  "other_district_chen_max_absolute_change": 0.004999999999999893,
+  "other_district_chen_changes_within_old_rounding": true,
+  "alwar_checks": [
+    {
+      "series": "dmsp_like",
+      "year": 2004,
+      "district_id": 104,
+      "sums": {
+        "old_label_grid": 68014.0,
+        "raw_single_polygon": 68096.0,
+        "repaired_polygon": 68096.0
+      },
+      "source_polygon_valid": true,
+      "pixels_changed_by_repair": 0,
+      "pixels_lost_to_other_labels": 6,
+      "new_panel_sum": 68096.0,
+      "old_panel_sum": 68014.0
+    },
+    {
+      "series": "viirs_like",
+      "year": 2004,
+      "district_id": 104,
+      "sums": {
+        "old_label_grid": 10628.29729747882,
+        "raw_single_polygon": 10684.564109648745,
+        "repaired_polygon": 10684.564109648745
+      },
+      "source_polygon_valid": true,
+      "pixels_changed_by_repair": 0,
+      "pixels_lost_to_other_labels": 26,
+      "new_panel_sum": 10684.564109648745,
+      "old_panel_sum": 10628.3
+    }
+  ],
+  "input_sha256": {
+    "nightlights_dmsp_viirs_district_panel.csv": "30f5648f17519d6335f1af68f0bcbd8a9efdee64808892da6f5f05ac051ad64e",
+    "nightlights_district_harmonized.parquet": "95444f7c79e84a88007b1ea90b73f05dcccfacb3b233f4462d60db694b442886",
+    "Harmonized_DN_NTL_2004_calDMSP.tif": "376af27e6a3cd730876db71f0b89826ca2205eb95338ed7c1af2fb768a9ed9d1",
+    "2004_Version2.zip": "eb25958e9713dec9d941ede68c8713d6b980c3d8f77c6dbd2832aa904439f4ce"
+  },
+  "code_sha256": "cf7d23cb051e1e87c8845ed790545de674928ddea6062fa75b691316a08f2d85"
+}

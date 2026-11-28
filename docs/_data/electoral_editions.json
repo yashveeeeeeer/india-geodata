@@ -10,8 +10,8 @@
       "vintage": "2014 election reference; not a 2014 delimitation",
       "source_url": "https://doi.org/10.4119/unibi/2674065",
       "license": "CC BY-NC-SA 4.0",
-      "caution": "Incomplete coverage; some invalid polygons.",
-      "details": "2014 is the election reference. State names and codes belong to this edition. The AC conversion notes list 16 lost seats; additional coverage gaps exist. PC conversion has 540 features, not 543.",
+      "caution": "Incomplete coverage; Sangha polygon is non-territorial.",
+      "details": "2014 is the election reference. State names and codes belong to this edition. The AC conversion notes list 16 lost seats; additional coverage gaps exist. PC conversion has 540 features, not 543. The source assigns a land polygon to Sangha in Sikkim, a non-territorial seat; exclude that polygon from area and raster calculations.",
       "downloads": [
         {
           "format": "GeoParquet",

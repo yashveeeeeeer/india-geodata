@@ -1,0 +1,22 @@
+# Keep verification code stable across Windows and Unix checkouts.
+requirements-constituency-data.txt text eol=lf
+scripts/build-boundary-nightlights.py text eol=lf
+scripts/constituency_data.py text eol=lf
+scripts/district-to-ac.py text eol=lf
+scripts/export-viirs-verification.js text eol=lf
+scripts/fetch-nightlights-sources.py text eol=lf
+scripts/mask-boundary-viirs.py text eol=lf
+scripts/package-boundary-nightlights.py text eol=lf
+scripts/prepare-constituency-boundaries.py text eol=lf
+scripts/verify-district-to-ac.py text eol=lf
+scripts/verify-earthengine-viirs.py text eol=lf
+scripts/verify-eog-viirs.py text eol=lf
+scripts/verify-harmonized-district-changes.py text eol=lf
+
+# Preserve generated data and report bytes, including their recorded hashes.
+data/remote-sensing/nightlights-boundaries/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/nightlights/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/nightlights/SHA256SUMS.txt -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/projects/district-to-ac/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/projects/district-to-ac/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/projects/district-to-ac/*.parquet -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

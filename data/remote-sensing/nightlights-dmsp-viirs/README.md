@@ -1,6 +1,8 @@
 # District-Level Nighttime Lights, DMSP + VIIRS Harmonized (1992–2025)
 
-A long district-by-year panel of nighttime lights for **641 Census 2011 districts**, **1992 to 2025**.
+The [current audited download](https://yashveeeeeeer.github.io/india-geodata/nightlights/) includes district, AC and parliamentary panels, source checks and explicit observation coverage. This earlier file is retained for reproducibility. Its single-label rasterization removes overlapping pixels from Alwar, and its Chen sums are rounded to two decimals.
+
+A long district-by-year panel of nighttime lights for **640 Census 2011 district codes plus unassigned code 0**, **1992 to 2025**.
 
 Two satellites have measured night lights over India. **DMSP-OLS** covers 1992–2013. **VIIRS** covers 2012 onward. Their numbers are on different scales, so they cannot be joined as they are. One has to be converted to look like the other.
 
@@ -9,7 +11,7 @@ Two published datasets do this, in opposite directions. This panel puts both sid
 | Columns | Scale | Years | How the years were made |
 |---|---|---|---|
 | `dmsp_like_*` | DMSP digital number, 0–63, ~1 km pixels | 1992–2024 | **1992–2013:** real DMSP, calibrated so the satellites match each other. **2014–2024:** VIIRS converted to the DMSP scale. (Li et al. 2020) |
-| `viirs_like_*` | VIIRS radiance, nW/cm²/sr, ~500 m pixels | 1992–2025 | **2013–2025:** from VIIRS. **1992–2012:** estimated from DMSP by a deep-learning model trained where the two satellites overlap. (Chen et al. 2021, Version 2) |
+| `viirs_like_*` | VIIRS radiance, nW/cm²/sr, ~500 m pixels | 1992–2025 | **2013–2025:** from VIIRS. **1992–2012:** estimated from DMSP by a deep-learning model trained where the two satellites overlap. (Chen et al. 2026, Version 2) |
 
 ## Which one to use
 
@@ -22,7 +24,7 @@ For a panel that is mostly 2013 or later, `viirs_like` is the better main series
 
 | File | Format | Size | Description |
 |------|--------|------|-------------|
-| `nightlights_dmsp_viirs_district_panel.csv` | CSV | 2.4 MB | 21,794 rows: 641 districts × 34 years (1992–2025) |
+| `nightlights_dmsp_viirs_district_panel.csv` | CSV | 2.4 MB | 21,794 rows: 641 districts x 34 years (1992–2025) |
 
 ## Columns
 

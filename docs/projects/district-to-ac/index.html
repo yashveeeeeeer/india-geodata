@@ -1,0 +1,44 @@
+---
+layout: default
+title: "District totals to Assembly Constituencies"
+description: "An area crosswalk, reproducible code and a short methods note."
+permalink: /projects/district-to-ac/
+---
+
+<article class="methods-note container">
+  <p class="methods-kicker"><a href="{{ site.baseurl }}/projects/">Projects</a> / Methods note</p>
+  <h1>District totals to Assembly Constituencies</h1>
+  <p class="methods-lead">Estimate AC totals from Census 2011 district data using the area shared by each pair of boundaries.</p>
+  <div class="methods-downloads">
+    <a href="district_to_ac_area_crosswalk.csv">Crosswalk CSV</a>
+    <a href="district_coverage.csv">Coverage CSV</a>
+    <a href="https://github.com/yashveeeeeeer/india-geodata/blob/main/scripts/district-to-ac.py">Code on GitHub</a>
+  </div>
+
+  <h2>What the crosswalk does</h2>
+  <p>A district total does not tell us how its value is distributed within that district. This project supplies an explicit baseline: allocate the total in proportion to polygon area. This is <em>areal interpolation</em>, using the whole district area as the denominator, as in PySAL's <code>allocate_total=False</code> option.<a href="#ref-1" aria-label="Reference 1">[1]</a> It estimates totals for mapped ACs in the Susewind 2014 reference edition. Those boundaries stay fixed across data years; they do not represent every year's election geography.</p>
+
+  <p>We intersect DataMeet's Census 2011 districts with AC polygons in the equal-area projection EPSG:6933, repairing invalid geometry first. Only pairs in the same source-edition state qualify. Land claimed by more than one AC is removed from every competing allocation. If <var>D</var> is a district and <var>A*</var> is the part of an AC with no competing claim:</p>
+  <p class="method-equation"><code>weight[D,A] = area(D ∩ A*) / area(D)</code><br><code>estimated_total[A] = Σ weight[D,A] × district_total[D]</code></p>
+
+  <p>These shares measure mapped area, including water within the polygons; they do not measure population. Uncovered, ambiguous and cross-state intersections remain in a residual, so allocations plus residuals recover the supplied total. Sangha, Sikkim's non-territorial constituency, is excluded. The AC source is incomplete; 185 of 641 district-source features have less than 99% usable coverage. This includes places without assemblies and unassigned code <code>0</code>, which is excluded from input totals. Puducherry AC 029 has no eligible intersection and is absent from the estimates.</p>
+
+  <h2>Use and limits</h2>
+  <p>Use additive quantities, such as counts. For a rate, allocate its numerator and denominator separately and divide the estimates. Do not allocate percentages, medians or regression coefficients as totals. Inputs need Census 2011 district codes, with one row per district for one year. Duplicate IDs, null values and unknown codes are rejected; estimates needing absent district inputs remain blank.</p>
+
+  <p>Uniform density is a strong assumption where towns occupy a small part of a district. Dasymetric methods use supporting information, such as land cover, to model the distribution within source areas.<a href="#ref-2" aria-label="Reference 2">[2]</a> SHRUG works at a finer settlement scale using constituency fragment keys, with population information where available and area shares elsewhere.<a href="#ref-3" aria-label="Reference 3">[3]</a> Those keys and matching population data are needed to reproduce that approach. This area crosswalk does not reproduce SHRUG's estimates.</p>
+
+  <p>The <a href="validation.json">validation report</a> records coverage and conservation. An <a href="verification.json">independent calculation check</a> uses an alternate intersection order and labelled synthetic totals. Tests cover overlapping polygons, uncovered area and missing inputs. These checks establish the calculation's behaviour, not an estimate's empirical accuracy. Where observations are available, aggregate them directly: our <a href="{{ site.baseurl }}/nightlights/">nightlights panels</a> use raster pixels inside each boundary.</p>
+
+  <h2>Run it</h2>
+  <p>Download both CSVs above. Save your totals as <code>district_totals.csv</code>, with columns <code>district_id,total</code>. From the repository root:</p>
+  <pre><code>python -m pip install -r requirements-constituency-data.txt
+python scripts/district-to-ac.py apply --input district_totals.csv --crosswalk district_to_ac_area_crosswalk.csv --coverage district_coverage.csv --value total --output results</code></pre>
+  <p>Outputs are <code>ac_estimates.csv</code> and <code>unallocated_district_values.csv</code>, with Parquet copies and a validation report. <a href="https://github.com/yashveeeeeeer/india-geodata/blob/main/projects/district-to-ac/README.md">Rebuild instructions and source terms</a> accompany the code.</p>
+
+  <ol class="methods-references">
+    <li id="ref-1"><a href="https://pysal.org/tobler/stable/generated/tobler.area_weighted.area_interpolate.html">PySAL Tobler: area interpolation and denominator options.</a></li>
+    <li id="ref-2"><a href="https://doi.org/10.1111/0033-0124.10042">Mennis (2003). Generating Surface Models of Population Using Dasymetric Mapping. <em>The Professional Geographer</em>, 55, 31–42.</a></li>
+    <li id="ref-3"><a href="https://docs.devdatalab.org/SHRUG-Construction-Details/location-identifiers/legislative-constituency-identifiers/">Development Data Lab: SHRUG constituency identifiers, fragment weights and limitations.</a></li>
+  </ol>
+</article>
