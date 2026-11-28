@@ -1,17 +1,17 @@
 ---
 layout: default
-title: "Projects"
-description: "Projects built on India Geodata -- interactive tools and analyses using India's open geospatial data."
+title: "Tools and downloads"
+description: "Make maps, explore air quality, and choose dated geospatial downloads for India."
 permalink: /projects/
 ---
 
 <div class="projects-page">
-  <h1>Projects</h1>
-  <p class="projects-intro">Things built on top of the data in this collection.</p>
+  <h1>Tools and downloads</h1>
+  <p class="projects-intro">Make a map, explore the data, or choose a version to download.</p>
 
-  <a class="project-card" href="{{ site.baseurl }}/projects/district-to-ac/">
-    <h2>District totals to Assembly Constituencies</h2>
-    <p>An area crosswalk, code and a short methods note for estimating AC totals from district data.</p>
+  <a class="project-card" href="{{ site.baseurl }}/maps/">
+    <h2>India Map Maker</h2>
+    <p>Paste or upload values, colour a map, and export it.</p>
   </a>
 
   <a class="project-card" href="{{ site.baseurl }}/projects/air-quality/">
@@ -27,5 +27,35 @@ permalink: /projects/
       <div class="project-stat" title="Days with a full network of 25 or more stations reporting. The rest are the thin early years and a 2025 source gap."><b>{{ aq.covered }}%</b><i>Well covered</i></div>
     </div>
     {%- endif -%}
+  </a>
+
+  <a class="project-card" href="{{ site.baseurl }}/nightlights/">
+    <h2>Nightlights by boundary</h2>
+    <p>Choose a district or constituency edition, satellite product, and file format.</p>
+  </a>
+
+  <a class="project-card" href="{{ site.baseurl }}/projects/district-to-ac/">
+    <h2>District totals to Assembly Constituencies</h2>
+    <p>An area crosswalk, code and a short methods note for estimating AC totals from district data.</p>
+  </a>
+
+  <a class="project-card" href="{{ site.baseurl }}/electoral/">
+    <h2>Electoral boundaries</h2>
+    <p>Choose an Assembly or Parliamentary boundary version, with its source and coverage limits.</p>
+  </a>
+
+  <a class="project-card" href="{{ site.baseurl }}/electoral/results/">
+    <h2>Election results and votes</h2>
+    <p>Download recent and historical results, polling-station votes, and available GIS files.</p>
+  </a>
+
+  <a class="project-card" href="{{ site.baseurl }}/polygons/">
+    <h2>Land use and healthcare</h2>
+    <p>Choose dated land-use, park and healthcare files in CSV or GIS formats.</p>
+  </a>
+
+  <a class="project-card" href="{{ site.baseurl }}/earth-science/">
+    <h2>Glaciers and earthquakes</h2>
+    <p>Choose dated glacier boundaries or earthquake locations, with source notes.</p>
   </a>
 </div>

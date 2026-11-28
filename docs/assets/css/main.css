@@ -152,21 +152,19 @@ main { flex: 1; }
 .hero {
   background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
   color: #fff;
-  padding: 48px 24px 40px;
+  padding: 28px 24px;
   text-align: center;
 }
 .hero-inner { max-width: var(--container-max); margin: 0 auto; }
 .hero h1 { font-size: 2.2rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 8px; }
-.hero-subtitle { font-size: 1.05rem; color: rgba(255,255,255,0.82); max-width: 720px; margin: 0 auto 28px; }
-.hero-stats { display: flex; justify-content: center; gap: 48px; }
-.stat-item { text-align: center; }
-.stat-number { display: block; font-size: 1.8rem; font-weight: 700; color: var(--color-accent); line-height: 1.2; }
-.stat-label { display: block; font-size: 0.78rem; color: rgba(255,255,255,0.65); margin-top: 2px; text-transform: uppercase; letter-spacing: 0.05em; }
+.hero-subtitle { font-size: 1.05rem; color: rgba(255,255,255,0.82); max-width: 720px; margin: 0 auto 10px; }
+.catalog-total { font-size: 0.85rem; color: rgba(255,255,255,0.85); }
 
 /* --- Catalog Section --- */
 .catalog-section { max-width: var(--container-max); margin: 0 auto; padding: 32px 24px 48px; }
 
 /* --- Search --- */
+.search-label { display: block; font-weight: 600; margin-bottom: 6px; }
 .search-box {
   width: 100%;
   padding: 12px 16px;
@@ -180,9 +178,10 @@ main { flex: 1; }
   transition: border-color var(--transition), box-shadow var(--transition);
 }
 .search-box::placeholder { color: var(--color-muted); }
-.search-box:focus { border-color: var(--color-accent); box-shadow: 0 0 0 3px rgba(245,158,11,0.12); }
+.search-box:focus { border-color: var(--color-primary); box-shadow: 0 0 0 2px var(--color-primary); }
 
 /* --- Category Pills --- */
+.category-select { display: none; }
 .category-pills {
   display: flex;
   flex-wrap: wrap;
@@ -214,6 +213,19 @@ main { flex: 1; }
 
 /* --- Result Count --- */
 .result-count { font-size: 0.84rem; color: var(--color-muted); margin-bottom: 8px; }
+.catalog-note { font-size: 0.8rem; color: var(--color-muted); margin-bottom: 16px; }
+.catalog-empty { padding: 24px 0; }
+.catalog-empty[hidden] { display: none; }
+.dataset-meta { margin-top: 6px; font-size: 0.8rem; color: var(--color-muted); }
+.dataset-meta > div { display: flex; flex-wrap: wrap; gap: 0 5px; }
+.dataset-meta dt { font-weight: 600; }
+.dataset-meta dt::after { content: ':'; }
+.dataset-sources { margin-top: 10px; font-size: 0.82rem; }
+.dataset-sources > summary { cursor: pointer; color: var(--color-link); width: fit-content; }
+.dataset-sources ul { list-style: disc; margin: 8px 0 8px 20px; }
+.dataset-sources p { margin-top: 6px; }
+.dataset-sources :focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
 /* --- Category Groups --- */
 .category-group { margin-bottom: 36px; }
@@ -493,6 +505,7 @@ main { flex: 1; }
 .projects-intro { color: var(--color-muted); font-size: 0.95rem; margin-bottom: 28px; }
 .project-card {
   display: block;
+  margin-bottom: 12px;
   padding: 18px 20px;
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
@@ -519,11 +532,9 @@ main { flex: 1; }
   .header-inner { flex-direction: column; gap: 6px; padding: 0 16px; }
   .site-nav { gap: 16px; flex-wrap: wrap; justify-content: center; }
 
-  .hero { padding: 32px 16px 28px; }
+  .hero { padding: 24px 16px; }
   .hero h1 { font-size: 1.6rem; }
   .hero-subtitle { font-size: 0.92rem; }
-  .hero-stats { gap: 24px; }
-  .stat-number { font-size: 1.4rem; }
 
   .catalog-section { padding: 20px 16px 36px; }
   .category-heading { font-size: 1.1rem; }
@@ -539,7 +550,10 @@ main { flex: 1; }
 
 @media (max-width: 480px) {
   .hero h1 { font-size: 1.35rem; }
-  .hero-stats { flex-direction: column; gap: 12px; }
+  .category-pills { display: none; }
+  .category-select { display: block; margin: 12px 0; font-size: 0.9rem; font-weight: 600; }
+  .category-select select { display: block; width: 100%; margin-top: 6px; padding: 10px 12px; font: inherit; font-weight: 400; color: var(--color-text); background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius); }
+  .category-select select:focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
 
   .dataset-header { flex-direction: column; gap: 6px; }
   .expand-toggle { align-self: flex-end; }

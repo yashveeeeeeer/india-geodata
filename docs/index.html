@@ -7,39 +7,44 @@ description: "Browse and download geospatial datasets and election results for I
 {% assign cats = "administrative,electoral,census,environment,water,infrastructure,energy,urban,postal,police,healthcare,education,survey-of-india,remote-sensing,external" | split: "," %}
 
 {% assign cat_labels = "Administrative Boundaries,Electoral Data,Census,Environment,Water & Hydrology,Infrastructure,Energy,Urban,Postal,Police,Healthcare,Education,Survey of India,Remote Sensing,External Datasets" | split: "," %}
-
+{% assign category_count = 0 %}
+{% for cat in cats %}
+  {% assign category_items = site.data.catalog | where: "category", cat %}
+  {% if category_items.size > 0 %}{% assign category_count = category_count | plus: 1 %}{% endif %}
+{% endfor %}
 
 <section class="hero">
   <div class="hero-inner">
-    <p class="hero-subtitle">Geospatial data for India, ready to download and use.</p>
-    <div class="hero-stats">
-      <div class="stat-item">
-        <span class="stat-number">{{ site.data.catalog | size }}</span>
-        <span class="stat-label">Datasets</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">15</span>
-        <span class="stat-label">Categories</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">160 GB+</span>
-        <span class="stat-label">Total data</span>
-      </div>
-    </div>
+    <h1>Geospatial data for India</h1>
+    <p class="hero-subtitle">Boundaries, maps and data, ready to download.</p>
+    <p class="catalog-total">{{ site.data.catalog | size }} datasets across {{ category_count }} categories</p>
   </div>
 </section>
 
 <section class="catalog-section">
+  <label class="search-label" for="searchBox">Find a dataset</label>
+  <input class="search-box" id="searchBox" type="search" placeholder="Search districts, rainfall, nightlights…" aria-controls="datasetList">
+  <label class="category-select" for="categorySelect">Category
+    <select id="categorySelect" aria-controls="datasetList">
+      <option value="all">All categories</option>
+      {% for cat in cats %}
+        {% assign cat_items = site.data.catalog | where: "category", cat %}
+        {% if cat_items.size > 0 %}<option value="{{ cat }}">{{ cat_labels[forloop.index0] }} ({{ cat_items.size }})</option>{% endif %}
+      {% endfor %}
+    </select>
+  </label>
   <div class="category-pills" id="categoryPills">
-    <button class="pill active" data-category="all">All</button>
+    <button class="pill active" data-category="all" aria-pressed="true">All</button>
     {% for cat in cats %}
       {% assign cat_items = site.data.catalog | where: "category", cat %}
       {% if cat_items.size > 0 %}
-      <button class="pill" data-category="{{ cat }}">{{ cat_labels[forloop.index0] }} <span class="pill-count">{{ cat_items.size }}</span></button>
+      <button class="pill" data-category="{{ cat }}" aria-pressed="false">{{ cat_labels[forloop.index0] }} <span class="pill-count">{{ cat_items.size }}</span></button>
       {% endif %}
     {% endfor %}
   </div>
-
+  <p class="result-count" id="resultCount" role="status" aria-live="polite" aria-atomic="true">Showing {{ site.data.catalog | size }} datasets</p>
+  <p class="catalog-note">Dates come from dataset records. Version selectors show dates and coverage for individual files.</p>
+  <p class="catalog-empty" id="noResults" hidden>No datasets match. Try another word or select All.</p>
 
   {% capture open_help %}<p class="file-help"><strong>Opening these files:</strong> <code>.parquet</code> files need no unzipping, but QGIS needs a GDAL build with Parquet support. If your installation cannot open them, use the GeoJSONL download instead. A <code>.7z</code> file has to be unzipped first: use 7-Zip on Windows, Keka or The Unarchiver on Mac (the built-in Archive Utility may not open it), or <code>7z x</code> on Linux. A download split into parts (<code>.7z.001</code>, <code>.7z.002</code>, ...) needs every part in one folder; open the <code>.001</code> file. Inside is a <code>.geojsonl</code> file with one shape per line; drag it into QGIS to open it. Files over 1 GB can take a few minutes to open in QGIS; the Parquet file is faster where it works.</p>{% endcapture %}
   <div id="datasetList">
@@ -55,13 +60,18 @@ description: "Browse and download geospatial datasets and election results for I
         {% for item in cat_items %}
         <div class="dataset-card" id="{{ item.name }}"
              data-category="{{ item.category }}"
-             data-name="{{ item.title | downcase }}"
-             data-description="{{ item.description | downcase }}">
+             data-name="{{ item.title | downcase | escape }}"
+             data-description="{{ item.description | downcase | escape }}">
 
           <div class="dataset-header">
             <div>
               <h3 class="dataset-title">{{ item.title }}</h3>
               <p class="dataset-desc">{{ item.description }}</p>
+              <dl class="dataset-meta">
+                {% if item.coverage.temporal %}<div><dt>Recorded period</dt><dd>{{ item.coverage.temporal | escape }}</dd></div>{% endif %}
+                {% if item.last_updated %}<div><dt>Recorded update</dt><dd><time datetime="{{ item.last_updated | escape }}">{{ item.last_updated | date: "%d %b %Y" }}</time></dd></div>{% endif %}
+                {% if item.checked_on %}<div><dt>Checked</dt><dd><time datetime="{{ item.checked_on | escape }}">{{ item.checked_on | date: "%d %b %Y" }}</time></dd></div>{% endif %}
+              </dl>
               <div class="dataset-tags">
                 {% for fmt in item.formats %}
                 <span class="tag tag-{{ fmt | replace: '.', '' | replace: ' ', '-' }}">{{ fmt }}</span>
@@ -92,6 +102,17 @@ description: "Browse and download geospatial datasets and election results for I
               {% endif %}
             {% endif %}
           </div>
+
+          <details class="dataset-sources">
+            <summary>Sources and terms<span class="sr-only"> for {{ item.title | escape }}</span></summary>
+            <ul>
+              {% for source in item.sources %}
+              <li>{% if source.url %}<a href="{{ source.url | escape }}" target="_blank" rel="noopener">{{ source.name | escape }}</a>{% else %}{{ source.name | escape }}{% endif %}</li>
+              {% endfor %}
+            </ul>
+            {% if item.terms_summary %}<p>{{ item.terms_summary | escape }}</p>{% endif %}
+            <p>Terms: {{ item.license_id | escape }}.{% if item.license_url %} <a href="{{ item.license_url | escape }}" target="_blank" rel="noopener">License reference</a>.{% endif %} Check the <a href="https://github.com/yashveeeeeeer/india-geodata/blob/main/{{ item.url }}/metadata.json" target="_blank" rel="noopener">dataset record</a> for source-specific terms.</p>
+          </details>
 
           <div class="dataset-files" id="files-{{ item.name }}" hidden>
             {% if item.dataset_kind == "election-results" %}

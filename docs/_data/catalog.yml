@@ -12,6 +12,7 @@
   storage: release
   release_tag: admin/blocks
   url: data/administrative/blocks
+  last_updated: "2024-08-15"
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
@@ -86,6 +87,7 @@
   storage: repo
   release_tag: null
   url: data/administrative/country
+  last_updated: "2024-08-15"
   sources:
   - name: DataMeet
     url: https://github.com/datameet/maps
@@ -151,6 +153,7 @@
   storage: both
   release_tag: admin/districts
   url: data/administrative/districts
+  last_updated: "2024-08-15"
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
@@ -248,6 +251,7 @@
   storage: repo
   release_tag: null
   url: data/administrative/divisions
+  last_updated: "2024-08-15"
   sources:
   - name: DataMeet
     url: https://github.com/datameet/maps
@@ -352,6 +356,7 @@
   storage: release
   release_tag: admin/habitations
   url: data/administrative/habitations
+  last_updated: "2024-08-15"
   sources:
   - name: PMGSY (OMMAS)
     url: https://omms.nic.in/
@@ -528,6 +533,7 @@
   storage: release
   release_tag: admin/panchayats
   url: data/administrative/panchayats
+  last_updated: "2024-08-15"
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
@@ -605,6 +611,7 @@
   storage: both
   release_tag: admin/states
   url: data/administrative/states
+  last_updated: "2024-08-15"
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
@@ -664,6 +671,7 @@
   storage: release
   release_tag: admin/subdistricts
   url: data/administrative/subdistricts
+  last_updated: "2024-08-15"
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
@@ -722,6 +730,7 @@
   storage: release
   release_tag: admin/villages
   url: data/administrative/villages
+  last_updated: "2024-08-15"
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
@@ -829,6 +838,7 @@
   storage: release
   release_tag: census/2011
   url: data/census/census-2011
+  last_updated: "2024-08-15"
   sources:
   - name: Census of India 2011
     url: https://censusindia.gov.in/
@@ -957,6 +967,7 @@
   storage: both
   release_tag: census/historical
   url: data/census/historical
+  last_updated: "2024-08-15"
   sources:
   - name: Census of India
     url: https://censusindia.gov.in/
@@ -1001,6 +1012,7 @@
   storage: both
   release_tag: education/facilities
   url: data/education/facilities
+  last_updated: "2026-03-16"
   sources:
   - name: Humanitarian OpenStreetMap Team (HOT)
     url: https://data.humdata.org/dataset/hotosm_ind_education_facilities
@@ -1039,6 +1051,7 @@
   storage: both
   release_tag: electoral/constituencies
   url: data/electoral/assembly-constituencies
+  last_updated: "2026-11-28"
   guide_url: /electoral/#susewind-ac
   sources:
   - name: Election Commission of India
@@ -1124,6 +1137,7 @@
   storage: both
   release_tag: electoral/constituencies
   url: data/electoral/parliamentary-constituencies
+  last_updated: "2026-11-28"
   guide_url: /electoral/#datameet-pc
   sources:
   - name: Election Commission of India
@@ -1782,6 +1796,7 @@
   storage: repo
   release_tag: null
   url: data/energy/power-plants
+  last_updated: "2026-03-15"
   sources:
   - name: Central Electricity Authority (CEA)
     url: https://cea.nic.in/
@@ -1815,6 +1830,7 @@
   storage: repo
   release_tag: null
   url: data/air-quality
+  last_updated: "2026-09-21"
   sources:
   - name: Continuous Ambient Air Quality Monitoring network
     url: https://airquality.cpcb.gov.in/
@@ -1850,6 +1866,7 @@
   storage: release
   release_tag: environment/coastal
   url: data/environment/coastal
+  last_updated: "2024-08-15"
   sources:
   - name: National Centre for Sustainable Coastal Management
     url: https://ncscm.res.in/
@@ -2007,6 +2024,7 @@
   storage: release
   release_tag: earth-science-2026-11-29
   url: data/environment/earthquakes
+  last_updated: "2026-11-29"
   guide_url: /earth-science/#env-earthquakes
   guide_label: Choose version & download
   dataset_kind: versioned-geodata
@@ -2174,6 +2192,7 @@
   storage: release
   release_tag: environment/forests
   url: data/environment/forests
+  last_updated: "2024-08-15"
   sources:
   - name: Forest Survey of India
     url: https://fsi.nic.in/
@@ -2430,6 +2449,7 @@
   storage: both
   release_tag: osm-polygons-2026-11-29
   url: data/environment/landuse
+  last_updated: "2026-11-29"
   guide_url: /polygons/#env-landuse
   guide_label: Choose version & download
   dataset_kind: versioned-polygons
@@ -2644,6 +2664,7 @@
   storage: repo
   release_tag: null
   url: data/environment/soil
+  last_updated: "2026-03-16"
   sources:
   - name: FAO/UNESCO Digital Soil Map of the World (DSMW)
     url: https://data.apps.fao.org/map/catalog/srv/search?keyword=DSMW
@@ -2700,6 +2721,7 @@
   storage: external
   release_tag: null
   url: data/external/shrug
+  last_updated: "2026-03-08"
   sources:
   - name: Development Data Lab
     url: https://www.devdatalab.org/
@@ -2726,6 +2748,7 @@
   storage: release
   release_tag: healthcare/facilities
   url: data/healthcare/facilities
+  last_updated: "2026-11-29"
   guide_url: /polygons/#healthcare-facilities
   guide_label: Choose version & download
   dataset_kind: versioned-polygons
@@ -2839,6 +2862,7 @@
   storage: external
   release_tag: null
   url: data/infrastructure/indian_communications
+  last_updated: "2026-04-04"
   sources:
   - name: ramSeraph / indian_communications
     url: https://github.com/ramSeraph/indian_communications
@@ -2864,6 +2888,7 @@
   storage: release
   release_tag: infra/inland-waterways
   url: data/infrastructure/inland-waterways
+  last_updated: "2026-03-15"
   sources:
   - name: Water Resources Information System (WRIS)
     url: https://indiawris.gov.in/
@@ -3030,6 +3055,7 @@
   storage: release
   release_tag: infra/ml-roads
   url: data/infrastructure/ml-roads
+  last_updated: "2026-03-15"
   sources:
   - name: Microsoft Road Detections
     url: https://github.com/microsoft/RoadDetections
@@ -3093,6 +3119,7 @@
   storage: release
   release_tag: infra/national-highways
   url: data/infrastructure/national-highways
+  last_updated: "2026-03-15"
   sources:
   - name: Ministry of Road Transport and Highways (MoRTH) via GatiShakti
     url: https://bharatmaps.gov.in/
@@ -3190,6 +3217,7 @@
   storage: release
   release_tag: infra/nic-roads
   url: data/infrastructure/nic-roads
+  last_updated: "2026-03-15"
   sources:
   - name: National Informatics Centre (NIC) Bharatmaps
     url: https://bharatmaps.gov.in/
@@ -3244,6 +3272,7 @@
   storage: release
   release_tag: infra/pmgsy-roads
   url: data/infrastructure/pmgsy-roads
+  last_updated: "2026-03-15"
   sources:
   - name: PMGSY GeoSadak Open Data
     url: https://geosadak-pmgsy.nic.in/OpenData
@@ -3397,6 +3426,7 @@
   storage: release
   release_tag: infra/railways
   url: data/infrastructure/railways
+  last_updated: "2026-03-15"
   sources:
   - name: Indian Railways GeoPortal
     url: https://gis.indianrailways.gov.in/
@@ -3636,6 +3666,7 @@
   storage: both
   release_tag: infra/rural-roads-large
   url: data/infrastructure/rural-roads
+  last_updated: "2024-08-15"
   sources:
   - name: Ministry of Rural Development (OMMAS/PMGSY)
     url: https://omms.nic.in/
@@ -4362,6 +4393,7 @@
   storage: release
   release_tag: infra/soi-roads
   url: data/infrastructure/soi-roads
+  last_updated: "2026-03-15"
   sources:
   - name: Survey of India (indiamaps.gov.in)
     url: https://indiamaps.gov.in/
@@ -4535,6 +4567,7 @@
   storage: release
   release_tag: infra/urban-roads
   url: data/infrastructure/urban-roads
+  last_updated: "2026-03-15"
   sources:
   - name: AMRUT / Bhuvan
     url: https://bhuvan.nrsc.gov.in/
@@ -4628,6 +4661,7 @@
   storage: repo
   release_tag: null
   url: data/transport/airports
+  last_updated: "2026-03-16"
   sources:
   - name: Airports Authority of India (AAI)
     url: https://www.aai.aero/
@@ -4667,6 +4701,7 @@
   storage: release
   release_tag: police/jurisdictions
   url: data/police
+  last_updated: "2024-08-15"
   sources:
   - name: State GIS Portals
     url: https://bharatmaps.gov.in/
@@ -4695,6 +4730,7 @@
   storage: repo
   release_tag: null
   url: data/police/stations
+  last_updated: "2026-03-15"
   sources:
   - name: Bureau of Police Research and Development (BPR&D)
     url: https://bprd.nic.in/
@@ -4727,6 +4763,7 @@
   storage: both
   release_tag: postal/boundaries
   url: data/postal
+  last_updated: "2024-08-15"
   sources:
   - name: DataMeet
     url: https://github.com/datameet/maps
@@ -4825,6 +4862,7 @@
   storage: release
   release_tag: nightlights-editions-2026-11
   url: data/remote-sensing/nightlights-boundaries
+  last_updated: "2026-11-29"
   guide_url: /nightlights/
   guide_label: Choose boundary & download
   sources:
@@ -7169,6 +7207,7 @@
   storage: repo
   release_tag: null
   url: data/remote-sensing/nightlights-dmsp-viirs
+  last_updated: "2026-10-20"
   guide_url: /nightlights/
   sources:
   - name: Harmonization of DMSP and VIIRS nighttime light data, 1992-2024 (Li, Zhou,
@@ -7210,6 +7249,7 @@
   storage: both
   release_tag: remote-sensing/nightlights
   url: data/remote-sensing/nightlights
+  last_updated: "2026-03-08"
   sources:
   - name: NOAA VIIRS DNB Monthly Composites
     url: https://eogdata.mines.edu/products/vnl/
@@ -7332,6 +7372,7 @@
   storage: release
   release_tag: remote-sensing/population-density
   url: data/remote-sensing/population-density
+  last_updated: "2026-03-16"
   sources:
   - name: WorldPop
     url: https://hub.worldpop.org/geodata/summary?id=41746
@@ -7387,6 +7428,7 @@
   storage: repo
   release_tag: null
   url: data/survey-of-india
+  last_updated: "2024-08-15"
   sources:
   - name: Survey of India
     url: https://onlinemaps.surveyofindia.gov.in/
@@ -8667,6 +8709,7 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/localities
+  last_updated: "2024-08-15"
   sources:
   - name: Geo-Spatial Delhi Limited (GSDL)
     url: https://gsdl.org.in/
@@ -8935,6 +8978,7 @@
   storage: repo
   release_tag: null
   url: data/urban/municipal-boundaries
+  last_updated: "2024-08-15"
   sources:
   - name: DataMeet
     url: https://github.com/datameet/maps
@@ -9670,6 +9714,7 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/slums
+  last_updated: "2024-08-15"
   sources:
   - name: Municipal GIS Portals
     url: https://smartcities.gov.in/
@@ -9941,6 +9986,7 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/wards
+  last_updated: "2024-08-15"
   sources:
   - name: Swachh Bharat Mission (SBM)
     url: https://sbm.gov.in/
@@ -10212,6 +10258,7 @@
   storage: release
   release_tag: earth-science-2026-11-29
   url: data/water/glaciers
+  last_updated: "2026-11-29"
   guide_url: /earth-science/#water-glaciers
   guide_label: Choose version & download
   dataset_kind: versioned-geodata
@@ -10278,6 +10325,7 @@
   storage: release
   release_tag: water/hydro-boundaries
   url: data/water/hydro-boundaries
+  last_updated: "2026-03-15"
   sources:
   - name: India-WRIS
     url: https://indiawris.gov.in/
@@ -10385,6 +10433,7 @@
   storage: release
   release_tag: water/irrigation
   url: data/water/irrigation
+  last_updated: "2026-03-15"
   sources:
   - name: Survey of India (indiamaps.gov.in)
     url: https://indiamaps.gov.in/
@@ -10675,6 +10724,7 @@
   storage: release
   release_tag: water/natural
   url: data/water/natural
+  last_updated: "2026-03-15"
   sources:
   - name: Survey of India (indiamaps.gov.in)
     url: https://indiamaps.gov.in/
@@ -10785,6 +10835,7 @@
   storage: release
   release_tag: water/rivers
   url: data/water/rivers
+  last_updated: "2026-03-15"
   sources:
   - name: India-WRIS
     url: https://indiawris.gov.in/
@@ -10935,6 +10986,7 @@
   storage: release
   release_tag: water/urban-water
   url: data/water/urban-water
+  last_updated: "2026-03-15"
   sources:
   - name: Swachh Bharat Mission (SBM)
     url: https://sbm.gov.in/
@@ -11042,6 +11094,7 @@
   storage: release
   release_tag: water/waterbodies
   url: data/water/waterbodies
+  last_updated: "2026-03-15"
   sources:
   - name: India-WRIS
     url: https://indiawris.gov.in/
@@ -11187,6 +11240,7 @@
   storage: release
   release_tag: water/waterbody-census
   url: data/water/waterbody-census
+  last_updated: "2026-03-15"
   sources:
   - name: Jal Dharohar (National Water Body Census)
     url: https://jaldhrohar.gov.in/
@@ -11231,6 +11285,7 @@
   storage: release
   release_tag: water/wetlands
   url: data/water/wetlands
+  last_updated: "2026-03-15"
   sources:
   - name: BharatMaps / Parivesh
     url: https://parivesh.nic.in/

@@ -288,7 +288,7 @@ def process_metadata_file(filepath, repo_root):
     if metadata.get("guide_url"):
         entry["guide_url"] = metadata["guide_url"]
     for key in ("guide_label", "dataset_kind", "geographic_status", "sources",
-                "citation", "terms_summary", "coverage", "checked_on", "metadata_url"):
+                "citation", "terms_summary", "coverage", "last_updated", "checked_on", "metadata_url"):
         if key in metadata:
             entry[key] = metadata[key]
     if isinstance(license_info, dict) and license_info.get("url"):

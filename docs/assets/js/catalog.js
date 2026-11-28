@@ -3,6 +3,8 @@
 
   var searchBox     = document.getElementById('searchBox');
   var resultCount   = document.getElementById('resultCount');
+  var noResults     = document.getElementById('noResults');
+  var categorySelect = document.getElementById('categorySelect');
   var pills         = document.querySelectorAll('.pill[data-category]');
   var groups        = document.querySelectorAll('.category-group');
   var cards         = document.querySelectorAll('.dataset-card');
@@ -176,20 +178,21 @@
   });
 
   // --- Category pill click ---
+  function selectCategory(category) {
+    activeCategory = category;
+    updateCategoryButtons();
+    applyFilters();
+    history.replaceState(null, '', activeCategory === 'all' ? window.location.pathname : '#' + activeCategory);
+  }
+
   pills.forEach(function (pill) {
     pill.addEventListener('click', function () {
-      activeCategory = pill.dataset.category;
-      pills.forEach(function (p) { p.classList.remove('active'); });
-      pill.classList.add('active');
-      applyFilters();
-
-      if (activeCategory === 'all') {
-        history.replaceState(null, '', window.location.pathname);
-      } else {
-        history.replaceState(null, '', '#' + activeCategory);
-      }
+      selectCategory(pill.dataset.category);
     });
   });
+  if (categorySelect) {
+    categorySelect.addEventListener('change', function () { selectCategory(categorySelect.value); });
+  }
 
   // --- Search ---
   if (searchBox) {
@@ -200,6 +203,15 @@
   }
 
   // --- Combined filter ---
+  function updateCategoryButtons() {
+    if (categorySelect) categorySelect.value = activeCategory;
+    pills.forEach(function (pill) {
+      var selected = pill.dataset.category === activeCategory;
+      pill.classList.toggle('active', selected);
+      pill.setAttribute('aria-pressed', String(selected));
+    });
+  }
+
   function applyFilters() {
     var query = searchBox ? searchBox.value.trim().toLowerCase() : '';
     var visible = 0;
@@ -229,6 +241,7 @@
     if (resultCount) {
       resultCount.textContent = 'Showing ' + visible + ' of ' + totalDatasets + ' datasets';
     }
+    if (noResults) noResults.hidden = visible !== 0;
   }
 
   function setExpanded(card, expanded) {
@@ -291,17 +304,15 @@
       var matchingPill = document.querySelector('.pill[data-category="' + hash + '"]');
       if (matchingPill) {
         activeCategory = hash;
-        pills.forEach(function (p) { p.classList.remove('active'); });
-        matchingPill.classList.add('active');
+        updateCategoryButtons();
         applyFilters();
         return;
       }
       var card = document.getElementById(hash);
       if (card && card.classList.contains('dataset-card')) {
         activeCategory = card.dataset.category;
-        pills.forEach(function (p) {
-          p.classList.toggle('active', p.dataset.category === activeCategory);
-        });
+        if (searchBox) searchBox.value = '';
+        updateCategoryButtons();
         applyFilters();
         collapseAllExcept(card);
         setExpanded(card, true);
@@ -310,6 +321,7 @@
       }
     }
     activeCategory = 'all';
+    updateCategoryButtons();
     applyFilters();
   }
 
