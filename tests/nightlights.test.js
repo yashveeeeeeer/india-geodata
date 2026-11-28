@@ -24,7 +24,10 @@ async function picker() {
   document.getElementById('nightlightsProduct').value = 'harmonized';
   document.getElementById('nightlightsFormat').value = 'csv';
   vm.runInNewContext(fs.readFileSync(path.join(root, 'docs/assets/js/nightlights.js'), 'utf8'), {
-    document, fetch: async name => ({ ok: true, json: async () => read(name) })
+    document, fetch: async (name, options) => {
+      assert.equal(options.cache, 'no-cache', 'Revalidate indexes for returning visitors');
+      return { ok: true, json: async () => read(name) };
+    }
   });
   await new Promise(resolve => setImmediate(resolve));
   return nodes;
