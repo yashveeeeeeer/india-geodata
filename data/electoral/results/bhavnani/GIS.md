@@ -2,7 +2,7 @@
 
 Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
 
-33,680 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.
+36,695 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.
 
 ## Use the data
 
@@ -26,11 +26,14 @@ The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author citation an
   Terms: Research use with credit to Sandip Sukhtankar and Manasa Patnam (https://uva.theopenscholar.com/sandip-sukhtankar/data).
 - pc-2019: https://github.com/datameet/maps/tree/master/parliamentary-constituencies
   Terms: CC BY-SA 2.5 India (https://creativecommons.org/licenses/by-sa/2.5/in/).
+- pc-pre2008: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/BOUNDARY_SOURCES.md
+  Terms: Research use with credit to Sandip Sukhtankar and Manasa Patnam (https://uva.theopenscholar.com/sandip-sukhtankar/data).
 - pc-wb2014: https://doi.org/10.4119/unibi/2674065
   Terms: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
 - Cross-archive verification: Ananay Agarwal, Neelesh Agrawal, Saloni Bhogale, Sudheendra Hangal, Francesca Refsum Jensenius, Mohit Kumar, Chinmay Narayan, Basim U Nissa, Priyamvada Trivedi, and Gilles Verniers. 2021. TCPD Indian Elections Data v2.0. Trivedi Centre for Political Data, Ashoka University. Codebook: the same authors, 2021, TCPD Indian Election Data Codebook v2.0. Archive revision a194c0681699582e31f2760796ccf89278979660.
   Terms: TCPD permits free non-commercial downloading, display and inclusion in other products with the required data and codebook citations. Do not imply endorsement or use TCPD trademarks. The data is supplied without warranty; use acknowledges TCPD terms. This is a source-specific agreement, not a Creative Commons licence.
 - Historical assembly geometry: credit Sandip Sukhtankar and Manasa Patnam; research reuse only.
+- Historical parliamentary geometry: reconstructed from Sandip Sukhtankar and Manasa Patnam assembly polygons using ECI's 1976 constituency composition. Research reuse with attribution; the author requests sharing improvements. The reconstruction covers 338 seats in 16 states and retains the approximate source geometry. See historical-pc-provenance.json and historical-pc-composition.csv in this download.
 - 2014 assembly geometry: Raphael Susewind (2014), GIS shapefiles for India’s parliamentary and assembly constituencies, DOI 10.4119/unibi/2674065. Converted by ramSeraph / indian_admin_boundaries; invalid polygons repaired in this derivative.
 - Additional assembly geometry: DataMeet Trust, CC BY 2.5 India. Reviewed missing seats only; matching multipart features are dissolved.
 - Pre-enclave-transfer parliamentary geometry for West Bengal seats 1, 2 and 3: Raphael Susewind (2014), DOI 10.4119/unibi/2674065; CC BY-NC-SA 4.0.

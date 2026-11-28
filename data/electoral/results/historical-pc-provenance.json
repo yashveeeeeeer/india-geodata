@@ -1,0 +1,133 @@
+{
+  "checked_on": "2026-11-28",
+  "title": "Reconstructed parliamentary boundaries for the 1976 framework",
+  "scope": "338 parliamentary constituencies in 16 states; used only for elections from 1977 through 2008.",
+  "assembly_source": {
+    "url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+    "credit": "Sandip Sukhtankar and Manasa Patnam",
+    "terms": "Research use with attribution; author requests sharing improvements. Not a blanket open or commercial-use licence.",
+    "files": {
+      "AC_All_Final.dbf": "2d022535128fb687dfd8a9663e05c8449bb3a56978ffd52dc81884f44fd8b636",
+      "AC_All_Final.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "AC_All_Final.shp": "952aa87762e9d8a641571a4ad0c9d78c8a2bf37d65af3a26996f7967ff595cff",
+      "AC_All_Final.shx": "e4870af5d087548fb3c92bdddad1938fa1c1aaa3de53de21acf80e8adf413e07"
+    }
+  },
+  "composition_source": {
+    "title": "ECI Delimitation of Parliamentary and Assembly Constituencies Order, 1976",
+    "archive_url": "https://www.eci.gov.in/146-archive-delimitation-orders",
+    "pdf_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIrAKrpRHHl6YJ4Q5EEVH2zMUwwV41By7LxYIONuVC9Vr%2F%2BN7sXnVcBsMXgIVrEWgvCh1zBtwm72mAwODimlm7Nzk%2BznOQZFhtTvKNHJqeI%2BB",
+    "sha256": "de0ad7820164477d450d7abb0300935fa169ee696a9522e896ad1922743164e6",
+    "page_reference": "One-based physical PDF page, not printed page number. Factual constituency membership is transcribed; no PDF redistribution or GIS licence is asserted for ECI material."
+  },
+  "limitations": [
+    "Approximate research geometry inherited from rubbersheeted assembly polygons; not suitable for village-level or legal boundary decisions.",
+    "No use of source PC_NO_1, PC_NAME or district fields to determine composition.",
+    "No reconstruction for states requiring additional historical reorganisation or delimitation evidence.",
+    "This reconstruction does not provide Assam post-2023 or West Bengal post-2016 assembly boundaries."
+  ],
+  "states": {
+    "S01": {
+      "state": "andhrapradesh",
+      "parliamentary_count": 42,
+      "assembly_count": 294
+    },
+    "S03": {
+      "state": "assam",
+      "parliamentary_count": 14,
+      "assembly_count": 126
+    },
+    "S06": {
+      "state": "gujarat",
+      "parliamentary_count": 26,
+      "assembly_count": 182
+    },
+    "S07": {
+      "state": "haryana",
+      "parliamentary_count": 10,
+      "assembly_count": 90
+    },
+    "S08": {
+      "state": "himachalpradesh",
+      "parliamentary_count": 4,
+      "assembly_count": 68
+    },
+    "S10": {
+      "state": "karnataka",
+      "parliamentary_count": 28,
+      "assembly_count": 224
+    },
+    "S11": {
+      "state": "kerala",
+      "parliamentary_count": 20,
+      "assembly_count": 140
+    },
+    "S13": {
+      "state": "maharashtra",
+      "parliamentary_count": 48,
+      "assembly_count": 288
+    },
+    "S14": {
+      "state": "manipur",
+      "parliamentary_count": 2,
+      "assembly_count": 60
+    },
+    "S15": {
+      "state": "meghalaya",
+      "parliamentary_count": 2,
+      "assembly_count": 60
+    },
+    "S18": {
+      "state": "odisha",
+      "parliamentary_count": 21,
+      "assembly_count": 147
+    },
+    "S19": {
+      "state": "punjab",
+      "parliamentary_count": 13,
+      "assembly_count": 117
+    },
+    "S20": {
+      "state": "rajasthan",
+      "parliamentary_count": 25,
+      "assembly_count": 200
+    },
+    "S22": {
+      "state": "tamilnadu",
+      "parliamentary_count": 39,
+      "assembly_count": 234
+    },
+    "S23": {
+      "state": "tripura",
+      "parliamentary_count": 2,
+      "assembly_count": 60
+    },
+    "S25": {
+      "state": "westbengal",
+      "parliamentary_count": 42,
+      "assembly_count": 294
+    }
+  },
+  "name_variant_source": {
+    "title": "ECI General Elections 2004, Volume I, List of Successful Candidates",
+    "pdf_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIsoA%2BXCXZnG6uydEggnVRZmGUymXljx52Ks9I6%2FE0G%2Bvsy%2FPaobJQQ78Lxwa6Q%2FNsnhE64UeF0L0Zo5BluaLP%2BtUpyGVFqMTjZoK%2FJnG4EEj",
+    "sha256": "62e99a3a663c6c908a64bb27a5e7c6a58d297b3b6d14aa0ae88a8e61a7c9e917",
+    "method": "The numbered ECI roster corroborates 21 updated names against the 1976 names. Solapur/Sholapur is additionally corroborated by the pre-2008 geometry roster (Maharashtra PC 37) and both result archives. Variants apply only to this historical edition and matching seat number."
+  },
+  "additional_name_reviews": {
+    "count": 11,
+    "method": "Manually reviewed spelling, suffix and city-name variants against the same state and numbered 1976 constituency. Applied only to the historical PC edition; original names and attributes remain unchanged.",
+    "independent_examples": [
+      {
+        "variant": "Rohtak(PC)",
+        "source": "https://eparlib.sansad.in/bitstream/123456789/764102/1/jpi_december_2005.pdf",
+        "evidence": "Parliament reports Deepender Singh Hooda elected from Rohtak in the September 2005 by-election."
+      },
+      {
+        "variant": "Ernakulum",
+        "source": "https://eparlib.sansad.in/bitstream/123456789/2220/1/lsd_11_4th_23-07-1997.pdf",
+        "evidence": "Lok Sabha proceedings list Sebastian Paul at Ernakulam in July 1997."
+      }
+    ]
+  }
+}

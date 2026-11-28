@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://github.com/yashveeeeeeer/india-geodata'
-TAG = 'electoral-gis-2026-11-28-v2'
+TAG = 'electoral-gis-2026-11-28-v3'
 
 
 def sha(path):
@@ -49,6 +49,7 @@ def main():
     boundary_map={'ac-2014':'susewind-ac','ac-pre2008':'pre2008-ac',
         'pc-2019':'datameet-pc','pc-2024':'india-pc-2024','ac-jk2022':'jk-ac-2022',
         'ac-sikkim2024':'sikkim-ac-2024','ac-datameet':'datameet-ac','pc-wb2014':'susewind-pc'}
+    boundary_map['pc-pre2008']='pre2008-pc-reconstructed'
     credits={'in-rolls':'ECI, in-rolls and TCPD','eci':'Election Commission of India',
         'tcpd':'TCPD, Ashoka University','bhavnani':'Rikhil R. Bhavnani','sage':'Noah Dasanaike / SAGE'}
     summaries={
@@ -106,6 +107,11 @@ def main():
             credits_text+='\n- Cross-archive verification: '+other['citation']+'\n  Terms: '+validation_sources[0]['terms_summary']
         if 'ac-pre2008' in used:
             credits_text+='\n- Historical assembly geometry: credit Sandip Sukhtankar and Manasa Patnam; research reuse only.'
+        if 'pc-pre2008' in used:
+            credits_text+='\n- Historical parliamentary geometry: reconstructed from Sandip Sukhtankar and Manasa Patnam assembly polygons using ECI\'s 1976 constituency composition. Research reuse with attribution; the author requests sharing improvements. The reconstruction covers 338 seats in 16 states and retains the approximate source geometry. See historical-pc-provenance.json and historical-pc-composition.csv in this download.'
+            for name in ['historical-pc-composition.csv','historical-pc-provenance.json',
+                         'historical-pc-membership.csv','historical-pc-audit.json']:
+                shutil.copyfile(ROOT/'data/electoral/results'/name,folder/name)
         if 'ac-2014' in used:
             credits_text+='\n- 2014 assembly geometry: Raphael Susewind (2014), GIS shapefiles for India’s parliamentary and assembly constituencies, DOI 10.4119/unibi/2674065. Converted by ramSeraph / indian_admin_boundaries; invalid polygons repaired in this derivative.'
         if 'ac-datameet' in used:

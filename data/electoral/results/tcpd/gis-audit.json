@@ -1,12 +1,12 @@
 {
   "collection": "tcpd",
   "total_contests": 64649,
-  "mapped_winners": 43426,
-  "unresolved_results_with_geometry": 72,
-  "contests_with_geometry": 43498,
-  "contests_without_geometry": 21151,
-  "unmatched_contests": 21223,
-  "unique_boundaries": 8709,
+  "mapped_winners": 46532,
+  "unresolved_results_with_geometry": 73,
+  "contests_with_geometry": 46605,
+  "contests_without_geometry": 18044,
+  "unmatched_contests": 18117,
+  "unique_boundaries": 9047,
   "crs": "EPSG:4326",
   "invalid_output_geometries": 0,
   "boundary_inputs": {
@@ -57,6 +57,10 @@
     "pc-wb2014": {
       "filename": "Susewind_Parliament_Constituencies_2014.parquet",
       "sha256": "c642d9ff0a695ea97244dceb2a3c5d6cc0db604625e154f57eb933122759c23c"
+    },
+    "pc-pre2008": {
+      "filename": "india-pc-pre2008-reconstructed.parquet",
+      "sha256": "baf9c527f0d215cd91ef8fdbab306e92fdd2e6a998e2bb73f755306d45485fad"
     }
   },
   "source_geometry_repairs": {
@@ -67,7 +71,8 @@
     "ac-jk2022": 1,
     "ac-sikkim2024": 0,
     "ac-datameet": 4,
-    "pc-wb2014": 0
+    "pc-wb2014": 0,
+    "pc-pre2008": 0
   },
   "source_audit": {
     "All_States_AE.csv.gz": {
@@ -89,16 +94,16 @@
   },
   "mapped_by_source": {
     "All_States_AE.csv.gz": 41781,
-    "All_States_GE.csv.gz": 1645
+    "All_States_GE.csv.gz": 4751
   },
   "unmatched_reasons": {
     "no verified assembly boundary edition for this delimitation": 11614,
-    "no verified parliamentary boundary edition for this election": 6587,
+    "boundary key absent": 2013,
+    "no verified parliamentary boundary edition for this election": 1587,
     "historical state reorganisation or boundary vintage not verified": 899,
     "earlier state-specific delimitation not represented": 566,
     "contest has no positive vote total": 206,
     "pre-2002 hill constituency geometry not available": 154,
-    "boundary key absent": 119,
     "contest has missing or negative candidate votes": 26,
     "2016 enclave boundary adjustments require a verified edition": 13,
     "non-territorial constituency": 9,
@@ -601,6 +606,12 @@
       "source": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
       "license": "CC BY-SA 2.5 India",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/"
+    },
+    {
+      "edition": "pc-pre2008",
+      "source": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/BOUNDARY_SOURCES.md",
+      "license": "Research use with credit to Sandip Sukhtankar and Manasa Patnam",
+      "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data"
     },
     {
       "edition": "pc-wb2014",

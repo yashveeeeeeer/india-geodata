@@ -1,0 +1,60 @@
+{
+  "checked_on": "2026-11-28",
+  "measure": "Intersection area / union area in equal-area EPSG:6933 after validity repair.",
+  "interpretation": "The OpenCity 2021-labelled geometry is nearly identical to the older LGD layer for these seats. The 2026 reference is a diagnostic comparison only, not a certified survey or licensed redistribution source. A verified post-2016 enclave edition has not been established.",
+  "inputs": {
+    "opencity_mirror": {
+      "filename": "opencity-wb-2021.kml",
+      "sha256": "555587f1d6b026427d040088f53319c9254a85d7b87279a462a098a24c6d50cf",
+      "features": 294
+    },
+    "lgd": {
+      "filename": "lgd-wb.parquet",
+      "sha256": "9ccecdc17bb10dadd67feeb51f3370a429e846618b9e226bc32c8c2843c75bbe",
+      "features": 294
+    },
+    "eci_2026_reference": {
+      "filename": "eci-2026-west_bengal.geojson",
+      "sha256": "62755085e5d904d0985e06bdccbe664b7ba22de5bda5c671735a54d19e6eaf2c",
+      "features": 294
+    }
+  },
+  "comparisons": [
+    {
+      "ac_no": 1,
+      "opencity_lgd_intersection_over_union": 0.999998202487773,
+      "opencity_eci2026_intersection_over_union": 0.7965500651506436,
+      "opencity_polygon_parts": 36
+    },
+    {
+      "ac_no": 5,
+      "opencity_lgd_intersection_over_union": 0.9999989896823321,
+      "opencity_eci2026_intersection_over_union": 0.8485920322277071,
+      "opencity_polygon_parts": 1
+    },
+    {
+      "ac_no": 6,
+      "opencity_lgd_intersection_over_union": 0.9999991820643773,
+      "opencity_eci2026_intersection_over_union": 0.9128652413642877,
+      "opencity_polygon_parts": 1
+    },
+    {
+      "ac_no": 7,
+      "opencity_lgd_intersection_over_union": 0.9999985633658699,
+      "opencity_eci2026_intersection_over_union": 0.868123036569008,
+      "opencity_polygon_parts": 2
+    },
+    {
+      "ac_no": 8,
+      "opencity_lgd_intersection_over_union": 0.999999088606003,
+      "opencity_eci2026_intersection_over_union": 0.9066886373122126,
+      "opencity_polygon_parts": 1
+    },
+    {
+      "ac_no": 9,
+      "opencity_lgd_intersection_over_union": 0.9996809900843207,
+      "opencity_eci2026_intersection_over_union": 0.9020746238736069,
+      "opencity_polygon_parts": 2
+    }
+  ]
+}
