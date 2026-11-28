@@ -125,7 +125,7 @@ This repository consolidates data from the following open-data projects and gove
 | Source | Maintainer | License | Data |
 |---|---|---|---|
 | [indian_admin_boundaries](https://github.com/ramSeraph/indian_admin_boundaries) | ramSeraph | CC0 1.0 | Administrative boundaries from LGD, SOI, Bhuvan, PMGSY, FSI, NCSCM |
-| [datameet/maps](https://github.com/datameet/maps) | DataMeet | CC BY 4.0 | Country, State, District, Constituency boundaries, SOI index maps |
+| [datameet/maps](https://github.com/datameet/maps) | DataMeet | Varies; electoral AC: CC BY 2.5 India, PC: CC BY-SA 2.5 India; simplified PC: CC0 | Country, State, District, Constituency boundaries, SOI index maps |
 | [datameet/pmgsy-geosadak](https://github.com/datameet/pmgsy-geosadak) | DataMeet | India OGL | Rural road network and habitation data |
 | [datameet/landuse_maps](https://github.com/datameet/landuse_maps) | DataMeet | CC-BY-SA 2.5 | Land use classification maps |
 | [datameet/INDIA_PINCODES](https://github.com/datameet/INDIA_PINCODES) | DataMeet | — | Postal code boundaries |

@@ -1,0 +1,5333 @@
+{
+  "checked_on": "2026-11-28",
+  "software": {
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0"
+  },
+  "method": "Full-file read; key uniqueness, nulls, geometry validity, CRS, bounds, per-state counts, SHA-256. No topology repair. No nationwide positional certification.",
+  "editions": {
+    "susewind-ac": {
+      "features": 4076,
+      "constituency_features": 4076,
+      "display_only_features": 0,
+      "unique_keys": 4076,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 3,
+      "invalid_keys": [
+        {
+          "state": "Chhattisgarh",
+          "ac": "58"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "ac": "61"
+        },
+        {
+          "state": "Madhya Pradesh",
+          "ac": "67"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 3963,
+        "MultiPolygon": 113
+      },
+      "crs": "OGC:CRS84",
+      "bounds": [
+        68.1862488,
+        8.0765257,
+        97.4151611,
+        35.5013313
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "state",
+        "ac"
+      ],
+      "state_column": "state",
+      "state_counts": {
+        "Andhra Pradesh": 292,
+        "Arunachal Pradesh": 60,
+        "Assam": 126,
+        "Bihar": 243,
+        "Chhattisgarh": 90,
+        "Delhi": 70,
+        "Goa": 40,
+        "Gujarat": 181,
+        "Haryana": 90,
+        "Himachal Pradesh": 68,
+        "Jammu & Kashmir": 87,
+        "Jharkhand": 81,
+        "Karnataka": 205,
+        "Kerala": 140,
+        "Madhya Pradesh": 230,
+        "Maharashtra": 288,
+        "Manipur": 60,
+        "Meghalaya": 60,
+        "Mizoram": 40,
+        "Nagaland": 60,
+        "Orissa": 146,
+        "Puducherry": 28,
+        "Punjab": 117,
+        "Rajasthan": 200,
+        "Sikkim": 32,
+        "Tamil Nadu": 234,
+        "Tripura": 60,
+        "Uttar Pradesh": 402,
+        "Uttarakhand": 58,
+        "West Bengal": 288
+      },
+      "inputs": [
+        {
+          "filename": "Susewind_Assembly_Constituencies_2014.parquet",
+          "sha256": "3b37011f4c5eaa5517aaeeca157ba42bb4c9d86834cf296fa1e061dc20b7ea1a",
+          "bytes": 57656544
+        }
+      ]
+    },
+    "lgd-ac": {
+      "features": 4177,
+      "constituency_features": 4177,
+      "display_only_features": 0,
+      "unique_keys": 4103,
+      "duplicate_extra_rows": 74,
+      "duplicate_keys": [
+        {
+          "st_code": "32",
+          "ac_no": "87"
+        },
+        {
+          "st_code": "33",
+          "ac_no": "169"
+        },
+        {
+          "st_code": "28",
+          "ac_no": "0"
+        },
+        {
+          "st_code": "24",
+          "ac_no": "0"
+        },
+        {
+          "st_code": "27",
+          "ac_no": "0"
+        },
+        {
+          "st_code": "08",
+          "ac_no": "17"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "28"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "25"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "23"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "39"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "40"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "55"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "60"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "58"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "68"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "69"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "62"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "67"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "52"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "70"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "76"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "33"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "32"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "20"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "59"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "57"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "12"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "14"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "5"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "4"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "3"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "2"
+        },
+        {
+          "st_code": "20",
+          "ac_no": "16"
+        },
+        {
+          "st_code": "11",
+          "ac_no": "0"
+        },
+        {
+          "st_code": "11",
+          "ac_no": "16"
+        },
+        {
+          "st_code": "11",
+          "ac_no": "29"
+        },
+        {
+          "st_code": "11",
+          "ac_no": "8"
+        },
+        {
+          "st_code": "18",
+          "ac_no": "121"
+        },
+        {
+          "st_code": "12",
+          "ac_no": "25"
+        },
+        {
+          "st_code": "18",
+          "ac_no": "33"
+        },
+        {
+          "st_code": "18",
+          "ac_no": "31"
+        },
+        {
+          "st_code": "18",
+          "ac_no": "42"
+        },
+        {
+          "st_code": "18",
+          "ac_no": "63"
+        },
+        {
+          "st_code": "18",
+          "ac_no": "8"
+        },
+        {
+          "st_code": "14",
+          "ac_no": "22"
+        },
+        {
+          "st_code": "14",
+          "ac_no": "24"
+        },
+        {
+          "st_code": "14",
+          "ac_no": "7"
+        },
+        {
+          "st_code": "14",
+          "ac_no": "32"
+        },
+        {
+          "st_code": "14",
+          "ac_no": "6"
+        },
+        {
+          "st_code": "14",
+          "ac_no": "2"
+        }
+      ],
+      "null_keys": 0,
+      "invalid_geometries": 6,
+      "invalid_keys": [
+        {
+          "st_code": "24",
+          "ac_no": "2"
+        },
+        {
+          "st_code": "24",
+          "ac_no": "17"
+        },
+        {
+          "st_code": "24",
+          "ac_no": "9"
+        },
+        {
+          "st_code": "08",
+          "ac_no": "126"
+        },
+        {
+          "st_code": "01",
+          "ac_no": "44"
+        },
+        {
+          "st_code": "21",
+          "ac_no": "108"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 4094,
+        "MultiPolygon": 83
+      },
+      "crs": "OGC:CRS84",
+      "bounds": [
+        68.0934771,
+        8.0762521,
+        97.4114983,
+        37.0776106
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "st_code",
+        "ac_no"
+      ],
+      "state_column": "st_code",
+      "state_counts": {
+        "01": 106,
+        "02": 68,
+        "03": 117,
+        "05": 70,
+        "06": 90,
+        "07": 70,
+        "08": 201,
+        "09": 403,
+        "10": 243,
+        "11": 38,
+        "12": 61,
+        "13": 60,
+        "14": 68,
+        "15": 40,
+        "16": 60,
+        "17": 60,
+        "18": 133,
+        "19": 294,
+        "20": 95,
+        "21": 147,
+        "22": 90,
+        "23": 226,
+        "24": 166,
+        "27": 302,
+        "28": 296,
+        "29": 225,
+        "30": 41,
+        "32": 141,
+        "33": 235,
+        "34": 30,
+        "38": 1
+      },
+      "inputs": [
+        {
+          "filename": "LGD_Assembly_Constituencies.parquet",
+          "sha256": "e2ccfcf8c4c57c3259b4a3c41bcf2d2afe0c5f5bd6b49831fb59a9e98367a7e0",
+          "bytes": 39602105
+        }
+      ]
+    },
+    "susewind-pc": {
+      "features": 540,
+      "constituency_features": 540,
+      "display_only_features": 0,
+      "unique_keys": 540,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 1,
+      "invalid_keys": [
+        {
+          "state": "Chhattisgarh",
+          "pc": "9"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 432,
+        "MultiPolygon": 108
+      },
+      "crs": "OGC:CRS84",
+      "bounds": [
+        68.1862488,
+        6.7542558,
+        97.4151611,
+        35.5013313
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "state",
+        "pc"
+      ],
+      "state_column": "state",
+      "state_counts": {
+        "Andaman & Nicobar Islands": 1,
+        "Andhra Pradesh": 42,
+        "Arunachal Pradesh": 2,
+        "Assam": 14,
+        "Bihar": 40,
+        "Chandigarh": 1,
+        "Chhattisgarh": 11,
+        "Dadra & Nagar Haveli": 1,
+        "Daman & Diu": 1,
+        "Delhi": 7,
+        "Goa": 2,
+        "Gujarat": 26,
+        "Haryana": 10,
+        "Himachal Pradesh": 4,
+        "Jammu & Kashmir": 3,
+        "Jharkhand": 14,
+        "Karnataka": 28,
+        "Kerala": 20,
+        "Lakshadweep": 1,
+        "Madhya Pradesh": 29,
+        "Maharashtra": 48,
+        "Manipur": 2,
+        "Meghalaya": 2,
+        "Mizoram": 1,
+        "Nagaland": 1,
+        "Orissa": 21,
+        "Puducherry": 1,
+        "Punjab": 13,
+        "Rajasthan": 25,
+        "Sikkim": 1,
+        "Tamil Nadu": 39,
+        "Tripura": 2,
+        "Uttar Pradesh": 80,
+        "Uttarakhand": 5,
+        "West Bengal": 42
+      },
+      "inputs": [
+        {
+          "filename": "Susewind_Parliament_Constituencies_2014.parquet",
+          "sha256": "c642d9ff0a695ea97244dceb2a3c5d6cc0db604625e154f57eb933122759c23c",
+          "bytes": 25621996
+        }
+      ]
+    },
+    "lgd-pc": {
+      "features": 543,
+      "constituency_features": 543,
+      "display_only_features": 0,
+      "unique_keys": 542,
+      "duplicate_extra_rows": 1,
+      "duplicate_keys": [
+        {
+          "st_code": "39",
+          "pc_no": "1"
+        }
+      ],
+      "null_keys": 0,
+      "invalid_geometries": 3,
+      "invalid_keys": [
+        {
+          "st_code": "08",
+          "pc_no": "20"
+        },
+        {
+          "st_code": "24",
+          "pc_no": "3"
+        },
+        {
+          "st_code": "08",
+          "pc_no": "15"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 497,
+        "MultiPolygon": 46
+      },
+      "crs": "OGC:CRS84",
+      "bounds": [
+        68.0934771,
+        6.7625218,
+        97.4114983,
+        37.0776106
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "st_code",
+        "pc_no"
+      ],
+      "state_column": "st_code",
+      "state_counts": {
+        "01": 6,
+        "02": 4,
+        "03": 13,
+        "04": 1,
+        "05": 5,
+        "06": 10,
+        "07": 7,
+        "08": 25,
+        "09": 80,
+        "10": 40,
+        "11": 1,
+        "12": 2,
+        "13": 1,
+        "14": 2,
+        "15": 1,
+        "16": 2,
+        "17": 2,
+        "18": 14,
+        "19": 42,
+        "20": 14,
+        "21": 21,
+        "22": 11,
+        "23": 29,
+        "24": 26,
+        "27": 48,
+        "29": 28,
+        "30": 2,
+        "31": 1,
+        "32": 20,
+        "33": 39,
+        "34": 1,
+        "35": 1,
+        "36": 17,
+        "37": 25,
+        "39": 2
+      },
+      "inputs": [
+        {
+          "filename": "LGD_Parliament_Constituencies.parquet",
+          "sha256": "0dc8c719ec32d3987a33aabb80fa88a2beabffa63b9c04406a0044c49e62cc7a",
+          "bytes": 21059109
+        }
+      ],
+      "unique_pc_id": 543
+    },
+    "datameet-ac": {
+      "features": 4182,
+      "constituency_features": 4182,
+      "display_only_features": 0,
+      "unique_keys": 4102,
+      "duplicate_extra_rows": 80,
+      "duplicate_keys": [
+        {
+          "ST_CODE": "18",
+          "AC_NO": "121"
+        },
+        {
+          "ST_CODE": "18",
+          "AC_NO": "31"
+        },
+        {
+          "ST_CODE": "18",
+          "AC_NO": "63"
+        },
+        {
+          "ST_CODE": "18",
+          "AC_NO": "33"
+        },
+        {
+          "ST_CODE": "18",
+          "AC_NO": "42"
+        },
+        {
+          "ST_CODE": "18",
+          "AC_NO": "8"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "0"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "25"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "23"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "28"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "39"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "40"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "52"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "55"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "58"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "60"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "62"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "68"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "69"
+        },
+        {
+          "ST_CODE": "1",
+          "AC_NO": "67"
+        },
+        {
+          "ST_CODE": "32",
+          "AC_NO": "87"
+        },
+        {
+          "ST_CODE": "28",
+          "AC_NO": "0"
+        },
+        {
+          "ST_CODE": "12",
+          "AC_NO": "25"
+        },
+        {
+          "ST_CODE": "24",
+          "AC_NO": "0"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "2"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "3"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "5"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "4"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "16"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "12"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "20"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "76"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "14"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "32"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "33"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "59"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "70"
+        },
+        {
+          "ST_CODE": "20",
+          "AC_NO": "57"
+        },
+        {
+          "ST_CODE": "27",
+          "AC_NO": "0"
+        },
+        {
+          "ST_CODE": "14",
+          "AC_NO": "2"
+        },
+        {
+          "ST_CODE": "14",
+          "AC_NO": "7"
+        },
+        {
+          "ST_CODE": "14",
+          "AC_NO": "6"
+        },
+        {
+          "ST_CODE": "14",
+          "AC_NO": "22"
+        },
+        {
+          "ST_CODE": "14",
+          "AC_NO": "32"
+        },
+        {
+          "ST_CODE": "14",
+          "AC_NO": "24"
+        },
+        {
+          "ST_CODE": "8",
+          "AC_NO": "17"
+        },
+        {
+          "ST_CODE": "11",
+          "AC_NO": "0"
+        },
+        {
+          "ST_CODE": "11",
+          "AC_NO": "29"
+        },
+        {
+          "ST_CODE": "11",
+          "AC_NO": "16"
+        },
+        {
+          "ST_CODE": "11",
+          "AC_NO": "8"
+        }
+      ],
+      "null_keys": 0,
+      "invalid_geometries": 6,
+      "invalid_keys": [
+        {
+          "ST_CODE": "1",
+          "AC_NO": "44"
+        },
+        {
+          "ST_CODE": "24",
+          "AC_NO": "9"
+        },
+        {
+          "ST_CODE": "24",
+          "AC_NO": "17"
+        },
+        {
+          "ST_CODE": "24",
+          "AC_NO": "2"
+        },
+        {
+          "ST_CODE": "21",
+          "AC_NO": "108"
+        },
+        {
+          "ST_CODE": "8",
+          "AC_NO": "126"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 4098,
+        "MultiPolygon": 84
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        68.09347709739018,
+        8.076644669515929,
+        97.41149826013668,
+        37.07719207475452
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "1": 107,
+        "2": 68,
+        "3": 117,
+        "5": 70,
+        "6": 90,
+        "7": 70,
+        "8": 201,
+        "9": 403,
+        "10": 243,
+        "11": 38,
+        "12": 61,
+        "13": 60,
+        "14": 68,
+        "15": 40,
+        "16": 60,
+        "17": 60,
+        "18": 133,
+        "19": 294,
+        "20": 95,
+        "21": 147,
+        "22": 90,
+        "23": 226,
+        "24": 172,
+        "27": 302,
+        "28": 296,
+        "29": 225,
+        "30": 41,
+        "32": 141,
+        "33": 234,
+        "34": 30
+      },
+      "inputs": [
+        {
+          "filename": "India_AC.dbf",
+          "sha256": "687d2487d4aec89a7371bd06e2a7f9566dd2df1dd6e6d8289adc4a0501b2c1fd",
+          "bytes": 5721425
+        },
+        {
+          "filename": "India_AC.prj",
+          "sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+          "bytes": 143
+        },
+        {
+          "filename": "India_AC.shp",
+          "sha256": "0e89b00a228b5500d0f7802492c615c34dcb67f72acaf6ec4a66575df0e31e70",
+          "bytes": 6263460
+        },
+        {
+          "filename": "India_AC.shx",
+          "sha256": "a3149ac8f825771df09a6a956a485059cbba7d28eabfdf35b8b02d41c6d88561",
+          "bytes": 33556
+        }
+      ]
+    },
+    "datameet-pc": {
+      "features": 543,
+      "constituency_features": 543,
+      "display_only_features": 0,
+      "unique_keys": 543,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 2,
+      "invalid_keys": [
+        {
+          "ST_CODE": "08",
+          "PC_CODE": "15"
+        },
+        {
+          "ST_CODE": "24",
+          "PC_CODE": "3"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 497,
+        "MultiPolygon": 46
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        68.09347709739018,
+        6.762521818527148,
+        97.41149826013668,
+        37.077610645315076
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_CODE"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "01": 6,
+        "02": 4,
+        "03": 13,
+        "04": 1,
+        "05": 5,
+        "06": 10,
+        "07": 7,
+        "08": 25,
+        "09": 80,
+        "10": 40,
+        "11": 1,
+        "12": 2,
+        "13": 1,
+        "14": 2,
+        "15": 1,
+        "16": 2,
+        "17": 2,
+        "18": 14,
+        "19": 42,
+        "20": 14,
+        "21": 21,
+        "22": 11,
+        "23": 29,
+        "24": 26,
+        "25": 1,
+        "26": 1,
+        "27": 48,
+        "29": 28,
+        "30": 2,
+        "31": 1,
+        "32": 20,
+        "33": 39,
+        "34": 1,
+        "35": 1,
+        "36": 17,
+        "37": 25
+      },
+      "inputs": [
+        {
+          "filename": "india_pc_2019.cpg",
+          "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+          "bytes": 5
+        },
+        {
+          "filename": "india_pc_2019.dbf",
+          "sha256": "3c0fb374de0ddf04f2555dfadb97b195cc85b46f78dfd9b97849b6342b96cb41",
+          "bytes": 282554
+        },
+        {
+          "filename": "india_pc_2019.prj",
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+          "bytes": 145
+        },
+        {
+          "filename": "india_pc_2019.sbn",
+          "sha256": "922c4016937db08b01511317ede36d2bbc00d221a88aca3ef180effe82574661",
+          "bytes": 5892
+        },
+        {
+          "filename": "india_pc_2019.sbx",
+          "sha256": "3b8e12d7d5d79f88b294d8471d7276485bb188ffbce29d1419695ccd941f610f",
+          "bytes": 580
+        },
+        {
+          "filename": "india_pc_2019.shp",
+          "sha256": "b957908218b43eccf31bf6166bf2d01ed3a4576d6b218787334cb1756659ab51",
+          "bytes": 51221228
+        },
+        {
+          "filename": "india_pc_2019.shx",
+          "sha256": "51ee75d53a908eb78daa5acfe713e514ff465729448e5870b9d23c1dc036be25",
+          "bytes": 4444
+        }
+      ]
+    },
+    "datameet-pc-simplified": {
+      "features": 543,
+      "constituency_features": 543,
+      "display_only_features": 0,
+      "unique_keys": 543,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 17,
+      "invalid_keys": [
+        {
+          "st_code": "8",
+          "pc_no": "9"
+        },
+        {
+          "st_code": "9",
+          "pc_no": "44"
+        },
+        {
+          "st_code": "9",
+          "pc_no": "79"
+        },
+        {
+          "st_code": "18",
+          "pc_no": "11"
+        },
+        {
+          "st_code": "19",
+          "pc_no": "2"
+        },
+        {
+          "st_code": "23",
+          "pc_no": "10"
+        },
+        {
+          "st_code": "24",
+          "pc_no": "4"
+        },
+        {
+          "st_code": "27",
+          "pc_no": "46"
+        },
+        {
+          "st_code": "27",
+          "pc_no": "25"
+        },
+        {
+          "st_code": "37",
+          "pc_no": "15"
+        },
+        {
+          "st_code": "33",
+          "pc_no": "29"
+        },
+        {
+          "st_code": "33",
+          "pc_no": "35"
+        },
+        {
+          "st_code": "33",
+          "pc_no": "36"
+        },
+        {
+          "st_code": "33",
+          "pc_no": "39"
+        },
+        {
+          "st_code": "34",
+          "pc_no": "1"
+        },
+        {
+          "st_code": "35",
+          "pc_no": "1"
+        },
+        {
+          "st_code": "31",
+          "pc_no": "1"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 543
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        68.095,
+        6.763,
+        97.411,
+        37.077
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "st_code",
+        "pc_no"
+      ],
+      "state_column": "st_code",
+      "state_counts": {
+        "1": 6,
+        "2": 4,
+        "3": 13,
+        "4": 1,
+        "5": 5,
+        "6": 10,
+        "7": 7,
+        "8": 25,
+        "9": 80,
+        "10": 40,
+        "11": 1,
+        "12": 2,
+        "13": 1,
+        "14": 2,
+        "15": 1,
+        "16": 2,
+        "17": 2,
+        "18": 14,
+        "19": 42,
+        "20": 14,
+        "21": 21,
+        "22": 11,
+        "23": 29,
+        "24": 26,
+        "25": 1,
+        "26": 1,
+        "27": 48,
+        "29": 28,
+        "30": 2,
+        "31": 1,
+        "32": 20,
+        "33": 39,
+        "34": 1,
+        "35": 1,
+        "36": 17,
+        "37": 25
+      },
+      "inputs": [
+        {
+          "filename": "india_pc_2019_simplified.geojson",
+          "sha256": "a107535720a916e35be7295873cb86c42363a2480f0452912083c931ac2b09f2",
+          "bytes": 1926034
+        }
+      ]
+    },
+    "eci-archive-ac": {
+      "features": 4109,
+      "constituency_features": 4109,
+      "display_only_features": 0,
+      "unique_keys": 4109,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 2,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S28",
+          "AC_NO": "27.0"
+        },
+        {
+          "ST_CODE": "S28",
+          "AC_NO": "26.0"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 4072,
+        "MultiPolygon": 37
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -13.04725456237793,
+        0.532480001449585,
+        2.3586599999998725,
+        3.218437433242798
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S01": 294,
+        "S02": 60,
+        "S03": 126,
+        "S04": 243,
+        "S05": 40,
+        "S06": 182,
+        "S07": 90,
+        "S08": 68,
+        "S09": 76,
+        "S10": 224,
+        "S11": 140,
+        "S12": 230,
+        "S13": 288,
+        "S14": 60,
+        "S15": 60,
+        "S16": 40,
+        "S17": 60,
+        "S18": 147,
+        "S19": 117,
+        "S20": 200,
+        "S21": 32,
+        "S22": 234,
+        "S23": 60,
+        "S24": 403,
+        "S25": 294,
+        "S26": 90,
+        "S27": 81,
+        "S28": 70,
+        "U05": 70,
+        "U07": 30
+      },
+      "inputs": [
+        {
+          "filename": "S01_AC.dbf",
+          "sha256": "262fdc7f63e0d27daebe8d1941a8c4a01ba31a91bd425c7a365e23b71047a85d",
+          "bytes": 91884
+        },
+        {
+          "filename": "S01_AC.shp",
+          "sha256": "ff66bb4c4d44f31718ae23e061cc100c8306008eac4b3cc4e11c31af405b6023",
+          "bytes": 939320
+        },
+        {
+          "filename": "S01_AC.shx",
+          "sha256": "00d9bfc72a4b72367dd09e6ded84eaf6ac3c8bd74d7547e8a5769b1eaec73603",
+          "bytes": 2452
+        },
+        {
+          "filename": "S02_AC.dbf",
+          "sha256": "3318d35630b91524fd406dbd50494b841e0b4767f204af2389abcc610db48a8f",
+          "bytes": 19110
+        },
+        {
+          "filename": "S02_AC.shp",
+          "sha256": "b9fdbc2a70469bd62a57591b4d09c03f959b210244598d4d9c3a5f5fe4cc3837",
+          "bytes": 151220
+        },
+        {
+          "filename": "S02_AC.shx",
+          "sha256": "456b03516d37ff708ae28a05bee612ad342ad11ad25396f277556abbf9c9a188",
+          "bytes": 580
+        },
+        {
+          "filename": "S03_AC.dbf",
+          "sha256": "09b1a126a59b33fa4c514335e04f684199136146561dd5943deefdab731d883c",
+          "bytes": 39636
+        },
+        {
+          "filename": "S03_AC.shp",
+          "sha256": "1baf904c9f4f46c9467c97abead1a99a003c0a425431ed6848a124e0d9eada5d",
+          "bytes": 258644
+        },
+        {
+          "filename": "S03_AC.shx",
+          "sha256": "0e45490e3bdd31eb9a3aeabe492a8def59c155e1ec7b0ae829138df8ab5f5468",
+          "bytes": 1108
+        },
+        {
+          "filename": "S04_AC.dbf",
+          "sha256": "7d5df2a87aecdc1be6956045b46ff5851084b90046f66ecb51b358e3b6939b5a",
+          "bytes": 76023
+        },
+        {
+          "filename": "S04_AC.shp",
+          "sha256": "fae68e8b9c9389411715b3ed68d094766431d8cf10409bc9bd99e71ea7c8cfc9",
+          "bytes": 580300
+        },
+        {
+          "filename": "S04_AC.shx",
+          "sha256": "570f84708f9ffa80c61f597795b1a1b2d66b69bf5ddab93ffbbc079d40ef344a",
+          "bytes": 2044
+        },
+        {
+          "filename": "S05_AC.dbf",
+          "sha256": "b0f356cac9b354b76a871c8462cbfda85810ac8fd95db7021c01c4adf6ff257f",
+          "bytes": 12890
+        },
+        {
+          "filename": "S05_AC.shp",
+          "sha256": "f7155656610479c680bf1b1ceffdacd0aac9b25a297f36e65543fcd4b93e7a37",
+          "bytes": 81348
+        },
+        {
+          "filename": "S05_AC.shx",
+          "sha256": "65e3ec53bf85aee332a22eb91c60b4a7218dbef43985845fbac98641403b3a75",
+          "bytes": 420
+        },
+        {
+          "filename": "S06_AC.dbf",
+          "sha256": "fa93348c9e1f3652100f5512b794ac3c6a9a021c96d7f9174212d09b3937a75e",
+          "bytes": 57052
+        },
+        {
+          "filename": "S06_AC.shp",
+          "sha256": "6db0295a17221295376d572f82c188dead22eca0c1ee1f34cd189512abbdd0c1",
+          "bytes": 759252
+        },
+        {
+          "filename": "S06_AC.shx",
+          "sha256": "54c0d7990eabf7681efa5b2e78d8fe0bb310339bc8ae2dc9b1adb606b5017572",
+          "bytes": 1556
+        },
+        {
+          "filename": "S07_AC.dbf",
+          "sha256": "7cd59167cc84637160aa90bda58797a15a82410bb549a1844a04647c78ae0799",
+          "bytes": 28440
+        },
+        {
+          "filename": "S07_AC.shp",
+          "sha256": "325ab5a7e96afabbd8e3b412240af02c95d977ec80d20c60e44dcb955a12d89a",
+          "bytes": 216916
+        },
+        {
+          "filename": "S07_AC.shx",
+          "sha256": "b57a1fcf11537c801163fb87b10f403cee27662c776f37dd90f5d98a8e032862",
+          "bytes": 820
+        },
+        {
+          "filename": "S08_AC.dbf",
+          "sha256": "66b518639fe0e73eb6bc45e7091aa4c0acf59a7a47db50baae5cdf3d399660ff",
+          "bytes": 21598
+        },
+        {
+          "filename": "S08_AC.shp",
+          "sha256": "b462d39db26f0a1d028dce7a9d40f974df6b2462333b01abb00fad14ab6ef906",
+          "bytes": 153852
+        },
+        {
+          "filename": "S08_AC.shx",
+          "sha256": "62d130331cbdcfc30ee9cb2fcde47ca7a889d32dc3cf7c801373d2e6c8024415",
+          "bytes": 644
+        },
+        {
+          "filename": "S09_AC.dbf",
+          "sha256": "121b36693f73224d45606a997c4c4fb522dba2719a3e18a28d602d429387b1f5",
+          "bytes": 24086
+        },
+        {
+          "filename": "S09_AC.shp",
+          "sha256": "7a75ba07f8340da47abf7aa914f267a6fea6089068e365aaa45711b553a8701a",
+          "bytes": 123748
+        },
+        {
+          "filename": "S09_AC.shx",
+          "sha256": "00992e303239d3a3f6195dc61f2dda4b58b908e39511bbb9e4af4978ab62ab92",
+          "bytes": 708
+        },
+        {
+          "filename": "S10_AC.dbf",
+          "sha256": "421207740f6279b729540877a0c2892f4320abf52fa06ad7b208be945f765bca",
+          "bytes": 70114
+        },
+        {
+          "filename": "S10_AC.shp",
+          "sha256": "d2fa2681cb315b59e15f1a0cffea93ac5dac19b9b3a216ce21d85578c8e69622",
+          "bytes": 925384
+        },
+        {
+          "filename": "S10_AC.shx",
+          "sha256": "3c6d9376face56d66fbc2f76706d5af1a0c1adb31764fb010841459d609576e6",
+          "bytes": 1892
+        },
+        {
+          "filename": "S11_AC.dbf",
+          "sha256": "93ccb331264364b882d0b97ae9bc7ed899c3f2673e439888332bc6b72c9d09c2",
+          "bytes": 43990
+        },
+        {
+          "filename": "S11_AC.shp",
+          "sha256": "6aaee3987ce39084f5cdbaa59ed38bc83fa5c24201717241575aa2f2b5bb2913",
+          "bytes": 251944
+        },
+        {
+          "filename": "S11_AC.shx",
+          "sha256": "782e031649245e14d60819de16aa4408ce3f4b3a312725b9837b729f31af9be5",
+          "bytes": 1220
+        },
+        {
+          "filename": "S12_AC.dbf",
+          "sha256": "fe04b0986798f714af38880f84de0921c6179c5a20332198ec409616f0f356bc",
+          "bytes": 71980
+        },
+        {
+          "filename": "S12_AC.shp",
+          "sha256": "5965737ef8ad17a4a0309d61fb7c7acce440370cc05111add72b440263fe0f92",
+          "bytes": 1128908
+        },
+        {
+          "filename": "S12_AC.shx",
+          "sha256": "ac81f2af421e189e07c8bd515ccf35256a07d50d145ad4737f5f70044681fb0d",
+          "bytes": 1940
+        },
+        {
+          "filename": "S13_AC.dbf",
+          "sha256": "73dd78a7567e1f8e7978870b0fcbb63b70cd0b5934dc43a90deb6da88685f08a",
+          "bytes": 90018
+        },
+        {
+          "filename": "S13_AC.shp",
+          "sha256": "5b9acc013629645d55d58ff59295b49c6d769cc1552b33f3c2907865a8478ed8",
+          "bytes": 1013204
+        },
+        {
+          "filename": "S13_AC.shx",
+          "sha256": "3e36156384bf5a837c482ae32656aeedf4cdf31c5779b0aa853a1815d351c5a5",
+          "bytes": 2404
+        },
+        {
+          "filename": "S14_AC.dbf",
+          "sha256": "f779adaee3543bb33252603b1f10d42d09ba9202c368763a96a8fb37528ff079",
+          "bytes": 19110
+        },
+        {
+          "filename": "S14_AC.shp",
+          "sha256": "af843ecd49e51b5d5d0bd16a570bae705a86dc6fdb19ecbf5b41319a9468cc04",
+          "bytes": 89972
+        },
+        {
+          "filename": "S14_AC.shx",
+          "sha256": "eb7de85d33599eacdaa29d685c2284f83f4fcd9b5f71681cf5bb467c92f49be6",
+          "bytes": 580
+        },
+        {
+          "filename": "S15_AC.dbf",
+          "sha256": "e819e723b3fdd6d609d535e4e6dd5b3c4e506a5d55c512ef2d76235faa7819d9",
+          "bytes": 19110
+        },
+        {
+          "filename": "S15_AC.shp",
+          "sha256": "669937b640fa3403362881b43a2b45604aaef5cdfb9ddc1717d81e562cea4f24",
+          "bytes": 89604
+        },
+        {
+          "filename": "S15_AC.shx",
+          "sha256": "72fdbd9557aaf7efe354345470e4a37e83083940a4a9c1dfaf20e9819a9fb788",
+          "bytes": 580
+        },
+        {
+          "filename": "S16_AC.dbf",
+          "sha256": "9fe003538c0de7c28e8f59c8b5d044952d8a9077a68b0bb120bf35b20d7be869",
+          "bytes": 12890
+        },
+        {
+          "filename": "S16_AC.shp",
+          "sha256": "13d08b0fd1168cfd91edb42b2f12467b9658f8752ef48e4bbc50ec870c229374",
+          "bytes": 90964
+        },
+        {
+          "filename": "S16_AC.shx",
+          "sha256": "0751c400666c009e719548e92b85095b77701080010e412dde4b90889324022c",
+          "bytes": 420
+        },
+        {
+          "filename": "S17_AC.dbf",
+          "sha256": "e0b89b5dddb4d9024d257537f098edcfc098e977e9391cb48b7ca2a29319ca52",
+          "bytes": 19110
+        },
+        {
+          "filename": "S17_AC.shp",
+          "sha256": "2dfeb4068d64b143f5c34eebb76ab983aefb682bb5c35b95f52140b21e447b10",
+          "bytes": 77412
+        },
+        {
+          "filename": "S17_AC.shx",
+          "sha256": "c1980e87ec19481efa5b93757884f1647a3f7b7084061bbe4995232b8caf178c",
+          "bytes": 580
+        },
+        {
+          "filename": "S18_AC.dbf",
+          "sha256": "5f11eb3a620c45593f3506c8952b88763e42677eca95e4e988ce6a92d63133e9",
+          "bytes": 46167
+        },
+        {
+          "filename": "S18_AC.shp",
+          "sha256": "1e22de6a026fcc72fd87250aa50c5712332a942dfce29255a0679107d71b9189",
+          "bytes": 522844
+        },
+        {
+          "filename": "S18_AC.shx",
+          "sha256": "2803d3cace5e74fe8f4c9cc8493ab2817a913b86082b9f451d464b1496563690",
+          "bytes": 1276
+        },
+        {
+          "filename": "S19_AC.dbf",
+          "sha256": "550dc893057c1152f9d8bbe2dd0cf4ff449e09dfac66b9d518ca4f687baf523e",
+          "bytes": 36837
+        },
+        {
+          "filename": "S19_AC.shp",
+          "sha256": "be5454a3e01907ecfff46011ed153ae10f57b442de074d425d9975fa547d006f",
+          "bytes": 270924
+        },
+        {
+          "filename": "S19_AC.shx",
+          "sha256": "7b9bb8c2206746a1995df1ff7bd1fda2939036f55a8417dcd3bbc4604f53cf98",
+          "bytes": 1036
+        },
+        {
+          "filename": "S20_AC.dbf",
+          "sha256": "5d481d49cc4a546f7d9e7aec20c6ee229630b9255a8a4c226030fe7e7c77157b",
+          "bytes": 62650
+        },
+        {
+          "filename": "S20_AC.shp",
+          "sha256": "dfa15d269d096897eb255e97c1546dd06c4f904877172bbc2c005a692f4d2ea4",
+          "bytes": 953128
+        },
+        {
+          "filename": "S20_AC.shx",
+          "sha256": "98f38cbad1b34bc62ededbe1df6c56590ea4ec6f27d1fb5328b4919905b979cd",
+          "bytes": 1700
+        },
+        {
+          "filename": "S21_AC.dbf",
+          "sha256": "96425fb40c991629006148ee7d7a83c45a820cf86cb9e71588c3a8d09df704c4",
+          "bytes": 10402
+        },
+        {
+          "filename": "S21_AC.shp",
+          "sha256": "3704f76800da5ec59aa87d960c9e30f3ad10063795f148568ac4d473d9094ffc",
+          "bytes": 78524
+        },
+        {
+          "filename": "S21_AC.shx",
+          "sha256": "233d50daf547df9652d6fdd52da42352fabdd1613b840f6948ecca0e17337a2e",
+          "bytes": 356
+        },
+        {
+          "filename": "S22_AC.dbf",
+          "sha256": "85081cc0d92db1e265632a994cf4f7053157ab3775b77c26836e713a33ee3d4b",
+          "bytes": 73224
+        },
+        {
+          "filename": "S22_AC.shp",
+          "sha256": "ce4848fb9d9933889963f150e584d22e6c758d8773f33299e734727036025cf4",
+          "bytes": 695380
+        },
+        {
+          "filename": "S22_AC.shx",
+          "sha256": "1e62a735e3f2c25f3622ba9df64e5bfde4a8070fdeac22d85d98041e768a65ba",
+          "bytes": 1972
+        },
+        {
+          "filename": "S23_AC.dbf",
+          "sha256": "6ebc6ab128ee2a0413ffde78c0c01738dc4550a6e4045f3900e3852b7ee2498b",
+          "bytes": 19110
+        },
+        {
+          "filename": "S23_AC.shp",
+          "sha256": "ac99977dcc7b41204a7d1c0cf84e0e37aa7cc0cebe261dd3370ea5fa01067815",
+          "bytes": 87076
+        },
+        {
+          "filename": "S23_AC.shx",
+          "sha256": "fc0e36fab978086c9c70fd99d1f5f2aaf05fa11eebc5443c5bfe68fed0d1dea6",
+          "bytes": 580
+        },
+        {
+          "filename": "S24_AC.dbf",
+          "sha256": "eff8b329ca6092177fc8ad5d2fff7b3c3a8ac1bec696669f541ff7629a552b0a",
+          "bytes": 125783
+        },
+        {
+          "filename": "S24_AC.shp",
+          "sha256": "5bcb73953a1b59492a72f0cf36ca33f9640862cf439bd685f9d440e158d85ac2",
+          "bytes": 1223360
+        },
+        {
+          "filename": "S24_AC.shx",
+          "sha256": "1ac0b0b1f95beab30651cf088e10f557829a2c6808b1e4dbc08158cb07d29be9",
+          "bytes": 3324
+        },
+        {
+          "filename": "S25_AC.dbf",
+          "sha256": "1ef48da9eeea39015cce1ce9239433c4bccc50c50d4676ff856f6000312ec98f",
+          "bytes": 91884
+        },
+        {
+          "filename": "S25_AC.shp",
+          "sha256": "7db454895001cae32158429d295a48f81d23190c29a8a570ee1af6e279275617",
+          "bytes": 558408
+        },
+        {
+          "filename": "S25_AC.shx",
+          "sha256": "b77e066f7def08842d63a2df7680c1665a026f3351b23669454389c3056abdbf",
+          "bytes": 2452
+        },
+        {
+          "filename": "S26_AC.dbf",
+          "sha256": "59961b3c213a15c239d7f0f71d9fbb728c26bcd6725f31004222e035fb43073e",
+          "bytes": 28440
+        },
+        {
+          "filename": "S26_AC.shp",
+          "sha256": "ab8d7a4f43a921d049d403b11779448a712af5c6d1b9e447216db6077b01d50f",
+          "bytes": 390372
+        },
+        {
+          "filename": "S26_AC.shx",
+          "sha256": "7c09175097b4d9cd80b09c43e47680c98683c8d1be9d3304cb2071f715aa8a4e",
+          "bytes": 820
+        },
+        {
+          "filename": "S27_AC.dbf",
+          "sha256": "0f1bfb32eae78878cf788477ff5bfe2277942b98dd3cc28dfa5fc993cdf6f466",
+          "bytes": 25641
+        },
+        {
+          "filename": "S27_AC.shp",
+          "sha256": "8fc0c7c7200402be2bf58e0476730be36358f6065d87314ca5939e697b0cbbe5",
+          "bytes": 400860
+        },
+        {
+          "filename": "S27_AC.shx",
+          "sha256": "d4776ae4438c7e4a7aae9d7528b7a974b81f3b2d85864df87a246160d1795a37",
+          "bytes": 748
+        },
+        {
+          "filename": "S28_AC.dbf",
+          "sha256": "829179a7668b25c84f066698aa2b02d212f68316adf4cf9f4e09241bc1481d8e",
+          "bytes": 30684
+        },
+        {
+          "filename": "S28_AC.shp",
+          "sha256": "ae9945d5b06483da2b91d1106d42ca201504cd077a2abe1086641938cb00f22c",
+          "bytes": 422980
+        },
+        {
+          "filename": "S28_AC.shx",
+          "sha256": "40bf2dd37ba524e4665f1370f9c89e912b2902a325fff6a6adebe720ea6b2abe",
+          "bytes": 660
+        },
+        {
+          "filename": "U05_AC.dbf",
+          "sha256": "36807e9001f3974be064fe730d0d774e778fb33ec7d7cab949c6e9a10f943e5f",
+          "bytes": 22220
+        },
+        {
+          "filename": "U05_AC.shp",
+          "sha256": "d4f6b66f09435aedc615e4bd56a0eee4c00f04112ef10356ff73ff76acbfaeb1",
+          "bytes": 102208
+        },
+        {
+          "filename": "U05_AC.shx",
+          "sha256": "ea8308ee1aec74904ec73254a1b0f3f99d4273b8fa442aefd94cce121f7c2a81",
+          "bytes": 660
+        },
+        {
+          "filename": "U07_AC.dbf",
+          "sha256": "56c601dadfc4631e390b028310c0c17e884ec091f51d8bb3ad99f51280069617",
+          "bytes": 9780
+        },
+        {
+          "filename": "U07_AC.shp",
+          "sha256": "b9eb717fb6d6f4fcf0e1b76d5c15d2c89c6237db8859d289707072317ac7055e",
+          "bytes": 26844
+        },
+        {
+          "filename": "U07_AC.shx",
+          "sha256": "8a51b93b5e7fbe8e0406c012e6543c66cba947117e285dc69e23ac1a99a3484a",
+          "bytes": 340
+        }
+      ]
+    },
+    "eci-archive-pc": {
+      "features": 543,
+      "constituency_features": 543,
+      "display_only_features": 0,
+      "unique_keys": 543,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 9,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S02",
+          "PC_NO": "2"
+        },
+        {
+          "ST_CODE": "S04",
+          "PC_NO": "6"
+        },
+        {
+          "ST_CODE": "S06",
+          "PC_NO": "26"
+        },
+        {
+          "ST_CODE": "S07",
+          "PC_NO": "1"
+        },
+        {
+          "ST_CODE": "S12",
+          "PC_NO": "3"
+        },
+        {
+          "ST_CODE": "S12",
+          "PC_NO": "20"
+        },
+        {
+          "ST_CODE": "S22",
+          "PC_NO": "5"
+        },
+        {
+          "ST_CODE": "S24",
+          "PC_NO": "64"
+        },
+        {
+          "ST_CODE": "S25",
+          "PC_NO": "27"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 494,
+        "MultiPolygon": 49
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        68.137125,
+        6.783311,
+        97.335612,
+        37.086278
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S01": 42,
+        "S02": 2,
+        "S03": 14,
+        "S04": 40,
+        "S05": 2,
+        "S06": 26,
+        "S07": 10,
+        "S08": 4,
+        "S09": 6,
+        "S10": 28,
+        "S11": 20,
+        "S12": 29,
+        "S13": 48,
+        "S14": 2,
+        "S15": 2,
+        "S16": 1,
+        "S17": 1,
+        "S18": 21,
+        "S19": 13,
+        "S20": 25,
+        "S21": 1,
+        "S22": 39,
+        "S23": 2,
+        "S24": 80,
+        "S25": 42,
+        "S26": 11,
+        "S27": 14,
+        "S28": 5,
+        "U01": 1,
+        "U02": 1,
+        "U03": 1,
+        "U04": 1,
+        "U05": 7,
+        "U06": 1,
+        "U07": 1
+      },
+      "inputs": [
+        {
+          "filename": "S01_PC.dbf",
+          "sha256": "7a738c79fb7786112bc6f17ad3f0902229b2e12346f30218ee3f6c7266a87a65",
+          "bytes": 9132
+        },
+        {
+          "filename": "S01_PC.shp",
+          "sha256": "fd570ebe0fa9f82091a91946e275708ac0c32d80705f9866f237739ebda9a736",
+          "bytes": 168460
+        },
+        {
+          "filename": "S01_PC.shx",
+          "sha256": "3c8e7109c7c871caab630967135771669480c560be0447cdb29fa58f95d50419",
+          "bytes": 436
+        },
+        {
+          "filename": "S02_PC.dbf",
+          "sha256": "4cd900df99457974143fd248910c577bc6f26b1ba23a3ad6278eb1456a8a41c6",
+          "bytes": 772
+        },
+        {
+          "filename": "S02_PC.shp",
+          "sha256": "29c5c860a191609d86cd2f092cd5d98b9eb421c9ee7bda8dd08794cf5489b47b",
+          "bytes": 17700
+        },
+        {
+          "filename": "S02_PC.shx",
+          "sha256": "c6edba1be87134aaefac63a483312e9fe3972b522c4a6aca2f26c23db9c28b95",
+          "bytes": 116
+        },
+        {
+          "filename": "S03_PC.dbf",
+          "sha256": "256cde7ea1e1ad87abfa71bfa26790b30b2ec7642cfd87fd66a9ba384934187b",
+          "bytes": 3280
+        },
+        {
+          "filename": "S03_PC.shp",
+          "sha256": "2f591b12f13a1d7811652fbd7ea2c34c7d180969237eba1b665f35bc98f393b3",
+          "bytes": 68280
+        },
+        {
+          "filename": "S03_PC.shx",
+          "sha256": "cae0c421a8e1595c195d7470864de460edba2ea0ebc0dfa2a0808b9cef3f640a",
+          "bytes": 212
+        },
+        {
+          "filename": "S04_PC.dbf",
+          "sha256": "4e012b8a96ef4885f98551b8170934e9ed931c32fda7390188d75203a225b7b7",
+          "bytes": 8714
+        },
+        {
+          "filename": "S04_PC.shp",
+          "sha256": "cb18a0d67b90283118afeb8f24e38feb5b939e615d0301b97d9c701263258836",
+          "bytes": 129276
+        },
+        {
+          "filename": "S04_PC.shx",
+          "sha256": "4930379eab94462f96bab398a0213d09b1acc492ca74da18dd28b0fdeb081465",
+          "bytes": 420
+        },
+        {
+          "filename": "S05_PC.dbf",
+          "sha256": "44b932ad6c9b7a152eb9c704bfab1a6696c8e63377c14f0244be4798281b73f9",
+          "bytes": 772
+        },
+        {
+          "filename": "S05_PC.shp",
+          "sha256": "c3359c274334805f5262bb3eec1cacd1ebb44278e1c540a6055d5f76087cc502",
+          "bytes": 2308
+        },
+        {
+          "filename": "S05_PC.shx",
+          "sha256": "11ae793a0d9933f520dc07adc2f2c9499e31a0854f4bc1d4a606512909a78078",
+          "bytes": 116
+        },
+        {
+          "filename": "S06_PC.dbf",
+          "sha256": "4d996882bd9c06509e40b8e56cf1958bed8fba87f4c1807eb1b0f35c03827247",
+          "bytes": 5788
+        },
+        {
+          "filename": "S06_PC.shp",
+          "sha256": "a347bb088c8d3e4b0cfedc53b537d26a4312e14887390896443e89356f9239e3",
+          "bytes": 273296
+        },
+        {
+          "filename": "S06_PC.shx",
+          "sha256": "ff9d6889247d63be82640be15eaf71d0a3aa7832b498b5b7c0cffb384b121980",
+          "bytes": 308
+        },
+        {
+          "filename": "S07_PC.dbf",
+          "sha256": "46fe9455182e3b91aa8b04b05a9a16f21dabcc35d09d768bd722b89c9a2d61da",
+          "bytes": 2444
+        },
+        {
+          "filename": "S07_PC.shp",
+          "sha256": "9ddebe63300c16b608ec5f34f296b11ba27db2853c33090605299ea507a1e014",
+          "bytes": 73316
+        },
+        {
+          "filename": "S07_PC.shx",
+          "sha256": "911b983696e092a30ca789d8a583da24f66a1ef5d03e497c93d537f0757b80a5",
+          "bytes": 180
+        },
+        {
+          "filename": "S08_PC.dbf",
+          "sha256": "3950feab5eee4390db9ecb3e482cc3fd709c4434336fc17d381a48f939566dc0",
+          "bytes": 1190
+        },
+        {
+          "filename": "S08_PC.shp",
+          "sha256": "8bb9993d38ff036af84b83035a353d6f3cf4c2d090f09f35f89e902756a0fb5f",
+          "bytes": 36052
+        },
+        {
+          "filename": "S08_PC.shx",
+          "sha256": "aed75b587e95074c20bd494cc9735694540fbb64297e25f120cb32b4fac174fa",
+          "bytes": 132
+        },
+        {
+          "filename": "S09_PC.dbf",
+          "sha256": "3dca2f5c17b0cd25b69c75bb0ebf614170bd36a735169ec56bcfdcc4ac90f2c2",
+          "bytes": 1608
+        },
+        {
+          "filename": "S09_PC.shp",
+          "sha256": "1db48335664a6e4f903d0e59cafd52b66531b8b9a2cd207fe86337abfb0030a2",
+          "bytes": 62464
+        },
+        {
+          "filename": "S09_PC.shx",
+          "sha256": "e7c4f4ef488fe767d724928f932cb2a3a70ca93b0562961042a2d77eb5fef6d0",
+          "bytes": 148
+        },
+        {
+          "filename": "S10_PC.dbf",
+          "sha256": "9412cd5d8ae5b10eee1d7608f9d97c76977b258286621c9b2f23a7fc22abb0a0",
+          "bytes": 6206
+        },
+        {
+          "filename": "S10_PC.shp",
+          "sha256": "9e5087d574905e5e221b60900953e9fbd85ca7a56709e959708430c8faee2b3a",
+          "bytes": 120612
+        },
+        {
+          "filename": "S10_PC.shx",
+          "sha256": "97bc5fa5c9eb9b70843a7314494be3aed83b6c8548e2df4222c388418abc8f4b",
+          "bytes": 324
+        },
+        {
+          "filename": "S11_PC.dbf",
+          "sha256": "eddbbb4cf1c0d3a804e2c9671d6e4bea81c714227b73741296a86f50c774b34c",
+          "bytes": 4534
+        },
+        {
+          "filename": "S11_PC.shp",
+          "sha256": "9bee6f6b69b050ee5d9d605b28301023291e551b0e4a7801be9a38dbb1ad7d11",
+          "bytes": 91692
+        },
+        {
+          "filename": "S11_PC.shx",
+          "sha256": "a5919f4550ec83e52f6eda89f2b5fb07810bcec765352c4e1aaa8049eeee7ec4",
+          "bytes": 260
+        },
+        {
+          "filename": "S12_PC.dbf",
+          "sha256": "cab3f0714da357e42cc3aa95ab02633f60b2577b6fe8b1cc2913eddf799b55f3",
+          "bytes": 6415
+        },
+        {
+          "filename": "S12_PC.shp",
+          "sha256": "bb0dfbc944f508d9aabfb7de34f6a7df13f07357db717e05730d6a0e44e91716",
+          "bytes": 223664
+        },
+        {
+          "filename": "S12_PC.shx",
+          "sha256": "2eb7782fa8838dbf64f7e9577276d4e4965bbaf40ea563226d931555c408e4e1",
+          "bytes": 332
+        },
+        {
+          "filename": "S13_PC.dbf",
+          "sha256": "ceaedeab67cc80a6b6a68b03bd282ff9660f64f945aa3df73cd5506ade836de8",
+          "bytes": 10386
+        },
+        {
+          "filename": "S13_PC.shp",
+          "sha256": "26863504735de41698d0597fadd769ccd620079df4918ef51808eabd65ba379c",
+          "bytes": 230976
+        },
+        {
+          "filename": "S13_PC.shx",
+          "sha256": "4aeffaa1548ca4c720d56a1ee5d4453966e63eeb922b0c73e1154823187bc053",
+          "bytes": 484
+        },
+        {
+          "filename": "S14_PC.dbf",
+          "sha256": "a08cfe2952f6512be2d15106a9cd5ac571bb669dc9bdb65baa3cf0206f04a29f",
+          "bytes": 772
+        },
+        {
+          "filename": "S14_PC.shp",
+          "sha256": "5278770b2d2bd49a873adef150bf4129461994b4a28de03f42bd53b37b7401fe",
+          "bytes": 27288
+        },
+        {
+          "filename": "S14_PC.shx",
+          "sha256": "6c20061182a26394df9c8e004f355e7426d2e0378117b260cadde477e5e30abd",
+          "bytes": 116
+        },
+        {
+          "filename": "S15_PC.dbf",
+          "sha256": "4111d683f58c470e46390c4ba6887526b60492be574179e8b4ce67559845d6f8",
+          "bytes": 772
+        },
+        {
+          "filename": "S15_PC.shp",
+          "sha256": "4f47376155e985289d2d33ce26f6f2be0850acd20e6d7d9559ccb54857d808cc",
+          "bytes": 13300
+        },
+        {
+          "filename": "S15_PC.shx",
+          "sha256": "7c23f8d78b0669ce072b04039a11b01383408978a055c166bfbe9c5923e39792",
+          "bytes": 116
+        },
+        {
+          "filename": "S16_PC.dbf",
+          "sha256": "13e3e83b40363d89e6255526acc4835a651872553827d249d24390a4aa302796",
+          "bytes": 563
+        },
+        {
+          "filename": "S16_PC.shp",
+          "sha256": "14f7b05eb8fe32a6a9d4b570cebf4672fe9a1639405195ec757aacf4d42b0c9b",
+          "bytes": 9980
+        },
+        {
+          "filename": "S16_PC.shx",
+          "sha256": "db51bf11ba7d6f99e492e47e3f3ee10b4825e071a2e38b360c7b49e72e65de86",
+          "bytes": 108
+        },
+        {
+          "filename": "S17_PC.dbf",
+          "sha256": "0cb3f17892b2877f05e4c34100706d6bc4dddd297b088322d2d1b185f6709e04",
+          "bytes": 563
+        },
+        {
+          "filename": "S17_PC.shp",
+          "sha256": "84891e834a4c6b9d3eb7ad0eafbdfa31a55cc84b95410a1cfaf5c24f55aad9a1",
+          "bytes": 10988
+        },
+        {
+          "filename": "S17_PC.shx",
+          "sha256": "5589e09756b56d8429d522e431e12a46df87923cbac9b4d1f749948dc2dac230",
+          "bytes": 108
+        },
+        {
+          "filename": "S18_PC.dbf",
+          "sha256": "5e4baa5c1be846819145d36c409c1c3e1cef2dc659c1a4e6a94ad7a1ec86e30c",
+          "bytes": 4743
+        },
+        {
+          "filename": "S18_PC.shp",
+          "sha256": "e3f4b5ca764fa42e914c7fb52bb697e2543321ca087b8a8d449f5836bead8041",
+          "bytes": 111936
+        },
+        {
+          "filename": "S18_PC.shx",
+          "sha256": "e3afeb4abc091bfe9f71f862e64e7dad9d629cdd0a97f5c103e572eb3c8fe4af",
+          "bytes": 268
+        },
+        {
+          "filename": "S19_PC.dbf",
+          "sha256": "9dbee027d056e98dea2f58a944c86906667ffe236429fd4c29700bbe5ee78f28",
+          "bytes": 3071
+        },
+        {
+          "filename": "S19_PC.shp",
+          "sha256": "62bb1a70f7711f358795fd32f2fa22c006b47f9404d285bbcb0a125aef2f6991",
+          "bytes": 75996
+        },
+        {
+          "filename": "S19_PC.shx",
+          "sha256": "7a9ccabe2292a344ec9d46fc7f98b5b756ea66c9ce6e3ce2984341b286372d8c",
+          "bytes": 204
+        },
+        {
+          "filename": "S20_PC.dbf",
+          "sha256": "9f6c766711b384db2aa5ae2f4794ecc3fa9be47c776af74b774b2fe680bdd404",
+          "bytes": 5579
+        },
+        {
+          "filename": "S20_PC.shp",
+          "sha256": "abb5362cc631ce33837cdca77c6eb2c6617ed33b4fc0a884aa46d25dd0123338",
+          "bytes": 169296
+        },
+        {
+          "filename": "S20_PC.shx",
+          "sha256": "418cafb1932ac9bf4c0b90f966801c1688e8559d272e180d146a624591f2b2df",
+          "bytes": 300
+        },
+        {
+          "filename": "S21_PC.dbf",
+          "sha256": "ec82de81185e2e2a4c34ebfab41cec1be8b67c4f45a1c020997b8d9752d4b75b",
+          "bytes": 563
+        },
+        {
+          "filename": "S21_PC.shp",
+          "sha256": "27772d1f888b2ae4344f07165624ad429492201d217706e5f68356734daafe7c",
+          "bytes": 6412
+        },
+        {
+          "filename": "S21_PC.shx",
+          "sha256": "db9e2a2d9aaf844c89248827a7fb72547daeb3d47116a2c062f3e7758c3b1658",
+          "bytes": 108
+        },
+        {
+          "filename": "S22_PC.dbf",
+          "sha256": "de5329a429922a270bfcb30b6c87ddaebe1109d409bfe54f4c939739d6621864",
+          "bytes": 8505
+        },
+        {
+          "filename": "S22_PC.shp",
+          "sha256": "c0ba4370a8d5189e22a1966dd5933e9bf0d5363e93582da8ae115e5975f86e0f",
+          "bytes": 267412
+        },
+        {
+          "filename": "S22_PC.shx",
+          "sha256": "24c71e9ccedf0bdd5083b0707ce4976c9683f98e07d16da0b4cbaa795205256f",
+          "bytes": 412
+        },
+        {
+          "filename": "S23_PC.dbf",
+          "sha256": "675f10cd2969907c0952ef42c84a883115e4579b12efe7c1377d40d0f72cd708",
+          "bytes": 772
+        },
+        {
+          "filename": "S23_PC.shp",
+          "sha256": "d80f14673687b7910bd208e07d80f75cf0c7259164e5836fda69b7e90056b3aa",
+          "bytes": 9704
+        },
+        {
+          "filename": "S23_PC.shx",
+          "sha256": "b6321d58fe8a7b3fc2f0facffe2217e0e75952ffc4e929510be405d7ec186f36",
+          "bytes": 116
+        },
+        {
+          "filename": "S24_PC.dbf",
+          "sha256": "1eb2ef019b7643e291a7b9ec292bb3cb23ec4fa042f2c2df68264bc9441522c7",
+          "bytes": 17074
+        },
+        {
+          "filename": "S24_PC.shp",
+          "sha256": "8847200b3ec9ede7acc2832482545ae435f8ab52236e565cefebb21abe7797c0",
+          "bytes": 565024
+        },
+        {
+          "filename": "S24_PC.shx",
+          "sha256": "1ee7d4cbe410fba15b0e6714ad27ebbac42eb146c363c80cb48d9486752be69a",
+          "bytes": 740
+        },
+        {
+          "filename": "S25_PC.dbf",
+          "sha256": "8f088e5a0b8495054de9fe048123f43aa485a9f457a7c711f9fb948b8b6b9718",
+          "bytes": 9132
+        },
+        {
+          "filename": "S25_PC.shp",
+          "sha256": "269ee7f696037717ce4c2c9cd38079f4bfb4d57818365d74b0c03915aa8f8d66",
+          "bytes": 179660
+        },
+        {
+          "filename": "S25_PC.shx",
+          "sha256": "faa7b8c605447dd6236b99cf184eae8ac09a8289eb71bebcf4457bc3e255b5bc",
+          "bytes": 436
+        },
+        {
+          "filename": "S26_PC.dbf",
+          "sha256": "48019537f3f5aa2a54ca46b50ea2d6bdccb171a276d5980105ec27031433dd5a",
+          "bytes": 2653
+        },
+        {
+          "filename": "S26_PC.shp",
+          "sha256": "7f8dc3d6c9aabfa3c74f29d81640365993733f1ed9d5ed3ed724609afe5575ca",
+          "bytes": 82240
+        },
+        {
+          "filename": "S26_PC.shx",
+          "sha256": "3c51e12879ff82abe6dd3a5ebed4429ee4df77c700f6bb92d961abd266784aa3",
+          "bytes": 188
+        },
+        {
+          "filename": "S27_PC.dbf",
+          "sha256": "ba8774bed97d561d6b16fdf475740c191ee1016e65c8b9d46757e3be3831cd7b",
+          "bytes": 3280
+        },
+        {
+          "filename": "S27_PC.shp",
+          "sha256": "c5c193f983579a287fb1c01e593c500c74f19c2d4e8ef782f66b8f02ea109ad6",
+          "bytes": 84644
+        },
+        {
+          "filename": "S27_PC.shx",
+          "sha256": "bc5a736d4cc8dac4d3f6aba55fd2d97edde4a376178cad61ed816c35c0132fcf",
+          "bytes": 212
+        },
+        {
+          "filename": "S28_PC.dbf",
+          "sha256": "3ab1cbb8d01f9513bf75a72f6d28c907cad28b9216847d414da22cc962e0cb8a",
+          "bytes": 1399
+        },
+        {
+          "filename": "S28_PC.shp",
+          "sha256": "e9fd484f34b2d5f15fa2cd5a8383d868f0ca1eb2a4ee0bafa713a62c5608120a",
+          "bytes": 25516
+        },
+        {
+          "filename": "S28_PC.shx",
+          "sha256": "c8e4205df7187bd6813190ae8e4b71eb7da7d57db003cbf661d3c0ceca14e2ac",
+          "bytes": 140
+        },
+        {
+          "filename": "U01_PC.dbf",
+          "sha256": "ad75bf3caea591d797b98520374afc22abbc98eb3b7468978b15e62b306dfeed",
+          "bytes": 563
+        },
+        {
+          "filename": "U01_PC.shp",
+          "sha256": "b0d748378aa8d78d27b5261c7f8ddcf9cb8c603964ee6df990e78f78702d9e46",
+          "bytes": 13284
+        },
+        {
+          "filename": "U01_PC.shx",
+          "sha256": "64d236059790b0c5ffddcfc1882f8b71e4009683be711ea38456a02afb917a65",
+          "bytes": 108
+        },
+        {
+          "filename": "U02_PC.dbf",
+          "sha256": "b02f3e5a6f28b38519b7e6672a0577368267cc2169e0de691e451a80af45053d",
+          "bytes": 563
+        },
+        {
+          "filename": "U02_PC.shp",
+          "sha256": "afc46d9e9b536e74ff264ac39189d9631880f0c466f4581fe691d1ce2ccbc83d",
+          "bytes": 14876
+        },
+        {
+          "filename": "U02_PC.shx",
+          "sha256": "00915072643777e795a4403d611ec04c7aa2a568a0574a1bcbf23dd6c7b64c97",
+          "bytes": 108
+        },
+        {
+          "filename": "U03_PC.dbf",
+          "sha256": "f89e05ad49977b042519be073d80f495dcbee916294c83c5d4f2afae55e282d4",
+          "bytes": 563
+        },
+        {
+          "filename": "U03_PC.shp",
+          "sha256": "5808ca2dcc74e65041b4e70d542ca624f16261e9736e843c465de549c9813a05",
+          "bytes": 2460
+        },
+        {
+          "filename": "U03_PC.shx",
+          "sha256": "8cb8f74cd616fe5aa77076f5aaa7b7ef6bec2296ef2f2fb40353a4baeb191f85",
+          "bytes": 108
+        },
+        {
+          "filename": "U04_PC.dbf",
+          "sha256": "a519808071d6f7a0ae47d8105be4fc413be5515c75b14de67c50029e7ab349fc",
+          "bytes": 563
+        },
+        {
+          "filename": "U04_PC.shp",
+          "sha256": "5cb44169c51e1cb0f016c5a7a82974cb4053da3b256a5ae416dc7714b2b8948e",
+          "bytes": 1408
+        },
+        {
+          "filename": "U04_PC.shx",
+          "sha256": "9d66c932bd99d3e6be4e9702d60d2e5c2c1377c054c60fba3f398ab5f0488d48",
+          "bytes": 108
+        },
+        {
+          "filename": "U05_PC.dbf",
+          "sha256": "c9e46654a568847b923d865325c25e2ae72b23be0e9d250bf642824267006297",
+          "bytes": 1817
+        },
+        {
+          "filename": "U05_PC.shp",
+          "sha256": "97e49d15ca7cc90ff24963fa84f3f98da0710b0dff7fcb1f96dcbcc866199f5e",
+          "bytes": 80240
+        },
+        {
+          "filename": "U05_PC.shx",
+          "sha256": "44bd12255ee4d77f1d8a0779cdb5aec7c81882df7215bd8cd7f025ea10760ee9",
+          "bytes": 156
+        },
+        {
+          "filename": "U06_PC.dbf",
+          "sha256": "c617c94582eff4b6ef54e5c63c3c5bf9f2cb6090b915c74955ec5ac858cccc58",
+          "bytes": 563
+        },
+        {
+          "filename": "U06_PC.shp",
+          "sha256": "d4d18c1382a16f5d1485399871bf39386b1eb3abcb5fd3094dcff2e7794d298d",
+          "bytes": 4032
+        },
+        {
+          "filename": "U06_PC.shx",
+          "sha256": "daa66f0872af6b7f9f845a0bca27dafb89442a9079c8a5d1a2bbea438b5139f8",
+          "bytes": 108
+        },
+        {
+          "filename": "U07_PC.dbf",
+          "sha256": "b0c5ad4b8d0e08f0fc0b87968150bdd292917c421716482dd58dc7bdcb473efc",
+          "bytes": 563
+        },
+        {
+          "filename": "U07_PC.shp",
+          "sha256": "82a89c80230a1c9937f0e1efdc07c015918048245d8baa309b18ca46f6cae5d9",
+          "bytes": 35004
+        },
+        {
+          "filename": "U07_PC.shx",
+          "sha256": "d88b1dec317116b30c1d0f739cec2d8c5b4f5c5ec953944c1718e7b3cf1a65ef",
+          "bytes": 108
+        }
+      ]
+    },
+    "pre2008-ac": {
+      "features": 4109,
+      "constituency_features": 4109,
+      "display_only_features": 0,
+      "unique_keys": 4109,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 27,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S28",
+          "AC_NO": "2.0"
+        },
+        {
+          "ST_CODE": "S28",
+          "AC_NO": "1.0"
+        },
+        {
+          "ST_CODE": "S28",
+          "AC_NO": "11.0"
+        },
+        {
+          "ST_CODE": "S28",
+          "AC_NO": "21.0"
+        },
+        {
+          "ST_CODE": "S01",
+          "AC_NO": "243.0"
+        },
+        {
+          "ST_CODE": "S01",
+          "AC_NO": "171.0"
+        },
+        {
+          "ST_CODE": "S06",
+          "AC_NO": "154.0"
+        },
+        {
+          "ST_CODE": "S12",
+          "AC_NO": "43.0"
+        },
+        {
+          "ST_CODE": "S12",
+          "AC_NO": "56.0"
+        },
+        {
+          "ST_CODE": "S12",
+          "AC_NO": "39.0"
+        },
+        {
+          "ST_CODE": "S13",
+          "AC_NO": "182.0"
+        },
+        {
+          "ST_CODE": "S18",
+          "AC_NO": "11.0"
+        },
+        {
+          "ST_CODE": "S19",
+          "AC_NO": "98.0"
+        },
+        {
+          "ST_CODE": "S20",
+          "AC_NO": "126.0"
+        },
+        {
+          "ST_CODE": "S22",
+          "AC_NO": "57.0"
+        },
+        {
+          "ST_CODE": "S22",
+          "AC_NO": "163.0"
+        },
+        {
+          "ST_CODE": "S22",
+          "AC_NO": "164.0"
+        },
+        {
+          "ST_CODE": "S22",
+          "AC_NO": "173.0"
+        },
+        {
+          "ST_CODE": "S22",
+          "AC_NO": "174.0"
+        },
+        {
+          "ST_CODE": "S22",
+          "AC_NO": "206.0"
+        },
+        {
+          "ST_CODE": "S24",
+          "AC_NO": "43.0"
+        },
+        {
+          "ST_CODE": "S24",
+          "AC_NO": "61.0"
+        },
+        {
+          "ST_CODE": "S24",
+          "AC_NO": "176.0"
+        },
+        {
+          "ST_CODE": "S24",
+          "AC_NO": "200.0"
+        },
+        {
+          "ST_CODE": "U05",
+          "AC_NO": "56.0"
+        },
+        {
+          "ST_CODE": "U05",
+          "AC_NO": "27.0"
+        },
+        {
+          "ST_CODE": "U05",
+          "AC_NO": "43.0"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 4023,
+        "MultiPolygon": 86
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        68.39486181915743,
+        8.085596140487278,
+        97.34946181915737,
+        37.02899614048728
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S01": 294,
+        "S02": 60,
+        "S03": 126,
+        "S04": 243,
+        "S05": 40,
+        "S06": 182,
+        "S07": 90,
+        "S08": 68,
+        "S09": 76,
+        "S10": 224,
+        "S11": 140,
+        "S12": 230,
+        "S13": 288,
+        "S14": 60,
+        "S15": 60,
+        "S16": 40,
+        "S17": 60,
+        "S18": 147,
+        "S19": 117,
+        "S20": 200,
+        "S21": 32,
+        "S22": 234,
+        "S23": 60,
+        "S24": 403,
+        "S25": 294,
+        "S26": 90,
+        "S27": 81,
+        "S28": 70,
+        "U05": 70,
+        "U07": 30
+      },
+      "inputs": [
+        {
+          "filename": "AC_All_Final.dbf",
+          "sha256": "2d022535128fb687dfd8a9663e05c8449bb3a56978ffd52dc81884f44fd8b636",
+          "bytes": 8268046
+        },
+        {
+          "filename": "AC_All_Final.prj",
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+          "bytes": 145
+        },
+        {
+          "filename": "AC_All_Final.shp",
+          "sha256": "952aa87762e9d8a641571a4ad0c9d78c8a2bf37d65af3a26996f7967ff595cff",
+          "bytes": 11491132
+        },
+        {
+          "filename": "AC_All_Final.shx",
+          "sha256": "e4870af5d087548fb3c92bdddad1938fa1c1aaa3de53de21acf80e8adf413e07",
+          "bytes": 32972
+        }
+      ]
+    },
+    "jk-ac-2022": {
+      "features": 91,
+      "constituency_features": 90,
+      "display_only_features": 1,
+      "unique_keys": 90,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 1,
+      "invalid_keys": [
+        {
+          "state_id": "U08",
+          "seat_id": "81"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 91
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        73.39606003114861,
+        32.27600526520393,
+        76.77941341442474,
+        35.130067549110294
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "state_id",
+        "seat_id"
+      ],
+      "state_column": "state_id",
+      "state_counts": {
+        "U08": 90
+      },
+      "inputs": [
+        {
+          "filename": "j_and_k_assembly_new_borders.geojson",
+          "sha256": "7a5bc488686e202d03165dd66562180af37e512caa0e515a9e4e2f8e9b2b061a",
+          "bytes": 6516297
+        }
+      ]
+    },
+    "assam-pc-2023": {
+      "features": 14,
+      "constituency_features": 14,
+      "display_only_features": 0,
+      "unique_keys": 14,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 14
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        89.70191099721224,
+        24.138176479599878,
+        96.0063035979464,
+        27.972092617432356
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "state_ut_code",
+        "ls_seat_code"
+      ],
+      "state_column": "state_ut_code",
+      "state_counts": {
+        "S03": 14
+      },
+      "inputs": [
+        {
+          "filename": "assam_ls_new_borders.geojson",
+          "sha256": "05b606bafd9c7575418bcbfc19c8b41837c498ee57d866c9fdc95ffdd167ace8",
+          "bytes": 1103477
+        }
+      ]
+    },
+    "jk-pc-2022": {
+      "features": 6,
+      "constituency_features": 5,
+      "display_only_features": 1,
+      "unique_keys": 5,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 6
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        73.4186866314629,
+        32.22953136712983,
+        76.77047616008505,
+        35.09527154731546
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "state_ut_code",
+        "ls_seat_code"
+      ],
+      "state_column": "state_ut_code",
+      "state_counts": {
+        "U08": 5
+      },
+      "inputs": [
+        {
+          "filename": "j_and_k_ls_new_borders.geojson",
+          "sha256": "23f43317c322ba0c44976cffc138d17cc33f31d37586a5b5a32db5894dc431a1",
+          "bytes": 448161
+        }
+      ]
+    },
+    "ladakh-pc-2024": {
+      "features": 2,
+      "constituency_features": 1,
+      "display_only_features": 1,
+      "unique_keys": 1,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 2
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        72.67865528118668,
+        32.37976955175182,
+        80.08518638413518,
+        37.04700599561835
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "state_ut_code",
+        "ls_seat_code"
+      ],
+      "state_column": "state_ut_code",
+      "state_counts": {
+        "U09": 1
+      },
+      "inputs": [
+        {
+          "filename": "ladakh_ls_new_borders.geojson",
+          "sha256": "0bfc151be017cd007131cc28a4462a328d5f82e2083485f60a905da1797bd13b",
+          "bytes": 419182
+        }
+      ]
+    },
+    "india-pc-2024": {
+      "features": 545,
+      "constituency_features": 543,
+      "display_only_features": 2,
+      "unique_keys": 543,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 545
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        68.09377028053363,
+        6.762521818527148,
+        97.4114990234375,
+        37.0469970703125
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "state_ut_code",
+        "ls_seat_code"
+      ],
+      "state_column": "state_ut_code",
+      "state_counts": {
+        "S01": 25,
+        "S02": 2,
+        "S03": 14,
+        "S04": 40,
+        "S05": 2,
+        "S06": 26,
+        "S07": 10,
+        "S08": 4,
+        "S10": 28,
+        "S11": 20,
+        "S12": 29,
+        "S13": 48,
+        "S14": 2,
+        "S15": 2,
+        "S16": 1,
+        "S17": 1,
+        "S18": 21,
+        "S19": 13,
+        "S20": 25,
+        "S21": 1,
+        "S22": 39,
+        "S23": 2,
+        "S24": 80,
+        "S25": 42,
+        "S26": 11,
+        "S27": 14,
+        "S28": 5,
+        "S29": 17,
+        "U01": 1,
+        "U02": 1,
+        "U03": 2,
+        "U05": 7,
+        "U06": 1,
+        "U07": 1,
+        "U08": 5,
+        "U09": 1
+      },
+      "inputs": [
+        {
+          "filename": "india_ls_seats_545.geojson",
+          "sha256": "b1040a8af1476566aecb1368cab695fb4408bce95fc867998405a06e2e94c169",
+          "bytes": 8769142
+        }
+      ]
+    },
+    "sikkim-ac-2024": {
+      "features": 31,
+      "constituency_features": 31,
+      "display_only_features": 0,
+      "unique_keys": 31,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 31
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        88.0128173828125,
+        27.07806396484375,
+        88.92425537109375,
+        28.131103515625
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ac_num"
+      ],
+      "state_column": null,
+      "state_counts": {},
+      "inputs": [
+        {
+          "filename": "sikkim_assembly_updated.geojson",
+          "sha256": "6486dc95d425e5a0b0faab0abbbfc01984f09c2f448bfdcd05b164a93dda5efd",
+          "bytes": 2386152
+        }
+      ]
+    },
+    "eci-2026-assam": {
+      "features": 126,
+      "constituency_features": 126,
+      "display_only_features": 0,
+      "unique_keys": 126,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 20,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "63"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "56"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "4"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "5"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "49"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "120"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "114"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "16"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "17"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "52"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "27"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "28"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "122"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "123"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "124"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "44"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "86"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "22"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "25"
+        },
+        {
+          "ST_CODE": "S03",
+          "AC_NO": "24"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 124,
+        "MultiPolygon": 2
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        89.69858537802943,
+        24.136275087826174,
+        96.01676371059726,
+        27.97686549714453
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S03": 126
+      },
+      "inputs": [
+        {
+          "filename": "eci-2026-assam.geojson",
+          "sha256": "2b3efc17aea2adedf25bb598dd0256f878ed01f74de5299a2e0b02790536fb25",
+          "bytes": 11431537
+        }
+      ]
+    },
+    "eci-2026-kerala": {
+      "features": 140,
+      "constituency_features": 140,
+      "display_only_features": 0,
+      "unique_keys": 140,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 1,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S11",
+          "AC_NO": "79"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 124,
+        "MultiPolygon": 16
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        74.86776477818562,
+        8.296189836875895,
+        77.39745559062283,
+        12.789502250970195
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S11": 140
+      },
+      "inputs": [
+        {
+          "filename": "eci-2026-kerala.geojson",
+          "sha256": "5077be94e655e748322a0089a94b70f253dcbf856c747b2583530e575dc9aac5",
+          "bytes": 3111688
+        }
+      ]
+    },
+    "eci-2026-puducherry": {
+      "features": 30,
+      "constituency_features": 30,
+      "display_only_features": 0,
+      "unique_keys": 30,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 19,
+        "MultiPolygon": 11
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        75.526536,
+        10.827387398809424,
+        82.31379057631047,
+        16.753151316648548
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "U07": 30
+      },
+      "inputs": [
+        {
+          "filename": "eci-2026-puducherry.geojson",
+          "sha256": "2786e744aa7394c85d977a317a1d1e33cb3eb78dbea45a272375fc9a48e54338",
+          "bytes": 835011
+        }
+      ]
+    },
+    "eci-2026-tamil_nadu": {
+      "features": 234,
+      "constituency_features": 234,
+      "display_only_features": 0,
+      "unique_keys": 234,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 2,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S22",
+          "AC_NO": "15"
+        },
+        {
+          "ST_CODE": "S22",
+          "AC_NO": "25"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 218,
+        "MultiPolygon": 16
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        76.2257457308422,
+        8.07651393192618,
+        80.34679800687728,
+        13.551870427422392
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S22": 234
+      },
+      "inputs": [
+        {
+          "filename": "eci-2026-tamil_nadu.geojson",
+          "sha256": "410d0d16df7fe8397691ea3c2c47d875ce6dc17a9c9dbcd588786d0b36339611",
+          "bytes": 5258525
+        }
+      ]
+    },
+    "eci-2026-west_bengal": {
+      "features": 294,
+      "constituency_features": 294,
+      "display_only_features": 0,
+      "unique_keys": 294,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 275,
+        "MultiPolygon": 19
+      },
+      "crs": "EPSG:4326",
+      "bounds": [
+        85.81344217695471,
+        21.539446368807724,
+        89.87754954318929,
+        27.22103163732586
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S25": 294
+      },
+      "inputs": [
+        {
+          "filename": "eci-2026-west_bengal.geojson",
+          "sha256": "62755085e5d904d0985e06bdccbe664b7ba22de5bda5c671735a54d19e6eaf2c",
+          "bytes": 8825360
+        }
+      ]
+    }
+  },
+  "eci_state_files": [
+    {
+      "features": 294,
+      "constituency_features": 294,
+      "display_only_features": 0,
+      "unique_keys": 294,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 294
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.346095085144043,
+        0.95073002576828,
+        -11.637072563171387,
+        1.6254210472106934
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S01": 294
+      },
+      "filename": "S01_AC.shp",
+      "sha256": "ff66bb4c4d44f31718ae23e061cc100c8306008eac4b3cc4e11c31af405b6023"
+    },
+    {
+      "features": 60,
+      "constituency_features": 60,
+      "display_only_features": 0,
+      "unique_keys": 60,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 60
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -11.105488777160645,
+        2.3243279457092285,
+        -10.620487213134766,
+        2.604759931564331
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S02": 60
+      },
+      "filename": "S02_AC.shp",
+      "sha256": "b9fdbc2a70469bd62a57591b4d09c03f959b210244598d4d9c3a5f5fe4cc3837"
+    },
+    {
+      "features": 126,
+      "constituency_features": 126,
+      "display_only_features": 0,
+      "unique_keys": 126,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 126
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -11.248886108398438,
+        2.0713119506835938,
+        -10.7277193069458,
+        2.46333909034729
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S03": 126
+      },
+      "filename": "S03_AC.shp",
+      "sha256": "1baf904c9f4f46c9467c97abead1a99a003c0a425431ed6848a124e0d9eada5d"
+    },
+    {
+      "features": 243,
+      "constituency_features": 243,
+      "display_only_features": 0,
+      "unique_keys": 243,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 243
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -11.781805038452148,
+        2.0392820835113525,
+        -11.366883277893066,
+        2.3408679962158203
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S04": 243
+      },
+      "filename": "S04_AC.shp",
+      "sha256": "fae68e8b9c9389411715b3ed68d094766431d8cf10409bc9bd99e71ea7c8cfc9"
+    },
+    {
+      "features": 40,
+      "constituency_features": 40,
+      "display_only_features": 0,
+      "unique_keys": 40,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 40
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.620811462402344,
+        1.1663329601287842,
+        -12.560958862304688,
+        1.247488021850586
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S05": 40
+      },
+      "filename": "S05_AC.shp",
+      "sha256": "f7155656610479c680bf1b1ceffdacd0aac9b25a297f36e65543fcd4b93e7a37"
+    },
+    {
+      "features": 182,
+      "constituency_features": 182,
+      "display_only_features": 0,
+      "unique_keys": 182,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 173,
+        "MultiPolygon": 9
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -13.04725456237793,
+        1.6505850553512573,
+        -12.532058715820312,
+        2.081099033355713
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S06": 182
+      },
+      "filename": "S06_AC.shp",
+      "sha256": "6db0295a17221295376d572f82c188dead22eca0c1ee1f34cd189512abbdd0c1"
+    },
+    {
+      "features": 90,
+      "constituency_features": 90,
+      "display_only_features": 0,
+      "unique_keys": 90,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 90
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.516888618469238,
+        2.34067702293396,
+        -12.262617111206055,
+        2.6444120383748366
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S07": 90
+      },
+      "filename": "S07_AC.shp",
+      "sha256": "325ab5a7e96afabbd8e3b412240af02c95d977ec80d20c60e44dcb955a12d89a"
+    },
+    {
+      "features": 68,
+      "constituency_features": 68,
+      "display_only_features": 0,
+      "unique_keys": 68,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 67,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.423298835754395,
+        2.5934300422668457,
+        -12.150491714477539,
+        2.860418080454222
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S08": 68
+      },
+      "filename": "S08_AC.shp",
+      "sha256": "b462d39db26f0a1d028dce7a9d40f974df6b2462333b01abb00fad14ab6ef906"
+    },
+    {
+      "features": 76,
+      "constituency_features": 76,
+      "display_only_features": 0,
+      "unique_keys": 76,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 76
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.642208099365234,
+        2.7744483947753906,
+        -12.053170204162598,
+        3.218437433242798
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S09": 76
+      },
+      "filename": "S09_AC.shp",
+      "sha256": "7a75ba07f8340da47abf7aa914f267a6fea6089068e365aaa45711b553a8701a"
+    },
+    {
+      "features": 224,
+      "constituency_features": 224,
+      "display_only_features": 0,
+      "unique_keys": 224,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 224
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.584473609924316,
+        0.8562300205230713,
+        -12.182262420654297,
+        1.4880609512329102
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S10": 224
+      },
+      "filename": "S10_AC.shp",
+      "sha256": "d2fa2681cb315b59e15f1a0cffea93ac5dac19b9b3a216ce21d85578c8e69622"
+    },
+    {
+      "features": 140,
+      "constituency_features": 140,
+      "display_only_features": 0,
+      "unique_keys": 140,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 134,
+        "MultiPolygon": 6
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.518580436706543,
+        0.5528129935264587,
+        -12.291365623474121,
+        0.9701269865036011
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S11": 140
+      },
+      "filename": "S11_AC.shp",
+      "sha256": "6aaee3987ce39084f5cdbaa59ed38bc83fa5c24201717241575aa2f2b5bb2913"
+    },
+    {
+      "features": 230,
+      "constituency_features": 230,
+      "display_only_features": 0,
+      "unique_keys": 230,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 230
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.571367263793945,
+        1.732517957687378,
+        -11.821978569030762,
+        2.2674009799957275
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S12": 230
+      },
+      "filename": "S12_AC.shp",
+      "sha256": "5965737ef8ad17a4a0309d61fb7c7acce440370cc05111add72b440263fe0f92"
+    },
+    {
+      "features": 288,
+      "constituency_features": 288,
+      "display_only_features": 0,
+      "unique_keys": 288,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 287,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.70100212097168,
+        1.2315599918365479,
+        -11.976959228515625,
+        1.8274719715118408
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S13": 288
+      },
+      "filename": "S13_AC.shp",
+      "sha256": "5b9acc013629645d55d58ff59295b49c6d769cc1552b33f3c2907865a8478ed8"
+    },
+    {
+      "features": 60,
+      "constituency_features": 60,
+      "display_only_features": 0,
+      "unique_keys": 60,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 60
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -10.952380180358887,
+        2.057039976119995,
+        -10.808401107788086,
+        2.2361268997192383
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S14": 60
+      },
+      "filename": "S14_AC.shp",
+      "sha256": "af843ecd49e51b5d5d0bd16a570bae705a86dc6fdb19ecbf5b41319a9468cc04"
+    },
+    {
+      "features": 60,
+      "constituency_features": 60,
+      "display_only_features": 0,
+      "unique_keys": 60,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 60
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -11.233208656311035,
+        2.150053024291992,
+        -10.976666450500488,
+        2.2521378993988037
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S15": 60
+      },
+      "filename": "S15_AC.shp",
+      "sha256": "669937b640fa3403362881b43a2b45604aaef5cdfb9ddc1717d81e562cea4f24"
+    },
+    {
+      "features": 40,
+      "constituency_features": 40,
+      "display_only_features": 0,
+      "unique_keys": 40,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 40
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -11.011144638061523,
+        1.8694299459457397,
+        -10.906242370605469,
+        2.109778881072998
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S16": 40
+      },
+      "filename": "S16_AC.shp",
+      "sha256": "13d08b0fd1168cfd91edb42b2f12467b9658f8752ef48e4bbc50ec870c229374"
+    },
+    {
+      "features": 60,
+      "constituency_features": 60,
+      "display_only_features": 0,
+      "unique_keys": 60,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 60
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -10.934796333312988,
+        2.180655002593994,
+        -10.782679557800293,
+        2.3686280250549316
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S17": 60
+      },
+      "filename": "S17_AC.shp",
+      "sha256": "2dfeb4068d64b143f5c34eebb76ab983aefb682bb5c35b95f52140b21e447b10"
+    },
+    {
+      "features": 147,
+      "constituency_features": 147,
+      "display_only_features": 0,
+      "unique_keys": 147,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 147
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -11.932944297790527,
+        1.432597041130066,
+        -11.409380912780762,
+        1.8855600357055664
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S18": 147
+      },
+      "filename": "S18_AC.shp",
+      "sha256": "1e22de6a026fcc72fd87250aa50c5712332a942dfce29255a0679107d71b9189"
+    },
+    {
+      "features": 117,
+      "constituency_features": 117,
+      "display_only_features": 0,
+      "unique_keys": 117,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 117
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.563691139221191,
+        2.5176711082458496,
+        -12.317485809326172,
+        2.7980101108551025
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S19": 117
+      },
+      "filename": "S19_AC.shp",
+      "sha256": "be5454a3e01907ecfff46011ed153ae10f57b442de074d425d9975fa547d006f"
+    },
+    {
+      "features": 200,
+      "constituency_features": 200,
+      "display_only_features": 0,
+      "unique_keys": 200,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 199,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.936783790588379,
+        1.9200059175491333,
+        -12.20877456665039,
+        2.580349922180176
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S20": 200
+      },
+      "filename": "S20_AC.shp",
+      "sha256": "dfa15d269d096897eb255e97c1546dd06c4f904877172bbc2c005a692f4d2ea4"
+    },
+    {
+      "features": 32,
+      "constituency_features": 32,
+      "display_only_features": 0,
+      "unique_keys": 32,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 31,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -11.396651275644352,
+        2.3186540603637695,
+        -11.321907041199744,
+        2.41755700691356
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S21": 32
+      },
+      "filename": "S21_AC.shp",
+      "sha256": "3704f76800da5ec59aa87d960c9e30f3ad10063795f148568ac4d473d9094ffc"
+    },
+    {
+      "features": 234,
+      "constituency_features": 234,
+      "display_only_features": 0,
+      "unique_keys": 234,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 231,
+        "MultiPolygon": 3
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.396699905395508,
+        0.532480001449585,
+        -12.023199081420898,
+        1.0358129739761353
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S22": 234
+      },
+      "filename": "S22_AC.shp",
+      "sha256": "ce4848fb9d9933889963f150e584d22e6c758d8773f33299e734727036025cf4"
+    },
+    {
+      "features": 60,
+      "constituency_features": 60,
+      "display_only_features": 0,
+      "unique_keys": 60,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 60
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -11.105388641357422,
+        1.9520440101623535,
+        -11.004928588867188,
+        2.1052589416503906
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S23": 60
+      },
+      "filename": "S23_AC.shp",
+      "sha256": "ac99977dcc7b41204a7d1c0cf84e0e37aa7cc0cebe261dd3370ea5fa01067815"
+    },
+    {
+      "features": 403,
+      "constituency_features": 403,
+      "display_only_features": 0,
+      "unique_keys": 403,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 402,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.303948402404785,
+        1.9959410429000854,
+        -11.673059463500977,
+        2.5960280895233154
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S24": 403
+      },
+      "filename": "S24_AC.shp",
+      "sha256": "5bcb73953a1b59492a72f0cf36ca33f9640862cf439bd685f9d440e158d85ac2"
+    },
+    {
+      "features": 294,
+      "constituency_features": 294,
+      "display_only_features": 0,
+      "unique_keys": 294,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 293,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -11.561063766479492,
+        1.8008610010147095,
+        -11.236160278320312,
+        2.330141067504883
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S25": 294
+      },
+      "filename": "S25_AC.shp",
+      "sha256": "7db454895001cae32158429d295a48f81d23190c29a8a570ee1af6e279275617"
+    },
+    {
+      "features": 90,
+      "constituency_features": 90,
+      "display_only_features": 0,
+      "unique_keys": 90,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 90
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.033796310424805,
+        1.4300340414047241,
+        -11.683683395385742,
+        2.0188770294189453
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S26": 90
+      },
+      "filename": "S26_AC.shp",
+      "sha256": "ab8d7a4f43a921d049d403b11779448a712af5c6d1b9e447216db6077b01d50f"
+    },
+    {
+      "features": 81,
+      "constituency_features": 81,
+      "display_only_features": 0,
+      "unique_keys": 81,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 81
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -11.779128074645996,
+        1.8295589685440063,
+        -11.385497093200684,
+        2.151508092880249
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S27": 81
+      },
+      "filename": "S27_AC.shp",
+      "sha256": "8fc0c7c7200402be2bf58e0476730be36358f6065d87314ca5939e697b0cbbe5"
+    },
+    {
+      "features": 70,
+      "constituency_features": 70,
+      "display_only_features": 0,
+      "unique_keys": 70,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 2,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S28",
+          "AC_NO": "27.0"
+        },
+        {
+          "ST_CODE": "S28",
+          "AC_NO": "26.0"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 70
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        2.0823199999995268,
+        2.301400000000285,
+        2.3586599999998725,
+        2.5556699999997363
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S28": 70
+      },
+      "filename": "S28_AC.shp",
+      "sha256": "ae9945d5b06483da2b91d1106d42ca201504cd077a2abe1086641938cb00f22c"
+    },
+    {
+      "features": 70,
+      "constituency_features": 70,
+      "display_only_features": 0,
+      "unique_keys": 70,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 67,
+        "MultiPolygon": 3
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.326333260286015,
+        2.410068988800049,
+        -12.283786034333867,
+        2.4543159008026123
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "U05": 70
+      },
+      "filename": "U05_AC.shp",
+      "sha256": "d4f6b66f09435aedc615e4bd56a0eee4c00f04112ef10356ff73ff76acbfaeb1"
+    },
+    {
+      "features": 30,
+      "constituency_features": 30,
+      "display_only_features": 0,
+      "unique_keys": 30,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 20,
+        "MultiPolygon": 10
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        -12.460283276634938,
+        0.7847999930381775,
+        -11.849869728088379,
+        1.335515022277832
+      ],
+      "bounds_within_india_extent": false,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "U07": 30
+      },
+      "filename": "U07_AC.shp",
+      "sha256": "b9eb717fb6d6f4fcf0e1b76d5c15d2c89c6237db8859d289707072317ac7055e"
+    },
+    {
+      "features": 42,
+      "constituency_features": 42,
+      "display_only_features": 0,
+      "unique_keys": 42,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 36,
+        "MultiPolygon": 6
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        76.768437,
+        12.618106,
+        84.721846,
+        19.898457
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S01": 42
+      },
+      "filename": "S01_PC.shp",
+      "sha256": "fd570ebe0fa9f82091a91946e275708ac0c32d80705f9866f237739ebda9a736"
+    },
+    {
+      "features": 2,
+      "constituency_features": 2,
+      "display_only_features": 0,
+      "unique_keys": 2,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 1,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S02",
+          "PC_NO": "2"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 2
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        91.576332,
+        26.665135,
+        97.335612,
+        29.45387
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S02": 2
+      },
+      "filename": "S02_PC.shp",
+      "sha256": "29c5c860a191609d86cd2f092cd5d98b9eb421c9ee7bda8dd08794cf5489b47b"
+    },
+    {
+      "features": 14,
+      "constituency_features": 14,
+      "display_only_features": 0,
+      "unique_keys": 14,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 13,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        89.697269,
+        24.131501,
+        96.007978,
+        27.971755
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S03": 14
+      },
+      "filename": "S03_PC.shp",
+      "sha256": "2f591b12f13a1d7811652fbd7ea2c34c7d180969237eba1b665f35bc98f393b3"
+    },
+    {
+      "features": 40,
+      "constituency_features": 40,
+      "display_only_features": 0,
+      "unique_keys": 40,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 1,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S04",
+          "PC_NO": "6"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 38,
+        "MultiPolygon": 2
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        83.316283,
+        24.298194,
+        88.295571,
+        27.509082
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S04": 40
+      },
+      "filename": "S04_PC.shp",
+      "sha256": "cb18a0d67b90283118afeb8f24e38feb5b939e615d0301b97d9c701263258836"
+    },
+    {
+      "features": 2,
+      "constituency_features": 2,
+      "display_only_features": 0,
+      "unique_keys": 2,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 2
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        73.674357,
+        14.822662,
+        74.316542,
+        15.808218
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S05": 2
+      },
+      "filename": "S05_PC.shp",
+      "sha256": "c3359c274334805f5262bb3eec1cacd1ebb44278e1c540a6055d5f76087cc502"
+    },
+    {
+      "features": 26,
+      "constituency_features": 26,
+      "display_only_features": 0,
+      "unique_keys": 26,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 1,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S06",
+          "PC_NO": "26"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 20,
+        "MultiPolygon": 6
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        68.137125,
+        20.121965,
+        74.473149,
+        24.721412
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S06": 26
+      },
+      "filename": "S06_PC.shp",
+      "sha256": "a347bb088c8d3e4b0cfedc53b537d26a4312e14887390896443e89356f9239e3"
+    },
+    {
+      "features": 10,
+      "constituency_features": 10,
+      "display_only_features": 0,
+      "unique_keys": 10,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 1,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S07",
+          "PC_NO": "1"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 10
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        74.472183,
+        27.658255,
+        77.595658,
+        30.926013
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S07": 10
+      },
+      "filename": "S07_PC.shp",
+      "sha256": "9ddebe63300c16b608ec5f34f296b11ba27db2853c33090605299ea507a1e014"
+    },
+    {
+      "features": 4,
+      "constituency_features": 4,
+      "display_only_features": 0,
+      "unique_keys": 4,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 4
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        75.590038,
+        30.367242,
+        78.998266,
+        33.248237
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S08": 4
+      },
+      "filename": "S08_PC.shp",
+      "sha256": "8bb9993d38ff036af84b83035a353d6f3cf4c2d090f09f35f89e902756a0fb5f"
+    },
+    {
+      "features": 6,
+      "constituency_features": 6,
+      "display_only_features": 0,
+      "unique_keys": 6,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 4,
+        "MultiPolygon": 2
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        72.504448,
+        32.27073,
+        80.347191,
+        37.086278
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S09": 6
+      },
+      "filename": "S09_PC.shp",
+      "sha256": "1db48335664a6e4f903d0e59cafd52b66531b8b9a2cd207fe86337abfb0030a2"
+    },
+    {
+      "features": 28,
+      "constituency_features": 28,
+      "display_only_features": 0,
+      "unique_keys": 28,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 28
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        74.091253,
+        11.578973,
+        78.581379,
+        18.408851
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S10": 28
+      },
+      "filename": "S10_PC.shp",
+      "sha256": "9e5087d574905e5e221b60900953e9fbd85ca7a56709e959708430c8faee2b3a"
+    },
+    {
+      "features": 20,
+      "constituency_features": 20,
+      "display_only_features": 0,
+      "unique_keys": 20,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 19,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        74.865281,
+        8.300728,
+        77.398194,
+        12.783798
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S11": 20
+      },
+      "filename": "S11_PC.shp",
+      "sha256": "9bee6f6b69b050ee5d9d605b28301023291e551b0e4a7801be9a38dbb1ad7d11"
+    },
+    {
+      "features": 29,
+      "constituency_features": 29,
+      "display_only_features": 0,
+      "unique_keys": 29,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 2,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S12",
+          "PC_NO": "3"
+        },
+        {
+          "ST_CODE": "S12",
+          "PC_NO": "20"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 26,
+        "MultiPolygon": 3
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        74.037556,
+        21.075851,
+        82.827569,
+        26.884745
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S12": 29
+      },
+      "filename": "S12_PC.shp",
+      "sha256": "bb0dfbc944f508d9aabfb7de34f6a7df13f07357db717e05730d6a0e44e91716"
+    },
+    {
+      "features": 48,
+      "constituency_features": 48,
+      "display_only_features": 0,
+      "unique_keys": 48,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 46,
+        "MultiPolygon": 2
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        72.647955,
+        15.617921,
+        80.905832,
+        22.033335
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S13": 48
+      },
+      "filename": "S13_PC.shp",
+      "sha256": "26863504735de41698d0597fadd769ccd620079df4918ef51808eabd65ba379c"
+    },
+    {
+      "features": 2,
+      "constituency_features": 2,
+      "display_only_features": 0,
+      "unique_keys": 2,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 2
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        92.992307,
+        23.83172,
+        94.739735,
+        25.683433
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S14": 2
+      },
+      "filename": "S14_PC.shp",
+      "sha256": "5278770b2d2bd49a873adef150bf4129461994b4a28de03f42bd53b37b7401fe"
+    },
+    {
+      "features": 2,
+      "constituency_features": 2,
+      "display_only_features": 0,
+      "unique_keys": 2,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 2
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        89.818656,
+        25.04163,
+        92.79464,
+        26.087414
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S15": 2
+      },
+      "filename": "S15_PC.shp",
+      "sha256": "4f47376155e985289d2d33ce26f6f2be0850acd20e6d7d9559ccb54857d808cc"
+    },
+    {
+      "features": 1,
+      "constituency_features": 1,
+      "display_only_features": 0,
+      "unique_keys": 1,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        92.261941,
+        21.962044,
+        93.410879,
+        24.509742
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S16": 1
+      },
+      "filename": "S16_PC.shp",
+      "sha256": "14f7b05eb8fe32a6a9d4b570cebf4672fe9a1639405195ec757aacf4d42b0c9b"
+    },
+    {
+      "features": 1,
+      "constituency_features": 1,
+      "display_only_features": 0,
+      "unique_keys": 1,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        93.320702,
+        25.187172,
+        95.230705,
+        27.022891
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S17": 1
+      },
+      "filename": "S17_PC.shp",
+      "sha256": "84891e834a4c6b9d3eb7ad0eafbdfa31a55cc84b95410a1cfaf5c24f55aad9a1"
+    },
+    {
+      "features": 21,
+      "constituency_features": 21,
+      "display_only_features": 0,
+      "unique_keys": 21,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 20,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        81.392763,
+        17.806031,
+        87.482049,
+        22.55698
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S18": 21
+      },
+      "filename": "S18_PC.shp",
+      "sha256": "e3f4b5ca764fa42e914c7fb52bb697e2543321ca087b8a8d449f5836bead8041"
+    },
+    {
+      "features": 13,
+      "constituency_features": 13,
+      "display_only_features": 0,
+      "unique_keys": 13,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 13
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        73.88699,
+        29.541247,
+        76.915533,
+        32.503267
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S19": 13
+      },
+      "filename": "S19_PC.shp",
+      "sha256": "62bb1a70f7711f358795fd32f2fa22c006b47f9404d285bbcb0a125aef2f6991"
+    },
+    {
+      "features": 25,
+      "constituency_features": 25,
+      "display_only_features": 0,
+      "unique_keys": 25,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 24,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        69.486651,
+        23.06137,
+        78.235889,
+        30.181468
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S20": 25
+      },
+      "filename": "S20_PC.shp",
+      "sha256": "abb5362cc631ce33837cdca77c6eb2c6617ed33b4fc0a884aa46d25dd0123338"
+    },
+    {
+      "features": 1,
+      "constituency_features": 1,
+      "display_only_features": 0,
+      "unique_keys": 1,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        88.039381,
+        27.066848,
+        88.941054,
+        28.09681
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S21": 1
+      },
+      "filename": "S21_PC.shp",
+      "sha256": "27772d1f888b2ae4344f07165624ad429492201d217706e5f68356734daafe7c"
+    },
+    {
+      "features": 39,
+      "constituency_features": 39,
+      "display_only_features": 0,
+      "unique_keys": 39,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 1,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S22",
+          "PC_NO": "5"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 35,
+        "MultiPolygon": 4
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        76.25029,
+        8.079464,
+        80.351619,
+        13.533726
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S22": 39
+      },
+      "filename": "S22_PC.shp",
+      "sha256": "c0ba4370a8d5189e22a1966dd5933e9bf0d5363e93582da8ae115e5975f86e0f"
+    },
+    {
+      "features": 2,
+      "constituency_features": 2,
+      "display_only_features": 0,
+      "unique_keys": 2,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 1,
+        "Polygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        91.160338,
+        22.970157,
+        92.329228,
+        24.513697
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S23": 2
+      },
+      "filename": "S23_PC.shp",
+      "sha256": "d80f14673687b7910bd208e07d80f75cf0c7259164e5836fda69b7e90056b3aa"
+    },
+    {
+      "features": 80,
+      "constituency_features": 80,
+      "display_only_features": 0,
+      "unique_keys": 80,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 1,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S24",
+          "PC_NO": "64"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 74,
+        "MultiPolygon": 6
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        77.057255,
+        23.872081,
+        84.590778,
+        30.395544
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S24": 80
+      },
+      "filename": "S24_PC.shp",
+      "sha256": "8847200b3ec9ede7acc2832482545ae435f8ab52236e565cefebb21abe7797c0"
+    },
+    {
+      "features": 42,
+      "constituency_features": 42,
+      "display_only_features": 0,
+      "unique_keys": 42,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 1,
+      "invalid_keys": [
+        {
+          "ST_CODE": "S25",
+          "PC_NO": "27"
+        }
+      ],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 38,
+        "MultiPolygon": 4
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        85.835898,
+        21.529634,
+        89.857285,
+        27.221527
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S25": 42
+      },
+      "filename": "S25_PC.shp",
+      "sha256": "269ee7f696037717ce4c2c9cd38079f4bfb4d57818365d74b0c03915aa8f8d66"
+    },
+    {
+      "features": 11,
+      "constituency_features": 11,
+      "display_only_features": 0,
+      "unique_keys": 11,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 10,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        80.269902,
+        17.781746,
+        84.40251,
+        24.121129
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S26": 11
+      },
+      "filename": "S26_PC.shp",
+      "sha256": "7f8dc3d6c9aabfa3c74f29d81640365993733f1ed9d5ed3ed724609afe5575ca"
+    },
+    {
+      "features": 14,
+      "constituency_features": 14,
+      "display_only_features": 0,
+      "unique_keys": 14,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 13,
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        83.339078,
+        21.970052,
+        87.920931,
+        25.343695
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S27": 14
+      },
+      "filename": "S27_PC.shp",
+      "sha256": "c5c193f983579a287fb1c01e593c500c74f19c2d4e8ef782f66b8f02ea109ad6"
+    },
+    {
+      "features": 5,
+      "constituency_features": 5,
+      "display_only_features": 0,
+      "unique_keys": 5,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 5
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        77.58587,
+        28.722869,
+        81.036399,
+        31.458315
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "S28": 5
+      },
+      "filename": "S28_PC.shp",
+      "sha256": "e9fd484f34b2d5f15fa2cd5a8383d868f0ca1eb2a4ee0bafa713a62c5608120a"
+    },
+    {
+      "features": 1,
+      "constituency_features": 1,
+      "display_only_features": 0,
+      "unique_keys": 1,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        92.193078,
+        6.783311,
+        94.241415,
+        13.601818
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "U01": 1
+      },
+      "filename": "U01_PC.shp",
+      "sha256": "b0d748378aa8d78d27b5261c7f8ddcf9cb8c603964ee6df990e78f78702d9e46"
+    },
+    {
+      "features": 1,
+      "constituency_features": 1,
+      "display_only_features": 0,
+      "unique_keys": 1,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        76.702461,
+        30.664251,
+        76.850267,
+        30.795188
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "U02": 1
+      },
+      "filename": "U02_PC.shp",
+      "sha256": "afc46d9e9b536e74ff264ac39189d9631880f0c466f4581fe691d1ce2ccbc83d"
+    },
+    {
+      "features": 1,
+      "constituency_features": 1,
+      "display_only_features": 0,
+      "unique_keys": 1,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        72.915322,
+        20.056737,
+        73.222745,
+        20.371751
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "U03": 1
+      },
+      "filename": "U03_PC.shp",
+      "sha256": "5808ca2dcc74e65041b4e70d542ca624f16261e9736e843c465de549c9813a05"
+    },
+    {
+      "features": 1,
+      "constituency_features": 1,
+      "display_only_features": 0,
+      "unique_keys": 1,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        70.872393,
+        20.375361,
+        72.905108,
+        20.7487
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "U04": 1
+      },
+      "filename": "U04_PC.shp",
+      "sha256": "5cb44169c51e1cb0f016c5a7a82974cb4053da3b256a5ae416dc7714b2b8948e"
+    },
+    {
+      "features": 7,
+      "constituency_features": 7,
+      "display_only_features": 0,
+      "unique_keys": 7,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 4,
+        "MultiPolygon": 3
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        76.839733,
+        28.402693,
+        77.345114,
+        28.882327
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "U05": 7
+      },
+      "filename": "U05_PC.shp",
+      "sha256": "97e49d15ca7cc90ff24963fa84f3f98da0710b0dff7fcb1f96dcbcc866199f5e"
+    },
+    {
+      "features": 1,
+      "constituency_features": 1,
+      "display_only_features": 0,
+      "unique_keys": 1,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        71.690835,
+        8.248607,
+        73.987094,
+        12.320684
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "U06": 1
+      },
+      "filename": "U06_PC.shp",
+      "sha256": "d4d18c1382a16f5d1485399871bf39386b1eb3abcb5fd3094dcff2e7794d298d"
+    },
+    {
+      "features": 1,
+      "constituency_features": 1,
+      "display_only_features": 0,
+      "unique_keys": 1,
+      "duplicate_extra_rows": 0,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_geometries": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 1
+      },
+      "crs": "Unknown (no .prj)",
+      "bounds": [
+        75.524642,
+        10.837873,
+        82.312847,
+        16.757422
+      ],
+      "bounds_within_india_extent": true,
+      "key_columns": [
+        "ST_CODE",
+        "PC_NO"
+      ],
+      "state_column": "ST_CODE",
+      "state_counts": {
+        "U07": 1
+      },
+      "filename": "U07_PC.shp",
+      "sha256": "82a89c80230a1c9937f0e1efdc07c015918048245d8baa309b18ca46f6cae5d9"
+    }
+  ]
+}

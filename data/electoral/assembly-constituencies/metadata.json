@@ -1,12 +1,12 @@
 {
   "name": "electoral-ac",
   "title": "Assembly Constituencies",
-  "description": "Polygon boundaries of state legislative assembly constituencies based on the latest delimitation. From the Election Commission of India and DataMeet.",
+  "description": "Assembly boundary editions: historical, mixed-vintage, 2014 reference and recent state maps. Choose a version; coverage and source terms vary.",
   "category": "electoral",
   "level": "assembly-constituency",
   "coverage": {
     "spatial": "India (national)",
-    "temporal": "2024",
+    "temporal": "Multiple editions; see version index",
     "admin_level": null
   },
   "sources": [
@@ -27,9 +27,9 @@
     }
   ],
   "license": {
-    "id": "CC0-1.0 / CC-BY-4.0",
-    "name": "Creative Commons Zero / Creative Commons Attribution 4.0",
-    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    "id": "Varies by file",
+    "name": "Source-specific terms; see edition index",
+    "url": "https://yashveeeeeeer.github.io/india-geodata/electoral/"
   },
   "formats": [
     "parquet",
@@ -37,10 +37,69 @@
     "geojsonl.7z",
     "shapefile"
   ],
-  "coordinate_system": "EPSG:4326",
+  "coordinate_system": "Per file: EPSG:4326 / OGC:CRS84; historical ECI archives have no declared CRS",
   "storage": {
     "repo_files": true,
     "release_tag": "electoral/constituencies"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2026-11-28",
+  "guide_url": "/electoral/#susewind-ac",
+  "files": [
+    {
+      "filename": "Susewind_Assembly_Constituencies_2014.parquet",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "55.0 MB",
+      "description": "2014 reference \u2014 Susewind; Incomplete coverage; some invalid polygons."
+    },
+    {
+      "filename": "Susewind_Assembly_Constituencies_2014.geojsonl.7z",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "37.4 MB",
+      "description": "2014 reference \u2014 Susewind; Incomplete coverage; some invalid polygons."
+    },
+    {
+      "filename": "Susewind_Assembly_Constituencies_2014.pmtiles",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "14.8 MB",
+      "description": "2014 reference \u2014 Susewind; Incomplete coverage; some invalid polygons."
+    },
+    {
+      "filename": "LGD_Assembly_Constituencies.parquet",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "37.8 MB",
+      "description": "Mixed vintage \u2014 LGD-labelled; Mixed boundary eras; not a current national map."
+    },
+    {
+      "filename": "LGD_Assembly_Constituencies.geojsonl.7z",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "33.5 MB",
+      "description": "Mixed vintage \u2014 LGD-labelled; Mixed boundary eras; not a current national map."
+    },
+    {
+      "filename": "LGD_Assembly_Constituencies.pmtiles",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "23.3 MB",
+      "description": "Mixed vintage \u2014 LGD-labelled; Mixed boundary eras; not a current national map."
+    },
+    {
+      "filename": "datameet_ac_mixed.zip",
+      "storage": "release",
+      "release_tag": "electoral-boundaries-2026-11",
+      "size": "3.6 MB",
+      "description": "Mixed vintage \u2014 DataMeet; Mixed vintages and repeated seat IDs."
+    },
+    {
+      "filename": "eci_historical_ac_crs_unresolved.zip",
+      "storage": "release",
+      "release_tag": "electoral-boundaries-2026-11",
+      "size": "4.3 MB",
+      "description": "Historical ECI archive \u2014 CRS unresolved; No CRS. AC coordinates are misplaced; unsuitable for spatial joins."
+    }
+  ]
 }

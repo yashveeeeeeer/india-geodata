@@ -1,12 +1,12 @@
 {
   "name": "electoral-pc",
   "title": "Parliamentary Constituencies",
-  "description": "Polygon boundaries of all 543 Lok Sabha parliamentary constituencies based on the latest delimitation. From the Election Commission of India and DataMeet.",
+  "description": "Parliamentary boundary editions: historical, 2014, 2019 and 2024 references, plus Assam and J&K updates. Choose a version before downloading.",
   "category": "electoral",
   "level": "parliamentary-constituency",
   "coverage": {
     "spatial": "India (national)",
-    "temporal": "2024",
+    "temporal": "Multiple editions; see version index",
     "admin_level": null
   },
   "sources": [
@@ -27,9 +27,9 @@
     }
   ],
   "license": {
-    "id": "CC0-1.0 / CC-BY-4.0",
-    "name": "Creative Commons Zero / Creative Commons Attribution 4.0",
-    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    "id": "Varies by file",
+    "name": "Source-specific terms; see edition index",
+    "url": "https://yashveeeeeeer.github.io/india-geodata/electoral/"
   },
   "formats": [
     "parquet",
@@ -37,10 +37,69 @@
     "geojsonl.7z",
     "shapefile"
   ],
-  "coordinate_system": "EPSG:4326",
+  "coordinate_system": "Per file: EPSG:4326 / OGC:CRS84; historical ECI archives have no declared CRS",
   "storage": {
     "repo_files": true,
     "release_tag": "electoral/constituencies"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2026-11-28",
+  "guide_url": "/electoral/#datameet-pc",
+  "files": [
+    {
+      "filename": "Susewind_Parliament_Constituencies_2014.parquet",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "24.4 MB",
+      "description": "2014 reference \u2014 Susewind; Incomplete coverage; some invalid polygons."
+    },
+    {
+      "filename": "Susewind_Parliament_Constituencies_2014.geojsonl.7z",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "17.0 MB",
+      "description": "2014 reference \u2014 Susewind; Incomplete coverage; some invalid polygons."
+    },
+    {
+      "filename": "Susewind_Parliament_Constituencies_2014.pmtiles",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "7.2 MB",
+      "description": "2014 reference \u2014 Susewind; Incomplete coverage; some invalid polygons."
+    },
+    {
+      "filename": "LGD_Parliament_Constituencies.parquet",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "20.1 MB",
+      "description": "Mixed vintage \u2014 LGD-labelled; state/PC-number pairs collide. Use pc_id."
+    },
+    {
+      "filename": "LGD_Parliament_Constituencies.geojsonl.7z",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "17.5 MB",
+      "description": "Mixed vintage \u2014 LGD-labelled; state/PC-number pairs collide. Use pc_id."
+    },
+    {
+      "filename": "LGD_Parliament_Constituencies.pmtiles",
+      "storage": "release",
+      "release_tag": "electoral/constituencies",
+      "size": "10.3 MB",
+      "description": "Mixed vintage \u2014 LGD-labelled; state/PC-number pairs collide. Use pc_id."
+    },
+    {
+      "filename": "datameet_pc_2019.zip",
+      "storage": "release",
+      "release_tag": "electoral-boundaries-2026-11",
+      "size": "37.1 MB",
+      "description": "2019 reference \u2014 DataMeet; 2019 boundaries; not the 2024 election map."
+    },
+    {
+      "filename": "eci_historical_pc_crs_unresolved.zip",
+      "storage": "release",
+      "release_tag": "electoral-boundaries-2026-11",
+      "size": "2.1 MB",
+      "description": "Historical ECI archive \u2014 CRS unresolved; No CRS declaration. Confirm coordinates and vintage before spatial joins."
+    }
+  ]
 }

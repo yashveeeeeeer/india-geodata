@@ -1,10 +1,9 @@
-# Parliamentary Constituency Boundaries (ECI, State-wise)
+# Historical ECI parliamentary boundaries
 
-State-wise Parliamentary Constituency boundaries from the Election Commission of India.
-Shapefile format, one set per state or union territory.
+Sampled names/numbers identify pre-2008 geography; the exact vintage of every
+state is unresolved. There was no nationwide 2014 delimitation.
 
-- **Coverage:** States S01-S28, UTs U01-U07
-- **Format:** Shapefile (one `.shp`/`.dbf`/`.shx` set per state/UT, e.g. `S01_PC.*`)
-- **Source:** DataMeet / Election Commission of India
+All 35 sets lack a .prj. Coordinates lie near India but their CRS is undocumented. 543 features, including 9 invalid geometries.
 
-See the [repository README](../../../../README.md) for full documentation.
+[Choose a version and download](https://yashveeeeeeer.github.io/india-geodata/electoral/).
+Original shapefile components are preserved unchanged.

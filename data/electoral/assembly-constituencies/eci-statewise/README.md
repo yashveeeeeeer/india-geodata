@@ -1,10 +1,9 @@
-# Assembly Constituency Boundaries (ECI, State-wise)
+# Historical ECI assembly boundaries
 
-State-wise Assembly Constituency boundaries from the Election Commission of India.
-Pre-2014 delimitation. Shapefile format, one set per state.
+Sampled names/numbers identify pre-2008 geography; the exact vintage of every
+state is unresolved. There was no nationwide 2014 delimitation.
 
-- **Coverage:** States S01-S28, UTs U05 and U07
-- **Format:** Shapefile (one `.shp`/`.dbf`/`.shx` set per state, e.g. `S01_AC.*`)
-- **Source:** DataMeet / Election Commission of India
+All 30 sets lack a .prj and have misplaced coordinates outside India. Do not assign EPSG:4326 or use them for spatial joins. 4,109 features; J&K has only 76.
 
-See the [repository README](../../../../README.md) for full documentation.
+[Choose a version and download](https://yashveeeeeeer.github.io/india-geodata/electoral/).
+Original shapefile components are preserved unchanged.

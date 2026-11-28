@@ -1,0 +1,63 @@
+---
+layout: default
+title: Electoral boundary downloads
+description: "Choose an assembly or parliamentary boundary version and download its GIS files. Historical, 2014, 2019 and recent state editions."
+---
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/electoral.css">
+<section class="electoral-page container">
+  <a href="{{ site.baseurl }}/#electoral">&larr; All datasets</a>
+  <h1>Electoral boundaries</h1>
+  <p>Choose a boundary version before downloading. File dates and election years are not delimitation dates.</p>
+
+  <div id="boundaryPicker" hidden>
+    <div class="boundary-filters">
+      <label>Level<select id="boundaryLevel"><option value="AC">Assembly (AC)</option><option value="PC">Parliamentary (PC)</option></select></label>
+      <label>Region<select id="boundaryRegion"></select></label>
+      <label class="boundary-version">Version<select id="boundaryVersion"></select></label>
+    </div>
+    <div id="boundarySelection" class="boundary-selection" hidden aria-live="polite">
+      <h2 id="boundaryTitle"></h2>
+      <p id="boundaryVintage"></p>
+      <p id="boundaryCaution" class="boundary-caution"></p>
+      <div class="boundary-download">
+        <label>Format<select id="boundaryFormat"></select></label>
+        <a id="boundaryDownload" class="btn btn-download">Download</a>
+        <span id="boundarySize"></span>
+      </div>
+      <details>
+        <summary>Source and checks</summary>
+        <p id="boundaryCounts"></p>
+        <p id="boundaryDetails"></p>
+        <p>Terms: <span id="boundaryLicense"></span></p>
+        <p><a id="boundarySource">Original source</a> · <a href="validation.csv">Checks (CSV)</a> · <a href="validation.json">Full audit (JSON)</a></p>
+        <p class="boundary-checksum">SHA-256: <code id="boundaryChecksum"></code></p>
+      </details>
+    </div>
+  </div>
+
+  <details class="boundary-reference">
+    <summary>Which delimitation?</summary>
+    <ul>
+      <li><strong>Third commission:</strong> the 1976 framework, with later state-specific changes. “Pre-2008” files are not a single map valid for every earlier year.</li>
+      <li><strong>Fourth commission:</strong> constituted in 2002; the 2008 orders were used for the 2009 Lok Sabha election. Assam, Arunachal Pradesh, Manipur, Nagaland and Jharkhand retained earlier arrangements; J&amp;K followed separate orders.</li>
+      <li><strong>Later changes:</strong> West Bengal enclave adjustments (2016), J&amp;K (2022), Assam (2023). State reorganisations can also change labels and codes.</li>
+    </ul>
+    <p>Official references: <a href="https://www.eci.gov.in/146-archive-delimitation-orders">historical orders</a> · <a href="https://www.eci.gov.in/eci-publication/">2008 and West Bengal 2016 orders</a> · <a href="https://ceojk.nic.in/DELIMI_FINAL.htm">J&amp;K 2022</a> · <a href="https://www.eci.gov.in/Documents/Delimitation/DELIMITATIONASSAM_UPDATED.pdf">Assam 2023</a>.</p>
+    <p>These PDFs define constituencies; they are not GIS polygons. The downloads below preserve source limitations. No edition here is certified for nationwide district-to-AC allocation.</p>
+  </details>
+
+  <details id="allBoundaryDownloads" class="boundary-reference" open>
+    <summary>All versions and direct downloads</summary>
+    <div class="boundary-table-wrap">
+      <table class="boundary-table">
+        <thead><tr><th>Level / region</th><th>Version</th><th>Files</th></tr></thead>
+        <tbody>{% for edition in site.data.electoral_editions.editions %}
+          <tr><td>{{ edition.level }} · {{ edition.region }}</td><td><a href="#{{ edition.id }}">{{ edition.label }}</a><small>{{ edition.caution }}</small></td><td>{% for file in edition.downloads %}<a href="{{ file.url }}">{{ file.format }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</td></tr>
+        {% endfor %}</tbody>
+      </table>
+    </div>
+  </details>
+  <p class="boundary-audit-date">Checked {{ site.data.electoral_editions.checked_on }} · <a href="editions.json">Download index (JSON)</a> · <a href="https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/README.md">Reproduce the checks</a></p>
+</section>
+<script id="boundaryData" type="application/json">{{ site.data.electoral_editions | jsonify }}</script>
+<script src="{{ site.baseurl }}/assets/js/electoral.js"></script>
