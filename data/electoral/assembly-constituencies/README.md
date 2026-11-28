@@ -20,6 +20,8 @@ list 16 known losses, not an exhaustive missing-seat list.
 
 DataMeet national: EPSG:4326. Release Parquet: OGC:CRS84. Historical ECI state
 files: unknown CRS. Do not assign EPSG:4326 to the misplaced AC coordinates.
+The corrected source matches all 4,109 original seat identities but remains
+approximate research geometry. See [coverage and positional checks](../historical-review/README.md).
 
 Sources and checks: [edition index](../../../docs/electoral/editions.json),
 [full audit](../../../docs/electoral/validation.json),

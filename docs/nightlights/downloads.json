@@ -3190,5 +3190,309 @@
     "partial_year": true,
     "period_start": "2026-01-01",
     "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "pre2000-pc-reconstructed",
+    "product": "dmsp",
+    "file": "nightlights_pre2000-pc-reconstructed_dmsp.csv",
+    "bytes": 1787033,
+    "sha256": "7f68ac9476d3116fcd3fda5232d8d7b713e108997fe11aa35f9cf49b48fd82f1",
+    "rows": 5916,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_dmsp.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "pre2000-pc-reconstructed",
+    "product": "dmsp",
+    "file": "nightlights_pre2000-pc-reconstructed_dmsp.parquet",
+    "bytes": 200308,
+    "sha256": "c18d96de510ce1d2cd52662c414bfbfc04bcaf0b0e7f6604dec17c486fa19776",
+    "rows": 5916,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_dmsp.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "pre2000-pc-reconstructed",
+    "product": "viirs",
+    "file": "nightlights_pre2000-pc-reconstructed_viirs.csv",
+    "bytes": 633360,
+    "sha256": "5095acc3b9198f5b4a5ab8dbd2b74b098e46256bf0b5fd2d9903fcab15b8b4ac",
+    "rows": 2436,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "pre2000-pc-reconstructed",
+    "product": "viirs",
+    "file": "nightlights_pre2000-pc-reconstructed_viirs.parquet",
+    "bytes": 88093,
+    "sha256": "e64e3332f6fcab270106a8b7acf946d8fc1d6b125a9167c22b8abfd13e0ed3d8",
+    "rows": 2436,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "pre2000-pc-reconstructed",
+    "product": "harmonized",
+    "file": "nightlights_pre2000-pc-reconstructed_harmonized.csv",
+    "bytes": 2274315,
+    "sha256": "55fd79a0fc3485738c9df93c9d5c337774e9776bb9cdbbb560bb0dd60496a3e9",
+    "rows": 5916,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_harmonized.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "pre2000-pc-reconstructed",
+    "product": "harmonized",
+    "file": "nightlights_pre2000-pc-reconstructed_harmonized.parquet",
+    "bytes": 381374,
+    "sha256": "3eeebf2c48016a8a53ce988820bbc165245b0630e654a28556fe298206b644cb",
+    "rows": 5916,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_harmonized.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "pre2000-pc-reconstructed",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_pre2000-pc-reconstructed_viirs-monthly-2026.csv",
+    "bytes": 706341,
+    "sha256": "8cea5a8ffb61e3b49967e8ffd451df18f794a51e422a6a7ceb9b5b21ad42b28f",
+    "rows": 1740,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs-monthly-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "pre2000-pc-reconstructed",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_pre2000-pc-reconstructed_viirs-monthly-2026.parquet",
+    "bytes": 108341,
+    "sha256": "b454b5ee84c16d84c1f9ae8384c16503784406a4665cb4ee81ff6ca9e2c60694",
+    "rows": 1740,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs-monthly-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "pre2000-pc-reconstructed",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_pre2000-pc-reconstructed_viirs-partial-2026.csv",
+    "bytes": 83995,
+    "sha256": "eda825efa1845976bd27245193f294708054473cf57cecb5f9acbab8da901803",
+    "rows": 174,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs-partial-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "pre2000-pc-reconstructed",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_pre2000-pc-reconstructed_viirs-partial-2026.parquet",
+    "bytes": 34409,
+    "sha256": "157f71c9629e9286ee89b08a8d5a4febbbebe0534a77dcd18d2d7265c2f26bbb",
+    "rows": 174,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs-partial-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "post2000-pc-reconstructed",
+    "product": "dmsp",
+    "file": "nightlights_post2000-pc-reconstructed_dmsp.csv",
+    "bytes": 1800806,
+    "sha256": "baaabcfe53e3fd659bf6fad847f4c01823f2baaa038c9d400a996dd9152e92d8",
+    "rows": 5916,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_dmsp.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "post2000-pc-reconstructed",
+    "product": "dmsp",
+    "file": "nightlights_post2000-pc-reconstructed_dmsp.parquet",
+    "bytes": 200530,
+    "sha256": "98b59893f7269d059c95e8eb8d943cbc91bc81df0572a5ae47b181ad229f0026",
+    "rows": 5916,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_dmsp.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "post2000-pc-reconstructed",
+    "product": "viirs",
+    "file": "nightlights_post2000-pc-reconstructed_viirs.csv",
+    "bytes": 638947,
+    "sha256": "bcf00322ad99d56ce1eed02aa1ef42472468322bd5535c9a288222de6615bebc",
+    "rows": 2436,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "post2000-pc-reconstructed",
+    "product": "viirs",
+    "file": "nightlights_post2000-pc-reconstructed_viirs.parquet",
+    "bytes": 87966,
+    "sha256": "16c029f927667c4074f2dc77e40b4a51a185930a399ec4fa887bc177aa38aed9",
+    "rows": 2436,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "post2000-pc-reconstructed",
+    "product": "harmonized",
+    "file": "nightlights_post2000-pc-reconstructed_harmonized.csv",
+    "bytes": 2288041,
+    "sha256": "720c0a60c54e74bb7a7345e4018b21865ac48c7ba2e91830dbb0e86653a94853",
+    "rows": 5916,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_harmonized.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "post2000-pc-reconstructed",
+    "product": "harmonized",
+    "file": "nightlights_post2000-pc-reconstructed_harmonized.parquet",
+    "bytes": 381499,
+    "sha256": "84ba0094742c06f3ee77b8b18f0e1c66a3d99735bcab9baecc84a272765b1a2b",
+    "rows": 5916,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_harmonized.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "post2000-pc-reconstructed",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_post2000-pc-reconstructed_viirs-monthly-2026.csv",
+    "bytes": 710349,
+    "sha256": "4e695696e37247fb1e2e436b5a5249e066fdfce3c6ed35f64f9e9f6d678cc49a",
+    "rows": 1740,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs-monthly-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "post2000-pc-reconstructed",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_post2000-pc-reconstructed_viirs-monthly-2026.parquet",
+    "bytes": 108466,
+    "sha256": "c6906e2173da60d079d76a38a7a33842479d2a26c9f73cceb0384c848d807511",
+    "rows": 1740,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs-monthly-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "post2000-pc-reconstructed",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_post2000-pc-reconstructed_viirs-partial-2026.csv",
+    "bytes": 84398,
+    "sha256": "52459c6bf4ba68afc7a9cac6e11cc9f71561be2807a4d3d17633f53b38448ab3",
+    "rows": 174,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs-partial-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "post2000-pc-reconstructed",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_post2000-pc-reconstructed_viirs-partial-2026.parquet",
+    "bytes": 34472,
+    "sha256": "44ed1a6342fc636b30caa109f3279c1fb1c649bcc44cc6c06de278f60160ad30",
+    "rows": 174,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs-partial-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
   }
 ]
