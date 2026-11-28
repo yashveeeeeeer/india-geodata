@@ -1,12 +1,12 @@
 {
   "name": "healthcare-facilities",
   "title": "Healthcare Facilities",
-  "description": "Point locations of public health facilities across India -- primary health centres (PHCs), community health centres (CHCs), sub-centres, district hospitals, and other medical facilities with name, type, district, and state attributes from NIC HealthGIS.",
+  "description": "Healthcare facility points and dated hospital and clinic boundaries.",
   "category": "healthcare",
   "level": "facilities",
   "coverage": {
-    "spatial": "India (national)",
-    "temporal": "2023",
+    "spatial": "India; partial mapped coverage varies by source and edition",
+    "temporal": "See dated editions; legacy source dates are undocumented",
     "admin_level": null
   },
   "sources": [
@@ -19,15 +19,23 @@
       "name": "NIC HealthGIS",
       "url": "https://healthgis.in/",
       "authority": "National Informatics Centre"
+    },
+    {
+      "name": "OpenStreetMap contributors / Geofabrik",
+      "url": "https://download.geofabrik.de/asia/india/",
+      "authority": "OpenStreetMap contributors; regional extracts by Geofabrik"
     }
   ],
   "license": {
-    "id": "India-OGL",
-    "name": "India Open Government License",
-    "url": "https://data.gov.in/government-open-data-license-india"
+    "id": "Per source",
+    "name": "Source-specific licences",
+    "url": "https://yashveeeeeeer.github.io/india-geodata/polygons/#healthcare-facilities"
   },
   "formats": [
-    "geojson"
+    "CSV (WKT) · gzip",
+    "GeoPackage · ZIP",
+    "GeoJSON · ZIP",
+    "GeoJSON"
   ],
   "coordinate_system": "EPSG:4326",
   "storage": {
@@ -36,13 +44,107 @@
   },
   "files": [
     {
-      "filename": "INDIA_HEALTH_FACILITIES_NIC.geojson",
-      "format": "geojson",
-      "size": "47 MB",
+      "filename": "osm-healthcare-2026-01-01.csv.gz",
+      "format": "CSV (WKT) · gzip",
+      "size": "0.8 MB",
+      "size_bytes": 887963,
+      "sha256": "f15d23095a2df6320049946f5e804d1979b3108b217bb1a3c90f29467f3cfd3d",
+      "edition": "2026-01-01",
+      "description": "Hospital and clinic boundaries",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "license": "ODbL-1.0",
+      "coordinate_system": "EPSG:4326",
       "storage": "release",
-      "release_tag": "healthcare/facilities",
-      "description": "Point locations of public health facilities across India"
+      "release_tag": "osm-polygons-2026-11-29"
+    },
+    {
+      "filename": "osm-healthcare-2026-01-01.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size": "1.4 MB",
+      "size_bytes": 1456241,
+      "sha256": "2017edc8e513b5d11c81148ed849ced78ef56fa0fda52371119d48d42177a38f",
+      "edition": "2026-01-01",
+      "description": "Hospital and clinic boundaries",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "license": "ODbL-1.0",
+      "coordinate_system": "EPSG:4326",
+      "storage": "release",
+      "release_tag": "osm-polygons-2026-11-29"
+    },
+    {
+      "filename": "osm-healthcare-2026-01-01.geojson.zip",
+      "format": "GeoJSON · ZIP",
+      "size": "0.9 MB",
+      "size_bytes": 939688,
+      "sha256": "78258a30a118d66fe408cacbc3172385403b0bf1a1066759fa9d7958a5791258",
+      "edition": "2026-01-01",
+      "description": "Hospital and clinic boundaries",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "license": "ODbL-1.0",
+      "coordinate_system": "EPSG:4326",
+      "storage": "release",
+      "release_tag": "osm-polygons-2026-11-29"
+    },
+    {
+      "filename": "osm-healthcare-2026-11-27.csv.gz",
+      "format": "CSV (WKT) · gzip",
+      "size": "0.9 MB",
+      "size_bytes": 931851,
+      "sha256": "3aaf331d62ef2c93ed3081db01270c2c0395d3e623a9563b8e0c5d33d0a7adc5",
+      "edition": "2026-11-27",
+      "description": "Hospital and clinic boundaries",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "license": "ODbL-1.0",
+      "coordinate_system": "EPSG:4326",
+      "storage": "release",
+      "release_tag": "osm-polygons-2026-11-29"
+    },
+    {
+      "filename": "osm-healthcare-2026-11-27.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size": "1.5 MB",
+      "size_bytes": 1527733,
+      "sha256": "90983b3e64be420d3cb4dd9947f993ce8b7454dd0fe8b7e7de6eb987f7aa5feb",
+      "edition": "2026-11-27",
+      "description": "Hospital and clinic boundaries",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "license": "ODbL-1.0",
+      "coordinate_system": "EPSG:4326",
+      "storage": "release",
+      "release_tag": "osm-polygons-2026-11-29"
+    },
+    {
+      "filename": "osm-healthcare-2026-11-27.geojson.zip",
+      "format": "GeoJSON · ZIP",
+      "size": "0.9 MB",
+      "size_bytes": 986167,
+      "sha256": "3d5e97649e2232ca24ed8714657c69346b368447502678e7553c54bd3a5d39a6",
+      "edition": "2026-11-27",
+      "description": "Hospital and clinic boundaries",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "license": "ODbL-1.0",
+      "coordinate_system": "EPSG:4326",
+      "storage": "release",
+      "release_tag": "osm-polygons-2026-11-29"
+    },
+    {
+      "filename": "INDIA_HEALTH_FACILITIES_NIC.geojson",
+      "format": "GeoJSON",
+      "size": "47.2 MB",
+      "size_bytes": 49502037,
+      "sha256": "2a9100cfa6ed33c90a3888e40b63400d876106d64ba4ab9148f3c0fd3c616f70",
+      "edition": "Existing edition; date undocumented",
+      "description": "Healthcare facility points (NIC)",
+      "source_url": "https://healthgis.in/",
+      "license": "India-OGL",
+      "coordinate_system": "EPSG:4326",
+      "storage": "release",
+      "release_tag": "healthcare/facilities"
     }
   ],
-  "last_updated": "2026-03-16"
+  "last_updated": "2026-11-29",
+  "guide_url": "/polygons/#healthcare-facilities",
+  "dataset_kind": "versioned-polygons",
+  "guide_label": "Choose version & download",
+  "metadata_url": "/india-geodata/polygons/editions.json"
 }

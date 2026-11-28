@@ -1,0 +1,43 @@
+name: Check dated polygon downloads
+on:
+  pull_request:
+    paths:
+      - 'scripts/*osm*polygons*.py'
+      - 'scripts/fetch-osm-polygon-sources.py'
+      - 'scripts/register-polygon-downloads.py'
+      - 'scripts/validate-metadata.py'
+      - 'docs/polygons/**'
+      - 'docs/_data/polygon_editions.json'
+      - 'docs/assets/js/polygon-downloads.js'
+      - 'data/environment/landuse/**'
+      - 'data/healthcare/facilities/**'
+      - 'tests/*polygon*'
+      - '.github/workflows/test-polygons.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/*osm*polygons*.py'
+      - 'scripts/fetch-osm-polygon-sources.py'
+      - 'scripts/register-polygon-downloads.py'
+      - 'scripts/validate-metadata.py'
+      - 'data/environment/landuse/**'
+      - 'data/healthcare/facilities/**'
+      - 'docs/polygons/**'
+      - 'docs/_data/polygon_editions.json'
+      - 'docs/assets/js/polygon-downloads.js'
+      - 'tests/*polygon*'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --test tests/polygon-downloads.test.js
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-electoral-gis.txt
+      - run: python -m unittest discover -s tests -p test_osm_polygons.py
+      - run: python scripts/validate-metadata.py

@@ -1,0 +1,39 @@
+---
+layout: default
+title: Land use and healthcare downloads
+description: "Choose dated land-use, park and healthcare files. CSV and GIS downloads with source credits."
+---
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/electoral.css">
+<section class="electoral-page container">
+  <a href="{{ site.baseurl }}/">&larr; All datasets</a>
+  <h1>Land use and healthcare</h1>
+  <p>Choose a dataset and dated version.</p>
+  <div id="polygonPicker" hidden>
+    <div class="boundary-filters">
+      <label>Dataset<select id="polygonCollection"><option value="env-landuse">Land use / parks</option><option value="healthcare-facilities">Healthcare facilities</option></select></label>
+      <label>Layer<select id="polygonTheme"></select></label>
+      <label class="boundary-version">Version<select id="polygonVersion"></select></label>
+    </div>
+    <div id="polygonSelection" class="boundary-selection" hidden aria-live="polite">
+      <h2 id="polygonTitle"></h2>
+      <p id="polygonCoverage" class="results-coverage-note"></p>
+      <div class="boundary-download">
+        <label>Format<select id="polygonFormat"></select></label>
+        <a id="polygonDownload" class="btn btn-download">Download</a>
+        <span id="polygonSize"></span>
+      </div>
+      <p class="download-credits"><span id="polygonCredit"></span> · <a id="polygonSource">Source</a> · <a id="polygonLicense">Licence</a> · <a href="editions.json">Metadata</a></p>
+    </div>
+    <p class="download-credits">OSM dates identify source snapshots, not when boundaries took effect.</p>
+  </div>
+  <noscript>
+    {% for edition in site.data.polygon_editions.editions %}
+    <p><strong>{{ edition.title | escape }} · {{ edition.version | escape }}</strong><br>
+      {% for file in edition.downloads %}<a href="{{ file.url | escape }}">{{ file.format | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
+      <br>{{ edition.coverage_note | escape }}<br>{{ edition.credit | escape }} · <a href="{{ edition.license_url | escape }}">Licence</a>
+    </p>
+    {% endfor %}
+  </noscript>
+</section>
+<script id="polygonData" type="application/json">{{ site.data.polygon_editions | jsonify }}</script>
+<script src="{{ site.baseurl }}/assets/js/polygon-downloads.js"></script>

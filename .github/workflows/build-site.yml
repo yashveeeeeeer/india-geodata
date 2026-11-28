@@ -41,7 +41,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: node --test tests/map-layers.test.js tests/core.test.js tests/map-project.test.js tests/electoral.test.js tests/electoral-results.test.js tests/publishing.test.js
+      - run: node --test tests/map-layers.test.js tests/core.test.js tests/map-project.test.js tests/electoral.test.js tests/electoral-results.test.js tests/polygon-downloads.test.js tests/publishing.test.js
       - run: python -m unittest discover -s tests -p test_electoral_results.py
       - run: python scripts/validate-metadata.py
       - run: python scripts/generate-catalog.py
