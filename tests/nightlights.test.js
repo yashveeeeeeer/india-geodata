@@ -1,0 +1,124 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const root = path.join(__dirname, '..');
+const indexDirectory = process.env.NIGHTLIGHTS_TEST_INDEX || path.join(root, 'docs/nightlights');
+const read = name => JSON.parse(fs.readFileSync(path.join(indexDirectory, name), 'utf8'));
+
+async function picker() {
+  const nodes = {};
+  function element() {
+    return { value: '', textContent: '', hidden: true, children: [], events: {}, attributes: {},
+      replaceChildren() { this.children = []; this.value = ''; },
+      appendChild(child) { this.children.push(child); if (this.children.length === 1) this.value = child.value; },
+      addEventListener(name, callback) { this.events[name] = callback; },
+      setAttribute(name, value) { this.attributes[name] = value; },
+      removeAttribute(name) { delete this.attributes[name]; if (name === 'href') delete this.href; },
+      change(value) { this.value = value; this.events.change(); }
+    };
+  }
+  const document = { getElementById(id) { return nodes[id] || (nodes[id] = element()); }, createElement: element };
+  document.getElementById('nightlightsGeography').value = 'ac';
+  document.getElementById('nightlightsProduct').value = 'harmonized';
+  document.getElementById('nightlightsFormat').value = 'csv';
+  vm.runInNewContext(fs.readFileSync(path.join(root, 'docs/assets/js/nightlights.js'), 'utf8'), {
+    document, fetch: async name => ({ ok: true, json: async () => read(name) })
+  });
+  await new Promise(resolve => setImmediate(resolve));
+  return nodes;
+}
+
+test('picker selects every indexed file with its edition, period and checksum', async () => {
+  const nodes = await picker();
+  assert.equal(nodes.nightlightsPicker.hidden, false);
+  for (const file of read('downloads.json')) {
+    nodes.nightlightsGeography.change(file.geography);
+    assert.ok(nodes.nightlightsEdition.children.some(o => o.value === file.boundary_edition));
+    nodes.nightlightsEdition.change(file.boundary_edition);
+    nodes.nightlightsProduct.change(file.product);
+    nodes.nightlightsFormat.change(file.file.split('.').at(-1));
+    assert.equal(nodes.nightlightsDownload.href, file.url);
+    assert.equal(nodes.nightlightsChecksum.textContent, file.sha256);
+    const boundary = read('boundary-editions.json').editions.find(e => e.id === file.boundary_edition);
+    if (boundary.region !== 'India') {
+      const option = nodes.nightlightsEdition.children.find(o => o.value === file.boundary_edition);
+      assert.ok(option.textContent.startsWith(boundary.region + ' · '));
+      assert.ok(nodes.nightlightsTitle.textContent.startsWith(boundary.region + ' · '));
+    }
+    if (file.partial_year) {
+      assert.match(nodes.nightlightsTitle.textContent, /partial-year/);
+      assert.ok(nodes.nightlightsTitle.textContent.includes(file.period_end));
+    }
+  }
+});
+
+test('picker removes stale downloads for both unresolved historical archives', async () => {
+  const nodes = await picker();
+  for (const edition of read('boundary-editions.json').editions.filter(e => !e.available)) {
+    nodes.nightlightsGeography.change(edition.level.toLowerCase());
+    nodes.nightlightsEdition.change(edition.id);
+    assert.equal(nodes.nightlightsDownload.href, undefined);
+    assert.equal(nodes.nightlightsDownload.attributes['aria-disabled'], 'true');
+    assert.equal(nodes.nightlightsCaution.textContent, edition.reason);
+    assert.equal(nodes.nightlightsChecksum.textContent, '');
+  }
+});
+
+test('each usable boundary has all five products in CSV and Parquet', () => {
+  const files = read('downloads.json');
+  const editions = read('boundary-editions.json').editions;
+  const products = ['dmsp', 'viirs', 'harmonized', 'viirs-monthly-2026', 'viirs-partial-2026'];
+  assert.equal(editions.filter(e => e.available).length, 21);
+  assert.equal(files.length, 210);
+  const keys = files.map(f => [f.boundary_edition, f.product, f.file.split('.').at(-1)].join('|'));
+  assert.equal(new Set(keys).size, files.length);
+  for (const edition of editions) {
+    const found = files.filter(f => f.boundary_edition === edition.id);
+    if (!edition.available) {
+      assert.equal(found.length, 0);
+      assert.match(edition.reason, /CRS/);
+      continue;
+    }
+    for (const product of products) {
+      for (const format of ['csv', 'parquet']) {
+        const file = found.find(f => f.product === product && f.file.endsWith('.' + format));
+        assert.ok(file, `${edition.id} ${product} ${format}`);
+        assert.match(file.sha256, /^[a-f0-9]{64}$/);
+        assert.match(file.url, /^https:\/\/github.com\/yashveeeeeeer\/india-geodata\/releases\/download\//);
+        assert.ok(file.bytes > 0 && file.rows > 0);
+        if (product.startsWith('viirs-')) {
+          assert.equal(file.partial_year, true);
+          assert.equal(file.period_start, '2026-01-01');
+          assert.equal(file.period_end, '2026-10-31');
+        }
+      }
+    }
+  }
+});
+
+test('previously shared annual download URLs and checksums are preserved', () => {
+  const previous = read('original-downloads.json');
+  const current = read('downloads.json');
+  assert.equal(previous.length, 18);
+  for (const old of previous) {
+    const found = current.find(f => f.file === old.file);
+    assert.ok(found);
+    for (const field of ['url', 'sha256', 'bytes', 'rows']) assert.equal(found[field], old[field]);
+  }
+});
+
+test('release checks cover the complete annual and partial-year extension', () => {
+  const audit = read('extension-validation.json');
+  assert.equal(audit.publication_gate, 'passed');
+  assert.equal(audit.new_annual_editions, 18);
+  assert.equal(audit.annual_source_rasters, 115);
+  assert.equal(audit.historical_pc_polygons_independently_checked, 338);
+  assert.equal(audit.current_ac_polygons_independently_checked, 420);
+  assert.equal(audit.months.length, 10);
+  assert.equal(audit.months.at(-1), '2026-10');
+  assert.equal(audit.partial_year, true);
+  assert.ok(audit.independent_region_year_checks > 10000);
+  assert.ok(audit.independent_region_month_checks > 1000);
+});

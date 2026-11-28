@@ -2,32 +2,27 @@
   'use strict';
   const get = id => document.getElementById(id);
   const geography = get('nightlightsGeography');
+  const edition = get('nightlightsEdition');
   const product = get('nightlightsProduct');
   const format = get('nightlightsFormat');
-  const labels = { ac: 'Assembly constituencies', pc: 'Parliamentary constituencies', district: 'Districts' };
-  const editions = { ac: 'Fixed boundary: Susewind 2014 reference.', pc: 'Fixed boundary: DataMeet 2019, full geometry.', district: 'Fixed boundary: DataMeet Census 2011.' };
-  const cautions = {
-    ac: 'Incomplete AC coverage. Sangha has no territorial polygon and its values are blank.',
-    pc: 'The 2019 reference map is held fixed for every data year.',
-    district: 'Code 0 is an unassigned area, not a Census district.'
-  };
-  const terms = {
-    ac: 'AC geometry: CC BY-NC-SA 4.0. Non-commercial and share-alike terms apply.',
-    pc: 'PC geometry: CC BY-SA 2.5 India. Raster source terms also apply.',
-    district: 'District geometry: CC BY 2.5 India. Raster source terms also apply.'
-  };
-  fetch('downloads.json').then(response => {
+  const levels = { ac: 'AC', pc: 'PC', district: 'District' };
+  const defaults = { ac: 'susewind-ac', pc: 'datameet-pc', district: 'district-census2011' };
+  const label = boundary => (boundary.region && boundary.region !== 'India' ? boundary.region + ' · ' : '') + boundary.label;
+  async function read(url) {
+    const response = await fetch(url);
     if (!response.ok) throw new Error('Download index unavailable');
     return response.json();
-  }).then(files => {
+  }
+  Promise.all([read('downloads.json'), read('boundary-editions.json')]).then(([files, registry]) => {
     function update() {
-      const file = files.find(f => f.geography === geography.value && f.product === product.value && f.file.endsWith('.' + format.value));
+      const boundary = registry.editions.find(e => e.id === edition.value);
+      const file = files.find(f => f.boundary_edition === edition.value && f.product === product.value && f.file.endsWith('.' + format.value));
       const link = get('nightlightsDownload');
-      get('nightlightsTitle').textContent = labels[geography.value];
-      get('nightlightsBoundary').textContent = editions[geography.value];
-      get('nightlightsCaution').textContent = cautions[geography.value];
-      get('nightlightsTerms').textContent = terms[geography.value];
-      if (!file || !file.url || !/^[a-f0-9]{64}$/.test(file.sha256)) {
+      get('nightlightsTitle').textContent = label(boundary);
+      get('nightlightsBoundary').textContent = boundary.vintage;
+      get('nightlightsCaution').textContent = boundary.available ? boundary.caution : boundary.reason;
+      get('nightlightsTerms').textContent = 'Boundary terms: ' + boundary.license + '. Raster source terms also apply.';
+      if (!boundary.available || !file || !file.url || !/^[a-f0-9]{64}$/.test(file.sha256)) {
         link.removeAttribute('href');
         link.setAttribute('aria-disabled', 'true');
         link.textContent = 'File unavailable';
@@ -36,16 +31,30 @@
         get('nightlightsChecksum').textContent = '';
         return;
       }
-      get('nightlightsTitle').textContent = labels[geography.value] + ' · ' + file.years.join('–');
+      const period = file.partial_year ? file.period_start + ' to ' + file.period_end + ' · partial-year' : file.years.join('–');
+      get('nightlightsTitle').textContent = label(boundary) + ' · ' + period;
       link.href = file.url;
       link.removeAttribute('aria-disabled');
       link.textContent = 'Download ' + format.value.toUpperCase();
-      get('nightlightsSize').textContent = (file.bytes / 1e6).toFixed(1) + ' MB';
+      get('nightlightsSize').textContent = file.bytes >= 1e6
+        ? (file.bytes / 1e6).toFixed(1) + ' MB' : (file.bytes / 1e3).toFixed(1) + ' KB';
       get('nightlightsRows').textContent = file.rows.toLocaleString('en-IN') + ' rows · ' + file.file;
       get('nightlightsChecksum').textContent = file.sha256;
     }
-    [geography, product, format].forEach(control => control.addEventListener('change', update));
-    update();
+    function changeGeography() {
+      edition.replaceChildren();
+      registry.editions.filter(e => e.level === levels[geography.value]).forEach(boundary => {
+        const option = document.createElement('option');
+        option.value = boundary.id;
+        option.textContent = label(boundary) + (boundary.available ? '' : ' (unavailable)');
+        edition.appendChild(option);
+      });
+      edition.value = defaults[geography.value];
+      update();
+    }
+    geography.addEventListener('change', changeGeography);
+    [edition, product, format].forEach(control => control.addEventListener('change', update));
+    changeGeography();
     get('nightlightsPicker').hidden = false;
     get('nightlightsLoading').hidden = true;
   }).catch(() => {

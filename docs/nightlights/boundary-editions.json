@@ -1,0 +1,1235 @@
+{
+  "checked_on": "2026-11-28",
+  "code_sha256": "a5c0a02fc8dc3374399e204b14dccf6e20a67d7b20016af3cf5cceb815cd7049",
+  "published_boundary_index_sha256": "613b809a85ef19a1ef103b816728a95454d7bd959530a5dca6368b2a2b081ce9",
+  "geometry_rule": "Repair polygonal copies; union repeated seat keys before extraction; exclude non-seat and Sangha geometry.",
+  "editions": [
+    {
+      "id": "district-census2011",
+      "level": "District",
+      "region": "India",
+      "label": "Census 2011 districts",
+      "vintage": "Census 2011 reference",
+      "license": "CC BY 2.5 India",
+      "source_url": "https://github.com/datameet/maps/tree/master/Districts",
+      "caution": "640 district codes plus unassigned area code 0.",
+      "downloads": [],
+      "reuse_original_level": "district",
+      "input": {
+        "kind": "original_build",
+        "path": "geometry/district_boundaries.parquet",
+        "sha256": "3a6136dce87030a8629577b9ee38551e14a816cd78aface88c4311926bb0571e"
+      },
+      "available": true,
+      "prepared_file": "district-census2011.parquet",
+      "prepared_sha256": "3a6136dce87030a8629577b9ee38551e14a816cd78aface88c4311926bb0571e",
+      "rows": 641,
+      "computed_regions": 641,
+      "repaired_regions": 1,
+      "excluded_regions": [],
+      "bounds": [
+        68.1862489922762,
+        6.755952899354297,
+        97.41529266790748,
+        37.07826805983657
+      ],
+      "table_boundary_edition": "district-census2011"
+    },
+    {
+      "id": "susewind-ac",
+      "level": "AC",
+      "region": "India",
+      "label": "2014 reference -- Susewind",
+      "vintage": "2014 election reference; not a 2014 delimitation",
+      "source_url": "https://doi.org/10.4119/unibi/2674065",
+      "license": "CC BY-NC-SA 4.0",
+      "caution": "Incomplete coverage; Sangha polygon is non-territorial.",
+      "details": "2014 is the election reference. State names and codes belong to this edition. The AC conversion notes list 16 lost seats; additional coverage gaps exist. PC conversion has 540 features, not 543. The source assigns a land polygon to Sangha in Sikkim, a non-territorial seat; exclude that polygon from area and raster calculations.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Assembly_Constituencies_2014.parquet",
+          "bytes": 57656544,
+          "sha256": "3b37011f4c5eaa5517aaeeca157ba42bb4c9d86834cf296fa1e061dc20b7ea1a"
+        },
+        {
+          "format": "GeoJSONL · 7z",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Assembly_Constituencies_2014.geojsonl.7z",
+          "bytes": 39243668,
+          "sha256": "860a4ad2c428e76c4a6b8d6f8133683dfbfe563a491d2b57729135d001f64444"
+        },
+        {
+          "format": "PMTiles",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Assembly_Constituencies_2014.pmtiles",
+          "bytes": 15538850,
+          "sha256": "2c3044757d83447ab3e1dbd3a831417df7aefbc5890f2526f9b3375671a1f9dd"
+        }
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "reuse_original_level": "ac",
+      "input": {
+        "kind": "original_build",
+        "path": "geometry/ac_boundaries.parquet",
+        "sha256": "4ddcabbbbaea00dca36f633e09fa64dded739820ce935799160c42b5839663eb"
+      },
+      "available": true,
+      "prepared_file": "susewind-ac.parquet",
+      "prepared_sha256": "4ddcabbbbaea00dca36f633e09fa64dded739820ce935799160c42b5839663eb",
+      "rows": 4076,
+      "computed_regions": 4075,
+      "repaired_regions": 3,
+      "excluded_regions": [
+        {
+          "region_id": "ac-susewind2014:Sikkim:032",
+          "status": "excluded_nonterritorial_sangha"
+        }
+      ],
+      "bounds": [
+        68.1862488,
+        8.0765257,
+        97.4151611,
+        35.5013313
+      ],
+      "table_boundary_edition": "ac-susewind2014"
+    },
+    {
+      "id": "lgd-ac",
+      "level": "AC",
+      "region": "India",
+      "label": "Mixed vintage -- LGD-labelled",
+      "vintage": "Mixed pre/post-2008; collection date is not a boundary year",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/constituencies",
+      "license": "CC0 as distributed upstream; source terms also apply",
+      "caution": "Mixed boundary eras; not a current national map.",
+      "details": "Modern LGD codes do not establish the geometry date. Older Assam and Jammu & Kashmir boundaries remain. AC rows include repeated seat identifiers across districts; do not treat each row as a seat.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Assembly_Constituencies.parquet",
+          "bytes": 39602105,
+          "sha256": "e2ccfcf8c4c57c3259b4a3c41bcf2d2afe0c5f5bd6b49831fb59a9e98367a7e0"
+        },
+        {
+          "format": "GeoJSONL · 7z",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Assembly_Constituencies.geojsonl.7z",
+          "bytes": 35160079,
+          "sha256": "5b8c64bd1ed58996e397effcd4dfc2e18d6e273c3504a7284d5e1672037cdcb4"
+        },
+        {
+          "format": "PMTiles",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Assembly_Constituencies.pmtiles",
+          "bytes": 24419884,
+          "sha256": "b3826eb237e863dc7d001227a8847b6384c292ebd719db6b9cc7fa04e00e9b2c"
+        }
+      ],
+      "license_url": "https://github.com/ramSeraph/indian_admin_boundaries/blob/main/LICENSE",
+      "input": {
+        "kind": "local_gis",
+        "path": "indian_admin_boundaries/releases/constituencies/LGD_Assembly_Constituencies.parquet",
+        "sha256": "e2ccfcf8c4c57c3259b4a3c41bcf2d2afe0c5f5bd6b49831fb59a9e98367a7e0",
+        "bytes": 39602105,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Assembly_Constituencies.parquet"
+      },
+      "source_rows": 4177,
+      "key_columns": [
+        "st_code",
+        "ac_no"
+      ],
+      "available": true,
+      "prepared_file": "lgd-ac.parquet",
+      "prepared_sha256": "a0fbcb453ab39a3330b99d3117d7a09802244d8941609b41ce9fe898ec296bac",
+      "rows": 4103,
+      "computed_regions": 4095,
+      "repaired_regions": 6,
+      "excluded_regions": [
+        {
+          "region_id": "lgd-ac:01:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "lgd-ac:11:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "lgd-ac:24:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "lgd-ac:27:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "lgd-ac:28:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "lgd-ac:29:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "lgd-ac:30:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "lgd-ac:38:0",
+          "status": "excluded_unassigned_seat_code"
+        }
+      ],
+      "bounds": [
+        68.0934771,
+        8.0762521,
+        97.4114983,
+        37.0776106
+      ],
+      "table_boundary_edition": "lgd-ac"
+    },
+    {
+      "id": "susewind-pc",
+      "level": "PC",
+      "region": "India",
+      "label": "2014 reference -- Susewind",
+      "vintage": "2014 election reference; not a 2014 delimitation",
+      "source_url": "https://doi.org/10.4119/unibi/2674065",
+      "license": "CC BY-NC-SA 4.0",
+      "caution": "Incomplete coverage; some invalid polygons.",
+      "details": "2014 is the election reference. State names and codes belong to this edition. The AC conversion notes list 16 lost seats; additional coverage gaps exist. PC conversion has 540 features, not 543.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Parliament_Constituencies_2014.parquet",
+          "bytes": 25621996,
+          "sha256": "c642d9ff0a695ea97244dceb2a3c5d6cc0db604625e154f57eb933122759c23c"
+        },
+        {
+          "format": "GeoJSONL · 7z",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Parliament_Constituencies_2014.geojsonl.7z",
+          "bytes": 17862646,
+          "sha256": "55a43b025db854908025531c7c2c8b3b5f2fa619d1c5bbcac3b730ab6beca712"
+        },
+        {
+          "format": "PMTiles",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Parliament_Constituencies_2014.pmtiles",
+          "bytes": 7565883,
+          "sha256": "9e35b52c212c37795a10b23fbeb668f5013620a690b162fadf55bd5997d8a0a2"
+        }
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "input": {
+        "kind": "local_gis",
+        "path": "indian_admin_boundaries/releases/constituencies/Susewind_Parliament_Constituencies_2014.parquet",
+        "sha256": "c642d9ff0a695ea97244dceb2a3c5d6cc0db604625e154f57eb933122759c23c",
+        "bytes": 25621996,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Parliament_Constituencies_2014.parquet"
+      },
+      "source_rows": 540,
+      "key_columns": [
+        "state",
+        "pc"
+      ],
+      "available": true,
+      "prepared_file": "susewind-pc.parquet",
+      "prepared_sha256": "5d7fa7a92a21698ba90f4751075d1cb2c0a66fe2886092e46d73ec27658c744a",
+      "rows": 540,
+      "computed_regions": 540,
+      "repaired_regions": 1,
+      "excluded_regions": [],
+      "bounds": [
+        68.1862488,
+        6.7542558,
+        97.4151611,
+        35.5013313
+      ],
+      "table_boundary_edition": "susewind-pc"
+    },
+    {
+      "id": "lgd-pc",
+      "level": "PC",
+      "region": "India",
+      "label": "Mixed vintage -- LGD-labelled",
+      "vintage": "Mixed pre/post-2008; collection date is not a boundary year",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/constituencies",
+      "license": "CC0 as distributed upstream; source terms also apply",
+      "caution": "Mixed vintages; state/PC-number pairs collide. Use pc_id.",
+      "details": "Modern LGD codes do not establish the geometry date. Older Assam and Jammu & Kashmir boundaries remain. AC rows include repeated seat identifiers across districts; do not treat each row as a seat. Daman & Diu and Dadra & Nagar Haveli both have st_code=39, pc_no=1; pc_id remains unique (543 values).",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Parliament_Constituencies.parquet",
+          "bytes": 21059109,
+          "sha256": "0dc8c719ec32d3987a33aabb80fa88a2beabffa63b9c04406a0044c49e62cc7a"
+        },
+        {
+          "format": "GeoJSONL · 7z",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Parliament_Constituencies.geojsonl.7z",
+          "bytes": 18359182,
+          "sha256": "8ee32756f0fed264e070e6605d2e25747cd83f835782ea11837801fe13523924"
+        },
+        {
+          "format": "PMTiles",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Parliament_Constituencies.pmtiles",
+          "bytes": 10788391,
+          "sha256": "750df11cceb742338729674b601db4ef415a7f28e21275e627f2b201dcf17a79"
+        }
+      ],
+      "license_url": "https://github.com/ramSeraph/indian_admin_boundaries/blob/main/LICENSE",
+      "input": {
+        "kind": "local_gis",
+        "path": "indian_admin_boundaries/releases/constituencies/LGD_Parliament_Constituencies.parquet",
+        "sha256": "0dc8c719ec32d3987a33aabb80fa88a2beabffa63b9c04406a0044c49e62cc7a",
+        "bytes": 21059109,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Parliament_Constituencies.parquet"
+      },
+      "source_rows": 543,
+      "key_columns": [
+        "pc_id"
+      ],
+      "available": true,
+      "prepared_file": "lgd-pc.parquet",
+      "prepared_sha256": "d89548937c9671bb913c42ade0a9f740bed2e400cbe85f76fffdb9e0d18a7a4a",
+      "rows": 543,
+      "computed_regions": 543,
+      "repaired_regions": 3,
+      "excluded_regions": [],
+      "bounds": [
+        68.0934771,
+        6.7625218,
+        97.4114983,
+        37.0776106
+      ],
+      "table_boundary_edition": "lgd-pc"
+    },
+    {
+      "id": "datameet-ac",
+      "level": "AC",
+      "region": "India",
+      "label": "Mixed vintage -- DataMeet",
+      "vintage": "Mixed pre/post-2008",
+      "source_url": "https://github.com/datameet/maps/tree/master/assembly-constituencies",
+      "license": "CC BY 2.5 India",
+      "caution": "Mixed vintages and repeated seat IDs.",
+      "details": "Original shapefile components are packaged unchanged. Feature counts are not a completeness certificate.",
+      "downloads": [
+        {
+          "format": "Shapefile ZIP",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/datameet_ac_mixed.zip",
+          "bytes": 3803698,
+          "sha256": "f688a848a2593a0a0a9b1bb00cb7f3f12f55df188315f794d957f7b2803e37f8"
+        }
+      ],
+      "license_url": "https://creativecommons.org/licenses/by/2.5/in/",
+      "input": {
+        "kind": "electoral_cache",
+        "path": "release/datameet_ac_mixed.zip",
+        "sha256": "f688a848a2593a0a0a9b1bb00cb7f3f12f55df188315f794d957f7b2803e37f8",
+        "bytes": 3803698,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/datameet_ac_mixed.zip"
+      },
+      "source_rows": 4182,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "available": true,
+      "prepared_file": "datameet-ac.parquet",
+      "prepared_sha256": "dee407b075cd880aaf1085f6bcf8799a57d6a4f6c40924ec3e34cfae26d9f114",
+      "rows": 4102,
+      "computed_regions": 4095,
+      "repaired_regions": 6,
+      "excluded_regions": [
+        {
+          "region_id": "datameet-ac:11:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "datameet-ac:1:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "datameet-ac:24:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "datameet-ac:27:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "datameet-ac:28:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "datameet-ac:29:0",
+          "status": "excluded_unassigned_seat_code"
+        },
+        {
+          "region_id": "datameet-ac:30:0",
+          "status": "excluded_unassigned_seat_code"
+        }
+      ],
+      "bounds": [
+        68.09347709739018,
+        8.076644669515929,
+        97.41149826013668,
+        37.07719207475452
+      ],
+      "table_boundary_edition": "datameet-ac"
+    },
+    {
+      "id": "datameet-pc",
+      "level": "PC",
+      "region": "India",
+      "label": "2019 reference -- DataMeet",
+      "vintage": "2019 election reference; before Assam 2023 and J&K 2022",
+      "source_url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+      "license": "CC BY-SA 2.5 India",
+      "caution": "2019 boundaries; not the 2024 election map.",
+      "details": "Original shapefile components are packaged unchanged. Feature counts are not a completeness certificate.",
+      "downloads": [
+        {
+          "format": "Shapefile ZIP",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/datameet_pc_2019.zip",
+          "bytes": 38865586,
+          "sha256": "86fe243e5522bf7290b4eea166a7f17dba3823487d2f6558388b9b6837730597"
+        }
+      ],
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/",
+      "reuse_original_level": "pc",
+      "input": {
+        "kind": "original_build",
+        "path": "geometry/pc_boundaries.parquet",
+        "sha256": "00ed4ad7b610cf97dd3798265471af8bcee8fc59e631edd20f58f505c60f6693"
+      },
+      "available": true,
+      "prepared_file": "datameet-pc.parquet",
+      "prepared_sha256": "00ed4ad7b610cf97dd3798265471af8bcee8fc59e631edd20f58f505c60f6693",
+      "rows": 543,
+      "computed_regions": 543,
+      "repaired_regions": 2,
+      "excluded_regions": [],
+      "bounds": [
+        68.09347709739018,
+        6.762521818527148,
+        97.41149826013668,
+        37.077610645315076
+      ],
+      "table_boundary_edition": "pc-datameet2019"
+    },
+    {
+      "id": "datameet-pc-simplified",
+      "level": "PC",
+      "region": "India",
+      "label": "2019 reference -- simplified",
+      "vintage": "2019 election reference",
+      "source_url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+      "license": "CC0 (Arun Ganesh)",
+      "caution": "Web display; simplified geometry with invalid polygons.",
+      "details": "",
+      "downloads": [
+        {
+          "format": "GeoJSON",
+          "url": "https://raw.githubusercontent.com/yashveeeeeeer/india-geodata/main/data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson",
+          "bytes": 1926034,
+          "sha256": "a107535720a916e35be7295873cb86c42363a2480f0452912083c931ac2b09f2"
+        }
+      ],
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "input": {
+        "kind": "repository",
+        "path": "data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson",
+        "sha256": "a107535720a916e35be7295873cb86c42363a2480f0452912083c931ac2b09f2",
+        "bytes": 1926034,
+        "url": "https://raw.githubusercontent.com/yashveeeeeeer/india-geodata/main/data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson"
+      },
+      "source_rows": 543,
+      "key_columns": [
+        "st_code",
+        "pc_no"
+      ],
+      "available": true,
+      "prepared_file": "datameet-pc-simplified.parquet",
+      "prepared_sha256": "32ff437d14ae8fe0c8430b5aa856c9750cff01690afb0fc843b307e0246d1212",
+      "rows": 543,
+      "computed_regions": 543,
+      "repaired_regions": 17,
+      "excluded_regions": [],
+      "bounds": [
+        68.095,
+        6.763,
+        97.411,
+        37.077
+      ],
+      "table_boundary_edition": "datameet-pc-simplified"
+    },
+    {
+      "id": "eci-archive-ac",
+      "level": "AC",
+      "region": "India",
+      "label": "Historical ECI archive -- CRS unresolved",
+      "vintage": "Pre-2008 labels in sampled records; exact nationwide vintage unresolved",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/assembly-constituencies/eci-statewise",
+      "license": "Original ECI/DataMeet source terms; archive license undocumented",
+      "caution": "No CRS. AC coordinates are misplaced; unsuitable for spatial joins.",
+      "details": "Andhra Pradesh AC 242 Adilabad and PC 2 Parvathipuram identify older geography. This is evidence for those records, not proof that every state has the same year. No coordinates or attributes were changed.",
+      "downloads": [
+        {
+          "format": "Shapefile ZIP · original coordinates",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/eci_historical_ac_crs_unresolved.zip",
+          "bytes": 4522333,
+          "sha256": "620b14200e8f7a36ae7d851421da9108addec5f16991a6aa11cf9163dd0f9ab6"
+        }
+      ],
+      "available": false,
+      "reason": "Original archive has no resolved CRS; no raster extraction was attempted."
+    },
+    {
+      "id": "eci-archive-pc",
+      "level": "PC",
+      "region": "India",
+      "label": "Historical ECI archive -- CRS unresolved",
+      "vintage": "Pre-2008 labels in sampled records; exact nationwide vintage unresolved",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/parliamentary-constituencies/eci-statewise",
+      "license": "Original ECI/DataMeet source terms; archive license undocumented",
+      "caution": "No CRS declaration. Confirm coordinates and vintage before spatial joins.",
+      "details": "Andhra Pradesh AC 242 Adilabad and PC 2 Parvathipuram identify older geography. This is evidence for those records, not proof that every state has the same year. No coordinates or attributes were changed.",
+      "downloads": [
+        {
+          "format": "Shapefile ZIP · original coordinates",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/eci_historical_pc_crs_unresolved.zip",
+          "bytes": 2155659,
+          "sha256": "1c5cee27cd9f94e58f6b5f1151a17ea2e62aa6832238c871b2800498119cecbf"
+        }
+      ],
+      "available": false,
+      "reason": "Original archive has no resolved CRS; no raster extraction was attempted."
+    },
+    {
+      "id": "pre2008-ac",
+      "level": "AC",
+      "region": "India",
+      "label": "Pre-2008 -- corrected ECI (2012 file)",
+      "vintage": "Before the 2009 election; author update April 2012",
+      "source_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+      "license": "Research use with credit to Sandip Sukhtankar and Manasa Patnam",
+      "caution": "Research use with credit; approximate, not village-scale.",
+      "details": "4,109 features and unique ST_CODE + AC_NO keys. J&K has only 76 records. The State column disagrees with the modal state label within ST_CODE for 59 rows; use ST_CODE and independently reconcile district/PC assignments. The author's 2012 update is a file date, not a delimitation year.",
+      "downloads": [
+        {
+          "format": "Shapefile ZIP · author's download",
+          "url": "https://uva.theopenscholar.com/files/sandip-sukhtankar/files/ac_all_final_april_2012.zip",
+          "bytes": 4569977,
+          "sha256": "711de3c81f5b824bf225136b65c54da91bbe55fe48cc00e28cd3c9e90b187626"
+        }
+      ],
+      "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+      "input": {
+        "kind": "electoral_cache",
+        "path": "sources/ac_all_final_april_2012.zip",
+        "sha256": "711de3c81f5b824bf225136b65c54da91bbe55fe48cc00e28cd3c9e90b187626",
+        "bytes": 4569977,
+        "url": "https://uva.theopenscholar.com/files/sandip-sukhtankar/files/ac_all_final_april_2012.zip"
+      },
+      "source_rows": 4109,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "available": true,
+      "prepared_file": "pre2008-ac.parquet",
+      "prepared_sha256": "880bac96ac97116b68176543e8a75583a9dd54ac8bc557f8906f1246e8671d70",
+      "rows": 4109,
+      "computed_regions": 4108,
+      "repaired_regions": 27,
+      "excluded_regions": [
+        {
+          "region_id": "pre2008-ac:S21:0",
+          "status": "excluded_unassigned_seat_code"
+        }
+      ],
+      "bounds": [
+        68.39486181915743,
+        8.085596140487278,
+        97.34946181915737,
+        37.02899614048728
+      ],
+      "table_boundary_edition": "pre2008-ac"
+    },
+    {
+      "id": "pre2008-pc-reconstructed",
+      "level": "PC",
+      "region": "India",
+      "label": "1977-2008 -- reconstructed, 16 states",
+      "vintage": "1976 framework, assembled from pre-2008 assembly polygons",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/BOUNDARY_SOURCES.md",
+      "license": "Research use with credit to Sandip Sukhtankar and Manasa Patnam",
+      "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+      "caution": "338 seats in 16 states. Research use with credit; approximate boundaries.",
+      "details": "Reconstructed from 2,584 assembly polygons using ECI constituency membership. Complete state coverage within the 16 included states; not a complete national map. The source parent-PC fields are not used. See the linked method, composition and provenance files.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v3/india-pc-pre2008-reconstructed.parquet",
+          "bytes": 1773409,
+          "sha256": "baf9c527f0d215cd91ef8fdbab306e92fdd2e6a998e2bb73f755306d45485fad"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v3/india-pc-pre2008-reconstructed.geojson",
+          "bytes": 9305603,
+          "sha256": "b5612f4fd8000ff61fbd670cdbaeaf03787115be0c0cc0821ce3f179e8411310"
+        }
+      ],
+      "input": {
+        "kind": "electoral_cache",
+        "path": "release/india-pc-pre2008-reconstructed.parquet",
+        "sha256": "baf9c527f0d215cd91ef8fdbab306e92fdd2e6a998e2bb73f755306d45485fad",
+        "bytes": 1773409,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v3/india-pc-pre2008-reconstructed.parquet"
+      },
+      "source_rows": 338,
+      "key_columns": [
+        "state_code",
+        "pc"
+      ],
+      "available": true,
+      "prepared_file": "pre2008-pc-reconstructed.parquet",
+      "prepared_sha256": "47cff5c47d3d630b7edbe7fd3a169bd64530bb8d23867f9e9ea52991902a5d67",
+      "rows": 338,
+      "computed_regions": 338,
+      "repaired_regions": 0,
+      "excluded_regions": [],
+      "bounds": [
+        68.39486181915743,
+        8.085596140487278,
+        96.03056181915737,
+        33.239296140487276
+      ],
+      "table_boundary_edition": "pre2008-pc-reconstructed"
+    },
+    {
+      "id": "jk-ac-2022",
+      "level": "AC",
+      "region": "Jammu & Kashmir",
+      "label": "2022 delimitation -- 2024 map",
+      "vintage": "J&K 2022 order; 2024 source update",
+      "source_url": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+      "license": "Unlicense (Shijith P. K.)",
+      "caution": "Approximate display map; extra areas are not seats.",
+      "details": "Community geometry, not a certified boundary survey. The author warns about image-georeferencing errors. Original geometry and all source attributes are retained; translated labels are unverified. Use is_constituency to exclude display-only areas. Geometric validity does not establish positional accuracy.",
+      "downloads": [
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/jk-ac-2022.geojson",
+          "bytes": 5669768,
+          "sha256": "1e38ee08da3668bbd28e39857a15fab4ed58725e7a0b95425b5bf5fc3fa138bc"
+        },
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/jk-ac-2022.parquet",
+          "bytes": 2343451,
+          "sha256": "25728263ea16e327ff5a80a162ec6d2aa80c54f0f37e41a05317b88e9352c6a0"
+        }
+      ],
+      "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE",
+      "source_download_url": "https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/ea7b72fc761815bfd2392b19793d5af2deb52455/j_and_k_assembly_new_borders.geojson",
+      "input": {
+        "kind": "electoral_cache",
+        "path": "release/jk-ac-2022.parquet",
+        "sha256": "25728263ea16e327ff5a80a162ec6d2aa80c54f0f37e41a05317b88e9352c6a0",
+        "bytes": 2343451,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/jk-ac-2022.parquet"
+      },
+      "source_rows": 91,
+      "key_columns": [
+        "state_id",
+        "seat_id"
+      ],
+      "available": true,
+      "prepared_file": "jk-ac-2022.parquet",
+      "prepared_sha256": "1efd0d4a5228dbc0c99fa08c4ee14c17503b7354e4faf1edd52787dc83ccb720",
+      "rows": 91,
+      "computed_regions": 90,
+      "repaired_regions": 1,
+      "excluded_regions": [
+        {
+          "region_id": "jk-ac-2022:display:9999",
+          "status": "excluded_display_area"
+        }
+      ],
+      "bounds": [
+        73.39606003114861,
+        32.27600526520393,
+        76.77941341442474,
+        35.130067549110294
+      ],
+      "table_boundary_edition": "jk-ac-2022"
+    },
+    {
+      "id": "assam-pc-2023",
+      "level": "PC",
+      "region": "Assam",
+      "label": "2023 delimitation -- 2024 map",
+      "vintage": "Assam 2023 order",
+      "source_url": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+      "license": "Unlicense (Shijith P. K.)",
+      "caution": "Approximate display map; extra areas are not seats.",
+      "details": "Community geometry, not a certified boundary survey. The author warns about image-georeferencing errors. Original geometry and all source attributes are retained; translated labels are unverified. Use is_constituency to exclude display-only areas. Geometric validity does not establish positional accuracy.",
+      "downloads": [
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/assam-pc-2023.geojson",
+          "bytes": 970692,
+          "sha256": "0c1289381797b664e3066d6bbaf7b4f1bb4b1e1b62dfc84be1a6656d44b8c4e7"
+        },
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/assam-pc-2023.parquet",
+          "bytes": 202762,
+          "sha256": "9630612e206bfb628c241090a17ff852a8cfa5ea5284bee2bb7f27c8b2a26f9f"
+        }
+      ],
+      "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE",
+      "source_download_url": "https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/ea7b72fc761815bfd2392b19793d5af2deb52455/assam_ls_new_borders.geojson",
+      "input": {
+        "kind": "electoral_cache",
+        "path": "release/assam-pc-2023.parquet",
+        "sha256": "9630612e206bfb628c241090a17ff852a8cfa5ea5284bee2bb7f27c8b2a26f9f",
+        "bytes": 202762,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/assam-pc-2023.parquet"
+      },
+      "source_rows": 14,
+      "key_columns": [
+        "state_ut_code",
+        "ls_seat_code"
+      ],
+      "available": true,
+      "prepared_file": "assam-pc-2023.parquet",
+      "prepared_sha256": "990166131df684feab63feb50858c72210438ccd59e1bdf52dc91f013c9c3e9e",
+      "rows": 14,
+      "computed_regions": 14,
+      "repaired_regions": 0,
+      "excluded_regions": [],
+      "bounds": [
+        89.70191099721224,
+        24.138176479599878,
+        96.0063035979464,
+        27.972092617432356
+      ],
+      "table_boundary_edition": "assam-pc-2023"
+    },
+    {
+      "id": "jk-pc-2022",
+      "level": "PC",
+      "region": "Jammu & Kashmir",
+      "label": "2022 delimitation -- 2024 map",
+      "vintage": "J&K 2022 order",
+      "source_url": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+      "license": "Unlicense (Shijith P. K.)",
+      "caution": "Approximate display map; extra areas are not seats.",
+      "details": "Community geometry, not a certified boundary survey. The author warns about image-georeferencing errors. Original geometry and all source attributes are retained; translated labels are unverified. Use is_constituency to exclude display-only areas. Geometric validity does not establish positional accuracy.",
+      "downloads": [
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/jk-pc-2022.geojson",
+          "bytes": 390453,
+          "sha256": "4305a67bb6d8818630e2cff6bdf5e0a7600cf483fe5d648ed76cbbbf56d1f3c4"
+        },
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/jk-pc-2022.parquet",
+          "bytes": 175636,
+          "sha256": "afcfe7a5c2edf09902e14a02a896f890db10211111ce102aaf98e4b1cd41cb1b"
+        }
+      ],
+      "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE",
+      "source_download_url": "https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/ea7b72fc761815bfd2392b19793d5af2deb52455/j_and_k_ls_new_borders.geojson",
+      "input": {
+        "kind": "electoral_cache",
+        "path": "release/jk-pc-2022.parquet",
+        "sha256": "afcfe7a5c2edf09902e14a02a896f890db10211111ce102aaf98e4b1cd41cb1b",
+        "bytes": 175636,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/jk-pc-2022.parquet"
+      },
+      "source_rows": 6,
+      "key_columns": [
+        "state_ut_code",
+        "ls_seat_code"
+      ],
+      "available": true,
+      "prepared_file": "jk-pc-2022.parquet",
+      "prepared_sha256": "a23a0990154174f53ee9176a5cd217e6218e69735d1e18016b64c76b4ac9aee7",
+      "rows": 6,
+      "computed_regions": 5,
+      "repaired_regions": 0,
+      "excluded_regions": [
+        {
+          "region_id": "jk-pc-2022:U08:999",
+          "status": "excluded_display_area"
+        }
+      ],
+      "bounds": [
+        73.4186866314629,
+        32.22953136712983,
+        76.77047616008505,
+        35.09527154731546
+      ],
+      "table_boundary_edition": "jk-pc-2022"
+    },
+    {
+      "id": "ladakh-pc-2024",
+      "level": "PC",
+      "region": "Ladakh",
+      "label": "2024 reference -- Ladakh",
+      "vintage": "2024 election reference; UT formed 2019",
+      "source_url": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+      "license": "Unlicense (Shijith P. K.)",
+      "caution": "Approximate display map; extra areas are not seats.",
+      "details": "Community geometry, not a certified boundary survey. The author warns about image-georeferencing errors. Original geometry and all source attributes are retained; translated labels are unverified. Use is_constituency to exclude display-only areas. Geometric validity does not establish positional accuracy.",
+      "downloads": [
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/ladakh-pc-2024.geojson",
+          "bytes": 365025,
+          "sha256": "f6ccd10829ed553ebfea01fd112a0ffe6e63c312c2ecae4efaea725cb18bc79a"
+        },
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/ladakh-pc-2024.parquet",
+          "bytes": 165171,
+          "sha256": "163b511c77179932be71fa0186e5ace1c71947332a015e746e9597bd0045b60d"
+        }
+      ],
+      "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE",
+      "source_download_url": "https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/ea7b72fc761815bfd2392b19793d5af2deb52455/ladakh_ls_new_borders.geojson",
+      "input": {
+        "kind": "electoral_cache",
+        "path": "release/ladakh-pc-2024.parquet",
+        "sha256": "163b511c77179932be71fa0186e5ace1c71947332a015e746e9597bd0045b60d",
+        "bytes": 165171,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/ladakh-pc-2024.parquet"
+      },
+      "source_rows": 2,
+      "key_columns": [
+        "state_ut_code",
+        "ls_seat_code"
+      ],
+      "available": true,
+      "prepared_file": "ladakh-pc-2024.parquet",
+      "prepared_sha256": "4d42c68cb4f308c96bcf56311843e7c41e54d88cba5ebf24f058e2d75b1da203",
+      "rows": 2,
+      "computed_regions": 1,
+      "repaired_regions": 0,
+      "excluded_regions": [
+        {
+          "region_id": "ladakh-pc-2024:U09:999",
+          "status": "excluded_display_area"
+        }
+      ],
+      "bounds": [
+        72.67865528118668,
+        32.37976955175182,
+        80.08518638413518,
+        37.04700599561835
+      ],
+      "table_boundary_edition": "ladakh-pc-2024"
+    },
+    {
+      "id": "india-pc-2024",
+      "level": "PC",
+      "region": "India",
+      "label": "2024 reference -- community map",
+      "vintage": "2019 base with Assam 2023 and J&K 2022 replacements",
+      "source_url": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+      "license": "DataMeet CC BY-SA 2.5 India base + Unlicense supplements",
+      "caution": "Approximate display map; extra areas are not seats.",
+      "details": "Community geometry, not a certified boundary survey. The author warns about image-georeferencing errors. Original geometry and all source attributes are retained; translated labels are unverified. Use is_constituency to exclude display-only areas. Geometric validity does not establish positional accuracy.",
+      "downloads": [
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/india-pc-2024.geojson",
+          "bytes": 7803519,
+          "sha256": "489ecc1c5cc38521da4f872675a240ffbca164f219345a3f3c1ad20854035831"
+        },
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/india-pc-2024.parquet",
+          "bytes": 2583023,
+          "sha256": "aea5222d237a2a8a9558d39bef41353859811305265db7bdf00b6382249ff4b1"
+        }
+      ],
+      "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE",
+      "source_download_url": "https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/ea7b72fc761815bfd2392b19793d5af2deb52455/india_ls_seats_545.geojson",
+      "input": {
+        "kind": "electoral_cache",
+        "path": "release/india-pc-2024.parquet",
+        "sha256": "aea5222d237a2a8a9558d39bef41353859811305265db7bdf00b6382249ff4b1",
+        "bytes": 2583023,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/india-pc-2024.parquet"
+      },
+      "source_rows": 545,
+      "key_columns": [
+        "state_ut_code",
+        "ls_seat_code"
+      ],
+      "available": true,
+      "prepared_file": "india-pc-2024.parquet",
+      "prepared_sha256": "d2f67bff9aef5a52e6457ad9807a3b1ccea311623a2a28b70ef8f2411350b0b3",
+      "rows": 545,
+      "computed_regions": 543,
+      "repaired_regions": 0,
+      "excluded_regions": [
+        {
+          "region_id": "india-pc-2024:U08:999",
+          "status": "excluded_display_area"
+        },
+        {
+          "region_id": "india-pc-2024:U09:999",
+          "status": "excluded_display_area"
+        }
+      ],
+      "bounds": [
+        68.09377028053363,
+        6.762521818527148,
+        97.4114990234375,
+        37.0469970703125
+      ],
+      "table_boundary_edition": "india-pc-2024"
+    },
+    {
+      "id": "sikkim-ac-2024",
+      "level": "AC",
+      "region": "Sikkim",
+      "label": "2008 framework -- 2024 map",
+      "vintage": "2008 framework; 2024 election reference",
+      "source_url": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+      "license": "Unlicense (Shijith P. K.)",
+      "caution": "31 territorial seats; Sangha (32) is non-territorial.",
+      "details": "Community geometry, not a certified boundary survey. The author warns about image-georeferencing errors. Original geometry and all source attributes are retained; translated labels are unverified. Use is_constituency to exclude display-only areas. Geometric validity does not establish positional accuracy.",
+      "downloads": [
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/sikkim-ac-2024.geojson",
+          "bytes": 2149319,
+          "sha256": "3cd2299c91e79ab19155b9014de3250e20b0541d838fd01aafbe18fd711cc555"
+        },
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/sikkim-ac-2024.parquet",
+          "bytes": 396648,
+          "sha256": "93a6623c72faa2d77469a436bd8ac032d51c9c08d2bc1fb2701c3cedc0037162"
+        }
+      ],
+      "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE",
+      "source_download_url": "https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/ea7b72fc761815bfd2392b19793d5af2deb52455/sikkim_assembly_updated.geojson",
+      "nonterritorial_constituencies": [
+        {
+          "number": 32,
+          "name": "Sangha",
+          "geometry": null,
+          "geometry_status": "not_applicable_nonterritorial",
+          "source_url": "https://ceo.sikkim.gov.in/Home/ElectionLinkDesc?EID=10013"
+        }
+      ],
+      "input": {
+        "kind": "electoral_cache",
+        "path": "release/sikkim-ac-2024.parquet",
+        "sha256": "93a6623c72faa2d77469a436bd8ac032d51c9c08d2bc1fb2701c3cedc0037162",
+        "bytes": 396648,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/sikkim-ac-2024.parquet"
+      },
+      "source_rows": 31,
+      "key_columns": [
+        "ac_num"
+      ],
+      "available": true,
+      "prepared_file": "sikkim-ac-2024.parquet",
+      "prepared_sha256": "6c4f5613ce396af27ff98de059c161ab41e5d0cc83f91661f1e0357cc9052a45",
+      "rows": 31,
+      "computed_regions": 31,
+      "repaired_regions": 0,
+      "excluded_regions": [],
+      "bounds": [
+        88.0128173828125,
+        27.07806396484375,
+        88.92425537109375,
+        28.131103515625
+      ],
+      "table_boundary_edition": "sikkim-ac-2024"
+    },
+    {
+      "id": "eci-2026-assam",
+      "level": "AC",
+      "region": "Assam",
+      "label": "2023 framework -- 2026 results map",
+      "vintage": "Assam 2023 framework; ECI 2026 results-map reference",
+      "source_url": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
+      "license": "Data licence not specified by the mirror; original source terms apply",
+      "caution": "126 constituencies. Approximate results-map geometry.",
+      "details": "Original mirror attributes geometry to ECI. Constituency keys and geometry validity checked; primary JS endpoints are no longer available for byte comparison. Original source bytes are preserved separately. Assembly results from 2026 with delimitation ID 5. The five November 2024 by-elections retain their older geometry.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/assam-ac-2023-reference.parquet",
+          "bytes": 3840059,
+          "sha256": "fbb079df4cae64944245cdf491a10430646fccfdb790eef8a3178d6de5bd15cf"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/assam-ac-2023-reference.geojson",
+          "bytes": 12431130,
+          "sha256": "2debe7746f9d1f1dbfa5abf092db1a650013418c8a079ba69cd3dc1bac38263a"
+        }
+      ],
+      "license_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/RECENT_ASSEMBLY.md#credits-and-source-terms",
+      "credit": "Election Commission of India; GeoJSON conversion by saisantoshv3",
+      "source_download_url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/assam_S03/assam.geojson",
+      "original_download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/eci-2026-assam.geojson",
+      "input": {
+        "kind": "electoral_cache",
+        "path": "sources/eci-2026-assam.geojson",
+        "sha256": "2b3efc17aea2adedf25bb598dd0256f878ed01f74de5299a2e0b02790536fb25",
+        "bytes": 11431537,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/eci-2026-assam.geojson"
+      },
+      "source_rows": 126,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "published_geometry_comparison": {
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/assam-ac-2023-reference.parquet",
+        "sha256": "fbb079df4cae64944245cdf491a10430646fccfdb790eef8a3178d6de5bd15cf",
+        "regions_checked": 126,
+        "maximum_symmetric_difference_square_degrees": 0.0
+      },
+      "available": true,
+      "prepared_file": "eci-2026-assam.parquet",
+      "prepared_sha256": "7cb0760f769b5e5a8f0354d0f442b0a5d64d1023e69e9dd20d1c1cadd3df7a1b",
+      "rows": 126,
+      "computed_regions": 126,
+      "repaired_regions": 20,
+      "excluded_regions": [],
+      "bounds": [
+        89.69858537802943,
+        24.136275087826174,
+        96.01676371059726,
+        27.97686549714453
+      ],
+      "table_boundary_edition": "eci-2026-assam"
+    },
+    {
+      "id": "eci-2026-kerala",
+      "level": "AC",
+      "region": "Kerala",
+      "label": "2026 results reference -- external mirror",
+      "vintage": "2026 results reference; exact polygon vintage not independently established",
+      "source_url": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
+      "license": "No license declared in mirror; original ECI terms unresolved",
+      "caution": "External source; check geometry and reuse terms before analysis.",
+      "details": "The publisher identifies ECI's May 2026 results portal as the source. The primary Assam endpoint returned 404 during this audit. File year is not proof of delimitation year. We checked keys, geometry and counts, not every boundary segment. West Bengal's 2016 enclave adjustments require separate confirmation.",
+      "downloads": [
+        {
+          "format": "GeoJSON · external mirror",
+          "url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/kerala_S11/kerala.geojson",
+          "bytes": 3111688,
+          "sha256": "5077be94e655e748322a0089a94b70f253dcbf856c747b2583530e575dc9aac5"
+        }
+      ],
+      "input": {
+        "kind": "electoral_cache",
+        "path": "sources/eci-2026-kerala.geojson",
+        "sha256": "5077be94e655e748322a0089a94b70f253dcbf856c747b2583530e575dc9aac5",
+        "bytes": 3111688,
+        "url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/kerala_S11/kerala.geojson"
+      },
+      "source_rows": 140,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "available": true,
+      "prepared_file": "eci-2026-kerala.parquet",
+      "prepared_sha256": "94daa6a9f2e5b3758fb442f4054b22388ddf28391435f2493123abd881efdace",
+      "rows": 140,
+      "computed_regions": 140,
+      "repaired_regions": 1,
+      "excluded_regions": [],
+      "bounds": [
+        74.86776477818562,
+        8.296189836875895,
+        77.39745559062283,
+        12.789502250970195
+      ],
+      "table_boundary_edition": "eci-2026-kerala"
+    },
+    {
+      "id": "eci-2026-puducherry",
+      "level": "AC",
+      "region": "Puducherry",
+      "label": "2026 results reference -- external mirror",
+      "vintage": "2026 results reference; exact polygon vintage not independently established",
+      "source_url": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
+      "license": "No license declared in mirror; original ECI terms unresolved",
+      "caution": "External source; check geometry and reuse terms before analysis.",
+      "details": "The publisher identifies ECI's May 2026 results portal as the source. The primary Assam endpoint returned 404 during this audit. File year is not proof of delimitation year. We checked keys, geometry and counts, not every boundary segment. West Bengal's 2016 enclave adjustments require separate confirmation.",
+      "downloads": [
+        {
+          "format": "GeoJSON · external mirror",
+          "url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/puducherry_U07/puducherry.geojson",
+          "bytes": 835011,
+          "sha256": "2786e744aa7394c85d977a317a1d1e33cb3eb78dbea45a272375fc9a48e54338"
+        }
+      ],
+      "input": {
+        "kind": "electoral_cache",
+        "path": "sources/eci-2026-puducherry.geojson",
+        "sha256": "2786e744aa7394c85d977a317a1d1e33cb3eb78dbea45a272375fc9a48e54338",
+        "bytes": 835011,
+        "url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/puducherry_U07/puducherry.geojson"
+      },
+      "source_rows": 30,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "available": true,
+      "prepared_file": "eci-2026-puducherry.parquet",
+      "prepared_sha256": "cebaa75bb66ef926e705d361a53a603cce5c083c39c86df62ac0b3135d22e34d",
+      "rows": 30,
+      "computed_regions": 30,
+      "repaired_regions": 0,
+      "excluded_regions": [],
+      "bounds": [
+        75.526536,
+        10.827387398809424,
+        82.31379057631047,
+        16.753151316648548
+      ],
+      "table_boundary_edition": "eci-2026-puducherry"
+    },
+    {
+      "id": "eci-2026-tamil_nadu",
+      "level": "AC",
+      "region": "Tamil Nadu",
+      "label": "2026 results reference -- external mirror",
+      "vintage": "2026 results reference; exact polygon vintage not independently established",
+      "source_url": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
+      "license": "No license declared in mirror; original ECI terms unresolved",
+      "caution": "External source; check geometry and reuse terms before analysis.",
+      "details": "The publisher identifies ECI's May 2026 results portal as the source. The primary Assam endpoint returned 404 during this audit. File year is not proof of delimitation year. We checked keys, geometry and counts, not every boundary segment. West Bengal's 2016 enclave adjustments require separate confirmation.",
+      "downloads": [
+        {
+          "format": "GeoJSON · external mirror",
+          "url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/tamil_nadu_S22/tamil_nadu.geojson",
+          "bytes": 5258525,
+          "sha256": "410d0d16df7fe8397691ea3c2c47d875ce6dc17a9c9dbcd588786d0b36339611"
+        }
+      ],
+      "input": {
+        "kind": "electoral_cache",
+        "path": "sources/eci-2026-tamil_nadu.geojson",
+        "sha256": "410d0d16df7fe8397691ea3c2c47d875ce6dc17a9c9dbcd588786d0b36339611",
+        "bytes": 5258525,
+        "url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/tamil_nadu_S22/tamil_nadu.geojson"
+      },
+      "source_rows": 234,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "available": true,
+      "prepared_file": "eci-2026-tamil_nadu.parquet",
+      "prepared_sha256": "c450b6855b638317b3bc52fc48aadc36d4cc9312bb96fef855ee45437c5f6612",
+      "rows": 234,
+      "computed_regions": 234,
+      "repaired_regions": 2,
+      "excluded_regions": [],
+      "bounds": [
+        76.2257457308422,
+        8.07651393192618,
+        80.34679800687728,
+        13.551870427422392
+      ],
+      "table_boundary_edition": "eci-2026-tamil_nadu"
+    },
+    {
+      "id": "eci-2026-west_bengal",
+      "level": "AC",
+      "region": "West Bengal",
+      "label": "2016 amendment -- 2026 results map",
+      "vintage": "West Bengal March 2016 amendment; ECI 2026 results-map reference",
+      "source_url": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
+      "license": "Data licence not specified by the mirror; original source terms apply",
+      "caution": "294 constituencies. Approximate results-map geometry.",
+      "details": "Original mirror attributes geometry to ECI. Constituency keys and geometry validity checked; primary JS endpoints are no longer available for byte comparison. Original source bytes are preserved separately. Only ACs 1, 5, 6, 7, 8 and 9 from 2016 onward, with delimitation ID 4 or absent. Other existing joins retain their geometry.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/west-bengal-ac-2026-reference.parquet",
+          "bytes": 2241960,
+          "sha256": "1e8a6aba3183c454ff8597ced7b8fdb09b8fdb3cff35a1182127e661c1a2cd75"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/west-bengal-ac-2026-reference.geojson",
+          "bytes": 9685640,
+          "sha256": "3b8403ac963aad82b1ba8fcc89bcd8fdbee5a20e11a9377b836786dacefb268f"
+        }
+      ],
+      "license_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/RECENT_ASSEMBLY.md#credits-and-source-terms",
+      "credit": "Election Commission of India; GeoJSON conversion by saisantoshv3",
+      "source_download_url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/west_bengal_S25/west_bengal.geojson",
+      "original_download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/eci-2026-west_bengal.geojson",
+      "input": {
+        "kind": "electoral_cache",
+        "path": "sources/eci-2026-west_bengal.geojson",
+        "sha256": "62755085e5d904d0985e06bdccbe664b7ba22de5bda5c671735a54d19e6eaf2c",
+        "bytes": 8825360,
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/eci-2026-west_bengal.geojson"
+      },
+      "source_rows": 294,
+      "key_columns": [
+        "ST_CODE",
+        "AC_NO"
+      ],
+      "published_geometry_comparison": {
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/west-bengal-ac-2026-reference.parquet",
+        "sha256": "1e8a6aba3183c454ff8597ced7b8fdb09b8fdb3cff35a1182127e661c1a2cd75",
+        "regions_checked": 294,
+        "maximum_symmetric_difference_square_degrees": 0.0
+      },
+      "available": true,
+      "prepared_file": "eci-2026-west_bengal.parquet",
+      "prepared_sha256": "70f8a686b2e8ef97f9f2b331c99f2f2463262b6c4485c734346792c23f6c7e95",
+      "rows": 294,
+      "computed_regions": 294,
+      "repaired_regions": 0,
+      "excluded_regions": [],
+      "bounds": [
+        85.81344217695471,
+        21.539446368807724,
+        89.87754954318929,
+        27.22103163732586
+      ],
+      "table_boundary_edition": "eci-2026-west_bengal"
+    }
+  ],
+  "monthly_grid": {
+    "width": 7039,
+    "height": 7279,
+    "transform": [
+      0.0041666667,
+      0.0,
+      68.08958339805,
+      0.0,
+      -0.0041666667,
+      37.081250296650005
+    ],
+    "source_transform": [
+      0.0041666667,
+      0.0,
+      -180.00208525335,
+      0.0,
+      -0.0041666667,
+      75.00208393335001
+    ]
+  }
+}

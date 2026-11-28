@@ -1,6 +1,8 @@
 # Nightlights on fixed district, AC and PC boundaries
 
-Annual panel data are aggregated from source raster pixels inside three reference geographies. The download page offers original DMSP, original VIIRS and a harmonized table containing two separate series. No district-to-AC allocation is used for these panels.
+Panel data are aggregated from source raster pixels inside fixed boundary editions. The download page offers original DMSP, original VIIRS, two harmonized series, and January–October 2026 monthly and partial-year VIIRS. No district-to-AC allocation is used for these panels.
+
+The [edition and 2026 extension](EXTENDED.md) covers 20 electoral editions plus Census 2011 districts. It documents the monthly calculation, source differences and reproducible commands. The original annual files below remain unchanged.
 
 ## Products
 
@@ -27,7 +29,7 @@ The editions remain fixed across all years. AC coverage is incomplete. Source fi
 
 Invalid polygons are repaired in prepared copies; original source files are preserved. Each polygon is evaluated separately using pixel-centre membership on the unchanged raster grid. Overlapping source polygons can therefore include the same pixel. Do not treat summed constituency values as a disjoint national total. No resampling, fractional-edge weighting or crosswalk weights are applied.
 
-Calculations exclude raster nodata, non-finite and negative values; DMSP values above 63, including its 255 no-observation flag, are excluded. Valid zero-valued background pixels remain in the mean. An empty or excluded region has blank statistics and zero valid pixels. Native VIIRS additionally requires finite, positive cloud-free observation counts (`cf_cvg > 0`). Pixels without observations are excluded, with their counts recorded in `pixels_without_observations`.
+Annual calculations exclude raster nodata, non-finite and negative values; DMSP values above 63, including its 255 no-observation flag, are excluded. Valid zero-valued background pixels remain in the mean. An empty or excluded region has blank statistics and zero valid pixels. Native VIIRS additionally requires finite, positive cloud-free observation counts (`cf_cvg > 0`). Pixels without observations are excluded, with their counts recorded in `pixels_without_observations`. The separate monthly extension retains observed negative radiance.
 
 Means are arithmetic means of source pixel values. Sums add those values, without weighting by pixel area, and are not radiant flux. The Li and original DMSP grids are about 30 arc seconds; native VIIRS is 15 arc seconds. The downloaded Chen files use approximately 0.0044915764-degree cells, about 16.17 arc seconds, despite the paper's nominal 15-arc-second description. The audit records each file's actual transform. Raw sums across these grids are not directly comparable.
 
