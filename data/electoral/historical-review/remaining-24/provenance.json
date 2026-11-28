@@ -1,0 +1,239 @@
+{
+  "checked_on": "2026-11-29",
+  "edition": "historical-pc-jk-retained-2004",
+  "boundary_stem": "india-pc-jk-retained-2004",
+  "seat_count": 3,
+  "scope": "Srinagar, Anantnag and Udhampur: retained 2004 framework represented by unchanged DataMeet 2019 research polygons. Not a certified or exact historical replacement.",
+  "geometry_source_url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+  "geometry_terms": "CC BY-SA 2.5 India",
+  "geometry_credit": "DataMeet Trust",
+  "mapping_sha256": "02bcca072c423e55fe7bae5c2bd2c5a7019de70af81e05ec590331ae8c133f95",
+  "prepared_pc_sha256": "00ed4ad7b610cf97dd3798265471af8bcee8fc59e631edd20f58f505c60f6693",
+  "source_panels": [
+    {
+      "geography": "pc",
+      "product": "harmonized",
+      "file": "nightlights_pc_harmonized.parquet",
+      "bytes": 1154953,
+      "sha256": "3e2c770faf44be41bc546450fd0b6572b7da87aea67164040d7fe20784097815",
+      "rows": 18462,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_harmonized.parquet",
+      "boundary_edition": "datameet-pc",
+      "cache_path": "nightlights-release/nightlights_pc_harmonized.parquet"
+    },
+    {
+      "geography": "pc",
+      "product": "viirs",
+      "file": "nightlights_pc_viirs.parquet",
+      "bytes": 245022,
+      "sha256": "a5985788fb0ac39866c372d5a67ce7eb7721213946a96674e93defeaac2f9beb",
+      "rows": 7602,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_viirs.parquet",
+      "boundary_edition": "datameet-pc",
+      "cache_path": "nightlights-release/nightlights_pc_viirs.parquet"
+    },
+    {
+      "geography": "pc",
+      "product": "dmsp",
+      "file": "nightlights_pc_dmsp.parquet",
+      "bytes": 592025,
+      "sha256": "0d4fcffbf2a6041b060e71df5aac19072f4f3f6595a9cb61ac819db2718050f7",
+      "rows": 18462,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_dmsp.parquet",
+      "boundary_edition": "datameet-pc",
+      "cache_path": "nightlights-release/nightlights_pc_dmsp.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "datameet-pc",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_datameet-pc_viirs-monthly-2026.parquet",
+      "bytes": 309115,
+      "sha256": "3cc64febeefd445ed53cd1d7faf4ea3a414420fd760a5d85d5e5738c47924a51",
+      "rows": 5430,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-editions-2026-11/nightlights_datameet-pc_viirs-monthly-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31",
+      "cache_path": "nightlights-extended-release/nightlights_datameet-pc_viirs-monthly-2026.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "datameet-pc",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_datameet-pc_viirs-partial-2026.parquet",
+      "bytes": 65222,
+      "sha256": "451bb02ac03b45207b15175adfb21644a1d0702ec8f585a2c03e625f3b11eff6",
+      "rows": 543,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-editions-2026-11/nightlights_datameet-pc_viirs-partial-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31",
+      "cache_path": "nightlights-extended-release/nightlights_datameet-pc_viirs-partial-2026.parquet"
+    }
+  ],
+  "sources": {
+    "anantnag-history.html": {
+      "url": "https://anantnag.nic.in/history/",
+      "bytes": 125299,
+      "sha256": "184c1d7acd471958756646664468da67e6b023a58400c427e34e82e1f9efad38"
+    },
+    "andaman-nicobar-2001": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27668/download/30837/DH_35_2001_AND.pdf",
+      "bytes": 1700266,
+      "sha256": "9a8b85594a48be748aa1ee19844534b386e57eb14f5d29b98ffa587f9a70b926"
+    },
+    "budgam-history.html": {
+      "url": "https://budgam.dcourts.gov.in/about-department/history/",
+      "bytes": 106792,
+      "sha256": "16a5d37d973034fc7b67254ae9ae08223c28aed33af99efdd60a328c84294c12"
+    },
+    "daman-diu-2001": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27707/download/30876/DH_25_2001_DAM.pdf",
+      "bytes": 3269321,
+      "sha256": "6768362b1f98caaaefdc2f34c0264c35e6e4657d6de01db090349481b319666a"
+    },
+    "eci-polling-maps-2014": {
+      "url": "https://akm-img-a-in.tosshub.com/sites/media2/indiatoday/election_express/images/GE_2014_15032014_for_Publicaton%281%29.pdf",
+      "bytes": 10074273,
+      "sha256": "7a4852d7e67298b1881e107e17084ef7e697aa906e5304dea18d3ac1e4e5753b"
+    },
+    "ganderbal-history.html": {
+      "url": "https://ganderbal.nic.in/history/",
+      "bytes": 141234,
+      "sha256": "8cd649cdfd7697a6c365cdcd3c4a848d67d49a1e0390dede835e2268e6a64185"
+    },
+    "goa-statistical-2004": {
+      "url": "https://www.dpse.goa.gov.in/publications/dpse-goa-stathandbook0304-0405.pdf",
+      "bytes": 807735,
+      "sha256": "649c2c5021b57f22e031a08b51a0bc765f7471b039e4ba787aa0407f1bdbb6fa"
+    },
+    "kishtwar-history.html": {
+      "url": "https://kishtwar.nic.in/history/",
+      "bytes": 119783,
+      "sha256": "cf48ca257a448cb7d9e335c0caf595cf11f020093c3126ddab9e54f9d64446ba"
+    },
+    "lakshadweep-2001": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27740/download/30909/DH_31_2001_LAK.pdf",
+      "bytes": 2116183,
+      "sha256": "c7b8ac24b6c7af0813dc2a868ada5dfb94568b854e58bc4b0d536d34eedbef46"
+    },
+    "pondicherry-2001": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27853/download/31022/DH_34_2001_PUD.pdf",
+      "bytes": 3504230,
+      "sha256": "913b290a5faa57db6b774c2ab3b2f883554369da847b548bdaec7f0d80db9234"
+    },
+    "pulwama-history.html": {
+      "url": "https://pulwama.gov.in/history/",
+      "bytes": 125787,
+      "sha256": "12a8317c5ec4d37054a5147c9c761d5ce62feefd51143f8a9bceead72d2e1af9"
+    },
+    "ramban-history.html": {
+      "url": "https://ramban.gov.in/about-district/",
+      "bytes": 126671,
+      "sha256": "2806dafcd22f045a3a6d92103f09d0d057c6900a93b2df6e5a2fa108f632359e"
+    },
+    "reasi-2011.pdf": {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/529/download/1764/DH_2011_0120_PART_B_DCHB_REASI.pdf",
+      "bytes": 1007221,
+      "sha256": "df83f2b6869a035fef39cb0cade1049ce64309ee77e67f6cb718caea034e6723"
+    },
+    "shopian-history.html": {
+      "url": "https://shopian.nic.in/history/",
+      "bytes": 122939,
+      "sha256": "a25acd23901fa4962bbe3d7cee46e1db335bcf034f8a769c99941caed55fac41"
+    },
+    "uk-pc-2007": {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3cbf8710b43df3f2c1553e649403426df/uploads/2025/09/202509261569322838.pdf",
+      "bytes": 80405,
+      "sha256": "6f780dac22b4c3be850b73b824fc9a7c85b791f0d75f49453289a13e3daa9efa"
+    },
+    "order2008": {
+      "url": "https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008%28English%29.pdf",
+      "bytes": 1340728,
+      "sha256": "9e1ac49aa952febc8e4f57ed23abd28218a21887f355f8dad1502ab5c0d65e69"
+    },
+    "ge2004-volume1": {
+      "title": "ECI General Elections 2004, Volume I, List of Successful Candidates",
+      "pdf_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIsoA%2BXCXZnG6uydEggnVRZmGUymXljx52Ks9I6%2FE0G%2Bvsy%2FPaobJQQ78Lxwa6Q%2FNsnhE64UeF0L0Zo5BluaLP%2BtUpyGVFqMTjZoK%2FJnG4EEj",
+      "sha256": "62e99a3a663c6c908a64bb27a5e7c6a58d297b3b6d14aa0ae88a8e61a7c9e917",
+      "method": "The numbered ECI roster corroborates 21 updated names against the 1976 names. Solapur/Sholapur is additionally corroborated by the pre-2008 geometry roster (Maharashtra PC 37) and both result archives. Variants apply only to this historical edition and matching seat number."
+    }
+  },
+  "reference_subset_sha256": "1be4c0e2e8064ef3bf8a30c3be9345d594ea35eaed538938adb3de4665496a20",
+  "reference_membership": {
+    "2": [
+      "SRINAGAR",
+      "BADGAM",
+      "GANDERBAL"
+    ],
+    "3": [
+      "ANANTNAG",
+      "PULWAMA",
+      "SHUPIYAN",
+      "KULGAM"
+    ],
+    "5": [
+      "UDHAMPUR",
+      "DODA",
+      "KATHUA",
+      "RAMBAN",
+      "KISHTWAR",
+      "RIASI"
+    ]
+  },
+  "reference_provenance": {
+    "local_file": "INDIA_GIS/indian_admin_boundaries/releases/districts/SOI_Districts.parquet",
+    "local_sha256": "adcd7d176fe32c41a6fd154432b674a848682ae405056c6e35c271c192889568",
+    "publisher": "Survey of India, redistributed by ramSeraph/indian_admin_boundaries",
+    "publisher_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/districts",
+    "original_source_url": "https://onlinemaps.surveyofindia.gov.in/Digital_Product_Show.aspx",
+    "publisher_terms": "CC0 1.0; credit DataMeet and the original government source where possible",
+    "terms_url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md",
+    "subset_method": "Retain 13 district records from the existing local mirror; uppercase District_C for deterministic membership. Geometry coordinates unchanged. The local file hash differs from the current upstream asset, so this exact subset is retained for reproduction.",
+    "reference_role": "Separate administrative placement reference, not a legal PC boundary or historical survey. SOI and Bhuvan outlines coincide in places and are not counted as two independent references."
+  },
+  "placement_gate": {
+    "minimum_iou": 0.9,
+    "maximum_centroid_km": 5,
+    "meaning": "Broad research placement screen; not an accuracy percentage or positional certification. Full comparison residuals and excluded alternatives are recorded."
+  },
+  "identity_evidence": {
+    "order": "2008 consolidated ECI order physical page 166 retains the 1976 J&K PC schedule, with district extents fixed at 1 August 1975. Seat names and numbers match the 2004 ECI roster.",
+    "Srinagar": "Budgam separated from Srinagar in 1979; Ganderbal separated in 2007. The three-district union is used as a placement reference.",
+    "Anantnag": "Pulwama separated from Anantnag in 1979; Shopian separated from Pulwama in 2007 and Kulgam from Anantnag in 2007.",
+    "Udhampur": "Original Udhampur, Doda and Kathua. Reasi split from Udhampur and Ramban/Kishtwar from Doda in 2007. Reasi DCHB physical page 15 records 18 villages transferred to Ramban and 18 within Udhampur/Reasi; these are within the combined reference territory.",
+    "map_review": "ECI polling schedule map, physical page 42, corroborates seat identities and relative partitions. It has no graticule and is used only for topology, not georeferencing.",
+    "reference_year": "2004 is the reviewed historical reference. Raster years do not establish applicability to every election."
+  },
+  "limitations": [
+    "2019 source geometry is reused for a retained 2004 framework; historical survey accuracy and changes along external borders are not certified.",
+    "All 240 existing nightlights download records and original archives remain unchanged.",
+    "DataMeet and Census 2011 geometries coincide for Srinagar and Anantnag; those comparisons are not independent corroboration. Original ECI PC coordinates and Susewind candidates disagree and are not used as replacements.",
+    "The screened polygons differ from the administrative reference. No cartographic line has been moved to force agreement.",
+    "No claim of complete J&K or nationwide historical geometry: 21 seats in the 2004 roster remain unverified.",
+    "Raster years are fixed-boundary observations, not a statement that these polygons applied to every election in those years.",
+    "Do not pool native DMSP, native VIIRS and harmonized products without accounting for their distinct scales. The two harmonizations remain separate columns.",
+    "2026 is January-October only; monthly V1 processing differs from the annual products."
+  ]
+}

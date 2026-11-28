@@ -73,8 +73,8 @@ test('each usable boundary has all five products in CSV and Parquet', () => {
   const files = read('downloads.json');
   const editions = read('boundary-editions.json').editions;
   const products = ['dmsp', 'viirs', 'harmonized', 'viirs-monthly-2026', 'viirs-partial-2026'];
-  assert.equal(editions.filter(e => e.available).length, 24);
-  assert.equal(files.length, 240);
+  assert.equal(editions.filter(e => e.available).length, 25);
+  assert.equal(files.length, 250);
   const keys = files.map(f => [f.boundary_edition, f.product, f.file.split('.').at(-1)].join('|'));
   assert.equal(new Set(keys).size, files.length);
   for (const edition of editions) {

@@ -1,5 +1,6 @@
 """Guard historical identity reuse and publication evidence."""
 import importlib.util
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -47,6 +48,40 @@ class RetainedHistoricalTests(unittest.TestCase):
         self.assertEqual(report["publication_gate"], "passed")
         self.assertEqual(report["independent_annual_checks"], 805)
         self.assertEqual(report["independent_monthly_and_partial_checks"], 77)
+        self.assertTrue(report["approximate_research_geometry"])
+
+    def test_jk_followup_adds_only_three_previous_gaps(self):
+        directory = ROOT / "data/electoral/historical-review"
+        previous = pd.read_csv(directory / "remaining-31/current-coverage.csv", keep_default_na=False)
+        current = pd.read_csv(directory / "remaining-24/current-coverage.csv", keep_default_na=False)
+        keys = ["state_code", "pc_no"]
+        self.assertFalse(current.duplicated(keys).any())
+        self.assertEqual(len(current), 543)
+        self.assertEqual(current.replacement_edition.ne("").sum(), 522)
+        old = previous[previous.replacement_edition.ne("")].set_index(keys)
+        pd.testing.assert_frame_equal(old, current.set_index(keys).loc[old.index])
+        additions = current[current.replacement_edition.eq("historical-pc-jk-retained-2004")]
+        self.assertEqual(set(zip(additions.state_code, additions.pc_no)), {("S09", 2), ("S09", 3), ("S09", 5)})
+        assessment = pd.read_csv(directory / "remaining-24/assessment.csv")
+        self.assertEqual(len(assessment), 24)
+        self.assertEqual(assessment.status.eq("unverified_gap").sum(), 21)
+
+    def test_jk_publication_preserves_existing_downloads_and_evidence(self):
+        directory = ROOT / "data/electoral/historical-review/remaining-24"
+        baseline = json.loads((directory / "baseline-downloads.json").read_text(encoding="utf-8"))
+        current = json.loads((ROOT / "docs/nightlights/downloads.json").read_text(encoding="utf-8"))
+        by_url = {item["url"]: item for item in current}
+        self.assertEqual(len(baseline), 240)
+        for item in baseline:
+            self.assertEqual(by_url[item["url"]], item)
+        provenance = json.loads((directory / "provenance.json").read_text(encoding="utf-8"))
+        for name, key in [("reference-districts.parquet", "reference_subset_sha256"), ("reuse-mapping.csv", "mapping_sha256")]:
+            self.assertEqual(hashlib.sha256((directory / name).read_bytes()).hexdigest(), provenance[key])
+        report = json.loads((directory / "verification.json").read_text(encoding="utf-8"))
+        self.assertEqual(report["publication_gate"], "passed")
+        self.assertEqual(report["independent_annual_checks"], 345)
+        self.assertEqual(report["independent_monthly_and_partial_checks"], 33)
+        self.assertEqual(report["geometry_reuses"], 3)
         self.assertTrue(report["approximate_research_geometry"])
 
 
