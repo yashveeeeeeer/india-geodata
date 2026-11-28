@@ -35,6 +35,6 @@ See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
 
 ## GIS download
 
-[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/in-rolls-electoral-gis.zip) (100.2 MB). 3,021 of 3,492 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.
+[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v2/in-rolls-electoral-gis.zip) (110.0 MB). 3,358 of 3,492 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.
 
 See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).

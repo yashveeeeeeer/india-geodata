@@ -54,7 +54,7 @@
       "filename": "bhavnani-electoral-gis.zip",
       "label": "Constituency winners and boundaries",
       "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
-      "coverage_note": "25,386 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+      "coverage_note": "33,680 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
       "download_kind": "GIS data",
       "derived": true,
       "election_type": "Lok Sabha & Vidhan Sabha",
@@ -62,14 +62,14 @@
       "region": "India",
       "format": "zip",
       "coordinate_system": "EPSG:4326",
-      "row_count": 25386,
+      "row_count": 33680,
       "row_unit": "matched constituency election winner",
-      "size_bytes": 252674016,
-      "size": "241.0 MB",
-      "sha256": "20d803b983fa0c6402327e493bf0649dd37c616f4477a8400b03c9445267f758",
+      "size_bytes": 257286379,
+      "size": "245.4 MB",
+      "sha256": "132739cc46fddae1c19d4472611831a91c95d70aafde8573dc58da11d2b7cd7e",
       "storage": "release",
-      "release_tag": "electoral-gis-2026-11-28",
-      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/bhavnani-electoral-gis.zip",
+      "release_tag": "electoral-gis-2026-11-28-v2",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v2/bhavnani-electoral-gis.zip",
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/gis-audit.json",
       "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/GIS.md",
       "checked_on": "2026-11-28"
@@ -230,13 +230,19 @@
   "gis": {
     "file_id": "bhavnani-gis",
     "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/gis-audit.json",
-    "coverage_note": "25,386 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+    "coverage_note": "33,680 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
     "boundary_sources": [
       {
         "edition": "ac-2014",
         "source": "https://doi.org/10.4119/unibi/2674065",
         "license": "CC BY-NC-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      {
+        "edition": "ac-datameet",
+        "source": "https://github.com/datameet/maps/tree/master/assembly-constituencies",
+        "license": "CC BY 2.5 India",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/in/"
       },
       {
         "edition": "ac-pre2008",
@@ -249,6 +255,12 @@
         "source": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
         "license": "CC BY-SA 2.5 India",
         "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/"
+      },
+      {
+        "edition": "pc-wb2014",
+        "source": "https://doi.org/10.4119/unibi/2674065",
+        "license": "CC BY-NC-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
       }
     ]
   },
@@ -257,5 +269,17 @@
     "name": "CC0 1.0 Universal",
     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
-  "source_terms_summary": "The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author citation and dataset DOI as requested by Dataverse community norms. Original Stata and PDF bytes are unchanged; only the download filenames have been shortened."
+  "source_terms_summary": "The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author citation and dataset DOI as requested by Dataverse community norms. Original Stata and PDF bytes are unchanged; only the download filenames have been shortened.",
+  "validation_sources": [
+    {
+      "collection": "tcpd",
+      "citation": "Ananay Agarwal, Neelesh Agrawal, Saloni Bhogale, Sudheendra Hangal, Francesca Refsum Jensenius, Mohit Kumar, Chinmay Narayan, Basim U Nissa, Priyamvada Trivedi, and Gilles Verniers. 2021. TCPD Indian Elections Data v2.0. Trivedi Centre for Political Data, Ashoka University. Codebook: the same authors, 2021, TCPD Indian Election Data Codebook v2.0. Archive revision a194c0681699582e31f2760796ccf89278979660.",
+      "license": {
+        "id": "TCPD non-commercial terms",
+        "name": "TCPD Lok Dhaba Terms and Conditions",
+        "url": "https://lokdhaba.ashoka.edu.in/static/media/2022Feb12LokDhabaCodebook.21040cf7.pdf"
+      },
+      "terms_summary": "TCPD permits free non-commercial downloading, display and inclusion in other products with the required data and codebook citations. Do not imply endorsement or use TCPD trademarks. The data is supplied without warranty; use acknowledges TCPD terms. This is a source-specific agreement, not a Creative Commons licence."
+    }
+  ]
 }

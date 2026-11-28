@@ -65,7 +65,7 @@
       "filename": "in-rolls-electoral-gis.zip",
       "label": "Constituency winners and boundaries",
       "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
-      "coverage_note": "3,021 of 3,492 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+      "coverage_note": "3,358 of 3,492 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
       "download_kind": "GIS data",
       "derived": true,
       "election_type": "Lok Sabha & Vidhan Sabha",
@@ -73,14 +73,14 @@
       "region": "India",
       "format": "zip",
       "coordinate_system": "EPSG:4326",
-      "row_count": 3021,
+      "row_count": 3358,
       "row_unit": "matched constituency election winner",
-      "size_bytes": 105049359,
-      "size": "100.2 MB",
-      "sha256": "d4c706abfa100872215d918548c8bcced2126e94838a24fb73bb00d6c21a5695",
+      "size_bytes": 115370197,
+      "size": "110.0 MB",
+      "sha256": "439523b6a33c1ed01b65eed153d86a2df301ff4355f3212d004ab1d465ebfde0",
       "storage": "release",
-      "release_tag": "electoral-gis-2026-11-28",
-      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/in-rolls-electoral-gis.zip",
+      "release_tag": "electoral-gis-2026-11-28-v2",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v2/in-rolls-electoral-gis.zip",
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/gis-audit.json",
       "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/GIS.md",
       "checked_on": "2026-11-28"
@@ -581,13 +581,19 @@
   "gis": {
     "file_id": "in-rolls-gis",
     "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/gis-audit.json",
-    "coverage_note": "3,021 of 3,492 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+    "coverage_note": "3,358 of 3,492 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
     "boundary_sources": [
       {
         "edition": "ac-2014",
         "source": "https://doi.org/10.4119/unibi/2674065",
         "license": "CC BY-NC-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      {
+        "edition": "ac-datameet",
+        "source": "https://github.com/datameet/maps/tree/master/assembly-constituencies",
+        "license": "CC BY 2.5 India",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/in/"
       },
       {
         "edition": "ac-jk2022",

@@ -4,10 +4,40 @@ import json
 import pandas as pd
 import pyarrow.parquet as pq
 import duckdb
+import importlib.util
 
 base=Path('.cache/electoral-gis')
 source=Path('.cache/electoral-results')
 report={}
+spec=importlib.util.spec_from_file_location('electoral_gis',Path('scripts/build-electoral-gis.py'))
+gis=importlib.util.module_from_spec(spec)
+spec.loader.exec_module(gis)
+reviews=pd.read_csv('data/electoral/results/verified-joins.csv',keep_default_na=False)
+originals={}
+for slug in ['tcpd','bhavnani']:
+    for filename in set(reviews.source_file)|set(reviews.corroborating_file):
+        path=source/slug/filename
+        if path.exists():
+            raw=pd.read_stata(path,convert_categoricals=False) if path.suffix=='.dta' else pd.read_csv(path,low_memory=False)
+            originals[filename]=raw
+def record(filename,number):
+    row=originals[filename].iloc[int(number)-1]
+    if filename.endswith('.dta'):
+        prefix='pc' if 'pc_no' in row else 'ac'
+        return dict(state=row.st_name,year=row.year,level=prefix.upper(),seat_no=row[f'{prefix}_no'],
+            candidate=row.cand_name,party=row.partyabbre,votes=row.totvotpoll,constituency=row[f'{prefix}_name'])
+    return dict(state=row.State_Name,year=row.Year,level='PC' if '_GE' in filename else 'AC',
+        seat_no=row.Constituency_No,candidate=row.Candidate,party=row.Party,votes=row.Votes,constituency=row.Constituency_Name)
+for review in reviews.to_dict('records'):
+    a=record(review['source_file'],review['source_row'])
+    b=record(review['corroborating_file'],review['corroborating_row'])
+    for field in a:
+        assert a[field]==review[field],(review['source_file'],review['source_row'],field)
+    assert gis.state(a['state'])==gis.state(b['state'])
+    assert gis.norm(a['candidate'])==gis.norm(b['candidate'])
+    assert all(a[k]==b[k] for k in ['year','level','seat_no','votes'])
+    assert b['constituency']==review['corroborating_constituency']
+report['corroborated_name_joins']={'records':len(reviews),'check':'Both original source rows agree on state, year, level, seat number, candidate and votes; target attributes preserved'}
 for slug in ['in-rolls','eci','tcpd','bhavnani']:
     d=pq.read_table(base/slug/'winners.parquet',columns=['result_id','source_file','source_row','candidate','party','votes','boundary_id']).to_pandas()
     assert d.result_id.is_unique
@@ -26,6 +56,9 @@ for slug in ['in-rolls','eci','tcpd','bhavnani']:
                 assert a.fillna('').astype(str).equals(b.fillna('').astype(str)),(slug,filename,field)
         counts[filename]=len(group)
     report[slug]={'winner_rows_traced_to_original_records':len(d),'files':counts}
+    unresolved=pq.read_table(base/slug/'unresolved-results.parquet').to_pandas()
+    assert unresolved[['candidate','party','votes']].isna().all().all()
+    report[slug]['unresolved_contests_with_geometry']=len(unresolved)
     if slug=='eci': eci=d
     if slug=='in-rolls': recent=d[d.source_file=='GE_2024.csv.gz']
 joined=eci.merge(recent,on='boundary_id',suffixes=('_eci','_recent'),validate='one_to_one')

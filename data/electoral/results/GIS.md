@@ -26,16 +26,38 @@ The boundary inputs are the existing catalog editions:
 | ac-pre2008 | pre2008-ac | Compatible third-delimitation assembly results |
 | ac-jk2022 | jk-ac-2022 | Jammu & Kashmir assembly results from 2024 |
 | ac-sikkim2024 | sikkim-ac-2024 | Sikkim territorial assembly results from 2024 |
+| ac-datameet | datameet-ac | Reviewed missing post-2008 assembly seats only |
+| pc-wb2014 | susewind-pc | West Bengal PCs 1, 2 and 3 before the 2016 enclave adjustment |
 
-State reorganisations require explicit handling. TCPD and in-rolls use successor
-Andhra Pradesh and Telangana numbering from 2014; Bhavnani retains undivided
-Andhra Pradesh numbering in 2014. The build preserves the source labels and
+State reorganisations require explicit handling. TCPD assembly records use
+successor Andhra Pradesh numbering from 2014, while its parliamentary archive
+retains undivided numbering through the 2014 general election and subsequent
+by-elections before 2019. Bhavnani retains undivided Andhra Pradesh numbering
+in 2014. Recent in-rolls records use successor-state numbering. The build preserves the source labels and
 records the chosen boundary ID. Bhavnani's decimal election years are preserved.
 
-Unverified earlier vintages, changed West Bengal assembly boundaries from 2016,
-Assam assembly boundaries from 2023, missing shapes, unresolved names and
+The 2000 state reorganisation schedules support historical assembly joins for
+Bihar/Jharkhand, Madhya Pradesh/Chhattisgarh and retained Uttar Pradesh seats.
+Original state labels and seat numbers remain in the result attributes. The
+numbered boundary must also have an agreeing name; transferred seats reordered
+within a successor state require a unique agreeing name in that state's map.
+The 22 transferred Uttar Pradesh hill seats are not joined to the later
+70-seat Uttarakhand map.
+
+`verified-joins.csv` records exceptions for blank or conflicting names. An
+independently compiled archive must agree on state, year, level, seat number,
+candidate and votes, and must already pass the boundary name check. The
+exception can only use that same numbered boundary. Both original source rows
+are independently verified before publication. No correction to a name alone
+can override a conflicting seat code or boundary edition.
+
+Unverified earlier vintages, the six changed West Bengal assembly seats from 2016,
+redelimited Assam assembly boundaries, missing shapes, unresolved names and
 non-territorial Sangha are excluded from polygon joins. Exclusions are recorded
 per contest. Lack of a join does not mean that the constituency did not exist.
+The five Assam by-elections of November 2024 retain their old boundaries, as
+specified by ECI/PN/150/2024. DataMeet fills reviewed missing Susewind polygons
+only; matching multipart features are dissolved by state and seat number.
 
 Display-only areas are excluded. Invalid polygons are repaired in derived copies
 with Shapely `make_valid`, retaining polygonal components. Source files are not
@@ -46,9 +68,14 @@ community maps remain approximate.
 
 Winners are the unique highest-vote candidate after excluding NOTA. Contests with
 missing or negative candidate votes, a top-vote tie, duplicate top records,
-nonpositive totals or a conflicting source rank do not receive a winner. The
-unmatched table records the reason. Source candidates and vote values are
-preserved in the original downloads.
+nonpositive totals or a conflicting source rank ordinarily do not receive a
+winner. Source-declared and individually verified unopposed outcomes are retained
+with `result_status=unopposed`, preserving the original missing or zero votes.
+Andipatti 2019 has one targeted correction: a date-string duplicate is excluded
+from ranking and A. Maharajan's actual source row is retained, corroborated by
+Parliament's September 2019 Journal. `result_status` and `result_note` identify
+that correction. The unmatched table records unresolved outcomes. Source
+candidates and vote values are preserved in the original downloads.
 
 ECI and in-rolls both report 542 Lok Sabha constituencies in 2024. Their winner
 names and vote totals agree. Surat's uncontested result is absent and is not
@@ -67,6 +94,11 @@ Constituency GeoPackages contain `boundaries`, `results`, a spatial `winners`
 view and an `unmatched` table where exclusions exist. `winners.parquet` is a
 physical GeoParquet alternative containing the same joined features. The
 GeoPackage view avoids repeating large polygons for every historical election.
+`unresolved-results.parquet` and, when nonempty, the `unresolved_results`
+GeoPackage layer retain verified geometry for contests without a verified winner.
+Their candidate, party and votes fields remain blank; `source_row` identifies a
+representative source record, not an elected candidate. They also remain in
+`unmatched.csv`, which accounts for every contest excluded from `winners`.
 Both are read back and checked with GeoPandas/GDAL for feature counts, valid
 nonempty geometries, unique result IDs and EPSG:4326.
 
@@ -83,9 +115,12 @@ not certify that all original election data or boundaries are error-free.
 Install `requirements-electoral-gis.txt`. Download the original result files
 listed in each collection's manifest to `.cache/electoral-results/<collection>/`.
 Download the boundary inputs from `docs/electoral/editions.json`. Create a JSON
-object mapping the six build IDs above to their local paths; use the 2019
+object mapping the eight build IDs above to their local paths; use the 2019
 DataMeet Shapefile, the historical corrected Shapefile, and the catalog
-GeoParquet files for the other editions. Shapefile sidecars must be present.
+GeoParquet files for the other editions. `ac-datameet` uses the repository's
+`data/electoral/assembly-constituencies/national/India_AC.shp`;
+`pc-wb2014` uses the full Susewind 2014 parliamentary GeoParquet and selects
+only the three affected seats. Shapefile sidecars must be present.
 
 ```text
 python scripts/build-electoral-gis.py --inputs boundary-inputs.json
@@ -95,6 +130,11 @@ python scripts/package-electoral-gis.py
 python scripts/generate-catalog.py
 python -m unittest discover -s tests -p test_electoral_gis.py
 ```
+
+To regenerate the cross-archive name evidence from the original sources, run
+`python scripts/review-electoral-joins.py --inputs boundary-inputs.json` before
+the GIS build. See [the join review](JOIN_REVIEW.md) for exact changes, remaining
+gaps and the official source documents used to resolve them.
 
 The package step verifies every original download against its recorded SHA-256,
 checks the ZIP integrity and updates the manifests and website catalog records.

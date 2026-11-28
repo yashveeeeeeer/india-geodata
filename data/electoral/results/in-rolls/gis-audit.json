@@ -1,9 +1,12 @@
 {
   "collection": "in-rolls",
   "total_contests": 3492,
-  "mapped_winners": 3021,
-  "unmatched_contests": 471,
-  "unique_boundaries": 2948,
+  "mapped_winners": 3358,
+  "unresolved_results_with_geometry": 0,
+  "contests_with_geometry": 3358,
+  "contests_without_geometry": 134,
+  "unmatched_contests": 134,
+  "unique_boundaries": 3265,
   "crs": "EPSG:4326",
   "invalid_output_geometries": 0,
   "boundary_inputs": {
@@ -41,6 +44,19 @@
     "ac-sikkim2024": {
       "filename": "sikkim-ac-2024.parquet",
       "sha256": "93a6623c72faa2d77469a436bd8ac032d51c9c08d2bc1fb2701c3cedc0037162"
+    },
+    "ac-datameet": {
+      "filename": "India_AC.shp",
+      "sha256": "0e89b00a228b5500d0f7802492c615c34dcb67f72acaf6ec4a66575df0e31e70",
+      "sidecars": {
+        "India_AC.dbf": "687d2487d4aec89a7371bd06e2a7f9566dd2df1dd6e6d8289adc4a0501b2c1fd",
+        "India_AC.prj": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+        "India_AC.shx": "a3149ac8f825771df09a6a956a485059cbba7d28eabfdf35b8b02d41c6d88561"
+      }
+    },
+    "pc-wb2014": {
+      "filename": "Susewind_Parliament_Constituencies_2014.parquet",
+      "sha256": "c642d9ff0a695ea97244dceb2a3c5d6cc0db604625e154f57eb933122759c23c"
     }
   },
   "source_geometry_repairs": {
@@ -49,7 +65,9 @@
     "ac-2014": 3,
     "ac-pre2008": 27,
     "ac-jk2022": 1,
-    "ac-sikkim2024": 0
+    "ac-sikkim2024": 0,
+    "ac-datameet": 4,
+    "pc-wb2014": 0
   },
   "source_audit": {
     "AE_2023_2026.csv.gz": {
@@ -57,13 +75,15 @@
       "contests": 2779,
       "missing_votes": 10,
       "negative_votes": 0,
-      "contests_without_verified_winner": 10
+      "source_declared_unopposed": 10,
+      "contests_without_verified_winner": 0
     },
     "AE_adjourned_2016_2023.csv.gz": {
       "source_rows": 94,
       "contests": 5,
       "missing_votes": 0,
       "negative_votes": 0,
+      "source_declared_unopposed": 0,
       "contests_without_verified_winner": 0
     },
     "AE_byelections_2022_2026.csv.gz": {
@@ -71,13 +91,15 @@
       "contests": 157,
       "missing_votes": 3,
       "negative_votes": 0,
-      "contests_without_verified_winner": 3
+      "source_declared_unopposed": 3,
+      "contests_without_verified_winner": 0
     },
     "GE_2024.csv.gz": {
       "source_rows": 8901,
       "contests": 542,
       "missing_votes": 0,
       "negative_votes": 0,
+      "source_declared_unopposed": 0,
       "contests_without_verified_winner": 0
     },
     "GE_byelections_2022_2026.csv.gz": {
@@ -85,30 +107,21 @@
       "contests": 9,
       "missing_votes": 0,
       "negative_votes": 0,
+      "source_declared_unopposed": 0,
       "contests_without_verified_winner": 0
     }
   },
   "mapped_by_source": {
-    "AE_2023_2026.csv.gz": 2335,
+    "AE_2023_2026.csv.gz": 2646,
     "AE_adjourned_2016_2023.csv.gz": 5,
-    "AE_byelections_2022_2026.csv.gz": 130,
+    "AE_byelections_2022_2026.csv.gz": 156,
     "GE_2024.csv.gz": 542,
     "GE_byelections_2022_2026.csv.gz": 9
   },
   "unmatched_reasons": {
-    "2016 enclave boundary adjustments require a verified edition": 312,
-    "2023 Assam assembly boundaries not cleared for redistribution": 131,
-    "contest has missing or negative candidate votes": 13,
-    "boundary key absent": 6,
-    "name mismatch: boundary is SENDHWA (S.T.)": 1,
-    "name mismatch: boundary is RAJPUR (S.T.)": 1,
-    "name mismatch: boundary is PANSEMAL (S.T.)": 1,
-    "name mismatch: boundary is BARWANI (S.T.)": 1,
-    "name mismatch: boundary is Chanapora": 1,
-    "name mismatch: boundary is Dhamamgaon railway": 1,
-    "name mismatch: boundary is Bhiwandi Rural (S.T.)": 1,
-    "non-territorial constituency": 1,
-    "name mismatch: boundary is KAZHAKKOOTTAM": 1
+    "2023 Assam assembly boundaries not cleared for redistribution": 126,
+    "2016 enclave boundary adjustments require a verified edition": 7,
+    "non-territorial constituency": 1
   },
   "boundary_sources": [
     {
@@ -116,6 +129,12 @@
       "source": "https://doi.org/10.4119/unibi/2674065",
       "license": "CC BY-NC-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "edition": "ac-datameet",
+      "source": "https://github.com/datameet/maps/tree/master/assembly-constituencies",
+      "license": "CC BY 2.5 India",
+      "license_url": "https://creativecommons.org/licenses/by/2.5/in/"
     },
     {
       "edition": "ac-jk2022",

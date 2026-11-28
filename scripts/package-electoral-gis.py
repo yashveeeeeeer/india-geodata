@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://github.com/yashveeeeeeer/india-geodata'
-TAG = 'electoral-gis-2026-11-28'
+TAG = 'electoral-gis-2026-11-28-v2'
 
 
 def sha(path):
@@ -41,12 +41,14 @@ def main():
     parser.add_argument('--input-dir',type=Path,default=ROOT/'.cache/electoral-gis')
     parser.add_argument('--source-dir',type=Path,default=ROOT/'.cache/electoral-results')
     parser.add_argument('--output',type=Path,default=ROOT/'.cache/electoral-gis-release')
+    parser.add_argument('--collections',nargs='+',default=['in-rolls','eci','tcpd','sage','bhavnani'])
+    parser.add_argument('--tag',default=TAG)
     args=parser.parse_args()
     args.output.mkdir(parents=True,exist_ok=True)
     editions={e['id']:e for e in json.loads((ROOT/'docs/_data/electoral_editions.json').read_text(encoding='utf-8'))['editions']}
     boundary_map={'ac-2014':'susewind-ac','ac-pre2008':'pre2008-ac',
         'pc-2019':'datameet-pc','pc-2024':'india-pc-2024','ac-jk2022':'jk-ac-2022',
-        'ac-sikkim2024':'sikkim-ac-2024'}
+        'ac-sikkim2024':'sikkim-ac-2024','ac-datameet':'datameet-ac','pc-wb2014':'susewind-pc'}
     credits={'in-rolls':'ECI, in-rolls and TCPD','eci':'Election Commission of India',
         'tcpd':'TCPD, Ashoka University','bhavnani':'Rikhil R. Bhavnani','sage':'Noah Dasanaike / SAGE'}
     summaries={
@@ -56,7 +58,7 @@ def main():
         'bhavnani':'Historical national and state election winners joined to compatible constituency boundaries, with Bhavnani’s original Stata files.',
         'sage':'Polling-station points linked to candidate votes for Lok Sabha 2019, including leading-party attributes and source quality flags.'}
     combined={}
-    for slug in ['in-rolls','eci','tcpd','sage','bhavnani']:
+    for slug in args.collections:
         directory=ROOT/'data/electoral/results'/slug
         folder=args.input_dir/slug
         metadata=json.loads((directory/'metadata.json').read_text(encoding='utf-8'))
@@ -76,21 +78,41 @@ def main():
             usage='Open polling-stations.gpkg in QGIS or another GIS. Join candidate-votes.parquet using station_id for individual candidates. The GeoParquet points contain the same location and leading-candidate attributes. unlocated-stations.csv retains stations without accepted coordinates.\n\nLeading candidates exclude NOTA and are blank for ties, missing or negative votes, and zero-vote contests. vote_total_matches flags discrepancies between summed votes and the source total. These flags describe the source, without correcting its vote values. Points are source geocodes, not official polling-station surveys.'
         else:
             import pyarrow.parquet as pq
-            used=sorted(set(pq.read_table(folder/'winners.parquet',columns=['boundary_edition']).column(0).to_pylist()))
+            used=sorted(set(pq.read_table(folder/'winners.parquet',columns=['boundary_edition']).column(0).to_pylist()) |
+                (set(pq.read_table(folder/'unresolved-results.parquet',columns=['boundary_edition']).column(0).to_pylist())
+                 if (folder/'unresolved-results.parquet').exists() else set()))
             description='Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).'
             note=("542 reported constituencies mapped. Surat's uncontested result is absent from this source." if slug=='eci' else
                 f'{count:,} of {total:,} contests mapped. Unmatched contests and their reasons are included.')+' Community boundaries are approximate.'
-            usage='Open election-results.gpkg and choose the winners layer. It is a registered spatial view joining results to boundaries by boundary_id, tested with GDAL. winners.parquet provides the same joined features as a GeoParquet file. Filter by level (AC or PC), year, state and source_file before mapping one election.\n\nThe boundaries layer stores each geometry once. The results table retains source_file and source_row (one-based data row, excluding a CSV header) for traceability. Boundary IDs are edition-specific, not stable constituency identifiers across delimitation. unmatched.csv retains every excluded contest and its reason. Bhavnani decimal election years are preserved, including 2005.1.\n\nWinners exclude NOTA. Ties, missing or negative candidate votes, zero-vote contests, and inconsistent source ranks are not assigned a winner. Uncontested outcomes absent from the original table are not fabricated. These are research maps, not certified legal or survey boundaries.'
+            usage='Open election-results.gpkg and choose the winners layer. It is a registered spatial view joining results to boundaries by boundary_id, tested with GDAL. winners.parquet provides the same joined features as a GeoParquet file. Filter by level (AC or PC), year, state and source_file before mapping one election.\n\nThe boundaries layer stores each geometry once. The results table retains source_file and source_row (one-based data row, excluding a CSV header) for traceability. Boundary IDs are edition-specific, not stable constituency identifiers across delimitation. unmatched.csv retains every contest excluded from winners and its reason. Where its boundary is verified, an unresolved contest also appears in unresolved-results.parquet and the unresolved_results GeoPackage layer, with candidate, party and votes blank. Bhavnani decimal election years are preserved, including 2005.1.\n\nWinners exclude NOTA. Ambiguous votes or ranks remain unresolved. Source-declared or individually verified uncontested outcomes have result_status=unopposed; their original missing or zero vote values are preserved. A targeted correction for the duplicate date-string candidate in Andipatti 2019 retains the genuine candidate row, with result_status=verified_source_correction. Missing outcomes are not invented. Cross-archive name evidence is in verified-joins.csv; both original and boundary names are retained. These are research maps, not certified legal or survey boundaries.'
+            reviews=ROOT/'data/electoral/results/verified-joins.csv'
+            if reviews.exists():
+                import pandas as pd
+                evidence=pd.read_csv(reviews,keep_default_na=False)
+                original_names={f['filename'] for f in originals}
+                evidence[evidence.source_file.isin(original_names)].to_csv(folder/'verified-joins.csv',index=False)
         boundary_credits=[]
         for key in used:
             e=editions[boundary_map[key]]
             boundary_credits.append(dict(edition=key,source=e['source_url'],license=e['license'],license_url=e.get('license_url',e['source_url'])))
         credits_text='\n'.join(f"- {x['edition']}: {x['source']}\n  Terms: {x['license']} ({x['license_url']})." for x in boundary_credits)
+        validation_sources=[]
+        if slug in {'tcpd','bhavnani'}:
+            peer='bhavnani' if slug=='tcpd' else 'tcpd'
+            other=json.loads((ROOT/'data/electoral/results'/peer/'metadata.json').read_text(encoding='utf-8'))
+            validation_sources.append(dict(collection=peer,citation=other['citation'],
+                license=other.get('source_license',other['license']),
+                terms_summary=other.get('source_terms_summary',other['terms_summary'])))
+            credits_text+='\n- Cross-archive verification: '+other['citation']+'\n  Terms: '+validation_sources[0]['terms_summary']
         if 'ac-pre2008' in used:
             credits_text+='\n- Historical assembly geometry: credit Sandip Sukhtankar and Manasa Patnam; research reuse only.'
         if 'ac-2014' in used:
             credits_text+='\n- 2014 assembly geometry: Raphael Susewind (2014), GIS shapefiles for India’s parliamentary and assembly constituencies, DOI 10.4119/unibi/2674065. Converted by ramSeraph / indian_admin_boundaries; invalid polygons repaired in this derivative.'
-        if any(x.startswith('pc-') for x in used):
+        if 'ac-datameet' in used:
+            credits_text+='\n- Additional assembly geometry: DataMeet Trust, CC BY 2.5 India. Reviewed missing seats only; matching multipart features are dissolved.'
+        if 'pc-wb2014' in used:
+            credits_text+='\n- Pre-enclave-transfer parliamentary geometry for West Bengal seats 1, 2 and 3: Raphael Susewind (2014), DOI 10.4119/unibi/2674065; CC BY-NC-SA 4.0.'
+        if any(x in used for x in ['pc-2019','pc-2024']):
             credits_text+='\n- Parliamentary geometry: DataMeet Trust. The 2024 edition includes shijithpk / 2024_maps_supplement updates for Assam and Jammu & Kashmir.' if 'pc-2024' in used else '\n- Parliamentary geometry: DataMeet Trust.'
         README=f"# {metadata['title']} -- GIS download\n\n{description}\n\n{note}\n\n## Use the data\n\n{usage}\n\n## Credits and reuse\n\n{metadata['citation']}\n\n{metadata['terms_summary']}\n\n{credits_text}\n\nResult attributes and boundary components retain their respective source terms. No blanket licence is asserted for this collection. The GeoPackage keeps the boundary and result tables separate; source restrictions on results do not remove rights granted for the boundary components.\n\n## Processing and validation\n\nState and seat codes must agree with reviewed constituency names and a compatible boundary edition. Matching does not use fuzzy names or point geocoding. Display-only regions and non-territorial Sangha are excluded from polygon joins. Invalid polygon inputs are repaired with make_valid and polygonal components retained. Original downloads are unchanged.\n\nSee audit.json for source hashes, counts and excluded records, and source-metadata.json for complete result citations and original download links. Build scripts and methodology: {BASE}/blob/main/data/electoral/results/GIS.md.\n"
         if is_sage:
@@ -100,6 +122,8 @@ def main():
         source_meta={key:metadata[key] for key in ['name','title','citation','sources']}
         source_meta.update(files=originals,license=metadata.get('source_license',metadata['license']),
             terms_summary=metadata.get('source_terms_summary',metadata['terms_summary']))
+        if validation_sources:
+            source_meta['validation_sources']=validation_sources
         write_json(folder/'source-metadata.json',source_meta)
         report['boundary_sources']=boundary_credits
         report['original_files_verified']={f['filename']:f['sha256'] for f in originals}
@@ -128,7 +152,7 @@ def main():
             region='India',format='zip',coordinate_system='EPSG:4326',row_count=count,
             row_unit='located polling station' if is_sage else 'matched constituency election winner',
             size_bytes=zipped.stat().st_size,size=f'{zipped.stat().st_size/1048576:.1f} MB',sha256=sha(zipped),
-            storage='release',release_tag=TAG,download_url=f'{BASE}/releases/download/{TAG}/{filename}',
+            storage='release',release_tag=args.tag,download_url=f'{BASE}/releases/download/{args.tag}/{filename}',
             source_url=f'{BASE}/blob/main/data/electoral/results/{slug}/gis-audit.json',
             terms_url=f'{BASE}/blob/main/data/electoral/results/{slug}/GIS.md',checked_on='2026-11-28')
         metadata.update(files=[gisfile]+originals,description=summaries[slug],credit_short=credits[slug],
@@ -136,6 +160,8 @@ def main():
             formats=list(dict.fromkeys(['zip']+metadata['formats'])),coordinate_system='EPSG:4326 for GIS package; source files vary',
             guide_label='Choose GIS data & download',gis={'file_id':gisfile['id'],'audit_url':gisfile['source_url'],
                 'coverage_note':note,'boundary_sources':boundary_credits})
+        if validation_sources:
+            metadata['validation_sources']=validation_sources
         component_terms(metadata,slug)
         write_json(directory/'metadata.json',metadata)
         write_json(directory/'manifest.json',dict(checked_on='2026-11-28',release_tag=metadata['storage']['release_tag'],files=metadata['files']))
