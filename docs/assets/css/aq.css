@@ -1,5 +1,5 @@
 /* ==========================================================================
-   India Air Quality — projects/air-quality/
+   India Air Quality -- projects/air-quality/
    Design rules: no containers, hairlines only; colour is reserved for data;
    every number carries its own yardstick; one screen, no scrolling.
    ========================================================================== */
@@ -52,7 +52,7 @@
 .aq-pol-spark svg { display: block; }
 .aq-pol-val { font-size: 0.8rem; font-weight: 600; font-variant-numeric: tabular-nums; min-height: 1.1em; }
 /* A mean made of three days, or of two monitors, is drawn faint. The band
-   colour stays — it is still the reading — and the line above it stays at full
+   colour stays -- it is still the reading -- and the line above it stays at full
    strength, because the little of it there is is the point. */
 .aq-pol.is-thin .aq-pol-val { opacity: 0.45; }
 
@@ -104,13 +104,13 @@ body.aq-zooming .aq-map { cursor: zoom-in; }
 .aq-crumb { max-width: calc(100% - 16px); }
 .aq-crumb button, .aq-crumb i, .aq-crumb b { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
 /* The way home never shrinks. "I…" is no use to anybody, and it is five
-   characters — whatever is crowding the trail, it is not this. */
+   characters -- whatever is crowding the trail, it is not this. */
 .aq-crumb > button:first-child { flex: none; }
 /* Where you are gets the next call on the space, and the step between gives way
    first, since the rail says the state anyway. */
 .aq-crumb > [aria-current] { flex: 0 1 auto; min-width: 5ch; }
 @media (max-width: 560px) {
-  /* The frame is the least of the three things here, and the first to go —
+  /* The frame is the least of the three things here, and the first to go --
      chevron included, or it points at nothing. And the trail stops short of the
      level tabs rather than being painted over them. */
   .aq-crumb { max-width: calc(100% - 170px); }
@@ -176,8 +176,8 @@ body.aq-zooming .aq-map { cursor: zoom-in; }
 .aq-gauge { height: 30px; margin-top: -4px; }
 .aq-gauge svg { display: block; }
 
-/* A headline resting on very little is not withdrawn — it is still the best
-   figure there is — but it stops being said in the same voice as a month of
+/* A headline resting on very little is not withdrawn -- it is still the best
+   figure there is -- but it stops being said in the same voice as a month of
    four hundred monitors. The stat row underneath carries the reason. */
 .aq-rail.is-thin .aq-num { color: var(--color-muted); }
 .aq-rail.is-thin .aq-versus { opacity: 0.5; }
@@ -314,7 +314,7 @@ body.aq-zooming .aq-map { cursor: zoom-in; }
 /* --- Download dialog --- */
 .aq-dl {
   /* The global reset zeroes margin on everything, which also kills the margin:auto
-     a native modal relies on to centre itself — it was sitting against the left edge. */
+     a native modal relies on to centre itself -- it was sitting against the left edge. */
   margin: auto;
   width: min(400px, calc(100vw - 28px));
   max-height: calc(100vh - 40px);

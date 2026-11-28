@@ -1,4 +1,4 @@
-# Recent Election Results — in-rolls
+# Recent Election Results -- in-rolls
 
 Candidate-level results for the 2024 Lok Sabha and 20 assembly elections held from November 2023 to May 2026. Includes parties, votes, positions and margins, with separate by-election and adjourned-poll files.
 
@@ -32,3 +32,9 @@ Election Commission of India; in-rolls, eci_results, revision c4d63a03323898c947
 The compiler licenses its code under MIT, not the combined data. Retain ECI attribution and TCPD citations. TCPD-derived party labels and seat facts carry TCPD non-commercial terms. No endorsement is implied. Check the linked source terms before commercial use.
 
 See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
+
+## GIS download
+
+[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/in-rolls-electoral-gis.zip) (100.2 MB). 3,021 of 3,492 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.
+
+See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).

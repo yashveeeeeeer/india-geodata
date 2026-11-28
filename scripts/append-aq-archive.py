@@ -96,7 +96,7 @@ def main():
 
     # Snapshots are deliberately left in place. The caller deletes them only once
     # the Parquet has been published; dropping them here would lose the hour if
-    # that upload failed. Re-folding the same snapshot is harmless — the rows
+    # that upload failed. Re-folding the same snapshot is harmless -- the rows
     # de-duplicate on (station, pollutant, timestamp).
     return 0
 

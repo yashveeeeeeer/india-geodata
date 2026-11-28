@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build daily series for India and for each state, alongside the city ones.
 
-The page needs something to show before anyone has clicked a city — on load, and
+The page needs something to show before anyone has clicked a city -- on load, and
 after zooming into a state. Without these it falls back to nothing, and the whole
 right-hand side sits empty.
 

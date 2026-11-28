@@ -1,6 +1,6 @@
 # Infrastructure Data
 
-Transport and infrastructure geospatial datasets for India — roads, railways, and inland waterways.
+Transport and infrastructure geospatial datasets for India -- roads, railways, and inland waterways.
 
 ## Sub-datasets
 
@@ -18,16 +18,16 @@ Transport and infrastructure geospatial datasets for India — roads, railways, 
 
 ## Sources
 
-- **Ministry of Rural Development** — Pradhan Mantri Gram Sadak Yojana (PMGSY) via GeoSadak portal
-- **Ministry of Road Transport and Highways (MoRTH)** — via PM GatiShakti
-- **Survey of India** — Topographic maps (roads and transport structures)
-- **National Informatics Centre (NIC)** — Bharatmaps
-- **Microsoft Road Detections** / **Facebook MapWithAI** — ML satellite-derived roads
-- **AMRUT / Bhuvan NUIS / CDMA Telangana** — Urban road networks
-- **Indian Railways GeoPortal** — Rail tracks, stations, POIs
-- **WRIS** — Inland waterways
-- **indian_transport** by ramSeraph — https://github.com/ramSeraph/indian_transport
-- **INDIAN-SHAPEFILES** by datta07 — https://github.com/datta07/INDIAN-SHAPEFILES
+- **Ministry of Rural Development** -- Pradhan Mantri Gram Sadak Yojana (PMGSY) via GeoSadak portal
+- **Ministry of Road Transport and Highways (MoRTH)** -- via PM GatiShakti
+- **Survey of India** -- Topographic maps (roads and transport structures)
+- **National Informatics Centre (NIC)** -- Bharatmaps
+- **Microsoft Road Detections** / **Facebook MapWithAI** -- ML satellite-derived roads
+- **AMRUT / Bhuvan NUIS / CDMA Telangana** -- Urban road networks
+- **Indian Railways GeoPortal** -- Rail tracks, stations, POIs
+- **WRIS** -- Inland waterways
+- **indian_transport** by ramSeraph -- https://github.com/ramSeraph/indian_transport
+- **INDIAN-SHAPEFILES** by datta07 -- https://github.com/datta07/INDIAN-SHAPEFILES
 
 ## License
 

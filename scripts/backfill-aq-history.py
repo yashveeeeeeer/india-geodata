@@ -4,7 +4,7 @@
 The bulk Parquet files need a key of their own, but the query API serves every
 year and is not fussy about which. So this walks the record a window at a time,
 asking for every station and every pollutant at once, and halves the window
-whenever a response comes back truncated — early years go a month per request,
+whenever a response comes back truncated -- early years go a month per request,
 recent ones a few days.
 
 Writes one CSV per year into the cache, and skips years already written, so it

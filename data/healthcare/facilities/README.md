@@ -1,6 +1,6 @@
 # Healthcare Facilities
 
-Point locations of public health facilities across India — primary health centres (PHCs), community health centres (CHCs), sub-centres, district hospitals, and other medical facilities.
+Point locations of public health facilities across India -- primary health centres (PHCs), community health centres (CHCs), sub-centres, district hospitals, and other medical facilities.
 
 ## Data
 
@@ -22,7 +22,7 @@ Point features with properties including facility name, type (PHC, CHC, sub-cent
 
 ## Sources
 
-- **NIC HealthGIS** — https://healthgis.in/ (National Informatics Centre)
+- **NIC HealthGIS** -- https://healthgis.in/ (National Informatics Centre)
 
 ## License
 

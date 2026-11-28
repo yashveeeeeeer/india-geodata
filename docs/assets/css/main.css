@@ -1,5 +1,5 @@
 /* ==========================================================================
-   India Geodata — Main Stylesheet
+   India Geodata -- Main Stylesheet
    https://yashveeeeeeer.github.io/india-geodata/
    ========================================================================== */
 
@@ -111,7 +111,7 @@ code, pre { font-family: var(--font-mono); }
 
 /* The 8px below the trigger used to be a dead zone: the pointer left .nav-drop on
    its way to the menu, so the menu closed before it could be reached. These two
-   invisible strips bridge it. Only on hover-capable devices — on a touch screen
+   invisible strips bridge it. Only on hover-capable devices -- on a touch screen
    the menu never opens anyway, and a stray strip there would swallow taps on nav
    links that have wrapped onto a second row. */
 @media (hover: hover) {

@@ -10,6 +10,10 @@ on:
       - 'docs/assets/js/electoral-results.js'
       - 'scripts/audit-electoral-boundaries.py'
       - 'scripts/electoral_results.py'
+      - 'scripts/build-electoral-gis.py'
+      - 'scripts/build-sage-gis.py'
+      - 'requirements-electoral-gis.txt'
+      - 'tests/test_electoral_gis.py'
       - 'tests/electoral.test.js'
       - 'tests/electoral-results.test.js'
       - 'tests/test_electoral_results.py'
@@ -25,6 +29,10 @@ on:
       - 'docs/assets/js/electoral-results.js'
       - 'scripts/audit-electoral-boundaries.py'
       - 'scripts/electoral_results.py'
+      - 'scripts/build-electoral-gis.py'
+      - 'scripts/build-sage-gis.py'
+      - 'requirements-electoral-gis.txt'
+      - 'tests/test_electoral_gis.py'
       - 'tests/electoral.test.js'
       - 'tests/electoral-results.test.js'
       - 'tests/test_electoral_results.py'
@@ -42,3 +50,5 @@ jobs:
           python-version: '3.12'
       - run: python scripts/validate-metadata.py
       - run: python -m unittest discover -s tests -p test_electoral_results.py
+      - run: pip install -r requirements-electoral-gis.txt
+      - run: python -m unittest discover -s tests -p test_electoral_gis.py

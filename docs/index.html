@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Download India's Open Geospatial Data"
-description: "Browse and download geospatial datasets and election results for India — administrative boundaries, electoral maps, census data, forest cover, soil classification, flood inventory, flood atlas, seismic zones, DEM, land cover, NDVI, rainfall, rivers, lakes, watersheds, irrigation, wetlands, urban/Microsoft/Google building footprints, nighttime lights, roads, railways, airports, healthcare, education, population density, and more. Free Parquet, GeoJSON, Shapefile, PMTiles, and GeoTIFF formats."
+description: "Browse and download geospatial datasets and election results for India -- administrative boundaries, electoral maps, census data, forest cover, soil classification, flood inventory, flood atlas, seismic zones, DEM, land cover, NDVI, rainfall, rivers, lakes, watersheds, irrigation, wetlands, urban/Microsoft/Google building footprints, nighttime lights, roads, railways, airports, healthcare, education, population density, and more. Free Parquet, GeoJSON, Shapefile, PMTiles, and GeoTIFF formats."
 ---
 
 {% assign cats = "administrative,electoral,census,environment,water,infrastructure,energy,urban,postal,police,healthcare,education,survey-of-india,remote-sensing,external" | split: "," %}
@@ -11,7 +11,7 @@ description: "Browse and download geospatial datasets and election results for I
 
 <section class="hero">
   <div class="hero-inner">
-    <p class="hero-subtitle">India's geospatial data and geographically linked datasets — with source credits and reuse terms.</p>
+    <p class="hero-subtitle">Geospatial data for India, ready to download and use.</p>
     <div class="hero-stats">
       <div class="stat-item">
         <span class="stat-number">{{ site.data.catalog | size }}</span>
@@ -62,7 +62,6 @@ description: "Browse and download geospatial datasets and election results for I
             <div>
               <h3 class="dataset-title">{{ item.title }}</h3>
               <p class="dataset-desc">{{ item.description }}</p>
-              {% if item.dataset_kind == "election-results" %}<p class="dataset-desc"><strong>{{ item.geographic_status | escape }}</strong></p>{% endif %}
               <div class="dataset-tags">
                 {% for fmt in item.formats %}
                 <span class="tag tag-{{ fmt | replace: '.', '' | replace: ' ', '-' }}">{{ fmt }}</span>
@@ -96,7 +95,7 @@ description: "Browse and download geospatial datasets and election results for I
 
           <div class="dataset-files">
             {% if item.dataset_kind == "election-results" %}
-            <p class="file-help">{{ item.terms_summary | escape }}<br>Credit: {{ item.citation | escape }}<br><a href="{{ item.metadata_url | escape }}">Metadata, sources &amp; checksums (JSON)</a></p>
+            <p class="file-help"><a href="{{ item.metadata_url | escape }}">Sources &amp; metadata</a></p>
             {% endif %}
             {% if item.storage == "external" %}
             <div class="external-notice">

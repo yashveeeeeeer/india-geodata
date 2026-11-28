@@ -14,9 +14,9 @@ Building footprint polygons for India from Microsoft GlobalMLBuildingFootprints.
 
 ## Source
 
-- **Release:** [ramSeraph/indian_buildings — MSBI](https://github.com/ramSeraph/indian_buildings/releases/tag/MSBI)
+- **Release:** [ramSeraph/indian_buildings -- MSBI](https://github.com/ramSeraph/indian_buildings/releases/tag/MSBI)
 - **Upstream:** [Microsoft GlobalMLBuildingFootprints](https://github.com/microsoft/GlobalMLBuildingFootprints)
 
 ## License
 
-[ODbL](https://opendatacommons.org/licenses/odbl/) — Open Database License
+[ODbL](https://opendatacommons.org/licenses/odbl/) -- Open Database License

@@ -48,4 +48,4 @@ Polygon-based soil classification map of India extracted from the FAO-UNESCO Dig
 
 ## License
 
-FAO Open Access — attribution required. Source: Land and Water Development Division, FAO, Rome.
+FAO Open Access -- attribution required. Source: Land and Water Development Division, FAO, Rome.

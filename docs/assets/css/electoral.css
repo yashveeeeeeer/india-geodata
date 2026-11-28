@@ -10,6 +10,7 @@
 .boundary-caution { padding: .7rem .9rem; border-left: 3px solid var(--color-accent); background: #fffbeb; }
 .boundary-download { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; margin: 1rem 0; }
 .boundary-download label { flex: 1; min-width: 210px; }
+.boundary-download [hidden] { display: none; }
 .boundary-download .btn { padding: .7rem 1.2rem; }
 .boundary-download span { padding-bottom: .6rem; color: var(--color-muted); }
 .electoral-page summary { cursor: pointer; font-weight: 600; padding: .5rem 0; }
@@ -17,7 +18,6 @@
 .electoral-page ul { margin: .5rem 0 .5rem 1.4rem; }
 .electoral-page li { margin: .5rem 0; }
 .boundary-reference { border-top: 1px solid var(--color-border); padding: .6rem 0; }
-.boundary-checksum { overflow-wrap: anywhere; font-size: .8rem !important; }
 .boundary-table-wrap { overflow-x: auto; }
 .boundary-table { width: 100%; border-collapse: collapse; font-size: .9rem; }
 .boundary-table th, .boundary-table td { padding: .75rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--color-border); }
@@ -26,15 +26,12 @@
 .electoral-tabs { display: flex; gap: .4rem; margin: 1.25rem 0; border-bottom: 1px solid var(--color-border); }
 .electoral-tabs a { padding: .7rem 1rem; border-bottom: 3px solid transparent; text-decoration: none; }
 .electoral-tabs a[aria-current="page"] { border-bottom-color: var(--color-accent); font-weight: 700; }
-.results-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.5rem 0; }
-.results-collection { grid-column: 1 / -1; }
+.results-filters { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1rem; margin: 1.5rem 0; }
 .results-filters [hidden] { display: none; }
-.results-intro { color: var(--color-muted); max-width: 80ch; }
-.results-geography { font-weight: 600; }
+.download-credits, .results-coverage-note { color: var(--color-muted); font-size: .9rem; }
 .electoral-page .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .results-reference { padding: 1.5rem 0; border-top: 1px solid var(--color-border); scroll-margin-top: 5rem; }
 .results-reference h2 { font-size: 1.25rem; }
 .electoral-page select:focus-visible, .electoral-page a:focus-visible, .electoral-page summary:focus-visible { outline: 3px solid var(--color-accent); outline-offset: 3px; }
-#resultsFileDetails { overflow-wrap: anywhere; font-size: .9rem; }
 @media (max-width: 520px) { .results-filters { grid-template-columns: 1fr; } .electoral-tabs a { padding: .6rem .7rem; } }
 @media (max-width: 520px) { .boundary-filters { grid-template-columns: 1fr; } .boundary-selection { padding: .85rem; } .electoral-page h1 { font-size: 1.6rem; } }

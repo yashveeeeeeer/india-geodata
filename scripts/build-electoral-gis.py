@@ -1,0 +1,398 @@
+"""Build conservative, reproducible GIS derivatives without changing source files.
+
+Inputs are the mirrored election files and the boundary editions in this catalog.
+Only unique state/seat keys with independently agreeing names are joined. Unknown
+vintages and unmatched names remain in a separate CSV, never a guessed polygon.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import sqlite3
+import zipfile
+from pathlib import Path
+
+import geopandas as gpd
+import numpy as np
+import pandas as pd
+import pyarrow.parquet as pq
+import shapely
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def norm(value):
+    return re.sub(r'[^a-z0-9]', '', str(value).lower())
+
+
+STATE_ALIASES = {
+    'orissa': 'odisha', 'tamilnadu': 'tamilnadu', 'uttaranchal': 'uttarakhand',
+    'pondicherry': 'puducherry', 'andamannicobarislands': 'andamannicobar',
+    'andamanandnicobarislands': 'andamannicobar', 'andamanandnicobar': 'andamannicobar',
+    'jammuandkashmir': 'jammukashmir', 'nctofdelhi': 'delhi',
+    'nationalcapitalterritoryofdelhi': 'delhi',
+    'dadraandnagarhaveli': 'dadranagarhaveli', 'damananddiu': 'damandiu',
+    'dadraandnagarhavelianddamananddiu': 'mergedut',
+    'dadranagarhavelianddamandiu': 'mergedut', 'dadranagarhavelidamandiu': 'mergedut',
+}
+
+
+def state(value):
+    return STATE_ALIASES.get(norm(value), norm(value))
+
+
+def seat_name(value):
+    # Reservation labels are not part of the constituency name.
+    return norm(re.sub(r'\s*\((?:SC|ST|GEN|ex\s+[^)]*)\)\s*', '', str(value), flags=re.I))
+
+
+# Reviewed spelling variants, scoped by state. No fuzzy matching is performed.
+SEAT_ALIASES = {
+    'andamannicobar': {'andamannicobarislands':'andamannicobar'},
+    'andhrapradesh': {'ananthapur':'anantapur','kurnoolu':'kurnool',
+                     'narsaraopet':'narasaraopet','thirupathi':'tirupati'},
+    'assam': {'guwahati':'gauhati'}, 'bihar': {'patliputra':'pataliputra'},
+    'mergedut': {'dadarnagarhaveli':'dadranagarhaveli'},
+    'maharashtra': {'hatkanangale':'hatkanangle'},
+    'puducherry': {'puducherry':'pondicherry'},
+    'uttarpradesh': {'baharaich':'bahraich'}, 'uttarakhand': {'haridwar':'hardwar'},
+}
+
+# Assembly spelling and translated direction variants reviewed against the
+# numbered source rows and the matching 2014 boundary records.
+ASSEMBLY_VARIANTS = {
+    'madhyapradesh': [('Sumawali','Sumaoli'),('Bhitarwar','Bhitrwar'),('Dabra','Dabara'),
+        ('Chachoura','Chachoda'),('Naryoli','Naryawali'),('Gunnaor','Gunnour'),
+        ('Singrauli','Singarouli'),('Dhauhani','Dhouhani'),('Kotma','Kotama'),
+        ('Pushprajgarh','Pusprajgarh'),('Manpur','Manapur'),('Barwara','Badwara'),
+        ('Murwara','Mudwara'),('Jabalpur Purba','Jabalpur East'),('Jabalpur Uttar','Jabalpur North'),
+        ('Jabalpur Paschim','Jabalpur West'),('Lakhnadon','Lakhanadon'),('Saunsar','Sausar'),
+        ('Parasia','Parasiya'),('Ghoradongri','Ghodadongri'),('Bhopal Dakshin-Paschim','Bhopal Dakshina-Pashchim'),
+        ('Bagali','Bagli'),('Badwah','Badwaha'),('Sendhawa','Sendhwa'),('Badwani','Barwani'),
+        ('Nagada-Khachrod','Nagada-Khacharod'),('Ujjain Uttar','Ujjain North'),
+        ('Ujjain Dakshin','Ujjain South'),('Alot','Alote')],
+    'chhattisgarh': [('Raipur Rural','Raipur City Gramin'),('Dondi Lohara','Dondi Lahara'),
+        ('Durg Rural','Durg Gramin'),('Nawagarh','Navagarh'),('Mohla-Manpur','Mohala-Manpur'),
+        ('Narayanpur','Narainpur'),('Dantewada','Dantewara')],
+    'andhrapradesh': [('Kukatpalle','Kukatpally'),('Maheswaram','Maheshwaram'),
+        ('Vicarabad','Vikarabad'),('Nampally','Nampalli'),('Miryalaguda','Miryalguda'),
+        ('Thungathurthi','Thungathurthy'),('Waradhanapet','Wardhanapet'),('Sathupalle','Sathupalli'),
+        ('Bhimili','Bhimli'),('Madugula','V.Madugula'),('Anakapalle','Anakapalli'),
+        ('Yelamanchili','Elamanchili'),('Payakaraopet','Payakaraopeta'),
+        ('Rajahmundry Rural','Rajamundry Rural'),('Ungutur','Unguturu'),
+        ('Vijayawada West','Vijaywada West'),('Sattenapalle','Sattenpalli'),
+        ('Gurajala','Gurazala'),('Tadpatri','Tadipatri')],
+    'haryana': [('Kalanwali','Kalawali'),('Ballabgarh','Ballabhgarh')],
+    'jharkhand': [('Litipara','Littipara'),('Pakaur','Pakur'),('Sikaripara','Shikaripara'),
+        ('Chandankiyari','Chandankyari'),('Seraikella','Saraikella'),('Majhgaon','Majhganon'),
+        ('Kharsawan','Kharasawan'),('Chhatarpur','Chattarpur')],
+    'maharashtra': [('Deolali','Devlali'),('Sangole','Sangola'),('Jat','Jath')],
+    'odisha': [('Rajgangpur','Rajgangapur'),('Barachana','Barchana'),('Umerkote','Umarkote'),
+        ('Dharamgarh','Dharmgarh'),('Balikuda-Erasama','Balikuda-Ersama'),
+        ('Brahmagiri','Bramhagiri'),('Bhubaneswar Central','Bhubaneswar Central Madhya'),
+        ('Bhubaneswar North','Bhubaneswar North Uttar'),('Kabisuryanagar','Kabisuryangar'),('Lakshmipur','Laxmipur')],
+    'arunachalpradesh': [('Pakke-Kasang','Pakke Kessang'),('Damporijo','Dumporijo'),
+        ('Mechuka','Mechukha'),('Bordumsa-Diyun','Bordumsa-Diyum')],
+    'sikkim': [('Yuksom-Tashiding','Yoksam-Tashiding'),('Soreng-Chakung','Soreong-Chakung')],
+    'bihar': [('Bochahan','Bochaha'),('Daraunda','Daraundha'),('Dhoraiya','Dhauraiya'),
+        ('Jehanabad','Jahanabad'),('Makhdumpur','Makhadumapur')],
+    'kerala': [('Thiruvambadi','Thiruvambady'),('Ernad','Eranad'),('Vallikunnu','Vallikkunnu'),
+        ('Ottappalam','Ottapalam'),('Mannarkkad','Mannarkad'),('Nemmara','Nenmara'),
+        ('Irinjalakuda','Irinjalakkuda'),('Pudukkad','Puthukkad'),('Chalakudy','Chalakkudy'),
+        ('Ambalappuzha','Ambalapuzha'),('Mavelikkara','Mavelikara'),('Chathannoor','Chathannur'),
+        ('Kazhakootam','Kazhakkootam')],
+    'tamilnadu': [('Tiruppattur','Tirupattur'),('Palacodu','Palacode'),
+        ('Pappireddipatti','Pappireddippatti'),('Viluppuram','Villupuram'),
+        ('Vriddhachalam','Vridhachalam'),('Colachal','Colachel')],
+    'uttarpradesh': [('Suar Tanda','Suar'),('Sisamau','Sishamau'),('Dudhi','Duddhi')],
+}
+for _state, _pairs in ASSEMBLY_VARIANTS.items():
+    SEAT_ALIASES.setdefault(_state, {}).update({norm(a):norm(b) for a,b in _pairs})
+
+
+def comparable_name(st, value):
+    n = seat_name(value)
+    return SEAT_ALIASES.get(st, {}).get(n, n)
+
+
+def polygonal(geometry):
+    if geometry is None or geometry.is_empty:
+        return None
+    fixed = shapely.make_valid(geometry) if not geometry.is_valid else geometry
+    if fixed.geom_type == 'Polygon':
+        return shapely.MultiPolygon([fixed])
+    if fixed.geom_type == 'MultiPolygon':
+        return fixed
+    parts = [polygonal(part) for part in getattr(fixed, 'geoms', [])]
+    parts = [part for part in parts if part is not None]
+    return polygonal(shapely.union_all(parts)) if parts else None
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with open(path, 'rb') as stream:
+        for block in iter(lambda: stream.read(1024 * 1024), b''):
+            h.update(block)
+    return h.hexdigest()
+
+
+class Boundaries:
+    def __init__(self, paths):
+        self.rows = []
+        self.input_hashes = {}
+        self.repairs = {}
+        for edition, path in paths.items():
+            path = Path(path)
+            self.input_hashes[edition] = {'filename': path.name, 'sha256': digest(path)}
+            if path.suffix == '.shp':
+                self.input_hashes[edition]['sidecars'] = {
+                    p.name: digest(p) for p in sorted(path.parent.glob(path.stem + '.*'))
+                    if p.suffix in {'.shx', '.dbf', '.prj', '.cpg'}
+                }
+            frame = gpd.read_parquet(path) if path.suffix == '.parquet' else gpd.read_file(path)
+            frame = frame.to_crs(4326)
+            if 'is_constituency' in frame:
+                frame = frame[frame.is_constituency]
+            self.repairs[edition] = int((~frame.geometry.is_valid).sum())
+            old_states = frame.groupby('ST_CODE').State.agg(lambda s: s.mode().iloc[0]).to_dict() if edition == 'ac-pre2008' else {}
+            for _, row in frame.iterrows():
+                if edition == 'pc-2024':
+                    st, number, name = row.state_ut_name, row.ls_seat_code, row.ls_seat_name
+                elif edition == 'pc-2019':
+                    st, number, name = row.ST_NAME, row.PC_CODE, row.PC_NAME
+                elif edition == 'ac-2014':
+                    st, number, name = row.state, row.ac, row.ac_name
+                elif edition == 'ac-pre2008':
+                    st, number, name = old_states[row.ST_CODE], row.AC_NO, row.AC_NAME
+                elif edition == 'ac-jk2022':
+                    st, number, name = 'Jammu & Kashmir', row.seat_id, row.seat_name_en
+                elif edition == 'ac-sikkim2024':
+                    st, number, name = 'Sikkim', row.ac_num, row.ac_name
+                else:
+                    raise ValueError(edition)
+                number = int(number)
+                if state(st) == 'sikkim' and edition.startswith('ac-') and number == 32:
+                    continue  # Sangha is a non-territorial constituency.
+                geom = polygonal(row.geometry)
+                if geom is None or not geom.is_valid:
+                    raise ValueError(f'Unusable geometry: {edition} {st} {number}')
+                x0, y0, x1, y1 = geom.bounds
+                if not (60 < x0 < x1 < 100 and 0 < y0 < y1 < 40):
+                    raise ValueError(f'Out-of-region geometry: {edition} {st} {number}')
+                self.rows.append(dict(boundary_id=f'{edition}:{state(st)}:{number}',
+                    boundary_edition=edition, boundary_state=state(st), boundary_seat=number,
+                    boundary_name=str(name).strip(), geometry=geom))
+        self.frame = gpd.GeoDataFrame(self.rows, crs=4326)
+        if self.frame.boundary_id.duplicated().any():
+            raise ValueError('Non-unique boundary IDs')
+        self.lookup = {(r['boundary_edition'], r['boundary_state'], r['boundary_seat']): r for r in self.rows}
+        self.by_name = {}
+        for r in self.rows:
+            key = (r['boundary_edition'], r['boundary_state'], comparable_name(r['boundary_state'], r['boundary_name']))
+            self.by_name.setdefault(key, []).append(r)
+
+    def match(self, r):
+        st, year, level = state(r['state']), float(r['year']), r['level']
+        number = int(r['seat_no']) if pd.notna(r['seat_no']) else None
+        if level == 'AC' and st == 'sikkim' and number == 32:
+            return None, 'non-territorial constituency'
+        delim = r.get('delim_id')
+        if level == 'PC':
+            if year >= 2024:
+                edition = 'pc-2024'
+            elif year >= 2009 and (pd.isna(delim) or float(delim) >= 4):
+                edition = 'pc-2019'
+            else:
+                return None, 'no verified parliamentary boundary edition for this election'
+            if st == 'jammukashmir' and 2022 <= year < 2024:
+                return None, 'boundary transition requires review'
+        else:
+            if st == 'jammukashmir' and year >= 2024:
+                edition = 'ac-jk2022'
+            elif st == 'assam' and year >= 2023:
+                return None, '2023 Assam assembly boundaries not cleared for redistribution'
+            elif st == 'westbengal' and year >= 2016:
+                return None, '2016 enclave boundary adjustments require a verified edition'
+            elif st == 'sikkim' and year >= 2024:
+                edition = 'ac-sikkim2024'
+            elif pd.notna(delim):
+                if float(delim) == 4:
+                    edition = 'ac-2014'
+                elif float(delim) == 3:
+                    edition = 'ac-pre2008'
+                else:
+                    return None, 'no verified assembly boundary edition for this delimitation'
+            else:
+                # Bhavnani has no delimitation ID. Use the first general election
+                # held under the 2008 orders, with separate retained arrangements.
+                first = {'karnataka': 2008, 'madhyapradesh': 2008, 'chhattisgarh': 2008,
+                         'rajasthan': 2008, 'delhi': 2008, 'mizoram': 2008,
+                         'bihar': 2010, 'tamilnadu': 2011, 'kerala': 2011,
+                         'puducherry': 2011, 'westbengal': 2011,
+                         'punjab': 2012, 'uttarpradesh': 2012, 'uttarakhand': 2012,
+                         'goa': 2012, 'gujarat': 2012, 'himachalpradesh': 2012,
+                         'tripura': 2013, 'meghalaya': 2013}.get(st, 2009)
+                edition = 'ac-2014' if year >= first else 'ac-pre2008'
+            if edition == 'ac-pre2008':
+                if year < 1977 or (st in {'bihar', 'madhyapradesh', 'uttarpradesh'} and year < 2000):
+                    return None, 'historical state reorganisation or boundary vintage not verified'
+                if (st == 'jammukashmir' and year < 1996) or (st == 'delhi' and year < 1993) or (st == 'arunachalpradesh' and year < 1990) or (st == 'mizoram' and year < 1989):
+                    return None, 'earlier state-specific delimitation not represented'
+        lookup_st, lookup_no = st, number
+        if edition == 'ac-2014':
+            if st == 'telangana':
+                lookup_st = 'andhrapradesh'
+            elif st == 'andhrapradesh' and year >= 2014 and number is not None and not r.get('undivided_ap', False):
+                # The result tables use the successor state's 1..175 numbering.
+                lookup_no = number + 119
+        if edition == 'pc-2019' and st == 'andhrapradesh' and (year < 2014 or r.get('undivided_ap', False)) and number is not None:
+            lookup_st = 'telangana' if number <= 17 else 'andhrapradesh'
+            lookup_no = number if number <= 17 else number - 17
+        if edition == 'pc-2024' and st in {'dadranagarhaveli', 'damandiu'}:
+            lookup_st = 'mergedut'
+            lookup_no = 2 if st == 'dadranagarhaveli' else 1
+        row = self.lookup.get((edition, lookup_st, lookup_no)) if lookup_no is not None else None
+        if number is None:
+            matches = self.by_name.get((edition, lookup_st, comparable_name(lookup_st, r['constituency'])), [])
+            row = matches[0] if len(matches) == 1 else None
+        if row is None:
+            return None, 'boundary key absent'
+        if comparable_name(lookup_st, row['boundary_name']) != comparable_name(lookup_st, r['constituency']):
+            return None, f"name mismatch: boundary is {row['boundary_name']}"
+        return row, 'matched state, seat and name' if number is not None else 'matched unique state and name'
+
+
+def winners(path, collection):
+    """Keep every contest; do not select arbitrary winners for bad or tied votes."""
+    bhavnani = path.suffix == '.dta'
+    d = pd.read_stata(path, convert_categoricals=False) if bhavnani else pd.read_csv(path, low_memory=False)
+    d['source_row'] = np.arange(1, len(d) + 1)
+    if bhavnani:
+        level = 'PC' if 'pc_no' in d else 'AC'
+        prefix = level.lower()
+        d = d.rename(columns={'st_name':'state', 'year':'year', f'{prefix}_no':'seat_no',
+            f'{prefix}_name':'constituency', 'cand_name':'candidate', 'partyabbre':'party', 'totvotpoll':'votes'})
+        keys = ['state', 'year', 'seat_no']
+    else:
+        level = 'PC' if path.name.startswith(('GE_', 'All_States_GE')) else 'AC'
+        d = d.rename(columns={'State_Name':'state','Year':'year','Constituency_No':'seat_no',
+            'Constituency_Name':'constituency','Candidate':'candidate','Party':'party','Votes':'votes','DelimID':'delim_id'})
+        keys = ['state', 'year', 'month', 'Assembly_No', 'Poll_No', 'seat_no']
+    d['votes'] = pd.to_numeric(d.votes, errors='coerce')
+    d['nota'] = d.candidate.map(norm).isin({'nota','noneoftheabove'}) | d.party.map(norm).isin({'nota','noneoftheabove'})
+    output = []
+    for key, group in d.groupby(keys, dropna=False, sort=False):
+        eligible = group[~group.nota]
+        if eligible.empty:
+            continue
+        ranked = eligible.sort_values('votes', ascending=False, na_position='last')
+        top = ranked.iloc[0]
+        issue = ''
+        if eligible.votes.isna().any() or (eligible.votes < 0).any():
+            issue = 'contest has missing or negative candidate votes'
+        elif (eligible.votes == top.votes).sum() != 1:
+            issue = 'top-vote tie or duplicate candidate records'
+        elif top.votes <= 0:
+            issue = 'contest has no positive vote total'
+        elif 'Position' in top and pd.notna(top.Position) and top.Position != 1:
+            issue = 'source rank disagrees with highest candidate votes'
+        row = {k: top[k] for k in keys}
+        row.update(level=level, source_file=path.name, source_row=int(top.source_row),
+            constituency=top.constituency, candidate=top.candidate, party=top.party,
+            votes=None if issue else float(top.votes), result_issue=issue,
+            delim_id=top.get('delim_id', np.nan),
+            undivided_ap=bool(bhavnani and state(top['state'])=='andhrapradesh' and top.year<=2014))
+        if issue:
+            row['candidate'] = row['party'] = None
+        output.append(row)
+    return pd.DataFrame(output), {'source_rows':len(d), 'contests':len(output),
+        'missing_votes':int(d.votes.isna().sum()), 'negative_votes':int((d.votes < 0).sum()),
+        'contests_without_verified_winner':sum(bool(r['result_issue']) for r in output)}
+
+
+def write_package(slug, rows, boundary, out, notes):
+    folder = out / slug
+    folder.mkdir(parents=True, exist_ok=True)
+    matches, unmatched = [], []
+    for r in rows.to_dict('records'):
+        b, reason = boundary.match(r) if not r.get('result_issue') else (None, r['result_issue'])
+        r['join_status'] = reason
+        if b:
+            matches.append({**r, **b})
+        else:
+            unmatched.append(r)
+    matched = gpd.GeoDataFrame(matches, crs=4326).sort_values(['boundary_id','year','source_file'])
+    matched.insert(0, 'result_id', np.arange(1, len(matched)+1))
+    matched.to_parquet(folder / 'winners.parquet', compression='zstd', row_group_size=512)
+    unmatched_frame = pd.DataFrame(unmatched, columns=[*rows.columns, 'join_status'])
+    unmatched_frame.to_csv(folder / 'unmatched.csv', index=False)
+    # A single boundary layer and a registered spatial view avoid duplicating
+    # large polygons for every historical election in the GeoPackage.
+    used = boundary.frame[boundary.frame.boundary_id.isin(matched.boundary_id)]
+    gpkg = folder / 'election-results.gpkg'
+    if gpkg.exists():
+        gpkg.unlink()
+    used.to_file(gpkg, layer='boundaries', driver='GPKG', index=False)
+    attrs = pd.DataFrame(matched.drop(columns='geometry'))
+    with sqlite3.connect(gpkg) as conn:
+        attrs.to_sql('results', conn, index=False)
+        conn.execute('CREATE UNIQUE INDEX result_id_index ON results(result_id)')
+        conn.execute('CREATE INDEX result_boundary_index ON results(boundary_id)')
+        conn.execute('CREATE UNIQUE INDEX boundary_key_index ON boundaries(boundary_id)')
+        conn.execute('CREATE VIEW winners AS SELECT r.result_id AS fid, r.*, b.geom FROM results r JOIN boundaries b USING(boundary_id)')
+        conn.execute("INSERT INTO gpkg_contents (table_name,data_type,identifier,description,srs_id,min_x,min_y,max_x,max_y) SELECT 'winners','features','winners','Election winners joined to compatible boundary editions',srs_id,min_x,min_y,max_x,max_y FROM gpkg_contents WHERE table_name='boundaries'")
+        conn.execute("INSERT INTO gpkg_geometry_columns SELECT 'winners',column_name,geometry_type_name,srs_id,z,m FROM gpkg_geometry_columns WHERE table_name='boundaries'")
+        conn.execute("INSERT INTO gpkg_contents (table_name,data_type,identifier,description) VALUES ('results','attributes','results','Winner attributes linked by boundary_id')")
+        if len(unmatched_frame):
+            unmatched_frame.to_sql('unmatched', conn, index=False)
+            conn.execute("INSERT INTO gpkg_contents (table_name,data_type,identifier,description) VALUES ('unmatched','attributes','unmatched','Unmapped contests with reasons')")
+        assert conn.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'
+    conn.close()
+    # Verify both actual delivery formats through independent read paths.
+    check = gpd.read_file(gpkg, layer='winners')
+    assert len(check) == len(matched) and check.geometry.is_valid.all()
+    assert check.result_id.is_unique and check.crs.to_epsg() == 4326
+    check = gpd.read_parquet(folder / 'winners.parquet')
+    assert len(check) == len(matched) and check.geometry.is_valid.all()
+    assert not check.geometry.is_empty.any() and not check.geometry.isna().any()
+    report = dict(collection=slug, total_contests=len(rows), mapped_winners=len(matched),
+        unmatched_contests=len(unmatched), unique_boundaries=len(used), crs='EPSG:4326',
+        invalid_output_geometries=0, boundary_inputs=boundary.input_hashes,
+        source_geometry_repairs=boundary.repairs, source_audit=notes,
+        mapped_by_source=matched.groupby('source_file').size().to_dict(),
+        unmatched_reasons=unmatched_frame.join_status.value_counts().to_dict() if unmatched else {})
+    (folder / 'audit.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
+    return report
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--inputs', type=Path, required=True, help='JSON mapping boundary edition IDs to local paths')
+    p.add_argument('--source-dir', type=Path, default=ROOT/'.cache/electoral-results')
+    p.add_argument('--output', type=Path, default=ROOT/'.cache/electoral-gis')
+    p.add_argument('--collections', nargs='+', default=['in-rolls','eci','tcpd','bhavnani'])
+    args = p.parse_args()
+    b = Boundaries(json.loads(args.inputs.read_text(encoding='utf-8')))
+    for slug in args.collections:
+        print(f'Building {slug}', flush=True)
+        notes, frames = {}, []
+        if slug == 'eci':
+            d = pd.read_csv(args.source_dir/slug/'eci-lok-sabha-2024-winners-542.csv')
+            d['seat_no'], d['level'], d['result_issue'] = np.nan, 'PC', ''
+            d['source_file'] = 'eci-lok-sabha-2024-winners-542.csv'
+            d['source_row'] = np.arange(1, len(d)+1)
+            frames.append(d)
+        else:
+            pattern = '*.dta' if slug == 'bhavnani' else '*.csv.gz'
+            for path in sorted((args.source_dir/slug).glob(pattern)):
+                frame, audit = winners(path, slug)
+                frames.append(frame)
+                notes[path.name] = audit
+        report = write_package(slug, pd.concat(frames, ignore_index=True), b, args.output, notes)
+        print({k:report[k] for k in ['collection','total_contests','mapped_winners','unmatched_contests']}, flush=True)
+
+
+if __name__ == '__main__':
+    main()

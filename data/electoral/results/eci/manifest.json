@@ -3,15 +3,40 @@
   "release_tag": "electoral-results-eci-2026-11-28",
   "files": [
     {
+      "id": "eci-gis",
+      "filename": "eci-electoral-gis.zip",
+      "label": "Constituency winners and boundaries",
+      "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
+      "coverage_note": "542 reported constituencies mapped. Surat's uncontested result is absent from this source. Community boundaries are approximate.",
+      "download_kind": "GIS data",
+      "derived": true,
+      "election_type": "Lok Sabha",
+      "edition": "2024",
+      "region": "India",
+      "format": "zip",
+      "coordinate_system": "EPSG:4326",
+      "row_count": 542,
+      "row_unit": "matched constituency election winner",
+      "size_bytes": 3460714,
+      "size": "3.3 MB",
+      "sha256": "4957bd47e0cc845f2919d69c3c2a9a3f2495ce7ac9e9a8e2aa05544dddcf913d",
+      "storage": "release",
+      "release_tag": "electoral-gis-2026-11-28",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/eci-electoral-gis.zip",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/eci/gis-audit.json",
+      "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/eci/GIS.md",
+      "checked_on": "2026-11-28"
+    },
+    {
       "filename": "33-Constituency-Wise-Detailed-Result.csv",
       "source_url": "https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/raw/eci_reports/lok_sabha_2024/33-Constituency-Wise-Detailed-Result.csv",
       "size_bytes": 1076637,
       "sha256": "09739d5f3dc204286f25a596879bc469df330934ba21424920e13ba2b3d64b9a",
       "id": "eci-1",
-      "label": "Detailed results — original archived CSV",
+      "label": "Detailed results -- original archived CSV",
       "election_type": "Lok Sabha",
       "edition": "2024",
-      "region": "India — 542 reported constituencies",
+      "region": "India -- 542 reported constituencies",
       "format": "csv",
       "storage": "release",
       "release_tag": "electoral-results-eci-2026-11-28",
@@ -19,7 +44,7 @@
       "checked_on": "2026-11-28",
       "coordinate_system": null,
       "row_unit": "candidate/NOTA plus source footer records",
-      "description": "Detailed results — original archived CSV",
+      "description": "Detailed results -- original archived CSV",
       "row_count": 8909,
       "columns": [
         "State Name",
@@ -44,7 +69,9 @@
         "Unnamed: 19"
       ],
       "candidate_rows": 8901,
-      "size": "1.0 MB"
+      "size": "1.0 MB",
+      "download_kind": "Original data",
+      "terms_url": "https://www.data.gov.in/Godl"
     },
     {
       "filename": "eci-lok-sabha-2024-winners-542.csv",
@@ -53,10 +80,10 @@
       "sha256": "c26c32115a55ff1a005a52b496093bf872c7f9a3c7e60305943c3d8f1d3af7af",
       "derived": true,
       "id": "eci-2",
-      "label": "Winning candidates and parties — derived CSV",
+      "label": "Winning candidates and parties -- derived CSV",
       "election_type": "Lok Sabha",
       "edition": "2024",
-      "region": "India — 542 reported constituencies",
+      "region": "India -- 542 reported constituencies",
       "format": "csv",
       "storage": "release",
       "release_tag": "electoral-results-eci-2026-11-28",
@@ -64,7 +91,7 @@
       "checked_on": "2026-11-28",
       "coordinate_system": null,
       "row_unit": "reported constituency winner",
-      "description": "Winning candidates and parties — derived CSV",
+      "description": "Winning candidates and parties -- derived CSV",
       "row_count": 542,
       "columns": [
         "year",
@@ -79,7 +106,9 @@
         "margin"
       ],
       "candidate_rows": 542,
-      "size": "49.3 KB"
+      "size": "49.3 KB",
+      "download_kind": "Derived tables",
+      "terms_url": "https://www.data.gov.in/Godl"
     }
   ]
 }

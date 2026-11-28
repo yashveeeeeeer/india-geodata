@@ -10,7 +10,7 @@ Healthcare-related geospatial datasets for India.
 
 ## Sources
 
-- **NIC HealthGIS** — https://healthgis.in/
+- **NIC HealthGIS** -- https://healthgis.in/
 
 ## License
 

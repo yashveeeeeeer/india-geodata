@@ -3,6 +3,31 @@
   "release_tag": "electoral-results-in-rolls-2026-11-28",
   "files": [
     {
+      "id": "in-rolls-gis",
+      "filename": "in-rolls-electoral-gis.zip",
+      "label": "Constituency winners and boundaries",
+      "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
+      "coverage_note": "3,021 of 3,492 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+      "download_kind": "GIS data",
+      "derived": true,
+      "election_type": "Lok Sabha & Vidhan Sabha",
+      "edition": "2016–2026",
+      "region": "India",
+      "format": "zip",
+      "coordinate_system": "EPSG:4326",
+      "row_count": 3021,
+      "row_unit": "matched constituency election winner",
+      "size_bytes": 105049359,
+      "size": "100.2 MB",
+      "sha256": "d4c706abfa100872215d918548c8bcced2126e94838a24fb73bb00d6c21a5695",
+      "storage": "release",
+      "release_tag": "electoral-gis-2026-11-28",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/in-rolls-electoral-gis.zip",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/gis-audit.json",
+      "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/GIS.md",
+      "checked_on": "2026-11-28"
+    },
+    {
       "filename": "GE_2024.csv.gz",
       "source_url": "https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/GE_2024.csv.gz",
       "size_bytes": 255176,
@@ -11,7 +36,7 @@
       "label": "Lok Sabha 2024 candidate results",
       "election_type": "Lok Sabha",
       "edition": "2024",
-      "region": "India — 542 reported constituencies",
+      "region": "India -- 542 reported constituencies",
       "format": "csv.gz",
       "storage": "release",
       "release_tag": "electoral-results-in-rolls-2026-11-28",
@@ -109,7 +134,9 @@
       "years_in_file": [
         "2024"
       ],
-      "size": "249.2 KB"
+      "size": "249.2 KB",
+      "download_kind": "Original data",
+      "terms_url": "https://github.com/in-rolls/eci_results#citation-and-terms"
     },
     {
       "filename": "AE_2023_2026.csv.gz",
@@ -207,7 +234,9 @@
         "2025",
         "2026"
       ],
-      "size": "1007.0 KB"
+      "size": "1007.0 KB",
+      "download_kind": "Original data",
+      "terms_url": "https://github.com/in-rolls/eci_results#citation-and-terms"
     },
     {
       "filename": "GE_byelections_2022_2026.csv.gz",
@@ -216,7 +245,7 @@
       "sha256": "c150c5ca3d1395ee9680da00e6d3641978f97767cb9e5bdd8c6b664649d46c67",
       "id": "in-rolls-3",
       "label": "Lok Sabha by-election results",
-      "election_type": "Lok Sabha — by-elections",
+      "election_type": "Lok Sabha -- by-elections",
       "edition": "2022–2026",
       "region": "Selected constituencies across 6 states",
       "format": "csv.gz",
@@ -289,7 +318,9 @@
         "2024",
         "2026"
       ],
-      "size": "4.8 KB"
+      "size": "4.8 KB",
+      "download_kind": "Original data",
+      "terms_url": "https://github.com/in-rolls/eci_results#citation-and-terms"
     },
     {
       "filename": "AE_byelections_2022_2026.csv.gz",
@@ -298,7 +329,7 @@
       "sha256": "c3a1bb3f7726cf06537cf7ab0a7fcb5c03e168d033ce98da21cfa0196e5a67f6",
       "id": "in-rolls-4",
       "label": "Assembly by-election results",
-      "election_type": "Vidhan Sabha — by-elections",
+      "election_type": "Vidhan Sabha -- by-elections",
       "edition": "2022–2026",
       "region": "Selected constituencies across 29 states/UTs",
       "format": "csv.gz",
@@ -397,7 +428,9 @@
         "2025",
         "2026"
       ],
-      "size": "59.9 KB"
+      "size": "59.9 KB",
+      "download_kind": "Original data",
+      "terms_url": "https://github.com/in-rolls/eci_results#citation-and-terms"
     },
     {
       "filename": "AE_adjourned_2016_2023.csv.gz",
@@ -406,7 +439,7 @@
       "sha256": "adc02ab8a6d618d930f3d679b2bbfc73d435c0168365d058f0b5b166203c0d12",
       "id": "in-rolls-5",
       "label": "Adjourned assembly poll results",
-      "election_type": "Vidhan Sabha — adjourned polls",
+      "election_type": "Vidhan Sabha -- adjourned polls",
       "edition": "2016–2023",
       "region": "Selected constituencies across 4 states",
       "format": "csv.gz",
@@ -479,7 +512,9 @@
         "2019.0",
         "2023.0"
       ],
-      "size": "3.1 KB"
+      "size": "3.1 KB",
+      "download_kind": "Original data",
+      "terms_url": "https://github.com/in-rolls/eci_results#citation-and-terms"
     }
   ]
 }

@@ -17,8 +17,8 @@ Point and polygon features with properties including facility name, type (airpor
 
 ## Sources
 
-- **Humanitarian OpenStreetMap Team (HOT)** — https://data.humdata.org/dataset/hotosm_ind_airports
+- **Humanitarian OpenStreetMap Team (HOT)** -- https://data.humdata.org/dataset/hotosm_ind_airports
 
 ## License
 
-[Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/) — © OpenStreetMap contributors.
+[Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/) -- © OpenStreetMap contributors.

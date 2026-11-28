@@ -20,7 +20,7 @@ Point locations of power plants across India.
 
 ## Sources
 
-- **INDIAN-SHAPEFILES** by datta07 — https://github.com/datta07/INDIAN-SHAPEFILES
+- **INDIAN-SHAPEFILES** by datta07 -- https://github.com/datta07/INDIAN-SHAPEFILES
 
 ## License
 

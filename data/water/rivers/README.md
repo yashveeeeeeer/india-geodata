@@ -1,6 +1,6 @@
 # Rivers & Streams
 
-Polyline and polygon geometries of rivers, streams, and water channels across India — including SOI topographic streams, WRIS river networks, and NCOG compiled stream data with river names, basins, and flow attributes.
+Polyline and polygon geometries of rivers, streams, and water channels across India -- including SOI topographic streams, WRIS river networks, and NCOG compiled stream data with river names, basins, and flow attributes.
 
 All files are distributed via GitHub Releases.
 
@@ -32,9 +32,9 @@ gh release download water/rivers --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **India-WRIS** — https://indiawris.gov.in/
-- **Survey of India** — https://indiamaps.gov.in/
-- **NCOG (BharatMaps)** — https://bharatmaps.gov.in/
+- **India-WRIS** -- https://indiawris.gov.in/
+- **Survey of India** -- https://indiamaps.gov.in/
+- **NCOG (BharatMaps)** -- https://bharatmaps.gov.in/
 
 ## License
 

@@ -1,6 +1,6 @@
 name: Air quality freshness
 
-# The hourly job can fail quietly — a revoked key, a changed endpoint. The page
+# The hourly job can fail quietly -- a revoked key, a changed endpoint. The page
 # would keep rendering plausible but frozen numbers. This notices instead, and
 # opens an issue so it cannot pass unseen.
 #
@@ -11,7 +11,7 @@ name: Air quality freshness
 # disabled "when no repository activity has occurred in 60 days" without ever
 # saying that an issue is repository activity. What actually keeps this
 # repository awake is the hourly job's own commits, which stop precisely when
-# something is wrong — so the claim was not merely unproven, it was backwards.
+# something is wrong -- so the claim was not merely unproven, it was backwards.
 #
 # Rather than argue about what counts, aq-watchdog.yml asks GitHub whether the
 # hourly workflow is still active, and says so if it is not.
@@ -89,7 +89,7 @@ jobs:
                    --jq '(.comments[-1].createdAt) // .createdAt')
           # A timestamp that is missing, will not parse, or is somehow in the
           # future falls through and comments. Erring towards saying it twice
-          # beats a date bug that silences a real staleness — and date reads an
+          # beats a date bug that silences a real staleness -- and date reads an
           # empty string as the present moment, which would do exactly that.
           said=0
           if [ -n "$last" ]; then

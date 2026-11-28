@@ -1,4 +1,4 @@
-/* India Air Quality — projects/air-quality/
+/* India Air Quality -- projects/air-quality/
    City proportional symbols over the state boundaries, plus the period line chart.
    Colour and breakpoints follow CPCB's AQI bands, so a reading carries its own
    yardstick without a legend lookup. */
@@ -265,8 +265,8 @@
   }
 
   // Of the monitors a place had working this year, how many reported on the day
-  // being shown. Static coverage cannot answer this — it says where monitors
-  // are, not whether they spoke — and on the days the feed thinned to a handful
+  // being shown. Static coverage cannot answer this -- it says where monitors
+  // are, not whether they spoke -- and on the days the feed thinned to a handful
   // it was the only thing the map was listening to.
   function dayShare(p, key) {
     var m = current.day && dailyCache[p + '-' + current.day.slice(0, 4)];
@@ -357,7 +357,7 @@
     var empty = blank && !dayFailed;
     // Two dots over India can mean the country was clean or that two monitors
     // were listening, and the map alone cannot tell you which. Same slot, same
-    // sentence shape as the empty day — this is that day one notch weaker. The
+    // sentence shape as the empty day -- this is that day one notch weaker. The
     // count itself stays in the rail's stat row, where figures live.
     var thin = !blank && !dayLoading && current.day && thinDay(current.pollutant);
     ui.hint.textContent = blank && dayFailed
@@ -370,7 +370,7 @@
     empty = blank;              // either way the map is bare and says so
     ui.hint.classList.toggle('is-empty', !!empty);
     ui.hint.classList.toggle('is-thin', !!thin);
-    // Zooming hides the zoom advice, having taken it — but never the reason the
+    // Zooming hides the zoom advice, having taken it -- but never the reason the
     // map is blank, nor the warning that what is on it rests on almost nothing.
     // Assigned rather than only ever set true, or the first zoom of the session
     // would take the explanation away with it for good.
@@ -436,8 +436,8 @@
 
     var g = svg.append('g');
 
-    // Context only: the land stays pale so colour means exactly one thing — the
-    // reading — but it gets a real edge, so the country reads as a shape.
+    // Context only: the land stays pale so colour means exactly one thing -- the
+    // reading -- but it gets a real edge, so the country reads as a shape.
     var ctx = g.append('g').attr('class', 'aq-states');
     ctx.selectAll('path').data(statesFeat).enter().append('path')
       .attr('d', path)
@@ -556,7 +556,7 @@
     // Thinly covered units get hatching on top, so low confidence is legible even
     // where the colour alone might still look convincing. A unit most of whose
     // monitors said nothing today is thin in exactly the same way, and gets the
-    // same mark — the reading is real, the shape it is painted over is not.
+    // same mark -- the reading is real, the shape it is painted over is not.
     layer.selectAll('path.aq-thin').data(feats.filter(function (d) {
       if (!uv[d.id]) return false;
       var m = unitMeta(level, d.id);
@@ -658,7 +658,7 @@
   function zoomToFeature(f, keepCity) {
     current.zoomState = f.properties.name;
     // At district level the readings roll up to the state, so name the state in
-    // the trail too — otherwise the crumb says Kasaragod while the rail says Kerala.
+    // the trail too -- otherwise the crumb says Kasaragod while the rail says Kerala.
     current.zoomVia = current.level === 'districts' ? (f.properties.state || null) : null;
     // A district has no series of its own, so the place becomes its state.
     current.zoomStateId = current.level === 'districts' && f.properties.state_lgd != null
@@ -670,7 +670,7 @@
     }
     // Redraw first, then animate. The other way round starts the zoom on an svg
     // that render() is about to throw away, and the transition rides off on a
-    // node that is no longer in the document — so nothing moves.
+    // node that is no longer in the document -- so nothing moves.
     render();
     zoomToBounds(view.path.bounds(f));
     drawCrumb();
@@ -696,7 +696,7 @@
   // It used to end on the feature you had clicked, so zooming into a district
   // gave "India › Punjab › Bathinda" beside a rail reading Punjab's figures:
   // the two halves of the same screen naming different places. Districts have no
-  // record of their own — the readings roll up to the state — so the state is
+  // record of their own -- the readings roll up to the state -- so the state is
   // what the numbers are, and Bathinda is where you are looking.
   function stateFeature(id) {
     for (var i = 0; i < statesFeat.length; i++) {
@@ -729,7 +729,7 @@
       if (unit && unit.state) stateId = unit.state;
     }
     // Name and destination have to be the same place, or the step reads
-    // Maharashtra and lands in Karnataka — which is what Sangli did, being
+    // Maharashtra and lands in Karnataka -- which is what Sangli did, being
     // listed under one and sitting, by its coordinates, in the other.
     //
     // The name wins, because the rail beside it says the same thing and the
@@ -739,7 +739,7 @@
     var stateFeat = null;
     if (current.city && current.city.state) {
       stateFeat = stateByName(current.city.state);
-      // A spelling the map does not know — "Orissa", say. Falling back to the
+      // A spelling the map does not know -- "Orissa", say. Falling back to the
       // coordinates here would restore the split this is here to close: a step
       // labelled one state and aimed at another. Better to offer no step.
       if (!stateFeat) stateId = null;
@@ -758,7 +758,7 @@
       });
     }
     if (current.city) parts.push({ label: current.city.name });
-    // The district trails as context — it is where the map is framed, not a
+    // The district trails as context -- it is where the map is framed, not a
     // place with readings. Not while a city is selected, though: the frame the
     // city was picked from is nothing to do with the city, and showing both gave
     // a Punjab district trailing a Tamil Nadu city as if it were one hierarchy.
@@ -802,7 +802,7 @@
         return sep + (fitTo
           ? '<button type="button" class="aq-crumb-here" aria-current="true" data-fit="1"' +
             ' title="' + esc(p.label) + '">' + esc(p.label) +
-            '<span class="aq-sr"> — fit the map to it</span></button>'
+            '<span class="aq-sr"> -- fit the map to it</span></button>'
           : '<b aria-current="true" title="' + esc(p.label) + '">' + esc(p.label) + '</b>');
       }
       // A step with nowhere to go reads as plain text, not a dead button.
@@ -904,7 +904,7 @@
     if (idx && idx.name) return idx.name;
     // zoomVia first: at district level zoomState is the district, and a district
     // is never what the readings describe. Seven states have no series folder at
-    // all, and for their districts this fallback was the only thing speaking —
+    // all, and for their districts this fallback was the only thing speaking --
     // so the rail announced "South Goa" and then had nothing to say about it.
     return current.zoomVia || current.zoomState || 'All India';
   }
@@ -923,7 +923,7 @@
   function wantedYears(key) {
     var idx = placeIndex[key];
     if (!idx || !idx.years.length) return [];
-    // Whatever window is in force, including the default one — a trailing month
+    // Whatever window is in force, including the default one -- a trailing month
     // in early January reaches back into the year before, and the rail would
     // otherwise summarise the two days that had landed since the first.
     var w = activeWindow();
@@ -939,7 +939,7 @@
     return [idx.years[idx.years.length - 1]];   // the most recent year by default
   }
 
-  // Only the years being looked at, not every year that happens to be cached —
+  // Only the years being looked at, not every year that happens to be cached --
   // otherwise scrubbing back to 2009 would leave the chart drawing a line from
   // 2009 to today across a seventeen-year hole.
   function stitch(key) {
@@ -1068,7 +1068,7 @@
         .attr('stroke', '#0f172a').attr('stroke-width', 1.5);
     }
 
-    // the current reading — hollow when there is little behind it
+    // the current reading -- hollow when there is little behind it
     if (value != null && isFinite(value)) {
       var bi = band(value, current.pollutant);
       var lo = bi === 0 ? 0 : cfg.breaks[bi - 1];
@@ -1098,7 +1098,7 @@
 
   function showRailFromMap(c) {
     var v = values[c.id];
-    ui.value.textContent = v == null ? '—' : v;
+    ui.value.textContent = v == null ? ' -- ' : v;
     ui.unit.textContent = cfg().unit;
     ui.versus.textContent = v == null ? '' : (v / cfg().naaqs).toFixed(1) + '× NAAQS';
     ui.versus.style.color = v == null ? '' : BAND_COLOUR[band(v, current.pollutant)];
@@ -1111,13 +1111,13 @@
 
   // The period everything reads when nobody has brushed one: the last thirty
   // days of the record. It used to be the calendar year on screen, which is
-  // fine in November and absurd in January — landing on a year two days old
+  // fine in November and absurd in January -- landing on a year two days old
   // gave a rail reading "2 DAYS", sparklines with two points each, and a chart
   // with nothing to draw a line between.
   var WINDOW_DAYS = 30;
   var MAX_LINE_GAP_DAYS = 3;     // further apart than this and the chart breaks the line
 
-  // CO before 2017 reads far too high at a handful of stations — a per-analyser
+  // CO before 2017 reads far too high at a handful of stations -- a per-analyser
   // calibration fault in the source, not a unit we can convert away. The call is
   // to keep the numbers and mark them, not delete them, so the chart shades this
   // stretch when CO is on and says why.
@@ -1182,7 +1182,7 @@
     var e = { span: span, days: w ? w.t.length : 0, stations: Math.round(med), peak: peak };
     e.fewDays = span > 1 && e.days < span * THIN_DAYS;
     // Thin either when the window runs well below the place's own norm, or when
-    // it rests on just a handful of monitors — the second catches the sparse
+    // it rests on just a handful of monitors -- the second catches the sparse
     // early years, where a national mean on one or two monitors slipped past
     // the ratio (its own peak was low too) and the headline stayed confident
     // while the map corner already called the day thin.
@@ -1213,7 +1213,7 @@
   // The pollutant strip doubles as a six-way comparison: once a city is chosen,
   // each tab carries that city's own sparkline and period mean.
   // The little chart in each header tab is the last running week of that place's
-  // readings — the recent trend at a glance, nothing more. The long record lives
+  // readings -- the recent trend at a glance, nothing more. The long record lives
   // in the period line chart below, not up here. It is drawn on its own few
   // days' span so those days fill the box and read as a line, rather than a dot
   // stranded in an empty frame, which is what a wide axis did to a short record.
@@ -1361,7 +1361,7 @@
     });
     var keys = Object.keys(byMonth).sort();
     // One bar stretched across the block is not a season. Say nothing until
-    // there is a shape to see — which, where the record has a hole, means the
+    // there is a shape to see -- which, where the record has a hole, means the
     // block stays away rather than implying a year made of one month.
     if (keys.length < 3) return false;
 
@@ -1407,13 +1407,13 @@
     if (w && !drawExceed(ui.exceed, w, current.pollutant)) ui.exceedBlock.hidden = true;
   }
 
-  // Nothing to say, said plainly. Returning early used to leave the whole rail —
-  // value, unit, standard, gauge, stats — describing whatever was selected
+  // Nothing to say, said plainly. Returning early used to leave the whole rail --
+  // value, unit, standard, gauge, stats -- describing whatever was selected
   // before, so switching to a pollutant this period has no readings for left
   // PM2.5's mean sitting under a CO tab, in the wrong unit, against the wrong
   // standard. Two clicks from the landing view.
   function blankRail() {
-    ui.value.textContent = '—';
+    ui.value.textContent = ' -- ';
     ui.unit.textContent = cfg().unit;
     ui.versus.textContent = '';
     ui.versus.style.color = '';
@@ -1422,7 +1422,7 @@
     drawStats([]);
     // The hour-by-month grid stays: it is this pollutant's own long-run shape,
     // not a figure for the period, so it is not stale here. (drawRailCycles owns
-    // that block and re-shows it regardless — saying otherwise here would only
+    // that block and re-shows it regardless -- saying otherwise here would only
     // mislead the next reader.)
     ui.exceedBlock.hidden = true;
     railSpan = '';
@@ -1534,7 +1534,7 @@
     }
 
     // One path per unbroken run, rather than one path with gaps in it. The
-    // record has holes — whole months where a source went quiet — and a line
+    // record has holes -- whole months where a source went quiet -- and a line
     // drawn straight over one reads as a measurement rather than as the absence
     // of any. Split into runs instead of marking points undefined, because that
     // drops the first reading after every break; a run of one gets a dot, or it
@@ -1724,7 +1724,7 @@
   //  Download dialog
   // ---------------------------------------------------------------------------
   // Two questions only: which area, and what a row stands for inside it. The
-  // second depends on the first — inside one city the only thing below is a
+  // second depends on the first -- inside one city the only thing below is a
   // monitor, so there is nothing to ask and the control disappears.
   // The level you picked at is itself a valid row, once more than one thing can
   // be picked: three states as three daily rows is a real thing to want.
@@ -2144,14 +2144,14 @@
     current.day = day;
     // A brushed range belongs to the period you brushed it in, and carrying it
     // along as you scrub leaves the rail describing one year and the map
-    // another. Stepping a day within it is not leaving it, though — nudging with
+    // another. Stepping a day within it is not leaving it, though -- nudging with
     // the arrows should not throw away a selection you are still inside.
     if (current.range && (day < current.range[0] || day > current.range[1])) {
       current.range = null;
     }
     updateWhen();
     updateHint();
-    // Also when the year is the same but its readings are not in hand — after a
+    // Also when the year is the same but its readings are not in hand -- after a
     // failed fetch, staying in that year would otherwise leave the map bare and
     // the apology on screen with nothing ever trying again.
     if (year !== wasYear || !dailyCache[current.pollutant + '-' + year]) {
@@ -2187,7 +2187,7 @@
     }
     // Always, not only when the year changes. The period summarised beside the
     // map is now the thirty days ending on this day, so moving a day within a
-    // year moves it too — and the rail sat frozen on the old one.
+    // year moves it too -- and the rail sat frozen on the old one.
     refreshPlace();
   }
 
@@ -2208,7 +2208,7 @@
     if (!current.day) { setDay(s.t[s.t.length - 1]); return; }
     var i = s.t.indexOf(current.day);
     if (i === -1) {
-      // The day is not in this pollutant's record — which is exactly when the
+      // The day is not in this pollutant's record -- which is exactly when the
       // map is blank and someone is pressing an arrow to get off it. Step to the
       // nearest day it does have, rather than refusing to move.
       var at = 0;
@@ -2286,8 +2286,8 @@
   }
   window.addEventListener('resize', redraw);
 
-  // The stage can start at zero width — a hidden tab, a collapsed pane, a panel
-  // that opens later — in which case there is nothing to draw yet. Watch for it
+  // The stage can start at zero width -- a hidden tab, a collapsed pane, a panel
+  // that opens later -- in which case there is nothing to draw yet. Watch for it
   // gaining size and draw then, instead of leaving the map blank.
   if (window.ResizeObserver) {
     var seen = 0;
@@ -2315,8 +2315,8 @@
       x.classList.toggle('is-on', on);
       x.setAttribute('aria-selected', on ? 'true' : 'false');
     });
-    // The rail's figures are already in hand — the place's series carries every
-    // pollutant — so repaint it at once rather than leaving the old one's mean,
+    // The rail's figures are already in hand -- the place's series carries every
+    // pollutant -- so repaint it at once rather than leaving the old one's mean,
     // unit and standard sitting under the new one's tab for the length of a
     // fetch. The map does need the new matrix, so it clears until that lands.
     var pollSeq = ++daySeq;
@@ -2443,7 +2443,7 @@
       render();
       refreshPlace();
       // Open on the newest day we hold rather than on the live hour. The hour is
-      // a partial sweep — mid-collection it covers a third of the network — and
+      // a partial sweep -- mid-collection it covers a third of the network -- and
       // it left the map describing one hour while the rail beside it described a
       // period, with neither agreeing on how much of India was being measured.
       //

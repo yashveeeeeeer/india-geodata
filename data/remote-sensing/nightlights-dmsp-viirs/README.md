@@ -13,8 +13,8 @@ Two published datasets do this, in opposite directions. This panel puts both sid
 
 ## Which one to use
 
-- **`viirs_like`** — finer, no ceiling, and it reaches 2025. From 2013 it follows real VIIRS closely. But 1992–2012 are model estimates of what VIIRS would have seen, not measurements, and they break sharply from 2013 (see below).
-- **`dmsp_like`** — the years up to 2013 are real observations. But it is coarse, bright city centres hit the 63 ceiling, so growth in big cities is understated, and the converted years from 2014 jump around more from year to year.
+- **`viirs_like`** -- finer, no ceiling, and it reaches 2025. From 2013 it follows real VIIRS closely. But 1992–2012 are model estimates of what VIIRS would have seen, not measurements, and they break sharply from 2013 (see below).
+- **`dmsp_like`** -- the years up to 2013 are real observations. But it is coarse, bright city centres hit the 63 ceiling, so growth in big cities is understated, and the converted years from 2014 jump around more from year to year.
 
 For a panel that is mostly 2013 or later, `viirs_like` is the better main series. Either way, run results in both, and treat anything that rests on the years before 2013 at district level with care.
 
@@ -28,13 +28,13 @@ For a panel that is mostly 2013 or later, `viirs_like` is the better main series
 
 | Column | Type | Description |
 |--------|------|-------------|
-| `district_id` | integer | Census 2011 district code — same as the [VIIRS panel](../nightlights/), so the two join directly |
+| `district_id` | integer | Census 2011 district code -- same as the [VIIRS panel](../nightlights/), so the two join directly |
 | `district_name` | string | District name |
 | `state_name` | string | State or Union Territory |
 | `year` | integer | 1992–2025 |
 | `dmsp_like_source` | string | `dmsp` (1992–2013) or `viirs_converted` (2014 on) |
 | `dmsp_like_sum` | integer | Sum of digital numbers over all the district's pixels |
-| `dmsp_like_sum_gt7` | integer | Sum over pixels **above 7** only — use this one for trends (see notes) |
+| `dmsp_like_sum_gt7` | integer | Sum over pixels **above 7** only -- use this one for trends (see notes) |
 | `dmsp_like_mean` | float | Mean digital number per pixel |
 | `dmsp_like_max` | integer | Brightest pixel. The top of the scale (59–63, depending on the satellite) means saturated |
 | `dmsp_like_lit_share_gt7` | float | Share of the district's pixels above 7 |
@@ -88,8 +88,8 @@ This downloads the source rasters (~4.4 GB) into `.cache/ntl/` (or `--cache DIR`
 
 If you use this panel, please cite the two source datasets:
 
-- Li, X., Zhou, Y., Zhao, M., & Zhao, X. (2020). A harmonized global nighttime light dataset 1992–2018. *Scientific Data*, 7, 168. https://doi.org/10.1038/s41597-020-0510-y — data: figshare, version 10 (1992–2024), https://doi.org/10.6084/m9.figshare.9828827.v10
-- Chen, Z., Yu, B., Yang, C., Zhou, Y., Yao, S., Qian, X., Wang, C., Wu, B., & Wu, J. (2021). An extended time series (2000–2018) of global NPP-VIIRS-like nighttime light data from a cross-sensor calibration. *Earth System Science Data*, 13, 889–906. https://doi.org/10.5194/essd-13-889-2021 — Version 2 (1992–2025) described in *Journal of Remote Sensing* (2026), https://doi.org/10.34133/remotesensing.0874 — data: Harvard Dataverse, https://doi.org/10.7910/DVN/YGIVCD
+- Li, X., Zhou, Y., Zhao, M., & Zhao, X. (2020). A harmonized global nighttime light dataset 1992–2018. *Scientific Data*, 7, 168. https://doi.org/10.1038/s41597-020-0510-y -- data: figshare, version 10 (1992–2024), https://doi.org/10.6084/m9.figshare.9828827.v10
+- Chen, Z., Yu, B., Yang, C., Zhou, Y., Yao, S., Qian, X., Wang, C., Wu, B., & Wu, J. (2021). An extended time series (2000–2018) of global NPP-VIIRS-like nighttime light data from a cross-sensor calibration. *Earth System Science Data*, 13, 889–906. https://doi.org/10.5194/essd-13-889-2021 -- Version 2 (1992–2025) described in *Journal of Remote Sensing* (2026), https://doi.org/10.34133/remotesensing.0874 -- data: Harvard Dataverse, https://doi.org/10.7910/DVN/YGIVCD
 
 District boundaries: [DataMeet](https://github.com/datameet/maps), Census 2011.
 

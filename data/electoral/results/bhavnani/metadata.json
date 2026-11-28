@@ -1,7 +1,7 @@
 {
   "name": "electoral-results-bhavnani",
-  "title": "Historical Election Results — Bhavnani, 1977–2015",
-  "description": "Candidate-level results for India's national and state legislatures from the India National and State Election Dataset. Includes separate national and state files with documentation.",
+  "title": "Historical Election Results -- Bhavnani, 1977–2015",
+  "description": "Historical national and state election winners joined to compatible constituency boundaries, with Bhavnani’s original Stata files.",
   "category": "electoral",
   "dataset_kind": "election-results",
   "level": "constituency",
@@ -18,15 +18,16 @@
     }
   ],
   "license": {
-    "id": "CC0-1.0",
-    "name": "CC0 1.0 Universal",
-    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    "id": "Varies by component",
+    "name": "Result source and boundary component terms",
+    "url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/GIS.md"
   },
   "formats": [
+    "zip",
     "dta",
     "pdf"
   ],
-  "coordinate_system": null,
+  "coordinate_system": "EPSG:4326 for GIS package; source files vary",
   "storage": {
     "repo_files": false,
     "release_tag": "electoral-results-bhavnani-2026-11-28"
@@ -34,7 +35,7 @@
   "guide_url": "/electoral/results/#electoral-results-bhavnani",
   "checked_on": "2026-11-28",
   "citation": "Bhavnani, Rikhil R., 2014, India National and State Election Dataset, https://doi.org/10.7910/DVN/26526, Harvard Dataverse, V4.",
-  "geographic_status": "Tables — no geometry",
+  "geographic_status": "Constituency polygons with winners",
   "row_unit": "See each file; source tables are not necessarily winners-only",
   "limitations": [
     "National file v2 ends in 2014; state file v3 ends in 2015. By-elections are excluded.",
@@ -43,11 +44,36 @@
     "No geometry or explicit winner flag is supplied; these are candidate-level records."
   ],
   "collection_id": "bhavnani",
-  "terms_summary": "The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author citation and dataset DOI as requested by Dataverse community norms. Original Stata and PDF bytes are unchanged; only the download filenames have been shortened.",
+  "terms_summary": "The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author citation and dataset DOI as requested by Dataverse community norms. Original Stata and PDF bytes are unchanged; only the download filenames have been shortened. Joined boundaries retain their own attribution, share-alike and research/non-commercial terms, as applicable. See GIS.md for component credits and licences.",
   "source_snapshot": "2026-11-28",
-  "guide_label": "Choose files & download",
+  "guide_label": "Choose GIS data & download",
   "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/bhavnani/metadata.json",
   "files": [
+    {
+      "id": "bhavnani-gis",
+      "filename": "bhavnani-electoral-gis.zip",
+      "label": "Constituency winners and boundaries",
+      "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
+      "coverage_note": "25,386 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+      "download_kind": "GIS data",
+      "derived": true,
+      "election_type": "Lok Sabha & Vidhan Sabha",
+      "edition": "1977–2015",
+      "region": "India",
+      "format": "zip",
+      "coordinate_system": "EPSG:4326",
+      "row_count": 25386,
+      "row_unit": "matched constituency election winner",
+      "size_bytes": 252674016,
+      "size": "241.0 MB",
+      "sha256": "20d803b983fa0c6402327e493bf0649dd37c616f4477a8400b03c9445267f758",
+      "storage": "release",
+      "release_tag": "electoral-gis-2026-11-28",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/bhavnani-electoral-gis.zip",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/gis-audit.json",
+      "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/GIS.md",
+      "checked_on": "2026-11-28"
+    },
     {
       "filename": "bhavnani-national-v2.dta",
       "original_filename": "Bhavnani India national election dataset v 2.0.dta",
@@ -55,10 +81,10 @@
       "size_bytes": 16080570,
       "sha256": "4c15e5357057d321d020f50273257517bce1b3d332885ea99f78d00e79f67055",
       "id": "bhavnani-1",
-      "label": "National election candidates — Stata v2",
+      "label": "National election candidates -- Stata v2",
       "election_type": "Lok Sabha",
-      "edition": "1977–2014 — national file v2",
-      "region": "India — source coverage",
+      "edition": "1977–2014 -- national file v2",
+      "region": "India -- source coverage",
       "format": "dta",
       "storage": "release",
       "release_tag": "electoral-results-bhavnani-2026-11-28",
@@ -66,7 +92,7 @@
       "checked_on": "2026-11-28",
       "coordinate_system": null,
       "row_unit": "candidate or NOTA per constituency contest",
-      "description": "National election candidates — Stata v2",
+      "description": "National election candidates -- Stata v2",
       "row_count": 73081,
       "columns": [
         "st_name",
@@ -94,7 +120,9 @@
         "2009",
         "2014"
       ],
-      "size": "15.3 MB"
+      "size": "15.3 MB",
+      "download_kind": "Original data",
+      "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
       "filename": "bhavnani-state-v3.dta",
@@ -103,10 +131,10 @@
       "size_bytes": 72662460,
       "sha256": "1ab0d6949e216e8f837b9a371ecf9f2f8372789e1f6245a88673fce883a11412",
       "id": "bhavnani-2",
-      "label": "State election candidates — Stata v3",
+      "label": "State election candidates -- Stata v3",
       "election_type": "Vidhan Sabha",
-      "edition": "1977–2015 — state file v3",
-      "region": "India — source coverage",
+      "edition": "1977–2015 -- state file v3",
+      "region": "India -- source coverage",
       "format": "dta",
       "storage": "release",
       "release_tag": "electoral-results-bhavnani-2026-11-28",
@@ -114,7 +142,7 @@
       "checked_on": "2026-11-28",
       "coordinate_system": null,
       "row_unit": "candidate or NOTA per constituency contest",
-      "description": "State election candidates — Stata v3",
+      "description": "State election candidates -- Stata v3",
       "row_count": 327294,
       "columns": [
         "st_name",
@@ -168,7 +196,9 @@
         "2014.0",
         "2015.0"
       ],
-      "size": "69.3 MB"
+      "size": "69.3 MB",
+      "download_kind": "Original data",
+      "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
       "filename": "bhavnani-codebook-v2.pdf",
@@ -177,10 +207,10 @@
       "size_bytes": 73177,
       "sha256": "01ca1b0237526b67bcf7547f11e22b2f6fb00664dd497172288c8d29b128f3cc",
       "id": "bhavnani-3",
-      "label": "Dataset documentation — PDF",
+      "label": "Dataset documentation -- PDF",
       "election_type": "Documentation",
       "edition": "Codebook v2",
-      "region": "India — source coverage",
+      "region": "India -- source coverage",
       "format": "pdf",
       "storage": "release",
       "release_tag": "electoral-results-bhavnani-2026-11-28",
@@ -188,10 +218,44 @@
       "checked_on": "2026-11-28",
       "coordinate_system": null,
       "row_unit": null,
-      "description": "Dataset documentation — PDF",
-      "size": "71.5 KB"
+      "description": "Dataset documentation -- PDF",
+      "size": "71.5 KB",
+      "download_kind": "Original data",
+      "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   ],
   "source_version": "Harvard Dataverse V4; national v2, state v3, documentation v2",
-  "join_guidance": "Match st_name, year and pc_no or ac_no to the appropriate historical boundary edition. Retain fractional years for repeat elections and consult the codebook before identifying winners."
+  "join_guidance": "Match st_name, year and pc_no or ac_no to the appropriate historical boundary edition. Retain fractional years for repeat elections and consult the codebook before identifying winners.",
+  "credit_short": "Rikhil R. Bhavnani",
+  "gis": {
+    "file_id": "bhavnani-gis",
+    "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/gis-audit.json",
+    "coverage_note": "25,386 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+    "boundary_sources": [
+      {
+        "edition": "ac-2014",
+        "source": "https://doi.org/10.4119/unibi/2674065",
+        "license": "CC BY-NC-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+      },
+      {
+        "edition": "ac-pre2008",
+        "source": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+        "license": "Research use with credit to Sandip Sukhtankar and Manasa Patnam",
+        "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data"
+      },
+      {
+        "edition": "pc-2019",
+        "source": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+        "license": "CC BY-SA 2.5 India",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/"
+      }
+    ]
+  },
+  "source_license": {
+    "id": "CC0-1.0",
+    "name": "CC0 1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_terms_summary": "The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author citation and dataset DOI as requested by Dataverse community norms. Original Stata and PDF bytes are unchanged; only the download filenames have been shortened."
 }

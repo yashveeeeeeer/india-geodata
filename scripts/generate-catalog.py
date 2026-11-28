@@ -75,7 +75,7 @@ def fetch_release_assets(release_tag):
         _release_cache[release_tag] = assets
         return assets
     except FileNotFoundError:
-        print("WARNING: gh CLI not found — release assets will not be fetched.", file=sys.stderr)
+        print("WARNING: gh CLI not found -- release assets will not be fetched.", file=sys.stderr)
         _release_cache[release_tag] = []
         return []
     except subprocess.TimeoutExpired:
@@ -209,12 +209,12 @@ def build_file_list(metadata, dataset_dir, dataset_rel_path):
             result.append(entry)
         return result
 
-    # No files in metadata — scan the directory first
+    # No files in metadata -- scan the directory first
     local_files = scan_directory_files(dataset_dir, dataset_rel_path)
     if local_files:
         return local_files
 
-    # No local data files either — try fetching from GitHub Releases
+    # No local data files either -- try fetching from GitHub Releases
     if release_tag:
         assets = fetch_release_assets(release_tag)
         if assets:

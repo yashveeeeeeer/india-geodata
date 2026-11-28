@@ -30,7 +30,7 @@ import geopandas as gpd
 import pandas as pd
 from shapely.geometry import Point
 
-EQUAL_AREA = "EPSG:6933"          # metres, equal area — required for area shares
+EQUAL_AREA = "EPSG:6933"          # metres, equal area -- required for area shares
 WGS84 = "EPSG:4326"
 
 # The source and the boundary file spell a handful of units differently.
@@ -92,7 +92,7 @@ def decode_topology(path, obj_name):
 
 def coverage_for(units, key_field, points, reach, label_field="name"):
     """Per unit: monitors inside it, and the share of its area within reach of any
-    monitor — including monitors just outside the border, which still inform it."""
+    monitor -- including monitors just outside the border, which still inform it."""
     out = {}
     for _, u in units.iterrows():
         geom = u.geometry
@@ -115,7 +115,7 @@ def disagreements(pts, placed, states, slack_km):
 
     Every city and station arrives with a state name from the source and a state
     of its own implied by its coordinates. When those two disagree the dot is
-    drawn in the wrong state, and — the part nobody sees — its readings are added
+    drawn in the wrong state, and -- the part nobody sees -- its readings are added
     to the wrong state's average while every label on the page still says
     otherwise. Borders here are generalised and a few monitors genuinely stand on
     one, so a point a few hundred metres outside its own state is noise; further
@@ -206,7 +206,7 @@ def main():
     print(f"  {placed} of {len(cities)} cities placed in a state")
 
     # Stations are placed individually too. A city point is the mean of its
-    # monitors, so for a city spanning several districts — Delhi covers eleven —
+    # monitors, so for a city spanning several districts -- Delhi covers eleven --
     # the centroid lands in one of them and the rest would look unmonitored.
     spts = gpd.GeoDataFrame(
         pd.DataFrame(stations),

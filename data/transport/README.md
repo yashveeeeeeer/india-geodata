@@ -10,7 +10,7 @@ Transport infrastructure geospatial datasets for India.
 
 ## Sources
 
-- **Humanitarian OpenStreetMap Team (HOT)** — https://data.humdata.org/
+- **Humanitarian OpenStreetMap Team (HOT)** -- https://data.humdata.org/
 
 ## License
 

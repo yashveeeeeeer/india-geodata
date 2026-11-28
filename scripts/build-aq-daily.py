@@ -2,7 +2,7 @@
 """Build per-day, per-monitor matrices so the map can scrub through history.
 
 The series files answer "one city, every day", which is what the chart needs. The
-map needs the opposite — "one day, every monitor" — and loading 237 city files to
+map needs the opposite -- "one day, every monitor" -- and loading 237 city files to
 draw a single day would be absurd.
 
 These are keyed by monitor, not city, deliberately: the page aggregates monitors

@@ -26,7 +26,7 @@ gh release download remote-sensing/population-density --repo yashveeeeeeer/india
 
 ## Sources
 
-- **WorldPop** — https://hub.worldpop.org/geodata/summary?id=41746 (University of Southampton)
+- **WorldPop** -- https://hub.worldpop.org/geodata/summary?id=41746 (University of Southampton)
 
 ## License
 

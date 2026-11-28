@@ -3,13 +3,13 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Data validation](https://img.shields.io/badge/metadata-validated-brightgreen.svg)](.github/workflows/validate-metadata.yml)
 
-A unified, structured collection of India's geospatial data and geographically linked datasets — administrative boundaries, electoral maps and results, census geometries, environmental zones, water resources, infrastructure networks, healthcare, education, urban municipal data, and more. Reuse terms are recorded for each source.
+A unified, structured collection of India's geospatial data and geographically linked datasets -- administrative boundaries, electoral maps and results, census geometries, environmental zones, water resources, infrastructure networks, healthcare, education, urban municipal data, and more. Reuse terms are recorded for each source.
 
 Browse and download at **[india-geodata](https://yashveeeeeeer.github.io/india-geodata)**
 
 ---
 
-## India Map Maker — free online map maker for India
+## India Map Maker -- free online map maker for India
 
 **[Open the map maker](https://yashveeeeeeer.github.io/india-geodata/maps/)** · paste a spreadsheet, get a coloured map. No sign-up, no watermark, nothing is uploaded.
 
@@ -128,7 +128,7 @@ This repository consolidates data from the following open-data projects and gove
 | [datameet/maps](https://github.com/datameet/maps) | DataMeet | Varies; electoral AC: CC BY 2.5 India, PC: CC BY-SA 2.5 India; simplified PC: CC0 | Country, State, District, Constituency boundaries, SOI index maps |
 | [datameet/pmgsy-geosadak](https://github.com/datameet/pmgsy-geosadak) | DataMeet | India OGL | Rural road network and habitation data |
 | [datameet/landuse_maps](https://github.com/datameet/landuse_maps) | DataMeet | CC-BY-SA 2.5 | Land use classification maps |
-| [datameet/INDIA_PINCODES](https://github.com/datameet/INDIA_PINCODES) | DataMeet | — | Postal code boundaries |
+| [datameet/INDIA_PINCODES](https://github.com/datameet/INDIA_PINCODES) | DataMeet | -- | Postal code boundaries |
 | [datameet/Municipal_Spatial_Data](https://github.com/datameet/Municipal_Spatial_Data) | DataMeet | CC BY 4.0 | Municipal ward boundaries for 28 cities |
 | [NOAA VIIRS DNB](https://eogdata.mines.edu/products/vnl/) | NOAA / EOG | Public domain | Nighttime light satellite imagery |
 | [india-district-nightlights-viirs](https://github.com/yashveeeeeeer/india-district-nightlights-viirs) | yashveeeeeeer | MIT | District-level nightlight statistics pipeline |
@@ -136,12 +136,12 @@ This repository consolidates data from the following open-data projects and gove
 | [Chen et al. NPP-VIIRS-like](https://doi.org/10.7910/DVN/YGIVCD) | Chen, Yu et al. | CC0 1.0 | Nighttime lights 1992–2025 on the VIIRS scale |
 | [SHRUG](https://www.devdatalab.org/shrug) | Development Data Lab | CC BY-NC-SA 4.0 | Socioeconomic data for 500K+ villages (external link) |
 | [indian_transport](https://github.com/ramSeraph/indian_transport) | ramSeraph | CC0 1.0 / ODbL / GODL | Roads (SOI, NIC, PMGSY, MoRTH, Urban, ML), Railways, Inland Waterways |
-| [INDIAN-SHAPEFILES](https://github.com/datta07/INDIAN-SHAPEFILES) | datta07 | — | Energy plants, Police stations, Railways, National highways (GeoJSON) |
+| [INDIAN-SHAPEFILES](https://github.com/datta07/INDIAN-SHAPEFILES) | datta07 | -- | Energy plants, Police stations, Railways, National highways (GeoJSON) |
 | [indian_water_features](https://github.com/ramSeraph/indian_water_features) | ramSeraph | CC0 1.0 / GODL | Rivers, Streams, Water Bodies, Watersheds, Irrigation, Wetlands, Water Body Census |
 | [india_health_facilities](https://github.com/planemad/india_health_facilities) | planemad | India OGL | NIC HealthGIS public health facility locations |
 | [Humanitarian OpenStreetMap (HOT)](https://data.humdata.org/) | HDX / OSM | ODbL | Airports, Education facilities (OpenStreetMap exports) |
 | [WorldPop](https://hub.worldpop.org/) | Univ. of Southampton | CC BY 4.0 | Gridded population density (1 km, 2020) |
-| [FAO DSMW](https://data.apps.fao.org/map/catalog/srv/search?keyword=DSMW) | FAO / UNESCO | FAO Open | Digital Soil Map of the World — soil classification polygons |
+| [FAO DSMW](https://data.apps.fao.org/map/catalog/srv/search?keyword=DSMW) | FAO / UNESCO | FAO Open | Digital Soil Map of the World -- soil classification polygons |
 | [India Flood Inventory](https://github.com/hydrosenselab/India-Flood-Inventory) | HydroSense Lab, IIT Delhi | CC BY 4.0 | Multi-source flood event polygons (1960s–2020) |
 | [India Flood Atlas](https://github.com/wcl-iitgn/india-flood-atlas-data) | Water and Climate Lab, IIT Gandhinagar | CC BY 4.0 | District/state/subbasin flood statistics (1901–2020) |
 | [indian_buildings](https://github.com/ramSeraph/indian_buildings) | ramSeraph | CC0 1.0 | Urban building footprints (AMRUT, GSDL, VEDAS) |

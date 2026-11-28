@@ -1,6 +1,6 @@
 # Irrigation Infrastructure
 
-Point, line, and polygon geometries of irrigation infrastructure across India — canals, dams, aqueducts, siphons, sluices, weirs, wells, tube wells, hand pumps, and WRIS anicuts from Survey of India, BharatMaps, and WRIS.
+Point, line, and polygon geometries of irrigation infrastructure across India -- canals, dams, aqueducts, siphons, sluices, weirs, wells, tube wells, hand pumps, and WRIS anicuts from Survey of India, BharatMaps, and WRIS.
 
 All files are distributed via GitHub Releases.
 
@@ -50,9 +50,9 @@ gh release download water/irrigation --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **Survey of India** — https://indiamaps.gov.in/
-- **PM GatiShakti (BharatMaps)** — https://bharatmaps.gov.in/
-- **India-WRIS** — https://indiawris.gov.in/
+- **Survey of India** -- https://indiamaps.gov.in/
+- **PM GatiShakti (BharatMaps)** -- https://bharatmaps.gov.in/
+- **India-WRIS** -- https://indiawris.gov.in/
 
 ## License
 

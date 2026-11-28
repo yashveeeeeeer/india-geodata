@@ -25,9 +25,9 @@ gh release download infra/ml-roads --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **Microsoft Road Detections** — https://github.com/microsoft/RoadDetections
-- **Facebook MapWithAI** — https://github.com/facebookmicrosites/Open-Mapping-At-Facebook
-- **indian_transport** by ramSeraph — https://github.com/ramSeraph/indian_transport
+- **Microsoft Road Detections** -- https://github.com/microsoft/RoadDetections
+- **Facebook MapWithAI** -- https://github.com/facebookmicrosites/Open-Mapping-At-Facebook
+- **indian_transport** by ramSeraph -- https://github.com/ramSeraph/indian_transport
 
 ## License
 

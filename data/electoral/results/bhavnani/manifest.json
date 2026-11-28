@@ -3,16 +3,41 @@
   "release_tag": "electoral-results-bhavnani-2026-11-28",
   "files": [
     {
+      "id": "bhavnani-gis",
+      "filename": "bhavnani-electoral-gis.zip",
+      "label": "Constituency winners and boundaries",
+      "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
+      "coverage_note": "25,386 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+      "download_kind": "GIS data",
+      "derived": true,
+      "election_type": "Lok Sabha & Vidhan Sabha",
+      "edition": "1977–2015",
+      "region": "India",
+      "format": "zip",
+      "coordinate_system": "EPSG:4326",
+      "row_count": 25386,
+      "row_unit": "matched constituency election winner",
+      "size_bytes": 252674016,
+      "size": "241.0 MB",
+      "sha256": "20d803b983fa0c6402327e493bf0649dd37c616f4477a8400b03c9445267f758",
+      "storage": "release",
+      "release_tag": "electoral-gis-2026-11-28",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/bhavnani-electoral-gis.zip",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/gis-audit.json",
+      "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/GIS.md",
+      "checked_on": "2026-11-28"
+    },
+    {
       "filename": "bhavnani-national-v2.dta",
       "original_filename": "Bhavnani India national election dataset v 2.0.dta",
       "source_url": "https://dataverse.harvard.edu/api/access/datafile/:persistentId?persistentId=doi:10.7910/DVN/26526/HBE7JL&format=original",
       "size_bytes": 16080570,
       "sha256": "4c15e5357057d321d020f50273257517bce1b3d332885ea99f78d00e79f67055",
       "id": "bhavnani-1",
-      "label": "National election candidates — Stata v2",
+      "label": "National election candidates -- Stata v2",
       "election_type": "Lok Sabha",
-      "edition": "1977–2014 — national file v2",
-      "region": "India — source coverage",
+      "edition": "1977–2014 -- national file v2",
+      "region": "India -- source coverage",
       "format": "dta",
       "storage": "release",
       "release_tag": "electoral-results-bhavnani-2026-11-28",
@@ -20,7 +45,7 @@
       "checked_on": "2026-11-28",
       "coordinate_system": null,
       "row_unit": "candidate or NOTA per constituency contest",
-      "description": "National election candidates — Stata v2",
+      "description": "National election candidates -- Stata v2",
       "row_count": 73081,
       "columns": [
         "st_name",
@@ -48,7 +73,9 @@
         "2009",
         "2014"
       ],
-      "size": "15.3 MB"
+      "size": "15.3 MB",
+      "download_kind": "Original data",
+      "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
       "filename": "bhavnani-state-v3.dta",
@@ -57,10 +84,10 @@
       "size_bytes": 72662460,
       "sha256": "1ab0d6949e216e8f837b9a371ecf9f2f8372789e1f6245a88673fce883a11412",
       "id": "bhavnani-2",
-      "label": "State election candidates — Stata v3",
+      "label": "State election candidates -- Stata v3",
       "election_type": "Vidhan Sabha",
-      "edition": "1977–2015 — state file v3",
-      "region": "India — source coverage",
+      "edition": "1977–2015 -- state file v3",
+      "region": "India -- source coverage",
       "format": "dta",
       "storage": "release",
       "release_tag": "electoral-results-bhavnani-2026-11-28",
@@ -68,7 +95,7 @@
       "checked_on": "2026-11-28",
       "coordinate_system": null,
       "row_unit": "candidate or NOTA per constituency contest",
-      "description": "State election candidates — Stata v3",
+      "description": "State election candidates -- Stata v3",
       "row_count": 327294,
       "columns": [
         "st_name",
@@ -122,7 +149,9 @@
         "2014.0",
         "2015.0"
       ],
-      "size": "69.3 MB"
+      "size": "69.3 MB",
+      "download_kind": "Original data",
+      "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
       "filename": "bhavnani-codebook-v2.pdf",
@@ -131,10 +160,10 @@
       "size_bytes": 73177,
       "sha256": "01ca1b0237526b67bcf7547f11e22b2f6fb00664dd497172288c8d29b128f3cc",
       "id": "bhavnani-3",
-      "label": "Dataset documentation — PDF",
+      "label": "Dataset documentation -- PDF",
       "election_type": "Documentation",
       "edition": "Codebook v2",
-      "region": "India — source coverage",
+      "region": "India -- source coverage",
       "format": "pdf",
       "storage": "release",
       "release_tag": "electoral-results-bhavnani-2026-11-28",
@@ -142,8 +171,10 @@
       "checked_on": "2026-11-28",
       "coordinate_system": null,
       "row_unit": null,
-      "description": "Dataset documentation — PDF",
-      "size": "71.5 KB"
+      "description": "Dataset documentation -- PDF",
+      "size": "71.5 KB",
+      "download_kind": "Original data",
+      "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   ]
 }

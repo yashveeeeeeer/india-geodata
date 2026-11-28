@@ -4,7 +4,7 @@
 data.gov.in resource 3b01bcb8 is titled "Real time Air Quality *Index*", and
 that is exactly what it reports: `avg_value` is the pollutant's AQI sub-index,
 not the concentration. Stored as-is it sits on a different scale from the
-seventeen years of concentrations behind it — CO comes out about forty-five
+seventeen years of concentrations behind it -- CO comes out about forty-five
 times too high, so the map paints the whole country red.
 
 Checked against the archive, median across ~180 cities for the same September:
@@ -25,7 +25,7 @@ interpolation run backwards. CPCB's own table starts each band one unit above
 the last; this uses the continuous form instead, which is monotone, invertible
 and within an index point of the published numbers.
 
-Concentrations are µg/m³, except CO in mg/m³ — the units the page already uses.
+Concentrations are µg/m³, except CO in mg/m³ -- the units the page already uses.
 Above 500 the scale has no defined top, so the last band's slope carries on.
 """
 
@@ -48,7 +48,7 @@ def check_covered(pollutants):
     missing = sorted(set(pollutants) - set(SCALE))
     if missing:
         raise KeyError("no AQI breakpoints for " + ", ".join(missing) +
-                       " — add them to SCALE in scripts/aqi_scale.py")
+                       " -- add them to SCALE in scripts/aqi_scale.py")
 
 
 def to_concentration(pollutant, index):

@@ -27,7 +27,6 @@
     var selected = current.downloads[Number(format.value)];
     get('Download').href = selected.url;
     get('Size').textContent = (selected.bytes / 1048576).toFixed(1) + ' MB';
-    get('Checksum').textContent = selected.sha256;
   }
   function select() {
     current = data.find(function (e) { return e.id === version.value; });
@@ -36,10 +35,7 @@
     get('Title').textContent = current.region + ' · ' + current.level + ' · ' + current.label;
     get('Vintage').textContent = current.vintage;
     get('Caution').textContent = current.caution;
-    var v = current.validation;
-    get('Counts').textContent = v.features.toLocaleString() + ' features · ' + v.unique_keys.toLocaleString() + ' unique constituency keys · ' + v.display_only_features + ' display-only areas · ' + v.invalid_geometries + ' invalid geometries. CRS: ' + v.crs + '.';
-    get('Details').textContent = current.details;
-    get('License').textContent = current.license;
+    get('License').href = current.license_url || current.source_url;
     get('Source').href = current.source_url;
     options(format, current.downloads.map(function (f, i) { return [String(i), f.format]; }));
     file();

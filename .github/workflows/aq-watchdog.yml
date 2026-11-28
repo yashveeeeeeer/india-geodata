@@ -1,8 +1,8 @@
 name: Air quality watchdog
 
 # Everything else here asks how old the published data is. That question cannot
-# tell a dead source from a dead schedule — both age the files at the same rate
-# — and it is worst exactly where it matters most: GitHub disables scheduled
+# tell a dead source from a dead schedule -- both age the files at the same rate
+# -- and it is worst exactly where it matters most: GitHub disables scheduled
 # workflows in repositories that have gone quiet, and when it does, the only
 # symptom is data getting older. The stale-data issue then blames the feed for
 # a run that never happened, and the threshold gets tightened again.
@@ -10,7 +10,7 @@ name: Air quality watchdog
 # So this asks a different question: is each scheduled air quality workflow
 # actually being run. scripts/check-aq-runs.py puts it to the Actions API, which
 # answers with the workflow's state and with its list of scheduled runs. The
-# state field settles the disabled case outright — GitHub says so in a field,
+# state field settles the disabled case outright -- GitHub says so in a field,
 # with no threshold to tune and nothing to infer.
 #
 # Two schedules feed the published data and can each die this way: the hourly
@@ -28,8 +28,8 @@ name: Air quality watchdog
 on:
   schedule:
     # Hourly, for a job that is a couple of API calls. GitHub honours only a
-    # fraction of any cron it is handed — aq-hourly.yml asks every hour and gets
-    # roughly every three — so asking often is the only way to get a useful
+    # fraction of any cron it is handed -- aq-hourly.yml asks every hour and gets
+    # roughly every three -- so asking often is the only way to get a useful
     # worst case out of a scheduler that drops most of what it is told.
     - cron: '35 * * * *'
   # And again as soon as either watched workflow finishes, which catches a run
@@ -58,7 +58,7 @@ jobs:
           - workflow: aq-hourly.yml
             label: hourly
             quiet_hours: 24
-          # Once a day, and so far honoured on both days it has had — the two
+          # Once a day, and so far honoured on both days it has had -- the two
           # scheduled starts seen are 23.9h apart. GitHub drops a fraction of
           # every cron, and a daily one gets a single chance a day to be
           # dropped, so a skipped day or two is ordinary. 96h is four times that
@@ -124,7 +124,7 @@ jobs:
             exit 0
           fi
           # Say it again, but not every hour. This can run several times an hour
-          # — on its own cron and on every workflow_run — and an outage nobody
+          # -- on its own cron and on every workflow_run -- and an outage nobody
           # has got to yet does not need another twenty copies of the same
           # paragraph. Six hours is about noise, not about noticing: the
           # noticing already happened.
@@ -132,7 +132,7 @@ jobs:
                    --jq '(.comments[-1].createdAt) // .createdAt')
           # A timestamp that is missing, will not parse, or is somehow in the
           # future falls through and comments. Erring towards saying it twice
-          # beats a date bug that silences an outage — and date reads an empty
+          # beats a date bug that silences an outage -- and date reads an empty
           # string as the present moment, which would do exactly that.
           said=0
           if [ -n "$last" ]; then
@@ -173,7 +173,7 @@ jobs:
           LABEL: ${{ matrix.label }}
         run: |
           # This is the watcher failing, not the thing it watches, and an issue
-          # saying so would be crying wolf — the pipeline may be perfectly
+          # saying so would be crying wolf -- the pipeline may be perfectly
           # well. A red run is its own notification and leaves nothing to tidy
           # up afterwards. The check retries a failing API three times before
           # it gives up, so this is not a single blip.

@@ -1,4 +1,4 @@
-# Historical Election Results — TCPD / Lok Dhaba
+# Historical Election Results -- TCPD / Lok Dhaba
 
 Historical Lok Sabha and assembly candidate results from the June 2023 TCPD archive, including parties, votes, positions and election identifiers. Parliamentary observations span 1962–2021; assembly observations span 1961–2023.
 
@@ -29,3 +29,9 @@ Ananay Agarwal, Neelesh Agrawal, Saloni Bhogale, Sudheendra Hangal, Francesca Re
 TCPD permits free non-commercial downloading, display and inclusion in other products with the required data and codebook citations. Do not imply endorsement or use TCPD trademarks. The data is supplied without warranty; use acknowledges TCPD terms. This is a source-specific agreement, not a Creative Commons licence.
 
 See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
+
+## GIS download
+
+[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/tcpd-electoral-gis.zip) (242.7 MB). 35,875 of 64,649 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.
+
+See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).

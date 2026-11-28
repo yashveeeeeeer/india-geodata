@@ -35,8 +35,8 @@ gh release download infra/soi-roads --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **Survey of India** — https://indiamaps.gov.in/
-- **indian_transport** by ramSeraph — https://github.com/ramSeraph/indian_transport
+- **Survey of India** -- https://indiamaps.gov.in/
+- **indian_transport** by ramSeraph -- https://github.com/ramSeraph/indian_transport
 
 ## License
 

@@ -28,8 +28,8 @@ Point and polygon features with properties including facility name, type (school
 
 ## Sources
 
-- **Humanitarian OpenStreetMap Team (HOT)** — https://data.humdata.org/dataset/hotosm_ind_education_facilities
+- **Humanitarian OpenStreetMap Team (HOT)** -- https://data.humdata.org/dataset/hotosm_ind_education_facilities
 
 ## License
 
-[Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/) — © OpenStreetMap contributors.
+[Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/) -- © OpenStreetMap contributors.

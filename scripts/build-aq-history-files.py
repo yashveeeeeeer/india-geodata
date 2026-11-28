@@ -2,7 +2,7 @@
 """Turn the cached history into the files the page reads, split by year.
 
 Holding every year in one file per place would mean fetching Delhi's whole record
-to draw one chart — well over half a megabyte for a page that only ever shows a
+to draw one chart -- well over half a megabyte for a page that only ever shows a
 slice of it. So each place gets a folder: a small index carrying its name, the
 years it has and its hour-by-month shape, and one file per year beside it.
 
@@ -11,7 +11,7 @@ years it has and its hour-by-month shape, and one file per year beside it.
     docs/projects/air-quality/data/series/<id>/<year>.json         that year, daily
 
 Places with nothing in a year simply have no file for it, so the early years cost
-almost nothing — in 2009 barely a dozen monitors were running.
+almost nothing -- in 2009 barely a dozen monitors were running.
 
 Usage:
     python scripts/build-aq-history-files.py [--cache .cache/aq-history]

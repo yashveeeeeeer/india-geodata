@@ -1,0 +1,41 @@
+{
+  "in-rolls": {
+    "winner_rows_traced_to_original_records": 3021,
+    "files": {
+      "AE_2023_2026.csv.gz": 2335,
+      "AE_adjourned_2016_2023.csv.gz": 5,
+      "AE_byelections_2022_2026.csv.gz": 130,
+      "GE_2024.csv.gz": 542,
+      "GE_byelections_2022_2026.csv.gz": 9
+    }
+  },
+  "eci": {
+    "winner_rows_traced_to_original_records": 542,
+    "files": {
+      "eci-lok-sabha-2024-winners-542.csv": 542
+    }
+  },
+  "tcpd": {
+    "winner_rows_traced_to_original_records": 35875,
+    "files": {
+      "All_States_AE.csv.gz": 34306,
+      "All_States_GE.csv.gz": 1569
+    }
+  },
+  "bhavnani": {
+    "winner_rows_traced_to_original_records": 25386,
+    "files": {
+      "bhavnani-national-v2.dta": 1000,
+      "bhavnani-state-v3.dta": 24386
+    }
+  },
+  "eci_inrolls_2024_crosscheck": {
+    "matched_constituencies": 542,
+    "winner_name_disagreements": 0,
+    "vote_disagreements": 0
+  },
+  "sage": {
+    "candidate_rows_verified_unchanged": 14730288,
+    "check": "Row count and two order-independent hashes of every original column; only station_id is added"
+  }
+}

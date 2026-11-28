@@ -2,7 +2,7 @@
 
 Checked 2026-11-28.
 
-- [India National and State Election Dataset](https://doi.org/10.7910/DVN/26526) — Rikhil R. Bhavnani / Harvard Dataverse; compiler and distributor.
+- [India National and State Election Dataset](https://doi.org/10.7910/DVN/26526) -- Rikhil R. Bhavnani / Harvard Dataverse; compiler and distributor.
 
 Bhavnani, Rikhil R., 2014, India National and State Election Dataset, https://doi.org/10.7910/DVN/26526, Harvard Dataverse, V4.
 

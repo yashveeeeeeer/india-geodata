@@ -29,10 +29,10 @@ gh release download infra/urban-roads --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **AMRUT** — Atal Mission for Rejuvenation and Urban Transformation
-- **Bhuvan NUIS** — National Urban Information System
-- **CDMA Telangana** — Commissioner and Director of Municipal Administration
-- **indian_transport** by ramSeraph — https://github.com/ramSeraph/indian_transport
+- **AMRUT** -- Atal Mission for Rejuvenation and Urban Transformation
+- **Bhuvan NUIS** -- National Urban Information System
+- **CDMA Telangana** -- Commissioner and Director of Municipal Administration
+- **indian_transport** by ramSeraph -- https://github.com/ramSeraph/indian_transport
 
 ## License
 

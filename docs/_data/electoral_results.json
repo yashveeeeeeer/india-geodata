@@ -3,8 +3,8 @@
   "collections": [
     {
       "name": "electoral-results-inrolls",
-      "title": "Recent Election Results — in-rolls",
-      "description": "Candidate-level results for the 2024 Lok Sabha and 20 assembly elections held from November 2023 to May 2026. Includes parties, votes, positions and margins, with separate by-election and adjourned-poll files.",
+      "title": "Recent Election Results -- in-rolls",
+      "description": "Recent election winners and parties joined to constituency boundaries, with original candidate results and by-election files.",
       "category": "electoral",
       "dataset_kind": "election-results",
       "level": "constituency",
@@ -33,14 +33,15 @@
         }
       ],
       "license": {
-        "id": "Non-commercial / source terms",
-        "name": "ECI and TCPD source-specific data terms",
-        "url": "https://github.com/in-rolls/eci_results#citation-and-terms"
+        "id": "Varies by component",
+        "name": "Result source and boundary component terms",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/GIS.md"
       },
       "formats": [
+        "zip",
         "csv.gz"
       ],
-      "coordinate_system": null,
+      "coordinate_system": "EPSG:4326 for GIS package; source files vary",
       "storage": {
         "repo_files": false,
         "release_tag": "electoral-results-in-rolls-2026-11-28"
@@ -48,7 +49,7 @@
       "guide_url": "/electoral/results/#electoral-results-inrolls",
       "checked_on": "2026-11-28",
       "citation": "Election Commission of India; in-rolls, eci_results, revision c4d63a03323898c9471bac982ab773448caadd59. Ananay Agarwal, Neelesh Agrawal, Saloni Bhogale, Sudheendra Hangal, Francesca Refsum Jensenius, Mohit Kumar, Chinmay Narayan, Basim U Nissa, Priyamvada Trivedi, and Gilles Verniers. 2021. TCPD Indian Elections Data v2.0. Trivedi Centre for Political Data, Ashoka University. Also cite TCPD Political Parties of India Dataset (TCPD-PPI), 1962–2021.",
-      "geographic_status": "Tables — no geometry",
+      "geographic_status": "Constituency polygons with winners",
       "row_unit": "See each file; source tables are not necessarily winners-only",
       "limitations": [
         "GE_2024 has 542 constituencies; Surat's uncontested result is absent.",
@@ -57,11 +58,36 @@
         "By-elections and adjourned polls are separate files; retain election-event identifiers."
       ],
       "collection_id": "in-rolls",
-      "terms_summary": "The compiler licenses its code under MIT, not the combined data. Retain ECI attribution and TCPD citations. TCPD-derived party labels and seat facts carry TCPD non-commercial terms. No endorsement is implied. Check the linked source terms before commercial use.",
+      "terms_summary": "The compiler licenses its code under MIT, not the combined data. Retain ECI attribution and TCPD citations. TCPD-derived party labels and seat facts carry TCPD non-commercial terms. No endorsement is implied. Check the linked source terms before commercial use. Joined boundaries retain their own attribution, share-alike and research/non-commercial terms, as applicable. See GIS.md for component credits and licences.",
       "source_snapshot": "2026-11-28",
-      "guide_label": "Choose files & download",
+      "guide_label": "Choose GIS data & download",
       "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/in-rolls/metadata.json",
       "files": [
+        {
+          "id": "in-rolls-gis",
+          "filename": "in-rolls-electoral-gis.zip",
+          "label": "Constituency winners and boundaries",
+          "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
+          "coverage_note": "3,021 of 3,492 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+          "download_kind": "GIS data",
+          "derived": true,
+          "election_type": "Lok Sabha & Vidhan Sabha",
+          "edition": "2016–2026",
+          "region": "India",
+          "format": "zip",
+          "coordinate_system": "EPSG:4326",
+          "row_count": 3021,
+          "row_unit": "matched constituency election winner",
+          "size_bytes": 105049359,
+          "size": "100.2 MB",
+          "sha256": "d4c706abfa100872215d918548c8bcced2126e94838a24fb73bb00d6c21a5695",
+          "storage": "release",
+          "release_tag": "electoral-gis-2026-11-28",
+          "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/in-rolls-electoral-gis.zip",
+          "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/gis-audit.json",
+          "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/GIS.md",
+          "checked_on": "2026-11-28"
+        },
         {
           "filename": "GE_2024.csv.gz",
           "source_url": "https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/GE_2024.csv.gz",
@@ -71,7 +97,7 @@
           "label": "Lok Sabha 2024 candidate results",
           "election_type": "Lok Sabha",
           "edition": "2024",
-          "region": "India — 542 reported constituencies",
+          "region": "India -- 542 reported constituencies",
           "format": "csv.gz",
           "storage": "release",
           "release_tag": "electoral-results-in-rolls-2026-11-28",
@@ -169,7 +195,9 @@
           "years_in_file": [
             "2024"
           ],
-          "size": "249.2 KB"
+          "size": "249.2 KB",
+          "download_kind": "Original data",
+          "terms_url": "https://github.com/in-rolls/eci_results#citation-and-terms"
         },
         {
           "filename": "AE_2023_2026.csv.gz",
@@ -267,7 +295,9 @@
             "2025",
             "2026"
           ],
-          "size": "1007.0 KB"
+          "size": "1007.0 KB",
+          "download_kind": "Original data",
+          "terms_url": "https://github.com/in-rolls/eci_results#citation-and-terms"
         },
         {
           "filename": "GE_byelections_2022_2026.csv.gz",
@@ -276,7 +306,7 @@
           "sha256": "c150c5ca3d1395ee9680da00e6d3641978f97767cb9e5bdd8c6b664649d46c67",
           "id": "in-rolls-3",
           "label": "Lok Sabha by-election results",
-          "election_type": "Lok Sabha — by-elections",
+          "election_type": "Lok Sabha -- by-elections",
           "edition": "2022–2026",
           "region": "Selected constituencies across 6 states",
           "format": "csv.gz",
@@ -349,7 +379,9 @@
             "2024",
             "2026"
           ],
-          "size": "4.8 KB"
+          "size": "4.8 KB",
+          "download_kind": "Original data",
+          "terms_url": "https://github.com/in-rolls/eci_results#citation-and-terms"
         },
         {
           "filename": "AE_byelections_2022_2026.csv.gz",
@@ -358,7 +390,7 @@
           "sha256": "c3a1bb3f7726cf06537cf7ab0a7fcb5c03e168d033ce98da21cfa0196e5a67f6",
           "id": "in-rolls-4",
           "label": "Assembly by-election results",
-          "election_type": "Vidhan Sabha — by-elections",
+          "election_type": "Vidhan Sabha -- by-elections",
           "edition": "2022–2026",
           "region": "Selected constituencies across 29 states/UTs",
           "format": "csv.gz",
@@ -457,7 +489,9 @@
             "2025",
             "2026"
           ],
-          "size": "59.9 KB"
+          "size": "59.9 KB",
+          "download_kind": "Original data",
+          "terms_url": "https://github.com/in-rolls/eci_results#citation-and-terms"
         },
         {
           "filename": "AE_adjourned_2016_2023.csv.gz",
@@ -466,7 +500,7 @@
           "sha256": "adc02ab8a6d618d930f3d679b2bbfc73d435c0168365d058f0b5b166203c0d12",
           "id": "in-rolls-5",
           "label": "Adjourned assembly poll results",
-          "election_type": "Vidhan Sabha — adjourned polls",
+          "election_type": "Vidhan Sabha -- adjourned polls",
           "edition": "2016–2023",
           "region": "Selected constituencies across 4 states",
           "format": "csv.gz",
@@ -539,21 +573,67 @@
             "2019.0",
             "2023.0"
           ],
-          "size": "3.1 KB"
+          "size": "3.1 KB",
+          "download_kind": "Original data",
+          "terms_url": "https://github.com/in-rolls/eci_results#citation-and-terms"
         }
       ],
       "source_revision": "c4d63a03323898c9471bac982ab773448caadd59",
-      "join_guidance": "Match state, election event, constituency number and DelimID to an appropriate boundary edition. Party names are harmonised by the compiler. Do not join different elections by constituency name alone."
+      "join_guidance": "Match state, election event, constituency number and DelimID to an appropriate boundary edition. Party names are harmonised by the compiler. Do not join different elections by constituency name alone.",
+      "credit_short": "ECI, in-rolls and TCPD",
+      "gis": {
+        "file_id": "in-rolls-gis",
+        "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/gis-audit.json",
+        "coverage_note": "3,021 of 3,492 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+        "boundary_sources": [
+          {
+            "edition": "ac-2014",
+            "source": "https://doi.org/10.4119/unibi/2674065",
+            "license": "CC BY-NC-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+          },
+          {
+            "edition": "ac-jk2022",
+            "source": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+            "license": "Unlicense (Shijith P. K.)",
+            "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE"
+          },
+          {
+            "edition": "ac-sikkim2024",
+            "source": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+            "license": "Unlicense (Shijith P. K.)",
+            "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE"
+          },
+          {
+            "edition": "pc-2019",
+            "source": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+            "license": "CC BY-SA 2.5 India",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/"
+          },
+          {
+            "edition": "pc-2024",
+            "source": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+            "license": "DataMeet CC BY-SA 2.5 India base + Unlicense supplements",
+            "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE"
+          }
+        ]
+      },
+      "source_license": {
+        "id": "Non-commercial / source terms",
+        "name": "ECI and TCPD source-specific data terms",
+        "url": "https://github.com/in-rolls/eci_results#citation-and-terms"
+      },
+      "source_terms_summary": "The compiler licenses its code under MIT, not the combined data. Retain ECI attribution and TCPD citations. TCPD-derived party labels and seat facts carry TCPD non-commercial terms. No endorsement is implied. Check the linked source terms before commercial use."
     },
     {
       "name": "electoral-results-eci",
-      "title": "Lok Sabha 2024 Results — ECI / OGD",
-      "description": "Official 2024 candidate votes for 542 parliamentary constituencies, preserved as an archived CSV, plus a separate extract of winning candidates, parties and margins. Surat’s uncontested result is excluded by the source.",
+      "title": "Lok Sabha 2024 Results -- ECI / OGD",
+      "description": "Lok Sabha 2024 winning candidates and parties joined to constituency boundaries, with the archived ECI results table.",
       "category": "electoral",
       "dataset_kind": "election-results",
       "level": "parliamentary-constituency",
       "coverage": {
-        "spatial": "India — 542 reported parliamentary constituencies, excluding Surat",
+        "spatial": "India -- 542 reported parliamentary constituencies, excluding Surat",
         "temporal": "2024 Lok Sabha general election"
       },
       "sources": [
@@ -577,14 +657,15 @@
         }
       ],
       "license": {
-        "id": "GODL-India",
-        "name": "Government Open Data License – India",
-        "url": "https://www.data.gov.in/Godl"
+        "id": "Varies by component",
+        "name": "Result source and boundary component terms",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/eci/GIS.md"
       },
       "formats": [
+        "zip",
         "csv"
       ],
-      "coordinate_system": null,
+      "coordinate_system": "EPSG:4326 for GIS package; source files vary",
       "storage": {
         "repo_files": false,
         "release_tag": "electoral-results-eci-2026-11-28"
@@ -592,7 +673,7 @@
       "guide_url": "/electoral/results/#electoral-results-eci",
       "checked_on": "2026-11-28",
       "citation": "Election Commission of India, 2025, Constituency-wise Detailed Result during 2024, Open Government Data Platform India, updated 30/01/2025, https://www.data.gov.in/resource/constituency-wise-detailed-result-during-2024. Published under Government Open Data License – India: https://www.data.gov.in/Godl. CSV snapshot archived by in-rolls; the winners extract is an India Geodata derivative.",
-      "geographic_status": "Tables — no geometry",
+      "geographic_status": "Constituency polygons with winners",
       "row_unit": "See each file; source tables are not necessarily winners-only",
       "limitations": [
         "Surat was uncontested and is absent; neither download represents all 543 seats.",
@@ -601,21 +682,46 @@
         "The winners extract excludes NOTA, selects the highest candidate vote total per state and constituency, and computes the margin against the next candidate. It is a derivative, not an official ECI winners report."
       ],
       "collection_id": "eci",
-      "terms_summary": "Government Open Data License – India (GODL-India), as published for datasets on the OGD Platform under NDSAP. Retain the ECI/OGD attribution and licence link, identify changes, avoid misleading presentation and do not imply endorsement. No warranty. The source statistical report is for academic and research use; statutory returns remain authoritative.",
+      "terms_summary": "Government Open Data License – India (GODL-India), as published for datasets on the OGD Platform under NDSAP. Retain the ECI/OGD attribution and licence link, identify changes, avoid misleading presentation and do not imply endorsement. No warranty. The source statistical report is for academic and research use; statutory returns remain authoritative. Joined boundaries retain their own attribution, share-alike and research/non-commercial terms, as applicable. See GIS.md for component credits and licences.",
       "source_snapshot": "2026-11-28",
-      "guide_label": "Choose files & download",
+      "guide_label": "Choose GIS data & download",
       "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/eci/metadata.json",
       "files": [
+        {
+          "id": "eci-gis",
+          "filename": "eci-electoral-gis.zip",
+          "label": "Constituency winners and boundaries",
+          "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
+          "coverage_note": "542 reported constituencies mapped. Surat's uncontested result is absent from this source. Community boundaries are approximate.",
+          "download_kind": "GIS data",
+          "derived": true,
+          "election_type": "Lok Sabha",
+          "edition": "2024",
+          "region": "India",
+          "format": "zip",
+          "coordinate_system": "EPSG:4326",
+          "row_count": 542,
+          "row_unit": "matched constituency election winner",
+          "size_bytes": 3460714,
+          "size": "3.3 MB",
+          "sha256": "4957bd47e0cc845f2919d69c3c2a9a3f2495ce7ac9e9a8e2aa05544dddcf913d",
+          "storage": "release",
+          "release_tag": "electoral-gis-2026-11-28",
+          "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/eci-electoral-gis.zip",
+          "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/eci/gis-audit.json",
+          "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/eci/GIS.md",
+          "checked_on": "2026-11-28"
+        },
         {
           "filename": "33-Constituency-Wise-Detailed-Result.csv",
           "source_url": "https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/raw/eci_reports/lok_sabha_2024/33-Constituency-Wise-Detailed-Result.csv",
           "size_bytes": 1076637,
           "sha256": "09739d5f3dc204286f25a596879bc469df330934ba21424920e13ba2b3d64b9a",
           "id": "eci-1",
-          "label": "Detailed results — original archived CSV",
+          "label": "Detailed results -- original archived CSV",
           "election_type": "Lok Sabha",
           "edition": "2024",
-          "region": "India — 542 reported constituencies",
+          "region": "India -- 542 reported constituencies",
           "format": "csv",
           "storage": "release",
           "release_tag": "electoral-results-eci-2026-11-28",
@@ -623,7 +729,7 @@
           "checked_on": "2026-11-28",
           "coordinate_system": null,
           "row_unit": "candidate/NOTA plus source footer records",
-          "description": "Detailed results — original archived CSV",
+          "description": "Detailed results -- original archived CSV",
           "row_count": 8909,
           "columns": [
             "State Name",
@@ -648,7 +754,9 @@
             "Unnamed: 19"
           ],
           "candidate_rows": 8901,
-          "size": "1.0 MB"
+          "size": "1.0 MB",
+          "download_kind": "Original data",
+          "terms_url": "https://www.data.gov.in/Godl"
         },
         {
           "filename": "eci-lok-sabha-2024-winners-542.csv",
@@ -657,10 +765,10 @@
           "sha256": "c26c32115a55ff1a005a52b496093bf872c7f9a3c7e60305943c3d8f1d3af7af",
           "derived": true,
           "id": "eci-2",
-          "label": "Winning candidates and parties — derived CSV",
+          "label": "Winning candidates and parties -- derived CSV",
           "election_type": "Lok Sabha",
           "edition": "2024",
-          "region": "India — 542 reported constituencies",
+          "region": "India -- 542 reported constituencies",
           "format": "csv",
           "storage": "release",
           "release_tag": "electoral-results-eci-2026-11-28",
@@ -668,7 +776,7 @@
           "checked_on": "2026-11-28",
           "coordinate_system": null,
           "row_unit": "reported constituency winner",
-          "description": "Winning candidates and parties — derived CSV",
+          "description": "Winning candidates and parties -- derived CSV",
           "row_count": 542,
           "columns": [
             "year",
@@ -683,15 +791,37 @@
             "margin"
           ],
           "candidate_rows": 542,
-          "size": "49.3 KB"
+          "size": "49.3 KB",
+          "download_kind": "Derived tables",
+          "terms_url": "https://www.data.gov.in/Godl"
         }
       ],
-      "join_guidance": "The raw report identifies states and constituencies by name. Validate a name-to-code crosswalk against the 2024 parliamentary boundary edition before mapping. No coordinates or automatic join are supplied."
+      "join_guidance": "The raw report identifies states and constituencies by name. Validate a name-to-code crosswalk against the 2024 parliamentary boundary edition before mapping. No coordinates or automatic join are supplied.",
+      "credit_short": "Election Commission of India",
+      "gis": {
+        "file_id": "eci-gis",
+        "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/eci/gis-audit.json",
+        "coverage_note": "542 reported constituencies mapped. Surat's uncontested result is absent from this source. Community boundaries are approximate.",
+        "boundary_sources": [
+          {
+            "edition": "pc-2024",
+            "source": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+            "license": "DataMeet CC BY-SA 2.5 India base + Unlicense supplements",
+            "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE"
+          }
+        ]
+      },
+      "source_license": {
+        "id": "GODL-India",
+        "name": "Government Open Data License – India",
+        "url": "https://www.data.gov.in/Godl"
+      },
+      "source_terms_summary": "Government Open Data License – India (GODL-India), as published for datasets on the OGD Platform under NDSAP. Retain the ECI/OGD attribution and licence link, identify changes, avoid misleading presentation and do not imply endorsement. No warranty. The source statistical report is for academic and research use; statutory returns remain authoritative."
     },
     {
       "name": "electoral-results-tcpd",
-      "title": "Historical Election Results — TCPD / Lok Dhaba",
-      "description": "Historical Lok Sabha and assembly candidate results from the June 2023 TCPD archive, including parties, votes, positions and election identifiers. Parliamentary observations span 1962–2021; assembly observations span 1961–2023.",
+      "title": "Historical Election Results -- TCPD / Lok Dhaba",
+      "description": "Historical national and assembly winners joined to compatible constituency boundaries, alongside the TCPD candidate archive.",
       "category": "electoral",
       "dataset_kind": "election-results",
       "level": "constituency",
@@ -714,14 +844,15 @@
         }
       ],
       "license": {
-        "id": "TCPD non-commercial terms",
-        "name": "TCPD Lok Dhaba Terms and Conditions",
-        "url": "https://lokdhaba.ashoka.edu.in/static/media/2022Feb12LokDhabaCodebook.21040cf7.pdf"
+        "id": "Varies by component",
+        "name": "Result source and boundary component terms",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/GIS.md"
       },
       "formats": [
+        "zip",
         "csv.gz"
       ],
-      "coordinate_system": null,
+      "coordinate_system": "EPSG:4326 for GIS package; source files vary",
       "storage": {
         "repo_files": false,
         "release_tag": "electoral-results-tcpd-2026-11-28"
@@ -729,7 +860,7 @@
       "guide_url": "/electoral/results/#electoral-results-tcpd",
       "checked_on": "2026-11-28",
       "citation": "Ananay Agarwal, Neelesh Agrawal, Saloni Bhogale, Sudheendra Hangal, Francesca Refsum Jensenius, Mohit Kumar, Chinmay Narayan, Basim U Nissa, Priyamvada Trivedi, and Gilles Verniers. 2021. TCPD Indian Elections Data v2.0. Trivedi Centre for Political Data, Ashoka University. Codebook: the same authors, 2021, TCPD Indian Election Data Codebook v2.0. Archive revision a194c0681699582e31f2760796ccf89278979660.",
-      "geographic_status": "Tables — no geometry",
+      "geographic_status": "Constituency polygons with winners",
       "row_unit": "See each file; source tables are not necessarily winners-only",
       "limitations": [
         "The archive is a June 2023 snapshot, not a current live feed.",
@@ -738,11 +869,36 @@
         "Candidate-level records include NOTA where present; Position=1 should be interpreted with the source codebook."
       ],
       "collection_id": "tcpd",
-      "terms_summary": "TCPD permits free non-commercial downloading, display and inclusion in other products with the required data and codebook citations. Do not imply endorsement or use TCPD trademarks. The data is supplied without warranty; use acknowledges TCPD terms. This is a source-specific agreement, not a Creative Commons licence.",
+      "terms_summary": "TCPD permits free non-commercial downloading, display and inclusion in other products with the required data and codebook citations. Do not imply endorsement or use TCPD trademarks. The data is supplied without warranty; use acknowledges TCPD terms. This is a source-specific agreement, not a Creative Commons licence. Joined boundaries retain their own attribution, share-alike and research/non-commercial terms, as applicable. See GIS.md for component credits and licences.",
       "source_snapshot": "2026-11-28",
-      "guide_label": "Choose files & download",
+      "guide_label": "Choose GIS data & download",
       "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/tcpd/metadata.json",
       "files": [
+        {
+          "id": "tcpd-gis",
+          "filename": "tcpd-electoral-gis.zip",
+          "label": "Constituency winners and boundaries",
+          "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
+          "coverage_note": "35,875 of 64,649 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+          "download_kind": "GIS data",
+          "derived": true,
+          "election_type": "Lok Sabha & Vidhan Sabha",
+          "edition": "1977–2023",
+          "region": "India",
+          "format": "zip",
+          "coordinate_system": "EPSG:4326",
+          "row_count": 35875,
+          "row_unit": "matched constituency election winner",
+          "size_bytes": 254504995,
+          "size": "242.7 MB",
+          "sha256": "d8ef35beea552e06f9d4f934524911517a314a71e578ce15303b986a205a7a98",
+          "storage": "release",
+          "release_tag": "electoral-gis-2026-11-28",
+          "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/tcpd-electoral-gis.zip",
+          "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json",
+          "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/GIS.md",
+          "checked_on": "2026-11-28"
+        },
         {
           "filename": "All_States_GE.csv.gz",
           "source_url": "https://raw.githubusercontent.com/tcpd/tcpd-ld-data-archive/a194c0681699582e31f2760796ccf89278979660/downloads/All_States/All_States_GE.csv.gz",
@@ -751,8 +907,8 @@
           "id": "tcpd-1",
           "label": "Historical Lok Sabha candidate results",
           "election_type": "Lok Sabha",
-          "edition": "Archive June 2023 — observations 1962–2021",
-          "region": "India — historical state/UT labels",
+          "edition": "Archive June 2023 -- observations 1962–2021",
+          "region": "India -- historical state/UT labels",
           "format": "csv.gz",
           "storage": "release",
           "release_tag": "electoral-results-tcpd-2026-11-28",
@@ -905,7 +1061,9 @@
             "2020",
             "2021"
           ],
-          "size": "3.1 MB"
+          "size": "3.1 MB",
+          "download_kind": "Original data",
+          "terms_url": "https://lokdhaba.ashoka.edu.in/static/media/2022Feb12LokDhabaCodebook.21040cf7.pdf"
         },
         {
           "filename": "All_States_AE.csv.gz",
@@ -915,8 +1073,8 @@
           "id": "tcpd-2",
           "label": "Historical assembly candidate results",
           "election_type": "Vidhan Sabha",
-          "edition": "Archive June 2023 — observations 1961–2023",
-          "region": "India — historical state/UT labels",
+          "edition": "Archive June 2023 -- observations 1961–2023",
+          "region": "India -- historical state/UT labels",
           "format": "csv.gz",
           "storage": "release",
           "release_tag": "electoral-results-tcpd-2026-11-28",
@@ -1074,16 +1232,50 @@
             "2022",
             "2023"
           ],
-          "size": "16.4 MB"
+          "size": "16.4 MB",
+          "download_kind": "Original data",
+          "terms_url": "https://lokdhaba.ashoka.edu.in/static/media/2022Feb12LokDhabaCodebook.21040cf7.pdf"
         }
       ],
       "source_revision": "a194c0681699582e31f2760796ccf89278979660",
-      "join_guidance": "Use State_Name, Assembly_No, Constituency_No, Year, Poll_No and DelimID. Historical constituency boundaries and state names change; an election-year boundary crosswalk is required."
+      "join_guidance": "Use State_Name, Assembly_No, Constituency_No, Year, Poll_No and DelimID. Historical constituency boundaries and state names change; an election-year boundary crosswalk is required.",
+      "credit_short": "TCPD, Ashoka University",
+      "gis": {
+        "file_id": "tcpd-gis",
+        "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json",
+        "coverage_note": "35,875 of 64,649 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+        "boundary_sources": [
+          {
+            "edition": "ac-2014",
+            "source": "https://doi.org/10.4119/unibi/2674065",
+            "license": "CC BY-NC-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+          },
+          {
+            "edition": "ac-pre2008",
+            "source": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+            "license": "Research use with credit to Sandip Sukhtankar and Manasa Patnam",
+            "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data"
+          },
+          {
+            "edition": "pc-2019",
+            "source": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+            "license": "CC BY-SA 2.5 India",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/"
+          }
+        ]
+      },
+      "source_license": {
+        "id": "TCPD non-commercial terms",
+        "name": "TCPD Lok Dhaba Terms and Conditions",
+        "url": "https://lokdhaba.ashoka.edu.in/static/media/2022Feb12LokDhabaCodebook.21040cf7.pdf"
+      },
+      "source_terms_summary": "TCPD permits free non-commercial downloading, display and inclusion in other products with the required data and codebook citations. Do not imply endorsement or use TCPD trademarks. The data is supplied without warranty; use acknowledges TCPD terms. This is a source-specific agreement, not a Creative Commons licence."
     },
     {
       "name": "electoral-results-sage",
-      "title": "Polling-station Votes & Locations — SAGE",
-      "description": "India’s 2019 Lok Sabha polling-station returns from SAGE Dataverse V5: 14,730,288 candidate-vote rows and 1,020,235 station records. Coordinates are available for 658,615 stations (64.56%). Separate returns and geometry downloads.",
+      "title": "Polling-station Votes & Locations -- SAGE",
+      "description": "Polling-station points linked to candidate votes for Lok Sabha 2019, including leading-party attributes and source quality flags.",
       "category": "electoral",
       "dataset_kind": "election-results",
       "level": "polling-station",
@@ -1093,7 +1285,7 @@
       },
       "sources": [
         {
-          "name": "SAGE — Harvard Dataverse V5",
+          "name": "SAGE -- Harvard Dataverse V5",
           "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGJR1L&version=5.0",
           "authority": "Noah Dasanaike",
           "role": "publisher and CC0 licence record"
@@ -1111,10 +1303,11 @@
         "url": "https://creativecommons.org/publicdomain/zero/1.0/"
       },
       "formats": [
+        "zip",
         "parquet",
         "geoparquet"
       ],
-      "coordinate_system": "File-specific: EPSG:4326 coordinates; EPSG:3857 geometry",
+      "coordinate_system": "EPSG:4326 for GIS package; source files vary",
       "storage": {
         "repo_files": false,
         "release_tag": "electoral-results-sage-2026-11-28"
@@ -1122,7 +1315,7 @@
       "guide_url": "/electoral/results/#electoral-results-sage",
       "checked_on": "2026-11-28",
       "citation": "Dasanaike, Noah, 2026, The Small-Area Global Elections (SAGE) Dataset, https://doi.org/10.7910/DVN/YGJR1L, Harvard Dataverse, V5. India files published 4 November 2026.",
-      "geographic_status": "Partially geocoded polling stations",
+      "geographic_status": "Polling-station points with votes",
       "row_unit": "See each file; source tables are not necessarily winners-only",
       "limitations": [
         "361,620 station records lack coordinates. Coverage is incomplete, including absent state/UT coverage; missing locations are not zero votes.",
@@ -1134,9 +1327,34 @@
       "collection_id": "sage",
       "terms_summary": "The Harvard Dataverse V5 deposit declares CC0 1.0. These two India files come from that deposit, not a newer website export. Please cite Noah Dasanaike and the dataset DOI. Source geometry is incomplete and is not an official constituency boundary.",
       "source_snapshot": "2026-11-28",
-      "guide_label": "Choose files & download",
+      "guide_label": "Choose GIS data & download",
       "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/sage/metadata.json",
       "files": [
+        {
+          "id": "sage-gis",
+          "filename": "sage-electoral-gis.zip",
+          "label": "Polling-station points and votes",
+          "description": "GeoPackage and GeoParquet points, plus all candidate votes linked by station_id. Coordinates use WGS 84 (EPSG:4326).",
+          "coverage_note": "658,615 of 1,020,235 stations have locations. Vote-quality flags are included; leading candidates are not constituency winners.",
+          "download_kind": "GIS data",
+          "derived": true,
+          "election_type": "Lok Sabha",
+          "edition": "2019",
+          "region": "India",
+          "format": "zip",
+          "coordinate_system": "EPSG:4326",
+          "row_count": 658615,
+          "row_unit": "located polling station",
+          "size_bytes": 118784434,
+          "size": "113.3 MB",
+          "sha256": "ab7161ad0a6287be0dc11c757db13ef2483d76a0457df11c95d833290cbeaf07",
+          "storage": "release",
+          "release_tag": "electoral-gis-2026-11-28",
+          "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/sage-electoral-gis.zip",
+          "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/sage/gis-audit.json",
+          "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/sage/GIS.md",
+          "checked_on": "2026-11-28"
+        },
         {
           "filename": "sage-india-returns-v5.parquet",
           "original_filename": "India.parquet",
@@ -1146,8 +1364,8 @@
           "id": "sage-1",
           "label": "Polling-station candidate votes and coordinates",
           "election_type": "Lok Sabha",
-          "edition": "2019 — Dataverse V5",
-          "region": "India — 34 reported states/UTs; partial geocoding",
+          "edition": "2019 -- Dataverse V5",
+          "region": "India -- 34 reported states/UTs; partial geocoding",
           "format": "parquet",
           "storage": "release",
           "release_tag": "electoral-results-sage-2026-11-28",
@@ -1184,7 +1402,9 @@
           ],
           "station_count": 1020235,
           "located_station_count": 658615,
-          "size": "33.5 MB"
+          "size": "33.5 MB",
+          "download_kind": "Original data",
+          "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         },
         {
           "filename": "sage-india-geometries-v5.parquet",
@@ -1193,10 +1413,10 @@
           "size_bytes": 16033949,
           "sha256": "5b2a0c9b97efcb294853ed80c8639a85b54e90df984dca2e2b6a112f0a3df743",
           "id": "sage-2",
-          "label": "Polling-station geometries — WKB GeoParquet",
+          "label": "Polling-station geometries -- WKB GeoParquet",
           "election_type": "Lok Sabha",
-          "edition": "2019 — Dataverse V5",
-          "region": "India — 34 reported states/UTs; partial geocoding",
+          "edition": "2019 -- Dataverse V5",
+          "region": "India -- 34 reported states/UTs; partial geocoding",
           "format": "geoparquet",
           "storage": "release",
           "release_tag": "electoral-results-sage-2026-11-28",
@@ -1204,7 +1424,7 @@
           "checked_on": "2026-11-28",
           "coordinate_system": "EPSG:3857",
           "row_unit": "polling station",
-          "description": "Polling-station geometries — WKB GeoParquet",
+          "description": "Polling-station geometries -- WKB GeoParquet",
           "row_count": 1020235,
           "columns": [
             "country",
@@ -1221,15 +1441,30 @@
           ],
           "station_count": 1020235,
           "located_station_count": 658615,
-          "size": "15.3 MB"
+          "size": "15.3 MB",
+          "download_kind": "Original data",
+          "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ],
-      "join_guidance": "Join candidate returns to station geometries using country, year, NAME1, NAME2, NAME3, NAME3_b and NAME3_c, matching null keys explicitly. Reproject EPSG:3857 geometry before combining with WGS84 layers. Check geocoding method and missingness."
+      "join_guidance": "Join candidate returns to station geometries using country, year, NAME1, NAME2, NAME3, NAME3_b and NAME3_c, matching null keys explicitly. Reproject EPSG:3857 geometry before combining with WGS84 layers. Check geocoding method and missingness.",
+      "credit_short": "Noah Dasanaike / SAGE",
+      "gis": {
+        "file_id": "sage-gis",
+        "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/sage/gis-audit.json",
+        "coverage_note": "658,615 of 1,020,235 stations have locations. Vote-quality flags are included; leading candidates are not constituency winners.",
+        "boundary_sources": []
+      },
+      "source_license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_terms_summary": "The Harvard Dataverse V5 deposit declares CC0 1.0. These two India files come from that deposit, not a newer website export. Please cite Noah Dasanaike and the dataset DOI. Source geometry is incomplete and is not an official constituency boundary."
     },
     {
       "name": "electoral-results-bhavnani",
-      "title": "Historical Election Results — Bhavnani, 1977–2015",
-      "description": "Candidate-level results for India's national and state legislatures from the India National and State Election Dataset. Includes separate national and state files with documentation.",
+      "title": "Historical Election Results -- Bhavnani, 1977–2015",
+      "description": "Historical national and state election winners joined to compatible constituency boundaries, with Bhavnani’s original Stata files.",
       "category": "electoral",
       "dataset_kind": "election-results",
       "level": "constituency",
@@ -1246,15 +1481,16 @@
         }
       ],
       "license": {
-        "id": "CC0-1.0",
-        "name": "CC0 1.0 Universal",
-        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        "id": "Varies by component",
+        "name": "Result source and boundary component terms",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/GIS.md"
       },
       "formats": [
+        "zip",
         "dta",
         "pdf"
       ],
-      "coordinate_system": null,
+      "coordinate_system": "EPSG:4326 for GIS package; source files vary",
       "storage": {
         "repo_files": false,
         "release_tag": "electoral-results-bhavnani-2026-11-28"
@@ -1262,7 +1498,7 @@
       "guide_url": "/electoral/results/#electoral-results-bhavnani",
       "checked_on": "2026-11-28",
       "citation": "Bhavnani, Rikhil R., 2014, India National and State Election Dataset, https://doi.org/10.7910/DVN/26526, Harvard Dataverse, V4.",
-      "geographic_status": "Tables — no geometry",
+      "geographic_status": "Constituency polygons with winners",
       "row_unit": "See each file; source tables are not necessarily winners-only",
       "limitations": [
         "National file v2 ends in 2014; state file v3 ends in 2015. By-elections are excluded.",
@@ -1271,11 +1507,36 @@
         "No geometry or explicit winner flag is supplied; these are candidate-level records."
       ],
       "collection_id": "bhavnani",
-      "terms_summary": "The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author citation and dataset DOI as requested by Dataverse community norms. Original Stata and PDF bytes are unchanged; only the download filenames have been shortened.",
+      "terms_summary": "The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author citation and dataset DOI as requested by Dataverse community norms. Original Stata and PDF bytes are unchanged; only the download filenames have been shortened. Joined boundaries retain their own attribution, share-alike and research/non-commercial terms, as applicable. See GIS.md for component credits and licences.",
       "source_snapshot": "2026-11-28",
-      "guide_label": "Choose files & download",
+      "guide_label": "Choose GIS data & download",
       "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/bhavnani/metadata.json",
       "files": [
+        {
+          "id": "bhavnani-gis",
+          "filename": "bhavnani-electoral-gis.zip",
+          "label": "Constituency winners and boundaries",
+          "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
+          "coverage_note": "25,386 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+          "download_kind": "GIS data",
+          "derived": true,
+          "election_type": "Lok Sabha & Vidhan Sabha",
+          "edition": "1977–2015",
+          "region": "India",
+          "format": "zip",
+          "coordinate_system": "EPSG:4326",
+          "row_count": 25386,
+          "row_unit": "matched constituency election winner",
+          "size_bytes": 252674016,
+          "size": "241.0 MB",
+          "sha256": "20d803b983fa0c6402327e493bf0649dd37c616f4477a8400b03c9445267f758",
+          "storage": "release",
+          "release_tag": "electoral-gis-2026-11-28",
+          "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/bhavnani-electoral-gis.zip",
+          "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/gis-audit.json",
+          "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/GIS.md",
+          "checked_on": "2026-11-28"
+        },
         {
           "filename": "bhavnani-national-v2.dta",
           "original_filename": "Bhavnani India national election dataset v 2.0.dta",
@@ -1283,10 +1544,10 @@
           "size_bytes": 16080570,
           "sha256": "4c15e5357057d321d020f50273257517bce1b3d332885ea99f78d00e79f67055",
           "id": "bhavnani-1",
-          "label": "National election candidates — Stata v2",
+          "label": "National election candidates -- Stata v2",
           "election_type": "Lok Sabha",
-          "edition": "1977–2014 — national file v2",
-          "region": "India — source coverage",
+          "edition": "1977–2014 -- national file v2",
+          "region": "India -- source coverage",
           "format": "dta",
           "storage": "release",
           "release_tag": "electoral-results-bhavnani-2026-11-28",
@@ -1294,7 +1555,7 @@
           "checked_on": "2026-11-28",
           "coordinate_system": null,
           "row_unit": "candidate or NOTA per constituency contest",
-          "description": "National election candidates — Stata v2",
+          "description": "National election candidates -- Stata v2",
           "row_count": 73081,
           "columns": [
             "st_name",
@@ -1322,7 +1583,9 @@
             "2009",
             "2014"
           ],
-          "size": "15.3 MB"
+          "size": "15.3 MB",
+          "download_kind": "Original data",
+          "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         },
         {
           "filename": "bhavnani-state-v3.dta",
@@ -1331,10 +1594,10 @@
           "size_bytes": 72662460,
           "sha256": "1ab0d6949e216e8f837b9a371ecf9f2f8372789e1f6245a88673fce883a11412",
           "id": "bhavnani-2",
-          "label": "State election candidates — Stata v3",
+          "label": "State election candidates -- Stata v3",
           "election_type": "Vidhan Sabha",
-          "edition": "1977–2015 — state file v3",
-          "region": "India — source coverage",
+          "edition": "1977–2015 -- state file v3",
+          "region": "India -- source coverage",
           "format": "dta",
           "storage": "release",
           "release_tag": "electoral-results-bhavnani-2026-11-28",
@@ -1342,7 +1605,7 @@
           "checked_on": "2026-11-28",
           "coordinate_system": null,
           "row_unit": "candidate or NOTA per constituency contest",
-          "description": "State election candidates — Stata v3",
+          "description": "State election candidates -- Stata v3",
           "row_count": 327294,
           "columns": [
             "st_name",
@@ -1396,7 +1659,9 @@
             "2014.0",
             "2015.0"
           ],
-          "size": "69.3 MB"
+          "size": "69.3 MB",
+          "download_kind": "Original data",
+          "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         },
         {
           "filename": "bhavnani-codebook-v2.pdf",
@@ -1405,10 +1670,10 @@
           "size_bytes": 73177,
           "sha256": "01ca1b0237526b67bcf7547f11e22b2f6fb00664dd497172288c8d29b128f3cc",
           "id": "bhavnani-3",
-          "label": "Dataset documentation — PDF",
+          "label": "Dataset documentation -- PDF",
           "election_type": "Documentation",
           "edition": "Codebook v2",
-          "region": "India — source coverage",
+          "region": "India -- source coverage",
           "format": "pdf",
           "storage": "release",
           "release_tag": "electoral-results-bhavnani-2026-11-28",
@@ -1416,12 +1681,46 @@
           "checked_on": "2026-11-28",
           "coordinate_system": null,
           "row_unit": null,
-          "description": "Dataset documentation — PDF",
-          "size": "71.5 KB"
+          "description": "Dataset documentation -- PDF",
+          "size": "71.5 KB",
+          "download_kind": "Original data",
+          "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
         }
       ],
       "source_version": "Harvard Dataverse V4; national v2, state v3, documentation v2",
-      "join_guidance": "Match st_name, year and pc_no or ac_no to the appropriate historical boundary edition. Retain fractional years for repeat elections and consult the codebook before identifying winners."
+      "join_guidance": "Match st_name, year and pc_no or ac_no to the appropriate historical boundary edition. Retain fractional years for repeat elections and consult the codebook before identifying winners.",
+      "credit_short": "Rikhil R. Bhavnani",
+      "gis": {
+        "file_id": "bhavnani-gis",
+        "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/gis-audit.json",
+        "coverage_note": "25,386 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+        "boundary_sources": [
+          {
+            "edition": "ac-2014",
+            "source": "https://doi.org/10.4119/unibi/2674065",
+            "license": "CC BY-NC-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+          },
+          {
+            "edition": "ac-pre2008",
+            "source": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+            "license": "Research use with credit to Sandip Sukhtankar and Manasa Patnam",
+            "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data"
+          },
+          {
+            "edition": "pc-2019",
+            "source": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+            "license": "CC BY-SA 2.5 India",
+            "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/"
+          }
+        ]
+      },
+      "source_license": {
+        "id": "CC0-1.0",
+        "name": "CC0 1.0 Universal",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      "source_terms_summary": "The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author citation and dataset DOI as requested by Dataverse community norms. Original Stata and PDF bytes are unchanged; only the download filenames have been shortened."
     }
   ]
 }

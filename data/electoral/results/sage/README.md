@@ -1,4 +1,4 @@
-# Polling-station Votes & Locations — SAGE
+# Polling-station Votes & Locations -- SAGE
 
 India’s 2019 Lok Sabha polling-station returns from SAGE Dataverse V5: 14,730,288 candidate-vote rows and 1,020,235 station records. Coordinates are available for 658,615 stations (64.56%). Separate returns and geometry downloads.
 
@@ -30,3 +30,9 @@ Dasanaike, Noah, 2026, The Small-Area Global Elections (SAGE) Dataset, https://d
 The Harvard Dataverse V5 deposit declares CC0 1.0. These two India files come from that deposit, not a newer website export. Please cite Noah Dasanaike and the dataset DOI. Source geometry is incomplete and is not an official constituency boundary.
 
 See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
+
+## GIS download
+
+[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/sage-electoral-gis.zip) (113.3 MB). 658,615 of 1,020,235 stations have locations. Vote-quality flags are included; leading candidates are not constituency winners.
+
+See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).

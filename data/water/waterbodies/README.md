@@ -1,6 +1,6 @@
 # Lakes, Reservoirs & Tanks
 
-Polygon and point geometries of surface water bodies — lakes, reservoirs, tanks, and ponds — from WRIS, Survey of India topographic maps, and the Amrit Sarovar Water Observatory, with water body names, type, area, and temporal extent.
+Polygon and point geometries of surface water bodies -- lakes, reservoirs, tanks, and ponds -- from WRIS, Survey of India topographic maps, and the Amrit Sarovar Water Observatory, with water body names, type, area, and temporal extent.
 
 All files are distributed via GitHub Releases.
 
@@ -33,9 +33,9 @@ gh release download water/waterbodies --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **India-WRIS** — https://indiawris.gov.in/
-- **Survey of India** — https://indiamaps.gov.in/
-- **Amrit Sarovar Water Observatory** — https://amritsarovar.gov.in/
+- **India-WRIS** -- https://indiawris.gov.in/
+- **Survey of India** -- https://indiamaps.gov.in/
+- **Amrit Sarovar Water Observatory** -- https://amritsarovar.gov.in/
 
 ## License
 

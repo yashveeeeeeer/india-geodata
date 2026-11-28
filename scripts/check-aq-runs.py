@@ -2,8 +2,8 @@
 """Ask GitHub whether the hourly workflow is still being run.
 
 Every other check here infers "the pipeline is alive" from how old the
-published data is. That reading cannot tell two very different faults apart —
-the source refusing to answer, and the schedule not firing at all — and it is
+published data is. That reading cannot tell two very different faults apart --
+the source refusing to answer, and the schedule not firing at all -- and it is
 blind to the second by construction. When GitHub stops dispatching a scheduled
 workflow, or disables it outright, the data merely ages, and the stale-data
 issue goes on blaming a feed that nothing ever asked for.
@@ -22,7 +22,7 @@ DATA_GOV_IN_KEY. Runs are not starting at all: look at GitHub, not at the data.
 
 The quiet window is measured rather than guessed. Over this repository's
 history the gaps between scheduled starts of the hourly workflow were 2.1, 2.4,
-2.7, 2.7, 3.2, 3.4, 3.6, 5.1 and 5.5 hours — a cron of '20 * * * *' that GitHub
+2.7, 2.7, 3.2, 3.4, 3.6, 5.1 and 5.5 hours -- a cron of '20 * * * *' that GitHub
 honours perhaps a third of the time. The gaps between successful *publishes*
 run wider still, out to about ten hours, because a run that fetches nothing
 publishes nothing; that is the number the data-age checks have to survive, and
@@ -138,8 +138,8 @@ def when(text):
 
 
 def started(run):
-    """When a run began. run_started_at is the honest one — created_at moves
-    when a run is re-run — but not every run carries it."""
+    """When a run began. run_started_at is the honest one -- created_at moves
+    when a run is re-run -- but not every run carries it."""
     return when(run.get("run_started_at")) or when(run.get("created_at"))
 
 
@@ -167,7 +167,7 @@ def check_state(workflow):
         print(f"UNREADABLE schedule: {name} has no state field")
         return 2
     if state != "active":
-        print(f"DISABLED schedule: {name} is {state} — {WHY.get(state, 'GitHub does not say why')}")
+        print(f"DISABLED schedule: {name} is {state} -- {WHY.get(state, 'GitHub does not say why')}")
         return 1
     return 0
 
@@ -209,7 +209,7 @@ def check_runs(runs, workflow, quiet_hours, failures):
     if len(bad) >= failures:
         how = ", ".join(str(r.get("conclusion") or "no conclusion") for r in bad)
         where = bad[0].get("html_url") or ""
-        tail = f" — {where}" if where else ""
+        tail = f" -- {where}" if where else ""
         return 1, (f"FAILING runs: the last {len(bad)} scheduled runs ended {how}; "
                    f"the schedule is firing but the job is not finishing{tail}")
 
@@ -270,7 +270,7 @@ def main():
 if __name__ == "__main__":
     try:
         sys.exit(main())
-    except Exception as e:                       # noqa: BLE001 — see below
+    except Exception as e:                       # noqa: BLE001 -- see below
         # A traceback leaves Python's own exit code of 1, which the workflow
         # reads as "the pipeline has stopped" and would open an issue about,
         # with the traceback as the body. A broken watchdog is a 2.

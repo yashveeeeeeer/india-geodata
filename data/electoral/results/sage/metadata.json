@@ -1,7 +1,7 @@
 {
   "name": "electoral-results-sage",
-  "title": "Polling-station Votes & Locations — SAGE",
-  "description": "India’s 2019 Lok Sabha polling-station returns from SAGE Dataverse V5: 14,730,288 candidate-vote rows and 1,020,235 station records. Coordinates are available for 658,615 stations (64.56%). Separate returns and geometry downloads.",
+  "title": "Polling-station Votes & Locations -- SAGE",
+  "description": "Polling-station points linked to candidate votes for Lok Sabha 2019, including leading-party attributes and source quality flags.",
   "category": "electoral",
   "dataset_kind": "election-results",
   "level": "polling-station",
@@ -11,7 +11,7 @@
   },
   "sources": [
     {
-      "name": "SAGE — Harvard Dataverse V5",
+      "name": "SAGE -- Harvard Dataverse V5",
       "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGJR1L&version=5.0",
       "authority": "Noah Dasanaike",
       "role": "publisher and CC0 licence record"
@@ -29,10 +29,11 @@
     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "formats": [
+    "zip",
     "parquet",
     "geoparquet"
   ],
-  "coordinate_system": "File-specific: EPSG:4326 coordinates; EPSG:3857 geometry",
+  "coordinate_system": "EPSG:4326 for GIS package; source files vary",
   "storage": {
     "repo_files": false,
     "release_tag": "electoral-results-sage-2026-11-28"
@@ -40,7 +41,7 @@
   "guide_url": "/electoral/results/#electoral-results-sage",
   "checked_on": "2026-11-28",
   "citation": "Dasanaike, Noah, 2026, The Small-Area Global Elections (SAGE) Dataset, https://doi.org/10.7910/DVN/YGJR1L, Harvard Dataverse, V5. India files published 4 November 2026.",
-  "geographic_status": "Partially geocoded polling stations",
+  "geographic_status": "Polling-station points with votes",
   "row_unit": "See each file; source tables are not necessarily winners-only",
   "limitations": [
     "361,620 station records lack coordinates. Coverage is incomplete, including absent state/UT coverage; missing locations are not zero votes.",
@@ -52,9 +53,34 @@
   "collection_id": "sage",
   "terms_summary": "The Harvard Dataverse V5 deposit declares CC0 1.0. These two India files come from that deposit, not a newer website export. Please cite Noah Dasanaike and the dataset DOI. Source geometry is incomplete and is not an official constituency boundary.",
   "source_snapshot": "2026-11-28",
-  "guide_label": "Choose files & download",
+  "guide_label": "Choose GIS data & download",
   "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/sage/metadata.json",
   "files": [
+    {
+      "id": "sage-gis",
+      "filename": "sage-electoral-gis.zip",
+      "label": "Polling-station points and votes",
+      "description": "GeoPackage and GeoParquet points, plus all candidate votes linked by station_id. Coordinates use WGS 84 (EPSG:4326).",
+      "coverage_note": "658,615 of 1,020,235 stations have locations. Vote-quality flags are included; leading candidates are not constituency winners.",
+      "download_kind": "GIS data",
+      "derived": true,
+      "election_type": "Lok Sabha",
+      "edition": "2019",
+      "region": "India",
+      "format": "zip",
+      "coordinate_system": "EPSG:4326",
+      "row_count": 658615,
+      "row_unit": "located polling station",
+      "size_bytes": 118784434,
+      "size": "113.3 MB",
+      "sha256": "ab7161ad0a6287be0dc11c757db13ef2483d76a0457df11c95d833290cbeaf07",
+      "storage": "release",
+      "release_tag": "electoral-gis-2026-11-28",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/sage-electoral-gis.zip",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/sage/gis-audit.json",
+      "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/sage/GIS.md",
+      "checked_on": "2026-11-28"
+    },
     {
       "filename": "sage-india-returns-v5.parquet",
       "original_filename": "India.parquet",
@@ -64,8 +90,8 @@
       "id": "sage-1",
       "label": "Polling-station candidate votes and coordinates",
       "election_type": "Lok Sabha",
-      "edition": "2019 — Dataverse V5",
-      "region": "India — 34 reported states/UTs; partial geocoding",
+      "edition": "2019 -- Dataverse V5",
+      "region": "India -- 34 reported states/UTs; partial geocoding",
       "format": "parquet",
       "storage": "release",
       "release_tag": "electoral-results-sage-2026-11-28",
@@ -102,7 +128,9 @@
       ],
       "station_count": 1020235,
       "located_station_count": 658615,
-      "size": "33.5 MB"
+      "size": "33.5 MB",
+      "download_kind": "Original data",
+      "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     },
     {
       "filename": "sage-india-geometries-v5.parquet",
@@ -111,10 +139,10 @@
       "size_bytes": 16033949,
       "sha256": "5b2a0c9b97efcb294853ed80c8639a85b54e90df984dca2e2b6a112f0a3df743",
       "id": "sage-2",
-      "label": "Polling-station geometries — WKB GeoParquet",
+      "label": "Polling-station geometries -- WKB GeoParquet",
       "election_type": "Lok Sabha",
-      "edition": "2019 — Dataverse V5",
-      "region": "India — 34 reported states/UTs; partial geocoding",
+      "edition": "2019 -- Dataverse V5",
+      "region": "India -- 34 reported states/UTs; partial geocoding",
       "format": "geoparquet",
       "storage": "release",
       "release_tag": "electoral-results-sage-2026-11-28",
@@ -122,7 +150,7 @@
       "checked_on": "2026-11-28",
       "coordinate_system": "EPSG:3857",
       "row_unit": "polling station",
-      "description": "Polling-station geometries — WKB GeoParquet",
+      "description": "Polling-station geometries -- WKB GeoParquet",
       "row_count": 1020235,
       "columns": [
         "country",
@@ -139,8 +167,23 @@
       ],
       "station_count": 1020235,
       "located_station_count": 658615,
-      "size": "15.3 MB"
+      "size": "15.3 MB",
+      "download_kind": "Original data",
+      "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   ],
-  "join_guidance": "Join candidate returns to station geometries using country, year, NAME1, NAME2, NAME3, NAME3_b and NAME3_c, matching null keys explicitly. Reproject EPSG:3857 geometry before combining with WGS84 layers. Check geocoding method and missingness."
+  "join_guidance": "Join candidate returns to station geometries using country, year, NAME1, NAME2, NAME3, NAME3_b and NAME3_c, matching null keys explicitly. Reproject EPSG:3857 geometry before combining with WGS84 layers. Check geocoding method and missingness.",
+  "credit_short": "Noah Dasanaike / SAGE",
+  "gis": {
+    "file_id": "sage-gis",
+    "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/sage/gis-audit.json",
+    "coverage_note": "658,615 of 1,020,235 stations have locations. Vote-quality flags are included; leading candidates are not constituency winners.",
+    "boundary_sources": []
+  },
+  "source_license": {
+    "id": "CC0-1.0",
+    "name": "CC0 1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source_terms_summary": "The Harvard Dataverse V5 deposit declares CC0 1.0. These two India files come from that deposit, not a newer website export. Please cite Noah Dasanaike and the dataset DOI. Source geometry is incomplete and is not an official constituency boundary."
 }

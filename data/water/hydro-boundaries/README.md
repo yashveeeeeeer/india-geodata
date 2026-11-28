@@ -1,6 +1,6 @@
 # Hydrological Boundaries
 
-Polygon boundaries of India's hydrological units — river basins, sub-basins, watersheds, micro-watersheds, and priority micro-watersheds — from WRIS and SLUSI for water resource planning and management.
+Polygon boundaries of India's hydrological units -- river basins, sub-basins, watersheds, micro-watersheds, and priority micro-watersheds -- from WRIS and SLUSI for water resource planning and management.
 
 All files are distributed via GitHub Releases.
 
@@ -30,8 +30,8 @@ gh release download water/hydro-boundaries --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **India-WRIS** — https://indiawris.gov.in/
-- **SLUSI (Soil and Land Use Survey of India)** — https://slusi.dacnet.nic.in/
+- **India-WRIS** -- https://indiawris.gov.in/
+- **SLUSI (Soil and Land Use Survey of India)** -- https://slusi.dacnet.nic.in/
 
 ## License
 

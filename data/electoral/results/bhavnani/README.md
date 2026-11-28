@@ -1,4 +1,4 @@
-# Historical Election Results — Bhavnani, 1977–2015
+# Historical Election Results -- Bhavnani, 1977–2015
 
 Candidate-level results for India's national and state legislatures from the India National and State Election Dataset. Includes separate national and state files with documentation.
 
@@ -21,7 +21,7 @@ Match st_name, year and pc_no or ac_no to the appropriate historical boundary ed
 | --- | --- | ---: | ---: |
 | [bhavnani-national-v2.dta](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-bhavnani-2026-11-28/bhavnani-national-v2.dta) | dta | 73081 | 15.3 MB |
 | [bhavnani-state-v3.dta](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-bhavnani-2026-11-28/bhavnani-state-v3.dta) | dta | 327294 | 69.3 MB |
-| [bhavnani-codebook-v2.pdf](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-bhavnani-2026-11-28/bhavnani-codebook-v2.pdf) | pdf | — | 71.5 KB |
+| [bhavnani-codebook-v2.pdf](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-bhavnani-2026-11-28/bhavnani-codebook-v2.pdf) | pdf | -- | 71.5 KB |
 
 ## Credit and reuse
 
@@ -30,3 +30,9 @@ Bhavnani, Rikhil R., 2014, India National and State Election Dataset, https://do
 The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author citation and dataset DOI as requested by Dataverse community norms. Original Stata and PDF bytes are unchanged; only the download filenames have been shortened.
 
 See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
+
+## GIS download
+
+[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/bhavnani-electoral-gis.zip) (241.0 MB). 25,386 of 39,710 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.
+
+See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).

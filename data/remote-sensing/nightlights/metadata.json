@@ -5,7 +5,7 @@
   "category": "remote-sensing",
   "level": "district",
   "coverage": {
-    "spatial": "India — 641 districts, 35 states/UTs",
+    "spatial": "India -- 641 districts, 35 states/UTs",
     "temporal": "2012–2024 (annual)",
     "admin_level": "district (Census 2011 boundaries)"
   },
@@ -43,7 +43,7 @@
       "format": "csv",
       "size": "1.5 MB",
       "storage": "repo",
-      "description": "Panel dataset — 8,334 rows (641 districts x 13 years) with nightlight statistics"
+      "description": "Panel dataset -- 8,334 rows (641 districts x 13 years) with nightlight statistics"
     },
     {
       "filename": "india-nightlights-timelapse.gif",
@@ -164,7 +164,7 @@
     {"name": "year", "type": "integer", "description": "Year of observation (2012-2024)"},
     {"name": "mean", "type": "float", "description": "Mean nightlight radiance (nW/cm²/sr)"},
     {"name": "median", "type": "float", "description": "Median nightlight radiance"},
-    {"name": "sum", "type": "float", "description": "Total radiance — proxy for economic activity"},
+    {"name": "sum", "type": "float", "description": "Total radiance -- proxy for economic activity"},
     {"name": "min", "type": "float", "description": "Minimum nightlight radiance"},
     {"name": "max", "type": "float", "description": "Maximum nightlight radiance"},
     {"name": "std", "type": "float", "description": "Standard deviation of radiance"},

@@ -34,9 +34,9 @@ gh release download infra/inland-waterways --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **Water Resources Information System (WRIS)** — https://indiawris.gov.in/
-- **Survey of India** — https://indiamaps.gov.in/
-- **indian_transport** by ramSeraph — https://github.com/ramSeraph/indian_transport
+- **Water Resources Information System (WRIS)** -- https://indiawris.gov.in/
+- **Survey of India** -- https://indiamaps.gov.in/
+- **indian_transport** by ramSeraph -- https://github.com/ramSeraph/indian_transport
 
 ## License
 

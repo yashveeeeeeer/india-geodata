@@ -4,7 +4,7 @@ name: Air quality history rebuild
 # files and rebuilds the per-year files the page reads, including the hour-by-hour
 # shape that the daily route cannot reconstruct.
 #
-# Needs AQI_KEY — a free key from airquality.xkdr.org. The bulk files refuse the
+# Needs AQI_KEY -- a free key from airquality.xkdr.org. The bulk files refuse the
 # published demo key for anything but 2024, and a key of your own also lifts the
 # row cap, so this takes downloads rather than tens of thousands of requests.
 #

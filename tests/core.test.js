@@ -50,7 +50,7 @@ test('toNumber() accepts the ways people write figures', () => {
 });
 
 test('isEmptyToken() treats placeholders as missing', () => {
-  for (const t of ['', ' ', 'NA', 'n/a', 'N.A', 'N.A.', '--', '—', '..', '#N/A', 'nil']) assert.ok(Core.isEmptyToken(t), t);
+  for (const t of ['', ' ', 'NA', 'n/a', 'N.A', 'N.A.', '--', String.fromCharCode(8212), '..', '#N/A', 'nil']) assert.ok(Core.isEmptyToken(t), t);
   assert.ok(!Core.isEmptyToken('0'));
   assert.ok(!Core.isEmptyToken('Nagaland'));
 });

@@ -4,10 +4,10 @@ Thanks for your interest in improving this dataset collection.
 
 ## Ways to contribute
 
-- **Report data errors** — Incorrect boundaries, misattributed features, outdated information
-- **Suggest new datasets** — Open-licensed Indian geospatial data we should include
-- **Improve documentation** — Fix typos, add attribute descriptions, clarify source notes
-- **Add metadata** — Help fill in `metadata.json` files with attribute tables and coverage details
+- **Report data errors** -- Incorrect boundaries, misattributed features, outdated information
+- **Suggest new datasets** -- Open-licensed Indian geospatial data we should include
+- **Improve documentation** -- Fix typos, add attribute descriptions, clarify source notes
+- **Add metadata** -- Help fill in `metadata.json` files with attribute tables and coverage details
 
 ## Reporting data issues
 

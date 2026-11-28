@@ -1,6 +1,6 @@
 # Natural Water Features
 
-Point and polygon geometries of natural water features across India — springs, waterfalls, geothermal springs, and islands from Survey of India topographic maps, Bhuvan, and the National Geoscience Data Repository.
+Point and polygon geometries of natural water features across India -- springs, waterfalls, geothermal springs, and islands from Survey of India topographic maps, Bhuvan, and the National Geoscience Data Repository.
 
 All files are distributed via GitHub Releases.
 
@@ -30,9 +30,9 @@ gh release download water/natural --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **Survey of India** — https://indiamaps.gov.in/
-- **ISRO Bhuvan** — https://bhuvan.nrsc.gov.in/
-- **NGDR (Bhukosh)** — https://bhukosh.gsi.gov.in/
+- **Survey of India** -- https://indiamaps.gov.in/
+- **ISRO Bhuvan** -- https://bhuvan.nrsc.gov.in/
+- **NGDR (Bhukosh)** -- https://bhukosh.gsi.gov.in/
 
 ## License
 

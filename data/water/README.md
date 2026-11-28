@@ -1,6 +1,6 @@
 # Water Data
 
-Water resource and hydrological geospatial datasets for India — rivers, lakes, reservoirs, wetlands, irrigation infrastructure, hydrological boundaries, and more.
+Water resource and hydrological geospatial datasets for India -- rivers, lakes, reservoirs, wetlands, irrigation infrastructure, hydrological boundaries, and more.
 
 ## Sub-datasets
 
@@ -17,17 +17,17 @@ Water resource and hydrological geospatial datasets for India — rivers, lakes,
 
 ## Sources
 
-- **India-WRIS** — Water Resources Information System (Ministry of Jal Shakti)
-- **Survey of India** — Topographic maps (water features)
-- **NCOG** — National Centre of Geo-Informatics (BharatMaps)
-- **Amrit Sarovar Water Observatory** — Pond monitoring (Ministry of Jal Shakti)
-- **SLUSI** — Soil and Land Use Survey of India (watershed boundaries)
-- **PM GatiShakti / BharatMaps** — Canals, dams, and irrigation
-- **Parivesh** — MoEFCC wetland and Ramsar boundaries
-- **Jal Dharohar** — National Water Body Census (Ministry of Jal Shakti)
-- **Swachh Bharat Mission / AMRUT** — Urban water infrastructure
-- **ISRO Bhuvan** — Islands and natural features
-- **NGDR (Bhukosh)** — Geological Survey of India geothermal springs
+- **India-WRIS** -- Water Resources Information System (Ministry of Jal Shakti)
+- **Survey of India** -- Topographic maps (water features)
+- **NCOG** -- National Centre of Geo-Informatics (BharatMaps)
+- **Amrit Sarovar Water Observatory** -- Pond monitoring (Ministry of Jal Shakti)
+- **SLUSI** -- Soil and Land Use Survey of India (watershed boundaries)
+- **PM GatiShakti / BharatMaps** -- Canals, dams, and irrigation
+- **Parivesh** -- MoEFCC wetland and Ramsar boundaries
+- **Jal Dharohar** -- National Water Body Census (Ministry of Jal Shakti)
+- **Swachh Bharat Mission / AMRUT** -- Urban water infrastructure
+- **ISRO Bhuvan** -- Islands and natural features
+- **NGDR (Bhukosh)** -- Geological Survey of India geothermal springs
 
 ## License
 

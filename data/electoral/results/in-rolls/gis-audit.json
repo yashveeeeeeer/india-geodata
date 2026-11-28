@@ -1,0 +1,152 @@
+{
+  "collection": "in-rolls",
+  "total_contests": 3492,
+  "mapped_winners": 3021,
+  "unmatched_contests": 471,
+  "unique_boundaries": 2948,
+  "crs": "EPSG:4326",
+  "invalid_output_geometries": 0,
+  "boundary_inputs": {
+    "pc-2024": {
+      "filename": "india-pc-2024.parquet",
+      "sha256": "aea5222d237a2a8a9558d39bef41353859811305265db7bdf00b6382249ff4b1"
+    },
+    "pc-2019": {
+      "filename": "india_pc_2019.shp",
+      "sha256": "b957908218b43eccf31bf6166bf2d01ed3a4576d6b218787334cb1756659ab51",
+      "sidecars": {
+        "india_pc_2019.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+        "india_pc_2019.dbf": "3c0fb374de0ddf04f2555dfadb97b195cc85b46f78dfd9b97849b6342b96cb41",
+        "india_pc_2019.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+        "india_pc_2019.shx": "51ee75d53a908eb78daa5acfe713e514ff465729448e5870b9d23c1dc036be25"
+      }
+    },
+    "ac-2014": {
+      "filename": "Susewind_Assembly_Constituencies_2014.parquet",
+      "sha256": "3b37011f4c5eaa5517aaeeca157ba42bb4c9d86834cf296fa1e061dc20b7ea1a"
+    },
+    "ac-pre2008": {
+      "filename": "AC_All_Final.shp",
+      "sha256": "952aa87762e9d8a641571a4ad0c9d78c8a2bf37d65af3a26996f7967ff595cff",
+      "sidecars": {
+        "AC_All_Final.dbf": "2d022535128fb687dfd8a9663e05c8449bb3a56978ffd52dc81884f44fd8b636",
+        "AC_All_Final.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+        "AC_All_Final.shx": "e4870af5d087548fb3c92bdddad1938fa1c1aaa3de53de21acf80e8adf413e07"
+      }
+    },
+    "ac-jk2022": {
+      "filename": "jk-ac-2022.parquet",
+      "sha256": "25728263ea16e327ff5a80a162ec6d2aa80c54f0f37e41a05317b88e9352c6a0"
+    },
+    "ac-sikkim2024": {
+      "filename": "sikkim-ac-2024.parquet",
+      "sha256": "93a6623c72faa2d77469a436bd8ac032d51c9c08d2bc1fb2701c3cedc0037162"
+    }
+  },
+  "source_geometry_repairs": {
+    "pc-2024": 0,
+    "pc-2019": 2,
+    "ac-2014": 3,
+    "ac-pre2008": 27,
+    "ac-jk2022": 1,
+    "ac-sikkim2024": 0
+  },
+  "source_audit": {
+    "AE_2023_2026.csv.gz": {
+      "source_rows": 34198,
+      "contests": 2779,
+      "missing_votes": 10,
+      "negative_votes": 0,
+      "contests_without_verified_winner": 10
+    },
+    "AE_adjourned_2016_2023.csv.gz": {
+      "source_rows": 94,
+      "contests": 5,
+      "missing_votes": 0,
+      "negative_votes": 0,
+      "contests_without_verified_winner": 0
+    },
+    "AE_byelections_2022_2026.csv.gz": {
+      "source_rows": 1863,
+      "contests": 157,
+      "missing_votes": 3,
+      "negative_votes": 0,
+      "contests_without_verified_winner": 3
+    },
+    "GE_2024.csv.gz": {
+      "source_rows": 8901,
+      "contests": 542,
+      "missing_votes": 0,
+      "negative_votes": 0,
+      "contests_without_verified_winner": 0
+    },
+    "GE_byelections_2022_2026.csv.gz": {
+      "source_rows": 127,
+      "contests": 9,
+      "missing_votes": 0,
+      "negative_votes": 0,
+      "contests_without_verified_winner": 0
+    }
+  },
+  "mapped_by_source": {
+    "AE_2023_2026.csv.gz": 2335,
+    "AE_adjourned_2016_2023.csv.gz": 5,
+    "AE_byelections_2022_2026.csv.gz": 130,
+    "GE_2024.csv.gz": 542,
+    "GE_byelections_2022_2026.csv.gz": 9
+  },
+  "unmatched_reasons": {
+    "2016 enclave boundary adjustments require a verified edition": 312,
+    "2023 Assam assembly boundaries not cleared for redistribution": 131,
+    "contest has missing or negative candidate votes": 13,
+    "boundary key absent": 6,
+    "name mismatch: boundary is SENDHWA (S.T.)": 1,
+    "name mismatch: boundary is RAJPUR (S.T.)": 1,
+    "name mismatch: boundary is PANSEMAL (S.T.)": 1,
+    "name mismatch: boundary is BARWANI (S.T.)": 1,
+    "name mismatch: boundary is Chanapora": 1,
+    "name mismatch: boundary is Dhamamgaon railway": 1,
+    "name mismatch: boundary is Bhiwandi Rural (S.T.)": 1,
+    "non-territorial constituency": 1,
+    "name mismatch: boundary is KAZHAKKOOTTAM": 1
+  },
+  "boundary_sources": [
+    {
+      "edition": "ac-2014",
+      "source": "https://doi.org/10.4119/unibi/2674065",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "edition": "ac-jk2022",
+      "source": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+      "license": "Unlicense (Shijith P. K.)",
+      "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE"
+    },
+    {
+      "edition": "ac-sikkim2024",
+      "source": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+      "license": "Unlicense (Shijith P. K.)",
+      "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE"
+    },
+    {
+      "edition": "pc-2019",
+      "source": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+      "license": "CC BY-SA 2.5 India",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/"
+    },
+    {
+      "edition": "pc-2024",
+      "source": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
+      "license": "DataMeet CC BY-SA 2.5 India base + Unlicense supplements",
+      "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE"
+    }
+  ],
+  "original_files_verified": {
+    "GE_2024.csv.gz": "0b3d27bd13e6747f6fc90a2090a70ec8cf6195ef87c90781d927c679bf325c5f",
+    "AE_2023_2026.csv.gz": "770a2ca235dee333758f43bb3c12cff34cb3a969fdc25c7608941eb94a352cc3",
+    "GE_byelections_2022_2026.csv.gz": "c150c5ca3d1395ee9680da00e6d3641978f97767cb9e5bdd8c6b664649d46c67",
+    "AE_byelections_2022_2026.csv.gz": "c3a1bb3f7726cf06537cf7ab0a7fcb5c03e168d033ce98da21cfa0196e5a67f6",
+    "AE_adjourned_2016_2023.csv.gz": "adc02ab8a6d618d930f3d679b2bbfc73d435c0168365d058f0b5b166203c0d12"
+  }
+}

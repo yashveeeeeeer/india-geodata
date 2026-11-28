@@ -51,12 +51,12 @@ gh release download infra/railways --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **Indian Railways GeoPortal** — https://gis.indianrailways.gov.in/
-- **Survey of India** — https://indiamaps.gov.in/
-- **PM GatiShakti National Master Plan** — https://bharatmaps.gov.in/
-- **ISRO Bhuvan** — https://bhuvan.nrsc.gov.in/
-- **indian_transport** by ramSeraph — https://github.com/ramSeraph/indian_transport
-- **INDIAN-SHAPEFILES** by datta07 — https://github.com/datta07/INDIAN-SHAPEFILES
+- **Indian Railways GeoPortal** -- https://gis.indianrailways.gov.in/
+- **Survey of India** -- https://indiamaps.gov.in/
+- **PM GatiShakti National Master Plan** -- https://bharatmaps.gov.in/
+- **ISRO Bhuvan** -- https://bhuvan.nrsc.gov.in/
+- **indian_transport** by ramSeraph -- https://github.com/ramSeraph/indian_transport
+- **INDIAN-SHAPEFILES** by datta07 -- https://github.com/datta07/INDIAN-SHAPEFILES
 
 ## License
 

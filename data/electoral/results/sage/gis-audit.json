@@ -1,0 +1,19 @@
+{
+  "collection": "sage",
+  "source_candidate_rows": 14730288,
+  "total_stations": 1020235,
+  "mapped_stations": 658615,
+  "missing_locations": 361620,
+  "rejected_coordinates": 0,
+  "invalid_output_geometries": 0,
+  "crs": "EPSG:4326",
+  "stations_with_invalid_votes": 18997,
+  "stations_with_top_vote_ties": 7463,
+  "stations_with_inconsistent_reported_totals": 833,
+  "join_key": "station_id; assigned from original geometry row order, starting at 1",
+  "boundary_sources": [],
+  "original_files_verified": {
+    "sage-india-returns-v5.parquet": "6aa65bb75fcd9f9a761003679f76fa907cb17d9ab3b25bae8b2b03aac5d06b5c",
+    "sage-india-geometries-v5.parquet": "5b2a0c9b97efcb294853ed80c8639a85b54e90df984dca2e2b6a112f0a3df743"
+  }
+}

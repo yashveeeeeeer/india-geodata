@@ -11,11 +11,11 @@ the HydroSense Lab at IIT Delhi in collaboration with IMD.
 
 ## Attributes
 
-- **StartDate / EndDate** — Flood event date range
-- **State** — Affected state(s)
-- **Districts** — Affected district(s)
-- **MainCause** — Primary cause (monsoon, cyclone, dam release, etc.)
-- **EventSour** — Source of event report
+- **StartDate / EndDate** -- Flood event date range
+- **State** -- Affected state(s)
+- **Districts** -- Affected district(s)
+- **MainCause** -- Primary cause (monsoon, cyclone, dam release, etc.)
+- **EventSour** -- Source of event report
 
 ## Source
 

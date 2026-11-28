@@ -4,7 +4,7 @@
 Three of them, each rebuilt from what it describes rather than accumulated, so
 none can drift away from it.
 
-The strip spans the whole record — seventeen years — and it has to draw before
+The strip spans the whole record -- seventeen years -- and it has to draw before
 anything else loads, so it cannot pull a matrix per year to do it. It reads one
 small file instead: daily/national.json, the national daily mean per pollutant
 for every day we hold.
@@ -22,11 +22,11 @@ chart. Both come from the same numbers.
 The second is series/index.json, the list of places whose series exist. The map
 gives those cities a darker rim, so you can tell at a glance which dot has a
 record behind it. The script that used to write it left the pipeline, and
-nothing took it over — so the file 404ed on every page load, seriesIndex stayed
+nothing took it over -- so the file 404ed on every page load, seriesIndex stayed
 empty, and every dot looked alike.
 
 The third is _data/air_quality.json, the handful of figures the Projects card
-prints. It used to be typed into the page — "6 pollutants, 558 stations" — and
+prints. It used to be typed into the page -- "6 pollutants, 558 stations" -- and
 558 was never a number this project held: there are 496 monitors on the roster
 and around 450 reporting in a given hour. A figure nobody recomputes is a figure
 that drifts, so this one is counted.
@@ -106,7 +106,7 @@ def build_series_index(data_dir):
 
     Read off the folders rather than kept as a separate tally: a place has a
     record exactly when there is a folder holding one. Separate from writing for
-    the same reason as build_national — the check needs the same answer."""
+    the same reason as build_national -- the check needs the same answer."""
     series_dir = os.path.join(data_dir, "series")
     if not os.path.isdir(series_dir):
         raise RuntimeError(f"no series folder at {series_dir}")
@@ -154,7 +154,7 @@ MIN_COVERED_STATIONS = 25   # a day is "covered" when at least this many monitor
 def covered_days(data_dir, first, last):
     """How many days in the span rest on a real network, and how many days the
     span holds. A day is covered when the national mean of any pollutant that
-    day stood on at least MIN_COVERED_STATIONS monitors — so the sparse early
+    day stood on at least MIN_COVERED_STATIONS monitors -- so the sparse early
     years and the 2025 source collapse, which leave one or two, do not count."""
     import datetime
     span = (datetime.date(last, 12, 31) - datetime.date(first, 1, 1)).days + 1
@@ -182,7 +182,7 @@ def build_summary(data_dir):
     The span is the outer envelope of everything we hold, and printed on its own
     it promises something the record does not keep: PM10 only starts in 2011 and
     skips 2012, and four of the six hold no 2025 at all. One earliest year read
-    as if every pollutant had it is the overstatement this counts against — the
+    as if every pollutant had it is the overstatement this counts against -- the
     card gets the number of pollutants that really do hold every year of the
     span, off the same index the span itself comes from."""
     def load(name):

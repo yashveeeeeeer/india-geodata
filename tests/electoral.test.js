@@ -31,7 +31,7 @@ function picker(hash = '') {
   return { nodes, location };
 }
 
-test('every edition and format resolves to its own download, checksum and warning', () => {
+test('every edition and format resolves to its own download, source and coverage note', () => {
   const { nodes, location } = picker();
   assert.equal(nodes.boundaryPicker.hidden, false);
   assert.equal(nodes.boundarySelection.hidden, true, 'no version is silently recommended');
@@ -46,7 +46,8 @@ test('every edition and format resolves to its own download, checksum and warnin
     edition.downloads.forEach((download, i) => {
       nodes.boundaryFormat.change(String(i));
       assert.equal(nodes.boundaryDownload.href, download.url);
-      assert.equal(nodes.boundaryChecksum.textContent, download.sha256);
+      assert.equal(nodes.boundarySource.href, edition.source_url);
+      assert.equal(nodes.boundaryLicense.href, edition.license_url || edition.source_url);
     });
   }
   nodes.boundaryLevel.change('AC');

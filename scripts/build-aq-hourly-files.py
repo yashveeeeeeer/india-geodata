@@ -12,8 +12,8 @@ Writes, split by year so no one fetches a decade to draw one chart:
     docs/projects/air-quality/data/series/<id>/<year>.json         per place, daily
     docs/projects/air-quality/data/series/<id>/index.json          name, years, cycle
 
-Readings average in two stages throughout — monitors into cities, then cities
-into the state and the country — so a city with many monitors does not speak for
+Readings average in two stages throughout -- monitors into cities, then cities
+into the state and the country -- so a city with many monitors does not speak for
 a whole state.
 
 Usage:

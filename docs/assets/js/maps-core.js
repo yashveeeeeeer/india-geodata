@@ -109,7 +109,7 @@
     return 1 - editDistance(a, b) / Math.max(a.length, b.length);
   }
 
-  var EMPTY_TOKENS = /^(na|n\/a|n\.a\.?|nan|null|nil|none|-{1,3}|–|—|\.\.|\.|\?|#n\/a|#value!|#div\/0!|#ref!)$/i;
+  var EMPTY_TOKENS = /^(na|n\/a|n\.a\.?|nan|null|nil|none|-{1,3}|–|\u{2014}|\.\.|\.|\?|#n\/a|#value!|#div\/0!|#ref!)$/iu;
   function isEmptyToken(v) { return v == null || String(v).trim() === '' || EMPTY_TOKENS.test(String(v).trim()); }
 
   function toNumber(v) {

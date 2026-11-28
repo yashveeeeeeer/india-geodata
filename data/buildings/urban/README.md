@@ -14,9 +14,9 @@ Building footprint polygons for urban areas across Indian states and UTs. Aggreg
 
 ## Source
 
-- **Release:** [ramSeraph/indian_buildings — urban](https://github.com/ramSeraph/indian_buildings/releases/tag/urban)
+- **Release:** [ramSeraph/indian_buildings -- urban](https://github.com/ramSeraph/indian_buildings/releases/tag/urban)
 - **Upstream:** AMRUT, Bhuvan, GSDL Delhi, VEDAS, NESDR
 
 ## License
 
-[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) — Public Domain
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) -- Public Domain

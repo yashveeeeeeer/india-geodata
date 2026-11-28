@@ -148,7 +148,7 @@ def get(key, limit, offset, tries=5, timeout=45.0):
 
 class OutOfTime(SystemExit):
     """Ran long. Raised as SystemExit so the caller exits 1 like any other giving
-    up — a job-level timeout would cancel the run and mark it failed, which is
+    up -- a job-level timeout would cancel the run and mark it failed, which is
     the one thing this hour is not supposed to do."""
 
 
@@ -299,8 +299,8 @@ def _norm(v):
 
 def _without_agency(v):
     """Drop the trailing " - OPERATOR". The two sources disagree about who runs a
-    monitor — the feed says IITM where our records say IMD for the same physical
-    station — so the operator is not safe to match on."""
+    monitor -- the feed says IITM where our records say IMD for the same physical
+    station -- so the operator is not safe to match on."""
     return _norm((v or "").rsplit(" - ", 1)[0])
 
 

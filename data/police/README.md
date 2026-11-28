@@ -50,8 +50,8 @@ gh release download police/jurisdictions --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **State GIS Portals** via Bharatmaps — https://bharatmaps.gov.in/
-- **INDIAN-SHAPEFILES** by datta07 — https://github.com/datta07/INDIAN-SHAPEFILES
+- **State GIS Portals** via Bharatmaps -- https://bharatmaps.gov.in/
+- **INDIAN-SHAPEFILES** by datta07 -- https://github.com/datta07/INDIAN-SHAPEFILES
 
 ## License
 

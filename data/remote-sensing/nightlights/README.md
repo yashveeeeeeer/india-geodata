@@ -10,7 +10,7 @@ Nighttime lights serve as a widely-used proxy for economic activity, urbanizatio
 
 | File | Format | Size | Description |
 |------|--------|------|-------------|
-| `nightlights_district_panel.csv` | CSV | 1.5 MB | Panel dataset — 8,334 rows (641 districts × 13 years) |
+| `nightlights_district_panel.csv` | CSV | 1.5 MB | Panel dataset -- 8,334 rows (641 districts × 13 years) |
 | `india-nightlights-timelapse.gif` | GIF | 796 KB | Animated visualization of nightlight changes |
 
 ### GitHub Release: `remote-sensing/nightlights` (~351 MB)
@@ -49,7 +49,7 @@ gh release download remote-sensing/nightlights
 | `year` | integer | Year of observation (2012–2024) |
 | `mean` | float | Mean nightlight radiance (nW/cm²/sr) |
 | `median` | float | Median nightlight radiance |
-| `sum` | float | Total radiance — proxy for economic activity |
+| `sum` | float | Total radiance -- proxy for economic activity |
 | `min` | float | Minimum nightlight radiance |
 | `max` | float | Maximum nightlight radiance |
 | `std` | float | Standard deviation of radiance |
@@ -59,15 +59,15 @@ gh release download remote-sensing/nightlights
 
 ## Usage notes
 
-- **Prefer `median` over `mean`** — less sensitive to outliers like gas flares or transient light sources.
+- **Prefer `median` over `mean`** -- less sensitive to outliers like gas flares or transient light sources.
 - **Use `sum`** to measure total light output for a district (correlates with GDP).
 - **Log-transformed columns** (`log1p_mean`, `log1p_median`) are provided for right-skewed distributions in regression models.
-- **Check `valid_pixel_count`** as a data quality diagnostic — low counts may indicate cloud cover or missing data.
+- **Check `valid_pixel_count`** as a data quality diagnostic -- low counts may indicate cloud cover or missing data.
 - District boundaries follow **Census 2011** definitions. These can be joined with other india-geodata datasets using `district_id`.
 
 ## Data source
 
-- **Satellite**: NOAA VIIRS DNB (Visible Infrared Imaging Radiometer Suite — Day/Night Band)
+- **Satellite**: NOAA VIIRS DNB (Visible Infrared Imaging Radiometer Suite -- Day/Night Band)
 - **Product**: Monthly composites (VCMCFG), aggregated to annual median
 - **Resolution**: 1000 metres
 - **Band**: `avg_rad` (average radiance in nW/cm²/sr)
@@ -76,8 +76,8 @@ gh release download remote-sensing/nightlights
 
 ## Related resources
 
-- [DMSP + VIIRS harmonized panel](../nightlights-dmsp-viirs/) — the same 641 districts back to 1992, with DMSP and VIIRS put on one scale.
-- [Development Data Lab's SHRUG](https://www.devdatalab.org/shrug_download/) — provides pre-built nightlight data (DMSP 1992–2013 and VIIRS 2012–2021) across 500,000+ villages and 8,000 towns.
+- [DMSP + VIIRS harmonized panel](../nightlights-dmsp-viirs/) -- the same 641 districts back to 1992, with DMSP and VIIRS put on one scale.
+- [Development Data Lab's SHRUG](https://www.devdatalab.org/shrug_download/) -- provides pre-built nightlight data (DMSP 1992–2013 and VIIRS 2012–2021) across 500,000+ villages and 8,000 towns.
 
 ## License
 

@@ -1,4 +1,4 @@
-# SHRUG — Socioeconomic High-resolution Rural-Urban Geographic Platform for India
+# SHRUG -- Socioeconomic High-resolution Rural-Urban Geographic Platform for India
 
 The SHRUG is an open-access data platform maintained by [Development Data Lab](https://www.devdatalab.org/) (DDL), led by Sam Asher (Johns Hopkins SAIS) and Paul Novosad (Dartmouth College). It brings together dozens of datasets covering India's 500,000+ villages and 8,000+ towns over 25 years, all linked with consistent geographic identifiers.
 
@@ -27,7 +27,7 @@ The SHRUG is an open-access data platform maintained by [Development Data Lab](h
 
 ## Geographic identifiers
 
-The SHRUG uses a unit called the **shrid** — a village or town with consistent boundaries since 1991. Villages and towns merge and split over time; shrids are aggregated to maintain consistent areas across all time periods.
+The SHRUG uses a unit called the **shrid** -- a village or town with consistent boundaries since 1991. Villages and towns merge and split over time; shrids are aggregated to maintain consistent areas across all time periods.
 
 Data is available at multiple levels: **village, town, subdistrict, district, and constituency**.
 
@@ -37,7 +37,7 @@ SHRUG data can be linked to india-geodata datasets using Census 2011 district co
 
 ## License
 
-**CC BY-NC-SA 4.0** — Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. Free for non-commercial use; commercial use requires permission from DDL.
+**CC BY-NC-SA 4.0** -- Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. Free for non-commercial use; commercial use requires permission from DDL.
 
 ## Citation
 

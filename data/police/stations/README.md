@@ -14,7 +14,7 @@ Point features with properties including station name, district, and state.
 
 ## Sources
 
-- **INDIAN-SHAPEFILES** by datta07 — https://github.com/datta07/INDIAN-SHAPEFILES
+- **INDIAN-SHAPEFILES** by datta07 -- https://github.com/datta07/INDIAN-SHAPEFILES
 
 ## License
 

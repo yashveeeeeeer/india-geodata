@@ -1,6 +1,6 @@
 # Urban Water Features
 
-Point and line geometries of urban water infrastructure — stormwater drains, ghats, and urban water bodies from the Swachh Bharat Mission and AMRUT programmes.
+Point and line geometries of urban water infrastructure -- stormwater drains, ghats, and urban water bodies from the Swachh Bharat Mission and AMRUT programmes.
 
 All files are distributed via GitHub Releases.
 
@@ -30,9 +30,9 @@ gh release download water/urban-water --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **Swachh Bharat Mission (SBM)** — https://sbm.gov.in/
-- **AMRUT** — https://amrut.gov.in/
+- **Swachh Bharat Mission (SBM)** -- https://sbm.gov.in/
+- **AMRUT** -- https://amrut.gov.in/
 
 ## License
 
-**India Open Government License** — https://data.gov.in/government-open-data-license-india
+**India Open Government License** -- https://data.gov.in/government-open-data-license-india

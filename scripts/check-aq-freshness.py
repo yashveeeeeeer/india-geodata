@@ -43,7 +43,7 @@ from aq_national import build_national, build_series_index, build_summary  # noq
 
 
 def load(path):
-    """(doc, problem) — a problem string means do not trust the doc."""
+    """(doc, problem) -- a problem string means do not trust the doc."""
     if not os.path.exists(path):
         return None, "has never been published"
     try:
@@ -106,7 +106,7 @@ def check_card(data_dir, root):
     has never held, because it was typed in rather than counted.
 
     Every key the summary carries is compared, so a figure added to the card is
-    covered the moment build_summary starts counting it — including the count of
+    covered the moment build_summary starts counting it -- including the count of
     pollutants that hold every year of the span, which is what keeps the span
     from reading as a record all six have kept since 2009."""
     path = os.path.join(root, "docs", "_data", "air_quality.json")
@@ -173,7 +173,7 @@ def check_strip(data_dir):
             adrift.append(f"{p} has {n_got} days, the series has {n_want}"
                           if n_got != n_want else f"{p} values differ")
     if adrift:
-        print("STALE strip: daily/national.json disagrees with series/india — "
+        print("STALE strip: daily/national.json disagrees with series/india -- "
               + "; ".join(adrift))
         return 1
 

@@ -24,8 +24,8 @@ gh release download infra/nic-roads --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **National Informatics Centre (NIC)** — https://bharatmaps.gov.in/
-- **indian_transport** by ramSeraph — https://github.com/ramSeraph/indian_transport
+- **National Informatics Centre (NIC)** -- https://bharatmaps.gov.in/
+- **indian_transport** by ramSeraph -- https://github.com/ramSeraph/indian_transport
 
 ## License
 

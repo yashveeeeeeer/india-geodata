@@ -129,7 +129,7 @@ def main():
             frame = gpd.read_parquet(path)
             susewind = provider == "Susewind"
             entry = register(f"{provider.lower()}-{level.lower()}", level, "India",
-                "2014 reference — Susewind" if susewind else "Mixed vintage — LGD-labelled",
+                "2014 reference -- Susewind" if susewind else "Mixed vintage -- LGD-labelled",
                 "2014 election reference; not a 2014 delimitation" if susewind else "Mixed pre/post-2008; collection date is not a boundary year",
                 "https://doi.org/10.4119/unibi/2674065" if susewind else "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/constituencies",
                 "CC BY-NC-SA 4.0" if susewind else "CC0 as distributed upstream; source terms also apply",
@@ -155,7 +155,7 @@ def main():
         directory = ROOT / f"data/electoral/{folder}-constituencies/national"
         paths = [p for p in directory.glob(stem + ".*") if p.suffix in {".shp", ".shx", ".dbf", ".prj", ".cpg", ".sbn", ".sbx"}]
         entry = register(f"datameet-{level.lower()}", level, "India",
-            "Mixed vintage — DataMeet" if level == "AC" else "2019 reference — DataMeet",
+            "Mixed vintage -- DataMeet" if level == "AC" else "2019 reference -- DataMeet",
             "Mixed pre/post-2008" if level == "AC" else "2019 election reference; before Assam 2023 and J&K 2022",
             f"https://github.com/datameet/maps/tree/master/{folder}-constituencies", license,
             "Mixed vintages and repeated seat IDs." if level == "AC" else "2019 boundaries; not the 2024 election map.",
@@ -168,7 +168,7 @@ def main():
         download(entry, bundle, "Shapefile ZIP")
 
     simple = ROOT / "data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson"
-    entry = register("datameet-pc-simplified", "PC", "India", "2019 reference — simplified", "2019 election reference",
+    entry = register("datameet-pc-simplified", "PC", "India", "2019 reference -- simplified", "2019 election reference",
         "https://github.com/datameet/maps/tree/master/parliamentary-constituencies", "CC0 (Arun Ganesh)",
         "Web display; simplified geometry with invalid polygons.", license_url="https://creativecommons.org/publicdomain/zero/1.0/")
     record(entry, gpd.read_file(simple), ["st_code", "pc_no"], "st_code", [simple])
@@ -187,7 +187,7 @@ def main():
             components.append(component)
             frames.append(frame)
         frame = gpd.GeoDataFrame(pd.concat(frames, ignore_index=True))
-        entry = register(f"eci-archive-{level.lower()}", level, "India", "Historical ECI archive — CRS unresolved",
+        entry = register(f"eci-archive-{level.lower()}", level, "India", "Historical ECI archive -- CRS unresolved",
             "Pre-2008 labels in sampled records; exact nationwide vintage unresolved",
             f"https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/{folder}-constituencies/eci-statewise",
             "Original ECI/DataMeet source terms; archive license undocumented",
@@ -205,7 +205,7 @@ def main():
     with zipfile.ZipFile(path) as archive:
         for name in ["AC_All_Final" + ext for ext in (".shp", ".shx", ".dbf", ".prj")]:
             (pre / name).write_bytes(archive.read(name))
-    entry = register("pre2008-ac", "AC", "India", "Pre-2008 — corrected ECI (2012 file)",
+    entry = register("pre2008-ac", "AC", "India", "Pre-2008 -- corrected ECI (2012 file)",
         "Before the 2009 election; author update April 2012",
         HISTORICAL, "Research use with credit to Sandip Sukhtankar and Manasa Patnam",
         "Research use with credit; approximate, not village-scale.",
@@ -214,12 +214,12 @@ def main():
     download(entry, path, "Shapefile ZIP · author's download", HISTORICAL_ZIP)
 
     supplements = [
-        ("jk-ac-2022", "AC", "Jammu & Kashmir", "2022 delimitation — 2024 map", "J&K 2022 order; 2024 source update", "j_and_k_assembly_new_borders", ["state_id", "seat_id"], "state_id", "seat_id", "9999"),
-        ("assam-pc-2023", "PC", "Assam", "2023 delimitation — 2024 map", "Assam 2023 order", "assam_ls_new_borders", ["state_ut_code", "ls_seat_code"], "state_ut_code", "ls_seat_code", "999"),
-        ("jk-pc-2022", "PC", "Jammu & Kashmir", "2022 delimitation — 2024 map", "J&K 2022 order", "j_and_k_ls_new_borders", ["state_ut_code", "ls_seat_code"], "state_ut_code", "ls_seat_code", "999"),
-        ("ladakh-pc-2024", "PC", "Ladakh", "2024 reference — Ladakh", "2024 election reference; UT formed 2019", "ladakh_ls_new_borders", ["state_ut_code", "ls_seat_code"], "state_ut_code", "ls_seat_code", "999"),
-        ("india-pc-2024", "PC", "India", "2024 reference — community map", "2019 base with Assam 2023 and J&K 2022 replacements", "india_ls_seats_545", ["state_ut_code", "ls_seat_code"], "state_ut_code", "ls_seat_code", "999"),
-        ("sikkim-ac-2024", "AC", "Sikkim", "2008 framework — 2024 map", "2008 framework; 2024 election reference", "sikkim_assembly_updated", ["ac_num"], None, "ac_num", "9999"),
+        ("jk-ac-2022", "AC", "Jammu & Kashmir", "2022 delimitation -- 2024 map", "J&K 2022 order; 2024 source update", "j_and_k_assembly_new_borders", ["state_id", "seat_id"], "state_id", "seat_id", "9999"),
+        ("assam-pc-2023", "PC", "Assam", "2023 delimitation -- 2024 map", "Assam 2023 order", "assam_ls_new_borders", ["state_ut_code", "ls_seat_code"], "state_ut_code", "ls_seat_code", "999"),
+        ("jk-pc-2022", "PC", "Jammu & Kashmir", "2022 delimitation -- 2024 map", "J&K 2022 order", "j_and_k_ls_new_borders", ["state_ut_code", "ls_seat_code"], "state_ut_code", "ls_seat_code", "999"),
+        ("ladakh-pc-2024", "PC", "Ladakh", "2024 reference -- Ladakh", "2024 election reference; UT formed 2019", "ladakh_ls_new_borders", ["state_ut_code", "ls_seat_code"], "state_ut_code", "ls_seat_code", "999"),
+        ("india-pc-2024", "PC", "India", "2024 reference -- community map", "2019 base with Assam 2023 and J&K 2022 replacements", "india_ls_seats_545", ["state_ut_code", "ls_seat_code"], "state_ut_code", "ls_seat_code", "999"),
+        ("sikkim-ac-2024", "AC", "Sikkim", "2008 framework -- 2024 map", "2008 framework; 2024 election reference", "sikkim_assembly_updated", ["ac_num"], None, "ac_num", "9999"),
     ]
     for id, level, region, label, vintage, stem, keys, state, id_col, sentinel in supplements:
         url = f"https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/{SUPPLEMENT_COMMIT}/{stem}.geojson"
@@ -280,7 +280,7 @@ def main():
         url = f"https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/{ECI_MIRROR_COMMIT}/2026_assembly_election/{slug}_{code}/{slug}.geojson"
         path = fetch(url, sources / f"eci-2026-{slug}.geojson")
         frame = gpd.read_file(path)
-        entry = register(f"eci-2026-{slug}", "AC", region, "2026 results reference — external mirror",
+        entry = register(f"eci-2026-{slug}", "AC", region, "2026 results reference -- external mirror",
             "Assam 2023 framework; 2026 results reference" if slug == "assam" else "2026 results reference; exact polygon vintage not independently established",
             f"https://github.com/saisantoshv3/assemnbly_gis_files/tree/{ECI_MIRROR_COMMIT}",
             "No license declared in mirror; original ECI terms unresolved",

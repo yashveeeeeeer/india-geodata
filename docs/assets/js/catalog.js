@@ -15,7 +15,7 @@
   //  Uses fetch + ReadableStream to download large files with progress.
   //  Falls back to normal <a> click for small files or unsupported browsers.
   // =========================================================================
-  var CHUNK_THRESHOLD = 50 * 1024 * 1024; // 50 MB — use resumable for files above this
+  var CHUNK_THRESHOLD = 50 * 1024 * 1024; // 50 MB -- use resumable for files above this
   var activeDownloads = new Map();
 
   function parseSize(sizeStr) {
@@ -117,7 +117,7 @@
         activeDownloads.delete(fileName);
         if (err.name === 'AbortError') return;
         ui.fill.style.background = '#ef4444';
-        ui.text.textContent = 'Failed — click to retry';
+        ui.text.textContent = 'Failed -- click to retry';
         ui.cancel.style.display = 'none';
         ui.cell.style.cursor = 'pointer';
         ui.cell.onclick = function() {

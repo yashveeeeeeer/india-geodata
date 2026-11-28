@@ -2,8 +2,8 @@
 """Download the archive's monthly Parquet files.
 
 These hold the raw hourly readings. The published demo key is refused for
-anything but 2024, so this needs a key of its own — free from
-airquality.xkdr.org — passed as AQI_KEY.
+anything but 2024, so this needs a key of its own -- free from
+airquality.xkdr.org -- passed as AQI_KEY.
 
 Going through the bulk files rather than the query API matters for two reasons:
 the readings arrive hourly rather than as daily means, which is what the

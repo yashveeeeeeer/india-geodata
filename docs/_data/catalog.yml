@@ -1,6 +1,6 @@
 - name: admin-blocks
   title: Blocks (Community Development Blocks)
-  description: Polygon boundaries of community development blocks — the primary rural
+  description: Polygon boundaries of community development blocks -- the primary rural
     administrative unit below the district level. Sourced from LGD, PMGSY, and Bhuvan.
   category: administrative
   level: block
@@ -516,7 +516,7 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/habitations
 - name: admin-panchayats
   title: Gram Panchayats
-  description: Polygon boundaries of gram panchayats — India's village-level local
+  description: Polygon boundaries of gram panchayats -- India's village-level local
     self-government units. Sourced from LGD, Bhuvan, and eGramSwaraj.
   category: administrative
   level: panchayat
@@ -652,7 +652,7 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/states
 - name: admin-subdistricts
   title: Sub-Districts (Tehsils/Talukas)
-  description: Boundaries of all tehsils, talukas, and mandals — the administrative
+  description: Boundaries of all tehsils, talukas, and mandals -- the administrative
     tier between district and block. From LGD and Survey of India.
   category: administrative
   level: subdistrict
@@ -710,7 +710,7 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/subdistricts
 - name: admin-villages
   title: Villages
-  description: Polygon boundaries for all census villages of India — the smallest
+  description: Polygon boundaries for all census villages of India -- the smallest
     administrative unit with defined boundaries. From LGD, Survey of India, and Bhuvan.
   category: administrative
   level: village
@@ -1060,53 +1060,53 @@
     format: parquet
     size: 55.0 MB
     storage: release
-    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    description: 2014 reference -- Susewind; Incomplete coverage; some invalid polygons.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Assembly_Constituencies_2014.parquet
   - name: Susewind_Assembly_Constituencies_2014.geojsonl.7z
     format: geojsonl.7z
     size: 37.4 MB
     storage: release
-    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    description: 2014 reference -- Susewind; Incomplete coverage; some invalid polygons.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Assembly_Constituencies_2014.geojsonl.7z
   - name: Susewind_Assembly_Constituencies_2014.pmtiles
     format: pmtiles
     size: 14.8 MB
     storage: release
-    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    description: 2014 reference -- Susewind; Incomplete coverage; some invalid polygons.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Assembly_Constituencies_2014.pmtiles
   - name: LGD_Assembly_Constituencies.parquet
     format: parquet
     size: 37.8 MB
     storage: release
-    description: Mixed vintage — LGD-labelled; Mixed boundary eras; not a current
+    description: Mixed vintage -- LGD-labelled; Mixed boundary eras; not a current
       national map.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Assembly_Constituencies.parquet
   - name: LGD_Assembly_Constituencies.geojsonl.7z
     format: geojsonl.7z
     size: 33.5 MB
     storage: release
-    description: Mixed vintage — LGD-labelled; Mixed boundary eras; not a current
+    description: Mixed vintage -- LGD-labelled; Mixed boundary eras; not a current
       national map.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Assembly_Constituencies.geojsonl.7z
   - name: LGD_Assembly_Constituencies.pmtiles
     format: pmtiles
     size: 23.3 MB
     storage: release
-    description: Mixed vintage — LGD-labelled; Mixed boundary eras; not a current
+    description: Mixed vintage -- LGD-labelled; Mixed boundary eras; not a current
       national map.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Assembly_Constituencies.pmtiles
   - name: datameet_ac_mixed.zip
     format: zip
     size: 3.6 MB
     storage: release
-    description: Mixed vintage — DataMeet; Mixed vintages and repeated seat IDs.
+    description: Mixed vintage -- DataMeet; Mixed vintages and repeated seat IDs.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/datameet_ac_mixed.zip
   - name: eci_historical_ac_crs_unresolved.zip
     format: zip
     size: 4.3 MB
     storage: release
-    description: Historical ECI archive — CRS unresolved; No CRS. AC coordinates are
-      misplaced; unsuitable for spatial joins.
+    description: Historical ECI archive -- CRS unresolved; No CRS. AC coordinates
+      are misplaced; unsuitable for spatial joins.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/eci_historical_ac_crs_unresolved.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral/constituencies
 - name: electoral-pc
@@ -1145,74 +1145,74 @@
     format: parquet
     size: 24.4 MB
     storage: release
-    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    description: 2014 reference -- Susewind; Incomplete coverage; some invalid polygons.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Parliament_Constituencies_2014.parquet
   - name: Susewind_Parliament_Constituencies_2014.geojsonl.7z
     format: geojsonl.7z
     size: 17.0 MB
     storage: release
-    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    description: 2014 reference -- Susewind; Incomplete coverage; some invalid polygons.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Parliament_Constituencies_2014.geojsonl.7z
   - name: Susewind_Parliament_Constituencies_2014.pmtiles
     format: pmtiles
     size: 7.2 MB
     storage: release
-    description: 2014 reference — Susewind; Incomplete coverage; some invalid polygons.
+    description: 2014 reference -- Susewind; Incomplete coverage; some invalid polygons.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/Susewind_Parliament_Constituencies_2014.pmtiles
   - name: LGD_Parliament_Constituencies.parquet
     format: parquet
     size: 20.1 MB
     storage: release
-    description: Mixed vintage — LGD-labelled; state/PC-number pairs collide. Use
+    description: Mixed vintage -- LGD-labelled; state/PC-number pairs collide. Use
       pc_id.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Parliament_Constituencies.parquet
   - name: LGD_Parliament_Constituencies.geojsonl.7z
     format: geojsonl.7z
     size: 17.5 MB
     storage: release
-    description: Mixed vintage — LGD-labelled; state/PC-number pairs collide. Use
+    description: Mixed vintage -- LGD-labelled; state/PC-number pairs collide. Use
       pc_id.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Parliament_Constituencies.geojsonl.7z
   - name: LGD_Parliament_Constituencies.pmtiles
     format: pmtiles
     size: 10.3 MB
     storage: release
-    description: Mixed vintage — LGD-labelled; state/PC-number pairs collide. Use
+    description: Mixed vintage -- LGD-labelled; state/PC-number pairs collide. Use
       pc_id.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral/constituencies/LGD_Parliament_Constituencies.pmtiles
   - name: datameet_pc_2019.zip
     format: zip
     size: 37.1 MB
     storage: release
-    description: 2019 reference — DataMeet; 2019 boundaries; not the 2024 election
+    description: 2019 reference -- DataMeet; 2019 boundaries; not the 2024 election
       map.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/datameet_pc_2019.zip
   - name: eci_historical_pc_crs_unresolved.zip
     format: zip
     size: 2.1 MB
     storage: release
-    description: Historical ECI archive — CRS unresolved; No CRS declaration. Confirm
+    description: Historical ECI archive -- CRS unresolved; No CRS declaration. Confirm
       coordinates and vintage before spatial joins.
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-boundaries-2026-11/eci_historical_pc_crs_unresolved.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral/constituencies
 - name: electoral-results-bhavnani
-  title: Historical Election Results — Bhavnani, 1977–2015
-  description: Candidate-level results for India's national and state legislatures
-    from the India National and State Election Dataset. Includes separate national
-    and state files with documentation.
+  title: Historical Election Results -- Bhavnani, 1977–2015
+  description: Historical national and state election winners joined to compatible
+    constituency boundaries, with Bhavnani’s original Stata files.
   category: electoral
   level: constituency
   formats:
+  - zip
   - dta
   - pdf
-  license_id: CC0-1.0
+  license_id: Varies by component
   storage: release
   release_tag: electoral-results-bhavnani-2026-11-28
   url: data/electoral/results/bhavnani
   guide_url: /electoral/results/#electoral-results-bhavnani
-  guide_label: Choose files & download
+  guide_label: Choose GIS data & download
   dataset_kind: election-results
-  geographic_status: Tables — no geometry
+  geographic_status: Constituency polygons with winners
   sources:
   - name: India National and State Election Dataset
     url: https://doi.org/10.7910/DVN/26526
@@ -1223,75 +1223,94 @@
   terms_summary: The Harvard Dataverse V4 deposit declares CC0 1.0. Retain the author
     citation and dataset DOI as requested by Dataverse community norms. Original Stata
     and PDF bytes are unchanged; only the download filenames have been shortened.
+    Joined boundaries retain their own attribution, share-alike and research/non-commercial
+    terms, as applicable. See GIS.md for component credits and licences.
   coverage:
     spatial: India; see file-specific coverage
     temporal: 1977–2015 (dataset-level coverage; inspect per-file coverage)
   checked_on: '2026-11-28'
   metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/bhavnani/metadata.json
-  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  license_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/GIS.md
   files:
+  - name: bhavnani-electoral-gis.zip
+    format: zip
+    size: 241.0 MB
+    storage: release
+    description: Winning candidates, parties and votes attached to constituency polygons.
+      Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
+    label: Constituency winners and boundaries
+    size_bytes: 252674016
+    sha256: 20d803b983fa0c6402327e493bf0649dd37c616f4477a8400b03c9445267f758
+    source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/gis-audit.json
+    row_count: 25386
+    election_type: Lok Sabha & Vidhan Sabha
+    region: India
+    edition: 1977–2015
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/bhavnani-electoral-gis.zip
   - name: bhavnani-national-v2.dta
     format: dta
     size: 15.3 MB
     storage: release
-    description: National election candidates — Stata v2
-    label: National election candidates — Stata v2
+    description: National election candidates -- Stata v2
+    label: National election candidates -- Stata v2
     size_bytes: 16080570
     sha256: 4c15e5357057d321d020f50273257517bce1b3d332885ea99f78d00e79f67055
     source_url: https://dataverse.harvard.edu/api/access/datafile/:persistentId?persistentId=doi:10.7910/DVN/26526/HBE7JL&format=original
     row_count: 73081
     election_type: Lok Sabha
-    region: India — source coverage
-    edition: 1977–2014 — national file v2
+    region: India -- source coverage
+    edition: 1977–2014 -- national file v2
     coordinate_system: null
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-bhavnani-2026-11-28/bhavnani-national-v2.dta
   - name: bhavnani-state-v3.dta
     format: dta
     size: 69.3 MB
     storage: release
-    description: State election candidates — Stata v3
-    label: State election candidates — Stata v3
+    description: State election candidates -- Stata v3
+    label: State election candidates -- Stata v3
     size_bytes: 72662460
     sha256: 1ab0d6949e216e8f837b9a371ecf9f2f8372789e1f6245a88673fce883a11412
     source_url: https://dataverse.harvard.edu/api/access/datafile/:persistentId?persistentId=doi:10.7910/DVN/26526/MGOGME&format=original
     row_count: 327294
     election_type: Vidhan Sabha
-    region: India — source coverage
-    edition: 1977–2015 — state file v3
+    region: India -- source coverage
+    edition: 1977–2015 -- state file v3
     coordinate_system: null
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-bhavnani-2026-11-28/bhavnani-state-v3.dta
   - name: bhavnani-codebook-v2.pdf
     format: pdf
     size: 71.5 KB
     storage: release
-    description: Dataset documentation — PDF
-    label: Dataset documentation — PDF
+    description: Dataset documentation -- PDF
+    label: Dataset documentation -- PDF
     size_bytes: 73177
     sha256: 01ca1b0237526b67bcf7547f11e22b2f6fb00664dd497172288c8d29b128f3cc
     source_url: https://dataverse.harvard.edu/api/access/datafile/:persistentId?persistentId=doi:10.7910/DVN/26526/WCQF1B
     election_type: Documentation
-    region: India — source coverage
+    region: India -- source coverage
     edition: Codebook v2
     coordinate_system: null
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-bhavnani-2026-11-28/bhavnani-codebook-v2.pdf
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-bhavnani-2026-11-28
 - name: electoral-results-eci
-  title: Lok Sabha 2024 Results — ECI / OGD
-  description: Official 2024 candidate votes for 542 parliamentary constituencies,
-    preserved as an archived CSV, plus a separate extract of winning candidates, parties
-    and margins. Surat’s uncontested result is excluded by the source.
+  title: Lok Sabha 2024 Results -- ECI / OGD
+  description: Lok Sabha 2024 winning candidates and parties joined to constituency
+    boundaries, with the archived ECI results table.
   category: electoral
   level: parliamentary-constituency
   formats:
+  - zip
   - csv
-  license_id: GODL-India
+  license_id: Varies by component
   storage: release
   release_tag: electoral-results-eci-2026-11-28
   url: data/electoral/results/eci
   guide_url: /electoral/results/#electoral-results-eci
-  guide_label: Choose files & download
+  guide_label: Choose GIS data & download
   dataset_kind: election-results
-  geographic_status: Tables — no geometry
+  geographic_status: Constituency polygons with winners
   sources:
   - name: Election Commission of India / OGD Platform
     url: https://www.data.gov.in/resource/constituency-wise-detailed-result-during-2024
@@ -1313,26 +1332,45 @@
     datasets on the OGD Platform under NDSAP. Retain the ECI/OGD attribution and licence
     link, identify changes, avoid misleading presentation and do not imply endorsement.
     No warranty. The source statistical report is for academic and research use; statutory
-    returns remain authoritative.
+    returns remain authoritative. Joined boundaries retain their own attribution,
+    share-alike and research/non-commercial terms, as applicable. See GIS.md for component
+    credits and licences.
   coverage:
-    spatial: India — 542 reported parliamentary constituencies, excluding Surat
+    spatial: India -- 542 reported parliamentary constituencies, excluding Surat
     temporal: 2024 Lok Sabha general election
   checked_on: '2026-11-28'
   metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/eci/metadata.json
-  license_url: https://www.data.gov.in/Godl
+  license_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/eci/GIS.md
   files:
+  - name: eci-electoral-gis.zip
+    format: zip
+    size: 3.3 MB
+    storage: release
+    description: Winning candidates, parties and votes attached to constituency polygons.
+      Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
+    label: Constituency winners and boundaries
+    size_bytes: 3460714
+    sha256: 4957bd47e0cc845f2919d69c3c2a9a3f2495ce7ac9e9a8e2aa05544dddcf913d
+    source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/eci/gis-audit.json
+    row_count: 542
+    election_type: Lok Sabha
+    region: India
+    edition: '2024'
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/eci-electoral-gis.zip
   - name: 33-Constituency-Wise-Detailed-Result.csv
     format: csv
     size: 1.0 MB
     storage: release
-    description: Detailed results — original archived CSV
-    label: Detailed results — original archived CSV
+    description: Detailed results -- original archived CSV
+    label: Detailed results -- original archived CSV
     size_bytes: 1076637
     sha256: 09739d5f3dc204286f25a596879bc469df330934ba21424920e13ba2b3d64b9a
     source_url: https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/raw/eci_reports/lok_sabha_2024/33-Constituency-Wise-Detailed-Result.csv
     row_count: 8909
     election_type: Lok Sabha
-    region: India — 542 reported constituencies
+    region: India -- 542 reported constituencies
     edition: '2024'
     coordinate_system: null
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-eci-2026-11-28/33-Constituency-Wise-Detailed-Result.csv
@@ -1340,36 +1378,36 @@
     format: csv
     size: 49.3 KB
     storage: release
-    description: Winning candidates and parties — derived CSV
-    label: Winning candidates and parties — derived CSV
+    description: Winning candidates and parties -- derived CSV
+    label: Winning candidates and parties -- derived CSV
     size_bytes: 50445
     sha256: c26c32115a55ff1a005a52b496093bf872c7f9a3c7e60305943c3d8f1d3af7af
     source_url: https://www.data.gov.in/resource/constituency-wise-detailed-result-during-2024
     row_count: 542
     election_type: Lok Sabha
-    region: India — 542 reported constituencies
+    region: India -- 542 reported constituencies
     edition: '2024'
     coordinate_system: null
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-eci-2026-11-28/eci-lok-sabha-2024-winners-542.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-eci-2026-11-28
 - name: electoral-results-inrolls
-  title: Recent Election Results — in-rolls
-  description: Candidate-level results for the 2024 Lok Sabha and 20 assembly elections
-    held from November 2023 to May 2026. Includes parties, votes, positions and margins,
-    with separate by-election and adjourned-poll files.
+  title: Recent Election Results -- in-rolls
+  description: Recent election winners and parties joined to constituency boundaries,
+    with original candidate results and by-election files.
   category: electoral
   level: constituency
   formats:
+  - zip
   - csv.gz
-  license_id: Non-commercial / source terms
+  license_id: Varies by component
   storage: release
   release_tag: electoral-results-in-rolls-2026-11-28
   url: data/electoral/results/in-rolls
   guide_url: /electoral/results/#electoral-results-inrolls
-  guide_label: Choose files & download
+  guide_label: Choose GIS data & download
   dataset_kind: election-results
-  geographic_status: Tables — no geometry
+  geographic_status: Constituency polygons with winners
   sources:
   - name: in-rolls / eci_results
     url: https://github.com/in-rolls/eci_results
@@ -1392,15 +1430,34 @@
   terms_summary: The compiler licenses its code under MIT, not the combined data.
     Retain ECI attribution and TCPD citations. TCPD-derived party labels and seat
     facts carry TCPD non-commercial terms. No endorsement is implied. Check the linked
-    source terms before commercial use.
+    source terms before commercial use. Joined boundaries retain their own attribution,
+    share-alike and research/non-commercial terms, as applicable. See GIS.md for component
+    credits and licences.
   coverage:
     spatial: India; see file-specific coverage
     temporal: 'Main files: Lok Sabha 2024; assemblies November 2023–May 2026. Separate
       supplements cover earlier polls.'
   checked_on: '2026-11-28'
   metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/in-rolls/metadata.json
-  license_url: https://github.com/in-rolls/eci_results#citation-and-terms
+  license_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/GIS.md
   files:
+  - name: in-rolls-electoral-gis.zip
+    format: zip
+    size: 100.2 MB
+    storage: release
+    description: Winning candidates, parties and votes attached to constituency polygons.
+      Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
+    label: Constituency winners and boundaries
+    size_bytes: 105049359
+    sha256: d4c706abfa100872215d918548c8bcced2126e94838a24fb73bb00d6c21a5695
+    source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/gis-audit.json
+    row_count: 3021
+    election_type: Lok Sabha & Vidhan Sabha
+    region: India
+    edition: 2016–2026
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/in-rolls-electoral-gis.zip
   - name: GE_2024.csv.gz
     format: csv.gz
     size: 249.2 KB
@@ -1412,7 +1469,7 @@
     source_url: https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/GE_2024.csv.gz
     row_count: 8901
     election_type: Lok Sabha
-    region: India — 542 reported constituencies
+    region: India -- 542 reported constituencies
     edition: '2024'
     coordinate_system: null
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-in-rolls-2026-11-28/GE_2024.csv.gz
@@ -1441,7 +1498,7 @@
     sha256: c150c5ca3d1395ee9680da00e6d3641978f97767cb9e5bdd8c6b664649d46c67
     source_url: https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/GE_byelections_2022_2026.csv.gz
     row_count: 127
-    election_type: Lok Sabha — by-elections
+    election_type: Lok Sabha -- by-elections
     region: Selected constituencies across 6 states
     edition: 2022–2026
     coordinate_system: null
@@ -1456,7 +1513,7 @@
     sha256: c3a1bb3f7726cf06537cf7ab0a7fcb5c03e168d033ce98da21cfa0196e5a67f6
     source_url: https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/AE_byelections_2022_2026.csv.gz
     row_count: 1863
-    election_type: Vidhan Sabha — by-elections
+    election_type: Vidhan Sabha -- by-elections
     region: Selected constituencies across 29 states/UTs
     edition: 2022–2026
     coordinate_system: null
@@ -1471,20 +1528,20 @@
     sha256: adc02ab8a6d618d930f3d679b2bbfc73d435c0168365d058f0b5b166203c0d12
     source_url: https://raw.githubusercontent.com/in-rolls/eci_results/c4d63a03323898c9471bac982ab773448caadd59/data/release/AE_adjourned_2016_2023.csv.gz
     row_count: 94
-    election_type: Vidhan Sabha — adjourned polls
+    election_type: Vidhan Sabha -- adjourned polls
     region: Selected constituencies across 4 states
     edition: 2016–2023
     coordinate_system: null
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-in-rolls-2026-11-28/AE_adjourned_2016_2023.csv.gz
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-in-rolls-2026-11-28
 - name: electoral-results-sage
-  title: Polling-station Votes & Locations — SAGE
-  description: 'India’s 2019 Lok Sabha polling-station returns from SAGE Dataverse
-    V5: 14,730,288 candidate-vote rows and 1,020,235 station records. Coordinates
-    are available for 658,615 stations (64.56%). Separate returns and geometry downloads.'
+  title: Polling-station Votes & Locations -- SAGE
+  description: Polling-station points linked to candidate votes for Lok Sabha 2019,
+    including leading-party attributes and source quality flags.
   category: electoral
   level: polling-station
   formats:
+  - zip
   - parquet
   - geoparquet
   license_id: CC0-1.0
@@ -1492,11 +1549,11 @@
   release_tag: electoral-results-sage-2026-11-28
   url: data/electoral/results/sage
   guide_url: /electoral/results/#electoral-results-sage
-  guide_label: Choose files & download
+  guide_label: Choose GIS data & download
   dataset_kind: election-results
-  geographic_status: Partially geocoded polling stations
+  geographic_status: Polling-station points with votes
   sources:
-  - name: SAGE — Harvard Dataverse V5
+  - name: SAGE -- Harvard Dataverse V5
     url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YGJR1L&version=5.0
     authority: Noah Dasanaike
     role: publisher and CC0 licence record
@@ -1518,6 +1575,23 @@
   metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/sage/metadata.json
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
+  - name: sage-electoral-gis.zip
+    format: zip
+    size: 113.3 MB
+    storage: release
+    description: GeoPackage and GeoParquet points, plus all candidate votes linked
+      by station_id. Coordinates use WGS 84 (EPSG:4326).
+    label: Polling-station points and votes
+    size_bytes: 118784434
+    sha256: ab7161ad0a6287be0dc11c757db13ef2483d76a0457df11c95d833290cbeaf07
+    source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/sage/gis-audit.json
+    row_count: 658615
+    election_type: Lok Sabha
+    region: India
+    edition: '2019'
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/sage-electoral-gis.zip
   - name: sage-india-returns-v5.parquet
     format: parquet
     size: 33.5 MB
@@ -1529,43 +1603,43 @@
     source_url: https://dataverse.harvard.edu/api/access/datafile/14398065
     row_count: 14730288
     election_type: Lok Sabha
-    region: India — 34 reported states/UTs; partial geocoding
-    edition: 2019 — Dataverse V5
+    region: India -- 34 reported states/UTs; partial geocoding
+    edition: 2019 -- Dataverse V5
     coordinate_system: EPSG:4326
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-sage-2026-11-28/sage-india-returns-v5.parquet
   - name: sage-india-geometries-v5.parquet
     format: geoparquet
     size: 15.3 MB
     storage: release
-    description: Polling-station geometries — WKB GeoParquet
-    label: Polling-station geometries — WKB GeoParquet
+    description: Polling-station geometries -- WKB GeoParquet
+    label: Polling-station geometries -- WKB GeoParquet
     size_bytes: 16033949
     sha256: 5b2a0c9b97efcb294853ed80c8639a85b54e90df984dca2e2b6a112f0a3df743
     source_url: https://dataverse.harvard.edu/api/access/datafile/14398128
     row_count: 1020235
     election_type: Lok Sabha
-    region: India — 34 reported states/UTs; partial geocoding
-    edition: 2019 — Dataverse V5
+    region: India -- 34 reported states/UTs; partial geocoding
+    edition: 2019 -- Dataverse V5
     coordinate_system: EPSG:3857
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-sage-2026-11-28/sage-india-geometries-v5.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-sage-2026-11-28
 - name: electoral-results-tcpd
-  title: Historical Election Results — TCPD / Lok Dhaba
-  description: Historical Lok Sabha and assembly candidate results from the June 2023
-    TCPD archive, including parties, votes, positions and election identifiers. Parliamentary
-    observations span 1962–2021; assembly observations span 1961–2023.
+  title: Historical Election Results -- TCPD / Lok Dhaba
+  description: Historical national and assembly winners joined to compatible constituency
+    boundaries, alongside the TCPD candidate archive.
   category: electoral
   level: constituency
   formats:
+  - zip
   - csv.gz
-  license_id: TCPD non-commercial terms
+  license_id: Varies by component
   storage: release
   release_tag: electoral-results-tcpd-2026-11-28
   url: data/electoral/results/tcpd
   guide_url: /electoral/results/#electoral-results-tcpd
-  guide_label: Choose files & download
+  guide_label: Choose GIS data & download
   dataset_kind: election-results
-  geographic_status: Tables — no geometry
+  geographic_status: Constituency polygons with winners
   sources:
   - name: TCPD Lok Dhaba data archive
     url: https://github.com/tcpd/tcpd-ld-data-archive/tree/main/downloads/All_States
@@ -1584,15 +1658,33 @@
     in other products with the required data and codebook citations. Do not imply
     endorsement or use TCPD trademarks. The data is supplied without warranty; use
     acknowledges TCPD terms. This is a source-specific agreement, not a Creative Commons
-    licence.
+    licence. Joined boundaries retain their own attribution, share-alike and research/non-commercial
+    terms, as applicable. See GIS.md for component credits and licences.
   coverage:
     spatial: India; historical state/UT names and source coverage
     temporal: GE observations 1962–2021 (general elections through 2019); AE observations
       1961–2023
   checked_on: '2026-11-28'
   metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/tcpd/metadata.json
-  license_url: https://lokdhaba.ashoka.edu.in/static/media/2022Feb12LokDhabaCodebook.21040cf7.pdf
+  license_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/GIS.md
   files:
+  - name: tcpd-electoral-gis.zip
+    format: zip
+    size: 242.7 MB
+    storage: release
+    description: Winning candidates, parties and votes attached to constituency polygons.
+      Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
+    label: Constituency winners and boundaries
+    size_bytes: 254504995
+    sha256: d8ef35beea552e06f9d4f934524911517a314a71e578ce15303b986a205a7a98
+    source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json
+    row_count: 35875
+    election_type: Lok Sabha & Vidhan Sabha
+    region: India
+    edition: 1977–2023
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/tcpd-electoral-gis.zip
   - name: All_States_GE.csv.gz
     format: csv.gz
     size: 3.1 MB
@@ -1604,8 +1696,8 @@
     source_url: https://raw.githubusercontent.com/tcpd/tcpd-ld-data-archive/a194c0681699582e31f2760796ccf89278979660/downloads/All_States/All_States_GE.csv.gz
     row_count: 91669
     election_type: Lok Sabha
-    region: India — historical state/UT labels
-    edition: Archive June 2023 — observations 1962–2021
+    region: India -- historical state/UT labels
+    edition: Archive June 2023 -- observations 1962–2021
     coordinate_system: null
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-tcpd-2026-11-28/All_States_GE.csv.gz
   - name: All_States_AE.csv.gz
@@ -1619,15 +1711,15 @@
     source_url: https://raw.githubusercontent.com/tcpd/tcpd-ld-data-archive/a194c0681699582e31f2760796ccf89278979660/downloads/All_States/All_States_AE.csv.gz
     row_count: 483565
     election_type: Vidhan Sabha
-    region: India — historical state/UT labels
-    edition: Archive June 2023 — observations 1961–2023
+    region: India -- historical state/UT labels
+    edition: Archive June 2023 -- observations 1961–2023
     coordinate_system: null
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-results-tcpd-2026-11-28/All_States_AE.csv.gz
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-tcpd-2026-11-28
 - name: energy-power-plants
   title: Power Plants
-  description: Point locations of power plants across India — coal, diesel, and hydroelectric
-    — with plant name, district, state, installed capacity (MW), and fuel type attributes.
+  description: Point locations of power plants across India -- coal, diesel, and hydroelectric
+    -- with plant name, district, state, installed capacity (MW), and fuel type attributes.
   category: energy
   level: power-plants
   formats:
@@ -1659,7 +1751,7 @@
     air quality monitoring network. For every unit: the number of CPCB monitors inside
     it, the number of monitored cities, and the share of its area lying within 50
     km of any monitor. Nationally 36.2% of India''s land area is within 50 km of a
-    monitor, and 564 of 785 districts have none at all — the figure behind any claim
+    monitor, and 564 of 785 districts have none at all -- the figure behind any claim
     that a district or state has an air quality reading.'
   category: environment
   level: district
@@ -2271,7 +2363,7 @@
 - name: env-soil
   title: Soil Map of India (FAO DSMW)
   description: Polygon-based soil classification map of India extracted from the FAO-UNESCO
-    Digital Soil Map of the World (DSMW) at 1:5M scale — 634 soil mapping units with
+    Digital Soil Map of the World (DSMW) at 1:5M scale -- 634 soil mapping units with
     FAO soil class codes, dominant soil type, soil phases, permafrost status, and
     area in square kilometres.
   category: environment
@@ -2323,7 +2415,7 @@
   external_docs: https://esa-worldcover.org/en/data-access
   files: []
 - name: shrug
-  title: SHRUG — Socioeconomic High-resolution Rural-Urban Geographic Platform
+  title: SHRUG -- Socioeconomic High-resolution Rural-Urban Geographic Platform
   description: Open-access platform with socioeconomic, environmental, and geospatial
     data for 500,000+ Indian villages and 8,000+ towns, spanning 25 years. Includes
     census demographics, economic census, nighttime lights, forest cover, elections,
@@ -2343,7 +2435,7 @@
     url: https://www.devdatalab.org/
     authority: Sam Asher (Johns Hopkins SAIS) & Paul Novosad (Dartmouth College)
   coverage:
-    spatial: India — 500,000+ villages, 8,000+ towns, all districts
+    spatial: India -- 500,000+ villages, 8,000+ towns, all districts
     temporal: 1991–present (varies by module)
     admin_level: village, town, subdistrict, district, constituency
   license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
@@ -2352,7 +2444,7 @@
   files: []
 - name: healthcare-facilities
   title: Healthcare Facilities
-  description: Point locations of public health facilities across India — primary
+  description: Point locations of public health facilities across India -- primary
     health centres (PHCs), community health centres (CHCs), sub-centres, district
     hospitals, and other medical facilities with name, type, district, and state attributes
     from NIC HealthGIS.
@@ -2386,9 +2478,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/healthcare/facilities
 - name: indian_communications
   title: Indian Communications Infrastructure
-  description: Communication infrastructure for India — BBNL/Bharatnet broadband network
-    data and cell tower locations. Data is published as GitHub Releases on the maintainer’s
-    fork of ramSeraph/indian_communications.
+  description: Communication infrastructure for India -- BBNL/Bharatnet broadband
+    network data and cell tower locations. Data is published as GitHub Releases on
+    the maintainer’s fork of ramSeraph/indian_communications.
   category: infrastructure
   level: national
   formats:
@@ -2578,7 +2670,7 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/inland-waterways
 - name: infra-ml-roads
   title: ML Road Detections (Microsoft + Facebook)
-  description: Machine-learning-detected road networks for India — Microsoft Road
+  description: Machine-learning-detected road networks for India -- Microsoft Road
     Detections and Facebook MapWithAI road extractions from satellite imagery.
   category: infrastructure
   level: ml-roads
@@ -2738,7 +2830,7 @@
 - name: infra-nic-roads
   title: NIC Roads (Bharatmaps)
   description: Road network from the National Informatics Centre (NIC) Bharatmaps
-    platform — comprehensive road polylines covering national, state, and district
+    platform -- comprehensive road polylines covering national, state, and district
     roads.
   category: infrastructure
   level: nic-roads
@@ -2943,7 +3035,7 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/pmgsy-roads
 - name: infra-railways
   title: Indian Railways
-  description: Comprehensive Indian railway data — track lines, stations, level crossings,
+  description: Comprehensive Indian railway data -- track lines, stations, level crossings,
     sidings, metros, dedicated freight corridors, goods sheds, railway lands, and
     bridges from IR GeoPortal, Survey of India, GatiShakti, and Bhuvan.
   category: infrastructure
@@ -3910,7 +4002,7 @@
 - name: infra-soi-roads
   title: SOI Roads and Transport Structures
   description: Road network and transport infrastructure from Survey of India topographic
-    maps — includes roads, tracks, bridges, tolls, mountain passes, causeways, culverts,
+    maps -- includes roads, tracks, bridges, tolls, mountain passes, causeways, culverts,
     viaducts, fords, and glacier routes.
   category: infrastructure
   level: soi-roads
@@ -4084,7 +4176,7 @@
 - name: infra-urban-roads
   title: Urban Roads
   description: Urban road networks and bridge/flyover data from AMRUT cities, Bhuvan
-    NUIS, and Telangana CDMA — covering city-level road center-lines and structures.
+    NUIS, and Telangana CDMA -- covering city-level road center-lines and structures.
   category: infrastructure
   level: urban-roads
   formats:
@@ -4400,7 +4492,7 @@
     url: https://github.com/datameet/maps
     authority: DataMeet community
   coverage:
-    spatial: India — 641 districts, 35 states/UTs
+    spatial: India -- 641 districts, 35 states/UTs
     temporal: 1992–2025 (annual)
     admin_level: district (Census 2011 boundaries)
   license_url: https://creativecommons.org/licenses/by/4.0/
@@ -4409,7 +4501,7 @@
     format: csv
     size: 2.4 MB
     storage: repo
-    description: Panel dataset — 21,794 rows (641 districts x 34 years, 1992-2025)
+    description: Panel dataset -- 21,794 rows (641 districts x 34 years, 1992-2025)
       with both harmonized series
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/remote-sensing/nightlights-dmsp-viirs/nightlights_dmsp_viirs_district_panel.csv
 - name: nightlights-viirs
@@ -4437,7 +4529,7 @@
     url: https://github.com/yashveeeeeer/india-district-nightlights-viirs
     authority: yashveeeeeer
   coverage:
-    spatial: India — 641 districts, 35 states/UTs
+    spatial: India -- 641 districts, 35 states/UTs
     temporal: 2012–2024 (annual)
     admin_level: district (Census 2011 boundaries)
   license_url: https://opensource.org/licenses/MIT
@@ -4446,7 +4538,7 @@
     format: csv
     size: 1.5 MB
     storage: repo
-    description: Panel dataset — 8,334 rows (641 districts x 13 years) with nightlight
+    description: Panel dataset -- 8,334 rows (641 districts x 13 years) with nightlight
       statistics
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/remote-sensing/nightlights/nightlights_district_panel.csv
   - name: india-nightlights-timelapse.gif
@@ -4538,7 +4630,7 @@
 - name: population-density
   title: Gridded Population Density (WorldPop)
   description: 1 km resolution gridded population density for India (2020) from WorldPop
-    — modeled from Census 2011 data and remotely-sensed landcover using random forest-based
+    -- modeled from Census 2011 data and remotely-sensed landcover using random forest-based
     dasymetric redistribution. Values represent people per square kilometre.
   category: remote-sensing
   level: population-density
@@ -4593,7 +4685,7 @@
 - name: soi-reference
   title: Survey of India Reference Data
   description: Survey of India topographic index maps, outline maps, and administrative
-    reference boundaries — the authoritative cartographic source for India.
+    reference boundaries -- the authoritative cartographic source for India.
   category: survey-of-india
   level: reference
   formats:
@@ -7145,7 +7237,7 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/urban/boundaries
 - name: urban-wards
   title: Municipal Wards
-  description: Municipal ward boundaries for 28 cities across India — the smallest
+  description: Municipal ward boundaries for 28 cities across India -- the smallest
     urban electoral and administrative unit. From SBM, AMRUT, and DataMeet.
   category: urban
   level: ward
@@ -7416,8 +7508,8 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/urban/boundaries
 - name: water-hydro-boundaries
   title: Hydrological Boundaries
-  description: Polygon boundaries of India's hydrological units — river basins, sub-basins,
-    watersheds, micro-watersheds, and priority micro-watersheds — from WRIS and SLUSI
+  description: Polygon boundaries of India's hydrological units -- river basins, sub-basins,
+    watersheds, micro-watersheds, and priority micro-watersheds -- from WRIS and SLUSI
     for water resource planning and management.
   category: water
   level: hydro-boundaries
@@ -7524,8 +7616,8 @@
 - name: water-irrigation
   title: Irrigation Infrastructure
   description: Point, line, and polygon geometries of irrigation infrastructure across
-    India — canals, dams, aqueducts, siphons, sluices, weirs, wells, tube wells, hand
-    pumps, and WRIS anicuts from Survey of India, BharatMaps, and WRIS.
+    India -- canals, dams, aqueducts, siphons, sluices, weirs, wells, tube wells,
+    hand pumps, and WRIS anicuts from Survey of India, BharatMaps, and WRIS.
   category: water
   level: irrigation
   formats:
@@ -7814,7 +7906,7 @@
 - name: water-natural
   title: Natural Water Features
   description: Point and polygon geometries of natural water features across India
-    — springs, waterfalls, geothermal springs, and islands from Survey of India topographic
+    -- springs, waterfalls, geothermal springs, and islands from Survey of India topographic
     maps, Bhuvan, and the National Geoscience Data Repository.
   category: water
   level: natural
@@ -7924,7 +8016,7 @@
 - name: water-rivers
   title: Rivers & Streams
   description: Polyline and polygon geometries of rivers, streams, and water channels
-    across India — including SOI topographic streams, WRIS river networks, and NCOG
+    across India -- including SOI topographic streams, WRIS river networks, and NCOG
     compiled stream data with river names, basins, and flow attributes.
   category: water
   level: rivers
@@ -8073,7 +8165,7 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/water/rivers
 - name: water-urban-water
   title: Urban Water Features
-  description: Point and line geometries of urban water infrastructure — stormwater
+  description: Point and line geometries of urban water infrastructure -- stormwater
     drains, ghats, and urban water bodies from the Swachh Bharat Mission and AMRUT
     programmes.
   category: water
@@ -8180,8 +8272,8 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/water/urban-water
 - name: water-waterbodies
   title: Lakes, Reservoirs & Tanks
-  description: Polygon and point geometries of surface water bodies — lakes, reservoirs,
-    tanks, and ponds — from WRIS, Survey of India topographic maps, and the Amrit
+  description: Polygon and point geometries of surface water bodies -- lakes, reservoirs,
+    tanks, and ponds -- from WRIS, Survey of India topographic maps, and the Amrit
     Sarovar Water Observatory, with water body names, type, area, and temporal extent.
   category: water
   level: waterbodies
@@ -8326,7 +8418,7 @@
 - name: water-waterbody-census
   title: Water Body Census
   description: Point locations of water bodies from India's first national Water Body
-    Census (Jal Dharohar) — covering ponds, lakes, tanks, and reservoirs with attributes
+    Census (Jal Dharohar) -- covering ponds, lakes, tanks, and reservoirs with attributes
     for type, ownership, usage, condition, and encroachment status.
   category: water
   level: waterbody-census
@@ -8369,7 +8461,7 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/water/waterbody-census
 - name: water-wetlands
   title: Wetlands & Ramsar Sites
-  description: Polygon boundaries of wetlands across India — including Ramsar-designated
+  description: Polygon boundaries of wetlands across India -- including Ramsar-designated
     wetlands, surveyed wetland boundaries from the Parivesh portal, SOI-mapped salt
     pans, and swamps.
   category: water

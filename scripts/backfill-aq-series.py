@@ -10,8 +10,8 @@ climatology (the shape behind the diurnal/seasonal view):
 
     docs/projects/air-quality/data/series/<city-id>.json
 
-Readings are averaged in two stages — station-day first, then across the
-stations of a city — so a monitor that reported more hours does not dominate
+Readings are averaged in two stages -- station-day first, then across the
+stations of a city -- so a monitor that reported more hours does not dominate
 the city's number.
 
 Usage:

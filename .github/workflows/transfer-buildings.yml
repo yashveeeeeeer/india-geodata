@@ -92,7 +92,7 @@ jobs:
           echo "=== Transferring $TOTAL files ==="
 
           if [ "$TOTAL" -eq 0 ]; then
-            echo "Nothing to transfer — all files verified!"
+            echo "Nothing to transfer -- all files verified!"
             exit 0
           fi
 

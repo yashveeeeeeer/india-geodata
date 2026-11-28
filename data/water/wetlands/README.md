@@ -1,6 +1,6 @@
 # Wetlands & Ramsar Sites
 
-Polygon boundaries of wetlands across India — including Ramsar-designated wetlands, surveyed wetland boundaries from the Parivesh portal, SOI-mapped salt pans, and swamps.
+Polygon boundaries of wetlands across India -- including Ramsar-designated wetlands, surveyed wetland boundaries from the Parivesh portal, SOI-mapped salt pans, and swamps.
 
 All files are distributed via GitHub Releases.
 
@@ -29,9 +29,9 @@ gh release download water/wetlands --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **BharatMaps / Parivesh** — https://parivesh.nic.in/
-- **Survey of India** — https://indiamaps.gov.in/
-- **NCOG (BharatMaps)** — https://bharatmaps.gov.in/
+- **BharatMaps / Parivesh** -- https://parivesh.nic.in/
+- **Survey of India** -- https://indiamaps.gov.in/
+- **NCOG (BharatMaps)** -- https://bharatmaps.gov.in/
 
 ## License
 

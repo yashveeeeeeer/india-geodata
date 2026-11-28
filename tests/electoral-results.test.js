@@ -36,15 +36,16 @@ test('all five collections and every file resolve through their actual filters',
   for (const collection of payload.collections) {
     for (const file of collection.files) {
       nodes.resultsCollection.change(collection.name);
+      nodes.resultsKind.change(file.download_kind);
       nodes.resultsElection.change(file.election_type);
       nodes.resultsRegion.change(file.region);
       nodes.resultsEdition.change(file.edition);
       assert.ok(nodes.resultsFile.children.some(option => option.value === file.id));
       nodes.resultsFile.change(file.id);
       assert.equal(nodes.resultsDownload.href, file.download_url);
-      assert.equal(nodes.resultsChecksum.textContent, file.sha256);
-      assert.equal(nodes.resultsTerms.textContent, collection.terms_summary);
-      assert.equal(nodes.resultsCitation.textContent, collection.citation);
+      assert.equal(nodes.resultsNote.textContent, file.coverage_note || '');
+      assert.equal(nodes.resultsMetadata.href, collection.metadata_url);
+      assert.equal(nodes.resultsLicense.href, file.terms_url || collection.license.url);
       assert.ok(nodes.resultsCoverage.textContent.includes(file.region));
       assert.equal(nodes.resultsSelection.hidden, false);
       assert.equal(location.hash, '#' + file.id);
@@ -89,11 +90,11 @@ test('picker metadata and manifests match canonical records; every download has 
       assert.ok(fs.readFileSync(path.join(directory, 'SHA256SUMS'), 'utf8').includes(file.sha256 + '  ' + file.filename));
     }
   }
-  assert.equal(ids.size, 14);
+  assert.equal(ids.size, 19);
   const sage = payload.collections.find(c => c.collection_id === 'sage');
-  assert.equal(sage.files[0].row_count, 14730288);
-  assert.equal(sage.files[1].coordinate_system, 'EPSG:3857');
-  assert.equal(sage.files[0].located_station_count, 658615);
+  assert.equal(sage.files.find(f => f.filename === 'sage-india-returns-v5.parquet').row_count, 14730288);
+  assert.equal(sage.files.find(f => f.filename === 'sage-india-geometries-v5.parquet').coordinate_system, 'EPSG:3857');
+  assert.equal(sage.files.find(f => f.download_kind === 'GIS data').row_count, 658615);
   const eci = payload.collections.find(c => c.collection_id === 'eci');
   assert.equal(eci.files.find(f => f.derived).row_count, 542);
   assert.ok(eci.limitations.some(text => text.includes('Surat')));
@@ -103,8 +104,20 @@ test('direct-download fallback, navigation and metadata export use the same inde
   const page = fs.readFileSync(path.join(root, 'docs/electoral/results/index.html'), 'utf8');
   assert.ok(page.includes('for collection in site.data.electoral_results.collections'));
   assert.ok(page.includes('file.download_url | escape'));
-  assert.ok(page.includes('collection.terms_summary | escape'));
+  assert.ok(page.includes('collection.credit_short | escape'));
+  assert.ok(!page.includes('Credits, metadata &amp; checks'));
+  assert.ok(!page.includes('resultsChecksum'));
   assert.ok(page.includes('aria-current="page">Results &amp; votes'));
   assert.ok(fs.readFileSync(path.join(root, 'docs/electoral/results/catalog.json'), 'utf8').includes('site.data.electoral_results | jsonify'));
   assert.ok(fs.readFileSync(path.join(root, 'docs/electoral/index.html'), 'utf8').includes('/electoral/results/'));
+});
+
+test('every collection defaults to a GIS download and original files remain selectable', () => {
+  for (const collection of payload.collections) {
+    const { nodes } = picker('#' + collection.name);
+    assert.equal(nodes.resultsKind.value, 'GIS data');
+    assert.ok(collection.files.some(f => f.download_kind === 'Original data'));
+    assert.equal(collection.files[0].coordinate_system, 'EPSG:4326');
+    assert.ok(collection.files[0].coverage_note);
+  }
 });

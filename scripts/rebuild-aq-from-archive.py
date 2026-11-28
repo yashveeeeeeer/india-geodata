@@ -3,7 +3,7 @@
 
 The hourly job captures readings and publishes them as Parquet, but nothing was
 turning that into the daily matrices and series the map, chart and download use.
-The archive grew while the page stayed frozen at its last hand-built snapshot —
+The archive grew while the page stayed frozen at its last hand-built snapshot --
 which is exactly how a live feed quietly goes stale.
 
 This closes that loop. It reads the day files from the archive release, works out
@@ -15,7 +15,7 @@ each monitor's daily mean, and merges those days into:
     docs/projects/air-quality/data/series/state-<id>.json          per state
 
 The archive holds what the feed said, and the feed reports the AQI sub-index
-rather than the concentration, so every reading is converted here — before the
+rather than the concentration, so every reading is converted here -- before the
 daily mean, because the sub-index bends at each band edge and averaging first
 would put the kink in the wrong place.
 

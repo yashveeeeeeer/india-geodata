@@ -6,9 +6,9 @@
   try { collections = JSON.parse(dataNode.textContent).collections; } catch (_) { return; }
   if (!Array.isArray(collections) || !collections.length) return;
   const el = name => document.getElementById('results' + name);
-  const controls = ['Election', 'Region', 'Edition'];
-  const fields = ['election_type', 'region', 'edition'];
-  const formats = { 'csv.gz': 'CSV (.gz)', csv: 'CSV', parquet: 'Parquet', geoparquet: 'GeoParquet', dta: 'Stata', pdf: 'PDF' };
+  const controls = ['Kind', 'Election', 'Region', 'Edition'];
+  const fields = ['download_kind', 'election_type', 'region', 'edition'];
+  const formats = { zip: 'GIS package (.zip)', 'csv.gz': 'CSV (.gz)', csv: 'CSV', parquet: 'Parquet', geoparquet: 'GeoParquet', dta: 'Stata', pdf: 'PDF' };
   const option = (value, label) => { const node = document.createElement('option'); node.value = value; node.textContent = label; return node; };
   function options(node, values, selected) {
     node.replaceChildren();
@@ -23,27 +23,15 @@
     el('Selection').hidden = !file;
     if (!file) return;
     el('Title').textContent = collection.title;
-    el('Description').textContent = collection.description;
+    el('Description').textContent = file.description;
     el('Coverage').textContent = [file.election_type, file.region, file.edition].join(' · ');
-    el('Geography').textContent = collection.geographic_status + (file.coordinate_system ? ' · ' + file.coordinate_system : '');
     el('Download').href = file.download_url;
     el('Download').textContent = 'Download ' + (formats[file.format] || file.format);
     el('Size').textContent = file.size;
-    el('FileDetails').textContent = file.filename + (file.row_count ? ' · ' + file.row_count.toLocaleString('en-IN') + ' records · ' + file.row_unit : '') + (file.derived ? ' · Derived file' : ' · Original bytes');
-    el('Terms').textContent = collection.terms_summary;
-    el('Limitations').replaceChildren();
-    collection.limitations.forEach(text => { const li = document.createElement('li'); li.textContent = text; el('Limitations').appendChild(li); });
-    el('Citation').textContent = collection.citation;
-    el('Sources').replaceChildren();
-    collection.sources.forEach((source, i) => {
-      if (i) { const span = document.createElement('span'); span.textContent = ' · '; el('Sources').appendChild(span); }
-      el('Sources').appendChild(link(source.url, source.name));
-    });
-    el('Join').textContent = collection.join_guidance;
+    el('Note').textContent = file.coverage_note || '';
+    el('Credit').replaceChildren(link(collection.sources[0].url, collection.credit_short));
     el('Metadata').href = collection.metadata_url;
-    el('License').href = collection.license.url;
-    el('SourceFile').href = file.source_url;
-    el('Checksum').textContent = file.sha256;
+    el('License').href = file.terms_url || collection.license.url;
     history.replaceState(null, '', '#' + file.id);
   }
   function populate(start = 0, requestedFile) {
@@ -62,7 +50,8 @@
       }
       files = files.filter(f => f[fields[index]] === el(name).value);
     });
-    options(el('File'), files.map(f => [f.id, f.label + ' — ' + (formats[f.format] || f.format)]), requestedFile && requestedFile.id);
+    options(el('File'), files.map(f => [f.id, f.label + ' -- ' + (formats[f.format] || f.format)]), requestedFile && requestedFile.id);
+    el('FileLabel').hidden = files.length < 2;
     showFile();
   }
   function fromHash() {

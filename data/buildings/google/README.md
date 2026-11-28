@@ -14,13 +14,13 @@ Building footprint polygons for India derived from Google Research Open Building
 
 ## Source
 
-- **Release:** [ramSeraph/indian_buildings — GOBI-2023](https://github.com/ramSeraph/indian_buildings/releases/tag/GOBI-2023)
+- **Release:** [ramSeraph/indian_buildings -- GOBI-2023](https://github.com/ramSeraph/indian_buildings/releases/tag/GOBI-2023)
 - **Upstream:** [Google Research Open Buildings V3](https://sites.research.google/open-buildings/)
 
 ## Citation
 
-Sirko et al., Google Open Buildings — see upstream documentation for full citation.
+Sirko et al., Google Open Buildings -- see upstream documentation for full citation.
 
 ## License
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — Creative Commons Attribution 4.0 International
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) -- Creative Commons Attribution 4.0 International

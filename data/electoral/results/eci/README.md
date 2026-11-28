@@ -1,4 +1,4 @@
-# Lok Sabha 2024 Results — ECI / OGD
+# Lok Sabha 2024 Results -- ECI / OGD
 
 Official 2024 candidate votes for 542 parliamentary constituencies, preserved as an archived CSV, plus a separate extract of winning candidates, parties and margins. Surat’s uncontested result is excluded by the source.
 
@@ -6,7 +6,7 @@ Official 2024 candidate votes for 542 parliamentary constituencies, preserved as
 
 ## Coverage and geography
 
-India — 542 reported parliamentary constituencies, excluding Surat. 2024 Lok Sabha general election
+India -- 542 reported parliamentary constituencies, excluding Surat. 2024 Lok Sabha general election
 
 The raw report identifies states and constituencies by name. Validate a name-to-code crosswalk against the 2024 parliamentary boundary edition before mapping. No coordinates or automatic join are supplied.
 
@@ -29,3 +29,9 @@ Election Commission of India, 2025, Constituency-wise Detailed Result during 202
 Government Open Data License – India (GODL-India), as published for datasets on the OGD Platform under NDSAP. Retain the ECI/OGD attribution and licence link, identify changes, avoid misleading presentation and do not imply endorsement. No warranty. The source statistical report is for academic and research use; statutory returns remain authoritative.
 
 See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
+
+## GIS download
+
+[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/eci-electoral-gis.zip) (3.3 MB). 542 reported constituencies mapped. Surat's uncontested result is absent from this source. Community boundaries are approximate.
+
+See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).

@@ -1,6 +1,6 @@
 # Buildings Data
 
-Building footprint polygon datasets for India — ML-detected and survey-derived footprints from multiple sources.
+Building footprint polygon datasets for India -- ML-detected and survey-derived footprints from multiple sources.
 
 ## Sub-datasets
 
@@ -12,14 +12,14 @@ Building footprint polygon datasets for India — ML-detected and survey-derived
 
 ## Formats
 
-All datasets are available as Parquet and PMTiles. Microsoft and the urban footprints also come as GeoJSONL (.7z); Microsoft's is split into parts (`.7z.001`, `.7z.002`, ...). Data is distributed via [ramSeraph/indian_buildings](https://github.com/ramSeraph/indian_buildings) releases — not hosted in this repository.
+All datasets are available as Parquet and PMTiles. Microsoft and the urban footprints also come as GeoJSONL (.7z); Microsoft's is split into parts (`.7z.001`, `.7z.002`, ...). Data is distributed via [ramSeraph/indian_buildings](https://github.com/ramSeraph/indian_buildings) releases -- not hosted in this repository.
 
 ## Sources
 
-- **ramSeraph/indian_buildings** — https://github.com/ramSeraph/indian_buildings
-- **Google Research Open Buildings** — https://sites.research.google/open-buildings/
-- **Microsoft GlobalMLBuildingFootprints** — https://github.com/microsoft/GlobalMLBuildingFootprints
-- **AMRUT / Bhuvan / GSDL Delhi / VEDAS / NESDR** — Government and institutional urban building data
+- **ramSeraph/indian_buildings** -- https://github.com/ramSeraph/indian_buildings
+- **Google Research Open Buildings** -- https://sites.research.google/open-buildings/
+- **Microsoft GlobalMLBuildingFootprints** -- https://github.com/microsoft/GlobalMLBuildingFootprints
+- **AMRUT / Bhuvan / GSDL Delhi / VEDAS / NESDR** -- Government and institutional urban building data
 
 ## License
 

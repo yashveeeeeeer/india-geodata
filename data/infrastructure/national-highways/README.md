@@ -27,8 +27,8 @@ gh release download infra/national-highways --repo yashveeeeeeer/india-geodata
 ## Sources
 
 - **Ministry of Road Transport and Highways (MoRTH)** via PM GatiShakti National Master Plan
-- **indian_transport** by ramSeraph — https://github.com/ramSeraph/indian_transport
-- **INDIAN-SHAPEFILES** by datta07 — https://github.com/datta07/INDIAN-SHAPEFILES
+- **indian_transport** by ramSeraph -- https://github.com/ramSeraph/indian_transport
+- **INDIAN-SHAPEFILES** by datta07 -- https://github.com/datta07/INDIAN-SHAPEFILES
 
 ## License
 
