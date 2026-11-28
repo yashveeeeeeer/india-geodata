@@ -31,6 +31,8 @@ Native DMSP covers 1992–2013 with satellite-year observations kept separate. N
 
 The [24-seat assessment](assessment.csv) and [543-seat cumulative coverage](current-coverage.csv) give the exact identities. No speculative geometry or matching nightlights is published for these exclusions. Private historical datasets with redistribution restrictions were not used.
 
+The follow-up [individual source search](../source-search-2026-11/README.md) checks all remaining 21 seats, DDL, FLAME and other publishers. Publicly accessible candidates were downloaded for research regardless of whether we can host copies. The downloaded alternatives have unresolved geographic discrepancies, so coverage is unchanged.
+
 ## Reproduce
 
 Run from the repository root, using the existing cache and the dependencies in `requirements-constituency-data.txt`:

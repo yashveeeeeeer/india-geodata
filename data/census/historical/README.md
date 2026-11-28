@@ -3,6 +3,8 @@
 District-level administrative boundaries for India across decadal census years from 1941 to 2001,
 along with reference datasets tracking district creation, splits, and name changes from 1951 to 2024.
 
+These are generalized historical outlines. Checks of selected 1981, 1991 and 2001 files found displaced island/enclave geometry and incomplete components; verify location before using them for zonal statistics. See the [source checks](../../electoral/historical-review/source-search-2026-11/README.md).
+
 ## In-repo Files
 
 | File | Description |
