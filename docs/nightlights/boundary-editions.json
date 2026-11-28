@@ -463,7 +463,7 @@
       "id": "eci-archive-ac",
       "level": "AC",
       "region": "India",
-      "label": "Historical ECI archive -- CRS unresolved",
+      "label": "Historical ECI AC -- displaced coordinates",
       "vintage": "Pre-2008 labels in sampled records; exact nationwide vintage unresolved",
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/assembly-constituencies/eci-statewise",
       "license": "Original ECI/DataMeet source terms; archive license undocumented",
@@ -478,13 +478,13 @@
         }
       ],
       "available": false,
-      "reason": "Original archive has no resolved CRS; no raster extraction was attempted."
+      "reason": "Displaced coordinates; unresolved CRS. Choose the corrected pre-2008 AC edition."
     },
     {
       "id": "eci-archive-pc",
       "level": "PC",
       "region": "India",
-      "label": "Historical ECI archive -- CRS unresolved",
+      "label": "2004 roster -- original ECI, CRS unverified",
       "vintage": "Pre-2008 labels in sampled records; exact nationwide vintage unresolved",
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/parliamentary-constituencies/eci-statewise",
       "license": "Original ECI/DataMeet source terms; archive license undocumented",
@@ -499,7 +499,7 @@
         }
       ],
       "available": false,
-      "reason": "Original archive has no resolved CRS; no raster extraction was attempted."
+      "reason": "CRS datum and boundary accuracy unverified. Reconstructed alternatives cover 512 of 543 seats."
     },
     {
       "id": "pre2008-ac",
@@ -1210,6 +1210,102 @@
         27.22103163732586
       ],
       "table_boundary_edition": "eci-2026-west_bengal"
+    },
+    {
+      "id": "pre2000-pc-reconstructed",
+      "level": "PC",
+      "region": "India",
+      "label": "1977-1999 -- Bihar, MP & UP",
+      "vintage": "1976 framework before the 2000 state reorganisations",
+      "license": "Research use with attribution; share improvements",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/HISTORICAL_REORGANISATION.md",
+      "caution": "174 constituencies. Approximate reconstructed research boundaries. Fixed-boundary nightlights; election applicability is separate.",
+      "available": true,
+      "prepared_file": "pre2000-pc-reconstructed.parquet",
+      "prepared_sha256": "18e514322b77b2a96eeac7804b63c96c0a38649ea4f13adae1c1d6a3b990e06b",
+      "rows": 174,
+      "computed_regions": 174,
+      "bounds": [
+        74.07876181915736,
+        17.752696140487277,
+        88.27896181915737,
+        30.38949614048727
+      ],
+      "source_file": "india-pc-pre2000-reconstructed.parquet",
+      "source_sha256": "96641e14573195fbd42b8a4c59e7e004c5c0370aaf77f437d46306c97a3a5a80",
+      "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+      "credit": "Sandip Sukhtankar and Manasa Patnam; ECI constituency composition",
+      "details": "Bihar 54, Madhya Pradesh 40 and Uttar Pradesh 80 seats; five historical hill seats unavailable. Membership checked against the 1976 ECI order and 2000 reorganisation schedules. Elections in the transition year 2000 require separate review.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/india-pc-pre2000-reconstructed.parquet",
+          "bytes": 995736,
+          "sha256": "96641e14573195fbd42b8a4c59e7e004c5c0370aaf77f437d46306c97a3a5a80"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/india-pc-pre2000-reconstructed.geojson",
+          "bytes": 5376380,
+          "sha256": "eb4a6c04591f64c7b3fefa22000af137d5a7f99689f9d2fc95c08387433aa5c7"
+        }
+      ],
+      "validation": {
+        "features": 174,
+        "unique_keys": 174,
+        "display_only_features": 0,
+        "invalid_geometries": 0,
+        "duplicate_extra_rows": 0,
+        "crs": "EPSG:4326"
+      }
+    },
+    {
+      "id": "post2000-pc-reconstructed",
+      "level": "PC",
+      "region": "India",
+      "label": "2001-2008 -- five successor states",
+      "vintage": "1976 framework with the 2000 reorganisation changes",
+      "license": "Research use with attribution; share improvements",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/HISTORICAL_REORGANISATION.md",
+      "caution": "174 constituencies. Approximate reconstructed research boundaries. Fixed-boundary nightlights; election applicability is separate.",
+      "available": true,
+      "prepared_file": "post2000-pc-reconstructed.parquet",
+      "prepared_sha256": "316745f7e189047efd384de6ff78266a93670e248f407b45f0ce74bfaf84ce6a",
+      "rows": 174,
+      "computed_regions": 174,
+      "bounds": [
+        74.07876181915736,
+        17.752696140487277,
+        88.27896181915737,
+        30.38949614048727
+      ],
+      "source_file": "india-pc-post2000-reconstructed.parquet",
+      "source_sha256": "9e07acb819c6818670d5f5dec6d5ffa3b2930c6c7587750a346ec2219a232eea",
+      "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+      "credit": "Sandip Sukhtankar and Manasa Patnam; ECI constituency composition",
+      "details": "Bihar 40, Madhya Pradesh 29, Uttar Pradesh 80, Jharkhand 14 and Chhattisgarh 11 seats. Membership checked against the 1976 ECI order and 2000 reorganisation schedules. Elections in the transition year 2000 require separate review.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/india-pc-post2000-reconstructed.parquet",
+          "bytes": 1014120,
+          "sha256": "9e07acb819c6818670d5f5dec6d5ffa3b2930c6c7587750a346ec2219a232eea"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/india-pc-post2000-reconstructed.geojson",
+          "bytes": 5408205,
+          "sha256": "eef27d2e8f71700076db45e4d8580816f2611172fc99bb8554e644fddc29339c"
+        }
+      ],
+      "validation": {
+        "features": 174,
+        "unique_keys": 174,
+        "display_only_features": 0,
+        "invalid_geometries": 0,
+        "duplicate_extra_rows": 0,
+        "crs": "EPSG:4326"
+      }
     }
   ],
   "monthly_grid": {
@@ -1231,5 +1327,10 @@
       -0.0041666667,
       75.00208393335001
     ]
+  },
+  "historical_extension": {
+    "validation": "historical-validation.json",
+    "geometry_validation": "historical-geometry-validation.json",
+    "unchanged_previous_downloads": 210
   }
 }

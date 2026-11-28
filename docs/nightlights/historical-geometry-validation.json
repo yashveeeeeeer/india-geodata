@@ -1,0 +1,2456 @@
+{
+  "checked_on": "2026-11-29",
+  "code_sha256": "cef2f37eb9b9661fd59e228855991167edb8d302d928b53c18ffa7db05fc5bd7",
+  "source_files": {
+    "india-pc-pre2000-reconstructed.parquet": {
+      "sha256": "96641e14573195fbd42b8a4c59e7e004c5c0370aaf77f437d46306c97a3a5a80",
+      "bytes": 995736
+    },
+    "india-pc-post2000-reconstructed.parquet": {
+      "sha256": "9e07acb819c6818670d5f5dec6d5ffa3b2930c6c7587750a346ec2219a232eea",
+      "bytes": 1014120
+    }
+  },
+  "provenance_sha256": "561ae37474d6e1d9515f75fa240ae8dcef282bb16f7925ba19dcb09004fe1a09",
+  "constituencies_checked": 348,
+  "distinct_geometries": 189,
+  "identical_geometry_reuses": 159,
+  "checks": [
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 1,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 2,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 3,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 4,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 5,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 6,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 7,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 8,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 9,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 10,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 11,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 12,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 13,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 14,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 15,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 16,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 17,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 18,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 19,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 20,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 21,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 22,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 23,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 24,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 25,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 26,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 27,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 28,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 29,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 30,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 31,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 32,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 33,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 34,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 35,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 36,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 37,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 38,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 39,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 40,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 41,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 42,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 43,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 44,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 45,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 46,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 47,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 48,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 49,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 50,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 51,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 52,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 53,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 54,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 1,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 2,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 3,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 4,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 5,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 6,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 7,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 8,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 9,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 10,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 11,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 12,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 13,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 14,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 15,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 16,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 17,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 18,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 19,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 20,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 21,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 22,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 23,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 24,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 25,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 26,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 27,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 28,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 29,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 30,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 31,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 32,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 33,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 34,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 35,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 36,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 37,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 38,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 39,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 40,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 5,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 6,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 7,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 8,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 9,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 10,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 11,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 12,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 13,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 14,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 15,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 16,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 17,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 18,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 19,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 20,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 21,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 22,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 23,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 24,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 25,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 26,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 27,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 28,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 29,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 30,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 31,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 32,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 33,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 34,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 35,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 36,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 37,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 38,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 39,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 40,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 41,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 42,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 43,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 44,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 45,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 46,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 47,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 48,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 49,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 50,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 51,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 52,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 53,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 54,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 55,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 56,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 57,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 58,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 59,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 60,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 61,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 62,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 63,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 64,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 65,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 66,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 67,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 68,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 69,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 70,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 71,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 72,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 73,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 74,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 75,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 76,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 77,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 78,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 79,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 80,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 81,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 82,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 83,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "pre2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 84,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 1,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 2,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 3,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 4,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 5,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 6,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 7,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 8,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 9,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 10,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 11,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 12,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 13,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 14,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 15,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 16,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 17,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 18,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 19,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 20,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 21,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 22,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 23,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 24,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 25,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 26,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 27,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 28,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 29,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 30,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 31,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 32,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 33,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 34,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 35,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 36,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 37,
+      "members": 7,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 38,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 39,
+      "members": 7,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "bihar",
+      "pc": 40,
+      "members": 7,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 1,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 2,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 3,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 4,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 5,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 6,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 7,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 8,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 9,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 10,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 11,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 12,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 13,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 14,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 15,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 16,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 17,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 18,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 19,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 20,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 21,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 22,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 23,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 24,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 25,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 26,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 27,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 28,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "madhyapradesh",
+      "pc": 29,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 1,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 2,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 3,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 4,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 5,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 6,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 7,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 8,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 9,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 10,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 11,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 12,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 13,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 14,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 15,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 16,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 17,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 18,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 19,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 20,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 21,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 22,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 23,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 24,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 25,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 26,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 27,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 28,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 29,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 30,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 31,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 32,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 33,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 34,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 35,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 36,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 37,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 38,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 39,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 40,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 41,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 42,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 43,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 44,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 45,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 46,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 47,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 48,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 49,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 50,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 51,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 52,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 53,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 54,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 55,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 56,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 57,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 58,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 59,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 60,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 61,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 62,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 63,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 64,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 65,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 66,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 67,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 68,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 69,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 70,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 71,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 72,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 73,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 74,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 75,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 76,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 77,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 78,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 79,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "uttarpradesh",
+      "pc": 80,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 1,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 2,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 3,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 4,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 5,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 6,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 7,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 8,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 9,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 10,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 11,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 12,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 13,
+      "members": 6,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "jharkhand",
+      "pc": 14,
+      "members": 5,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "chhattisgarh",
+      "pc": 1,
+      "members": 9,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "chhattisgarh",
+      "pc": 2,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "chhattisgarh",
+      "pc": 3,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "chhattisgarh",
+      "pc": 4,
+      "members": 9,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "chhattisgarh",
+      "pc": 5,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "chhattisgarh",
+      "pc": 6,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "chhattisgarh",
+      "pc": 7,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "chhattisgarh",
+      "pc": 8,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "chhattisgarh",
+      "pc": 9,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "chhattisgarh",
+      "pc": 10,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    },
+    {
+      "edition": "post2000-pc-reconstructed",
+      "state": "chhattisgarh",
+      "pc": 11,
+      "members": 8,
+      "symmetric_difference_square_degrees": 0.0
+    }
+  ]
+}

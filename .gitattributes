@@ -23,6 +23,12 @@ scripts/sync-nightlights-extension.py text eol=lf
 scripts/merge-nightlights-edition-build.py text eol=lf
 scripts/verify-nightlights-downloads.py text eol=lf
 scripts/verify-historical-pc-nightlights.py text eol=lf
+scripts/audit-historical-archives.py text eol=lf
+scripts/prepare-historical-nightlights.py text eol=lf
+scripts/build-historical-nightlights.py text eol=lf
+scripts/package-historical-nightlights.py text eol=lf
+data/electoral/historical-review/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/electoral/historical-review/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 
 # Preserve generated data and report bytes, including their recorded hashes.
 data/remote-sensing/nightlights-boundaries/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

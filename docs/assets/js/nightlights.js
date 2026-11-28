@@ -9,7 +9,7 @@
   const defaults = { ac: 'susewind-ac', pc: 'datameet-pc', district: 'district-census2011' };
   const label = boundary => (boundary.region && boundary.region !== 'India' ? boundary.region + ' · ' : '') + boundary.label;
   async function read(url) {
-    const response = await fetch(url);
+    const response = await fetch(url, { cache: 'no-cache' });
     if (!response.ok) throw new Error('Download index unavailable');
     return response.json();
   }

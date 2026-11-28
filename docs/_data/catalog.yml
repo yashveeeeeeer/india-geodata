@@ -4541,7 +4541,7 @@
     spatial: India and state-specific editions; source coverage varies
     temporal: 'DMSP: 1992-2013; annual VIIRS: 2012-2025; monthly VIIRS: Jan-Oct 2026
       (partial-year); Li: 1992-2024; Chen: 1992-2025'
-    admin_level: 20 electoral editions and Census 2011 districts
+    admin_level: 22 electoral editions and Census 2011 districts
   license_url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/remote-sensing/nightlights-boundaries#sources-and-terms
   files:
   - name: nightlights_district_harmonized.csv
@@ -6644,6 +6644,206 @@
     row_count: 294
     edition: eci-2026-west_bengal
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-editions-2026-11/nightlights_eci-2026-west_bengal_viirs-partial-2026.parquet
+  - name: nightlights_pre2000-pc-reconstructed_dmsp.csv
+    format: csv
+    size: 1.8 MB
+    storage: release
+    description: 'pre2000-pc-reconstructed: dmsp'
+    size_bytes: 1787033
+    sha256: 7f68ac9476d3116fcd3fda5232d8d7b713e108997fe11aa35f9cf49b48fd82f1
+    row_count: 5916
+    edition: pre2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_dmsp.csv
+  - name: nightlights_pre2000-pc-reconstructed_dmsp.parquet
+    format: parquet
+    size: 0.2 MB
+    storage: release
+    description: 'pre2000-pc-reconstructed: dmsp'
+    size_bytes: 200308
+    sha256: c18d96de510ce1d2cd52662c414bfbfc04bcaf0b0e7f6604dec17c486fa19776
+    row_count: 5916
+    edition: pre2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_dmsp.parquet
+  - name: nightlights_pre2000-pc-reconstructed_viirs.csv
+    format: csv
+    size: 0.6 MB
+    storage: release
+    description: 'pre2000-pc-reconstructed: viirs'
+    size_bytes: 633360
+    sha256: 5095acc3b9198f5b4a5ab8dbd2b74b098e46256bf0b5fd2d9903fcab15b8b4ac
+    row_count: 2436
+    edition: pre2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs.csv
+  - name: nightlights_pre2000-pc-reconstructed_viirs.parquet
+    format: parquet
+    size: 0.1 MB
+    storage: release
+    description: 'pre2000-pc-reconstructed: viirs'
+    size_bytes: 88093
+    sha256: e64e3332f6fcab270106a8b7acf946d8fc1d6b125a9167c22b8abfd13e0ed3d8
+    row_count: 2436
+    edition: pre2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs.parquet
+  - name: nightlights_pre2000-pc-reconstructed_harmonized.csv
+    format: csv
+    size: 2.3 MB
+    storage: release
+    description: 'pre2000-pc-reconstructed: harmonized'
+    size_bytes: 2274315
+    sha256: 55fd79a0fc3485738c9df93c9d5c337774e9776bb9cdbbb560bb0dd60496a3e9
+    row_count: 5916
+    edition: pre2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_harmonized.csv
+  - name: nightlights_pre2000-pc-reconstructed_harmonized.parquet
+    format: parquet
+    size: 0.4 MB
+    storage: release
+    description: 'pre2000-pc-reconstructed: harmonized'
+    size_bytes: 381374
+    sha256: 3eeebf2c48016a8a53ce988820bbc165245b0630e654a28556fe298206b644cb
+    row_count: 5916
+    edition: pre2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_harmonized.parquet
+  - name: nightlights_pre2000-pc-reconstructed_viirs-monthly-2026.csv
+    format: csv
+    size: 0.7 MB
+    storage: release
+    description: 'pre2000-pc-reconstructed: viirs-monthly-2026'
+    size_bytes: 706341
+    sha256: 8cea5a8ffb61e3b49967e8ffd451df18f794a51e422a6a7ceb9b5b21ad42b28f
+    row_count: 1740
+    edition: pre2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs-monthly-2026.csv
+  - name: nightlights_pre2000-pc-reconstructed_viirs-monthly-2026.parquet
+    format: parquet
+    size: 0.1 MB
+    storage: release
+    description: 'pre2000-pc-reconstructed: viirs-monthly-2026'
+    size_bytes: 108341
+    sha256: b454b5ee84c16d84c1f9ae8384c16503784406a4665cb4ee81ff6ca9e2c60694
+    row_count: 1740
+    edition: pre2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs-monthly-2026.parquet
+  - name: nightlights_pre2000-pc-reconstructed_viirs-partial-2026.csv
+    format: csv
+    size: 0.1 MB
+    storage: release
+    description: 'pre2000-pc-reconstructed: viirs-partial-2026'
+    size_bytes: 83995
+    sha256: eda825efa1845976bd27245193f294708054473cf57cecb5f9acbab8da901803
+    row_count: 174
+    edition: pre2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs-partial-2026.csv
+  - name: nightlights_pre2000-pc-reconstructed_viirs-partial-2026.parquet
+    format: parquet
+    size: 0.0 MB
+    storage: release
+    description: 'pre2000-pc-reconstructed: viirs-partial-2026'
+    size_bytes: 34409
+    sha256: 157f71c9629e9286ee89b08a8d5a4febbbebe0534a77dcd18d2d7265c2f26bbb
+    row_count: 174
+    edition: pre2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_pre2000-pc-reconstructed_viirs-partial-2026.parquet
+  - name: nightlights_post2000-pc-reconstructed_dmsp.csv
+    format: csv
+    size: 1.8 MB
+    storage: release
+    description: 'post2000-pc-reconstructed: dmsp'
+    size_bytes: 1800806
+    sha256: baaabcfe53e3fd659bf6fad847f4c01823f2baaa038c9d400a996dd9152e92d8
+    row_count: 5916
+    edition: post2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_dmsp.csv
+  - name: nightlights_post2000-pc-reconstructed_dmsp.parquet
+    format: parquet
+    size: 0.2 MB
+    storage: release
+    description: 'post2000-pc-reconstructed: dmsp'
+    size_bytes: 200530
+    sha256: 98b59893f7269d059c95e8eb8d943cbc91bc81df0572a5ae47b181ad229f0026
+    row_count: 5916
+    edition: post2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_dmsp.parquet
+  - name: nightlights_post2000-pc-reconstructed_viirs.csv
+    format: csv
+    size: 0.6 MB
+    storage: release
+    description: 'post2000-pc-reconstructed: viirs'
+    size_bytes: 638947
+    sha256: bcf00322ad99d56ce1eed02aa1ef42472468322bd5535c9a288222de6615bebc
+    row_count: 2436
+    edition: post2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs.csv
+  - name: nightlights_post2000-pc-reconstructed_viirs.parquet
+    format: parquet
+    size: 0.1 MB
+    storage: release
+    description: 'post2000-pc-reconstructed: viirs'
+    size_bytes: 87966
+    sha256: 16c029f927667c4074f2dc77e40b4a51a185930a399ec4fa887bc177aa38aed9
+    row_count: 2436
+    edition: post2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs.parquet
+  - name: nightlights_post2000-pc-reconstructed_harmonized.csv
+    format: csv
+    size: 2.3 MB
+    storage: release
+    description: 'post2000-pc-reconstructed: harmonized'
+    size_bytes: 2288041
+    sha256: 720c0a60c54e74bb7a7345e4018b21865ac48c7ba2e91830dbb0e86653a94853
+    row_count: 5916
+    edition: post2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_harmonized.csv
+  - name: nightlights_post2000-pc-reconstructed_harmonized.parquet
+    format: parquet
+    size: 0.4 MB
+    storage: release
+    description: 'post2000-pc-reconstructed: harmonized'
+    size_bytes: 381499
+    sha256: 84ba0094742c06f3ee77b8b18f0e1c66a3d99735bcab9baecc84a272765b1a2b
+    row_count: 5916
+    edition: post2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_harmonized.parquet
+  - name: nightlights_post2000-pc-reconstructed_viirs-monthly-2026.csv
+    format: csv
+    size: 0.7 MB
+    storage: release
+    description: 'post2000-pc-reconstructed: viirs-monthly-2026'
+    size_bytes: 710349
+    sha256: 4e695696e37247fb1e2e436b5a5249e066fdfce3c6ed35f64f9e9f6d678cc49a
+    row_count: 1740
+    edition: post2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs-monthly-2026.csv
+  - name: nightlights_post2000-pc-reconstructed_viirs-monthly-2026.parquet
+    format: parquet
+    size: 0.1 MB
+    storage: release
+    description: 'post2000-pc-reconstructed: viirs-monthly-2026'
+    size_bytes: 108466
+    sha256: c6906e2173da60d079d76a38a7a33842479d2a26c9f73cceb0384c848d807511
+    row_count: 1740
+    edition: post2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs-monthly-2026.parquet
+  - name: nightlights_post2000-pc-reconstructed_viirs-partial-2026.csv
+    format: csv
+    size: 0.1 MB
+    storage: release
+    description: 'post2000-pc-reconstructed: viirs-partial-2026'
+    size_bytes: 84398
+    sha256: 52459c6bf4ba68afc7a9cac6e11cc9f71561be2807a4d3d17633f53b38448ab3
+    row_count: 174
+    edition: post2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs-partial-2026.csv
+  - name: nightlights_post2000-pc-reconstructed_viirs-partial-2026.parquet
+    format: parquet
+    size: 0.0 MB
+    storage: release
+    description: 'post2000-pc-reconstructed: viirs-partial-2026'
+    size_bytes: 34472
+    sha256: 44ed1a6342fc636b30caa109f3279c1fb1c649bcc44cc6c06de278f60160ad30
+    row_count: 174
+    edition: post2000-pc-reconstructed
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-historical-2026-11/nightlights_post2000-pc-reconstructed_viirs-partial-2026.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/nightlights-editions-2026-11
 - name: nightlights-dmsp-viirs
   title: District harmonized nightlights, earlier release (1992–2025)

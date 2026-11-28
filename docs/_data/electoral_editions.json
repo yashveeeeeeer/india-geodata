@@ -250,12 +250,12 @@
       "id": "eci-archive-ac",
       "level": "AC",
       "region": "India",
-      "label": "Historical ECI archive -- CRS unresolved",
+      "label": "Historical ECI AC -- displaced coordinates",
       "vintage": "Pre-2008 labels in sampled records; exact nationwide vintage unresolved",
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/assembly-constituencies/eci-statewise",
       "license": "Original ECI/DataMeet source terms; archive license undocumented",
-      "caution": "No CRS. AC coordinates are misplaced; unsuitable for spatial joins.",
-      "details": "Andhra Pradesh AC 242 Adilabad and PC 2 Parvathipuram identify older geography. This is evidence for those records, not proof that every state has the same year. No coordinates or attributes were changed.",
+      "caution": "Use the corrected pre-2008 AC edition for approximate research geometry.",
+      "details": "All 4,109 state/AC identities match the corrected source. Original coordinates are displaced; a CRS label cannot correct them. Original bytes and download URL are preserved. See the historical archive review for coverage and positional limits.",
       "downloads": [
         {
           "format": "Shapefile ZIP · original coordinates",
@@ -277,12 +277,12 @@
       "id": "eci-archive-pc",
       "level": "PC",
       "region": "India",
-      "label": "Historical ECI archive -- CRS unresolved",
-      "vintage": "Pre-2008 labels in sampled records; exact nationwide vintage unresolved",
+      "label": "2004 roster -- original ECI, CRS unverified",
+      "vintage": "2004 constituency roster; source datum and positional accuracy unverified",
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/parliamentary-constituencies/eci-statewise",
       "license": "Original ECI/DataMeet source terms; archive license undocumented",
-      "caution": "No CRS declaration. Confirm coordinates and vintage before spatial joins.",
-      "details": "Andhra Pradesh AC 242 Adilabad and PC 2 Parvathipuram identify older geography. This is evidence for those records, not proof that every state has the same year. No coordinates or attributes were changed.",
+      "caution": "543 roster matches; 9 invalid geometries. Original archive only.",
+      "details": "Coordinates are broadly geographic, unlike the displaced AC archive. Datum, seat-level accuracy and island discrepancies remain unresolved. Reconstructed alternatives cover 512 of the 543 seats in the 2004 roster. A CRS label alone is insufficient.",
       "downloads": [
         {
           "format": "Shapefile ZIP · original coordinates",

@@ -77,4 +77,5 @@ jobs:
       - run: python -m unittest discover -s tests -p test_electoral_csv.py
       - run: python -m unittest discover -s tests -p test_historical_pc.py
       - run: python -m unittest discover -s tests -p test_reorganisation_pc.py
+      - run: python -m unittest discover -s tests -p test_historical_archive_review.py
       - run: python -m unittest discover -s tests -p test_recent_electoral_boundaries.py

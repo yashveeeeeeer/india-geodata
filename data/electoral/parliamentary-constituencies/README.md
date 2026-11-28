@@ -18,8 +18,10 @@ the new derivatives.
 
 2019-reference and LGD-labelled files predate the Assam 2023 and J&K 2022
 redelimitations. Susewind's `2014` denotes an election reference, not a new
-delimitation. Historical PC coordinates lie near India but have no `.prj`;
-their CRS must be established before spatial analysis.
+delimitation. The historical PC archive matches all 543 seats in ECI's 2004 roster.
+Its coordinates are broadly geographic, but the datum and boundary accuracy remain
+unverified; nine polygons are invalid. Separate reconstructed editions cover 512 of
+those seats. See [coverage, original-archive checks and gaps](../historical-review/README.md).
 
 Sources and checks: [edition index](../../../docs/electoral/editions.json),
 [full audit](../../../docs/electoral/validation.json),

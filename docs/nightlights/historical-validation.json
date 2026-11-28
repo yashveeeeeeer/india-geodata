@@ -1,0 +1,29 @@
+{
+  "checked_on": "2026-11-29",
+  "publication_gate": "passed",
+  "packaging_code_sha256": "81cce05b2c62705536c8e12b9e87c3bb29b8e4227a6e549d65b64d3330ef75d8",
+  "crop_reuse_code_sha256": "cdc74e030c4e4f46d2e6f331e2d3ff4fb2b39ef605ee104b94fd9e2f83018f9b",
+  "boundary_checks": 348,
+  "distinct_geometries": 189,
+  "identical_geometry_reuses": 159,
+  "reused_download_records": 210,
+  "baseline_downloads_sha256": "d475a1a8a5f351c33635b3ddf2f1c328b47a4b10e095efe19d7063e00898edb6",
+  "new_data_files": 20,
+  "annual_source_rasters": 115,
+  "months": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+  ],
+  "partial_year": true,
+  "independent_region_year_checks": 805,
+  "independent_region_month_checks": 77,
+  "csv_parquet_roundtrips": "passed"
+}
