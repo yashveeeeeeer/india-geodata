@@ -7,6 +7,8 @@ A unified, structured collection of India's geospatial data and geographically l
 
 Browse and download at **[india-geodata](https://yashveeeeeeer.github.io/india-geodata)**
 
+**Contribute improvements back:** If you fix an error, fill a gap, or improve this collection, submit a pull request to this repository. If you find a problem without a verified fix, open an issue. See the [contribution policy](CONTRIBUTING.md#contribute-improvements-back).
+
 ---
 
 ## India Map Maker -- free online map maker for India
@@ -206,8 +208,9 @@ See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
 ## Contributing
 
-Corrections, dataset suggestions, and documentation improvements are welcome.
-See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+Submit one focused pull request per improvement, including fixes made while using the data in another project. Include supporting sources and validation results. If you use an AI coding agent, include submitting the PR in its task.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the steps and what to do if you cannot submit. This contribution expectation does not change any license terms.
 
 ---
 

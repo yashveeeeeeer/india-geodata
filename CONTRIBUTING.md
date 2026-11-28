@@ -2,6 +2,18 @@
 
 Thanks for your interest in improving this dataset collection.
 
+## Contribute improvements back
+
+If you fix an error, fill a gap, or improve the data, metadata, documentation, or scripts, submit one focused pull request (PR) per improvement to [India Geodata](https://github.com/yashveeeeeeer/india-geodata). This expectation also applies to improvements made while using the data in another project.
+
+Check existing issues and PRs first. Include the affected files or datasets, supporting sources, and validation results. Push your changes to your own fork and open the PR against this repository.
+
+If you find a problem but do not have a verified fix, [open an issue](https://github.com/yashveeeeeeer/india-geodata/issues/new?template=data_correction.md) with enough detail to investigate it.
+
+If you use an AI coding agent, include submitting the improvement in its task. It should submit the PR when authorized and able. Otherwise, it should provide a ready-to-submit patch, a PR description, and the reason it could not submit.
+
+This is a contribution expectation, not an additional license condition. All existing licenses remain unchanged.
+
 ## Ways to contribute
 
 - **Report data errors** -- Incorrect boundaries, misattributed features, outdated information
