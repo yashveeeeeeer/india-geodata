@@ -122,7 +122,7 @@ description: "Browse and download geospatial datasets and election results for I
               </tbody>
             </table>
             </div>
-            {% if item.release_url and item.dataset_kind != "versioned-polygons" %}
+            {% if item.release_url and item.dataset_kind != "versioned-polygons" and item.dataset_kind != "versioned-geodata" %}
             <p class="release-link"><a href="{{ item.release_url }}" target="_blank" rel="noopener">View all files on GitHub Releases &rarr;</a></p>
             {% endif %}
             {% if item.formats contains "geojsonl.7z" %}{{ open_help }}{% endif %}

@@ -14,6 +14,7 @@ Water resource and hydrological geospatial datasets for India -- rivers, lakes, 
 | `waterbody-census/` | National Water Body Census point locations | Jal Dharohar (Ministry of Jal Shakti) |
 | `urban-water/` | Urban stormwater drains, ghats, and water bodies | SBM, AMRUT |
 | `natural/` | Springs, waterfalls, geothermal springs, and islands | Survey of India, Bhuvan, NGDR |
+| `glaciers/` | Circa-2000 glacier outlines with dated CSV and GIS downloads | GLIMS / RGI 7.0 / NSIDC |
 
 ## Sources
 
@@ -28,6 +29,7 @@ Water resource and hydrological geospatial datasets for India -- rivers, lakes, 
 - **Swachh Bharat Mission / AMRUT** -- Urban water infrastructure
 - **ISRO Bhuvan** -- Islands and natural features
 - **NGDR (Bhukosh)** -- Geological Survey of India geothermal springs
+- **GLIMS / RGI 7.0 / NSIDC** -- Glacier outlines and original observation dates
 
 ## License
 

@@ -1,0 +1,37 @@
+name: Check glacier and earthquake downloads
+on:
+  pull_request:
+    paths:
+      - 'scripts/*earth-science.py'
+      - 'data/water/glaciers/**'
+      - 'data/environment/earthquakes/**'
+      - 'docs/earth-science/**'
+      - 'docs/_data/earth_science_editions.json'
+      - 'docs/assets/js/earth-science-downloads.js'
+      - 'tests/*earth*'
+      - '.github/workflows/test-earth-science.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/*earth-science.py'
+      - 'data/water/glaciers/**'
+      - 'data/environment/earthquakes/**'
+      - 'docs/earth-science/**'
+      - 'docs/_data/earth_science_editions.json'
+      - 'docs/assets/js/earth-science-downloads.js'
+      - 'tests/*earth*'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --test tests/earth-science-downloads.test.js
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-electoral-gis.txt
+      - run: python -m unittest discover -s tests -p test_earth_science.py
+      - run: python scripts/validate-metadata.py

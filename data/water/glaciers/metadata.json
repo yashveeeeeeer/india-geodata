@@ -1,0 +1,92 @@
+{
+  "name": "water-glaciers",
+  "title": "Glacier Boundaries",
+  "description": "Glacier outlines from GLIMS / RGI 7.0, representing approximately year 2000, with observation dates and dated CSV and GIS downloads.",
+  "category": "water",
+  "level": "national",
+  "dataset_kind": "versioned-geodata",
+  "guide_url": "/earth-science/#water-glaciers",
+  "guide_label": "Choose version & download",
+  "coverage": {
+    "spatial": "Circa-2000 outlines intersecting India; dates vary. Cross-border glaciers retained whole.",
+    "temporal": "See snapshot and per-record dates",
+    "admin_level": null
+  },
+  "sources": [
+    {
+      "name": "RGI 7.0 Consortium / GLIMS / NSIDC",
+      "url": "https://www.glims.org/glacierdata/index.php",
+      "authority": "RGI 7.0 Consortium / GLIMS / NSIDC"
+    }
+  ],
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "citation": "RGI 7.0 Consortium (2023). Randolph Glacier Inventory, Version 7.0. NSIDC. https://doi.org/10.5067/f6jmovy5navz. India-intersecting subset via GLIMS WFS.",
+  "formats": [
+    "CSV (WKT) · gzip",
+    "GeoPackage · ZIP",
+    "GeoJSON · ZIP"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "earth-science-2026-11-29"
+  },
+  "last_updated": "2026-11-29",
+  "checked_on": "2026-11-29",
+  "files": [
+    {
+      "filename": "glims-rgi7-india-glaciers-2026-11-29.csv.gz",
+      "format": "CSV (WKT) · gzip",
+      "size_bytes": 45961592,
+      "size": "43.8 MB",
+      "sha256": "b5afbeb6579409fc4d55f2dfa5fc5483b90b5371790563b27ddf6670c2de135a",
+      "edition": "RGI 7.0 · 2026-11-29",
+      "storage": "release",
+      "release_tag": "earth-science-2026-11-29",
+      "row_count": 29892,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    },
+    {
+      "filename": "glims-rgi7-india-glaciers-2026-11-29.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 45353153,
+      "size": "43.3 MB",
+      "sha256": "0cdee9f353ae33cf124e2f346eb8ed5c636892c360e7a15458042ba64446b2d7",
+      "edition": "RGI 7.0 · 2026-11-29",
+      "storage": "release",
+      "release_tag": "earth-science-2026-11-29",
+      "row_count": 29892,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    },
+    {
+      "filename": "glims-rgi7-india-glaciers-2026-11-29.geojson.zip",
+      "format": "GeoJSON · ZIP",
+      "size_bytes": 51796581,
+      "size": "49.4 MB",
+      "sha256": "fffc8110eda260e76954ce7a01e95193a294bf4ee6b2cd8dc20efe7f84cd9c08",
+      "edition": "RGI 7.0 · 2026-11-29",
+      "storage": "release",
+      "release_tag": "earth-science-2026-11-29",
+      "row_count": 29892,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    }
+  ],
+  "attributes": {
+    "rgi_id": "Unique RGI 7.0 glacier identifier; CSV/GIS join key",
+    "glims_id": "Original GLIMS glacier identifier",
+    "anlys_id": "Original GLIMS analysis identifier",
+    "subm_id": "Original GLIMS submission identifier",
+    "src_date": "Source outline observation date, not the download date",
+    "area_km2": "Source area of the whole glacier, including any cross-border portion",
+    "crosses_india_outline": "True when the whole retained glacier extends outside the selection outline",
+    "geometry_repaired": "Topological repair verified within 0.01 m boundary displacement and 0.01 square metres area change in native coordinates",
+    "geometry_wkt": "CSV polygon geometry in EPSG:4326"
+  }
+}

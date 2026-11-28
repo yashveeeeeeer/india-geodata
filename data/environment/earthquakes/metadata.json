@@ -1,0 +1,95 @@
+{
+  "name": "env-earthquakes",
+  "title": "Earthquake Events",
+  "description": "Recorded earthquake epicentres within India's mapped outline, with event dates, magnitudes and depths. Dated CSV and GIS downloads from USGS ComCat.",
+  "category": "environment",
+  "level": "national",
+  "dataset_kind": "versioned-geodata",
+  "guide_url": "/earth-science/#env-earthquakes",
+  "guide_label": "Choose version & download",
+  "coverage": {
+    "spatial": "1900 -- 2026-11-28; epicentres inside India only. Small and historical events incomplete.",
+    "temporal": "See snapshot and per-record dates",
+    "admin_level": null
+  },
+  "sources": [
+    {
+      "name": "U.S. Geological Survey / contributing seismic networks",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+      "authority": "U.S. Geological Survey / contributing seismic networks"
+    }
+  ],
+  "license": {
+    "id": "Public Domain",
+    "name": "Public Domain",
+    "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+  },
+  "citation": "U.S. Geological Survey, ANSS Comprehensive Earthquake Catalog (ComCat). https://earthquake.usgs.gov/data/comcat/. India epicentre subset; original event IDs, network codes and source links retained.",
+  "formats": [
+    "CSV · gzip",
+    "GeoPackage · ZIP",
+    "GeoJSON · ZIP"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "earth-science-2026-11-29"
+  },
+  "last_updated": "2026-11-29",
+  "checked_on": "2026-11-29",
+  "files": [
+    {
+      "filename": "usgs-india-earthquakes-2026-11-29.csv.gz",
+      "format": "CSV · gzip",
+      "size_bytes": 162517,
+      "size": "0.2 MB",
+      "sha256": "192e8e93254d13c453f93c0ef334779395120de441d049310adf1be86d43f71c",
+      "edition": "2026-11-29",
+      "storage": "release",
+      "release_tag": "earth-science-2026-11-29",
+      "row_count": 3165,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    },
+    {
+      "filename": "usgs-india-earthquakes-2026-11-29.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 329847,
+      "size": "0.3 MB",
+      "sha256": "f32a826aa0200a26cf39d945efe9bdc0f8751a7cde9725118303bb19f2b5fe96",
+      "edition": "2026-11-29",
+      "storage": "release",
+      "release_tag": "earth-science-2026-11-29",
+      "row_count": 3165,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    },
+    {
+      "filename": "usgs-india-earthquakes-2026-11-29.geojson.zip",
+      "format": "GeoJSON · ZIP",
+      "size_bytes": 221679,
+      "size": "0.2 MB",
+      "sha256": "62868daeddf4cb69c953a83f2315bb09503916a8ee57cbb6fa772d47d2d24c99",
+      "edition": "2026-11-29",
+      "storage": "release",
+      "release_tag": "earth-science-2026-11-29",
+      "row_count": 3165,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    }
+  ],
+  "attributes": {
+    "event_id": "USGS preferred event identifier; CSV/GIS join key",
+    "time_utc": "Earthquake origin time in UTC",
+    "updated_utc": "Source record's last update in UTC",
+    "longitude": "Epicentre longitude in degrees, EPSG:4326",
+    "latitude": "Epicentre latitude in degrees, EPSG:4326",
+    "depth_km": "USGS depth in kilometres, positive downwards; not GeoJSON altitude",
+    "magnitude": "Preferred magnitude; blank when absent, never replaced with zero",
+    "magnitude_type": "Magnitude scale supplied by USGS",
+    "status": "USGS review status at retrieval",
+    "network": "Contributing seismic network code",
+    "alternate_ids": "Source event aliases retained verbatim",
+    "source_url": "Original event page"
+  }
+}
