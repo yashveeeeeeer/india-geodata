@@ -63,13 +63,14 @@ def main():
         'eci':'Lok Sabha 2024 winning candidates and parties joined to constituency boundaries, with the archived ECI results table.',
         'tcpd':'Election results in CSV, verified constituency boundaries in GIS, and the original TCPD candidate archive.',
         'bhavnani':'Election results in CSV, verified constituency boundaries in GIS, and Bhavnani’s original Stata files.',
-        'sage':'Polling-station points linked to candidate votes for Lok Sabha 2019, including leading-party attributes and source quality flags.'}
+        'sage':'Lok Sabha 2019 candidate votes in CSV, with polling-station locations available as GIS points.'}
     combined={}
     for slug in args.collections:
         directory=ROOT/'data/electoral/results'/slug
         folder=args.input_dir/slug
         metadata=json.loads((directory/'metadata.json').read_text(encoding='utf-8'))
-        originals=[f for f in metadata['files'] if f.get('download_kind')!='GIS data' and f.get('table_role')!='complete_contests']
+        extra_tables=[f for f in metadata['files'] if f.get('table_role')=='candidate_votes_csv']
+        originals=[f for f in metadata['files'] if f.get('download_kind')!='GIS data' and f.get('table_role') not in {'complete_contests','candidate_votes_csv'}]
         for file in originals:
             assert sha(args.source_dir/slug/file['filename'])==file['sha256'],file['filename']
             file['download_kind']='Derived tables' if file.get('derived') else 'Original data'
@@ -211,10 +212,10 @@ def main():
             storage='release',release_tag=args.tag,download_url=f'{BASE}/releases/download/{args.tag}/{filename}',
             source_url=f'{BASE}/blob/main/data/electoral/results/{slug}/gis-audit.json',
             terms_url=f'{BASE}/blob/main/data/electoral/results/{slug}/GIS.md',checked_on=args.checked_on)
-        metadata.update(files=[gisfile]+csvfiles+originals,description=summaries[slug],credit_short=credits[slug],checked_on=args.checked_on,
+        metadata.update(files=[gisfile]+csvfiles+extra_tables+originals,description=summaries[slug],credit_short=credits[slug],checked_on=args.checked_on,
             geographic_status='Polling-station points with votes' if is_sage else 'Constituency polygons with winners',
             formats=list(dict.fromkeys(['zip']+(['csv'] if csvfiles else [])+metadata['formats'])),coordinate_system='EPSG:4326 for GIS package; source files vary',
-            guide_label='Choose GIS data & download',gis={'file_id':gisfile['id'],'audit_url':gisfile['source_url'],
+            guide_label='Choose CSV or GIS' if extra_tables else 'Choose GIS data & download',gis={'file_id':gisfile['id'],'audit_url':gisfile['source_url'],
                 'coverage_note':note,'boundary_sources':boundary_credits})
         if validation_sources:
             metadata['validation_sources']=validation_sources

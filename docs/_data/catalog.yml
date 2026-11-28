@@ -1554,11 +1554,12 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-in-rolls-2026-11-28
 - name: electoral-results-sage
   title: Polling-station Votes & Locations -- SAGE
-  description: Polling-station points linked to candidate votes for Lok Sabha 2019,
-    including leading-party attributes and source quality flags.
+  description: Lok Sabha 2019 candidate votes in CSV, with polling-station locations
+    available as GIS points.
   category: electoral
   level: polling-station
   formats:
+  - csv.gz
   - zip
   - parquet
   - geoparquet
@@ -1567,7 +1568,7 @@
   release_tag: electoral-results-sage-2026-11-28
   url: data/electoral/results/sage
   guide_url: /electoral/results/#electoral-results-sage
-  guide_label: Choose GIS data & download
+  guide_label: Choose CSV or GIS
   dataset_kind: election-results
   geographic_status: Polling-station points with votes
   sources:
@@ -1589,7 +1590,7 @@
   coverage:
     spatial: 34 reported states/UTs; 1,020,235 stations, 658,615 located
     temporal: 2019 Lok Sabha; Dataverse V5, files published 2026-11-04
-  checked_on: '2026-11-28'
+  checked_on: '2026-11-29'
   metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/sage/metadata.json
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -1610,6 +1611,23 @@
     coordinate_system: EPSG:4326
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/sage-electoral-gis.zip
+  - name: sage-india-candidate-votes-2019.csv.gz
+    format: csv.gz
+    size: 119.8 MB
+    storage: release
+    description: All candidate votes, including stations without coordinates. Join
+      GIS points by station_id.
+    label: All polling-station candidate votes -- CSV
+    size_bytes: 125618180
+    sha256: a1e6ed7be74dbe5ec74a5a9f2704a913a899eee0efc6de627aae7190aa01854e
+    source_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/sage-electoral-gis.zip
+    row_count: 14730288
+    election_type: Lok Sabha
+    region: India
+    edition: '2019'
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-sage-csv-2026-11-29/sage-india-candidate-votes-2019.csv.gz
   - name: sage-india-returns-v5.parquet
     format: parquet
     size: 33.5 MB

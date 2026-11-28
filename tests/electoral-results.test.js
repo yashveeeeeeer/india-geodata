@@ -90,7 +90,7 @@ test('picker metadata and manifests match canonical records; every download has 
       assert.ok(fs.readFileSync(path.join(directory, 'SHA256SUMS'), 'utf8').includes(file.sha256 + '  ' + file.filename));
     }
   }
-  assert.equal(ids.size, 21);
+  assert.equal(ids.size, 22);
   for (const slug of ['tcpd','bhavnani']) {
     const collection=payload.collections.find(c => c.collection_id===slug);
     const complete=collection.files.find(f => f.table_role==='complete_contests');
@@ -104,6 +104,16 @@ test('picker metadata and manifests match canonical records; every download has 
   assert.equal(sage.files.find(f => f.filename === 'sage-india-returns-v5.parquet').row_count, 14730288);
   assert.equal(sage.files.find(f => f.filename === 'sage-india-geometries-v5.parquet').coordinate_system, 'EPSG:3857');
   assert.equal(sage.files.find(f => f.download_kind === 'GIS data').row_count, 658615);
+  const sageCsv = sage.files.find(f => f.id === 'sage-csv');
+  const sageAudit = JSON.parse(fs.readFileSync(path.join(root, 'data/electoral/results/sage/csv-audit.json'), 'utf8'));
+  assert.equal(sageCsv.download_kind, 'CSV results');
+  assert.equal(sageCsv.format, 'csv.gz');
+  assert.equal(sageCsv.row_count, 14730288);
+  assert.equal(sageCsv.station_count, 1020235);
+  assert.equal(sageCsv.located_station_count, 658615);
+  assert.equal(sageCsv.join_key, 'station_id');
+  assert.equal(sageCsv.sha256, sageAudit.csv.sha256);
+  assert.equal(sageAudit.validation.all_rows_and_cells_roundtrip_equal, true);
   const eci = payload.collections.find(c => c.collection_id === 'eci');
   assert.equal(eci.files.find(f => f.derived).row_count, 542);
   assert.ok(eci.limitations.some(text => text.includes('Surat')));
@@ -122,11 +132,12 @@ test('direct-download fallback, navigation and metadata export use the same inde
   assert.ok(fs.readFileSync(path.join(root, 'docs/electoral/index.html'), 'utf8').includes('/electoral/results/'));
 });
 
-test('CSV downloads come first when available, followed by GIS; originals remain selectable', () => {
+test('all five collections default to CSV, followed by GIS; originals remain selectable', () => {
   for (const collection of payload.collections) {
     const { nodes } = picker('#' + collection.name);
     const csv = collection.files.find(file => file.format === 'csv' || file.format === 'csv.gz');
-    assert.equal(nodes.resultsFile.value, csv ? csv.id : collection.files.find(file => file.download_kind === 'GIS data').id);
+    assert.ok(csv, collection.name + ' must offer a CSV');
+    assert.equal(nodes.resultsFile.value, csv.id);
     const kinds = nodes.resultsKind.children;
     const gisIndex = kinds.findIndex(option => option.value === 'GIS data');
     assert.equal(kinds[gisIndex].textContent, collection.collection_id === 'sage' ? 'GIS points' : 'GIS boundaries');

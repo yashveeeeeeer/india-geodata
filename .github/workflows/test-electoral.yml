@@ -18,6 +18,8 @@ on:
       - 'scripts/build-reorganisation-pc.py'
       - 'tests/test_reorganisation_pc.py'
       - 'scripts/build-sage-gis.py'
+      - 'scripts/build-sage-csv.py'
+      - 'tests/test_sage_csv.py'
       - 'scripts/review-electoral-joins.py'
       - 'scripts/validate-electoral-gis.py'
       - 'scripts/package-electoral-gis.py'
@@ -48,6 +50,8 @@ on:
       - 'scripts/build-reorganisation-pc.py'
       - 'tests/test_reorganisation_pc.py'
       - 'scripts/build-sage-gis.py'
+      - 'scripts/build-sage-csv.py'
+      - 'tests/test_sage_csv.py'
       - 'scripts/review-electoral-joins.py'
       - 'scripts/validate-electoral-gis.py'
       - 'scripts/package-electoral-gis.py'
@@ -75,6 +79,7 @@ jobs:
       - run: pip install -r requirements-electoral-gis.txt
       - run: python -m unittest discover -s tests -p test_electoral_gis.py
       - run: python -m unittest discover -s tests -p test_electoral_csv.py
+      - run: python -m unittest discover -s tests -p test_sage_csv.py
       - run: python -m unittest discover -s tests -p test_historical_pc.py
       - run: python -m unittest discover -s tests -p test_reorganisation_pc.py
       - run: python -m unittest discover -s tests -p test_historical_archive_review.py

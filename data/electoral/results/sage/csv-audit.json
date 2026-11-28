@@ -1,0 +1,127 @@
+{
+  "collection": "sage",
+  "source_package": {
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/sage-electoral-gis.zip",
+    "sha256": "ab7161ad0a6287be0dc11c757db13ef2483d76a0457df11c95d833290cbeaf07"
+  },
+  "input": {
+    "filename": "candidate-votes.parquet",
+    "sha256": "4e0e72ca763460e79fe8b50efa5bd0c39ac572606f56922007f9c13fd6e192a3"
+  },
+  "csv": {
+    "filename": "sage-india-candidate-votes-2019.csv.gz",
+    "bytes": 125618180,
+    "sha256": "a1e6ed7be74dbe5ec74a5a9f2704a913a899eee0efc6de627aae7190aa01854e"
+  },
+  "candidate_vote_rows": 14730288,
+  "stations": 1020235,
+  "located_stations": 658615,
+  "unlocated_stations": 361620,
+  "columns": [
+    {
+      "name": "station_id",
+      "type": "int64"
+    },
+    {
+      "name": "NAME1",
+      "type": "string"
+    },
+    {
+      "name": "NAME2",
+      "type": "string"
+    },
+    {
+      "name": "NAME3",
+      "type": "string"
+    },
+    {
+      "name": "NAME3_b",
+      "type": "string"
+    },
+    {
+      "name": "NAME3_c",
+      "type": "string"
+    },
+    {
+      "name": "election_type",
+      "type": "string"
+    },
+    {
+      "name": "party",
+      "type": "string"
+    },
+    {
+      "name": "candidate",
+      "type": "string"
+    },
+    {
+      "name": "votes",
+      "type": "double"
+    },
+    {
+      "name": "total_votes",
+      "type": "double"
+    },
+    {
+      "name": "latitude",
+      "type": "double"
+    },
+    {
+      "name": "longitude",
+      "type": "double"
+    },
+    {
+      "name": "geometry_type",
+      "type": "string"
+    },
+    {
+      "name": "geometry_type_b",
+      "type": "string"
+    },
+    {
+      "name": "geometry_level",
+      "type": "double"
+    },
+    {
+      "name": "partyfacts_id",
+      "type": "string"
+    },
+    {
+      "name": "partyfacts_name",
+      "type": "string"
+    },
+    {
+      "name": "match_confidence",
+      "type": "string"
+    },
+    {
+      "name": "geocode_duplicates",
+      "type": "int32"
+    },
+    {
+      "name": "iso3",
+      "type": "string"
+    },
+    {
+      "name": "round",
+      "type": "int32"
+    },
+    {
+      "name": "country",
+      "type": "string"
+    },
+    {
+      "name": "year",
+      "type": "int32"
+    }
+  ],
+  "encoding": "UTF-8",
+  "compression": "gzip",
+  "null_encoding": "Unquoted empty field; quoted empty strings remain strings.",
+  "join_key": "station_id, matching polling-stations.gpkg and polling-stations.parquet in the existing GIS package",
+  "validation": {
+    "all_rows_and_cells_roundtrip_equal": true,
+    "station_ids_complete": true,
+    "input_matches_published_gis_checksum": true
+  }
+}

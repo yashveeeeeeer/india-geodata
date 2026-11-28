@@ -1,7 +1,7 @@
 {
   "name": "electoral-results-sage",
   "title": "Polling-station Votes & Locations -- SAGE",
-  "description": "Polling-station points linked to candidate votes for Lok Sabha 2019, including leading-party attributes and source quality flags.",
+  "description": "Lok Sabha 2019 candidate votes in CSV, with polling-station locations available as GIS points.",
   "category": "electoral",
   "dataset_kind": "election-results",
   "level": "polling-station",
@@ -29,6 +29,7 @@
     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   "formats": [
+    "csv.gz",
     "zip",
     "parquet",
     "geoparquet"
@@ -39,7 +40,7 @@
     "release_tag": "electoral-results-sage-2026-11-28"
   },
   "guide_url": "/electoral/results/#electoral-results-sage",
-  "checked_on": "2026-11-28",
+  "checked_on": "2026-11-29",
   "citation": "Dasanaike, Noah, 2026, The Small-Area Global Elections (SAGE) Dataset, https://doi.org/10.7910/DVN/YGJR1L, Harvard Dataverse, V5. India files published 4 November 2026.",
   "geographic_status": "Polling-station points with votes",
   "row_unit": "See each file; source tables are not necessarily winners-only",
@@ -53,7 +54,7 @@
   "collection_id": "sage",
   "terms_summary": "The Harvard Dataverse V5 deposit declares CC0 1.0. These two India files come from that deposit, not a newer website export. Please cite Noah Dasanaike and the dataset DOI. Source geometry is incomplete and is not an official constituency boundary.",
   "source_snapshot": "2026-11-28",
-  "guide_label": "Choose GIS data & download",
+  "guide_label": "Choose CSV or GIS",
   "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/sage/metadata.json",
   "files": [
     {
@@ -80,6 +81,63 @@
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/sage/gis-audit.json",
       "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/sage/GIS.md",
       "checked_on": "2026-11-28"
+    },
+    {
+      "id": "sage-csv",
+      "filename": "sage-india-candidate-votes-2019.csv.gz",
+      "label": "All polling-station candidate votes -- CSV",
+      "description": "All candidate votes, including stations without coordinates. Join GIS points by station_id.",
+      "coverage_note": "14,730,288 candidate-vote rows. Includes stations without coordinates.",
+      "download_kind": "CSV results",
+      "table_role": "candidate_votes_csv",
+      "derived": true,
+      "election_type": "Lok Sabha",
+      "edition": "2019",
+      "region": "India",
+      "format": "csv.gz",
+      "coordinate_system": "EPSG:4326",
+      "row_count": 14730288,
+      "row_unit": "candidate per polling station",
+      "station_count": 1020235,
+      "located_station_count": 658615,
+      "columns": [
+        "station_id",
+        "NAME1",
+        "NAME2",
+        "NAME3",
+        "NAME3_b",
+        "NAME3_c",
+        "election_type",
+        "party",
+        "candidate",
+        "votes",
+        "total_votes",
+        "latitude",
+        "longitude",
+        "geometry_type",
+        "geometry_type_b",
+        "geometry_level",
+        "partyfacts_id",
+        "partyfacts_name",
+        "match_confidence",
+        "geocode_duplicates",
+        "iso3",
+        "round",
+        "country",
+        "year"
+      ],
+      "join_key": "station_id",
+      "encoding": "UTF-8",
+      "null_encoding": "Unquoted empty field; quoted empty strings remain strings.",
+      "size_bytes": 125618180,
+      "size": "119.8 MB",
+      "sha256": "a1e6ed7be74dbe5ec74a5a9f2704a913a899eee0efc6de627aae7190aa01854e",
+      "storage": "release",
+      "release_tag": "electoral-sage-csv-2026-11-29",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-sage-csv-2026-11-29/sage-india-candidate-votes-2019.csv.gz",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/sage-electoral-gis.zip",
+      "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "checked_on": "2026-11-29"
     },
     {
       "filename": "sage-india-returns-v5.parquet",
@@ -172,7 +230,7 @@
       "terms_url": "https://creativecommons.org/publicdomain/zero/1.0/"
     }
   ],
-  "join_guidance": "Join candidate returns to station geometries using country, year, NAME1, NAME2, NAME3, NAME3_b and NAME3_c, matching null keys explicitly. Reproject EPSG:3857 geometry before combining with WGS84 layers. Check geocoding method and missingness.",
+  "join_guidance": "Join the CSV to GIS points using station_id. Join original Parquet returns to station geometries using country, year, NAME1, NAME2, NAME3, NAME3_b and NAME3_c, matching null keys explicitly. Reproject original EPSG:3857 geometry before combining with WGS84 layers. Check geocoding method and missingness.",
   "credit_short": "Noah Dasanaike / SAGE",
   "gis": {
     "file_id": "sage-gis",
