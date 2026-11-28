@@ -8,12 +8,13 @@ permalink: /nightlights/
 <section class="electoral-page container">
   <a href="{{ site.baseurl }}/#remote-sensing">&larr; All datasets</a>
   <h1>Nightlights by boundary</h1>
-  <p>Annual data on fixed boundary editions. Choose a geography and satellite product.</p>
+  <p>Choose a boundary version and satellite product. VIIRS 2026 covers January–October and is partial-year.</p>
 
   <div id="nightlightsPicker" hidden>
     <div class="boundary-filters">
       <label>Geography<select id="nightlightsGeography"><option value="ac">Assembly (AC)</option><option value="pc">Parliamentary (PC)</option><option value="district">District</option></select></label>
-      <label>Product<select id="nightlightsProduct"><option value="harmonized">Harmonized: Li + Chen</option><option value="dmsp">Original DMSP</option><option value="viirs">Original VIIRS</option></select></label>
+      <label>Boundary version<select id="nightlightsEdition"></select></label>
+      <label>Product<select id="nightlightsProduct"><option value="harmonized">Harmonized: Li + Chen</option><option value="dmsp">Original DMSP</option><option value="viirs">Original VIIRS annual</option><option value="viirs-monthly-2026">VIIRS 2026 monthly</option><option value="viirs-partial-2026">VIIRS 2026 partial-year</option></select></label>
       <label>Format<select id="nightlightsFormat"><option value="csv">CSV</option><option value="parquet">Parquet</option></select></label>
     </div>
     <div class="boundary-selection" aria-live="polite">
@@ -32,16 +33,17 @@ permalink: /nightlights/
     <ul>
       <li><strong>DMSP:</strong> EOG stable lights in digital numbers. Satellite-year composites remain separate. Native DMSP has saturation and calibration limits.</li>
       <li><strong>VIIRS:</strong> EOG annual masked average radiance. The 2012 file covers April to December. Source versions and periods are recorded in the files.</li>
+      <li><strong>VIIRS 2026:</strong> January–October monthly values and a partial-year composite weighted by cloud-free observations at each pixel. Monthly V1 retains temporary lights, background and observed negative radiance. It is processed differently from annual V2 and should be analysed separately.</li>
       <li><strong>Harmonized:</strong> Li's DMSP-like series (1992–2024) and Chen's VIIRS-like series (1992–2025) in separate columns. These are two scales, not one spliced series. Chen's pre-2013 values are modelled; Li's post-2013 values are converted.</li>
     </ul>
     <p>Means describe source pixels whose centres fall inside each polygon. Pixels without observations are excluded. Sums add their values; they are not measures of radiant flux. Keep a single product and boundary edition when comparing years. Blank cells mean unavailable or excluded data.</p>
   </details>
   <details class="boundary-reference">
     <summary>Boundary editions and limits</summary>
-    <p>Districts use DataMeet's Census 2011 geography: 640 district codes and an extra unassigned code 0 feature. ACs use the incomplete Susewind 2014 reference edition; Sangha is excluded as non-territorial. PCs use the full DataMeet 2019 file, with 543 polygons. Years in the panel do not change these boundaries.</p>
-    <p>Invalid geometry is repaired in prepared copies. Source maps have coverage and positional limitations. <a href="{{ site.baseurl }}/electoral/">Download boundary versions</a> or see the <a href="{{ site.baseurl }}/projects/district-to-ac/">district-to-AC methods project</a>.</p>
+    <p>19 electoral editions and Census 2011 districts are available. Each edition stays fixed across data years. The two historical ECI archives have unresolved coordinate systems and no nightlight estimates.</p>
+    <p>Repeated fragments of one seat are combined. Sangha, display areas and unassigned seat codes are excluded. District code 0 remains a labelled unassigned area. Geometry repairs and source limitations are recorded. <a href="{{ site.baseurl }}/electoral/">Download boundary versions</a> or see the <a href="{{ site.baseurl }}/projects/district-to-ac/">district-to-AC methods project</a>.</p>
   </details>
-  <p><a href="validation.json">Validation report</a> · <a href="viirs-source-verification.json">VIIRS source checks</a> · <a href="sources.json">Source files</a> · <a href="downloads.json">Download index</a> · <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/data/remote-sensing/nightlights-boundaries">Methods, code and terms</a></p>
+  <p><a href="extension-validation.json">Edition and 2026 checks</a> · <a href="monthly-validation.json">Monthly source checks</a> · <a href="validation.json">Original annual checks</a> · <a href="viirs-source-verification.json">Annual VIIRS source checks</a> · <a href="downloads.json">Download index</a> · <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/data/remote-sensing/nightlights-boundaries">Methods, code and terms</a></p>
   <noscript><p>Use the <a href="downloads.json">download index</a> to find every file without JavaScript.</p></noscript>
 </section>
 <script src="{{ site.baseurl }}/assets/js/nightlights.js"></script>

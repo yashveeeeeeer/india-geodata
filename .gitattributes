@@ -12,6 +12,14 @@ scripts/verify-district-to-ac.py text eol=lf
 scripts/verify-earthengine-viirs.py text eol=lf
 scripts/verify-eog-viirs.py text eol=lf
 scripts/verify-harmonized-district-changes.py text eol=lf
+scripts/prepare-nightlights-editions.py text eol=lf
+scripts/build-nightlights-editions.py text eol=lf
+scripts/export-viirs-monthly-2026.js text eol=lf
+scripts/fetch-viirs-monthly.py text eol=lf
+scripts/prepare-eog-monthly.py text eol=lf
+scripts/build-viirs-partial-year.py text eol=lf
+scripts/package-nightlights-editions.py text eol=lf
+scripts/sync-nightlights-extension.py text eol=lf
 
 # Preserve generated data and report bytes, including their recorded hashes.
 data/remote-sensing/nightlights-boundaries/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
