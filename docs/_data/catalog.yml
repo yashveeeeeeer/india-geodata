@@ -1993,6 +1993,72 @@
   external_url: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm
   external_docs: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/aw3d30v3.2_product_e_e1.2.pdf
   files: []
+- name: env-earthquakes
+  title: Earthquake Events
+  description: Recorded earthquake epicentres within India's mapped outline, with
+    event dates, magnitudes and depths. Dated CSV and GIS downloads from USGS ComCat.
+  category: environment
+  level: national
+  formats:
+  - CSV · gzip
+  - GeoPackage · ZIP
+  - GeoJSON · ZIP
+  license_id: Public Domain
+  storage: release
+  release_tag: earth-science-2026-11-29
+  url: data/environment/earthquakes
+  guide_url: /earth-science/#env-earthquakes
+  guide_label: Choose version & download
+  dataset_kind: versioned-geodata
+  sources:
+  - name: U.S. Geological Survey / contributing seismic networks
+    url: https://earthquake.usgs.gov/fdsnws/event/1/
+    authority: U.S. Geological Survey / contributing seismic networks
+  citation: U.S. Geological Survey, ANSS Comprehensive Earthquake Catalog (ComCat).
+    https://earthquake.usgs.gov/data/comcat/. India epicentre subset; original event
+    IDs, network codes and source links retained.
+  coverage:
+    spatial: 1900 -- 2026-11-28; epicentres inside India only. Small and historical
+      events incomplete.
+    temporal: See snapshot and per-record dates
+    admin_level: null
+  checked_on: '2026-11-29'
+  license_url: https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+  files:
+  - name: usgs-india-earthquakes-2026-11-29.csv.gz
+    format: CSV · gzip
+    size: 0.2 MB
+    storage: release
+    size_bytes: 162517
+    sha256: 192e8e93254d13c453f93c0ef334779395120de441d049310adf1be86d43f71c
+    row_count: 3165
+    edition: '2026-11-29'
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/earth-science-2026-11-29/usgs-india-earthquakes-2026-11-29.csv.gz
+  - name: usgs-india-earthquakes-2026-11-29.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 0.3 MB
+    storage: release
+    size_bytes: 329847
+    sha256: f32a826aa0200a26cf39d945efe9bdc0f8751a7cde9725118303bb19f2b5fe96
+    row_count: 3165
+    edition: '2026-11-29'
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/earth-science-2026-11-29/usgs-india-earthquakes-2026-11-29.gpkg.zip
+  - name: usgs-india-earthquakes-2026-11-29.geojson.zip
+    format: GeoJSON · ZIP
+    size: 0.2 MB
+    storage: release
+    size_bytes: 221679
+    sha256: 62868daeddf4cb69c953a83f2315bb09503916a8ee57cbb6fa772d47d2d24c99
+    row_count: 3165
+    edition: '2026-11-29'
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/earth-science-2026-11-29/usgs-india-earthquakes-2026-11-29.geojson.zip
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/earth-science-2026-11-29
 - name: env-flood-atlas
   title: India Flood Atlas
   description: District-wise, state-wise, and sub-basin-wise annual flood area, flood
@@ -10132,6 +10198,71 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Wards.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/urban/boundaries
+- name: water-glaciers
+  title: Glacier Boundaries
+  description: Glacier outlines from GLIMS / RGI 7.0, representing approximately year
+    2000, with observation dates and dated CSV and GIS downloads.
+  category: water
+  level: national
+  formats:
+  - CSV (WKT) · gzip
+  - GeoPackage · ZIP
+  - GeoJSON · ZIP
+  license_id: CC-BY-4.0
+  storage: release
+  release_tag: earth-science-2026-11-29
+  url: data/water/glaciers
+  guide_url: /earth-science/#water-glaciers
+  guide_label: Choose version & download
+  dataset_kind: versioned-geodata
+  sources:
+  - name: RGI 7.0 Consortium / GLIMS / NSIDC
+    url: https://www.glims.org/glacierdata/index.php
+    authority: RGI 7.0 Consortium / GLIMS / NSIDC
+  citation: RGI 7.0 Consortium (2023). Randolph Glacier Inventory, Version 7.0. NSIDC.
+    https://doi.org/10.5067/f6jmovy5navz. India-intersecting subset via GLIMS WFS.
+  coverage:
+    spatial: Circa-2000 outlines intersecting India; dates vary. Cross-border glaciers
+      retained whole.
+    temporal: See snapshot and per-record dates
+    admin_level: null
+  checked_on: '2026-11-29'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  files:
+  - name: glims-rgi7-india-glaciers-2026-11-29.csv.gz
+    format: CSV (WKT) · gzip
+    size: 43.8 MB
+    storage: release
+    size_bytes: 45961592
+    sha256: b5afbeb6579409fc4d55f2dfa5fc5483b90b5371790563b27ddf6670c2de135a
+    row_count: 29892
+    edition: RGI 7.0 · 2026-11-29
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/earth-science-2026-11-29/glims-rgi7-india-glaciers-2026-11-29.csv.gz
+  - name: glims-rgi7-india-glaciers-2026-11-29.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 43.3 MB
+    storage: release
+    size_bytes: 45353153
+    sha256: 0cdee9f353ae33cf124e2f346eb8ed5c636892c360e7a15458042ba64446b2d7
+    row_count: 29892
+    edition: RGI 7.0 · 2026-11-29
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/earth-science-2026-11-29/glims-rgi7-india-glaciers-2026-11-29.gpkg.zip
+  - name: glims-rgi7-india-glaciers-2026-11-29.geojson.zip
+    format: GeoJSON · ZIP
+    size: 49.4 MB
+    storage: release
+    size_bytes: 51796581
+    sha256: fffc8110eda260e76954ce7a01e95193a294bf4ee6b2cd8dc20efe7f84cd9c08
+    row_count: 29892
+    edition: RGI 7.0 · 2026-11-29
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/earth-science-2026-11-29/glims-rgi7-india-glaciers-2026-11-29.geojson.zip
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/earth-science-2026-11-29
 - name: water-hydro-boundaries
   title: Hydrological Boundaries
   description: Polygon boundaries of India's hydrological units -- river basins, sub-basins,

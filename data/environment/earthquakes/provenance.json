@@ -1,0 +1,507 @@
+{
+  "snapshot_date": "2026-11-29",
+  "date_meaning": "Retrieval snapshot, not the observation or event date",
+  "source": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "credit": "U.S. Geological Survey / contributing seismic networks",
+  "citation": "U.S. Geological Survey, ANSS Comprehensive Earthquake Catalog (ComCat). https://earthquake.usgs.gov/data/comcat/. India epicentre subset; original event IDs, network codes and source links retained.",
+  "license": "Public Domain",
+  "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+  "terms_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+  "country_outline": {
+    "path": "data/administrative/country/india-composite.geojson",
+    "sha256": "5e44c39b18aa8fe57267d8018fa4ad4a10eaa3aa4cb7cb7382a1813ef8eb8c53",
+    "revision": "0f3de950cfe9ce4da362078bf273404b2f0f1514",
+    "source": "DataMeet / repository composite India outline",
+    "license": "CC-BY-4.0",
+    "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/0f3de950cfe9ce4da362078bf273404b2f0f1514/data/administrative/country/README.md"
+  },
+  "validation": {
+    "input_features": 30394,
+    "identical_id_duplicates_removed": 0,
+    "invalid_geometry_excluded": 0,
+    "outside_india_outline_excluded": 27229,
+    "published_features": 3165,
+    "published_invalid_geometries": 0,
+    "published_duplicate_ids": 0,
+    "missing_magnitudes": 270,
+    "event_time_min_utc": "1905-04-04T00:49:59.230000+00:00",
+    "event_time_max_utc": "2026-11-14T04:59:26.629000+00:00"
+  },
+  "excluded_records": [],
+  "sources": [
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1900-01-01T00%3A00%3A00%2B00%3A00&endtime=1904-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "85de36cae85139b9779f767f28da6bab050537225437976ee51df8ad6463d76e.json",
+      "bytes": 1957,
+      "sha256": "c7f5434d966f6050c80e4964982781ccf2f46732deec3a37e93d530519fc1fa0",
+      "retrieved_at_utc": "2026-11-28T22:17:34.789659+00:00",
+      "kind": "earthquakes",
+      "count": 2,
+      "start_inclusive": "1900-01-01T00:00:00+00:00",
+      "end_exclusive": "1905-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1900-01-01T00%3A00%3A00%2B00%3A00&endtime=1904-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "1ecb2eacedaa1fe8ebcd7f9e8c5d4808fc2aa79ee6b22cbd3f0c9ba1861c8960.json",
+        "bytes": 30,
+        "sha256": "c08ee116999f00c88a6f82f5006535a339bf00b78e82dbb2e14f4cf47a28cae4",
+        "retrieved_at_utc": "2026-11-28T22:17:34.196463+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1905-01-01T00%3A00%3A00%2B00%3A00&endtime=1909-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "3b1615da1dc296a5d03d91bb583fd1e044de13360262fc5effea8ad2bb803c3f.json",
+      "bytes": 13669,
+      "sha256": "688f0be03b103771b777e11ded2d81b58fda56bbd24c4596a5a3e8f5e59c83dc",
+      "retrieved_at_utc": "2026-11-28T22:17:55.572111+00:00",
+      "kind": "earthquakes",
+      "count": 18,
+      "start_inclusive": "1905-01-01T00:00:00+00:00",
+      "end_exclusive": "1910-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1905-01-01T00%3A00%3A00%2B00%3A00&endtime=1909-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "f569df564011347f8c0399a5fb824fb8e12bf4d3d0fcd10d584cb8684c1abaa5.json",
+        "bytes": 31,
+        "sha256": "0fd0eb2980e360bb4a1e66204185f1fd485b92fa496a7a8c326561ee7a9572f4",
+        "retrieved_at_utc": "2026-11-28T22:17:53.714425+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1910-01-01T00%3A00%3A00%2B00%3A00&endtime=1914-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "118971c02a44103dfd6b35aa89dfb722b2e1685287dee2f0b86ba5d7110246e3.json",
+      "bytes": 10534,
+      "sha256": "d4d30ed691d2926bda8db4c2e2a9b6986cc602bf9772f4db2e9f5aecdd43bdf9",
+      "retrieved_at_utc": "2026-11-28T22:17:57.094419+00:00",
+      "kind": "earthquakes",
+      "count": 14,
+      "start_inclusive": "1910-01-01T00:00:00+00:00",
+      "end_exclusive": "1915-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1910-01-01T00%3A00%3A00%2B00%3A00&endtime=1914-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "69ddcacb8917951191f201353f321ecd0e03bc9666bbfaa61422c197eed2701f.json",
+        "bytes": 31,
+        "sha256": "bca7d93d87affce1a067849e058d881485b734dfbc931fdba8e0169d1fbbf651",
+        "retrieved_at_utc": "2026-11-28T22:17:56.379363+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1915-01-01T00%3A00%3A00%2B00%3A00&endtime=1919-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "57110ce89453d7c475575a0850b2c1bc56ad5cfcb9ebbe53bc64342f2dee04c7.json",
+      "bytes": 16075,
+      "sha256": "a98dee60baf1dbddd08f3e1079df682b2aebdcf0abf9635a53e019b82b039200",
+      "retrieved_at_utc": "2026-11-28T22:17:58.518159+00:00",
+      "kind": "earthquakes",
+      "count": 22,
+      "start_inclusive": "1915-01-01T00:00:00+00:00",
+      "end_exclusive": "1920-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1915-01-01T00%3A00%3A00%2B00%3A00&endtime=1919-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "71f5631406563601a855ed4fe2f3c860fa188e12f147295d190e3109296c57bd.json",
+        "bytes": 31,
+        "sha256": "187de7947ba3b8e6dbdfd6a3e123d1ea5fe66db1ac5c5128b5b0e6444be132ae",
+        "retrieved_at_utc": "2026-11-28T22:17:57.694420+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1920-01-01T00%3A00%3A00%2B00%3A00&endtime=1924-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "f56b807ad05c048c8abdd8ac075a528b76292b58d9c3b3252df822599e0e9dbb.json",
+      "bytes": 15338,
+      "sha256": "1c65344e63ffbc7f31e7244734c9830f4aba2b3bbd043fef91bed6473198dc6a",
+      "retrieved_at_utc": "2026-11-28T22:17:59.960754+00:00",
+      "kind": "earthquakes",
+      "count": 21,
+      "start_inclusive": "1920-01-01T00:00:00+00:00",
+      "end_exclusive": "1925-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1920-01-01T00%3A00%3A00%2B00%3A00&endtime=1924-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "8c0ab71eaeb8818948f8a30b0d3b2a55719d67c3205f5ddf9998e6a13767d1d1.json",
+        "bytes": 31,
+        "sha256": "b7842c7574be337b88dfc0efd1b2936222e205a1cef1e60e9de0a27cd6969d65",
+        "retrieved_at_utc": "2026-11-28T22:17:59.351194+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1925-01-01T00%3A00%3A00%2B00%3A00&endtime=1929-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "c51a629b16de604028560265c31353b3baebbbf202f7432cf18ca162f194e26b.json",
+      "bytes": 40527,
+      "sha256": "33c6b3d8491336832d1faf1eee388aa1c518ed7ebf64c64021d04ce468832078",
+      "retrieved_at_utc": "2026-11-28T22:18:01.792484+00:00",
+      "kind": "earthquakes",
+      "count": 57,
+      "start_inclusive": "1925-01-01T00:00:00+00:00",
+      "end_exclusive": "1930-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1925-01-01T00%3A00%3A00%2B00%3A00&endtime=1929-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "763581262fd6bd5e3d788ec5cbd6ee6c190c3491ddf4612122fb2acd5707d129.json",
+        "bytes": 31,
+        "sha256": "eff991f26b66ae9b76d4f53cc337357dcdf2baae54ad0de640a4dcf669b5cb87",
+        "retrieved_at_utc": "2026-11-28T22:18:00.767525+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1930-01-01T00%3A00%3A00%2B00%3A00&endtime=1934-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "b4bd54da6523a5312093faeb8b21ec736f54ae89b2a5440520e0ca24c75d9394.json",
+      "bytes": 60321,
+      "sha256": "8f9920d80b2cc0c0f43c4d13fc016d5d7b95116dfabac89275b8ded6357c64aa",
+      "retrieved_at_utc": "2026-11-28T22:18:04.566859+00:00",
+      "kind": "earthquakes",
+      "count": 85,
+      "start_inclusive": "1930-01-01T00:00:00+00:00",
+      "end_exclusive": "1935-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1930-01-01T00%3A00%3A00%2B00%3A00&endtime=1934-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "ff9d13ed82d7797487dbc7f80ea37307a232c27151c0357adc7ea0045198e43d.json",
+        "bytes": 31,
+        "sha256": "1aa6a90c00a733ccdd47daf88f01f6f2595d9ad650d2649938b55ec2c1e3c206",
+        "retrieved_at_utc": "2026-11-28T22:18:02.522330+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1935-01-01T00%3A00%3A00%2B00%3A00&endtime=1939-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "470d84af780eb21c1b90b25053d5e33a832a0faa369ddeec97a768e9864e8722.json",
+      "bytes": 59595,
+      "sha256": "c90721085acdae19c617e15cdd88ef4e37ee081b66b0dd73d00e28d7abae389f",
+      "retrieved_at_utc": "2026-11-28T22:18:07.252741+00:00",
+      "kind": "earthquakes",
+      "count": 84,
+      "start_inclusive": "1935-01-01T00:00:00+00:00",
+      "end_exclusive": "1940-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1935-01-01T00%3A00%3A00%2B00%3A00&endtime=1939-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "147178bad1febfc7de7c7dce657bc814c66723548d02e97b580f2e71b60a934f.json",
+        "bytes": 31,
+        "sha256": "97ff0936b6326fec876dacd6957416eef49041677f7e7463304bd1852ada4e0c",
+        "retrieved_at_utc": "2026-11-28T22:18:05.372735+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1940-01-01T00%3A00%3A00%2B00%3A00&endtime=1944-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "e397037e07a6db0e12f0ec73ad711fd353eb950eedc061670d6359860c0f0a28.json",
+      "bytes": 59048,
+      "sha256": "ccc00280be001e76e897b0624eb751a1e810e2ecc0cd5e6eb9e4f559bbe87beb",
+      "retrieved_at_utc": "2026-11-28T22:18:09.119935+00:00",
+      "kind": "earthquakes",
+      "count": 83,
+      "start_inclusive": "1940-01-01T00:00:00+00:00",
+      "end_exclusive": "1945-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1940-01-01T00%3A00%3A00%2B00%3A00&endtime=1944-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "510caacba38b802bb93f2212695ee0ddbbb9897ade3474db7feb15180e183b95.json",
+        "bytes": 31,
+        "sha256": "03e56a26449da5c01d7eac001353a708bc6ace08c28975bf6868d27567d88bf7",
+        "retrieved_at_utc": "2026-11-28T22:18:08.151255+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1945-01-01T00%3A00%3A00%2B00%3A00&endtime=1949-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "3a904664614a4c3b5631b71c37a751dd2813305dfb654727359a8dedb1db931c.json",
+      "bytes": 63637,
+      "sha256": "c54352032c7e9422ee7518b05e53e6b419c647f4001f8e07814f5852e3d048d4",
+      "retrieved_at_utc": "2026-11-28T22:18:10.767379+00:00",
+      "kind": "earthquakes",
+      "count": 89,
+      "start_inclusive": "1945-01-01T00:00:00+00:00",
+      "end_exclusive": "1950-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1945-01-01T00%3A00%3A00%2B00%3A00&endtime=1949-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "ff710ba4be154fe7c576753ad389d0fdb2042c6b48e7938ae87fb58daceaf085.json",
+        "bytes": 31,
+        "sha256": "432157e0081065cb6e167844d01b433adf30e315ccb24a89a5975ede8b26aae3",
+        "retrieved_at_utc": "2026-11-28T22:18:09.741959+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1950-01-01T00%3A00%3A00%2B00%3A00&endtime=1954-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "08577b440a785fe55049b20c0d7c7632c5c7e820d28688d0c2cfdf998bf446ba.json",
+      "bytes": 136498,
+      "sha256": "36207b80a863cdb22a1afb7788fff7c2602e39c282c3267ccf17a9e1436c5d6b",
+      "retrieved_at_utc": "2026-11-28T22:18:12.714802+00:00",
+      "kind": "earthquakes",
+      "count": 192,
+      "start_inclusive": "1950-01-01T00:00:00+00:00",
+      "end_exclusive": "1955-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1950-01-01T00%3A00%3A00%2B00%3A00&endtime=1954-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "f11b406400b385975ce4c8bed8b0eedc14d60f24238e4900b7ef244b2b65c646.json",
+        "bytes": 32,
+        "sha256": "f7fee809b2f95871155ca80692ca5eb3f2e769125b381e3bd4b4c2794b02f10c",
+        "retrieved_at_utc": "2026-11-28T22:18:11.629014+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1955-01-01T00%3A00%3A00%2B00%3A00&endtime=1959-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "a62d334275abfe21712c58e728b17a9d27ad503636025317f768b86bd1070363.json",
+      "bytes": 79467,
+      "sha256": "600a13e642199677fc04a66da650f9e24c22a488339607cf449798498f4caba6",
+      "retrieved_at_utc": "2026-11-28T22:18:14.506636+00:00",
+      "kind": "earthquakes",
+      "count": 111,
+      "start_inclusive": "1955-01-01T00:00:00+00:00",
+      "end_exclusive": "1960-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1955-01-01T00%3A00%3A00%2B00%3A00&endtime=1959-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "766be7acf0e990b68bb85cc6868d56e43a68a3cbb83bc73b1a92e396dc7a1994.json",
+        "bytes": 32,
+        "sha256": "a5ec9da04a974e351de524fe72a604a24445473632447d286c73017664c8282a",
+        "retrieved_at_utc": "2026-11-28T22:18:13.484606+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1960-01-01T00%3A00%3A00%2B00%3A00&endtime=1964-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "8e9328fda6ef334357ef298ec6195ef3fbc021be291440a07d2d6adedaeb250a.json",
+      "bytes": 46067,
+      "sha256": "4d49a9824cf2ef263ec311ab37adfd08d02907b375782e66a78f62a19a0d6741",
+      "retrieved_at_utc": "2026-11-28T22:18:15.863196+00:00",
+      "kind": "earthquakes",
+      "count": 64,
+      "start_inclusive": "1960-01-01T00:00:00+00:00",
+      "end_exclusive": "1965-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1960-01-01T00%3A00%3A00%2B00%3A00&endtime=1964-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "ed4d7dc4d0d3a74f33faf0f0b889d41aa48a9a4020fca73dab65deb2366b1cbe.json",
+        "bytes": 31,
+        "sha256": "e2e3e3d0c6d2af9902caec6119172313cececf47fd7deea4ecbeb445e353c079",
+        "retrieved_at_utc": "2026-11-28T22:18:15.116095+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1965-01-01T00%3A00%3A00%2B00%3A00&endtime=1969-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "bd7d8c8e13062dd19a5f57a7110829d7d1d95d24430655afe56fdb46e64db15d.json",
+      "bytes": 123603,
+      "sha256": "a2a6804123b2353007fb6552e7e57cff8be6ac7db0bd0a715ba74851d982e4fa",
+      "retrieved_at_utc": "2026-11-28T22:18:17.953774+00:00",
+      "kind": "earthquakes",
+      "count": 174,
+      "start_inclusive": "1965-01-01T00:00:00+00:00",
+      "end_exclusive": "1970-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1965-01-01T00%3A00%3A00%2B00%3A00&endtime=1969-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "298002c4d28d6c988262edf29c221efff125bb1f567ae0d439701391589dedaa.json",
+        "bytes": 32,
+        "sha256": "dde3e2c057c4e37f55bd62c1b86884a6fe58c21acb75894178e57e2454494477",
+        "retrieved_at_utc": "2026-11-28T22:18:16.758843+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1970-01-01T00%3A00%3A00%2B00%3A00&endtime=1974-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "86f183458f37a2ed448951fcaae014349cc07e49d47ef3bf859cfa8b700dd1d0.json",
+      "bytes": 295603,
+      "sha256": "8db05c11db799c9fb2f40873082321474819c1dab1d3ba4390e6ab3ea9552c72",
+      "retrieved_at_utc": "2026-11-28T22:18:20.142009+00:00",
+      "kind": "earthquakes",
+      "count": 423,
+      "start_inclusive": "1970-01-01T00:00:00+00:00",
+      "end_exclusive": "1975-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1970-01-01T00%3A00%3A00%2B00%3A00&endtime=1974-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "a6fbde70b9c8b463e0b571e3858db6d7eea2fb2f20d77877b600e3af1ddac88a.json",
+        "bytes": 32,
+        "sha256": "b6f3f9d01aae34463d0c4030e0ba5a6d5ba8b6efdd8f9097976172b095c26491",
+        "retrieved_at_utc": "2026-11-28T22:18:18.827964+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1975-01-01T00%3A00%3A00%2B00%3A00&endtime=1979-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "cb2d5a8e05cc6b63355abe1a406a1cd97c29c6cb7580d3c7ac94b8d50d5b1357.json",
+      "bytes": 759255,
+      "sha256": "3367eedab86bb8a43ba861a61e97bff5e5ebc91a161b2f4fc9e2d693eca349e6",
+      "retrieved_at_utc": "2026-11-28T22:18:22.131665+00:00",
+      "kind": "earthquakes",
+      "count": 1094,
+      "start_inclusive": "1975-01-01T00:00:00+00:00",
+      "end_exclusive": "1980-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1975-01-01T00%3A00%3A00%2B00%3A00&endtime=1979-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "d5d04cb15183f07acfd218ad3f4131a9527a73bb98e7c9c16cb68204b7627f3e.json",
+        "bytes": 33,
+        "sha256": "f277b692eda86c53a21410d83175a962e604ac796f1b8a33b1efc454f3a96e57",
+        "retrieved_at_utc": "2026-11-28T22:18:20.811976+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1980-01-01T00%3A00%3A00%2B00%3A00&endtime=1984-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "703c40b5e461631c1c2afd8779ca3b94873c006baf58237f463db8973aec1531.json",
+      "bytes": 883831,
+      "sha256": "5026e2888c36214be77f54d2d3cd74d52ee66fdb6786572c85a690c4c9898568",
+      "retrieved_at_utc": "2026-11-28T22:18:24.479727+00:00",
+      "kind": "earthquakes",
+      "count": 1248,
+      "start_inclusive": "1980-01-01T00:00:00+00:00",
+      "end_exclusive": "1985-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1980-01-01T00%3A00%3A00%2B00%3A00&endtime=1984-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "abcfa2528f8a23299c124e3d9b0b0e7f56ad32524dae1259a491d16539a6f172.json",
+        "bytes": 33,
+        "sha256": "b5cb0099482dd582a81702295aa67c373b0b1e04ceac28ea7c5a72298a6e5ef4",
+        "retrieved_at_utc": "2026-11-28T22:18:22.825977+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1985-01-01T00%3A00%3A00%2B00%3A00&endtime=1989-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "71da6782a4bf15341c8ade03315a8c3f0430a89fad1616c59464a5353f122e53.json",
+      "bytes": 1054337,
+      "sha256": "2d3da8dfb17b60461f2ed845b217e8548192c91a728ae03d530fe983594c17ce",
+      "retrieved_at_utc": "2026-11-28T22:18:26.647871+00:00",
+      "kind": "earthquakes",
+      "count": 1500,
+      "start_inclusive": "1985-01-01T00:00:00+00:00",
+      "end_exclusive": "1990-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1985-01-01T00%3A00%3A00%2B00%3A00&endtime=1989-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "1cca2055e6d0a9721247948031802f4a336d2931b979e39ffa2e1d13a38383d1.json",
+        "bytes": 33,
+        "sha256": "386b6728b799a6ee604bc6ed045d12198436abf48ca35c131622dd7a3f72fce7",
+        "retrieved_at_utc": "2026-11-28T22:18:25.226969+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1990-01-01T00%3A00%3A00%2B00%3A00&endtime=1994-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "f9ed4f528ee7ee88c1ec60f83dfc94d4725ab89f2188455f1c207efe6d6a481a.json",
+      "bytes": 1191634,
+      "sha256": "1436c0b388acbf2172d793dcdcf4ebaf1b2f25a2965495bec72af0d1ccd80053",
+      "retrieved_at_utc": "2026-11-28T22:18:29.072511+00:00",
+      "kind": "earthquakes",
+      "count": 1692,
+      "start_inclusive": "1990-01-01T00:00:00+00:00",
+      "end_exclusive": "1995-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1990-01-01T00%3A00%3A00%2B00%3A00&endtime=1994-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "9c09177f10d526e30e7fd88cfb0e1de65a9cf52380ffb4588ce85a03c8ff2d84.json",
+        "bytes": 33,
+        "sha256": "2314ce7c99576113393ccab2a69320db2a159a353bce7763fc1b8c679b275497",
+        "retrieved_at_utc": "2026-11-28T22:18:27.498361+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=1995-01-01T00%3A00%3A00%2B00%3A00&endtime=1999-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "4a395dbc1c38afe912c93b094c460107403cbc0727d89b9e0aec830f0109d263.json",
+      "bytes": 1984332,
+      "sha256": "94243b26976c70901715a8406910dbbbef6fcfa89a805b6216986933436726be",
+      "retrieved_at_utc": "2026-11-28T22:18:31.787922+00:00",
+      "kind": "earthquakes",
+      "count": 2839,
+      "start_inclusive": "1995-01-01T00:00:00+00:00",
+      "end_exclusive": "2000-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=1995-01-01T00%3A00%3A00%2B00%3A00&endtime=1999-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "5c86e6446c921e3bb8f32b13d8eb558e02cb1673d4d1e5f2ccb8d383834a896b.json",
+        "bytes": 33,
+        "sha256": "0a0a50002df148575fdcb3ffb362f773c56a179044e5b3b638bc9e880883b146",
+        "retrieved_at_utc": "2026-11-28T22:18:30.058195+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2000-01-01T00%3A00%3A00%2B00%3A00&endtime=2004-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "a68287f9cbd336ddc1dccb50885479f7e116b49ffcce95d38a7e26787b20a4ce.json",
+      "bytes": 2856508,
+      "sha256": "737ffb8fb1957aa9339471ba061f7b88b05bfcb3d675b2546ab8293abf89acf7",
+      "retrieved_at_utc": "2026-11-28T22:18:35.009397+00:00",
+      "kind": "earthquakes",
+      "count": 4038,
+      "start_inclusive": "2000-01-01T00:00:00+00:00",
+      "end_exclusive": "2005-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=2000-01-01T00%3A00%3A00%2B00%3A00&endtime=2004-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "69fd7a9fe592d5ee3507d379b574231dc1a36a2ba729571f2369d861fb19d18a.json",
+        "bytes": 33,
+        "sha256": "9600461b630ac71b3d4864724f7b3f59fe8d45f50759232812f15bf764bfcc28",
+        "retrieved_at_utc": "2026-11-28T22:18:32.830163+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2005-01-01T00%3A00%3A00%2B00%3A00&endtime=2009-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "1ad2629804d8aa16a5c67897af9025e558ff45b65106d65a9ff4ee73f8c97598.json",
+      "bytes": 5067256,
+      "sha256": "6589ec3f246fdbae70e999ec6a85a3b5f79a26d7d11addea45a8e6ce918e38d6",
+      "retrieved_at_utc": "2026-11-28T22:18:38.547191+00:00",
+      "kind": "earthquakes",
+      "count": 7076,
+      "start_inclusive": "2005-01-01T00:00:00+00:00",
+      "end_exclusive": "2010-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=2005-01-01T00%3A00%3A00%2B00%3A00&endtime=2009-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "93732a11fb721dc364c2644c50eaf65bc668a5860ada4fcdd251b6dda2051941.json",
+        "bytes": 33,
+        "sha256": "480d8ae8fa0bfbde51e4b9dae7ac1e3dc18d89a0f912cf31ac41ac8a3978cce5",
+        "retrieved_at_utc": "2026-11-28T22:18:36.183944+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2010-01-01T00%3A00%3A00%2B00%3A00&endtime=2014-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "9a27e4896e26f1249f5253e2aa202d15314e2dfec70456362592e38351d8d637.json",
+      "bytes": 1677941,
+      "sha256": "7cb3c48f27be07feecbb08a27f9d0786cc01885dff2e5c449b72720abdbd2c17",
+      "retrieved_at_utc": "2026-11-28T22:18:41.097457+00:00",
+      "kind": "earthquakes",
+      "count": 2355,
+      "start_inclusive": "2010-01-01T00:00:00+00:00",
+      "end_exclusive": "2015-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=2010-01-01T00%3A00%3A00%2B00%3A00&endtime=2014-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "e8de6eb513ae19a491c6dc3d1e2a86063bf50b81e77fdf3474abafda3e18f093.json",
+        "bytes": 33,
+        "sha256": "cb5b365941769c775adb361ea8b8922a5d4d74c296efcd7ef0f6db083702f9ef",
+        "retrieved_at_utc": "2026-11-28T22:18:39.413154+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2015-01-01T00%3A00%3A00%2B00%3A00&endtime=2019-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "6473e6d820e384777a44c063d954f56fbab7dafb53685f0c52885a01f30a13f5.json",
+      "bytes": 2072530,
+      "sha256": "554cd7cfbf2083fe7233b2bf83e88fdf5eaa9a65f571c8330ff2a86d35718d3b",
+      "retrieved_at_utc": "2026-11-28T22:18:43.891092+00:00",
+      "kind": "earthquakes",
+      "count": 2940,
+      "start_inclusive": "2015-01-01T00:00:00+00:00",
+      "end_exclusive": "2020-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=2015-01-01T00%3A00%3A00%2B00%3A00&endtime=2019-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "97bbfa871b2f211bf405894944a4f580c1237aba4caa88c31a36f969bec79f24.json",
+        "bytes": 33,
+        "sha256": "3e803b4abc8cb4b127d44b649d4807cdbcf0e004e3dd13735b39d460cb2ed669",
+        "retrieved_at_utc": "2026-11-28T22:18:42.046780+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2020-01-01T00%3A00%3A00%2B00%3A00&endtime=2024-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "dba0bcf11c096e86bf81cbeca76a4386d2ef61831e93592d050de1b39331ba51.json",
+      "bytes": 2012498,
+      "sha256": "9183617971c3b615edd97886111d45d9aa16c4449ba6e1b9049fbb210fceb423",
+      "retrieved_at_utc": "2026-11-28T22:18:49.491311+00:00",
+      "kind": "earthquakes",
+      "count": 2871,
+      "start_inclusive": "2020-01-01T00:00:00+00:00",
+      "end_exclusive": "2025-01-01T00:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=2020-01-01T00%3A00%3A00%2B00%3A00&endtime=2024-12-31T23%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "d2d97dfb551441651b38f204630bcd72e3a8a77965a68757a9c672a9c9724a4f.json",
+        "bytes": 33,
+        "sha256": "bb5801665cf1554ff0775ea8da78fc18c0602a4303bef39beec75bc70e33318d",
+        "retrieved_at_utc": "2026-11-28T22:18:47.443317+00:00"
+      }
+    },
+    {
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-01-01T00%3A00%3A00%2B00%3A00&endtime=2026-11-28T21%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake&orderby=time-asc&limit=20000",
+      "file": "1b8cfd1b6a9156bf23f44d2278bd43c4fc8ab6c6a9015d8efdca596500260bec.json",
+      "bytes": 917938,
+      "sha256": "b5e47ea84f5662a9eccf1620127a2203e35bd5e8b0abc88569bd823aad3a4484",
+      "retrieved_at_utc": "2026-11-28T22:18:52.128358+00:00",
+      "kind": "earthquakes",
+      "count": 1302,
+      "start_inclusive": "2025-01-01T00:00:00+00:00",
+      "end_exclusive": "2026-11-28T22:00:00+00:00",
+      "count_response": {
+        "url": "https://earthquake.usgs.gov/fdsnws/event/1/count?format=geojson&starttime=2025-01-01T00%3A00%3A00%2B00%3A00&endtime=2026-11-28T21%3A59%3A59.999000%2B00%3A00&minlongitude=68&minlatitude=6&maxlongitude=98&maxlatitude=38&eventtype=earthquake",
+        "file": "7666c41cfacb95d373cf8634236f24e58dd530c001559ead13001111a0df8c8f.json",
+        "bytes": 33,
+        "sha256": "72bc2e37664428176c0c3df5a90ee3d9784d592a0f675edf4ef008126bd7bcd2",
+        "retrieved_at_utc": "2026-11-28T22:18:50.445341+00:00"
+      }
+    }
+  ],
+  "source_archive_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/earth-science-2026-11-29/earth-science-source-responses-2026-11-29.zip",
+  "requested_period_utc": {
+    "start_inclusive": "1900-01-01T00:00:00+00:00",
+    "end_exclusive": "2026-11-28T22:00:00+00:00",
+    "minimum_magnitude": null
+  }
+}

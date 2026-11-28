@@ -1,0 +1,38 @@
+---
+layout: default
+title: Glacier and earthquake downloads
+description: "Dated glacier boundaries and earthquake locations for India. CSV first, with GeoPackage and GeoJSON options."
+---
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/electoral.css">
+<section class="electoral-page container">
+  <a href="{{ site.baseurl }}/">&larr; All datasets</a>
+  <h1>Glaciers and earthquakes</h1>
+  <p>Choose a dataset and dated version.</p>
+  <div id="earthPicker" hidden>
+    <div class="boundary-filters">
+      <label>Dataset<select id="earthCollection"><option value="water-glaciers">Glacier boundaries</option><option value="env-earthquakes">Earthquake events</option></select></label>
+      <label>Version<select id="earthVersion"></select></label>
+    </div>
+    <div id="earthSelection" class="boundary-selection" hidden aria-live="polite">
+      <h2 id="earthTitle"></h2>
+      <p id="earthCoverage" class="results-coverage-note"></p>
+      <div class="boundary-download">
+        <label>Format<select id="earthFormat"></select></label>
+        <a id="earthDownload" class="btn btn-download">Download</a>
+        <span id="earthSize"></span>
+      </div>
+      <p class="download-credits"><span id="earthCredit"></span> · <a id="earthSource">Source</a> · <a id="earthLicense">Reuse terms</a> · <a href="editions.json">Metadata</a></p>
+    </div>
+    <p class="download-credits">Versions show retrieval dates. Observation and event dates are in the files.</p>
+  </div>
+  <noscript>
+    {% for edition in site.data.earth_science_editions.editions %}
+    <p><strong>{{ edition.title | escape }} · {{ edition.version | escape }}</strong><br>
+      {% for file in edition.downloads %}<a href="{{ file.url | escape }}">{{ file.format | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
+      <br>{{ edition.coverage_note | escape }}<br>{{ edition.credit | escape }} · <a href="{{ edition.source_url | escape }}">Source</a> · <a href="{{ edition.license_url | escape }}">Reuse terms</a>
+    </p>
+    {% endfor %}
+  </noscript>
+</section>
+<script id="earthData" type="application/json">{{ site.data.earth_science_editions | jsonify }}</script>
+<script src="{{ site.baseurl }}/assets/js/earth-science-downloads.js"></script>
