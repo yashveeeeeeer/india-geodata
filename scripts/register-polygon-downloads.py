@@ -30,7 +30,7 @@ def main():
     assert origin.startswith("https://github.com/")
     repo = origin.removeprefix("https://github.com/")
     reference = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
-    index = json.loads((args.build / "editions.json").read_text())
+    index = json.loads((args.build / "editions.json").read_text(encoding="utf-8"))
     for extension in ("dbf", "prj", "shx"):
         relative = f"data/administrative/states/datameet/Admin2.{extension}"
         index["scope_inputs"]["states_" + extension] = {"path": relative, "sha256": digest(ROOT / relative)}
@@ -78,7 +78,7 @@ def main():
     shutil.copyfile(args.build / "sources.json", ROOT / "data/environment/landuse/osm-source-checks.json")
     for key, path in [("env-landuse", "data/environment/landuse"), ("healthcare-facilities", "data/healthcare/facilities")]:
         metadata_path = ROOT / path / "metadata.json"
-        metadata = json.loads(metadata_path.read_text())
+        metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
         metadata["description"] = ("Land-use and park polygons, with dated OSM additions and the original Hyderabad files."
             if key == "env-landuse" else "Healthcare facility points and dated hospital and clinic boundaries.")
         metadata["guide_url"] = "/polygons/#" + key

@@ -1,4 +1,6 @@
 import importlib.util
+import json
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -11,6 +13,13 @@ spec.loader.exec_module(module)
 
 
 class PolygonChecks(unittest.TestCase):
+    def test_existing_edition_labels_keep_utf8_text_on_windows(self):
+        expected = {"version": "वर्ष · données", "source": "OpenStreetMap contributors"}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "editions.json"
+            path.write_text(json.dumps(expected, ensure_ascii=False), encoding="utf-8")
+            self.assertEqual(module.read_json(path), expected)
+
     def frame(self, ids, geometries, layers=None):
         return gpd.GeoDataFrame({"osm_id": ids, "name": ["Example"] * len(ids),
             "fclass": ["park"] * len(ids), "source_layer": layers or ["pois"] * len(ids),

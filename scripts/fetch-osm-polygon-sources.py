@@ -65,7 +65,7 @@ def acquire(job):
     target.mkdir(parents=True, exist_ok=True)
     complete = target / "source.json"
     if complete.exists():
-        record = json.loads(complete.read_text())
+        record = json.loads(complete.read_text(encoding="utf-8"))
         if record["url"] == source["url"] and all(
             (target / f["name"]).exists()
             and hashlib.sha256((target / f["name"]).read_bytes()).hexdigest() == f["sha256"]
@@ -96,7 +96,7 @@ def main():
     parser.add_argument("--manifest", type=Path, required=True)
     parser.add_argument("--cache", type=Path, required=True)
     args = parser.parse_args()
-    manifest = json.loads(args.manifest.read_text())
+    manifest = json.loads(args.manifest.read_text(encoding="utf-8"))
     jobs = [(edition["date"], source, args.cache) for edition in manifest["editions"] for source in edition["archives"]]
     assert len({(date, s["zone"]) for date, s, _ in jobs}) == len(jobs)
     assert all("latest" not in s["url"] for _, s, _ in jobs), "Use immutable dated source URLs"
