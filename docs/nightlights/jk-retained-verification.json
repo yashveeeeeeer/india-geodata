@@ -1,0 +1,3873 @@
+{
+  "checked_on": "2026-11-29",
+  "publication_gate": "passed",
+  "code_sha256": "a1953ae5e85c2a77da321b9b161b7a7889688d7f5264f4cf70f86b96c6722d52",
+  "build_receipt_sha256": "5df32180eb3ee6c6bcfd7db6929daac386d80089e56267bfa90a9f390fee2c34",
+  "metric_checker_sha256": "0ac7aa6a9d5e1f96aef00aa73465b4cfe396af1c76ca2b656e2290b5915667f0",
+  "geometry_reuses": 3,
+  "verified_reference_year": 2004,
+  "approximate_research_geometry": true,
+  "reference_comparisons": [
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "reference": "Local SOI district union",
+      "districts": [
+        "SRINAGAR",
+        "BADGAM",
+        "GANDERBAL"
+      ],
+      "intersection_over_union": 0.9630934933931389,
+      "centroid_distance_km": 0.27241879597830027,
+      "reference_uncovered_share": 0.011685140848990607,
+      "candidate_outside_reference_share": 0.02581350230601976,
+      "candidate_area_km2": 3198.9299744100317,
+      "reference_area_km2": 3153.199973959558
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "reference": "Local SOI district union",
+      "districts": [
+        "UDHAMPUR",
+        "DODA",
+        "KATHUA",
+        "RAMBAN",
+        "KISHTWAR",
+        "RIASI"
+      ],
+      "intersection_over_union": 0.972131082689483,
+      "centroid_distance_km": 0.7448597051849067,
+      "reference_uncovered_share": 0.0036957297844951954,
+      "candidate_outside_reference_share": 0.02435066647177508,
+      "candidate_area_km2": 18986.290465503153,
+      "reference_area_km2": 18592.675142137577
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "reference": "Local SOI district union",
+      "districts": [
+        "ANANTNAG",
+        "PULWAMA",
+        "SHUPIYAN",
+        "KULGAM"
+      ],
+      "intersection_over_union": 0.9808869462720614,
+      "centroid_distance_km": 0.2590179013798707,
+      "reference_uncovered_share": 0.014231110705204178,
+      "candidate_outside_reference_share": 0.0050235582419217144,
+      "candidate_area_km2": 5347.997714281205,
+      "reference_area_km2": 5397.950568406052
+    }
+  ],
+  "overlap_square_metres": 0.0293731689453125,
+  "unchanged_source_value_cells_checked": 13416,
+  "independent_annual_checks": 345,
+  "independent_monthly_and_partial_checks": 33,
+  "annual_checks": [
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_1992_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 2066.0,
+      "mean": 0.45839804748169516,
+      "max": 15.0,
+      "sum_gt7": 846.0,
+      "lit_share_gt7": 0.0188595518082982
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_1992_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 15826.0,
+      "mean": 0.5983138633700049,
+      "max": 42.0,
+      "sum_gt7": 9317.0,
+      "lit_share_gt7": 0.025329855203962044
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_1992_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 129.0,
+      "mean": 0.017216068330441744,
+      "max": 6.0,
+      "sum_gt7": 0.0,
+      "lit_share_gt7": 0.0
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_1993_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 3851.0,
+      "mean": 0.8544486354559574,
+      "max": 25.0,
+      "sum_gt7": 2534.0,
+      "lit_share_gt7": 0.04237852229864655
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_1993_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 15565.0,
+      "mean": 0.5884465615666704,
+      "max": 39.0,
+      "sum_gt7": 8699.0,
+      "lit_share_gt7": 0.023742013534459944
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_1993_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 345.0,
+      "mean": 0.04604297344187909,
+      "max": 8.0,
+      "sum_gt7": 16.0,
+      "lit_share_gt7": 0.0002669157880688643
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_1994_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 3088.0,
+      "mean": 0.6851564233414689,
+      "max": 19.0,
+      "sum_gt7": 1583.0,
+      "lit_share_gt7": 0.03039715997337475
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_1994_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 15176.0,
+      "mean": 0.5737401232467582,
+      "max": 35.0,
+      "sum_gt7": 7248.0,
+      "lit_share_gt7": 0.02064194170352728
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_1994_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 203.0,
+      "mean": 0.027091952488989723,
+      "max": 9.0,
+      "sum_gt7": 26.0,
+      "lit_share_gt7": 0.0004003736821032964
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_1995_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 2999.0,
+      "mean": 0.6654093632127801,
+      "max": 19.0,
+      "sum_gt7": 1604.0,
+      "lit_share_gt7": 0.030619037053472378
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_1995_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 19387.0,
+      "mean": 0.7329401534913614,
+      "max": 49.0,
+      "sum_gt7": 11779.0,
+      "lit_share_gt7": 0.03258855997882878
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_1995_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 444.0,
+      "mean": 0.05925530495128787,
+      "max": 11.0,
+      "sum_gt7": 108.0,
+      "lit_share_gt7": 0.0016014947284131856
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_1996_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 4940.0,
+      "mean": 1.0960727756822721,
+      "max": 30.0,
+      "sum_gt7": 3509.0,
+      "lit_share_gt7": 0.05657865542489461
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_1996_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 20856.0,
+      "mean": 0.788476806169899,
+      "max": 45.0,
+      "sum_gt7": 12774.0,
+      "lit_share_gt7": 0.03678499867679861
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_1996_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 807.0,
+      "mean": 0.10770052048578674,
+      "max": 17.0,
+      "sum_gt7": 221.0,
+      "lit_share_gt7": 0.0022687841985853463
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_1997_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 7184.0,
+      "mean": 1.5939649434213445,
+      "max": 38.0,
+      "sum_gt7": 5925.0,
+      "lit_share_gt7": 0.09119147992012425
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_1997_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 19441.0,
+      "mean": 0.7349816642092927,
+      "max": 45.0,
+      "sum_gt7": 14288.0,
+      "lit_share_gt7": 0.04151071793126914
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_1997_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 670.0,
+      "mean": 0.08941678900306953,
+      "max": 12.0,
+      "sum_gt7": 202.0,
+      "lit_share_gt7": 0.002802615774723075
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_1998_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 8466.0,
+      "mean": 1.878411360106501,
+      "max": 42.0,
+      "sum_gt7": 6815.0,
+      "lit_share_gt7": 0.09474151320168626
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_1998_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 24141.0,
+      "mean": 0.9126687081773845,
+      "max": 47.0,
+      "sum_gt7": 15347.0,
+      "lit_share_gt7": 0.04400589769762958
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_1998_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1211.0,
+      "mean": 0.16161750967569732,
+      "max": 15.0,
+      "sum_gt7": 258.0,
+      "lit_share_gt7": 0.0034699052448952357
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_1999_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 5741.0,
+      "mean": 1.2737963168404705,
+      "max": 31.0,
+      "sum_gt7": 4148.0,
+      "lit_share_gt7": 0.06722875526958065
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_1999_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 22471.0,
+      "mean": 0.8495330989376583,
+      "max": 48.0,
+      "sum_gt7": 14312.0,
+      "lit_share_gt7": 0.040678991342482325
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_1999_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 778.0,
+      "mean": 0.1038302415587882,
+      "max": 13.0,
+      "sum_gt7": 113.0,
+      "lit_share_gt7": 0.0014680368343787534
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2000_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 7108.0,
+      "mean": 1.577102285333925,
+      "max": 36.0,
+      "sum_gt7": 5155.0,
+      "lit_share_gt7": 0.07743510095407144
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2000_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 25031.0,
+      "mean": 0.9463158292692148,
+      "max": 48.0,
+      "sum_gt7": 15692.0,
+      "lit_share_gt7": 0.04491323579448792
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2000_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1702.0,
+      "mean": 0.2271453356466035,
+      "max": 12.0,
+      "sum_gt7": 211.0,
+      "lit_share_gt7": 0.002936073668757507
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2001_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 8038.0,
+      "mean": 1.7834479698247172,
+      "max": 39.0,
+      "sum_gt7": 6518.0,
+      "lit_share_gt7": 0.09451963612158865
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2001_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 25040.0,
+      "mean": 0.9466560810555367,
+      "max": 55.0,
+      "sum_gt7": 18033.0,
+      "lit_share_gt7": 0.04941212052474386
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2001_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1466.0,
+      "mean": 0.1956492726544775,
+      "max": 16.0,
+      "sum_gt7": 398.0,
+      "lit_share_gt7": 0.005471773655411717
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2002_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 7132.0,
+      "mean": 1.582427335256268,
+      "max": 33.0,
+      "sum_gt7": 5809.0,
+      "lit_share_gt7": 0.08919458619924561
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2002_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 25998.0,
+      "mean": 0.9828739934217988,
+      "max": 53.0,
+      "sum_gt7": 18353.0,
+      "lit_share_gt7": 0.04820233639559941
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2002_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1092.0,
+      "mean": 0.1457360202855999,
+      "max": 12.0,
+      "sum_gt7": 283.0,
+      "lit_share_gt7": 0.004137194715067396
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2003_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 9022.0,
+      "mean": 2.001775016640781,
+      "max": 44.0,
+      "sum_gt7": 7208.0,
+      "lit_share_gt7": 0.0949633902817839
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2003_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 23783.0,
+      "mean": 0.899134248232581,
+      "max": 52.0,
+      "sum_gt7": 16241.0,
+      "lit_share_gt7": 0.04748402706891989
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2003_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1760.0,
+      "mean": 0.23488589350060057,
+      "max": 13.0,
+      "sum_gt7": 401.0,
+      "lit_share_gt7": 0.005738689443480582
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2004_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 10624.0,
+      "mean": 2.3572220989571777,
+      "max": 45.0,
+      "sum_gt7": 9012.0,
+      "lit_share_gt7": 0.11648546705125361
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2004_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 31471.0,
+      "mean": 1.1897848852595365,
+      "max": 52.0,
+      "sum_gt7": 22951.0,
+      "lit_share_gt7": 0.06415636459869192
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2004_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 2582.0,
+      "mean": 0.34458828239690376,
+      "max": 11.0,
+      "sum_gt7": 484.0,
+      "lit_share_gt7": 0.007073268383824903
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2005_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 12675.0,
+      "mean": 2.8122919902374086,
+      "max": 50.0,
+      "sum_gt7": 9870.0,
+      "lit_share_gt7": 0.11337918792988684
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2005_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 33499.0,
+      "mean": 1.2664549544440664,
+      "max": 50.0,
+      "sum_gt7": 22215.0,
+      "lit_share_gt7": 0.0582586669691127
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2005_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 4099.0,
+      "mean": 0.5470439076471373,
+      "max": 14.0,
+      "sum_gt7": 442.0,
+      "lit_share_gt7": 0.005872147337515014
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2006_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 14097.0,
+      "mean": 3.1278011981362326,
+      "max": 54.0,
+      "sum_gt7": 11736.0,
+      "lit_share_gt7": 0.12713556689593966
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2006_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 31151.0,
+      "mean": 1.177687043968092,
+      "max": 51.0,
+      "sum_gt7": 23225.0,
+      "lit_share_gt7": 0.060451400703187025
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2006_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 3346.0,
+      "mean": 0.4465501134392099,
+      "max": 15.0,
+      "sum_gt7": 540.0,
+      "lit_share_gt7": 0.0072067262778593355
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2007_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 17103.0,
+      "mean": 3.794763700909696,
+      "max": 55.0,
+      "sum_gt7": 13298.0,
+      "lit_share_gt7": 0.14954515198579987
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2007_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 39879.0,
+      "mean": 1.5076556651922424,
+      "max": 55.0,
+      "sum_gt7": 26666.0,
+      "lit_share_gt7": 0.06978942195002079
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2007_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 8884.0,
+      "mean": 1.1856399306018952,
+      "max": 19.0,
+      "sum_gt7": 1735.0,
+      "lit_share_gt7": 0.023488589350060055
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2008_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 13243.0,
+      "mean": 2.93831817173286,
+      "max": 52.0,
+      "sum_gt7": 10377.0,
+      "lit_share_gt7": 0.12114488573330374
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2008_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 31394.0,
+      "mean": 1.1868738421987826,
+      "max": 47.0,
+      "sum_gt7": 21908.0,
+      "lit_share_gt7": 0.05977089713054327
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2008_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 5097.0,
+      "mean": 0.6802348858935006,
+      "max": 15.0,
+      "sum_gt7": 899.0,
+      "lit_share_gt7": 0.012811957827305485
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2009_",
+      "grid_pixels": 4501.0,
+      "valid_pixels": 4501.0,
+      "sum": 14757.0,
+      "mean": 3.2786047544990002,
+      "max": 54.0,
+      "sum_gt7": 12862.0,
+      "lit_share_gt7": 0.1464119084647856
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2009_",
+      "grid_pixels": 26464.0,
+      "valid_pixels": 26464.0,
+      "sum": 35999.0,
+      "mean": 1.3603007859733978,
+      "max": 52.0,
+      "sum_gt7": 27493.0,
+      "lit_share_gt7": 0.07451632406287788
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2009_",
+      "grid_pixels": 7484.0,
+      "valid_pixels": 7484.0,
+      "sum": 5194.0,
+      "mean": 0.6940138963121325,
+      "max": 16.0,
+      "sum_gt7": 1878.0,
+      "lit_share_gt7": 0.026990913949759488
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2010_",
+      "grid_pixels": 4501.0,
+      "valid_pixels": 4501.0,
+      "sum": 18521.0,
+      "mean": 4.114863363696956,
+      "max": 58.0,
+      "sum_gt7": 15305.0,
+      "lit_share_gt7": 0.14396800710953123
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2010_",
+      "grid_pixels": 26464.0,
+      "valid_pixels": 26464.0,
+      "sum": 38205.0,
+      "mean": 1.4436593107617897,
+      "max": 55.0,
+      "sum_gt7": 27058.0,
+      "lit_share_gt7": 0.06805471584038694
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2010_",
+      "grid_pixels": 7484.0,
+      "valid_pixels": 7484.0,
+      "sum": 6275.0,
+      "mean": 0.8384553714591128,
+      "max": 25.0,
+      "sum_gt7": 1527.0,
+      "lit_share_gt7": 0.020309994655264563
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2011_",
+      "grid_pixels": 4501.0,
+      "valid_pixels": 4501.0,
+      "sum": 18213.0,
+      "mean": 4.046434125749833,
+      "max": 62.0,
+      "sum_gt7": 15037.0,
+      "lit_share_gt7": 0.14796711841812932
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2011_",
+      "grid_pixels": 26464.0,
+      "valid_pixels": 26464.0,
+      "sum": 40841.0,
+      "mean": 1.543266324062878,
+      "max": 60.0,
+      "sum_gt7": 28576.0,
+      "lit_share_gt7": 0.07206015719467956
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2011_",
+      "grid_pixels": 7484.0,
+      "valid_pixels": 7484.0,
+      "sum": 7716.0,
+      "mean": 1.0309994655264565,
+      "max": 26.0,
+      "sum_gt7": 2301.0,
+      "lit_share_gt7": 0.029796900053447355
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2012_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 23037.0,
+      "mean": 5.111382294209008,
+      "max": 58.0,
+      "sum_gt7": 19854.0,
+      "lit_share_gt7": 0.19724872420678943
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2012_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 53563.0,
+      "mean": 2.02498960341764,
+      "max": 56.0,
+      "sum_gt7": 40682.0,
+      "lit_share_gt7": 0.09954255037616726
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2012_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 13743.0,
+      "mean": 1.8341118377152008,
+      "max": 25.0,
+      "sum_gt7": 6802.0,
+      "lit_share_gt7": 0.08701454691044976
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2013_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 23173.0,
+      "mean": 5.141557577102286,
+      "max": 62.0,
+      "sum_gt7": 19867.0,
+      "lit_share_gt7": 0.1899267805635678
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2013_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 48559.0,
+      "mean": 1.835809610222676,
+      "max": 58.0,
+      "sum_gt7": 36170.0,
+      "lit_share_gt7": 0.09020452912933348
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2013_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 11671.0,
+      "mean": 1.5575870812758574,
+      "max": 26.0,
+      "sum_gt7": 5334.0,
+      "lit_share_gt7": 0.06979847858000801
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2014_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 29917.0,
+      "mean": 6.637896605280675,
+      "max": 57.0,
+      "sum_gt7": 28658.0,
+      "lit_share_gt7": 0.3212780119813623
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2014_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 68948.0,
+      "mean": 2.606631129257873,
+      "max": 56.0,
+      "sum_gt7": 63391.0,
+      "lit_share_gt7": 0.16528675664436127
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2014_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 19484.0,
+      "mean": 2.6002936073668756,
+      "max": 35.0,
+      "sum_gt7": 17800.0,
+      "lit_share_gt7": 0.23688776191111705
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2015_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 30414.0,
+      "mean": 6.748169514089194,
+      "max": 59.0,
+      "sum_gt7": 29192.0,
+      "lit_share_gt7": 0.3150654537386288
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2015_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 67974.0,
+      "mean": 2.5698083248270387,
+      "max": 55.0,
+      "sum_gt7": 62698.0,
+      "lit_share_gt7": 0.1687270802616158
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2015_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 19814.0,
+      "mean": 2.6443347123982384,
+      "max": 38.0,
+      "sum_gt7": 17670.0,
+      "lit_share_gt7": 0.22901374616308554
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2016_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 29320.0,
+      "mean": 6.505435988462392,
+      "max": 58.0,
+      "sum_gt7": 27880.0,
+      "lit_share_gt7": 0.299534058131795
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2016_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 67034.0,
+      "mean": 2.5342709160334205,
+      "max": 54.0,
+      "sum_gt7": 61526.0,
+      "lit_share_gt7": 0.1694831953423311
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2016_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 18766.0,
+      "mean": 2.5044708394501534,
+      "max": 37.0,
+      "sum_gt7": 16729.0,
+      "lit_share_gt7": 0.21940477779260642
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2017_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 43693.0,
+      "mean": 9.69447526070557,
+      "max": 60.0,
+      "sum_gt7": 42125.0,
+      "lit_share_gt7": 0.5551364544042601
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2017_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 122549.0,
+      "mean": 4.633057351328873,
+      "max": 54.0,
+      "sum_gt7": 110999.0,
+      "lit_share_gt7": 0.35805829647272314
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2017_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 37352.0,
+      "mean": 4.984919257974109,
+      "max": 40.0,
+      "sum_gt7": 35420.0,
+      "lit_share_gt7": 0.4645669291338583
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2018_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 35999.0,
+      "mean": 7.987353006434435,
+      "max": 60.0,
+      "sum_gt7": 34347.0,
+      "lit_share_gt7": 0.39693809629465276
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2018_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 99307.0,
+      "mean": 3.7543760160296396,
+      "max": 53.0,
+      "sum_gt7": 93218.0,
+      "lit_share_gt7": 0.27318437866243245
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2018_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 25959.0,
+      "mean": 3.4644334712398237,
+      "max": 39.0,
+      "sum_gt7": 23593.0,
+      "lit_share_gt7": 0.3060189510209529
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2019_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 39716.0,
+      "mean": 8.812070113157311,
+      "max": 60.0,
+      "sum_gt7": 39555.0,
+      "lit_share_gt7": 0.46372309740403816
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2019_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 100787.0,
+      "mean": 3.8103285320025706,
+      "max": 56.0,
+      "sum_gt7": 99184.0,
+      "lit_share_gt7": 0.2889493780953461
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2019_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 31250.0,
+      "mean": 4.1705591885760045,
+      "max": 48.0,
+      "sum_gt7": 30872.0,
+      "lit_share_gt7": 0.36153743493927665
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2020_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 44234.0,
+      "mean": 9.814510761038385,
+      "max": 61.0,
+      "sum_gt7": 41371.0,
+      "lit_share_gt7": 0.43132904370978475
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2020_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 111888.0,
+      "mean": 4.2300102075535895,
+      "max": 56.0,
+      "sum_gt7": 92596.0,
+      "lit_share_gt7": 0.26539639333106496
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2020_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 33728.0,
+      "mean": 4.501267849993327,
+      "max": 52.0,
+      "sum_gt7": 27015.0,
+      "lit_share_gt7": 0.2974776458027492
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2021_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 52976.0,
+      "mean": 11.754160195251831,
+      "max": 62.0,
+      "sum_gt7": 48426.0,
+      "lit_share_gt7": 0.5151985799866874
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2021_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 131082.0,
+      "mean": 4.955653850516049,
+      "max": 56.0,
+      "sum_gt7": 110586.0,
+      "lit_share_gt7": 0.3223696646629617
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2021_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 42529.0,
+      "mean": 5.675830775390365,
+      "max": 53.0,
+      "sum_gt7": 35382.0,
+      "lit_share_gt7": 0.37568397170692647
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2022_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 56291.0,
+      "mean": 12.48968271577546,
+      "max": 62.0,
+      "sum_gt7": 51552.0,
+      "lit_share_gt7": 0.5617927668071888
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2022_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 141821.0,
+      "mean": 5.361649843106121,
+      "max": 56.0,
+      "sum_gt7": 122473.0,
+      "lit_share_gt7": 0.3548448073796832
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2022_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 48846.0,
+      "mean": 6.518884292005872,
+      "max": 51.0,
+      "sum_gt7": 41888.0,
+      "lit_share_gt7": 0.44868543974376085
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2023_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 66230.0,
+      "mean": 14.694919014865764,
+      "max": 62.0,
+      "sum_gt7": 58901.0,
+      "lit_share_gt7": 0.6327934324384291
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2023_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 201227.0,
+      "mean": 7.607538467354732,
+      "max": 57.0,
+      "sum_gt7": 143456.0,
+      "lit_share_gt7": 0.40403009338021245
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2023_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 69683.0,
+      "mean": 9.299746430001335,
+      "max": 53.0,
+      "sum_gt7": 51980.0,
+      "lit_share_gt7": 0.5164820499132524
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_like_2024_",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 68961.0,
+      "mean": 15.300865320612381,
+      "max": 62.0,
+      "sum_gt7": 59910.0,
+      "lit_share_gt7": 0.6410028844020412
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_like_2024_",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 217552.0,
+      "mean": 8.224717401988583,
+      "max": 57.0,
+      "sum_gt7": 151129.0,
+      "lit_share_gt7": 0.4155230426070848
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_like_2024_",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 74530.0,
+      "mean": 9.946616842386227,
+      "max": 51.0,
+      "sum_gt7": 55525.0,
+      "lit_share_gt7": 0.5394368076871747
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_1992_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 240.57459303259384,
+      "mean": 0.01552995888145335,
+      "max": 4.383017539978027
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_1992_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 1995.3238942221506,
+      "mean": 0.021909301368391497,
+      "max": 18.19499969482422
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_1992_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 20.291294120252132,
+      "mean": 0.000786819734004891,
+      "max": 3.1045966148376465
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_1993_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 471.97498717630515,
+      "mean": 0.030467690089491004,
+      "max": 6.135837078094482
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_1993_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 2058.177548093023,
+      "mean": 0.022599454806010878,
+      "max": 27.731000900268555
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_1993_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 24.231811355799437,
+      "mean": 0.0009396181067819394,
+      "max": 2.3782272338867188
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_1994_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 322.21013363142265,
+      "mean": 0.02079982787627801,
+      "max": 6.599871635437012
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_1994_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 1734.7077856116812,
+      "mean": 0.019047652248898466,
+      "max": 15.040505409240723
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_1994_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 20.361827298998833,
+      "mean": 0.0007895547442319916,
+      "max": 2.960451602935791
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_1995_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 347.2154429432703,
+      "mean": 0.022414010905898285,
+      "max": 6.272316932678223
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_1995_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 2567.3154509017186,
+      "mean": 0.02818995356313377,
+      "max": 19.307018280029297
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_1995_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 112.22627427056432,
+      "mean": 0.00435171097252954,
+      "max": 5.628668308258057
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_1996_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 663.6241507866071,
+      "mean": 0.04283933579411316,
+      "max": 11.873127937316895
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_1996_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 2612.1363398750545,
+      "mean": 0.028682101412893693,
+      "max": 17.050907135009766
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_1996_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 158.5352207050455,
+      "mean": 0.006147396979527919,
+      "max": 8.427693367004395
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_1997_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 999.8014965993352,
+      "mean": 0.06454079766311634,
+      "max": 15.66032600402832
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_1997_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 2515.6396678082237,
+      "mean": 0.02762253676001651,
+      "max": 14.86013126373291
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_1997_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 65.91612173477188,
+      "mean": 0.002555978197478455,
+      "max": 4.441443920135498
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_1998_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 1536.6793652483611,
+      "mean": 0.09919820316624886,
+      "max": 13.22456169128418
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_1998_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 2802.548841878306,
+      "mean": 0.03077289223777128,
+      "max": 16.39191246032715
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_1998_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 153.94473581895,
+      "mean": 0.005969395316567141,
+      "max": 4.05216646194458
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_1999_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 970.9054298924748,
+      "mean": 0.06267545219110934,
+      "max": 14.484282493591309
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_1999_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 3153.7620721840794,
+      "mean": 0.03462932703996925,
+      "max": 17.75991439819336
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_1999_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 101.43736574798822,
+      "mean": 0.003933357855984653,
+      "max": 4.4715576171875
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2000_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 1194.1355357643915,
+      "mean": 0.07708576178196318,
+      "max": 12.369614601135254
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2000_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 3666.694829068845,
+      "mean": 0.04026149452157463,
+      "max": 14.60796070098877
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2000_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 164.65525744241313,
+      "mean": 0.006384708885277177,
+      "max": 6.501132488250732
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2001_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 1701.5547590138299,
+      "mean": 0.10984150532656574,
+      "max": 13.543172836303711
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2001_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 4571.223939227752,
+      "mean": 0.05019351654984795,
+      "max": 17.351720809936523
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2001_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 263.57915313285685,
+      "mean": 0.01022060386726344,
+      "max": 5.566675662994385
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2002_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 1373.7983714861384,
+      "mean": 0.08868364672946474,
+      "max": 10.487913131713867
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2002_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 4954.6681931419225,
+      "mean": 0.054403858410289906,
+      "max": 16.643550872802734
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2002_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 146.93541746400297,
+      "mean": 0.00569760042902024,
+      "max": 4.262833118438721
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2003_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 2221.006540315231,
+      "mean": 0.1433739939523098,
+      "max": 14.396479606628418
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2003_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 3879.877405522584,
+      "mean": 0.042602308124589164,
+      "max": 16.558095932006836
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2003_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 242.77412038519833,
+      "mean": 0.009413863289976282,
+      "max": 4.761018753051758
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2004_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 2557.326831210954,
+      "mean": 0.1650846834427057,
+      "max": 18.764625549316406
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2004_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 5975.522257576758,
+      "mean": 0.06561316603980102,
+      "max": 18.312572479248047
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2004_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 239.44470701123464,
+      "mean": 0.009284761216457972,
+      "max": 3.6582860946655273
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2005_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 3748.4430942970503,
+      "mean": 0.2419755402683526,
+      "max": 15.199785232543945
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2005_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 5302.19938359665,
+      "mean": 0.05821986322466455,
+      "max": 15.791821479797363
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2005_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 280.1699342250199,
+      "mean": 0.010863931685021517,
+      "max": 2.593107223510742
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2006_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 4182.589349342196,
+      "mean": 0.27000124906992423,
+      "max": 19.78824806213379
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2006_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 5483.8446234328185,
+      "mean": 0.06021438667683611,
+      "max": 16.387598037719727
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2006_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 261.1212083683058,
+      "mean": 0.010125294054376122,
+      "max": 3.841564893722534
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2007_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 4939.043425959103,
+      "mean": 0.3188330918571495,
+      "max": 23.19176483154297
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2007_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 7169.588110199253,
+      "mean": 0.07872439509617943,
+      "max": 20.262582778930664
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2007_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 652.4498007850249,
+      "mean": 0.025299538593393497,
+      "max": 6.417792797088623
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2008_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 3867.8225762888633,
+      "mean": 0.24968191700270242,
+      "max": 14.922667503356934
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2008_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 5526.064977967316,
+      "mean": 0.06067797981780696,
+      "max": 19.792346954345703
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2008_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 486.1948283884868,
+      "mean": 0.018852798805245912,
+      "max": 3.149569511413574
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2009_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 3388.8194641943965,
+      "mean": 0.21876053606574117,
+      "max": 22.387662887573242
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2009_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 5749.109549257941,
+      "mean": 0.06312708131212602,
+      "max": 21.646026611328125
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2009_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 527.2581578339675,
+      "mean": 0.020445079601146516,
+      "max": 5.0597453117370605
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2010_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 6864.237213303553,
+      "mean": 0.44311130419621414,
+      "max": 29.256113052368164
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2010_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 7867.175155991912,
+      "mean": 0.08638412636147128,
+      "max": 23.10135841369629
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2010_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 599.0481528083865,
+      "mean": 0.023228824413834833,
+      "max": 4.62014102935791
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2011_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 5905.685798890578,
+      "mean": 0.3812333483242255,
+      "max": 26.416446685791016
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2011_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 8558.539481759613,
+      "mean": 0.09397553014932815,
+      "max": 27.329757690429688
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2011_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 5095.760204607689,
+      "mean": 0.19759433109495092,
+      "max": 14.007904052734375
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2012_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 8051.993022996525,
+      "mean": 0.5197852316181347,
+      "max": 25.61641502380371
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2012_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 9457.41868558327,
+      "mean": 0.10384551437964765,
+      "max": 24.71688461303711
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2012_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 8045.390942430822,
+      "mean": 0.3119698686428641,
+      "max": 17.907569885253906
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2013_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 10491.945405483246,
+      "mean": 0.6772929704656411,
+      "max": 25.36492156982422
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2013_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 16190.55358350277,
+      "mean": 0.17777751211681714,
+      "max": 36.53655242919922
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2013_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 2920.3461960554123,
+      "mean": 0.1132399936428482,
+      "max": 12.830734252929688
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2014_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 9201.660635709763,
+      "mean": 0.5940004283590319,
+      "max": 18.842018127441406
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2014_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 16532.895102381706,
+      "mean": 0.18153653265967262,
+      "max": 36.39019775390625
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2014_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 2712.101861476898,
+      "mean": 0.10516506500744109,
+      "max": 12.188091278076172
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2015_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 9303.46347951889,
+      "mean": 0.6005721696158344,
+      "max": 22.161258697509766
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2015_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 16442.92750787735,
+      "mean": 0.1805486593890257,
+      "max": 35.29843521118164
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2015_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 2703.9095746278763,
+      "mean": 0.1048473990704516,
+      "max": 13.427427291870117
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2016_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 9623.290814518929,
+      "mean": 0.621218179234325,
+      "max": 22.400161743164062
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2016_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 15638.589484930038,
+      "mean": 0.1717167678861784,
+      "max": 31.96326446533203
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2016_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 2780.0518559217453,
+      "mean": 0.10779990910550022,
+      "max": 10.34605598449707
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2017_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 11352.066147565842,
+      "mean": 0.7328168709293036,
+      "max": 28.891756057739258
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2017_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 18457.49133205414,
+      "mean": 0.2026692214078327,
+      "max": 35.59602355957031
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2017_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 3487.308445572853,
+      "mean": 0.1352246479341135,
+      "max": 12.66072940826416
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2018_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 12221.869988441467,
+      "mean": 0.7889658503932262,
+      "max": 33.2599983215332
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2018_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 19287.11000561714,
+      "mean": 0.21177870262668155,
+      "max": 33.65999984741211
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2018_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 3642.0399976968765,
+      "mean": 0.14122455301473016,
+      "max": 17.850000381469727
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2019_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 11556.630001544952,
+      "mean": 0.7460222065421828,
+      "max": 27.670000076293945
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2019_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 17686.624985933304,
+      "mean": 0.19420485973661833,
+      "max": 39.51499938964844
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2019_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 4073.120000243187,
+      "mean": 0.1579402070744576,
+      "max": 20.80500030517578
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2020_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 14076.190008282661,
+      "mean": 0.9086689050598838,
+      "max": 43.505001068115234
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2020_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 16985.80998623371,
+      "mean": 0.18650968449395766,
+      "max": 27.68000030517578
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2020_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 4188.199997663498,
+      "mean": 0.16240257465056798,
+      "max": 18.709999084472656
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2021_",
+      "grid_pixels": 15491.0,
+      "valid_pixels": 15491.0,
+      "sum": 15646.814998626709,
+      "mean": 1.0100584209300052,
+      "max": 45.29499816894531
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2021_",
+      "grid_pixels": 91072.0,
+      "valid_pixels": 91072.0,
+      "sum": 18747.490018486977,
+      "mean": 0.2058535007300485,
+      "max": 32.599998474121094
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2021_",
+      "grid_pixels": 25789.0,
+      "valid_pixels": 25789.0,
+      "sum": 5056.234996914864,
+      "mean": 0.19606169285024094,
+      "max": 19.014999389648438
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2022_",
+      "grid_pixels": 15497.0,
+      "valid_pixels": 15497.0,
+      "sum": 17200.9399985075,
+      "mean": 1.109952894012228,
+      "max": 40.32500076293945
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2022_",
+      "grid_pixels": 91019.0,
+      "valid_pixels": 91019.0,
+      "sum": 21075.410007238388,
+      "mean": 0.23154956665353815,
+      "max": 34.74500274658203
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2022_",
+      "grid_pixels": 25818.0,
+      "valid_pixels": 25818.0,
+      "sum": 6790.294993638992,
+      "mean": 0.2630062357130294,
+      "max": 32.08000183105469
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2023_",
+      "grid_pixels": 15489.0,
+      "valid_pixels": 15489.0,
+      "sum": 20537.974999427795,
+      "mean": 1.3259716572682416,
+      "max": 54.35499954223633
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2023_",
+      "grid_pixels": 91073.0,
+      "valid_pixels": 91073.0,
+      "sum": 25203.234979629517,
+      "mean": 0.27673662863449666,
+      "max": 34.60499954223633
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2023_",
+      "grid_pixels": 25797.0,
+      "valid_pixels": 25797.0,
+      "sum": 9861.339999198914,
+      "mean": 0.3822669302321554,
+      "max": 32.30999755859375
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2024_",
+      "grid_pixels": 15489.0,
+      "valid_pixels": 15489.0,
+      "sum": 21085.57998228073,
+      "mean": 1.3613261012512576,
+      "max": 54.869998931884766
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2024_",
+      "grid_pixels": 91073.0,
+      "valid_pixels": 91073.0,
+      "sum": 27076.15498673916,
+      "mean": 0.2973016699432231,
+      "max": 47.75499725341797
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2024_",
+      "grid_pixels": 25797.0,
+      "valid_pixels": 25797.0,
+      "sum": 10414.454985499382,
+      "mean": 0.40370798873897673,
+      "max": 31.69499969482422
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_like_2025_",
+      "grid_pixels": 15489.0,
+      "valid_pixels": 15489.0,
+      "sum": 22662.145012021065,
+      "mean": 1.4631122094403166,
+      "max": 55.41999816894531
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_like_2025_",
+      "grid_pixels": 91073.0,
+      "valid_pixels": 91073.0,
+      "sum": 25738.569997429848,
+      "mean": 0.2826147156394304,
+      "max": 64.2449951171875
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_like_2025_",
+      "grid_pixels": 25797.0,
+      "valid_pixels": 25797.0,
+      "sum": 11754.754988193512,
+      "mean": 0.4556636426016014,
+      "max": 24.095001220703125
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2012_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 13775.058851197362,
+      "mean": 0.7642620312470796,
+      "max": 25.078453063964844
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2012_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 27651.61476147175,
+      "mean": 0.2613203682036738,
+      "max": 44.84899139404297
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2012_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 7384.325756400824,
+      "mean": 0.2463823614961404,
+      "max": 15.414484024047852
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2013_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 14583.326208949089,
+      "mean": 0.809105981410846,
+      "max": 24.988353729248047
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2013_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 30452.02393899858,
+      "mean": 0.28778551187448453,
+      "max": 39.58589553833008
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2013_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 7540.30131752789,
+      "mean": 0.2515865776092853,
+      "max": 13.856366157531738
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2014_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 14957.704920500517,
+      "mean": 0.8298771038892875,
+      "max": 22.454519271850586
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2014_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 29055.5866663903,
+      "mean": 0.274588542894583,
+      "max": 40.91787338256836
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2014_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 7461.37872363627,
+      "mean": 0.2489532789575346,
+      "max": 15.00991439819336
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2015_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 15235.450249284506,
+      "mean": 0.8452868535998949,
+      "max": 26.430908203125
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2015_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 28190.385518796742,
+      "mean": 0.2664119975315101,
+      "max": 36.75702667236328
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2015_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 7955.717053227127,
+      "mean": 0.26544716736936125,
+      "max": 14.745265007019043
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2016_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 14688.977061510086,
+      "mean": 0.8149676576514695,
+      "max": 24.158533096313477
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2016_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 27178.84710288793,
+      "mean": 0.25685249825533174,
+      "max": 31.907787322998047
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2016_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 7656.4224776774645,
+      "mean": 0.25546102824989037,
+      "max": 10.623651504516602
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2017_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 18123.352709800005,
+      "mean": 1.0055122453284513,
+      "max": 32.43769073486328
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2017_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 31415.878784120083,
+      "mean": 0.29689437966375354,
+      "max": 33.91160202026367
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2017_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 9225.741421341896,
+      "mean": 0.3078222755777884,
+      "max": 12.986287117004395
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2018_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 17618.649771749973,
+      "mean": 0.9775105288365498,
+      "max": 33.57640838623047
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2018_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 31206.136386156082,
+      "mean": 0.294912218363711,
+      "max": 33.863651275634766
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2018_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 8758.470613628626,
+      "mean": 0.29223151091483857,
+      "max": 18.14034652709961
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2019_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 16570.046758800745,
+      "mean": 0.9193323767643555,
+      "max": 31.090110778808594
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2019_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 30344.042656689882,
+      "mean": 0.28676503951887616,
+      "max": 38.60409927368164
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2019_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 8664.607792139053,
+      "mean": 0.289099722803345,
+      "max": 27.409563064575195
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2020_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 19303.0250582397,
+      "mean": 1.070962331238332,
+      "max": 45.01699447631836
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2020_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 30115.72940889001,
+      "mean": 0.28460737521986496,
+      "max": 28.342803955078125
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2020_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 8637.341280132532,
+      "mean": 0.28818995963206206,
+      "max": 20.557003021240234
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2021_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 20744.781493335962,
+      "mean": 1.1509532563990215,
+      "max": 42.95482635498047
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2021_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 32685.135000526905,
+      "mean": 0.3088894296699608,
+      "max": 32.31734848022461
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2021_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 9315.979591578245,
+      "mean": 0.3108331250735126,
+      "max": 22.99175262451172
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2022_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 22687.811545610428,
+      "mean": 1.2587556339109203,
+      "max": 39.105682373046875
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2022_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 33770.85464960337,
+      "mean": 0.31914997542506607,
+      "max": 32.192054748535156
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2022_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 11670.56116104126,
+      "mean": 0.3893951206513383,
+      "max": 34.2274055480957
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2023_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 28186.039935827255,
+      "mean": 1.5638060328355112,
+      "max": 60.8536262512207
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2023_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 39981.3749037385,
+      "mean": 0.37784222372762366,
+      "max": 41.04520797729492
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2023_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 15582.018184125423,
+      "mean": 0.5199031792107511,
+      "max": 34.83094787597656
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2024_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 27817.95730754733,
+      "mean": 1.543384227005511,
+      "max": 60.76421356201172
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2024_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 42676.162973850965,
+      "mean": 0.4033091997717806,
+      "max": 44.10346221923828
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2024_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 16355.738488435745,
+      "mean": 0.5457188111319524,
+      "max": 32.29377746582031
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "viirs_2025_",
+      "grid_pixels": 18024.0,
+      "valid_pixels": 18024.0,
+      "sum": 30353.486108630896,
+      "mean": 1.6840593713177372,
+      "max": 55.583984375
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "viirs_2025_",
+      "grid_pixels": 105815.0,
+      "valid_pixels": 105815.0,
+      "sum": 41925.31671658158,
+      "mean": 0.3962133602663288,
+      "max": 70.35389709472656
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "viirs_2025_",
+      "grid_pixels": 29971.0,
+      "valid_pixels": 29971.0,
+      "sum": 18586.464419215918,
+      "mean": 0.6201482906548302,
+      "max": 26.46927833557129
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1992_F10",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 2066.0,
+      "mean": 0.45839804748169516,
+      "max": 15.0,
+      "sum_gt7": 846.0,
+      "lit_share_gt7": 0.0188595518082982
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1992_F10",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 15826.0,
+      "mean": 0.5983138633700049,
+      "max": 42.0,
+      "sum_gt7": 9317.0,
+      "lit_share_gt7": 0.025329855203962044
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1992_F10",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 129.0,
+      "mean": 0.017216068330441744,
+      "max": 6.0,
+      "sum_gt7": 0.0,
+      "lit_share_gt7": 0.0
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1993_F10",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 3851.0,
+      "mean": 0.8544486354559574,
+      "max": 25.0,
+      "sum_gt7": 2534.0,
+      "lit_share_gt7": 0.04237852229864655
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1993_F10",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 15565.0,
+      "mean": 0.5884465615666704,
+      "max": 39.0,
+      "sum_gt7": 8699.0,
+      "lit_share_gt7": 0.023742013534459944
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1993_F10",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 345.0,
+      "mean": 0.04604297344187909,
+      "max": 8.0,
+      "sum_gt7": 16.0,
+      "lit_share_gt7": 0.0002669157880688643
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1994_F10",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 3088.0,
+      "mean": 0.6851564233414689,
+      "max": 19.0,
+      "sum_gt7": 1583.0,
+      "lit_share_gt7": 0.03039715997337475
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1994_F10",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 15176.0,
+      "mean": 0.5737401232467582,
+      "max": 35.0,
+      "sum_gt7": 7248.0,
+      "lit_share_gt7": 0.02064194170352728
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1994_F10",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 203.0,
+      "mean": 0.027091952488989723,
+      "max": 9.0,
+      "sum_gt7": 26.0,
+      "lit_share_gt7": 0.0004003736821032964
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1994_F12",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 3979.0,
+      "mean": 0.8828489017084535,
+      "max": 27.0,
+      "sum_gt7": 3354.0,
+      "lit_share_gt7": 0.056356778344796986
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1994_F12",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 19011.0,
+      "mean": 0.718725189973914,
+      "max": 46.0,
+      "sum_gt7": 15361.0,
+      "lit_share_gt7": 0.04086802011266115
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1994_F12",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 379.0,
+      "mean": 0.05058054183904978,
+      "max": 13.0,
+      "sum_gt7": 136.0,
+      "lit_share_gt7": 0.0017349526224476179
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1995_F12",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 2999.0,
+      "mean": 0.6654093632127801,
+      "max": 19.0,
+      "sum_gt7": 1604.0,
+      "lit_share_gt7": 0.030619037053472378
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1995_F12",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 19387.0,
+      "mean": 0.7329401534913614,
+      "max": 49.0,
+      "sum_gt7": 11779.0,
+      "lit_share_gt7": 0.03258855997882878
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1995_F12",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 444.0,
+      "mean": 0.05925530495128787,
+      "max": 11.0,
+      "sum_gt7": 108.0,
+      "lit_share_gt7": 0.0016014947284131856
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1996_F12",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 4940.0,
+      "mean": 1.0960727756822721,
+      "max": 30.0,
+      "sum_gt7": 3509.0,
+      "lit_share_gt7": 0.05657865542489461
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1996_F12",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 20856.0,
+      "mean": 0.788476806169899,
+      "max": 45.0,
+      "sum_gt7": 12774.0,
+      "lit_share_gt7": 0.03678499867679861
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1996_F12",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 807.0,
+      "mean": 0.10770052048578674,
+      "max": 17.0,
+      "sum_gt7": 221.0,
+      "lit_share_gt7": 0.0022687841985853463
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1997_F12",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 7528.0,
+      "mean": 1.6702906589749278,
+      "max": 42.0,
+      "sum_gt7": 5894.0,
+      "lit_share_gt7": 0.08386953627690259
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1997_F12",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 19854.0,
+      "mean": 0.7505954406260633,
+      "max": 50.0,
+      "sum_gt7": 13247.0,
+      "lit_share_gt7": 0.03750330800347813
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1997_F12",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 944.0,
+      "mean": 0.12598425196850394,
+      "max": 14.0,
+      "sum_gt7": 249.0,
+      "lit_share_gt7": 0.0033364473508608033
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1998_F12",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 10228.0,
+      "mean": 2.269358775238518,
+      "max": 51.0,
+      "sum_gt7": 8400.0,
+      "lit_share_gt7": 0.10206345684490792
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1998_F12",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 27591.0,
+      "mean": 1.0430985596007711,
+      "max": 54.0,
+      "sum_gt7": 18863.0,
+      "lit_share_gt7": 0.05020604135949491
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1998_F12",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1582.0,
+      "mean": 0.21113038836247164,
+      "max": 17.0,
+      "sum_gt7": 426.0,
+      "lit_share_gt7": 0.005738689443480582
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1999_F12",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 6703.0,
+      "mean": 1.4872420678943865,
+      "max": 39.0,
+      "sum_gt7": 5195.0,
+      "lit_share_gt7": 0.07321943643221655
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1999_F12",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 21867.0,
+      "mean": 0.8266984235000567,
+      "max": 52.0,
+      "sum_gt7": 14764.0,
+      "lit_share_gt7": 0.04033873955616045
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1999_F12",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 694.0,
+      "mean": 0.0926197784598959,
+      "max": 14.0,
+      "sum_gt7": 186.0,
+      "lit_share_gt7": 0.002535699986654211
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1997_F14",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 5484.0,
+      "mean": 1.2167739072553805,
+      "max": 31.0,
+      "sum_gt7": 3593.0,
+      "lit_share_gt7": 0.05857554914577324
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1997_F14",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 14840.0,
+      "mean": 0.5610373898907414,
+      "max": 39.0,
+      "sum_gt7": 7609.0,
+      "lit_share_gt7": 0.02192733734074326
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1997_F14",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 505.0,
+      "mean": 0.06739623648738823,
+      "max": 9.0,
+      "sum_gt7": 77.0,
+      "lit_share_gt7": 0.0012011210463098892
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1998_F14",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 6524.0,
+      "mean": 1.4475260705569115,
+      "max": 36.0,
+      "sum_gt7": 4445.0,
+      "lit_share_gt7": 0.0658974927889949
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1998_F14",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 18468.0,
+      "mean": 0.698196665532494,
+      "max": 41.0,
+      "sum_gt7": 8122.0,
+      "lit_share_gt7": 0.02253222940531549
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1998_F14",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 924.0,
+      "mean": 0.1233150940878153,
+      "max": 11.0,
+      "sum_gt7": 88.0,
+      "lit_share_gt7": 0.0012011210463098892
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_1999_F14",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 4375.0,
+      "mean": 0.9707122254271133,
+      "max": 25.0,
+      "sum_gt7": 2410.0,
+      "lit_share_gt7": 0.04082538273796317
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_1999_F14",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 17200.0,
+      "mean": 0.6502589694151449,
+      "max": 42.0,
+      "sum_gt7": 7765.0,
+      "lit_share_gt7": 0.021435862538278325
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_1999_F14",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 596.0,
+      "mean": 0.07954090484452156,
+      "max": 10.0,
+      "sum_gt7": 60.0,
+      "lit_share_gt7": 0.0009342052582410249
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2000_F14",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 5427.0,
+      "mean": 1.2041269136898158,
+      "max": 29.0,
+      "sum_gt7": 3259.0,
+      "lit_share_gt7": 0.053916130463723094
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2000_F14",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 19110.0,
+      "mean": 0.7224679596234547,
+      "max": 42.0,
+      "sum_gt7": 8563.0,
+      "lit_share_gt7": 0.02449812861517523
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2000_F14",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1292.0,
+      "mean": 0.1724275990924863,
+      "max": 9.0,
+      "sum_gt7": 76.0,
+      "lit_share_gt7": 0.0012011210463098892
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2001_F14",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 6158.0,
+      "mean": 1.3663190592411805,
+      "max": 32.0,
+      "sum_gt7": 4155.0,
+      "lit_share_gt7": 0.06523186154870202
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2001_F14",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 19162.0,
+      "mean": 0.7244338588333145,
+      "max": 52.0,
+      "sum_gt7": 10511.0,
+      "lit_share_gt7": 0.029564099655967638
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2001_F14",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1124.0,
+      "mean": 0.1500066728947017,
+      "max": 12.0,
+      "sum_gt7": 116.0,
+      "lit_share_gt7": 0.0016014947284131856
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2002_F14",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 5446.0,
+      "mean": 1.2083425782116708,
+      "max": 27.0,
+      "sum_gt7": 3601.0,
+      "lit_share_gt7": 0.06012868870645662
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2002_F14",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 19987.0,
+      "mean": 0.75562360591282,
+      "max": 49.0,
+      "sum_gt7": 11313.0,
+      "lit_share_gt7": 0.03137877584968432
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2002_F14",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 840.0,
+      "mean": 0.112104630988923,
+      "max": 9.0,
+      "sum_gt7": 67.0,
+      "lit_share_gt7": 0.0010676631522754572
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2003_F14",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 6971.0,
+      "mean": 1.5467051253605502,
+      "max": 38.0,
+      "sum_gt7": 4843.0,
+      "lit_share_gt7": 0.06878189483026403
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2003_F14",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 18158.0,
+      "mean": 0.6864768817814071,
+      "max": 47.0,
+      "sum_gt7": 8669.0,
+      "lit_share_gt7": 0.025103020679747456
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2003_F14",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1348.0,
+      "mean": 0.17990124115841452,
+      "max": 10.0,
+      "sum_gt7": 124.0,
+      "lit_share_gt7": 0.002001868410516482
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2000_F15",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 8620.0,
+      "mean": 1.9125804304415355,
+      "max": 39.0,
+      "sum_gt7": 6252.0,
+      "lit_share_gt7": 0.08764144663856224
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2000_F15",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 27194.0,
+      "mean": 1.0280896752485729,
+      "max": 51.0,
+      "sum_gt7": 16645.0,
+      "lit_share_gt7": 0.04669010623416884
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2000_F15",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 2496.0,
+      "mean": 0.3331109035099426,
+      "max": 15.0,
+      "sum_gt7": 463.0,
+      "lit_share_gt7": 0.00627252101961831
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2001_F15",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 7797.0,
+      "mean": 1.7299755935211893,
+      "max": 36.0,
+      "sum_gt7": 5892.0,
+      "lit_share_gt7": 0.08608830707787886
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2001_F15",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 24730.0,
+      "mean": 0.9349362973044497,
+      "max": 48.0,
+      "sum_gt7": 15492.0,
+      "lit_share_gt7": 0.043136365354807
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2001_F15",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1629.0,
+      "mean": 0.21740290938208995,
+      "max": 15.0,
+      "sum_gt7": 324.0,
+      "lit_share_gt7": 0.004270652609101829
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2002_F15",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 8793.0,
+      "mean": 1.9509651652984246,
+      "max": 38.0,
+      "sum_gt7": 6704.0,
+      "lit_share_gt7": 0.09540714444197915
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2002_F15",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 29790.0,
+      "mean": 1.1262334127254168,
+      "max": 53.0,
+      "sum_gt7": 19048.0,
+      "lit_share_gt7": 0.05024384711353068
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2002_F15",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 2007.0,
+      "mean": 0.2678499933271053,
+      "max": 13.0,
+      "sum_gt7": 252.0,
+      "lit_share_gt7": 0.0036033631389296677
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2003_F15",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 6438.0,
+      "mean": 1.4284446416685157,
+      "max": 31.0,
+      "sum_gt7": 4102.0,
+      "lit_share_gt7": 0.06279121366762813
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2003_F15",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 19701.0,
+      "mean": 0.7448111602585914,
+      "max": 44.0,
+      "sum_gt7": 8638.0,
+      "lit_share_gt7": 0.024649351631318286
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2003_F15",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1650.0,
+      "mean": 0.22020552515681302,
+      "max": 9.0,
+      "sum_gt7": 49.0,
+      "lit_share_gt7": 0.0008007473642065928
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2004_F15",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 7459.0,
+      "mean": 1.6549811404481918,
+      "max": 35.0,
+      "sum_gt7": 4952.0,
+      "lit_share_gt7": 0.06989128023075217
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2004_F15",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 22539.0,
+      "mean": 0.8521038902120903,
+      "max": 49.0,
+      "sum_gt7": 10489.0,
+      "lit_share_gt7": 0.03001776870439681
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2004_F15",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 1927.0,
+      "mean": 0.25717336180435074,
+      "max": 8.0,
+      "sum_gt7": 40.0,
+      "lit_share_gt7": 0.0006672894701721607
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2005_F15",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 8676.0,
+      "mean": 1.9250055469270024,
+      "max": 40.0,
+      "sum_gt7": 5791.0,
+      "lit_share_gt7": 0.08076325715553584
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2005_F15",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 23749.0,
+      "mean": 0.8978488525953651,
+      "max": 45.0,
+      "sum_gt7": 10821.0,
+      "lit_share_gt7": 0.03232391970057843
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2005_F15",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 2655.0,
+      "mean": 0.3543307086614173,
+      "max": 11.0,
+      "sum_gt7": 98.0,
+      "lit_share_gt7": 0.0014680368343787534
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2006_F15",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 8320.0,
+      "mean": 1.8460173064122476,
+      "max": 39.0,
+      "sum_gt7": 5440.0,
+      "lit_share_gt7": 0.07654759263368094
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2006_F15",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 22210.0,
+      "mean": 0.8396657971343239,
+      "max": 42.0,
+      "sum_gt7": 10608.0,
+      "lit_share_gt7": 0.031303164341612795
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2006_F15",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 2713.0,
+      "mean": 0.3620712665154144,
+      "max": 9.0,
+      "sum_gt7": 33.0,
+      "lit_share_gt7": 0.0005338315761377286
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2007_F15",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 9061.0,
+      "mean": 2.010428222764588,
+      "max": 44.0,
+      "sum_gt7": 6163.0,
+      "lit_share_gt7": 0.08165076547592634
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2007_F15",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 23300.0,
+      "mean": 0.8808740690333069,
+      "max": 43.0,
+      "sum_gt7": 11036.0,
+      "lit_share_gt7": 0.03145438735775585
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2007_F15",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 3446.0,
+      "mean": 0.45989590284265314,
+      "max": 12.0,
+      "sum_gt7": 221.0,
+      "lit_share_gt7": 0.0032029894568263713
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2004_F16",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 8495.0,
+      "mean": 1.884845795429332,
+      "max": 40.0,
+      "sum_gt7": 6104.0,
+      "lit_share_gt7": 0.08231639671621921
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2004_F16",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 25562.0,
+      "mean": 0.9663906846622056,
+      "max": 50.0,
+      "sum_gt7": 13900.0,
+      "lit_share_gt7": 0.040149710785981625
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2004_F16",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 2324.0,
+      "mean": 0.3101561457360203,
+      "max": 9.0,
+      "sum_gt7": 158.0,
+      "lit_share_gt7": 0.002535699986654211
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2005_F16",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 9014.0,
+      "mean": 2.0,
+      "max": 42.0,
+      "sum_gt7": 6073.0,
+      "lit_share_gt7": 0.0847570445972931
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2005_F16",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 23818.0,
+      "mean": 0.9004574496238328,
+      "max": 42.0,
+      "sum_gt7": 11276.0,
+      "lit_share_gt7": 0.034856905220974635
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2005_F16",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 3096.0,
+      "mean": 0.4131856399306019,
+      "max": 9.0,
+      "sum_gt7": 115.0,
+      "lit_share_gt7": 0.0018684105164820499
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2006_F16",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 11826.0,
+      "mean": 2.623918349234524,
+      "max": 50.0,
+      "sum_gt7": 9041.0,
+      "lit_share_gt7": 0.11005103172842245
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2006_F16",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 26129.0,
+      "mean": 0.9878265472004839,
+      "max": 46.0,
+      "sum_gt7": 16385.0,
+      "lit_share_gt7": 0.04880722846017164
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2006_F16",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 3158.0,
+      "mean": 0.4214600293607367,
+      "max": 12.0,
+      "sum_gt7": 246.0,
+      "lit_share_gt7": 0.0037368210329640997
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2007_F16",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 15601.0,
+      "mean": 3.461504326603062,
+      "max": 55.0,
+      "sum_gt7": 11263.0,
+      "lit_share_gt7": 0.12868870645662303
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2007_F16",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 36387.0,
+      "mean": 1.3756379720993535,
+      "max": 55.0,
+      "sum_gt7": 21367.0,
+      "lit_share_gt7": 0.05791841518279082
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2007_F16",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 8508.0,
+      "mean": 1.1354597624449487,
+      "max": 16.0,
+      "sum_gt7": 1028.0,
+      "lit_share_gt7": 0.014013078873615374
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2008_F16",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 11965.0,
+      "mean": 2.654759263368094,
+      "max": 51.0,
+      "sum_gt7": 8681.0,
+      "lit_share_gt7": 0.10428222764588418
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2008_F16",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 28502.0,
+      "mean": 1.0775396015273524,
+      "max": 45.0,
+      "sum_gt7": 17228.0,
+      "lit_share_gt7": 0.048580393935957054
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2008_F16",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 4896.0,
+      "mean": 0.6534098491925797,
+      "max": 13.0,
+      "sum_gt7": 513.0,
+      "lit_share_gt7": 0.0074736420659281995
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2009_F16",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 12291.0,
+      "mean": 2.72709119147992,
+      "max": 54.0,
+      "sum_gt7": 9780.0,
+      "lit_share_gt7": 0.1104947858886177
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2009_F16",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 29167.0,
+      "mean": 1.1026804279611357,
+      "max": 51.0,
+      "sum_gt7": 18287.0,
+      "lit_share_gt7": 0.050319458621602205
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2009_F16",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 3837.0,
+      "mean": 0.5120779394101161,
+      "max": 12.0,
+      "sum_gt7": 470.0,
+      "lit_share_gt7": 0.0069398104897904715
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2010_F18",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 21956.0,
+      "mean": 4.871533170623475,
+      "max": 62.0,
+      "sum_gt7": 19015.0,
+      "lit_share_gt7": 0.1823829598402485
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2010_F18",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 48089.0,
+      "mean": 1.8180409058258666,
+      "max": 59.0,
+      "sum_gt7": 37758.0,
+      "lit_share_gt7": 0.09126309024233488
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2010_F18",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 8114.0,
+      "mean": 1.0828773521953823,
+      "max": 20.0,
+      "sum_gt7": 3345.0,
+      "lit_share_gt7": 0.045108768183638064
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2011_F18",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 18344.0,
+      "mean": 4.07011315731085,
+      "max": 62.0,
+      "sum_gt7": 15223.0,
+      "lit_share_gt7": 0.150654537386288
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2011_F18",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 41466.0,
+      "mean": 1.5676533968470001,
+      "max": 60.0,
+      "sum_gt7": 29153.0,
+      "lit_share_gt7": 0.07353219159956145
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2011_F18",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 7500.0,
+      "mean": 1.000934205258241,
+      "max": 22.0,
+      "sum_gt7": 2115.0,
+      "lit_share_gt7": 0.02802615774723075
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2012_F18",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 23037.0,
+      "mean": 5.111382294209008,
+      "max": 58.0,
+      "sum_gt7": 19854.0,
+      "lit_share_gt7": 0.19724872420678943
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2012_F18",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 53563.0,
+      "mean": 2.02498960341764,
+      "max": 56.0,
+      "sum_gt7": 40682.0,
+      "lit_share_gt7": 0.09954255037616726
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2012_F18",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 13743.0,
+      "mean": 1.8341118377152008,
+      "max": 25.0,
+      "sum_gt7": 6802.0,
+      "lit_share_gt7": 0.08701454691044976
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "source": "dmsp_2013_F18",
+      "grid_pixels": 4507.0,
+      "valid_pixels": 4507.0,
+      "sum": 23173.0,
+      "mean": 5.141557577102286,
+      "max": 62.0,
+      "sum_gt7": 19867.0,
+      "lit_share_gt7": 0.1899267805635678
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "source": "dmsp_2013_F18",
+      "grid_pixels": 26451.0,
+      "valid_pixels": 26451.0,
+      "sum": 48559.0,
+      "mean": 1.835809610222676,
+      "max": 58.0,
+      "sum_gt7": 36170.0,
+      "lit_share_gt7": 0.09020452912933348
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "source": "dmsp_2013_F18",
+      "grid_pixels": 7493.0,
+      "valid_pixels": 7493.0,
+      "sum": 11671.0,
+      "mean": 1.5575870812758574,
+      "max": 26.0,
+      "sum_gt7": 5334.0,
+      "lit_share_gt7": 0.06979847858000801
+    }
+  ],
+  "monthly_checks": [
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "period": "2026-01",
+      "grid_pixels": 18025.0,
+      "valid_pixels": 17200.0,
+      "sum": 37873.61998524517,
+      "mean": 2.201954650304952,
+      "max": 65.80000305175781
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "period": "2026-02",
+      "grid_pixels": 18025.0,
+      "valid_pixels": 17830.0,
+      "sum": 37277.709964800626,
+      "mean": 2.090729667122862,
+      "max": 61.95000076293945
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "period": "2026-03",
+      "grid_pixels": 18025.0,
+      "valid_pixels": 17187.0,
+      "sum": 39350.20002555102,
+      "mean": 2.28953278789498,
+      "max": 77.68000030517578
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "period": "2026-04",
+      "grid_pixels": 18025.0,
+      "valid_pixels": 17870.0,
+      "sum": 35996.42996985279,
+      "mean": 2.0143497464942803,
+      "max": 65.80999755859375
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "period": "2026-05",
+      "grid_pixels": 18025.0,
+      "valid_pixels": 17658.0,
+      "sum": 35112.2199790515,
+      "mean": 1.988459620514866,
+      "max": 56.16999816894531
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "period": "2026-06",
+      "grid_pixels": 18025.0,
+      "valid_pixels": 17978.0,
+      "sum": 36560.52998219058,
+      "mean": 2.0336260975742895,
+      "max": 53.63999938964844
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "period": "2026-07",
+      "grid_pixels": 18025.0,
+      "valid_pixels": 14541.0,
+      "sum": 21425.95999875106,
+      "mean": 1.4734860050031675,
+      "max": 53.13999938964844
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "period": "2026-08",
+      "grid_pixels": 18025.0,
+      "valid_pixels": 18025.0,
+      "sum": 33066.03998245299,
+      "mean": 1.834454367958557,
+      "max": 51.9900016784668
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "period": "2026-09",
+      "grid_pixels": 18025.0,
+      "valid_pixels": 18025.0,
+      "sum": 32663.769994601607,
+      "mean": 1.812137031600644,
+      "max": 57.459999084472656
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "period": "2026-10",
+      "grid_pixels": 18025.0,
+      "valid_pixels": 18024.0,
+      "sum": 34478.02998620644,
+      "mean": 1.9128955829009344,
+      "max": 55.619998931884766
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:02",
+      "period": "partial-year",
+      "grid_pixels": 18025.0,
+      "valid_pixels": 18025.0,
+      "sum": 35275.42324381434,
+      "mean": 1.9570276418204904,
+      "max": 57.33790079752604
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "period": "2026-01",
+      "grid_pixels": 105816.0,
+      "valid_pixels": 103614.0,
+      "sum": 88167.64985786937,
+      "mean": 0.8509241015487229,
+      "max": 93.69999694824219
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "period": "2026-02",
+      "grid_pixels": 105816.0,
+      "valid_pixels": 105383.0,
+      "sum": 84970.22982573323,
+      "mean": 0.8062992116919544,
+      "max": 94.70999908447266
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "period": "2026-03",
+      "grid_pixels": 105816.0,
+      "valid_pixels": 103154.0,
+      "sum": 94765.05987182073,
+      "mean": 0.9186755712024811,
+      "max": 110.19999694824219
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "period": "2026-04",
+      "grid_pixels": 105816.0,
+      "valid_pixels": 104954.0,
+      "sum": 82359.04983854666,
+      "mean": 0.7847156834284226,
+      "max": 112.93000030517578
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "period": "2026-05",
+      "grid_pixels": 105816.0,
+      "valid_pixels": 105123.0,
+      "sum": 87630.79983144626,
+      "mean": 0.8336025401809904,
+      "max": 76.12000274658203
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "period": "2026-06",
+      "grid_pixels": 105816.0,
+      "valid_pixels": 105550.0,
+      "sum": 87720.15985178761,
+      "mean": 0.8310768342187362,
+      "max": 83.5199966430664
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "period": "2026-07",
+      "grid_pixels": 105816.0,
+      "valid_pixels": 73941.0,
+      "sum": 68713.97993101925,
+      "mean": 0.9293082313063016,
+      "max": 49.72999954223633
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "period": "2026-08",
+      "grid_pixels": 105816.0,
+      "valid_pixels": 105407.0,
+      "sum": 64974.26997098699,
+      "mean": 0.6164132360373314,
+      "max": 41.93000030517578
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "period": "2026-09",
+      "grid_pixels": 105816.0,
+      "valid_pixels": 105723.0,
+      "sum": 66996.21000793949,
+      "mean": 0.6336956954299394,
+      "max": 53.18000030517578
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "period": "2026-10",
+      "grid_pixels": 105816.0,
+      "valid_pixels": 105777.0,
+      "sum": 78422.24984317645,
+      "mean": 0.7413922671580443,
+      "max": 67.01000213623047
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:05",
+      "period": "partial-year",
+      "grid_pixels": 105816.0,
+      "valid_pixels": 105816.0,
+      "sum": 80840.91552587197,
+      "mean": 0.7639762939996974,
+      "max": 72.08980813393227
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "period": "2026-01",
+      "grid_pixels": 29970.0,
+      "valid_pixels": 29296.0,
+      "sum": 27768.739971032366,
+      "mean": 0.9478679673345292,
+      "max": 37.88999938964844
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "period": "2026-02",
+      "grid_pixels": 29970.0,
+      "valid_pixels": 29874.0,
+      "sum": 27364.819945529103,
+      "mean": 0.9160078980226654,
+      "max": 23.18000030517578
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "period": "2026-03",
+      "grid_pixels": 29970.0,
+      "valid_pixels": 29105.0,
+      "sum": 31719.06996076554,
+      "mean": 1.0898151506877012,
+      "max": 39.11000061035156
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "period": "2026-04",
+      "grid_pixels": 29970.0,
+      "valid_pixels": 29776.0,
+      "sum": 26720.669965729117,
+      "mean": 0.8973895071778989,
+      "max": 31.5
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "period": "2026-05",
+      "grid_pixels": 29970.0,
+      "valid_pixels": 29510.0,
+      "sum": 28303.749963846058,
+      "mean": 0.9591240245288396,
+      "max": 30.31999969482422
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "period": "2026-06",
+      "grid_pixels": 29970.0,
+      "valid_pixels": 29857.0,
+      "sum": 28313.55995067954,
+      "mean": 0.9483055883270101,
+      "max": 27.790000915527344
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "period": "2026-07",
+      "grid_pixels": 29970.0,
+      "valid_pixels": 22742.0,
+      "sum": 19582.279987121,
+      "mean": 0.8610623510298567,
+      "max": 20.59000015258789
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "period": "2026-08",
+      "grid_pixels": 29970.0,
+      "valid_pixels": 29970.0,
+      "sum": 25422.889979816973,
+      "mean": 0.848277943937837,
+      "max": 23.8700008392334
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "period": "2026-09",
+      "grid_pixels": 29970.0,
+      "valid_pixels": 29970.0,
+      "sum": 23121.250014275312,
+      "mean": 0.7714798136227998,
+      "max": 28.520000457763672
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "period": "2026-10",
+      "grid_pixels": 29970.0,
+      "valid_pixels": 29948.0,
+      "sum": 26056.049963664263,
+      "mean": 0.8700430734494545,
+      "max": 36.93000030517578
+    },
+    {
+      "region_id": "historical-pc-jk-retained-2004:S09:03",
+      "period": "partial-year",
+      "grid_pixels": 29970.0,
+      "valid_pixels": 29970.0,
+      "sum": 26505.490718706904,
+      "mean": 0.8844007580482784,
+      "max": 25.97885085796488
+    }
+  ]
+}

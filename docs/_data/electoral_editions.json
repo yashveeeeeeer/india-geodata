@@ -198,7 +198,7 @@
       "vintage": "2019 election reference; before Assam 2023 and J&K 2022",
       "source_url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
       "license": "CC BY-SA 2.5 India",
-      "caution": "2019 boundaries; not the 2024 election map.",
+      "caution": "2019 boundaries; not the 2024 election map. Island and enclave coverage varies; Daman & Diu omits Simbor. See the historical map review.",
       "details": "Original shapefile components are packaged unchanged. Feature counts are not a completeness certificate.",
       "downloads": [
         {
@@ -282,7 +282,7 @@
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/parliamentary-constituencies/eci-statewise",
       "license": "Original ECI/DataMeet source terms; archive license undocumented",
       "caution": "543 roster matches; 9 invalid geometries. Original archive only.",
-      "details": "Coordinates are broadly geographic, unlike the displaced AC archive. Datum, seat-level accuracy and island discrepancies remain unresolved. Research alternatives cover 519 of the 543 seats in the 2004 roster: 512 reconstructed and 7 retained-framework polygons. A CRS label alone is insufficient.",
+      "details": "Coordinates are broadly geographic, unlike the displaced AC archive. Datum, seat-level accuracy and island discrepancies remain unresolved. Research alternatives cover 522 of the 543 seats in the 2004 roster: 512 reconstructed and 10 retained-framework polygons. A CRS label alone is insufficient.",
       "downloads": [
         {
           "format": "Shapefile ZIP · original coordinates",
@@ -816,7 +816,7 @@
       "license": "CC BY-SA 2.5 India",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/",
       "caution": "7 seats only. Later research geometry; not a certified historical map.",
-      "details": "Arunachal West/East, Mizoram, Nagaland, Sikkim, Chandigarh and Dadra & Nagar Haveli. Verified against the 2004 roster and retained framework. Geometry and all five nightlights products are reused unchanged; 24 of the original 31 gaps remain unverified.",
+      "details": "Arunachal West/East, Mizoram, Nagaland, Sikkim, Chandigarh and Dadra & Nagar Haveli. Verified against the 2004 roster and retained framework. Geometry and all five nightlights products are reused unchanged. With the separate three-seat J&K addition, 21 of the original 31 gaps remain unverified.",
       "downloads": [
         {
           "bytes": 2282043,
@@ -843,6 +843,44 @@
         "geometry_source_reference_year": 2019
       },
       "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/remaining-31"
+    },
+    {
+      "id": "historical-pc-jk-retained-2004",
+      "level": "PC",
+      "region": "Jammu & Kashmir (3 seats)",
+      "label": "2004 reference -- 3 J&K PCs",
+      "vintage": "2004 framework; unchanged DataMeet 2019 geometry",
+      "source_url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+      "license": "CC BY-SA 2.5 India",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/",
+      "caution": "Srinagar, Anantnag and Udhampur only. Later research geometry, not a certified historical map.",
+      "details": "Retained 1976 framework, checked against the 2004 roster and separate SOI district references. Geometry and all five nightlights products reused unchanged. Baramulla, Jammu and Ladakh remain unverified.",
+      "downloads": [
+        {
+          "bytes": 561630,
+          "sha256": "715c780f7310d8c7e3c2ffa4bc39f56a5a2c040fb0297c4a8d7cdb78e6ef2117",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-2026-11/india-pc-jk-retained-2004.geojson",
+          "format": "GeoJSON"
+        },
+        {
+          "bytes": 221310,
+          "sha256": "81ea9b7b308cf883e803dc6685f49fa2edda1b60bd34b967648ef404bf0b5560",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-2026-11/india-pc-jk-retained-2004.parquet",
+          "format": "GeoParquet"
+        }
+      ],
+      "validation": {
+        "features": 3,
+        "unique_keys": 3,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "geometry_reuses": 3,
+        "verified_election_year": 2004,
+        "geometry_source_reference_year": 2019
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/remaining-24"
     }
   ]
 }

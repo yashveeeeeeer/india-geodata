@@ -52,6 +52,10 @@ data/electoral/results/historical-joins-*.json -text whitespace=blank-at-eol,bla
 
 scripts/build-retained-historical-pc.py text eol=lf
 scripts/verify-retained-historical-pc.py text eol=lf
+scripts/package-reviewed-pc-reuse.py text eol=lf
+scripts/verify-reviewed-pc-reuse.py text eol=lf
+data/electoral/historical-review/remaining-24/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/electoral/historical-review/remaining-24/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/electoral/historical-review/remaining-31/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/electoral/historical-review/remaining-31/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/electoral/results/csv-gis-*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
