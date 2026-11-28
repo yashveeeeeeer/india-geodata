@@ -282,7 +282,7 @@
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/parliamentary-constituencies/eci-statewise",
       "license": "Original ECI/DataMeet source terms; archive license undocumented",
       "caution": "543 roster matches; 9 invalid geometries. Original archive only.",
-      "details": "Coordinates are broadly geographic, unlike the displaced AC archive. Datum, seat-level accuracy and island discrepancies remain unresolved. Reconstructed alternatives cover 512 of the 543 seats in the 2004 roster. A CRS label alone is insufficient.",
+      "details": "Coordinates are broadly geographic, unlike the displaced AC archive. Datum, seat-level accuracy and island discrepancies remain unresolved. Research alternatives cover 519 of the 543 seats in the 2004 roster: 512 reconstructed and 7 retained-framework polygons. A CRS label alone is insufficient.",
       "downloads": [
         {
           "format": "Shapefile ZIP · original coordinates",
@@ -805,6 +805,44 @@
       "credit": "Election Commission of India; GeoJSON conversion by saisantoshv3",
       "source_download_url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/west_bengal_S25/west_bengal.geojson",
       "original_download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/eci-2026-west_bengal.geojson"
+    },
+    {
+      "id": "historical-pc-retained-2004",
+      "level": "PC",
+      "region": "Selected states and UTs",
+      "label": "2004 reference -- 7 retained PCs",
+      "vintage": "2004 framework; unchanged DataMeet 2019 geometry",
+      "source_url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+      "license": "CC BY-SA 2.5 India",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/",
+      "caution": "7 seats only. Later research geometry; not a certified historical map.",
+      "details": "Arunachal West/East, Mizoram, Nagaland, Sikkim, Chandigarh and Dadra & Nagar Haveli. Verified against the 2004 roster and retained framework. Geometry and all five nightlights products are reused unchanged; 24 of the original 31 gaps remain unverified.",
+      "downloads": [
+        {
+          "bytes": 2282043,
+          "sha256": "1653a70ca6255b8af18e33483ed422cc98a19293619f4a542b72eaaa15de9074",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/india-pc-historical-retained-2004.geojson",
+          "format": "GeoJSON"
+        },
+        {
+          "bytes": 830972,
+          "sha256": "3d4efa64a931155d21105f04e236bf37b0586afff3d8d1f9915b85b66515efdb",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/india-pc-historical-retained-2004.parquet",
+          "format": "GeoParquet"
+        }
+      ],
+      "validation": {
+        "features": 7,
+        "unique_keys": 7,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "geometry_reuses": 7,
+        "verified_election_year": 2004,
+        "geometry_source_reference_year": 2019
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/remaining-31"
     }
   ]
 }

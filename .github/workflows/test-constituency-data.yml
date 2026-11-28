@@ -5,6 +5,9 @@ on:
       - 'scripts/constituency_data.py'
       - 'scripts/district-to-ac.py'
       - 'scripts/*nightlights*.py'
+      - 'scripts/*retained-historical-pc.py'
+      - 'data/electoral/historical-review/remaining-31/**'
+      - 'tests/test_retained_historical_pc.py'
       - 'scripts/*viirs.py'
       - 'scripts/*viirs-*.py'
       - 'scripts/prepare-eog-monthly.py'
@@ -22,6 +25,9 @@ on:
       - 'scripts/constituency_data.py'
       - 'scripts/district-to-ac.py'
       - 'scripts/*nightlights*.py'
+      - 'scripts/*retained-historical-pc.py'
+      - 'data/electoral/historical-review/remaining-31/**'
+      - 'tests/test_retained_historical_pc.py'
       - 'scripts/*viirs.py'
       - 'scripts/*viirs-*.py'
       - 'scripts/prepare-eog-monthly.py'
@@ -48,6 +54,7 @@ jobs:
       - run: python -m pip install -r requirements-constituency-data.txt
       - run: python -m unittest discover -s tests -p test_constituency_data.py
       - run: python -m unittest discover -s tests -p test_nightlights_editions.py
+      - run: python -m unittest discover -s tests -p test_retained_historical_pc.py
       - uses: actions/setup-node@v4
         with:
           node-version: '20'

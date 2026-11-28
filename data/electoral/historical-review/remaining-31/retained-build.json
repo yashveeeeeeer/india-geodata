@@ -1,0 +1,267 @@
+{
+  "checked_on": "2026-11-29",
+  "publication_gate": "pending_independent_verification",
+  "code_sha256": "fa8a7f8ca323c561f4e52966f053cc34260e03c9c62540a504222748c067a134",
+  "provenance_sha256": "695bac0373429fef199e63e86fde66fe52d63a93f081827b9cc02795cf85273e",
+  "geometry_reuses": 7,
+  "new_geometry_calculations": 0,
+  "new_panel_calculations": 0,
+  "boundary_files": [
+    {
+      "file": "india-pc-historical-retained-2004.geojson",
+      "bytes": 2282043,
+      "sha256": "1653a70ca6255b8af18e33483ed422cc98a19293619f4a542b72eaaa15de9074",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/india-pc-historical-retained-2004.geojson",
+      "format": "GeoJSON"
+    },
+    {
+      "file": "india-pc-historical-retained-2004.parquet",
+      "bytes": 830972,
+      "sha256": "3d4efa64a931155d21105f04e236bf37b0586afff3d8d1f9915b85b66515efdb",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/india-pc-historical-retained-2004.parquet",
+      "format": "GeoParquet"
+    }
+  ],
+  "source_panels": [
+    {
+      "geography": "pc",
+      "product": "harmonized",
+      "file": "nightlights_pc_harmonized.parquet",
+      "bytes": 1154953,
+      "sha256": "3e2c770faf44be41bc546450fd0b6572b7da87aea67164040d7fe20784097815",
+      "rows": 18462,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_harmonized.parquet",
+      "boundary_edition": "datameet-pc",
+      "cache_path": "nightlights-release/nightlights_pc_harmonized.parquet",
+      "reused_rows": 238
+    },
+    {
+      "geography": "pc",
+      "product": "viirs",
+      "file": "nightlights_pc_viirs.parquet",
+      "bytes": 245022,
+      "sha256": "a5985788fb0ac39866c372d5a67ce7eb7721213946a96674e93defeaac2f9beb",
+      "rows": 7602,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_viirs.parquet",
+      "boundary_edition": "datameet-pc",
+      "cache_path": "nightlights-release/nightlights_pc_viirs.parquet",
+      "reused_rows": 98
+    },
+    {
+      "geography": "pc",
+      "product": "dmsp",
+      "file": "nightlights_pc_dmsp.parquet",
+      "bytes": 592025,
+      "sha256": "0d4fcffbf2a6041b060e71df5aac19072f4f3f6595a9cb61ac819db2718050f7",
+      "rows": 18462,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_dmsp.parquet",
+      "boundary_edition": "datameet-pc",
+      "cache_path": "nightlights-release/nightlights_pc_dmsp.parquet",
+      "reused_rows": 238
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "datameet-pc",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_datameet-pc_viirs-monthly-2026.parquet",
+      "bytes": 309115,
+      "sha256": "3cc64febeefd445ed53cd1d7faf4ea3a414420fd760a5d85d5e5738c47924a51",
+      "rows": 5430,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-editions-2026-11/nightlights_datameet-pc_viirs-monthly-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31",
+      "cache_path": "nightlights-extended-release/nightlights_datameet-pc_viirs-monthly-2026.parquet",
+      "reused_rows": 70
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "datameet-pc",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_datameet-pc_viirs-partial-2026.parquet",
+      "bytes": 65222,
+      "sha256": "451bb02ac03b45207b15175adfb21644a1d0702ec8f585a2c03e625f3b11eff6",
+      "rows": 543,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-editions-2026-11/nightlights_datameet-pc_viirs-partial-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31",
+      "cache_path": "nightlights-extended-release/nightlights_datameet-pc_viirs-partial-2026.parquet",
+      "reused_rows": 7
+    }
+  ],
+  "files": [
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-retained-2004",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-retained-2004_harmonized.csv",
+      "bytes": 106217,
+      "sha256": "9885d492887b7c61955355a3bac518656e6cfc6b450c48f2d1b469843cd38ff6",
+      "rows": 238,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/nightlights_historical-pc-retained-2004_harmonized.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-retained-2004",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-retained-2004_harmonized.parquet",
+      "bytes": 37815,
+      "sha256": "9ec676249b94e98a4fe8932dc592df7904be5c18f36c7b3245339258df78f01f",
+      "rows": 238,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/nightlights_historical-pc-retained-2004_harmonized.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-retained-2004",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-retained-2004_viirs.csv",
+      "bytes": 31946,
+      "sha256": "6d2085b991bffe932564d21bcbb308a6b1a897754e3544aa3e96f5b2b0d49fb5",
+      "rows": 98,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/nightlights_historical-pc-retained-2004_viirs.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-retained-2004",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-retained-2004_viirs.parquet",
+      "bytes": 21386,
+      "sha256": "f994622671c8844f71e21d552495952ae4c315b298ed7d27634bfb73c3a916a6",
+      "rows": 98,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/nightlights_historical-pc-retained-2004_viirs.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-retained-2004",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-retained-2004_dmsp.csv",
+      "bytes": 86029,
+      "sha256": "aa12cf4d0339bc127ac0a5c56032a4f94fbdf7072fa4ac514169475df0b6947a",
+      "rows": 238,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/nightlights_historical-pc-retained-2004_dmsp.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-retained-2004",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-retained-2004_dmsp.parquet",
+      "bytes": 26633,
+      "sha256": "4de60d2794f347db389ac9478524cf6246f9b1b5d7b3de062a12054e06c03cba",
+      "rows": 238,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/nightlights_historical-pc-retained-2004_dmsp.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-retained-2004",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-retained-2004_viirs-monthly-2026.csv",
+      "bytes": 33705,
+      "sha256": "02cb1d3f8be8fb44f990835c7a52b70f35440984548f4f0ec6dc677bb0561684",
+      "rows": 70,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/nightlights_historical-pc-retained-2004_viirs-monthly-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-retained-2004",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-retained-2004_viirs-monthly-2026.parquet",
+      "bytes": 26437,
+      "sha256": "5a0da4e5f9030bc175069cbe337b2357d4d89e394ef16aac2edb72ea5de10bc9",
+      "rows": 70,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/nightlights_historical-pc-retained-2004_viirs-monthly-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-retained-2004",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-retained-2004_viirs-partial-2026.csv",
+      "bytes": 4318,
+      "sha256": "ab1a5af1dc531ee367a9a911f5db1565b63007e2bc599aaf6cd53d73ae106dff",
+      "rows": 7,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/nightlights_historical-pc-retained-2004_viirs-partial-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-retained-2004",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-retained-2004_viirs-partial-2026.parquet",
+      "bytes": 22498,
+      "sha256": "de73ac98875b0f90f0e379d4fb8eebf1ee408a1fc55f2ba4c14f925b13b8bc80",
+      "rows": 7,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-retained-2026-11/nightlights_historical-pc-retained-2004_viirs-partial-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    }
+  ]
+}

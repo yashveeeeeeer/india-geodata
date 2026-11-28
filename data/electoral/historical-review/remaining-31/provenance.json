@@ -1,0 +1,166 @@
+{
+  "checked_on": "2026-11-29",
+  "scope": "Seven 2004 parliamentary identities represented by unchanged DataMeet 2019 research polygons. Not a new historical survey or a certified replacement.",
+  "geometry_source_url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+  "geometry_terms": "CC BY-SA 2.5 India",
+  "geometry_credit": "DataMeet Trust",
+  "mapping_sha256": "3de5c4a2c587c88484fd5097985c999bc2793d7b38d0a0d18bd11a6dae8f9c2a",
+  "prepared_pc_sha256": "00ed4ad7b610cf97dd3798265471af8bcee8fc59e631edd20f58f505c60f6693",
+  "census2011_reference_sha256": "3a6136dce87030a8629577b9ee38551e14a816cd78aface88c4311926bb0571e",
+  "corrected_ac_components": {
+    "AC_All_Final.dbf": "2d022535128fb687dfd8a9663e05c8449bb3a56978ffd52dc81884f44fd8b636",
+    "AC_All_Final.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    "AC_All_Final.shp": "952aa87762e9d8a641571a4ad0c9d78c8a2bf37d65af3a26996f7967ff595cff",
+    "AC_All_Final.shx": "e4870af5d087548fb3c92bdddad1938fa1c1aaa3de53de21acf80e8adf413e07"
+  },
+  "susewind_reference_sha256": "c642d9ff0a695ea97244dceb2a3c5d6cc0db604625e154f57eb933122759c23c",
+  "source_panels": [
+    {
+      "geography": "pc",
+      "product": "harmonized",
+      "file": "nightlights_pc_harmonized.parquet",
+      "bytes": 1154953,
+      "sha256": "3e2c770faf44be41bc546450fd0b6572b7da87aea67164040d7fe20784097815",
+      "rows": 18462,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_harmonized.parquet",
+      "boundary_edition": "datameet-pc",
+      "cache_path": "nightlights-release/nightlights_pc_harmonized.parquet"
+    },
+    {
+      "geography": "pc",
+      "product": "viirs",
+      "file": "nightlights_pc_viirs.parquet",
+      "bytes": 245022,
+      "sha256": "a5985788fb0ac39866c372d5a67ce7eb7721213946a96674e93defeaac2f9beb",
+      "rows": 7602,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_viirs.parquet",
+      "boundary_edition": "datameet-pc",
+      "cache_path": "nightlights-release/nightlights_pc_viirs.parquet"
+    },
+    {
+      "geography": "pc",
+      "product": "dmsp",
+      "file": "nightlights_pc_dmsp.parquet",
+      "bytes": 592025,
+      "sha256": "0d4fcffbf2a6041b060e71df5aac19072f4f3f6595a9cb61ac819db2718050f7",
+      "rows": 18462,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-boundaries-2026-11/nightlights_pc_dmsp.parquet",
+      "boundary_edition": "datameet-pc",
+      "cache_path": "nightlights-release/nightlights_pc_dmsp.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "datameet-pc",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_datameet-pc_viirs-monthly-2026.parquet",
+      "bytes": 309115,
+      "sha256": "3cc64febeefd445ed53cd1d7faf4ea3a414420fd760a5d85d5e5738c47924a51",
+      "rows": 5430,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-editions-2026-11/nightlights_datameet-pc_viirs-monthly-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31",
+      "cache_path": "nightlights-extended-release/nightlights_datameet-pc_viirs-monthly-2026.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "datameet-pc",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_datameet-pc_viirs-partial-2026.parquet",
+      "bytes": 65222,
+      "sha256": "451bb02ac03b45207b15175adfb21644a1d0702ec8f585a2c03e625f3b11eff6",
+      "rows": 543,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/nightlights-editions-2026-11/nightlights_datameet-pc_viirs-partial-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31",
+      "cache_path": "nightlights-extended-release/nightlights_datameet-pc_viirs-partial-2026.parquet"
+    }
+  ],
+  "sources": {
+    "delhi2004": {
+      "url": "https://web.archive.org/web/20111006180007id_/http://www.delhi.gov.in/DoIT/DoIT_CEO/parliamentary.pdf",
+      "bytes": 104323,
+      "sha256": "426ff301ee5cc8276113a778840369da4fed51e4f17a2445c46b1446257713cb"
+    },
+    "ge2004-volume3": {
+      "url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIi%2FC0xB%2B38ZneCR4%2BSCzyBPviRCAsgGfv%2FjfnKX5%2FOPn4Xm35OOW15XamW3klM9F%2FnovJ1rHC6Wls0%2F9F5xHYn7a%2FYzRFXSTHVhrH1OF0P6s",
+      "sha256": "79b7f691a1fc64ec4b59180ad81b2d9eb48cc9ffe04f7896e2c4152de00e096d",
+      "bytes": 3341022,
+      "pages": 1334
+    },
+    "goa1989": {
+      "url": "https://goaprintingpress.gov.in/downloads/8889/8889-43-SI-EOG-1.pdf",
+      "bytes": 333198,
+      "sha256": "efa93773445cf2990a05defc0a115e0fb4420342ffea86f3c7a1e23f8e98008a"
+    },
+    "jk2014-atlas": {
+      "url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIqrm67anC%2BR4pQ17IsPBqcN8HUDorExe9rYl3FchHJmfoE%2F%2BGPsxsIi5c9beR2G6o11B96m0gD2C%2FLSkmZe26pRW6r6HXZmrh0r3Gyxg1jYfoExPUm7D1dAdV4SXCkdo6Q%3D%3D",
+      "sha256": "116f8e9aaf17aa5b2e69b98726faacb7269cd804852e9eceaa1b21560bf0c76c",
+      "bytes": 6219034,
+      "pages": 176
+    },
+    "order2008": {
+      "url": "https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008%28English%29.pdf",
+      "bytes": 1340728,
+      "sha256": "9e1ac49aa952febc8e4f57ed23abd28218a21887f355f8dad1502ab5c0d65e69"
+    },
+    "uttarakhand-speaking2006": {
+      "url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIoUEmm2pfYJ5eHynwgeMsfPapmcO3sxauAhFsxJaJkprk1rrIfVMfLKXeI2jzx2knpmpBC0M%2BMelzLf6vuUKsaIvCoA4ByFPC8IV5QVblBGl%2FwSww%2BkrqcyQWfD8z3yYt%2FCFAFmXTbkUzHjSOd3q62Q%3D",
+      "bytes": 22014,
+      "sha256": "e041549eef6a89efd3016be7d6ced40285b42c8debfaea2185c89879140a0722"
+    },
+    "order1976": {
+      "title": "ECI Delimitation of Parliamentary and Assembly Constituencies Order, 1976",
+      "archive_url": "https://www.eci.gov.in/146-archive-delimitation-orders",
+      "pdf_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIrAKrpRHHl6YJ4Q5EEVH2zMUwwV41By7LxYIONuVC9Vr%2F%2BN7sXnVcBsMXgIVrEWgvCh1zBtwm72mAwODimlm7Nzk%2BznOQZFhtTvKNHJqeI%2BB",
+      "sha256": "de0ad7820164477d450d7abb0300935fa169ee696a9522e896ad1922743164e6",
+      "page_reference": "One-based physical PDF page, not printed page number. Factual constituency membership is transcribed; no PDF redistribution or GIS licence is asserted for ECI material."
+    },
+    "ge2004-volume1": {
+      "title": "ECI General Elections 2004, Volume I, List of Successful Candidates",
+      "pdf_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIsoA%2BXCXZnG6uydEggnVRZmGUymXljx52Ks9I6%2FE0G%2Bvsy%2FPaobJQQ78Lxwa6Q%2FNsnhE64UeF0L0Zo5BluaLP%2BtUpyGVFqMTjZoK%2FJnG4EEj",
+      "sha256": "62e99a3a663c6c908a64bb27a5e7c6a58d297b3b6d14aa0ae88a8e61a7c9e917",
+      "method": "The numbered ECI roster corroborates 21 updated names against the 1976 names. Solapur/Sholapur is additionally corroborated by the pre-2008 geometry roster (Maharashtra PC 37) and both result archives. Variants apply only to this historical edition and matching seat number."
+    }
+  },
+  "identity_evidence": {
+    "Arunachal Pradesh": "2008 consolidated order, physical page 42: retained 17 July 1989 order; West ACs 1-33, East ACs 34-60. Territorial reference 1 July 1989.",
+    "single_seat_units": "2004 ECI constituency roster plus 2008 consolidated order physical page 6: each unit has one seat before and after delimitation. Mizoram and Sikkim whole-state extent is explicit on physical pages 311 and 372. Nagaland retains the earlier schedule (physical page 319).",
+    "reference_year": "2004 only is independently crosschecked here. Do not infer an election-year range from the raster years or the 2019 source filename."
+  },
+  "placement_gate": {
+    "minimum_reference_intersection_over_union": 0.9,
+    "maximum_reference_centroid_distance_km": 5,
+    "meaning": "Broad research placement screening, not positional accuracy certification. Administrative references are not legal PC lines.",
+    "Arunachal": "Both PCs compared with verified 1989 membership unions of corrected historical ACs and Susewind 2014 PC polygons; whole state compared with Census 2011.",
+    "other_units": "Whole territory compared with the union of corresponding Census 2011 districts."
+  },
+  "limitations": [
+    "2019 source geometry is reused for a retained 2004 framework; historical survey accuracy and changes along external borders are not certified.",
+    "All original archives and 230 previously published nightlights download records remain unchanged.",
+    "Raster years are fixed-boundary observations, not a statement that these polygons applied to every election in those years.",
+    "Do not pool native DMSP, native VIIRS and harmonized products without accounting for their distinct scales. The two harmonizations remain separate columns.",
+    "2026 is January-October only; monthly V1 processing differs from the annual products."
+  ]
+}
