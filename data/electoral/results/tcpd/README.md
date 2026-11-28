@@ -32,6 +32,6 @@ See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
 
 ## GIS download
 
-[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v2/tcpd-electoral-gis.zip) (247.5 MB). 43,426 of 64,649 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.
+[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v3/tcpd-electoral-gis.zip) (250.7 MB). 46,532 of 64,649 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.
 
 See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).

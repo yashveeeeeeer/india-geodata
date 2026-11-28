@@ -1234,21 +1234,21 @@
   files:
   - name: bhavnani-electoral-gis.zip
     format: zip
-    size: 245.4 MB
+    size: 248.5 MB
     storage: release
     description: Winning candidates, parties and votes attached to constituency polygons.
       Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
     label: Constituency winners and boundaries
-    size_bytes: 257286379
-    sha256: 132739cc46fddae1c19d4472611831a91c95d70aafde8573dc58da11d2b7cd7e
+    size_bytes: 260572592
+    sha256: c0066651741bb407ad4bf6e5b5a3c0346b9f473d58c490c31c4aa96f2f672e60
     source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/gis-audit.json
-    row_count: 33680
+    row_count: 36695
     election_type: Lok Sabha & Vidhan Sabha
     region: India
     edition: 1977–2015
     coordinate_system: EPSG:4326
     derived: true
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v2/bhavnani-electoral-gis.zip
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v3/bhavnani-electoral-gis.zip
   - name: bhavnani-national-v2.dta
     format: dta
     size: 15.3 MB
@@ -1670,21 +1670,21 @@
   files:
   - name: tcpd-electoral-gis.zip
     format: zip
-    size: 247.5 MB
+    size: 250.7 MB
     storage: release
     description: Winning candidates, parties and votes attached to constituency polygons.
       Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
     label: Constituency winners and boundaries
-    size_bytes: 259535722
-    sha256: 2d6af2f28c573a51a11cd578276ae30746fb9b2dc58228bc58f5dc1fd854a87c
+    size_bytes: 262879662
+    sha256: 34847bc1eee0187d36490097af2a9e7ba3a71c99385e244018143fe4ca9d1d17
     source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json
-    row_count: 43426
+    row_count: 46532
     election_type: Lok Sabha & Vidhan Sabha
     region: India
     edition: 1977–2023
     coordinate_system: EPSG:4326
     derived: true
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v2/tcpd-electoral-gis.zip
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v3/tcpd-electoral-gis.zip
   - name: All_States_GE.csv.gz
     format: csv.gz
     size: 3.1 MB

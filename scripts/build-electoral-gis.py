@@ -151,6 +151,7 @@ def digest(path):
 class Boundaries:
     def __init__(self, paths, reviewed_path=ROOT/'data/electoral/results/verified-joins.csv'):
         self.rows = []
+        self.name_variants = {}
         self.reviewed = {}
         if reviewed_path is not None and Path(reviewed_path).exists():
             reviews = pd.read_csv(reviewed_path, keep_default_na=False)
@@ -195,6 +196,8 @@ class Boundaries:
                     st, number, name = row.ST_NAME, row.PC_CODE, row.PC_NAME
                 elif edition == 'pc-wb2014':
                     st, number, name = row.state, row.pc, row.pc_name
+                elif edition == 'pc-pre2008':
+                    st, number, name = row.state, row.pc, row.pc_name
                 elif edition == 'ac-2014':
                     st, number, name = row.state, row.ac, row.ac_name
                 elif edition == 'ac-datameet':
@@ -208,6 +211,9 @@ class Boundaries:
                 else:
                     raise ValueError(edition)
                 number = int(number)
+                if edition == 'pc-pre2008':
+                    self.name_variants[(edition, state(st), number)] = {
+                        seat_name(n) for n in str(row.get('name_variants', '')).split('|') if n}
                 if state(st) == 'sikkim' and edition.startswith('ac-') and number == 32:
                     continue  # Sangha is a non-territorial constituency.
                 geom = polygonal(row.geometry)
@@ -239,11 +245,13 @@ class Boundaries:
                 edition = 'pc-2024'
             elif year >= 2009 and (pd.isna(delim) or float(delim) >= 4):
                 edition = 'pc-2019'
+            elif 1977 <= year < 2009 and (pd.isna(delim) or float(delim) == 3):
+                edition = 'pc-pre2008'
             else:
                 return None, 'no verified parliamentary boundary edition for this election'
             if st == 'jammukashmir' and 2022 <= year < 2024:
                 return None, 'boundary transition requires review'
-            if st == 'westbengal' and year < 2016 and number in {1,2,3}:
+            if st == 'westbengal' and 2009 <= year < 2016 and number in {1,2,3}:
                 edition = 'pc-wb2014'
         else:
             if st == 'jammukashmir' and year >= 2024:
@@ -282,6 +290,17 @@ class Boundaries:
                     return None, 'earlier state-specific delimitation not represented'
         lookup_st, lookup_no = st, number
         corrected_seat = False
+        historical_code_correction = (
+            edition == 'pc-pre2008' and st == 'maharashtra' and year == 1981
+            and number == 51 and r.get('source_file') == 'All_States_GE.csv.gz'
+            and r.get('source_row') == 81507 and r.get('Poll_No') == 1
+            and seat_name(r['constituency']) == 'nandrbar'
+            and norm(r.get('candidate')) == 'gmhodlya' and r.get('party') == 'INC'
+            and r.get('votes') == 188550)
+        if historical_code_correction:
+            # ECI 1976 schedule XIII identifies Nandurbar as PC 15, not 51.
+            # The original number/name and result values remain in the output.
+            lookup_no = 15
         if edition == 'ac-pre2008' and st == 'madhyapradesh' and year < 2000 and number is not None:
             # Madhya Pradesh Reorganisation Act 2000, Second Schedule.
             if 87 <= number <= 176:
@@ -342,7 +361,9 @@ class Boundaries:
             row = matches[0] if len(matches) == 1 else None
         if row is None:
             return None, 'boundary key absent'
-        if comparable_name(lookup_st, row['boundary_name']) != comparable_name(lookup_st, r['constituency']):
+        variants = getattr(self, 'name_variants', {}).get((edition, lookup_st, lookup_no), set())
+        if (comparable_name(lookup_st, row['boundary_name']) != comparable_name(lookup_st, r['constituency'])
+                and seat_name(r['constituency']) not in variants and not historical_code_correction):
             review = getattr(self, 'reviewed', {}).get((r.get('source_file'),r.get('source_row')))
             if review and review['boundary_id'] == row['boundary_id']:
                 fields = ['state','year','level','seat_no','constituency','candidate','party','votes']
@@ -350,7 +371,8 @@ class Boundaries:
                     return row, 'matched numbered boundary; name corroborated by independent result archive'
             return None, f"name mismatch: boundary is {row['boundary_name']}"
         transfer = st != lookup_st and edition == 'ac-pre2008'
-        return row, ('matched verified Tirupati 2015 seat-number correction' if corrected_seat else
+        return row, ('matched reviewed Nandurbar 1981 seat-number correction (51 to 15)' if historical_code_correction else
+            'matched verified Tirupati 2015 seat-number correction' if corrected_seat else
             'matched statutory transfer and unique successor-state name' if transfer else
             'matched state, seat and name' if number is not None else 'matched unique state and name')
 

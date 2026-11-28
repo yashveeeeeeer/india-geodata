@@ -28,6 +28,7 @@ The boundary inputs are the existing catalog editions:
 | ac-sikkim2024 | sikkim-ac-2024 | Sikkim territorial assembly results from 2024 |
 | ac-datameet | datameet-ac | Reviewed missing post-2008 assembly seats only |
 | pc-wb2014 | susewind-pc | West Bengal PCs 1, 2 and 3 before the 2016 enclave adjustment |
+| pc-pre2008 | pre2008-pc-reconstructed | 338 reconstructed PCs across 16 states, for 1977-2008 elections |
 
 State reorganisations require explicit handling. TCPD assembly records use
 successor Andhra Pradesh numbering from 2014, while its parliamentary archive
@@ -43,6 +44,14 @@ numbered boundary must also have an agreeing name; transferred seats reordered
 within a successor state require a unique agreeing name in that state's map.
 The 22 transferred Uttar Pradesh hill seats are not joined to the later
 70-seat Uttarakhand map.
+
+The historical PC edition dissolves 2,584 assembly polygons using the reviewed
+ECI 1976 composition, bypassing 248 incorrect or missing source parent-PC numbers.
+The composition CSV, source hashes, name evidence and research-use terms are in
+[the boundary source review](BOUNDARY_SOURCES.md). The 1981 Nandurbar by-election
+has a row-specific boundary-key correction from 51 to 15; original result
+attributes remain unchanged. This does not permit general matching by name
+when seat codes disagree.
 
 `verified-joins.csv` records exceptions for blank or conflicting names. An
 independently compiled archive must agree on state, year, level, seat number,
@@ -115,12 +124,15 @@ not certify that all original election data or boundaries are error-free.
 Install `requirements-electoral-gis.txt`. Download the original result files
 listed in each collection's manifest to `.cache/electoral-results/<collection>/`.
 Download the boundary inputs from `docs/electoral/editions.json`. Create a JSON
-object mapping the eight build IDs above to their local paths; use the 2019
+object mapping the nine build IDs above to their local paths; use the 2019
 DataMeet Shapefile, the historical corrected Shapefile, and the catalog
 GeoParquet files for the other editions. `ac-datameet` uses the repository's
 `data/electoral/assembly-constituencies/national/India_AC.shp`;
 `pc-wb2014` uses the full Susewind 2014 parliamentary GeoParquet and selects
 only the three affected seats. Shapefile sidecars must be present.
+For `pc-pre2008`, download the reconstructed GeoParquet from the boundary catalog
+or rebuild it using `build-historical-pc.py` and the pinned historical assembly
+Shapefile. The reconstruction is limited to the 16 states in its provenance.
 
 ```text
 python scripts/build-electoral-gis.py --inputs boundary-inputs.json

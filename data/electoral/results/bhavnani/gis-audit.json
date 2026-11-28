@@ -1,12 +1,12 @@
 {
   "collection": "bhavnani",
   "total_contests": 39710,
-  "mapped_winners": 33680,
+  "mapped_winners": 36695,
   "unresolved_results_with_geometry": 38,
-  "contests_with_geometry": 33718,
-  "contests_without_geometry": 5992,
-  "unmatched_contests": 6030,
-  "unique_boundaries": 8683,
+  "contests_with_geometry": 36733,
+  "contests_without_geometry": 2977,
+  "unmatched_contests": 3015,
+  "unique_boundaries": 9021,
   "crs": "EPSG:4326",
   "invalid_output_geometries": 0,
   "boundary_inputs": {
@@ -57,6 +57,10 @@
     "pc-wb2014": {
       "filename": "Susewind_Parliament_Constituencies_2014.parquet",
       "sha256": "c642d9ff0a695ea97244dceb2a3c5d6cc0db604625e154f57eb933122759c23c"
+    },
+    "pc-pre2008": {
+      "filename": "india-pc-pre2008-reconstructed.parquet",
+      "sha256": "baf9c527f0d215cd91ef8fdbab306e92fdd2e6a998e2bb73f755306d45485fad"
     }
   },
   "source_geometry_repairs": {
@@ -67,7 +71,8 @@
     "ac-jk2022": 1,
     "ac-sikkim2024": 0,
     "ac-datameet": 4,
-    "pc-wb2014": 0
+    "pc-wb2014": 0,
+    "pc-pre2008": 0
   },
   "source_audit": {
     "bhavnani-national-v2.dta": {
@@ -88,15 +93,14 @@
     }
   },
   "mapped_by_source": {
-    "bhavnani-national-v2.dta": 1064,
+    "bhavnani-national-v2.dta": 4079,
     "bhavnani-state-v3.dta": 32616
   },
   "unmatched_reasons": {
-    "no verified parliamentary boundary edition for this election": 4843,
+    "boundary key absent": 1862,
     "earlier state-specific delimitation not represented": 553,
     "pre-2002 hill constituency geometry not available": 153,
     "contest has no positive vote total": 45,
-    "boundary key absent": 34,
     "non-territorial constituency": 8,
     "name mismatch: boundary is Nerella": 7,
     "contest has missing or negative candidate votes": 7,
@@ -340,6 +344,12 @@
       "source": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
       "license": "CC BY-SA 2.5 India",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/"
+    },
+    {
+      "edition": "pc-pre2008",
+      "source": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/BOUNDARY_SOURCES.md",
+      "license": "Research use with credit to Sandip Sukhtankar and Manasa Patnam",
+      "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data"
     },
     {
       "edition": "pc-wb2014",

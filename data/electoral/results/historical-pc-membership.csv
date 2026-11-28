@@ -1,0 +1,2585 @@
+state_code,ac_no,ac_name,verified_pc_no,verified_pc_name,source_pc_no,source_pc_name,parent_number_disagrees
+S01,1,Ichapuram,1,Srikakulam,1,SRIKAKULAM,False
+S01,2,Sompeta,1,Srikakulam,1,SRIKAKULAM,False
+S01,3,Tekkali,1,Srikakulam,1,SRIKAKULAM,False
+S01,4,Harishchandra,1,Srikakulam,1,SRIKAKULAM,False
+S01,5,Narasannapeta,1,Srikakulam,1,SRIKAKULAM,False
+S01,15,Amadalavalasa,1,Srikakulam,1,SRIKAKULAM,False
+S01,16,Srikakulam,1,Srikakulam,1,SRIKAKULAM,False
+S01,6,Patapatnam,2,Parvathipuram,1,SRIKAKULAM,True
+S01,7,Kothuru,2,Parvathipuram,2,PARVATHIPURAM,False
+S01,8,Naguru,2,Parvathipuram,2,PARVATHIPURAM,False
+S01,9,Parvathipuram,2,Parvathipuram,3,BOBBILI,True
+S01,10,Salur,2,Parvathipuram,4,VISAKHAPATNAM,True
+S01,13,Vunukuru,2,Parvathipuram,2,PARVATHIPURAM,False
+S01,14,Palakonda,2,Parvathipuram,2,PARVATHIPURAM,False
+S01,11,Bobbili,3,Bobbili,3,BOBBILI,False
+S01,12,Therlam,3,Bobbili,3,BOBBILI,False
+S01,17,Etcherla,3,Bobbili,3,BOBBILI,False
+S01,18,Cheepurupalli,3,Bobbili,3,BOBBILI,False
+S01,19,Gajapathinagaram,3,Bobbili,3,BOBBILI,False
+S01,20,Vizianagaram,3,Bobbili,4,VISAKHAPATNAM,True
+S01,21,Sathivada,3,Bobbili,3,BOBBILI,False
+S01,22,Bhogapuram,4,Visakhapatnam,4,VISAKHAPATNAM,False
+S01,23,Bheemunipatnam,4,Visakhapatnam,4,VISAKHAPATNAM,False
+S01,24,Visakhapatnam-I,4,Visakhapatnam,4,VISAKHAPATNAM,False
+S01,25,Visakhapatnam-II,4,Visakhapatnam,0,,True
+S01,26,Pendurthi,4,Visakhapatnam,4,VISAKHAPATNAM,False
+S01,27,Uttarapalli,4,Visakhapatnam,4,VISAKHAPATNAM,False
+S01,28,Srungavarapukota,4,Visakhapatnam,4,VISAKHAPATNAM,False
+S01,29,Paderu,5,Bhadrachalam,5,BHADRACHALAM,False
+S01,37,Chintapalli,5,Bhadrachalam,5,BHADRACHALAM,False
+S01,38,Yellavaram,5,Bhadrachalam,5,BHADRACHALAM,False
+S01,71,Gopalpuram,5,Bhadrachalam,5,BHADRACHALAM,False
+S01,73,Polavaram,5,Bhadrachalam,5,BHADRACHALAM,False
+S01,274,Bhadrachalam,5,Bhadrachalam,9,Bastar,True
+S01,275,Burgampahad,5,Bhadrachalam,5,BHADRACHALAM,False
+S01,30,Madugula,6,Anakapalli,6,ANAKAPALLI,False
+S01,31,Chodavaram,6,Anakapalli,6,ANAKAPALLI,False
+S01,32,Anakapalli,6,Anakapalli,6,ANAKAPALLI,False
+S01,33,Paravada,6,Anakapalli,6,ANAKAPALLI,False
+S01,34,Elamanchili,6,Anakapalli,6,ANAKAPALLI,False
+S01,35,Payakaraopeta,6,Anakapalli,6,ANAKAPALLI,False
+S01,36,Narsipatnam,6,Anakapalli,6,ANAKAPALLI,False
+S01,42,Jaggampeta,7,Kakinada,7,KAKINADA,False
+S01,43,Peddapuram,7,Kakinada,7,KAKINADA,False
+S01,44,Prathipadu,7,Kakinada,7,KAKINADA,False
+S01,45,Tuni,7,Kakinada,7,KAKINADA,False
+S01,46,Pithapuram,7,Kakinada,7,KAKINADA,False
+S01,47,Sampara,7,Kakinada,7,KAKINADA,False
+S01,48,Kakinada,7,Kakinada,9,AMALAPURAM,True
+S01,39,Burugupudi,8,Rajahmundry,8,RAJAHMUNDRY,False
+S01,40,Rajahmundry,8,Rajahmundry,8,RAJAHMUNDRY,False
+S01,41,Kadiam,8,Rajahmundry,8,RAJAHMUNDRY,False
+S01,50,Anaparthy,8,Rajahmundry,8,RAJAHMUNDRY,False
+S01,51,Ramachandrapuram,8,Rajahmundry,8,RAJAHMUNDRY,False
+S01,52,Alamuru,8,Rajahmundry,8,RAJAHMUNDRY,False
+S01,72,Kovvur,8,Rajahmundry,5,BHADRACHALAM,True
+S01,49,Tallarevu,9,Amalapuram,9,AMALAPURAM,False
+S01,53,Mummidivaram,9,Amalapuram,9,AMALAPURAM,False
+S01,54,Allavaram,9,Amalapuram,9,AMALAPURAM,False
+S01,55,Amalapuram,9,Amalapuram,9,AMALAPURAM,False
+S01,56,Kothapeta,9,Amalapuram,9,AMALAPURAM,False
+S01,57,Nagaram,9,Amalapuram,9,AMALAPURAM,False
+S01,58,Razole,9,Amalapuram,9,AMALAPURAM,False
+S01,59,Narasapur,10,Narasapur,10,NARASAPUR,False
+S01,60,Palacole,10,Narasapur,10,NARASAPUR,False
+S01,61,Achanta,10,Narasapur,10,NARASAPUR,False
+S01,62,Bhimavaram,10,Narasapur,10,NARASAPUR,False
+S01,63,Undi,10,Narasapur,10,NARASAPUR,False
+S01,64,Penugonda,10,Narasapur,10,NARASAPUR,False
+S01,66,Attili,10,Narasapur,10,NARASAPUR,False
+S01,65,Tanuku,11,Eluru,11,Eluru,False
+S01,67,Tadepalligudem,11,Eluru,11,Eluru,False
+S01,68,Ungutur,11,Eluru,11,Eluru,False
+S01,69,Dendulur,11,Eluru,11,Eluru,False
+S01,70,Eluru,11,Eluru,11,Eluru,False
+S01,74,Chintalapudi,11,Eluru,11,Eluru,False
+S01,87,Kaikalur,11,Eluru,11,Eluru,False
+S01,82,Nuzvid,12,Machilipatnam,12,Machilipatnam,False
+S01,83,Gannavaram,12,Machilipatnam,12,Machilipatnam,False
+S01,84,Vuyyur,12,Machilipatnam,12,Machilipatnam,False
+S01,85,Gudivada,12,Machilipatnam,12,Machilipatnam,False
+S01,86,Mudinepalli,12,Machilipatnam,12,Machilipatnam,False
+S01,88,Malleswaram,12,Machilipatnam,12,Machilipatnam,False
+S01,89,Bandar,12,Machilipatnam,12,Machilipatnam,False
+S01,75,Jaggayyapet,13,Vijayawada,13,Vijayawada,False
+S01,76,Nandigama,13,Vijayawada,13,Vijayawada,False
+S01,77,Vijayawada West,13,Vijayawada,13,Vijayawada,False
+S01,78,Vijayawada East,13,Vijayawada,13,Vijayawada,False
+S01,79,Kankipadu,13,Vijayawada,13,Vijayawada,False
+S01,80,Mylavaram,13,Vijayawada,13,Vijayawada,False
+S01,81,Tiruvuru,13,Vijayawada,13,Vijayawada,False
+S01,90,Nidumolu,14,Tenali,14,Tenali,False
+S01,91,Avanigadda,14,Tenali,16,Bapatla,True
+S01,93,Repalle,14,Tenali,14,Tenali,False
+S01,94,Vemur,14,Tenali,14,Tenali,False
+S01,95,Duggirala,14,Tenali,14,Tenali,False
+S01,96,Tenali,14,Tenali,14,Tenali,False
+S01,102,Mangalagiri,14,Tenali,14,Tenali,False
+S01,99,Prathipad,15,Guntur,15,Guntur,False
+S01,100,Guntur-I,15,Guntur,15,Guntur,False
+S01,101,Guntur-II,15,Guntur,15,Guntur,False
+S01,103,Tadikonda,15,Guntur,15,Guntur,False
+S01,104,Sattenapalli,15,Guntur,15,Guntur,False
+S01,105,Peddakurapadu,15,Guntur,15,Guntur,False
+S01,110,Chilakaluripet,15,Guntur,15,Guntur,False
+S01,92,Kuchinapudi,16,Bapatla,16,Bapatla,False
+S01,97,Ponnur,16,Bapatla,16,Bapatla,False
+S01,98,Bapatla,16,Bapatla,16,Bapatla,False
+S01,111,Chirala,16,Bapatla,16,Bapatla,False
+S01,112,Parchur,16,Bapatla,16,Bapatla,False
+S01,113,Martur,16,Bapatla,16,Bapatla,False
+S01,114,Addanki,16,Bapatla,16,Bapatla,False
+S01,106,Gurzala,17,Narasaraopet,17,Narasaraopet,False
+S01,107,Macherla,17,Narasaraopet,17,Narasaraopet,False
+S01,108,Vinukonda,17,Narasaraopet,17,Narasaraopet,False
+S01,109,Narasaraopet,17,Narasaraopet,17,Narasaraopet,False
+S01,120,Cumbum,17,Narasaraopet,17,Narasaraopet,False
+S01,121,Darsi,17,Narasaraopet,17,Narasaraopet,False
+S01,122,Markapur,17,Narasaraopet,17,Narasaraopet,False
+S01,115,Ongole,18,Ongole,18,Ongole,False
+S01,116,Santhanuthalapadu,18,Ongole,18,Ongole,False
+S01,117,Kandukur,18,Ongole,18,Ongole,False
+S01,118,Kanigiri,18,Ongole,18,Ongole,False
+S01,119,Kondepi,18,Ongole,18,Ongole,False
+S01,124,Udayagiri,18,Ongole,18,Ongole,False
+S01,125,Kavali,18,Ongole,18,Ongole,False
+S01,126,Allur,19,Nellore,19,Nellore,False
+S01,127,Kovur,19,Nellore,19,Nellore,False
+S01,128,Atmakur,19,Nellore,19,Nellore,False
+S01,129,Rapur,19,Nellore,19,Nellore,False
+S01,130,Nellore,19,Nellore,19,Nellore,False
+S01,131,Sarvepalli,19,Nellore,19,Nellore,False
+S01,132,Gudur,19,Nellore,20,Tirupathi,True
+S01,133,Sulurpet,20,Tirupathi,20,Tirupathi,False
+S01,134,Venkatagiri,20,Tirupathi,20,Tirupathi,False
+S01,135,Sri Kalahasti,20,Tirupathi,20,Tirupathi,False
+S01,136,Satyavedu,20,Tirupathi,20,Tirupathi,False
+S01,137,Nagari,20,Tirupathi,20,Tirupathi,False
+S01,138,Puttur,20,Tirupathi,20,Tirupathi,False
+S01,149,Tirupathi,20,Tirupathi,20,Tirupathi,False
+S01,139,Vepanjeri,21,Chittoor,21,Chittoor,False
+S01,140,Chittoor,21,Chittoor,21,Chittoor,False
+S01,141,Palmaner,21,Chittoor,21,Chittoor,False
+S01,142,Kuppam,21,Chittoor,21,Chittoor,False
+S01,143,Punganur,21,Chittoor,21,Chittoor,False
+S01,147,Pileru,21,Chittoor,21,Chittoor,False
+S01,148,Chandragiri,21,Chittoor,21,Chittoor,False
+S01,144,Madanpalle,22,Rajampet,22,Rajampet,False
+S01,145,Thamballapalle,22,Rajampet,22,Rajampet,False
+S01,146,Vayalpad,22,Rajampet,22,Rajampet,False
+S01,150,Kodur,22,Rajampet,22,Rajampet,False
+S01,151,Rajampet,22,Rajampet,22,Rajampet,False
+S01,152,Rayachoty,22,Rajampet,22,Rajampet,False
+S01,153,Lakkireddipalli,22,Rajampet,22,Rajampet,False
+S01,154,Cuddapah,23,Cuddapah,23,Cuddapah,False
+S01,155,Badvel,23,Cuddapah,23,Cuddapah,False
+S01,156,Mydukur,23,Cuddapah,23,Cuddapah,False
+S01,157,Proddatur,23,Cuddapah,23,Cuddapah,False
+S01,158,Jammalamadugu,23,Cuddapah,23,Cuddapah,False
+S01,159,Kamalapuram,23,Cuddapah,23,Cuddapah,False
+S01,160,Pulivendla,23,Cuddapah,23,Cuddapah,False
+S01,161,Kadiri,24,Hindupur,24,Hindupur,False
+S01,162,Nallamada,24,Hindupur,24,Hindupur,False
+S01,163,Gorantla,24,Hindupur,24,Hindupur,False
+S01,164,Hindupur,24,Hindupur,24,Hindupur,False
+S01,165,Madakasira,24,Hindupur,24,Hindupur,False
+S01,166,Penukonda,24,Hindupur,24,Hindupur,False
+S01,173,Dhamavaram,24,Hindupur,24,Hindupur,False
+S01,167,Kalyandrug,25,Anantapur,25,Anantapur,False
+S01,168,Rayadrug,25,Anantapur,25,Anantapur,False
+S01,169,Uravakonda,25,Anantapur,25,Anantapur,False
+S01,170,Gooty,25,Anantapur,25,Anantapur,False
+S01,171,Singanamala,25,Anantapur,25,Anantapur,False
+S01,172,Anantapur,25,Anantapur,25,Anantapur,False
+S01,174,Tadpatri,25,Anantapur,25,Anantapur,False
+S01,175,Alur,26,Kurnool,26,Kurnool,False
+S01,176,Adoni,26,Kurnool,26,Kurnool,False
+S01,177,Yemmiganur,26,Kurnool,26,Kurnool,False
+S01,178,Kodumur,26,Kurnool,26,Kurnool,False
+S01,179,Kurnool,26,Kurnool,26,Kurnool,False
+S01,180,Pattikonda,26,Kurnool,26,Kurnool,False
+S01,181,Dhone,26,Kurnool,26,Kurnool,False
+S01,123,Giddalur,27,Nandyal,27,Nandyal,False
+S01,182,Koilkuntla,27,Nandyal,27,Nandyal,False
+S01,183,Allagadda,27,Nandyal,27,Nandyal,False
+S01,184,Panyam,27,Nandyal,27,Nandyal,False
+S01,185,Nandikotkur,27,Nandyal,27,Nandyal,False
+S01,186,Nandyal,27,Nandyal,27,Nandyal,False
+S01,187,Atmakur,27,Nandyal,27,Nandyal,False
+S01,188,Achampet,28,Nagarkurnool,28,Nagarkurnool,False
+S01,189,Nagarkurnool,28,Nagarkurnool,28,Nagarkurnool,False
+S01,190,Kalwakurthi,28,Nagarkurnool,28,Nagarkurnool,False
+S01,191,Shadnagar,28,Nagarkurnool,28,Nagarkurnool,False
+S01,192,Jadcherla,28,Nagarkurnool,28,Nagarkurnool,False
+S01,195,Kollapur,28,Nagarkurnool,28,Nagarkurnool,False
+S01,203,Pargi,28,Nagarkurnool,28,Nagarkurnool,False
+S01,193,Mahbubnagar,29,Mahbubnagar,29,Mahabubnagar,False
+S01,194,Wanaparthy,29,Mahbubnagar,29,Mahabubnagar,False
+S01,196,Alampur,29,Mahbubnagar,29,Mahabubnagar,False
+S01,197,Gadwal,29,Mahbubnagar,29,Mahabubnagar,False
+S01,198,Amarchinta,29,Mahbubnagar,29,Mahabubnagar,False
+S01,199,Makthal,29,Mahbubnagar,29,Mahabubnagar,False
+S01,200,Kodangal,29,Mahbubnagar,29,Mahabubnagar,False
+S01,201,Tandur,30,Hyderabad,30,Hyderabad,False
+S01,202,Vicarabad,30,Hyderabad,30,Hyderabad,False
+S01,204,Chevella,30,Hyderabad,30,Hyderabad,False
+S01,215,Karwan,30,Hyderabad,30,Hyderabad,False
+S01,216,Yakutpura,30,Hyderabad,30,Hyderabad,False
+S01,217,Chandrayangutta,30,Hyderabad,41,Nalgonda,True
+S01,218,Charminar,30,Hyderabad,30,Hyderabad,False
+S01,206,Musheerabad,31,Secunderabad,31,Secunderabad,False
+S01,207,Himayatnagar,31,Secunderabad,31,Secunderabad,False
+S01,208,Sanathnagar,31,Secunderabad,31,Secunderabad,False
+S01,209,Secunderabad,31,Secunderabad,31,Secunderabad,False
+S01,210,Khairatabad,31,Secunderabad,30,Hyderabad,True
+S01,213,Asafnagar,31,Secunderabad,30,Hyderabad,True
+S01,214,Maharajgunj,31,Secunderabad,30,Hyderabad,True
+S01,211,Secunderabad Cantonment,32,Siddipet,31,Secunderabad,True
+S01,219,Medchal,32,Siddipet,31,Secunderabad,True
+S01,220,Siddipet,32,Siddipet,32,Siddipet,False
+S01,221,Dommat,32,Siddipet,32,Siddipet,False
+S01,222,Gajwel,32,Siddipet,32,Siddipet,False
+S01,223,Narsapur,32,Siddipet,32,Siddipet,False
+S01,228,Ramayampet,32,Siddipet,32,Siddipet,False
+S01,224,Sangareddy,33,Medak,30,Hyderabad,True
+S01,225,Zahirabad,33,Medak,33,Medak,False
+S01,226,Narayankhed,33,Medak,33,Medak,False
+S01,227,Medak,33,Medak,33,Medak,False
+S01,229,Andole,33,Medak,33,Medak,False
+S01,232,Kamareddy,33,Medak,33,Medak,False
+S01,233,Yellareddy,33,Medak,33,Medak,False
+S01,230,Balkonda,34,Nizamabad,34,Nizamabad,False
+S01,231,Armoor,34,Nizamabad,34,Nizamabad,False
+S01,234,Jukkal,34,Nizamabad,34,Nizamabad,False
+S01,235,Banswada,34,Nizamabad,34,Nizamabad,False
+S01,236,Bodhan,34,Nizamabad,34,Nizamabad,False
+S01,237,Nizamabad,34,Nizamabad,34,Nizamabad,False
+S01,238,Dichpalli,34,Nizamabad,34,Nizamabad,False
+S01,239,Mudhole,35,Adilabad,35,Adilabad,False
+S01,240,Nirmal,35,Adilabad,35,Adilabad,False
+S01,241,Boath,35,Adilabad,35,Adilabad,False
+S01,242,Adilabad,35,Adilabad,35,Adilabad,False
+S01,243,Khanapur,35,Adilabad,35,Adilabad,False
+S01,244,Asifabad,35,Adilabad,35,Adilabad,False
+S01,246,Sirpur,35,Adilabad,35,Adilabad,False
+S01,245,Luxettipet,36,Peddapalli,36,Peddapalli,False
+S01,247,Chinnur,36,Peddapalli,36,Peddapalli,False
+S01,248,Manthani,36,Peddapalli,36,Peddapalli,False
+S01,249,Peddapalli,36,Peddapalli,36,Peddapalli,False
+S01,250,Mydaram,36,Peddapalli,36,Peddapalli,False
+S01,251,Huzurabad,36,Peddapalli,36,Peddapalli,False
+S01,253,Indurthi,36,Peddapalli,36,Peddapalli,False
+S01,254,Karimnagar,37,Karimnagar,36,Peddapalli,True
+S01,255,Choppadandi,37,Karimnagar,37,Karimnagar,False
+S01,256,Jagtial,37,Karimnagar,37,Karimnagar,False
+S01,257,Buggaram,37,Karimnagar,37,Karimnagar,False
+S01,258,Metpalli,37,Karimnagar,37,Karimnagar,False
+S01,259,Sircilla,37,Karimnagar,37,Karimnagar,False
+S01,260,Nerella,37,Karimnagar,37,Karimnagar,False
+S01,252,Kamalapur,38,Hanamkonda,38,Hanamkonda,False
+S01,261,Cheriyal,38,Hanamkonda,38,Hanamkonda,False
+S01,262,Jangaon,38,Hanamkonda,38,Hanamkonda,False
+S01,268,Ghanpur,38,Hanamkonda,38,Hanamkonda,False
+S01,270,Hanamkonda,38,Hanamkonda,38,Hanamkonda,False
+S01,271,Shyampet,38,Hanamkonda,38,Hanamkonda,False
+S01,272,Parkal,38,Hanamkonda,38,Hanamkonda,False
+S01,263,Chennur,39,Warangal,42,Miryalguda,True
+S01,264,Dornakal,39,Warangal,40,Khammam,True
+S01,265,Mahbubabad,39,Warangal,39,Warangal,False
+S01,266,Narsampet,39,Warangal,39,Warangal,False
+S01,267,Wardhannapet,39,Warangal,39,Warangal,False
+S01,269,Warangal,39,Warangal,39,Warangal,False
+S01,273,Mulug,39,Warangal,39,Warangal,False
+S01,276,Kothagudem,40,Khammam,40,Khammam,False
+S01,277,Sathupalli,40,Khammam,40,Khammam,False
+S01,278,Madhira,40,Khammam,13,Vijayawada,True
+S01,279,Palair,40,Khammam,40,Khammam,False
+S01,280,Khammam,40,Khammam,40,Khammam,False
+S01,281,Shujatnagar,40,Khammam,40,Khammam,False
+S01,282,Yellandu,40,Khammam,40,Khammam,False
+S01,205,Ibrahimpatnam,41,Nalgonda,41,Nalgonda,False
+S01,212,Malakpet,41,Nalgonda,41,Nalgonda,False
+S01,289,Nalgonda,41,Nalgonda,41,Nalgonda,False
+S01,291,Alair,41,Nalgonda,41,Nalgonda,False
+S01,292,Bhongir,41,Nalgonda,41,Nalgonda,False
+S01,293,Mungode,41,Nalgonda,41,Nalgonda,False
+S01,294,Deverkonda,41,Nalgonda,41,Nalgonda,False
+S01,283,Tungaturthi,42,Miryalguda,42,Miryalguda,False
+S01,284,Suryapet,42,Miryalguda,42,Miryalguda,False
+S01,285,Kodad,42,Miryalguda,42,Miryalguda,False
+S01,286,Miryalguda,42,Miryalguda,42,Miryalguda,False
+S01,287,Chalakurthi,42,Miryalguda,42,Miryalguda,False
+S01,288,Nakrekal,42,Miryalguda,42,Miryalguda,False
+S01,290,Ramannapet,42,Miryalguda,42,Miryalguda,False
+S03,1,Ratabari,1,Karimganj,1,Karimganj,False
+S03,2,Patharkandi,1,Karimganj,1,Karimganj,False
+S03,3,Karimganj North,1,Karimganj,1,Karimganj,False
+S03,4,Karimganj South,1,Karimganj,1,Karimganj,False
+S03,5,Badarpur,1,Karimganj,1,Karimganj,False
+S03,6,Hailakandi,1,Karimganj,1,Karimganj,False
+S03,7,Katlicherra,1,Karimganj,1,Karimganj,False
+S03,8,Algapur,1,Karimganj,1,Karimganj,False
+S03,9,Silchar,2,Silchar,2,Silchar,False
+S03,10,Sonai,2,Silchar,2,Silchar,False
+S03,11,Dholai,2,Silchar,2,Silchar,False
+S03,12,Udharbond,2,Silchar,2,Silchar,False
+S03,13,Lakhipur,2,Silchar,2,Silchar,False
+S03,14,Barkhola,2,Silchar,2,Silchar,False
+S03,15,Katigora,2,Silchar,2,Silchar,False
+S03,16,Haflong,3,Autonomous District,3,Autonomous District,False
+S03,17,Bokajan,3,Autonomous District,3,Autonomous District,False
+S03,18,Howraghat,3,Autonomous District,3,Autonomous District,False
+S03,19,Diphu,3,Autonomous District,3,Autonomous District,False
+S03,20,Baithalangso,3,Autonomous District,3,Autonomous District,False
+S03,21,Mankachar,4,Dhubri,4,Dhubri,False
+S03,22,Salmara South,4,Dhubri,4,Dhubri,False
+S03,23,Dhubri,4,Dhubri,4,Dhubri,False
+S03,24,Gauripur,4,Dhubri,4,Dhubri,False
+S03,25,Golakganj,4,Dhubri,4,Dhubri,False
+S03,26,Bilasipara West,4,Dhubri,4,Dhubri,False
+S03,27,Bilasipara East,4,Dhubri,4,Dhubri,False
+S03,37,Goalpara East,4,Dhubri,4,Dhubri,False
+S03,38,Goalpara West,4,Dhubri,4,Dhubri,False
+S03,39,Jaleswar,4,Dhubri,4,Dhubri,False
+S03,28,Gossaigaon,5,Kokrajhar,5,Kokrajhar,False
+S03,29,Kokrajhar West,5,Kokrajhar,5,Kokrajhar,False
+S03,30,Kokrajhar East,5,Kokrajhar,5,Kokrajhar,False
+S03,31,Sidli,5,Kokrajhar,5,Kokrajhar,False
+S03,33,Bijni,5,Kokrajhar,5,Kokrajhar,False
+S03,40,Sorbhog,5,Kokrajhar,5,Kokrajhar,False
+S03,41,Bhabanipur,5,Kokrajhar,5,Kokrajhar,False
+S03,58,Tamulpur,5,Kokrajhar,5,Kokrajhar,False
+S03,62,Barama,5,Kokrajhar,5,Kokrajhar,False
+S03,63,Chapaguri,5,Kokrajhar,5,Kokrajhar,False
+S03,32,Bongaigaon,6,Barpeta,6,Barpeta,False
+S03,34,Abhayapuri North,6,Barpeta,6,Barpeta,False
+S03,35,Abhayapuri South,6,Barpeta,6,Barpeta,False
+S03,42,Patacharkuchi,6,Barpeta,6,Barpeta,False
+S03,43,Barpeta,6,Barpeta,6,Barpeta,False
+S03,44,Jania,6,Barpeta,6,Barpeta,False
+S03,45,Baghbar,6,Barpeta,6,Barpeta,False
+S03,46,Sarukhetri,6,Barpeta,6,Barpeta,False
+S03,47,Chenga,6,Barpeta,6,Barpeta,False
+S03,61,Dharmapur,6,Barpeta,6,Barpeta,False
+S03,36,Dudhnai,7,Gauhati,7,Gauhati,False
+S03,48,Boko,7,Gauhati,7,Gauhati,False
+S03,49,Chaygaon,7,Gauhati,7,Gauhati,False
+S03,50,Palasbari,7,Gauhati,7,Gauhati,False
+S03,51,Jalukbari,7,Gauhati,7,Gauhati,False
+S03,52,Dispur,7,Gauhati,7,Gauhati,False
+S03,53,Gauhati East,7,Gauhati,7,Gauhati,False
+S03,54,Gauhati West,7,Gauhati,7,Gauhati,False
+S03,55,Hajo,7,Gauhati,7,Gauhati,False
+S03,60,Barkhetry,7,Gauhati,7,Gauhati,False
+S03,56,Kamalpur,8,Mangaldoi,8,Mangaldoi,False
+S03,57,Rangiya,8,Mangaldoi,8,Mangaldoi,False
+S03,59,Nalbari,8,Mangaldoi,8,Mangaldoi,False
+S03,64,Panery,8,Mangaldoi,8,Mangaldoi,False
+S03,65,Kalaigaon,8,Mangaldoi,8,Mangaldoi,False
+S03,66,Sipajhar,8,Mangaldoi,8,Mangaldoi,False
+S03,67,Mangaldoi,8,Mangaldoi,8,Mangaldoi,False
+S03,68,Dalgaon,8,Mangaldoi,8,Mangaldoi,False
+S03,69,Udalguri,8,Mangaldoi,8,Mangaldoi,False
+S03,70,Majbat,8,Mangaldoi,8,Mangaldoi,False
+S03,71,Dhekiajuli,9,Tezpur,9,Tezpur,False
+S03,72,Barchalla,9,Tezpur,9,Tezpur,False
+S03,73,Tezpur,9,Tezpur,9,Tezpur,False
+S03,74,Rangapara,9,Tezpur,9,Tezpur,False
+S03,75,Sootea,9,Tezpur,9,Tezpur,False
+S03,76,Biswanath,9,Tezpur,9,Tezpur,False
+S03,77,Behali,9,Tezpur,9,Tezpur,False
+S03,78,Gohpur,9,Tezpur,9,Tezpur,False
+S03,109,Bihpuria,9,Tezpur,9,Tezpur,False
+S03,79,Jagiroad,10,Nawgong,10,Nowgong,False
+S03,80,Marigaon,10,Nawgong,10,Nowgong,False
+S03,81,Laharighat,10,Nawgong,10,Nowgong,False
+S03,82,Raha,10,Nawgong,10,Nowgong,False
+S03,86,Nowgong,10,Nawgong,10,Nowgong,False
+S03,87,Barhampur,10,Nawgong,10,Nowgong,False
+S03,90,Jamunamukh,10,Nawgong,10,Nowgong,False
+S03,91,Hojai,10,Nawgong,10,Nowgong,False
+S03,92,Lumding,10,Nawgong,10,Nowgong,False
+S03,83,Dhing,11,Kaliabor,11,Kaliabor,False
+S03,84,Batadroba,11,Kaliabor,11,Kaliabor,False
+S03,85,Rupohihat,11,Kaliabor,11,Kaliabor,False
+S03,88,Samaguri,11,Kaliabor,11,Kaliabor,False
+S03,89,Kaliabor,11,Kaliabor,11,Kaliabor,False
+S03,93,Bokakhat,11,Kaliabor,11,Kaliabor,False
+S03,94,Sarupathar,11,Kaliabor,11,Kaliabor,False
+S03,95,Golaghat,11,Kaliabor,11,Kaliabor,False
+S03,96,Khumtai,11,Kaliabor,11,Kaliabor,False
+S03,97,Dergaon,11,Kaliabor,11,Kaliabor,False
+S03,98,Jorhat,12,Jorhat,12,Jorhat,False
+S03,100,Titabar,12,Jorhat,12,Jorhat,False
+S03,101,Mariani,12,Jorhat,12,Jorhat,False
+S03,102,Teok,12,Jorhat,12,Jorhat,False
+S03,103,Amguri,12,Jorhat,12,Jorhat,False
+S03,104,Nazira,12,Jorhat,12,Jorhat,False
+S03,105,Mahmara,12,Jorhat,12,Jorhat,False
+S03,106,Sonari,12,Jorhat,12,Jorhat,False
+S03,107,Thowra,12,Jorhat,12,Jorhat,False
+S03,108,Sibsagar,12,Jorhat,12,Jorhat,False
+S03,115,Moran,13,Dibrugarh,13,Dibrugarh,False
+S03,116,Dibrugarh,13,Dibrugarh,13,Dibrugarh,False
+S03,117,Lahowal,13,Dibrugarh,13,Dibrugarh,False
+S03,118,Duliajan,13,Dibrugarh,13,Dibrugarh,False
+S03,119,Tingkhong,13,Dibrugarh,13,Dibrugarh,False
+S03,120,Naharkatia,13,Dibrugarh,13,Dibrugarh,False
+S03,122,Tinsukia,13,Dibrugarh,13,Dibrugarh,False
+S03,123,Digboi,13,Dibrugarh,13,Dibrugarh,False
+S03,124,Margherita,13,Dibrugarh,13,Dibrugarh,False
+S03,99,Majuli,14,Lakhimpur,14,Lakhimpur,False
+S03,110,Naoboicha,14,Lakhimpur,14,Lakhimpur,False
+S03,111,Lakhimpur,14,Lakhimpur,14,Lakhimpur,False
+S03,112,Dhakuakhana,14,Lakhimpur,14,Lakhimpur,False
+S03,113,Dhemaji,14,Lakhimpur,14,Lakhimpur,False
+S03,114,Jonai,14,Lakhimpur,14,Lakhimpur,False
+S03,121,Chabua,14,Lakhimpur,14,Lakhimpur,False
+S03,125,Doom Dooma,14,Lakhimpur,13,Dibrugarh,True
+S03,126,Sadiya,14,Lakhimpur,14,Lakhimpur,False
+S06,1,Abdasa,1,Kutch,1,Kutch,False
+S06,2,Mandvi,1,Kutch,1,Kutch,False
+S06,3,Bhuj,1,Kutch,1,Kutch,False
+S06,4,Mundra,1,Kutch,1,Kutch,False
+S06,5,Anjar,1,Kutch,1,Kutch,False
+S06,6,Rapar,1,Kutch,1,Kutch,False
+S06,7,Dasada,2,Surendranagar,2,Surendranagar,False
+S06,8,Wadhwan,2,Surendranagar,2,Surendranagar,False
+S06,9,Limbdi,2,Surendranagar,2,Surendranagar,False
+S06,10,Chotila,2,Surendranagar,2,Surendranagar,False
+S06,11,Halvad,2,Surendranagar,2,Surendranagar,False
+S06,12,Dhrangadhra,2,Surendranagar,2,Surendranagar,False
+S06,15,Wankaner,2,Surendranagar,2,Surendranagar,False
+S06,24,Jodiya,3,Jamnagar,3,Jamnagar,False
+S06,25,Jamnagar,3,Jamnagar,3,Jamnagar,False
+S06,26,Jamnagar Rural,3,Jamnagar,3,Jamnagar,False
+S06,27,Kalawad,3,Jamnagar,3,Jamnagar,False
+S06,29,Bhanvad,3,Jamnagar,3,Jamnagar,False
+S06,30,Khambhalia,3,Jamnagar,3,Jamnagar,False
+S06,31,Dwarka,3,Jamnagar,3,Jamnagar,False
+S06,13,Morvi,4,Rajkot,4,Rajkot,False
+S06,14,Tankara,4,Rajkot,4,Rajkot,False
+S06,16,Jasdan,4,Rajkot,4,Rajkot,False
+S06,17,Rajkot-I,4,Rajkot,4,Rajkot,False
+S06,18,Rajkot-II,4,Rajkot,4,Rajkot,False
+S06,19,Rajkot Rural,4,Rajkot,4,Rajkot,False
+S06,20,Gondal,4,Rajkot,4,Rajkot,False
+S06,21,Jetpur,4,Rajkot,4,Rajkot,False
+S06,22,Dhoraji,5,Porbandar,5,Porbandar,False
+S06,23,Upleta,5,Porbandar,5,Porbandar,False
+S06,28,Jamjodhpur,5,Porbandar,5,Porbandar,False
+S06,32,Porbandar,5,Porbandar,5,Porbandar,False
+S06,33,Kutiyana,5,Porbandar,5,Porbandar,False
+S06,34,Mangrol,5,Porbandar,5,Porbandar,False
+S06,35,Manavadar,5,Porbandar,5,Porbandar,False
+S06,36,Keshod,6,Junagadh,6,Junagadh,False
+S06,37,Talala,6,Junagadh,6,Junagadh,False
+S06,38,Somnath,6,Junagadh,6,Junagadh,False
+S06,39,Una,6,Junagadh,6,Junagadh,False
+S06,40,Visavadar,6,Junagadh,6,Junagadh,False
+S06,41,Maliya,6,Junagadh,6,Junagadh,False
+S06,42,Junagadh,6,Junagadh,6,Junagadh,False
+S06,43,Babra,7,Amreli,7,Amreli,False
+S06,44,Lathi,7,Amreli,7,Amreli,False
+S06,45,Amreli,7,Amreli,7,Amreli,False
+S06,46,Dhari,7,Amreli,7,Amreli,False
+S06,47,Kodinar,7,Amreli,6,Junagadh,True
+S06,48,Rajula,7,Amreli,7,Amreli,False
+S06,53,Kundla,7,Amreli,7,Amreli,False
+S06,51,Palitana,8,Bhavnagar,8,Bhavnagar,False
+S06,52,Sihor,8,Bhavnagar,8,Bhavnagar,False
+S06,54,Mahuva,8,Bhavnagar,8,Bhavnagar,False
+S06,55,Talaja,8,Bhavnagar,8,Bhavnagar,False
+S06,56,Ghogho,8,Bhavnagar,8,Bhavnagar,False
+S06,57,Bhavnagar North,8,Bhavnagar,8,Bhavnagar,False
+S06,58,Bhavnagar South,8,Bhavnagar,8,Bhavnagar,False
+S06,49,Botad,9,Dhandhuka,9,Dhandhuka,False
+S06,50,Gadhada,9,Dhandhuka,9,Dhandhuka,False
+S06,59,Dhandhuka,9,Dhandhuka,9,Dhandhuka,False
+S06,60,Dholka,9,Dhandhuka,9,Dhandhuka,False
+S06,61,Bavla,9,Dhandhuka,9,Dhandhuka,False
+S06,62,Mandal,9,Dhandhuka,9,Dhandhuka,False
+S06,63,Viramgam,9,Dhandhuka,9,Dhandhuka,False
+S06,71,Kalupur,10,Ahmedabad,10,Ahmedabad,False
+S06,73,Rakhial,10,Ahmedabad,16,Kapadvanj,True
+S06,74,Shaher Kotda,10,Ahmedabad,16,Kapadvanj,True
+S06,75,Khadia,10,Ahmedabad,16,Kapadvanj,True
+S06,76,Jamalpur,10,Ahmedabad,10,Ahmedabad,False
+S06,77,Maninagar,10,Ahmedabad,16,Kapadvanj,True
+S06,78,Naroda,10,Ahmedabad,16,Kapadvanj,True
+S06,64,Sarkhej,11,Gandhinagar,11,Gandhinagar,False
+S06,67,Sabarmati,11,Gandhinagar,10,Ahmedabad,True
+S06,68,Ellis Bridge,11,Gandhinagar,10,Ahmedabad,True
+S06,69,Dariapur-Kazipur,11,Gandhinagar,10,Ahmedabad,True
+S06,70,Shahpur,11,Gandhinagar,10,Ahmedabad,True
+S06,72,Asarwa,11,Gandhinagar,10,Ahmedabad,True
+S06,79,Gandhinagar,11,Gandhinagar,11,Gandhinagar,False
+S06,80,Kalol,12,Mehsana,11,Gandhinagar,True
+S06,81,Kadi,12,Mehsana,12,Mehsana,False
+S06,82,Jotana,12,Mehsana,12,Mehsana,False
+S06,83,Mehsana,12,Mehsana,12,Mehsana,False
+S06,84,Mansa,12,Mehsana,12,Mehsana,False
+S06,85,Vijapur,12,Mehsana,12,Mehsana,False
+S06,86,Visnagar,12,Mehsana,12,Mehsana,False
+S06,87,Kheralu,13,Patan,13,Patan,False
+S06,88,Unjha,13,Patan,12,Mehsana,True
+S06,89,Sidhpur,13,Patan,13,Patan,False
+S06,90,Vagdod,13,Patan,13,Patan,False
+S06,91,Patan,13,Patan,13,Patan,False
+S06,92,Chanasma,13,Patan,13,Patan,False
+S06,93,Sami,13,Patan,13,Patan,False
+S06,94,Radhanpur,14,Banaskantha,14,Banaskantha,False
+S06,95,Vav,14,Banaskantha,14,Banaskantha,False
+S06,96,Deodar,14,Banaskantha,14,Banaskantha,False
+S06,97,Kankrej,14,Banaskantha,14,Banaskantha,False
+S06,98,Deesa,14,Banaskantha,14,Banaskantha,False
+S06,99,Dhanera,14,Banaskantha,14,Banaskantha,False
+S06,100,Palanpur,14,Banaskantha,14,Banaskantha,False
+S06,101,Vadgam,15,Sabarkantha,15,Sabarkantha,False
+S06,102,Danta,15,Sabarkantha,15,Sabarkantha,False
+S06,103,Khedbrahma,15,Sabarkantha,17,Salumber,True
+S06,104,Idar,15,Sabarkantha,15,Sabarkantha,False
+S06,105,Bhiloda,15,Sabarkantha,15,Sabarkantha,False
+S06,106,Himatnagar,15,Sabarkantha,15,Sabarkantha,False
+S06,108,Modasa,15,Sabarkantha,15,Sabarkantha,False
+S06,65,Daskroi,16,Kapadvanj,16,Kapadvanj,False
+S06,66,Dehgam,16,Kapadvanj,16,Kapadvanj,False
+S06,107,Prantij,16,Kapadvanj,16,Kapadvanj,False
+S06,109,Bayad,16,Kapadvanj,16,Kapadvanj,False
+S06,110,Meghraj,16,Kapadvanj,16,Kapadvanj,False
+S06,125,Kapadvanj,16,Kapadvanj,16,Kapadvanj,False
+S06,128,Kathlal,16,Kapadvanj,19,Kaira,True
+S06,111,Santrampur,17,Dohad,17,Dohad,False
+S06,112,Jhalod,17,Dohad,17,Dohad,False
+S06,113,Limdi,17,Dohad,17,Dohad,False
+S06,114,Dohad,17,Dohad,17,Dohad,False
+S06,115,Limkheda,17,Dohad,17,Dohad,False
+S06,116,Devgadh Baria,17,Dohad,17,Dohad,False
+S06,123,Randhikpur,17,Dohad,17,Dohad,False
+S06,117,Rajgadh,18,Godhra,18,Godhra,False
+S06,118,Halol,18,Godhra,18,Godhra,False
+S06,119,Kalol,18,Godhra,18,Godhra,False
+S06,120,Godhra,18,Godhra,18,Godhra,False
+S06,121,Shehra,18,Godhra,18,Godhra,False
+S06,122,Lunavada,18,Godhra,18,Godhra,False
+S06,124,Balasinor,18,Godhra,18,Godhra,False
+S06,126,Thasra,19,Kaira,19,Kaira,False
+S06,127,Umreth,19,Kaira,19,Kaira,False
+S06,129,Mehmedabad,19,Kaira,19,Kaira,False
+S06,130,Mahudha,19,Kaira,19,Kaira,False
+S06,131,Nadiad,19,Kaira,19,Kaira,False
+S06,132,Chakalasi,19,Kaira,19,Kaira,False
+S06,137,Matar,19,Kaira,19,Kaira,False
+S06,133,Anand,20,Anand,20,Anand,False
+S06,134,Sarsa,20,Anand,20,Anand,False
+S06,135,Petlad,20,Anand,20,Anand,False
+S06,136,Sojitra,20,Anand,19,Kaira,True
+S06,138,Borsad,20,Anand,20,Anand,False
+S06,139,Bhadran,20,Anand,20,Anand,False
+S06,140,Cambay,20,Anand,20,Anand,False
+S06,141,Chhota Udaipur,21,Chhota Udaipur,28,Jhabua,True
+S06,142,Jetpur,21,Chhota Udaipur,21,Chhota Udaipur,False
+S06,143,Nasvadi,21,Chhota Udaipur,21,Chhota Udaipur,False
+S06,144,Sankheda,21,Chhota Udaipur,21,Chhota Udaipur,False
+S06,145,Dabhoi,21,Chhota Udaipur,21,Chhota Udaipur,False
+S06,153,Karjan,21,Chhota Udaipur,21,Chhota Udaipur,False
+S06,160,Rajpipla,21,Chhota Udaipur,21,Chhota Udaipur,False
+S06,146,Savli,22,Baroda,22,Baroda,False
+S06,147,Baroda City,22,Baroda,22,Baroda,False
+S06,148,Sayajiganj,22,Baroda,22,Baroda,False
+S06,149,Raopura,22,Baroda,22,Baroda,False
+S06,150,Vaghodia,22,Baroda,22,Baroda,False
+S06,151,Baroda Rural,22,Baroda,22,Baroda,False
+S06,152,Padra,22,Baroda,22,Baroda,False
+S06,154,Jambusar,23,Broach,23,Broach,False
+S06,155,Vagra,23,Broach,23,Broach,False
+S06,156,Broach,23,Broach,23,Broach,False
+S06,157,Ankleshwar,23,Broach,23,Broach,False
+S06,158,Jhagadia,23,Broach,23,Broach,False
+S06,159,Dediapada,23,Broach,23,Broach,False
+S06,162,Mangrol,23,Broach,23,Broach,False
+S06,168,Olpad,24,Surat,24,Surat,False
+S06,169,Surat City North,24,Surat,24,Surat,False
+S06,170,Surat City East,24,Surat,24,Surat,False
+S06,171,Surat City West,24,Surat,0,,True
+S06,172,Chorasi,24,Surat,24,Surat,False
+S06,173,Jalalpore,24,Surat,0,,True
+S06,174,Navsari,24,Surat,24,Surat,False
+S06,161,Nijhar,25,Mandvi,15,Nandurbar,True
+S06,163,Songadh,25,Mandvi,25,Mandvi,False
+S06,164,Vyara,25,Mandvi,25,Mandvi,False
+S06,165,Mahuva,25,Mandvi,25,Mandvi,False
+S06,166,Bardoli,25,Mandvi,25,Mandvi,False
+S06,167,Kamrej,25,Mandvi,25,Mandvi,False
+S06,176,Chikhli,25,Mandvi,26,Bulsar,True
+S06,175,Gandevi,26,Bulsar,26,Bulsar,False
+S06,177,Dangs-Bansda,26,Bulsar,26,Bulsar,False
+S06,178,Bulsar,26,Bulsar,26,Bulsar,False
+S06,179,Dharampur,26,Bulsar,26,Bulsar,False
+S06,180,Mota Pondha,26,Bulsar,26,Bulsar,False
+S06,181,Pardi,26,Bulsar,26,Bulsar,False
+S06,182,Umbergaon,26,Bulsar,26,Bulsar,False
+S07,1,Kalka,1,Ambala,1,Ambala,False
+S07,2,Naraingarh,1,Ambala,1,Ambala,False
+S07,3,Sadhaura,1,Ambala,1,Ambala,False
+S07,4,Chhachhrauli,1,Ambala,1,Ambala,False
+S07,6,Jagadhari,1,Ambala,1,Ambala,False
+S07,7,Mullana,1,Ambala,1,Ambala,False
+S07,8,Ambala Cantonment,1,Ambala,1,Ambala,False
+S07,9,Ambala City,1,Ambala,1,Ambala,False
+S07,10,Naggal,1,Ambala,1,Ambala,False
+S07,5,Yamunanagar,2,Kurukshetra,1,Ambala,True
+S07,20,Shahabad,2,Kurukshetra,2,Kurukshetra,False
+S07,21,Radaur,2,Kurukshetra,2,Kurukshetra,False
+S07,22,Thanesar,2,Kurukshetra,2,Kurukshetra,False
+S07,23,Pehowa,2,Kurukshetra,2,Kurukshetra,False
+S07,24,Guhla,2,Kurukshetra,2,Kurukshetra,False
+S07,25,Kaithal,2,Kurukshetra,2,Kurukshetra,False
+S07,26,Pundri,2,Kurukshetra,2,Kurukshetra,False
+S07,27,Pai,2,Kurukshetra,2,Kurukshetra,False
+S07,11,Indri,3,Karnal,3,Karnal,False
+S07,12,Nilokheri,3,Karnal,3,Karnal,False
+S07,13,Karnal,3,Karnal,3,Karnal,False
+S07,14,Jundla,3,Karnal,3,Karnal,False
+S07,15,Gharaunda,3,Karnal,3,Karnal,False
+S07,16,Assandh,3,Karnal,3,Karnal,False
+S07,17,Panipat,3,Karnal,3,Karnal,False
+S07,18,Sambhalka,3,Karnal,3,Karnal,False
+S07,19,Naultha,3,Karnal,3,Karnal,False
+S07,37,Bahadurgarh,4,Sonepat,4,Sonepat,False
+S07,38,Baroda,4,Sonepat,4,Sonepat,False
+S07,39,Gohana,4,Sonepat,4,Sonepat,False
+S07,40,Kailana,4,Sonepat,4,Sonepat,False
+S07,41,Sonepat,4,Sonepat,4,Sonepat,False
+S07,42,Rai,4,Sonepat,4,Sonepat,False
+S07,43,Rohat,4,Sonepat,4,Sonepat,False
+S07,49,Julana,4,Sonepat,4,Sonepat,False
+S07,50,Safidon,4,Sonepat,4,Sonepat,False
+S07,28,Hassangarh,5,Rohtak,5,Rohtak,False
+S07,29,Kiloi,5,Rohtak,5,Rohtak,False
+S07,30,Rohtak,5,Rohtak,5,Rohtak,False
+S07,31,Meham,5,Rohtak,5,Rohtak,False
+S07,32,Kalanaur,5,Rohtak,5,Rohtak,False
+S07,33,Beri,5,Rohtak,5,Rohtak,False
+S07,34,Salhawas,5,Rohtak,5,Rohtak,False
+S07,35,Jhajjar,5,Rohtak,5,Rohtak,False
+S07,36,Badli,5,Rohtak,5,Rohtak,False
+S07,51,Faridabad,6,Faridabad,6,Faridabad,False
+S07,52,Mewla Maharajpur,6,Faridabad,6,Faridabad,False
+S07,53,Ballabgarh,6,Faridabad,6,Faridabad,False
+S07,54,Palwal,6,Faridabad,6,Faridabad,False
+S07,55,Hassanpur,6,Faridabad,6,Faridabad,False
+S07,56,Hathin,6,Faridabad,6,Faridabad,False
+S07,57,Ferozepur Jhirka,6,Faridabad,6,Faridabad,False
+S07,58,Nuh,6,Faridabad,6,Faridabad,False
+S07,59,Taoru,6,Faridabad,6,Faridabad,False
+S07,60,Sohna,7,Mahendragarh,7,Mahendragarh,False
+S07,61,Gurgaon,7,Mahendragarh,7,Mahendragarh,False
+S07,62,Pataudi,7,Mahendragarh,7,Mahendragarh,False
+S07,85,Bawal,7,Mahendragarh,7,Mahendragarh,False
+S07,86,Rewari,7,Mahendragarh,7,Mahendragarh,False
+S07,87,Jatusana,7,Mahendragarh,7,Mahendragarh,False
+S07,88,Mahendragarh,7,Mahendragarh,7,Mahendragarh,False
+S07,89,Ateli,7,Mahendragarh,7,Mahendragarh,False
+S07,90,Narnaul,7,Mahendragarh,7,Mahendragarh,False
+S07,63,Badhra,8,Bhiwani,8,Bhiwani,False
+S07,64,Dadri,8,Bhiwani,8,Bhiwani,False
+S07,65,Mundhal Khurd,8,Bhiwani,8,Bhiwani,False
+S07,66,Bhiwani,8,Bhiwani,8,Bhiwani,False
+S07,67,Tosham,8,Bhiwani,8,Bhiwani,False
+S07,68,Loharu,8,Bhiwani,8,Bhiwani,False
+S07,69,Bawani Khera,8,Bhiwani,8,Bhiwani,False
+S07,72,Hansi,8,Bhiwani,8,Bhiwani,False
+S07,79,Adampur,8,Bhiwani,8,Bhiwani,False
+S07,44,Kalayat,9,Hissar,9,Hissar,False
+S07,45,Narwana,9,Hissar,9,Hissar,False
+S07,46,Uchana Kalan,9,Hissar,9,Hissar,False
+S07,47,Rajond,9,Hissar,9,Hissar,False
+S07,48,Jind,9,Hissar,9,Hissar,False
+S07,70,Barwala,9,Hissar,9,Hissar,False
+S07,71,Narnaund,9,Hissar,9,Hissar,False
+S07,74,Hissar,9,Hissar,9,Hissar,False
+S07,75,Ghirai,9,Hissar,9,Hissar,False
+S07,73,Bhattu Kalan,10,Sirsa,10,Sirsa,False
+S07,76,Tohana,10,Sirsa,10,Sirsa,False
+S07,77,Ratia,10,Sirsa,10,Sirsa,False
+S07,78,Fatehabad,10,Sirsa,10,Sirsa,False
+S07,80,Darba Kalan,10,Sirsa,10,Sirsa,False
+S07,81,Ellenabad,10,Sirsa,10,Sirsa,False
+S07,82,Sirsa,10,Sirsa,10,Sirsa,False
+S07,83,Rori,10,Sirsa,10,Sirsa,False
+S07,84,Dabwali,10,Sirsa,10,Sirsa,False
+S08,3,Rohru,1,Simla,1,Simla,False
+S08,4,Jubbal-Kotkhai,1,Simla,1,Simla,False
+S08,5,Chopal,1,Simla,1,Simla,False
+S08,6,Kumarsain,1,Simla,1,Simla,False
+S08,7,Theog,1,Simla,1,Simla,False
+S08,8,Simla,1,Simla,1,Simla,False
+S08,9,Kasumpti,1,Simla,1,Simla,False
+S08,10,Arki,1,Simla,1,Simla,False
+S08,11,Doon,1,Simla,1,Simla,False
+S08,12,Nalagarh,1,Simla,1,Simla,False
+S08,13,Kasauli,1,Simla,1,Simla,False
+S08,14,Solan,1,Simla,1,Simla,False
+S08,15,Pachhad,1,Simla,1,Simla,False
+S08,16,Raindka,1,Simla,1,Simla,False
+S08,17,Shillai,1,Simla,1,Simla,False
+S08,18,Paonta Doon,1,Simla,1,Simla,False
+S08,19,Nahan,1,Simla,1,Simla,False
+S08,1,Kinnaur,2,Mandi,2,Mandi,False
+S08,2,Rampur,2,Mandi,2,Mandi,False
+S08,54,Bharmour,2,Mandi,2,Mandi,False
+S08,55,Lahaul and Spiti,2,Mandi,2,Mandi,False
+S08,56,Kullu,2,Mandi,2,Mandi,False
+S08,57,Banjar,2,Mandi,2,Mandi,False
+S08,58,Ani,2,Mandi,2,Mandi,False
+S08,59,Karsog,2,Mandi,2,Mandi,False
+S08,60,Chachiot,2,Mandi,2,Mandi,False
+S08,61,Nachan,2,Mandi,2,Mandi,False
+S08,62,Sundarnagar,2,Mandi,2,Mandi,False
+S08,63,Balh,2,Mandi,2,Mandi,False
+S08,64,Gopalpur,2,Mandi,2,Mandi,False
+S08,65,Dharampur,2,Mandi,2,Mandi,False
+S08,66,Joginder Nagar,2,Mandi,2,Mandi,False
+S08,67,Darang,2,Mandi,2,Mandi,False
+S08,68,Mandi,2,Mandi,2,Mandi,False
+S08,34,Nurpur,3,Kangra,3,Kangra,False
+S08,35,Gangath,3,Kangra,3,Kangra,False
+S08,36,Jawali,3,Kangra,3,Kangra,False
+S08,37,Guler,3,Kangra,3,Kangra,False
+S08,41,Thural,3,Kangra,3,Kangra,False
+S08,42,Rajgir,3,Kangra,3,Kangra,False
+S08,43,Baijnath,3,Kangra,3,Kangra,False
+S08,44,Palampur,3,Kangra,3,Kangra,False
+S08,45,Sulah,3,Kangra,3,Kangra,False
+S08,46,Nagrota,3,Kangra,3,Kangra,False
+S08,47,Shahpur,3,Kangra,3,Kangra,False
+S08,48,Dharamsala,3,Kangra,3,Kangra,False
+S08,49,Kangra,3,Kangra,3,Kangra,False
+S08,50,Bhattiyat,3,Kangra,3,Kangra,False
+S08,51,Banikhet,3,Kangra,3,Kangra,False
+S08,52,Rajnagar,3,Kangra,3,Kangra,False
+S08,53,Chamba,3,Kangra,3,Kangra,False
+S08,20,Kotkehloor,4,Hamirpur,4,Hamirpur,False
+S08,21,Bilaspur,4,Hamirpur,4,Hamirpur,False
+S08,22,Ghumarwin,4,Hamirpur,4,Hamirpur,False
+S08,23,Geharwin,4,Hamirpur,4,Hamirpur,False
+S08,24,Nadaun,4,Hamirpur,4,Hamirpur,False
+S08,25,Hamirpur,4,Hamirpur,4,Hamirpur,False
+S08,26,Bamsan,4,Hamirpur,4,Hamirpur,False
+S08,27,Mewa,4,Hamirpur,4,Hamirpur,False
+S08,28,Nadaunta,4,Hamirpur,4,Hamirpur,False
+S08,29,Gagret,4,Hamirpur,6,Hoshiarpur,True
+S08,30,Chintpurni,4,Hamirpur,4,Hamirpur,False
+S08,31,Santokgarh,4,Hamirpur,4,Hamirpur,False
+S08,32,Una,4,Hamirpur,4,Hamirpur,False
+S08,33,Kutlehar,4,Hamirpur,4,Hamirpur,False
+S08,38,Jaswan,4,Hamirpur,4,Hamirpur,False
+S08,39,Pragpur,4,Hamirpur,4,Hamirpur,False
+S08,40,Jawalamukhi,4,Hamirpur,4,Hamirpur,False
+S10,1,Aurad,1,Bidar,1,Bidar,False
+S10,2,Bhalki,1,Bidar,1,Bidar,False
+S10,3,Hulsoor,1,Bidar,1,Bidar,False
+S10,4,Bidar,1,Bidar,1,Bidar,False
+S10,5,Humnabad,1,Bidar,1,Bidar,False
+S10,6,Basavakalyan,1,Bidar,1,Bidar,False
+S10,8,Kamalapur,1,Bidar,1,Bidar,False
+S10,9,Alland,1,Bidar,1,Bidar,False
+S10,7,Chincholi,2,Gulbarga,2,Gulbarga,False
+S10,10,Gulbarga,2,Gulbarga,2,Gulbarga,False
+S10,11,Shahabad,2,Gulbarga,2,Gulbarga,False
+S10,12,Afzalpur,2,Gulbarga,2,Gulbarga,False
+S10,13,Chitapur,2,Gulbarga,2,Gulbarga,False
+S10,14,Sedam,2,Gulbarga,2,Gulbarga,False
+S10,15,Jewargi,2,Gulbarga,2,Gulbarga,False
+S10,16,Gurmitkal,2,Gulbarga,3,Raichur,True
+S10,17,Yadgir,3,Raichur,3,Raichur,False
+S10,18,Shahapur,3,Raichur,3,Raichur,False
+S10,19,Shorapur,3,Raichur,3,Raichur,False
+S10,20,Deodurg,3,Raichur,3,Raichur,False
+S10,21,Raichur,3,Raichur,3,Raichur,False
+S10,22,Kalmala,3,Raichur,3,Raichur,False
+S10,23,Manvi,3,Raichur,3,Raichur,False
+S10,24,Lingsugur,3,Raichur,3,Raichur,False
+S10,25,Sindhnoor,4,Koppal,4,Koppal,False
+S10,26,Kushtagi,4,Koppal,4,Koppal,False
+S10,27,Yelburga,4,Koppal,4,Koppal,False
+S10,28,Kanakagiri,4,Koppal,4,Koppal,False
+S10,29,Gangavathi,4,Koppal,4,Koppal,False
+S10,30,Koppal,4,Koppal,4,Koppal,False
+S10,34,Hospet,4,Koppal,5,Bellary,True
+S10,187,Mundargi,4,Koppal,4,Koppal,False
+S10,31,Siruguppa,5,Bellary,5,Bellary,False
+S10,32,Kurugodu,5,Bellary,5,Bellary,False
+S10,33,Bellary,5,Bellary,5,Bellary,False
+S10,35,Sandur,5,Bellary,5,Bellary,False
+S10,36,Kudligi,5,Bellary,5,Bellary,False
+S10,37,Kottur,5,Bellary,5,Bellary,False
+S10,38,Hadagalli,5,Bellary,5,Bellary,False
+S10,39,Harapanahalli,5,Bellary,5,Bellary,False
+S10,40,Harihar,6,Davangere,6,Davangere,False
+S10,41,Davangere,6,Davangere,6,Davangere,False
+S10,42,Mayakonda,6,Davangere,6,Davangere,False
+S10,43,Bharamasagara,6,Davangere,6,Davangere,False
+S10,45,Jagalur,6,Davangere,6,Davangere,False
+S10,49,Holalkere,6,Davangere,6,Davangere,False
+S10,158,Channagiri,6,Davangere,6,Davangere,False
+S10,161,Honnali,6,Davangere,6,Davangere,False
+S10,44,Chitradurga,7,Chitradurga,7,Chitradurga,False
+S10,46,Molakalmuru,7,Chitradurga,7,Chitradurga,False
+S10,47,Challakere,7,Chitradurga,7,Chitradurga,False
+S10,48,Hiriyur,7,Chitradurga,7,Chitradurga,False
+S10,50,Hosadurga,7,Chitradurga,7,Chitradurga,False
+S10,51,Pavagada,7,Chitradurga,7,Chitradurga,False
+S10,52,Sira,7,Chitradurga,7,Chitradurga,False
+S10,53,Kallambella,7,Chitradurga,7,Chitradurga,False
+S10,54,Bellavi,8,Tumkur,8,Tumkur,False
+S10,57,Tumkur,8,Tumkur,8,Tumkur,False
+S10,58,Kunigal,8,Tumkur,8,Tumkur,False
+S10,59,Huliyurdurga,8,Tumkur,8,Tumkur,False
+S10,60,Gubbi,8,Tumkur,8,Tumkur,False
+S10,61,Turuvekere,8,Tumkur,8,Tumkur,False
+S10,62,Tiptur,8,Tumkur,8,Tumkur,False
+S10,63,Chiknaikanahalli,8,Tumkur,8,Tumkur,False
+S10,55,Madhugiri,9,Chikballapur,9,Chikballapur,False
+S10,56,Koratagere,9,Chikballapur,9,Chikballapur,False
+S10,64,Gowribidanur,9,Chikballapur,9,Chikballapur,False
+S10,65,Chikballapur,9,Chikballapur,9,Chikballapur,False
+S10,66,Sidlaghatta,9,Chikballapur,9,Chikballapur,False
+S10,67,Bagepalli,9,Chikballapur,9,Chikballapur,False
+S10,96,Nelamangala,9,Chikballapur,9,Chikballapur,False
+S10,97,Doddaballapur,9,Chikballapur,9,Chikballapur,False
+S10,68,Chintamani,10,Kolar,10,Kolar,False
+S10,69,Srinivasapur,10,Kolar,10,Kolar,False
+S10,70,Mulbagal,10,Kolar,10,Kolar,False
+S10,71,Kolar Gold Fields,10,Kolar,10,Kolar,False
+S10,72,Bethamangala,10,Kolar,10,Kolar,False
+S10,73,Kolar,10,Kolar,10,Kolar,False
+S10,74,Vemgal,10,Kolar,10,Kolar,False
+S10,75,Malur,10,Kolar,10,Kolar,False
+S10,89,Uttarahalli,11,Kanakapura,11,Kanakapura,False
+S10,91,Kanakapura,11,Kanakapura,11,Kanakapura,False
+S10,92,Sathanur,11,Kanakapura,11,Kanakapura,False
+S10,93,Channapatna,11,Kanakapura,11,Kanakapura,False
+S10,94,Ramanagaram,11,Kanakapura,11,Kanakapura,False
+S10,95,Magadi,11,Kanakapura,11,Kanakapura,False
+S10,100,Anekal,11,Kanakapura,11,Kanakapura,False
+S10,104,Malavalli,11,Kanakapura,11,Kanakapura,False
+S10,84,Shanthinagar,12,Bangalore North,13,Bangalore South,True
+S10,85,Shivajinagar,12,Bangalore North,12,Bangalore North,False
+S10,86,Bharathinagar,12,Bangalore North,12,Bangalore North,False
+S10,87,Jayamahal,12,Bangalore North,12,Bangalore North,False
+S10,88,Yelahanka,12,Bangalore North,12,Bangalore North,False
+S10,90,Varthur,12,Bangalore North,13,Bangalore South,True
+S10,98,Devanahalli,12,Bangalore North,12,Bangalore North,False
+S10,99,Hosakote,12,Bangalore North,12,Bangalore North,False
+S10,76,Malleswaram,13,Bangalore South,12,Bangalore North,True
+S10,77,Rajajinagar,13,Bangalore South,12,Bangalore North,True
+S10,78,Gandhinagar,13,Bangalore South,12,Bangalore North,True
+S10,79,Chickpet,13,Bangalore South,12,Bangalore North,True
+S10,80,Binnypet,13,Bangalore South,9,Chikballapur,True
+S10,81,Chamarajapet,13,Bangalore South,12,Bangalore North,True
+S10,82,Basavanagudi,13,Bangalore South,11,Kanakapura,True
+S10,83,Jayanagar,13,Bangalore South,13,Bangalore South,False
+S10,101,Nagamangala,14,Mandya,14,Mandya,False
+S10,102,Maddur,14,Mandya,14,Mandya,False
+S10,103,Kiragaval,14,Mandya,14,Mandya,False
+S10,105,Mandya,14,Mandya,14,Mandya,False
+S10,106,Keragodu,14,Mandya,14,Mandya,False
+S10,107,Srirangapatna,14,Mandya,14,Mandya,False
+S10,108,Pandavapura,14,Mandya,14,Mandya,False
+S10,109,Krishnarajpet,14,Mandya,14,Mandya,False
+S10,110,Hanur,15,Chamarajanagar,15,Chamarajanagar,False
+S10,111,Kollegal,15,Chamarajanagar,15,Chamarajanagar,False
+S10,112,Bannur,15,Chamarajanagar,15,Chamarajanagar,False
+S10,113,T. Narasipur,15,Chamarajanagar,15,Chamarajanagar,False
+S10,118,Nanjangud,15,Chamarajanagar,15,Chamarajanagar,False
+S10,119,Santhemarahalli,15,Chamarajanagar,15,Chamarajanagar,False
+S10,120,Chamarajanagar,15,Chamarajanagar,15,Chamarajanagar,False
+S10,121,Gundlupet,15,Chamarajanagar,15,Chamarajanagar,False
+S10,114,Krishnaraj,16,Mysore,16,Mysore,False
+S10,115,Chamaraja,16,Mysore,16,Mysore,False
+S10,116,Narasimharaja,16,Mysore,16,Mysore,False
+S10,117,Chamundeswari,16,Mysore,16,Mysore,False
+S10,122,Heggadadevanakote,16,Mysore,16,Mysore,False
+S10,123,Hunsur,16,Mysore,16,Mysore,False
+S10,124,Krishnarajanagar,16,Mysore,16,Mysore,False
+S10,125,Periyapatna,16,Mysore,16,Mysore,False
+S10,126,Virajpet,17,Mangalore,17,Mangalore,False
+S10,127,Madikere,17,Mangalore,17,Mangalore,False
+S10,128,Somwarpet,17,Mangalore,17,Mangalore,False
+S10,137,Sullia,17,Mangalore,17,Mangalore,False
+S10,138,Puttur,17,Mangalore,17,Mangalore,False
+S10,139,Vittal,17,Mangalore,17,Mangalore,False
+S10,142,Mangalore,17,Mangalore,17,Mangalore,False
+S10,143,Ullal,17,Mangalore,17,Mangalore,False
+S10,141,Bantwal,18,Udipi,18,Udupi,False
+S10,144,Surathkal,18,Udipi,18,Udupi,False
+S10,145,Kaup,18,Udipi,18,Udupi,False
+S10,146,Udupi,18,Udipi,18,Udupi,False
+S10,147,Brahmavar,18,Udipi,18,Udupi,False
+S10,148,Coondapur,18,Udipi,18,Udupi,False
+S10,149,Baindur,18,Udipi,18,Udupi,False
+S10,151,Moodabidri,18,Udipi,18,Udupi,False
+S10,129,Belur,19,Hassan,19,Hassan,False
+S10,130,Arsikere,19,Hassan,19,Hassan,False
+S10,131,Gandsi,19,Hassan,19,Hassan,False
+S10,132,Sravanabelagola,19,Hassan,19,Hassan,False
+S10,133,Holenarasipur,19,Hassan,19,Hassan,False
+S10,134,Arkalgud,19,Hassan,19,Hassan,False
+S10,135,Hassan,19,Hassan,19,Hassan,False
+S10,136,Sakleshpur,19,Hassan,19,Hassan,False
+S10,140,Belthangady,20,Chikmagalur,20,Chikmagalur,False
+S10,150,Karkal,20,Chikmagalur,20,Chikmagalur,False
+S10,152,Sringeri,20,Chikmagalur,20,Chikmagalur,False
+S10,153,Mudigere,20,Chikmagalur,20,Chikmagalur,False
+S10,154,Chikmagalur,20,Chikmagalur,20,Chikmagalur,False
+S10,155,Birur,20,Chikmagalur,20,Chikmagalur,False
+S10,156,Kadur,20,Chikmagalur,20,Chikmagalur,False
+S10,157,Tarikere,20,Chikmagalur,20,Chikmagalur,False
+S10,159,Holehonnur,21,Shimoga,21,Shimoga,False
+S10,160,Bhadravathi,21,Shimoga,20,Chikmagalur,True
+S10,162,Shimoga,21,Shimoga,21,Shimoga,False
+S10,163,Tirthahalli,21,Shimoga,21,Shimoga,False
+S10,164,Hosanagar,21,Shimoga,21,Shimoga,False
+S10,165,Sagar,21,Shimoga,21,Shimoga,False
+S10,166,Sorab,21,Shimoga,21,Shimoga,False
+S10,167,Shikaripur,21,Shimoga,21,Shimoga,False
+S10,168,Sirsi,22,Kanara,22,Kanara,False
+S10,169,Bhatkal,22,Kanara,22,Kanara,False
+S10,170,Kumta,22,Kanara,22,Kanara,False
+S10,171,Ankola,22,Kanara,22,Kanara,False
+S10,172,Karwar,22,Kanara,22,Kanara,False
+S10,173,Haliyal,22,Kanara,22,Kanara,False
+S10,195,Kittur,22,Kanara,22,Kanara,False
+S10,196,Khanapur,22,Kanara,22,Kanara,False
+S10,179,Kundgol,23,Dharwar South,23,Dharwad South,False
+S10,180,Shiggaon,23,Dharwar South,23,Dharwad South,False
+S10,181,Hanagal,23,Dharwar South,23,Dharwad South,False
+S10,182,Hirekerur,23,Dharwar South,23,Dharwad South,False
+S10,183,Ranibennur,23,Dharwar South,23,Dharwad South,False
+S10,184,Byadgi,23,Dharwar South,23,Dharwad South,False
+S10,185,Haveri,23,Dharwar South,23,Dharwad South,False
+S10,186,Shirhatti,23,Dharwar South,23,Dharwad South,False
+S10,174,Dharwad Rural,24,Dharwar North,24,Dharwad North,False
+S10,175,Dharwad,24,Dharwar North,24,Dharwad North,False
+S10,176,Hubli,24,Dharwar North,24,Dharwad North,False
+S10,177,Hubli Rural,24,Dharwar North,24,Dharwad North,False
+S10,178,Kalghatgi,24,Dharwar North,24,Dharwad North,False
+S10,188,Gadag,24,Dharwar North,24,Dharwad North,False
+S10,190,Naragund,24,Dharwar North,24,Dharwad North,False
+S10,191,Navalgund,24,Dharwar North,24,Dharwad North,False
+S10,192,Ramdurg,25,Belgaum,25,Belgaum,False
+S10,193,Parasgad,25,Belgaum,25,Belgaum,False
+S10,194,Bailhongal,25,Belgaum,25,Belgaum,False
+S10,197,Belgaum,25,Belgaum,22,Kanara,True
+S10,198,Uchagaon,25,Belgaum,25,Belgaum,False
+S10,199,Bagewadi,25,Belgaum,25,Belgaum,False
+S10,200,Gokak,25,Belgaum,25,Belgaum,False
+S10,201,Arabhavi,25,Belgaum,25,Belgaum,False
+S10,202,Hukkeri,26,Chikkodi,26,Chikkodi,False
+S10,203,Sankeshwar,26,Chikkodi,48,Kolhapur,True
+S10,204,Nippani,26,Chikkodi,26,Chikkodi,False
+S10,205,Sadalga,26,Chikkodi,26,Chikkodi,False
+S10,206,Chikkodi,26,Chikkodi,26,Chikkodi,False
+S10,207,Raibag,26,Chikkodi,26,Chikkodi,False
+S10,208,Kagwad,26,Chikkodi,26,Chikkodi,False
+S10,209,Athani,26,Chikkodi,26,Chikkodi,False
+S10,189,Ron,27,Bagalkot,27,Bagalkot,False
+S10,210,Jamkhandi,27,Bagalkot,27,Bagalkot,False
+S10,211,Bilgi,27,Bagalkot,27,Bagalkot,False
+S10,212,Mudhol,27,Bagalkot,25,Belgaum,True
+S10,213,Bagalkot,27,Bagalkot,27,Bagalkot,False
+S10,214,Badami,27,Bagalkot,27,Bagalkot,False
+S10,215,Guledgud,27,Bagalkot,27,Bagalkot,False
+S10,216,Hungund,27,Bagalkot,27,Bagalkot,False
+S10,217,Muddebihal,28,Bijapur,28,Bijapur,False
+S10,218,Huvin-Hippargi,28,Bijapur,28,Bijapur,False
+S10,219,Basavana-Bagewadi,28,Bijapur,28,Bijapur,False
+S10,220,Tikota,28,Bijapur,28,Bijapur,False
+S10,221,Bijapur,28,Bijapur,28,Bijapur,False
+S10,222,Ballolli,28,Bijapur,28,Bijapur,False
+S10,223,Indi,28,Bijapur,28,Bijapur,False
+S10,224,Sindgi,28,Bijapur,28,Bijapur,False
+S11,1,Manjeswar,1,Kasaragod,1,Kasaragod,False
+S11,2,Kasaragod,1,Kasaragod,1,Kasaragod,False
+S11,3,Udma,1,Kasaragod,1,Kasaragod,False
+S11,4,Hosdrug,1,Kasaragod,1,Kasaragod,False
+S11,5,Trikkarpur,1,Kasaragod,1,Kasaragod,False
+S11,7,Payyannur,1,Kasaragod,1,Kasaragod,False
+S11,8,Taliparamba,1,Kasaragod,2,Cannanore,True
+S11,6,Irikkur,2,Cannanore,2,Cannanore,False
+S11,9,Azhicode,2,Cannanore,2,Cannanore,False
+S11,10,Cannanore,2,Cannanore,2,Cannanore,False
+S11,11,Edakkad,2,Cannanore,2,Cannanore,False
+S11,14,Kuthuparamba,2,Cannanore,2,Cannanore,False
+S11,15,Peravoor,2,Cannanore,2,Cannanore,False
+S11,16,North Wynad,2,Cannanore,4,Wayanad,True
+S11,12,Tellicherry,3,Badagara,3,Badagara,False
+S11,13,Peringalam,3,Badagara,3,Badagara,False
+S11,17,Badagara,3,Badagara,3,Badagara,False
+S11,18,Nadapuram,3,Badagara,3,Badagara,False
+S11,19,Meppayur,3,Badagara,3,Badagara,False
+S11,20,Quilandy,3,Badagara,0,,True
+S11,21,Perambra,3,Badagara,4,Kozikode,True
+S11,22,Balusseri,4,Calicut,4,Kozikode,False
+S11,23,Koduvally,4,Calicut,4,Kozikode,False
+S11,24,Calicut- I,4,Calicut,4,Kozikode,False
+S11,25,Calicut- II,4,Calicut,4,Kozikode,False
+S11,28,Thiruvambadi,4,Calicut,4,Wayanad,False
+S11,29,Kalpetta,4,Calicut,4,Wayanad,False
+S11,30,Sultan's Battery,4,Calicut,4,Wayanad,False
+S11,26,Beypore,5,Manjeri,4,Kozikode,True
+S11,27,Kunnamangalam,5,Manjeri,4,Kozikode,True
+S11,31,Wandoor,5,Manjeri,4,Wayanad,True
+S11,32,Nilambur,5,Manjeri,4,Wayanad,True
+S11,33,Manjeri,5,Manjeri,4,Wayanad,True
+S11,34,Malappuram,5,Manjeri,5,Malappuram,False
+S11,35,Kondotty,5,Manjeri,5,Malappuram,False
+S11,36,Tirurangadi,6,Ponnani,5,Malappuram,True
+S11,37,Tanur,6,Ponnani,6,Ponnani,False
+S11,38,Tirur,6,Ponnani,6,Ponnani,False
+S11,39,Ponnani,6,Ponnani,6,Ponnani,False
+S11,40,Kuttippuram,6,Ponnani,6,Ponnani,False
+S11,41,Mankada,6,Ponnani,5,Malappuram,True
+S11,42,Perinthalmanna,6,Ponnani,5,Malappuram,True
+S11,46,Sreekrishnapuram,7,Palghat,7,Palghat,False
+S11,47,Mannarkkad,7,Palghat,7,Palghat,False
+S11,48,Malampuzha,7,Palghat,7,Palghat,False
+S11,49,Palghat,7,Palghat,7,Palghat,False
+S11,50,Chittur,7,Palghat,8,Alathur(SC),True
+S11,51,Kollengode,7,Palghat,8,Alathur(SC),True
+S11,53,Alathur,7,Palghat,8,Alathur(SC),True
+S11,43,Thrithala,8,Ottapalam,6,Ponnani,True
+S11,44,Pattambi,8,Ottapalam,7,Palghat,True
+S11,45,Ottapalam,8,Ottapalam,7,Palghat,True
+S11,52,Coyalmannam,8,Ottapalam,8,Alathur(SC),False
+S11,54,Chelakara,8,Ottapalam,8,Alathur(SC),False
+S11,55,Wadakkancherry,8,Ottapalam,8,Alathur(SC),False
+S11,56,Kunnamkulam,8,Ottapalam,8,Alathur(SC),False
+S11,57,Cherpu,9,Trichur,9,Trichur,False
+S11,58,Trichur,9,Trichur,9,Trichur,False
+S11,59,Ollur,9,Trichur,9,Trichur,False
+S11,60,Kodakara,9,Trichur,9,Trichur,False
+S11,64,Manalur,9,Trichur,9,Trichur,False
+S11,65,Guruvayoor,9,Trichur,9,Trichur,False
+S11,66,Nattika,9,Trichur,9,Trichur,False
+S11,61,Chalakudi,10,Mukundapuram,10,Chalakudy,False
+S11,62,Mala,10,Mukundapuram,10,Chalakudy,False
+S11,63,Irinjalakuda,10,Mukundapuram,9,Trichur,True
+S11,67,Kodungallur,10,Mukundapuram,10,Chalakudy,False
+S11,68,Ankamali,10,Mukundapuram,10,Chalakudy,False
+S11,69,Vadakkekara,10,Mukundapuram,11,Ernakulam,True
+S11,77,Perumbavoor,10,Mukundapuram,10,Chalakudy,False
+S11,70,Parur,11,Ernakulam,11,Ernakulam,False
+S11,71,Narakal,11,Ernakulam,11,Ernakulam,False
+S11,72,Ernakulam,11,Ernakulam,11,Ernakulam,False
+S11,73,Mattancherry,11,Ernakulam,0,,True
+S11,74,Palluruthy,11,Ernakulam,11,Ernakulam,False
+S11,75,Thrippunithura,11,Ernakulam,11,Ernakulam,False
+S11,76,Alwaye,11,Ernakulam,11,Ernakulam,False
+S11,78,Kunnathunad,12,Muvattupuzha,14,Idukki,True
+S11,79,Piravom,12,Muvattupuzha,13,Kottayam,True
+S11,80,Muvattupuzha,12,Muvattupuzha,13,Kottayam,True
+S11,81,Kothamangalam,12,Muvattupuzha,14,Idukki,True
+S11,87,Kanjirappally,12,Muvattupuzha,17,Pathanamthitta,True
+S11,93,Poonjar,12,Muvattupuzha,17,Pathanamthitta,True
+S11,94,Palai,12,Muvattupuzha,13,Kottayam,True
+S11,88,Vazhoor,13,Kottayam,17,Pathanamthitta,True
+S11,89,Changanacherry,13,Kottayam,17,Mavelikkara,True
+S11,90,Kottayam,13,Kottayam,13,Kottayam,False
+S11,91,Ettumanoor,13,Kottayam,13,Kottayam,False
+S11,92,Puthuppally,13,Kottayam,13,Kottayam,False
+S11,95,Kaduthuruthy,13,Kottayam,13,Kottayam,False
+S11,96,Vaikom,13,Kottayam,13,Kottayam,False
+S11,82,Thodupuzha,14,Idukki,14,Idukki,False
+S11,83,Devicolam,14,Idukki,14,Idukki,False
+S11,84,Idukki,14,Idukki,14,Idukki,False
+S11,85,Udumbanchola,14,Idukki,14,Idukki,False
+S11,86,Peermade,14,Idukki,14,Idukki,False
+S11,111,Ranni,14,Idukki,17,Pathanamthitta,True
+S11,112,Pathanamthitta,14,Idukki,17,Pathanamthitta,True
+S11,97,Aroor,15,Alleppey,15,Alleppey,False
+S11,98,Sherthalai,15,Alleppey,15,Alleppey,False
+S11,99,Mararikulam,15,Alleppey,15,Alleppey,False
+S11,100,Alleppey,15,Alleppey,0,,True
+S11,101,Ambalapuzha,15,Alleppey,0,,True
+S11,102,Kuttanad,15,Alleppey,17,Mavelikkara,True
+S11,103,Haripad,15,Alleppey,15,Alleppey,False
+S11,104,Kayamkulam,16,Mavelikara,15,Alleppey,True
+S11,105,Thiruvalla,16,Mavelikara,17,Pathanamthitta,True
+S11,106,Kallooppara,16,Mavelikara,17,Pathanamthitta,True
+S11,107,Aranmula,16,Mavelikara,17,Pathanamthitta,True
+S11,108,Chengannur,16,Mavelikara,17,Mavelikkara,True
+S11,109,Mavelikara,16,Mavelikara,17,Mavelikkara,True
+S11,110,Pandalam,16,Mavelikara,17,Mavelikkara,True
+S11,113,Konni,17,Adoor,17,Pathanamthitta,False
+S11,114,Pathanapuram,17,Adoor,17,Kollam,False
+S11,115,Punaloor,17,Adoor,17,Kollam,False
+S11,116,Chadayamangalam,17,Adoor,17,Kollam,False
+S11,117,Kottarakara,17,Adoor,17,Mavelikkara,False
+S11,118,Neduvathur,17,Adoor,17,Mavelikkara,False
+S11,119,Adoor,17,Adoor,17,Pathanamthitta,False
+S11,120,Kunnathur,18,Quilon,17,Mavelikkara,True
+S11,121,Karunagapally,18,Quilon,15,Alleppey,True
+S11,122,Chavara,18,Quilon,17,Kollam,True
+S11,123,Kundara,18,Quilon,17,Mavelikkara,True
+S11,124,Quilon,18,Quilon,17,Kollam,True
+S11,125,Eravipuram,18,Quilon,17,Kollam,True
+S11,126,Chathanoor,18,Quilon,17,Kollam,True
+S11,127,Varkala,19,Chirayinkil,19,Attingal,False
+S11,128,Attingal,19,Chirayinkil,19,Attingal,False
+S11,129,Kilimanoor,19,Chirayinkil,19,Attingal,False
+S11,130,Vamanapuram,19,Chirayinkil,19,Attingal,False
+S11,131,Ariyanad,19,Chirayinkil,19,Attingal,False
+S11,132,Nedumangad,19,Chirayinkil,19,Attingal,False
+S11,133,Kazhakuttam,19,Chirayinkil,19,Attingal,False
+S11,134,Trivandrum North,20,Trivandrum,20,Trivandrum,False
+S11,135,Trivandrum West,20,Trivandrum,20,Trivandrum,False
+S11,136,Trivandrum East,20,Trivandrum,20,Trivandrum,False
+S11,137,Nemom,20,Trivandrum,19,Attingal,True
+S11,138,Kovalam,20,Trivandrum,20,Trivandrum,False
+S11,139,Neyyattinkara,20,Trivandrum,20,Trivandrum,False
+S11,140,Parassala,20,Trivandrum,20,Trivandrum,False
+S13,1,Sawantwadi,1,Rajapur,1,Rajapur,False
+S13,2,Vengurla,1,Rajapur,1,Rajapur,False
+S13,3,Malvan,1,Rajapur,1,Rajapur,False
+S13,4,Devgad,1,Rajapur,1,Rajapur,False
+S13,5,Rajapur,1,Rajapur,1,Rajapur,False
+S13,7,Sangameshwar,1,Rajapur,1,Rajapur,False
+S13,6,Ratnagiri,2,Ratnagiri,2,Ratnagiri,False
+S13,8,Guhagar,2,Ratnagiri,2,Ratnagiri,False
+S13,9,Chiplun,2,Ratnagiri,2,Ratnagiri,False
+S13,10,Khed,2,Ratnagiri,2,Ratnagiri,False
+S13,11,Dapoli,2,Ratnagiri,2,Ratnagiri,False
+S13,12,Mahad,2,Ratnagiri,2,Ratnagiri,False
+S13,13,Shriwardhan,3,Kolaba,3,Kolaba,False
+S13,14,Mangaon,3,Kolaba,3,Kolaba,False
+S13,15,Pen,3,Kolaba,3,Kolaba,False
+S13,16,Alibag,3,Kolaba,3,Kolaba,False
+S13,17,Panvel,3,Kolaba,3,Kolaba,False
+S13,18,Khalapur,3,Kolaba,3,Kolaba,False
+S13,19,Colaba,4,Bombay South,4,Mumbai South,False
+S13,20,Umarkhadi,4,Bombay South,4,Mumbai South,False
+S13,21,Mubadevi,4,Bombay South,4,Mumbai South,False
+S13,22,Khetwadi,4,Bombay South,5,Mumbai South Central,True
+S13,23,Opera House,4,Bombay South,0,,True
+S13,24,Malbar Hill,4,Bombay South,5,Mumbai South Central,True
+S13,25,Chinchpokli,5,Bombay South Central,6,Mumbai North Central,True
+S13,26,Nagpada,5,Bombay South Central,5,Mumbai South Central,False
+S13,27,Mazgaon,5,Bombay South Central,6,Mumbai North Central,True
+S13,28,Parel,5,Bombay South Central,6,Mumbai North Central,True
+S13,29,Shivadi,5,Bombay South Central,6,Mumbai North Central,True
+S13,30,Worli,5,Bombay South Central,8,Mumbai North West,True
+S13,31,Naigaum,6,Bombay North Central,8,Mumbai North West,True
+S13,32,Dadar,6,Bombay North Central,8,Mumbai North West,True
+S13,33,Matunga,6,Bombay North Central,8,Mumbai North West,True
+S13,34,Mahim,6,Bombay North Central,8,Mumbai North West,True
+S13,35,Dharavi,6,Bombay North Central,8,Mumbai North West,True
+S13,48,Nehrunagar,6,Bombay North Central,8,Mumbai North West,True
+S13,46,Trombay,7,Bombay North East,7,Mumbai North East,False
+S13,47,Chembur,7,Bombay North East,8,Mumbai North West,True
+S13,49,Kurla,7,Bombay North East,9,Mumbai North,True
+S13,50,Ghatkopar,7,Bombay North East,9,Mumbai North,True
+S13,51,Bhandup,7,Bombay North East,9,Mumbai North,True
+S13,52,Mulund,7,Bombay North East,9,Mumbai North,True
+S13,36,Vandre,8,Bombay North West,7,Mumbai North East,True
+S13,37,Kherwadi,8,Bombay North West,7,Mumbai North East,True
+S13,38,Vileparle,8,Bombay North West,7,Mumbai North East,True
+S13,39,Amboli,8,Bombay North West,8,Mumbai North West,False
+S13,40,Santacruz,8,Bombay North West,7,Mumbai North East,True
+S13,41,Andheri,8,Bombay North West,7,Mumbai North East,True
+S13,42,Goregaon,9,Bombay North,8,Mumbai North West,True
+S13,43,Malad,9,Bombay North,8,Mumbai North West,True
+S13,44,Kandivali,9,Bombay North,8,Mumbai North West,True
+S13,45,Borivali,9,Bombay North,9,Mumbai North,False
+S13,61,Vasai,9,Bombay North,10,Thane,True
+S13,62,Palghar,9,Bombay North,10,Thane,True
+S13,53,Thane,10,Thana,10,Thane,False
+S13,54,Belapur,10,Thana,10,Thane,False
+S13,55,Ulhasnagar,10,Thana,10,Thane,False
+S13,56,Ambernath,10,Thana,10,Thane,False
+S13,57,Kalyan,10,Thana,10,Thane,False
+S13,58,Murbad,10,Thana,10,Thane,False
+S13,59,Wada,11,Dahanu,11,Dahanu,False
+S13,60,Bhiwandi,11,Dahanu,11,Dahanu,False
+S13,63,Dahanu,11,Dahanu,11,Dahanu,False
+S13,64,Jawhar,11,Dahanu,11,Dahanu,False
+S13,65,Shahapur,11,Dahanu,11,Dahanu,False
+S13,66,Igatpuri,11,Dahanu,11,Dahanu,False
+S13,67,Nashik,12,Nasik,12,Nashik,False
+S13,68,Deolali,12,Nasik,12,Nashik,False
+S13,69,Sinnar,12,Nasik,12,Nashik,False
+S13,70,Niphad,12,Nasik,12,Nashik,False
+S13,71,Yevla,12,Nasik,12,Nashik,False
+S13,239,Nagar-Akola,12,Nasik,12,Nashik,False
+S13,72,Nandgaon,13,Malegaon,13,Malegaon,False
+S13,73,Malegaon,13,Malegaon,13,Malegaon,False
+S13,74,Dabhadi,13,Malegaon,13,Malegaon,False
+S13,75,Chandwad,13,Malegaon,13,Malegaon,False
+S13,76,Dindori,13,Malegaon,13,Malegaon,False
+S13,77,Surgana,13,Malegaon,13,Malegaon,False
+S13,78,Kalvan,14,Dhulia,14,Dhule,False
+S13,79,Baglan,14,Dhulia,14,Dhule,False
+S13,80,Sakri,14,Dhulia,15,Nandurbar,True
+S13,87,Sinkheda,14,Dhulia,14,Dhule,False
+S13,88,Kusumba,14,Dhulia,14,Dhule,False
+S13,89,Dhule,14,Dhulia,14,Dhule,False
+S13,81,Nawapur,15,Nandurbar,15,Nandurbar,False
+S13,82,Nandurbar,15,Nandurbar,15,Nandurbar,False
+S13,83,Talode,15,Nandurbar,15,Nandurbar,False
+S13,84,Akrani,15,Nandurbar,15,Nandurbar,False
+S13,85,Shahade,15,Nandurbar,15,Nandurbar,False
+S13,86,Shirpur,15,Nandurbar,15,Nandurbar,False
+S13,90,Chalisgaon,16,Erandol,16,Erandol,False
+S13,91,Parola,16,Erandol,16,Erandol,False
+S13,92,Amalner,16,Erandol,16,Erandol,False
+S13,93,Chopda,16,Erandol,16,Erandol,False
+S13,94,Erandol,16,Erandol,16,Erandol,False
+S13,96,Pachora,16,Erandol,33,Aurangabad,True
+S13,95,Jalgaon,17,Jalgaon,17,Jalgaon,False
+S13,97,Jamner,17,Jalgaon,17,Jalgaon,False
+S13,98,Bhusawal,17,Jalgaon,17,Jalgaon,False
+S13,99,Yaval,17,Jalgaon,17,Jalgaon,False
+S13,100,Raver,17,Jalgaon,17,Jalgaon,False
+S13,101,Edlabad,17,Jalgaon,18,Buldhana,True
+S13,102,Malkapur,18,Buldhana,18,Buldhana,False
+S13,103,Buldhana,18,Buldhana,18,Buldhana,False
+S13,104,Chikhli,18,Buldhana,18,Buldhana,False
+S13,105,Sindkhedraja,18,Buldhana,18,Buldhana,False
+S13,106,Mehkar,18,Buldhana,18,Buldhana,False
+S13,108,Jalamb,18,Buldhana,18,Buldhana,False
+S13,107,Khamgaon,19,Akola,19,Akola,False
+S13,109,Akot,19,Akola,19,Akola,False
+S13,110,Borgaon Manju,19,Akola,19,Akola,False
+S13,111,Akola,19,Akola,19,Akola,False
+S13,112,Balapur,19,Akola,19,Akola,False
+S13,116,Murtajapur,19,Akola,19,Akola,False
+S13,113,Medshi,20,Washim,20,Washim,False
+S13,114,Washim,20,Washim,29,Hingoli,True
+S13,115,Mangrulpir,20,Washim,20,Washim,False
+S13,117,Karanja,20,Washim,20,Washim,False
+S13,166,Pusad,20,Washim,20,Washim,False
+S13,167,Umarkhed,20,Washim,20,Washim,False
+S13,118,Daryapur,21,Amravati,21,Amravati,False
+S13,119,Melghat,21,Amravati,21,Amravati,False
+S13,120,Achalpur,21,Amravati,21,Amravati,False
+S13,123,Walgaon,21,Amravati,21,Amravati,False
+S13,124,Amravati,21,Amravati,27,Wardha,True
+S13,125,Badnera,21,Amravati,21,Amravati,False
+S13,121,Morshi,22,Ramtek,22,Ramtek,False
+S13,131,Umred,22,Ramtek,22,Ramtek,False
+S13,138,Kalmeshwar,22,Ramtek,22,Ramtek,False
+S13,139,Katol,22,Ramtek,22,Ramtek,False
+S13,140,Savner,22,Ramtek,22,Ramtek,False
+S13,141,Ramtek,22,Ramtek,22,Ramtek,False
+S13,132,Kamptee,23,Nagpur,23,Nagpur,False
+S13,133,Nagpur North,23,Nagpur,23,Nagpur,False
+S13,134,Nagpur East,23,Nagpur,23,Nagpur,False
+S13,135,Nagpur South,23,Nagpur,23,Nagpur,False
+S13,136,Nagpur Central,23,Nagpur,23,Nagpur,False
+S13,137,Nagpur West,23,Nagpur,23,Nagpur,False
+S13,142,Tumsar,24,Bhandara,24,Bhandara,False
+S13,143,Bhandara,24,Bhandara,24,Bhandara,False
+S13,145,Tirora,24,Bhandara,24,Bhandara,False
+S13,146,Gondia,24,Bhandara,24,Bhandara,False
+S13,147,Goregaon,24,Bhandara,24,Bhandara,False
+S13,148,Amgaon,24,Bhandara,24,Bhandara,False
+S13,144,Adyar,25,Chimur,25,Chimur,False
+S13,149,Sakoli,25,Chimur,25,Chimur,False
+S13,150,Lakhandur,25,Chimur,25,Chimur,False
+S13,151,Armori,25,Chimur,25,Chimur,False
+S13,157,Brahmapuri,25,Chimur,25,Chimur,False
+S13,158,Chimur,25,Chimur,25,Chimur,False
+S13,152,Gadchiroli,26,Chandrapur,26,Chandrapur,False
+S13,153,Sironcha,26,Chandrapur,26,Chandrapur,False
+S13,154,Rajura,26,Chandrapur,26,Chandrapur,False
+S13,155,Chandrapur,26,Chandrapur,26,Chandrapur,False
+S13,156,Saoli,26,Chandrapur,26,Chandrapur,False
+S13,159,Bhadrawati,26,Chandrapur,26,Chandrapur,False
+S13,122,Teosa,27,Wardha,27,Wardha,False
+S13,126,Chandur,27,Wardha,27,Wardha,False
+S13,127,Arvi,27,Wardha,27,Wardha,False
+S13,128,Pulgaon,27,Wardha,27,Wardha,False
+S13,129,Wardha,27,Wardha,27,Wardha,False
+S13,130,Hinganghat,27,Wardha,27,Wardha,False
+S13,160,Wani,28,Yeotmal,28,Yavatmal,False
+S13,161,Ralegaon,28,Yeotmal,28,Yavatmal,False
+S13,162,Kelapur,28,Yeotmal,28,Yavatmal,False
+S13,163,Yavatmal,28,Yeotmal,28,Yavatmal,False
+S13,164,Darwha,28,Yeotmal,28,Yavatmal,False
+S13,165,Digras,28,Yeotmal,28,Yavatmal,False
+S13,168,Kinwat,29,Hingoli,20,Washim,True
+S13,169,Hadgaon,29,Hingoli,29,Hingoli,False
+S13,172,Bhokar,29,Hingoli,29,Hingoli,False
+S13,179,Basmath,29,Hingoli,29,Hingoli,False
+S13,180,Kalamnuri,29,Hingoli,29,Hingoli,False
+S13,181,Hingoli,29,Hingoli,29,Hingoli,False
+S13,170,Nanded,30,Nanded,30,Nanded,False
+S13,171,Mudkhed,30,Nanded,30,Nanded,False
+S13,173,Biloli,30,Nanded,30,Nanded,False
+S13,174,Mukhed,30,Nanded,30,Nanded,False
+S13,175,Kandhar,30,Nanded,30,Nanded,False
+S13,203,Ahmedpur,30,Nanded,30,Nanded,False
+S13,176,Gangakhed,31,Parbhani,31,Parbhani,False
+S13,177,Singnapur,31,Parbhani,31,Parbhani,False
+S13,178,Parbhani,31,Parbhani,31,Parbhani,False
+S13,182,Jintur,31,Parbhani,31,Parbhani,False
+S13,183,Pathri,31,Parbhani,31,Parbhani,False
+S13,184,Partur,31,Parbhani,31,Parbhani,False
+S13,185,Ambad,32,Jalna,32,Jalna,False
+S13,186,Jalna,32,Jalna,32,Jalna,False
+S13,187,Badnapur,32,Jalna,32,Jalna,False
+S13,188,Bhokardan,32,Jalna,32,Jalna,False
+S13,189,Sillod,32,Jalna,32,Jalna,False
+S13,196,Georai,32,Jalna,32,Jalna,False
+S13,190,Kannad,33,Aurangabad,33,Aurangabad,False
+S13,191,Vaijapur,33,Aurangabad,33,Aurangabad,False
+S13,192,Gangapur,33,Aurangabad,33,Aurangabad,False
+S13,193,Aurangabad West,33,Aurangabad,33,Aurangabad,False
+S13,194,Aurangabad East,33,Aurangabad,33,Aurangabad,False
+S13,195,Paithan,33,Aurangabad,33,Aurangabad,False
+S13,197,Manjlegaon,34,Bhir,34,Beed,False
+S13,198,Beed,34,Bhir,34,Beed,False
+S13,199,Ashti,34,Bhir,34,Beed,False
+S13,200,Chausala,34,Bhir,34,Beed,False
+S13,201,Kaij,34,Bhir,34,Beed,False
+S13,202,Renapur,34,Bhir,34,Beed,False
+S13,204,Udgir,35,Latur,35,Latur,False
+S13,205,Her,35,Latur,35,Latur,False
+S13,206,Latur,35,Latur,35,Latur,False
+S13,210,Ausa,35,Latur,35,Latur,False
+S13,211,Nilanga,35,Latur,35,Latur,False
+S13,212,Omerga,35,Latur,35,Latur,False
+S13,207,Kalamb,36,Osmanabad,36,Osmanabad,False
+S13,208,Paranda,36,Osmanabad,36,Osmanabad,False
+S13,209,Osmanabad,36,Osmanabad,36,Osmanabad,False
+S13,213,Tuljapur,36,Osmanabad,36,Osmanabad,False
+S13,221,Barshi,36,Osmanabad,36,Osmanabad,False
+S13,226,Karmala,36,Osmanabad,36,Osmanabad,False
+S13,214,Akkalkot,37,Sholapur,37,Solapur,False
+S13,215,South Solapur,37,Sholapur,37,Solapur,False
+S13,216,Solapur City South,37,Sholapur,37,Solapur,False
+S13,217,Solapur City North,37,Sholapur,37,Solapur,False
+S13,218,North Solapur,37,Sholapur,37,Solapur,False
+S13,219,Mangalvedhe,37,Sholapur,37,Solapur,False
+S13,220,Mohol,38,Pandharpur,38,Pandharpur,False
+S13,222,Madha,38,Pandharpur,38,Pandharpur,False
+S13,223,Pandharpur,38,Pandharpur,38,Pandharpur,False
+S13,224,Sangole,38,Pandharpur,38,Pandharpur,False
+S13,225,Malshiras,38,Pandharpur,38,Pandharpur,False
+S13,274,Khanapur Atpadi,38,Pandharpur,38,Pandharpur,False
+S13,227,Karjat,39,Ahmednagar,36,Osmanabad,True
+S13,228,Shrigonda,39,Ahmednagar,39,Ahmednagar,False
+S13,229,Ahmednagar South,39,Ahmednagar,39,Ahmednagar,False
+S13,230,Ahmednagar North,39,Ahmednagar,39,Ahmednagar,False
+S13,231,Pathardi,39,Ahmednagar,39,Ahmednagar,False
+S13,232,Sheogaon,39,Ahmednagar,39,Ahmednagar,False
+S13,233,Shrirampur,40,Kopargaon,40,Kopargaon,False
+S13,234,Shirdi,40,Kopargaon,40,Kopargaon,False
+S13,235,Kopargaon,40,Kopargaon,40,Kopargaon,False
+S13,236,Rahuri,40,Kopargaon,40,Kopargaon,False
+S13,237,Parner,40,Kopargaon,40,Kopargaon,False
+S13,238,Sangamner,40,Kopargaon,40,Kopargaon,False
+S13,240,Junnar,41,Khed,41,Khed,False
+S13,241,Ambegaon,41,Khed,41,Khed,False
+S13,242,Khed-Alandi,41,Khed,41,Khed,False
+S13,243,Maval,41,Khed,41,Khed,False
+S13,244,Mulshi,41,Khed,41,Khed,False
+S13,257,Bhor,41,Khed,41,Khed,False
+S13,246,Bopodi,42,Poona,42,Pune,False
+S13,247,Shivajinagar,42,Poona,41,Khed,True
+S13,248,Parvati,42,Poona,42,Pune,False
+S13,249,Kasba Peth,42,Poona,42,Pune,False
+S13,250,Bhavani Peth,42,Poona,42,Pune,False
+S13,251,Pune Cantonment,42,Poona,43,Baramati,True
+S13,245,Haveli,43,Baramati,42,Pune,True
+S13,252,Shirur,43,Baramati,43,Baramati,False
+S13,253,Daund,43,Baramati,43,Baramati,False
+S13,254,Indapur,43,Baramati,43,Baramati,False
+S13,255,Baramati,43,Baramati,43,Baramati,False
+S13,256,Purandhar,43,Baramati,43,Baramati,False
+S13,258,Phaltan,44,Satara,44,Satara,False
+S13,259,Man,44,Satara,44,Satara,False
+S13,260,Khatav,44,Satara,44,Satara,False
+S13,261,Koregaon,44,Satara,44,Satara,False
+S13,262,Wai,44,Satara,44,Satara,False
+S13,264,Satara,44,Satara,44,Satara,False
+S13,263,Jaoli,45,Karad,45,Karad,False
+S13,265,Patan,45,Karad,45,Karad,False
+S13,266,Karad North,45,Karad,45,Karad,False
+S13,267,Karad South,45,Karad,45,Karad,False
+S13,268,Shirala,45,Karad,47,Ichalkaranji,True
+S13,269,Walva,45,Karad,45,Karad,False
+S13,270,Bhilwadi Wangi,46,Sangli,46,Sangli,False
+S13,271,Sangli,46,Sangli,47,Ichalkaranji,True
+S13,272,Miraj,46,Sangli,47,Ichalkaranji,True
+S13,273,Tasgaon,46,Sangli,46,Sangli,False
+S13,275,Kavathe Mahankal,46,Sangli,46,Sangli,False
+S13,276,Jat,46,Sangli,46,Sangli,False
+S13,277,Shirol,47,Ichalkaranji,47,Ichalkaranji,False
+S13,278,Ichalkaranji,47,Ichalkaranji,26,Chikkodi,True
+S13,279,Vadgaon,47,Ichalkaranji,48,Kolhapur,True
+S13,280,Shahuwadi,47,Ichalkaranji,47,Ichalkaranji,False
+S13,281,Panhala,47,Ichalkaranji,47,Ichalkaranji,False
+S13,283,Radhanagari,47,Ichalkaranji,47,Ichalkaranji,False
+S13,282,Sangrul,48,Kolhapur,48,Kolhapur,False
+S13,284,Kolhapur,48,Kolhapur,48,Kolhapur,False
+S13,285,Karvir,48,Kolhapur,48,Kolhapur,False
+S13,286,Kagal,48,Kolhapur,48,Kolhapur,False
+S13,287,Gadhinglaj,48,Kolhapur,48,Kolhapur,False
+S13,288,Chandgad,48,Kolhapur,48,Kolhapur,False
+S14,1,Khundrakpam,1,Inner Manipur,1,Inner Manipur,False
+S14,2,Heingang,1,Inner Manipur,2,Outer Manipur,True
+S14,3,Khurai,1,Inner Manipur,1,Inner Manipur,False
+S14,4,Khetrigao,1,Inner Manipur,1,Inner Manipur,False
+S14,5,Thongju,1,Inner Manipur,1,Inner Manipur,False
+S14,6,Keirao,1,Inner Manipur,1,Inner Manipur,False
+S14,7,Andro,1,Inner Manipur,1,Inner Manipur,False
+S14,8,Lamlai,1,Inner Manipur,1,Inner Manipur,False
+S14,9,Thangmeiband,1,Inner Manipur,2,Outer Manipur,True
+S14,10,Uripok,1,Inner Manipur,1,Inner Manipur,False
+S14,11,Sagolband,1,Inner Manipur,1,Inner Manipur,False
+S14,12,Keisamthong,1,Inner Manipur,1,Inner Manipur,False
+S14,13,Singjamei,1,Inner Manipur,1,Inner Manipur,False
+S14,14,Yaiskul,1,Inner Manipur,1,Inner Manipur,False
+S14,15,Wangkhei,1,Inner Manipur,1,Inner Manipur,False
+S14,16,Sekmai,1,Inner Manipur,1,Inner Manipur,False
+S14,17,Lamsang,1,Inner Manipur,1,Inner Manipur,False
+S14,18,Konthoujam,1,Inner Manipur,1,Inner Manipur,False
+S14,19,Patsoi,1,Inner Manipur,1,Inner Manipur,False
+S14,20,langthabal,1,Inner Manipur,1,Inner Manipur,False
+S14,21,Naoriya Pakhanglakpa,1,Inner Manipur,1,Inner Manipur,False
+S14,22,Wangoi,1,Inner Manipur,1,Inner Manipur,False
+S14,23,Mayang Imphal,1,Inner Manipur,1,Inner Manipur,False
+S14,24,Nambol,1,Inner Manipur,1,Inner Manipur,False
+S14,25,Oinam,1,Inner Manipur,1,Inner Manipur,False
+S14,26,Bishenpur,1,Inner Manipur,1,Inner Manipur,False
+S14,27,Moirang,1,Inner Manipur,1,Inner Manipur,False
+S14,28,Thanga,1,Inner Manipur,1,Inner Manipur,False
+S14,29,Kumbi,1,Inner Manipur,1,Inner Manipur,False
+S14,30,Lilong,1,Inner Manipur,2,Outer Manipur,True
+S14,31,Thoubal,1,Inner Manipur,2,Outer Manipur,True
+S14,32,Wangkhem,1,Inner Manipur,2,Outer Manipur,True
+S14,33,Heirok,2,Outer Manipur,2,Outer Manipur,False
+S14,34,Wangjing Tentha,2,Outer Manipur,2,Outer Manipur,False
+S14,35,Khangabo,2,Outer Manipur,2,Outer Manipur,False
+S14,36,Wabgai,2,Outer Manipur,2,Outer Manipur,False
+S14,37,Kakching,2,Outer Manipur,2,Outer Manipur,False
+S14,38,Hiyanglam,2,Outer Manipur,2,Outer Manipur,False
+S14,39,Sugnoo,2,Outer Manipur,2,Outer Manipur,False
+S14,40,Jiribam,2,Outer Manipur,2,Outer Manipur,False
+S14,41,Chandel,2,Outer Manipur,2,Outer Manipur,False
+S14,42,Tengnoupal,2,Outer Manipur,2,Outer Manipur,False
+S14,43,Phungyar,2,Outer Manipur,2,Outer Manipur,False
+S14,44,Ukhrul,2,Outer Manipur,2,Outer Manipur,False
+S14,45,Chingai,2,Outer Manipur,2,Outer Manipur,False
+S14,46,Saikul,2,Outer Manipur,1,Inner Manipur,True
+S14,47,Karong,2,Outer Manipur,2,Outer Manipur,False
+S14,48,Mao,2,Outer Manipur,2,Outer Manipur,False
+S14,49,Tadubi,2,Outer Manipur,2,Outer Manipur,False
+S14,50,Kangpokpi,2,Outer Manipur,2,Outer Manipur,False
+S14,51,Saitu,2,Outer Manipur,2,Outer Manipur,False
+S14,52,Tamei,2,Outer Manipur,2,Outer Manipur,False
+S14,53,Tamenglong,2,Outer Manipur,2,Outer Manipur,False
+S14,54,Nungba,2,Outer Manipur,2,Outer Manipur,False
+S14,55,Tipaimukh,2,Outer Manipur,2,Outer Manipur,False
+S14,56,Thanlon,2,Outer Manipur,2,Outer Manipur,False
+S14,57,Henglep,2,Outer Manipur,2,Outer Manipur,False
+S14,58,Churachandpur,2,Outer Manipur,2,Outer Manipur,False
+S14,59,Saikot,2,Outer Manipur,2,Outer Manipur,False
+S14,60,Singhat,2,Outer Manipur,2,Outer Manipur,False
+S15,1,War-Jaintia,1,Shillong,1,Shillong,False
+S15,2,Rymbai,1,Shillong,1,Shillong,False
+S15,3,Sutnga-Shangpung,1,Shillong,1,Shillong,False
+S15,4,Raliang,1,Shillong,1,Shillong,False
+S15,5,Nartiang,1,Shillong,1,Shillong,False
+S15,6,Nongbah-Wahiajer,1,Shillong,1,Shillong,False
+S15,7,Jowai,1,Shillong,1,Shillong,False
+S15,8,Mawhati,1,Shillong,1,Shillong,False
+S15,9,Umroi,1,Shillong,1,Shillong,False
+S15,10,Nongpoh,1,Shillong,1,Shillong,False
+S15,11,Jirang,1,Shillong,1,Shillong,False
+S15,12,Mairang,1,Shillong,1,Shillong,False
+S15,13,Nongspung,1,Shillong,1,Shillong,False
+S15,14,Sohiong,1,Shillong,1,Shillong,False
+S15,15,Mylliem,1,Shillong,1,Shillong,False
+S15,16,Malki-Nongthymmai,1,Shillong,1,Shillong,False
+S15,17,Laitumkharah,1,Shillong,1,Shillong,False
+S15,18,Pynthorumkhrah,1,Shillong,1,Shillong,False
+S15,19,Jaiaw,1,Shillong,1,Shillong,False
+S15,20,Mawkhar,1,Shillong,1,Shillong,False
+S15,21,Mawprem,1,Shillong,1,Shillong,False
+S15,22,Laban,1,Shillong,1,Shillong,False
+S15,23,Mawlai,1,Shillong,1,Shillong,False
+S15,24,Sohryngkham,1,Shillong,1,Shillong,False
+S15,25,Dienglieng,1,Shillong,1,Shillong,False
+S15,26,Nongkrem,1,Shillong,1,Shillong,False
+S15,27,Lyngkyrdem,1,Shillong,1,Shillong,False
+S15,28,Nongshken,1,Shillong,1,Shillong,False
+S15,29,Sohra,1,Shillong,1,Shillong,False
+S15,30,Shella,1,Shillong,1,Shillong,False
+S15,31,Mawsynram,1,Shillong,1,Shillong,False
+S15,32,Mawkyrwat,1,Shillong,1,Shillong,False
+S15,33,Pariong,1,Shillong,1,Shillong,False
+S15,34,Nongstoin,1,Shillong,1,Shillong,False
+S15,35,Langrin,1,Shillong,1,Shillong,False
+S15,36,Mawthengkut,1,Shillong,1,Shillong,False
+S15,37,Baghmara,2,Tura,2,Tura,False
+S15,38,Rongrenggiri,2,Tura,2,Tura,False
+S15,39,Rongjeng,2,Tura,2,Tura,False
+S15,40,Kharkutta,2,Tura,2,Tura,False
+S15,41,Mendipathar,2,Tura,2,Tura,False
+S15,42,Resubelpara,2,Tura,2,Tura,False
+S15,43,Songsak,2,Tura,2,Tura,False
+S15,44,Bajengdoba,2,Tura,2,Tura,False
+S15,45,Tikrikilla,2,Tura,2,Tura,False
+S15,46,Dadenggiri,2,Tura,2,Tura,False
+S15,47,Rongchugiri,2,Tura,2,Tura,False
+S15,48,Phulbari,2,Tura,2,Tura,False
+S15,49,Rajabala,2,Tura,2,Tura,False
+S15,50,Selsella,2,Tura,2,Tura,False
+S15,51,Rongram,2,Tura,2,Tura,False
+S15,52,Tura,2,Tura,2,Tura,False
+S15,53,Chokpot,2,Tura,2,Tura,False
+S15,54,Kherapara,2,Tura,2,Tura,False
+S15,55,Dalu,2,Tura,2,Tura,False
+S15,56,Dalamgiri,2,Tura,2,Tura,False
+S15,57,Rangsakona,2,Tura,2,Tura,False
+S15,58,Ampatigiri,2,Tura,2,Tura,False
+S15,59,Salmanpura,2,Tura,2,Tura,False
+S15,60,Mahendraganj,2,Tura,2,Tura,False
+S18,2,Jashipur,1,Mayurbhanj,1,Mayurbhanj,False
+S18,3,Bahalda,1,Mayurbhanj,1,Mayurbhanj,False
+S18,4,Rairangpur,1,Mayurbhanj,1,Mayurbhanj,False
+S18,5,Bangriposi,1,Mayurbhanj,1,Mayurbhanj,False
+S18,6,Kuliana,1,Mayurbhanj,1,Mayurbhanj,False
+S18,7,Baripada,1,Mayurbhanj,1,Mayurbhanj,False
+S18,10,Udala,1,Mayurbhanj,1,Mayurbhanj,False
+S18,8,Baisinga,2,Balasore,2,Balasore,False
+S18,9,Khunta,2,Balasore,2,Balasore,False
+S18,11,Bhograi,2,Balasore,2,Balasore,False
+S18,12,Jaleswar,2,Balasore,2,Balasore,False
+S18,13,Basta,2,Balasore,2,Balasore,False
+S18,14,Balasore,2,Balasore,2,Balasore,False
+S18,15,Soro,2,Balasore,2,Balasore,False
+S18,16,Simulia,3,Bhadrak,3,Bhadrak,False
+S18,17,Nilgiri,3,Bhadrak,3,Bhadrak,False
+S18,18,Bhandaripokhari,3,Bhadrak,3,Bhadrak,False
+S18,19,Bhadrak,3,Bhadrak,3,Bhadrak,False
+S18,20,Dhamnagar,3,Bhadrak,3,Bhadrak,False
+S18,21,Chandbali,3,Bhadrak,3,Bhadrak,False
+S18,22,Basudevpur,3,Bhadrak,3,Bhadrak,False
+S18,23,Sukinda,4,Jajpur,4,Jajpur,False
+S18,24,Korai,4,Jajpur,4,Jajpur,False
+S18,25,Jajpur,4,Jajpur,4,Jajpur,False
+S18,26,Dharamsala,4,Jajpur,4,Jajpur,False
+S18,27,Barchana,4,Jajpur,4,Jajpur,False
+S18,28,Bari-Derabisi,4,Jajpur,4,Jajpur,False
+S18,29,Binjharpur,4,Jajpur,4,Jajpur,False
+S18,30,Aul,5,Kendrapara,5,Kendrapara,False
+S18,31,Patamundai,5,Kendrapara,5,Kendrapara,False
+S18,32,Rajnagar,5,Kendrapara,5,Kendrapara,False
+S18,33,Kendrapara,5,Kendrapara,5,Kendrapara,False
+S18,34,Patkura,5,Kendrapara,5,Kendrapara,False
+S18,39,Kissannagar,5,Kendrapara,5,Kendrapara,False
+S18,40,Mahanga,5,Kendrapara,5,Kendrapara,False
+S18,41,Salepur,6,Cuttack,6,Cuttack,False
+S18,43,Cuttack Sadar,6,Cuttack,6,Cuttack,False
+S18,44,Cuttack City,6,Cuttack,6,Cuttack,False
+S18,45,Choudwar,6,Cuttack,6,Cuttack,False
+S18,46,Banki,6,Cuttack,6,Cuttack,False
+S18,47,Athgarh,6,Cuttack,6,Cuttack,False
+S18,48,Baramba,6,Cuttack,6,Cuttack,False
+S18,35,Tirtol,7,Jagatsinghpur,7,Jagatsinghpur,False
+S18,36,Ersama,7,Jagatsinghpur,7,Jagatsinghpur,False
+S18,37,Balikuda,7,Jagatsinghpur,7,Jagatsinghpur,False
+S18,38,Jagatsinghpur,7,Jagatsinghpur,7,Jagatsinghpur,False
+S18,42,Gobindpur,7,Jagatsinghpur,7,Jagatsinghpur,False
+S18,53,Nimapara,7,Jagatsinghpur,7,Jagatsinghpur,False
+S18,54,Kakatpur,7,Jagatsinghpur,7,Jagatsinghpur,False
+S18,49,Balipatna,8,Puri,8,Puri,False
+S18,52,Pipli,8,Puri,8,Puri,False
+S18,55,Satyabadi,8,Puri,8,Puri,False
+S18,56,Puri,8,Puri,8,Puri,False
+S18,57,Brahmagiri,8,Puri,8,Puri,False
+S18,58,Chilka,8,Puri,8,Puri,False
+S18,61,Ranpur,8,Puri,8,Puri,False
+S18,50,Bhubaneswar,9,Bhubaneswar,9,Bhubaneswar,False
+S18,51,Jatni,9,Bhubaneswar,9,Bhubaneswar,False
+S18,59,Khurda,9,Bhubaneswar,9,Bhubaneswar,False
+S18,60,Begunia,9,Bhubaneswar,9,Bhubaneswar,False
+S18,62,Nayagarh,9,Bhubaneswar,8,Puri,True
+S18,63,Khandapara,9,Bhubaneswar,9,Bhubaneswar,False
+S18,64,Daspalla,9,Bhubaneswar,9,Bhubaneswar,False
+S18,65,Jaganathprasad,10,Aska,10,Aska,False
+S18,67,Suruda,10,Aska,10,Aska,False
+S18,68,Aska,10,Aska,10,Aska,False
+S18,69,Kavisuryanagar,10,Aska,10,Aska,False
+S18,70,Kodala,10,Aska,10,Aska,False
+S18,71,Khallikote,10,Aska,10,Aska,False
+S18,73,Hinjili,10,Aska,10,Aska,False
+S18,72,Chatrapur,11,Berhampur,11,Berhampur,False
+S18,74,Gopalpur,11,Berhampur,11,Berhampur,False
+S18,75,Berhampur,11,Berhampur,11,Berhampur,False
+S18,76,Chikati,11,Berhampur,11,Berhampur,False
+S18,77,Mohana,11,Berhampur,11,Berhampur,False
+S18,78,Ramagiri,11,Berhampur,11,Berhampur,False
+S18,79,Parlakhemundi,11,Berhampur,11,Berhampur,False
+S18,80,Gunupur,12,Koraput,12,Koraput,False
+S18,81,Bissam-Cuttack,12,Koraput,12,Koraput,False
+S18,82,Rayagada,12,Koraput,12,Koraput,False
+S18,83,Lakshmipur,12,Koraput,12,Koraput,False
+S18,84,Pottangi,12,Koraput,12,Koraput,False
+S18,85,Koraput,12,Koraput,12,Koraput,False
+S18,89,Jeypore,12,Koraput,12,Koraput,False
+S18,86,Malkangiri,13,Nowrangpur,13,Nowrangpur,False
+S18,87,Chitrakonda,13,Nowrangpur,13,Nowrangpur,False
+S18,88,Kotpad,13,Nowrangpur,13,Nowrangpur,False
+S18,90,Nowrangpur,13,Nowrangpur,13,Nowrangpur,False
+S18,91,Kodinga,13,Nowrangpur,13,Nowrangpur,False
+S18,92,Dabugam,13,Nowrangpur,13,Nowrangpur,False
+S18,93,Umarkote,13,Nowrangpur,13,Nowrangpur,False
+S18,95,Khariar,14,Kalahandi,14,Kalahandi,False
+S18,96,Dharamgarh,14,Kalahandi,14,Kalahandi,False
+S18,97,Koksara,14,Kalahandi,14,Kalahandi,False
+S18,98,Junagarh,14,Kalahandi,14,Kalahandi,False
+S18,99,Bhawanipatna,14,Kalahandi,14,Kalahandi,False
+S18,100,Narla,14,Kalahandi,14,Kalahandi,False
+S18,101,Kesinga,14,Kalahandi,14,Kalahandi,False
+S18,66,Bhanjanagar,15,Phulbani,15,Phulbani,False
+S18,102,Balliguda,15,Phulbani,15,Phulbani,False
+S18,103,Udayagiri,15,Phulbani,15,Phulbani,False
+S18,104,Phulbani,15,Phulbani,15,Phulbani,False
+S18,105,Boudh,15,Phulbani,15,Phulbani,False
+S18,112,Sonepur,15,Phulbani,15,Phulbani,False
+S18,113,Binka,15,Phulbani,15,Phulbani,False
+S18,94,Nawapara,16,Bolangir,16,Bolangir,False
+S18,106,Titilagarh,16,Bolangir,16,Bolangir,False
+S18,107,Kantabanji,16,Bolangir,16,Bolangir,False
+S18,108,Patnagarh,16,Bolangir,16,Bolangir,False
+S18,109,Saintala,16,Bolangir,16,Bolangir,False
+S18,110,Loisingha,16,Bolangir,16,Bolangir,False
+S18,111,Bolangir,16,Bolangir,16,Bolangir,False
+S18,123,Padampur,17,Sambalpur,17,Sambalpur,False
+S18,124,Melchhamunda,17,Sambalpur,17,Sambalpur,False
+S18,125,Bijepur,17,Sambalpur,17,Sambalpur,False
+S18,126,Bhatli,17,Sambalpur,17,Sambalpur,False
+S18,127,Bargarh,17,Sambalpur,17,Sambalpur,False
+S18,128,Sambalpur,17,Sambalpur,17,Sambalpur,False
+S18,133,Rairakhol,17,Sambalpur,17,Sambalpur,False
+S18,121,Pallahara,18,Deogarh,18,Deogarh,False
+S18,122,Talcher,18,Deogarh,18,Deogarh,False
+S18,129,Brajarajnagar,18,Deogarh,18,Deogarh,False
+S18,130,Jharsuguda,18,Deogarh,18,Deogarh,False
+S18,131,Laikera,18,Deogarh,18,Deogarh,False
+S18,132,Kuchinda,18,Deogarh,18,Deogarh,False
+S18,134,Deogarh,18,Deogarh,18,Deogarh,False
+S18,114,Birmaharajpur,19,Dhenkanal,19,Dhenkanal,False
+S18,115,Athmallik,19,Dhenkanal,19,Dhenkanal,False
+S18,116,Angul,19,Dhenkanal,19,Dhenkanal,False
+S18,117,Hindol,19,Dhenkanal,19,Dhenkanal,False
+S18,118,Dhenkanal,19,Dhenkanal,19,Dhenkanal,False
+S18,119,Gondia,19,Dhenkanal,19,Dhenkanal,False
+S18,120,Kamakhyanagar,19,Dhenkanal,19,Dhenkanal,False
+S18,135,Sundargarh,20,Sundargarh,20,Sundargarh,False
+S18,136,Talsara,20,Sundargarh,20,Sundargarh,False
+S18,137,Rajgangpur,20,Sundargarh,18,Deogarh,True
+S18,138,Biramitrapur,20,Sundargarh,20,Sundargarh,False
+S18,139,Rourkela,20,Sundargarh,20,Sundargarh,False
+S18,140,Raghunathpali,20,Sundargarh,20,Sundargarh,False
+S18,141,Bonai,20,Sundargarh,20,Sundargarh,False
+S18,1,Karanjia,21,Keonjhar,21,Keonjhar,False
+S18,142,Champua,21,Keonjhar,21,Keonjhar,False
+S18,143,Patna,21,Keonjhar,21,Keonjhar,False
+S18,144,Keonjhar,21,Keonjhar,21,Keonjhar,False
+S18,145,Telkoi,21,Keonjhar,21,Keonjhar,False
+S18,146,Ramachandrapur,21,Keonjhar,21,Keonjhar,False
+S18,147,Anandapur,21,Keonjhar,21,Keonjhar,False
+S19,1,Fatehgarh,1,Gurdaspur,1,Gurdaspur,False
+S19,5,Kahnuwan,1,Gurdaspur,1,Gurdaspur,False
+S19,6,Dhariwal,1,Gurdaspur,1,Gurdaspur,False
+S19,7,Gurdaspur,1,Gurdaspur,1,Gurdaspur,False
+S19,8,Dina Nagar,1,Gurdaspur,1,Gurdaspur,False
+S19,9,Narot Mehra,1,Gurdaspur,1,Gurdaspur,False
+S19,10,Pathankot,1,Gurdaspur,1,Gurdaspur,False
+S19,11,Sujanpur,1,Gurdaspur,1,Gurdaspur,False
+S19,52,Mukerian,1,Gurdaspur,1,Gurdaspur,False
+S19,2,Batala,2,Amritsar,2,Amritsar,False
+S19,3,Qadian,2,Amritsar,2,Amritsar,False
+S19,13,Majitha,2,Amritsar,2,Amritsar,False
+S19,14,Verka,2,Amritsar,2,Amritsar,False
+S19,16,Amritsar North,2,Amritsar,2,Amritsar,False
+S19,17,Amritsar West,2,Amritsar,3,Tarn Taran,True
+S19,18,Amritsar Central,2,Amritsar,2,Amritsar,False
+S19,19,Amritsar South,2,Amritsar,2,Amritsar,False
+S19,20,Ajnala,2,Amritsar,2,Amritsar,False
+S19,12,Beas,3,Tarn Taran,3,Tarn Taran,False
+S19,15,Jandiala,3,Tarn Taran,3,Tarn Taran,False
+S19,21,Raja Sansi,3,Tarn Taran,3,Tarn Taran,False
+S19,22,Attari,3,Tarn Taran,3,Tarn Taran,False
+S19,23,Tarn Taran,3,Tarn Taran,3,Tarn Taran,False
+S19,24,Khadoor Sahib,3,Tarn Taran,3,Tarn Taran,False
+S19,25,Naushahra Panwan,3,Tarn Taran,3,Tarn Taran,False
+S19,26,Patti,3,Tarn Taran,3,Tarn Taran,False
+S19,27,Valtoha,3,Tarn Taran,3,Tarn Taran,False
+S19,29,Jullundur Cantonment,4,Jullundur,4,Jullundur,False
+S19,30,Jullundur North,4,Jullundur,4,Jullundur,False
+S19,31,Jullundur Central,4,Jullundur,4,Jullundur,False
+S19,32,Jullundur South,4,Jullundur,4,Jullundur,False
+S19,33,Kartarpur,4,Jullundur,4,Jullundur,False
+S19,34,Lohian,4,Jullundur,4,Jullundur,False
+S19,35,Nakodar,4,Jullundur,5,Phillaur,True
+S19,41,Kapurthala,4,Jullundur,4,Jullundur,False
+S19,42,Sultanpur,4,Jullundur,4,Jullundur,False
+S19,4,Srihargobindpur,5,Phillaur,5,Phillaur,False
+S19,28,Adampur,5,Phillaur,5,Phillaur,False
+S19,36,Nur Mahal,5,Phillaur,5,Phillaur,False
+S19,37,Banga,5,Phillaur,5,Phillaur,False
+S19,38,Nawan Shahr,5,Phillaur,5,Phillaur,False
+S19,39,Phillaur,5,Phillaur,5,Phillaur,False
+S19,40,Bholath,5,Phillaur,5,Phillaur,False
+S19,43,Phagwara,5,Phillaur,5,Phillaur,False
+S19,48,Sham Chaurasi,5,Phillaur,5,Phillaur,False
+S19,44,Balachaur,6,Hoshiarpur,6,Hoshiarpur,False
+S19,45,Garhshankar,6,Hoshiarpur,6,Hoshiarpur,False
+S19,46,Mahilpur,6,Hoshiarpur,6,Hoshiarpur,False
+S19,47,Hoshiarpur,6,Hoshiarpur,6,Hoshiarpur,False
+S19,49,Tanda,6,Hoshiarpur,6,Hoshiarpur,False
+S19,50,Garhdiwala,6,Hoshiarpur,6,Hoshiarpur,False
+S19,51,Dasuya,6,Hoshiarpur,6,Hoshiarpur,False
+S19,65,Nangal,6,Hoshiarpur,6,Hoshiarpur,False
+S19,66,Anandpur Sahib - Ropar,6,Hoshiarpur,6,Hoshiarpur,False
+S19,63,Samrala,7,Ropar,7,Ropar,False
+S19,64,Khanna,7,Ropar,7,Ropar,False
+S19,67,Chamkaur Sahib,7,Ropar,7,Ropar,False
+S19,68,Morinda,7,Ropar,7,Ropar,False
+S19,69,Kharar,7,Ropar,7,Ropar,False
+S19,77,Nabha,7,Ropar,7,Ropar,False
+S19,78,Amloh,7,Ropar,7,Ropar,False
+S19,79,Sirhind,7,Ropar,7,Ropar,False
+S19,80,Dhuri,7,Ropar,10,Sangrur,True
+S19,70,Banur,8,Patiala,8,Patiala,False
+S19,71,Rajpura,8,Patiala,8,Patiala,False
+S19,72,Ghanaur,8,Patiala,8,Patiala,False
+S19,73,Dakala,8,Patiala,8,Patiala,False
+S19,74,Shutrana,8,Patiala,8,Patiala,False
+S19,75,Samana,8,Patiala,8,Patiala,False
+S19,76,Patiala Town,8,Patiala,8,Patiala,False
+S19,88,Sunam,8,Patiala,8,Patiala,False
+S19,89,Lehra,8,Patiala,8,Patiala,False
+S19,53,Jagraon,9,Ludhiana,9,Ludhiana,False
+S19,55,Dakha,9,Ludhiana,9,Ludhiana,False
+S19,56,Qila Raipur,9,Ludhiana,9,Ludhiana,False
+S19,57,Ludhiana North,9,Ludhiana,9,Ludhiana,False
+S19,58,Ludhiana West,9,Ludhiana,9,Ludhiana,False
+S19,59,Ludhiana East,9,Ludhiana,9,Ludhiana,False
+S19,60,Ludhiana Rural,9,Ludhiana,9,Ludhiana,False
+S19,61,Payal,9,Ludhiana,9,Ludhiana,False
+S19,62,Kum Kalan,9,Ludhiana,7,Ropar,True
+S19,54,Raikot,10,Sangrur,9,Ludhiana,True
+S19,81,Malerkotla,10,Sangrur,10,Sangrur,False
+S19,82,Sherpur,10,Sangrur,10,Sangrur,False
+S19,83,Barnala,10,Sangrur,10,Sangrur,False
+S19,84,Bhadaur,10,Sangrur,10,Sangrur,False
+S19,85,Dhanaula,10,Sangrur,10,Sangrur,False
+S19,86,Sangrur,10,Sangrur,10,Sangrur,False
+S19,87,Dirbha,10,Sangrur,10,Sangrur,False
+S19,101,Nihal Singh Wala,10,Sangrur,12,Faridkot,True
+S19,109,Talwandi Sabo,11,Bhatinda,11,Bhatinda,False
+S19,110,Pakka Kalan,11,Bhatinda,11,Bhatinda,False
+S19,111,Bhatinda,11,Bhatinda,11,Bhatinda,False
+S19,112,Nathana,11,Bhatinda,11,Bhatinda,False
+S19,113,Rampura Phul,11,Bhatinda,11,Bhatinda,False
+S19,114,Joga,11,Bhatinda,11,Bhatinda,False
+S19,115,Mansa,11,Bhatinda,11,Bhatinda,False
+S19,116,Budhlada,11,Bhatinda,11,Bhatinda,False
+S19,117,Sardulgarh,11,Bhatinda,11,Bhatinda,False
+S19,99,Moga,12,Faridkot,12,Faridkot,False
+S19,100,Bagha Purana,12,Faridkot,12,Faridkot,False
+S19,102,Panjgrain,12,Faridkot,12,Faridkot,False
+S19,103,Kot Kapura,12,Faridkot,12,Faridkot,False
+S19,104,Faridkot,12,Faridkot,12,Faridkot,False
+S19,105,Muktsar,12,Faridkot,12,Faridkot,False
+S19,106,Giddar Baha,12,Faridkot,12,Faridkot,False
+S19,107,Malout,12,Faridkot,12,Faridkot,False
+S19,108,Lambi,12,Faridkot,12,Faridkot,False
+S19,90,Balluana,13,Firozepur,13,Ferozepur,False
+S19,91,Abohar,13,Firozepur,13,Ferozepur,False
+S19,92,Fazilka,13,Firozepur,13,Ferozepur,False
+S19,93,Jalalabad,13,Firozepur,13,Ferozepur,False
+S19,94,Guru Har Sahai,13,Firozepur,13,Ferozepur,False
+S19,95,Firozepur,13,Firozepur,13,Ferozepur,False
+S19,96,Firozepur Cantonment,13,Firozepur,13,Ferozepur,False
+S19,97,Zira,13,Firozepur,13,Ferozepur,False
+S19,98,Dharamkot,13,Firozepur,13,Ferozepur,False
+S20,1,Bhadra,1,Ganganagar,1,Ganganagar,False
+S20,2,Nohar,1,Ganganagar,1,Ganganagar,False
+S20,3,Tibi,1,Ganganagar,1,Ganganagar,False
+S20,4,Hanumangarh,1,Ganganagar,1,Ganganagar,False
+S20,5,Sangaria,1,Ganganagar,1,Ganganagar,False
+S20,6,Ganganagar,1,Ganganagar,1,Ganganagar,False
+S20,7,Kesrisinghpur,1,Ganganagar,1,Ganganagar,False
+S20,8,Karanpur,1,Ganganagar,1,Ganganagar,False
+S20,9,Raisinghnagar,2,Bikaner,2,Bikaner,False
+S20,10,Pilibanga,2,Bikaner,2,Bikaner,False
+S20,11,Suratgarh,2,Bikaner,2,Bikaner,False
+S20,12,Lunkaransar,2,Bikaner,2,Bikaner,False
+S20,13,Bikaner,2,Bikaner,2,Bikaner,False
+S20,14,Kolayat,2,Bikaner,2,Bikaner,False
+S20,15,Nokha,2,Bikaner,2,Bikaner,False
+S20,192,Jayal,2,Bikaner,2,Bikaner,False
+S20,16,Dungargarh,3,Churu,3,Churu,False
+S20,17,Sujangarh,3,Churu,3,Churu,False
+S20,18,Ratangarh,3,Churu,3,Churu,False
+S20,19,Sardarshahar,3,Churu,3,Churu,False
+S20,20,Churu,3,Churu,3,Churu,False
+S20,21,Taranagar,3,Churu,3,Churu,False
+S20,22,Sadulpur,3,Churu,3,Churu,False
+S20,193,Ladnu,3,Churu,3,Churu,False
+S20,23,Pilani,4,Jhunjhunu,4,Jhunjhunu,False
+S20,24,Surajgarh,4,Jhunjhunu,4,Jhunjhunu,False
+S20,25,Khetri,4,Jhunjhunu,4,Jhunjhunu,False
+S20,26,Gudha,4,Jhunjhunu,4,Jhunjhunu,False
+S20,27,Nawalgarh,4,Jhunjhunu,4,Jhunjhunu,False
+S20,28,Jhunjhunu,4,Jhunjhunu,4,Jhunjhunu,False
+S20,29,Mandawa,4,Jhunjhunu,4,Jhunjhunu,False
+S20,30,Fatehpur,4,Jhunjhunu,4,Jhunjhunu,False
+S20,31,Lachhmangarh,5,Sikar,5,Sikar,False
+S20,32,Sikar,5,Sikar,5,Sikar,False
+S20,33,Dhod,5,Sikar,5,Sikar,False
+S20,34,Danta - Ramgarh,5,Sikar,5,Sikar,False
+S20,35,Srimadhopur,5,Sikar,5,Sikar,False
+S20,36,Khandela,5,Sikar,5,Sikar,False
+S20,37,Neem-Ka-Thana,5,Sikar,5,Sikar,False
+S20,38,Chomu,5,Sikar,5,Sikar,False
+S20,40,Jaipur Rural,6,Jaipur,6,Jaipur,False
+S20,41,Hawamahal,6,Jaipur,6,Jaipur,False
+S20,42,Johribazar,6,Jaipur,6,Jaipur,False
+S20,43,Kishanpole,6,Jaipur,6,Jaipur,False
+S20,44,Bani Park,6,Jaipur,6,Jaipur,False
+S20,47,Sanganer,6,Jaipur,6,Jaipur,False
+S20,48,Phagi,6,Jaipur,13,Tonk,True
+S20,53,Bassi,6,Jaipur,6,Jaipur,False
+S20,39,Amber,7,Dausa,7,Dausa,False
+S20,49,Lalsot,7,Dausa,7,Dausa,False
+S20,50,Sikrai,7,Dausa,7,Dausa,False
+S20,51,Bandikui,7,Dausa,7,Dausa,False
+S20,52,Dausa,7,Dausa,7,Dausa,False
+S20,54,Jamwa Ramgarh,7,Dausa,7,Dausa,False
+S20,55,Bairath,7,Dausa,7,Dausa,False
+S20,56,Kotputli,7,Dausa,7,Dausa,False
+S20,57,Bansur,8,Alwar,8,Alwar,False
+S20,58,Behror,8,Alwar,8,Alwar,False
+S20,59,Mandawar,8,Alwar,8,Alwar,False
+S20,60,Tizara,8,Alwar,8,Alwar,False
+S20,61,Khairthal,8,Alwar,8,Alwar,False
+S20,63,Alwar,8,Alwar,8,Alwar,False
+S20,64,Thanagazi,8,Alwar,8,Alwar,False
+S20,65,Rajgarh,8,Alwar,8,Alwar,False
+S20,62,Ramgarh,9,Bharatpur,9,Bharatpur,False
+S20,66,Lachhmangarh,9,Bharatpur,9,Bharatpur,False
+S20,67,Kathumar,9,Bharatpur,9,Bharatpur,False
+S20,68,Kaman,9,Bharatpur,9,Bharatpur,False
+S20,69,Nagar,9,Bharatpur,9,Bharatpur,False
+S20,70,Deeg,9,Bharatpur,9,Bharatpur,False
+S20,71,Kumher,9,Bharatpur,9,Bharatpur,False
+S20,72,Bharatpur,9,Bharatpur,69,Agra,True
+S20,73,Rupbas,10,Bayana,10,Bayana,False
+S20,74,Nadbai,10,Bayana,10,Bayana,False
+S20,75,Weir,10,Bayana,10,Bayana,False
+S20,76,Bayana,10,Bayana,68,Firozabad,True
+S20,77,Rajakhera,10,Bayana,10,Bayana,False
+S20,78,Dholpur,10,Bayana,10,Bayana,False
+S20,79,Bari,10,Bayana,10,Bayana,False
+S20,87,Mahuwa,10,Bayana,10,Bayana,False
+S20,80,Karauli,11,Sawai Madhopur,11,Sawai Madhopur,False
+S20,81,Sapotra,11,Sawai Madhopur,11,Sawai Madhopur,False
+S20,82,Khandar,11,Sawai Madhopur,11,Sawai Madhopur,False
+S20,83,Sawai Madhopur,11,Sawai Madhopur,11,Sawai Madhopur,False
+S20,84,Bamanwas,11,Sawai Madhopur,11,Sawai Madhopur,False
+S20,85,Gangapur,11,Sawai Madhopur,11,Sawai Madhopur,False
+S20,86,Hindaun,11,Sawai Madhopur,11,Sawai Madhopur,False
+S20,88,Toda Bhim,11,Sawai Madhopur,11,Sawai Madhopur,False
+S20,94,Kishangarh,12,Ajmer,12,Ajmer,False
+S20,95,Ajmer East,12,Ajmer,12,Ajmer,False
+S20,96,Ajmer West,12,Ajmer,12,Ajmer,False
+S20,97,Pushkar,12,Ajmer,12,Ajmer,False
+S20,98,Nasirabad,12,Ajmer,12,Ajmer,False
+S20,99,Beawar,12,Ajmer,12,Ajmer,False
+S20,100,Masuda,12,Ajmer,12,Ajmer,False
+S20,101,Bhinai,12,Ajmer,12,Ajmer,False
+S20,45,Phulera,13,Tonk,13,Tonk,False
+S20,46,Dudu,13,Tonk,13,Tonk,False
+S20,89,Niwai,13,Tonk,13,Tonk,False
+S20,90,Tonk,13,Tonk,13,Tonk,False
+S20,91,Uniara,13,Tonk,13,Tonk,False
+S20,92,Todaraisingh,13,Tonk,13,Tonk,False
+S20,93,Malpura,13,Tonk,13,Tonk,False
+S20,102,Kekri,13,Tonk,13,Tonk,False
+S20,103,Hindoli,14,Kota,14,Kota,False
+S20,104,Nainwa,14,Kota,14,Kota,False
+S20,105,Patan,14,Kota,14,Kota,False
+S20,106,Bandi,14,Kota,14,Kota,False
+S20,107,Kota,14,Kota,14,Kota,False
+S20,109,Digod,14,Kota,14,Kota,False
+S20,110,Pipalda,14,Kota,14,Kota,False
+S20,111,Baran,14,Kota,14,Kota,False
+S20,112,Kishanganj,15,Jhalawar,15,Jhalawar,False
+S20,113,Atru,15,Jhalawar,15,Jhalawar,False
+S20,114,Chhabra,15,Jhalawar,21,Rajgarh,True
+S20,116,Khanpur,15,Jhalawar,15,Jhalawar,False
+S20,117,Manohar Thana,15,Jhalawar,21,Rajgarh,True
+S20,118,Jhalrapatan,15,Jhalawar,15,Jhalawar,False
+S20,119,Pirawa,15,Jhalawar,22,Shajapur,True
+S20,120,Dag,15,Jhalawar,15,Jhalawar,False
+S20,128,Kushalgarh,16,Banswara,16,Banswara,False
+S20,129,Danpur,16,Banswara,16,Banswara,False
+S20,130,Ghatol,16,Banswara,16,Banswara,False
+S20,131,Banswara,16,Banswara,16,Banswara,False
+S20,132,Bagidora,16,Banswara,16,Banswara,False
+S20,133,Sagwara,16,Banswara,16,Banswara,False
+S20,134,Chorasi,16,Banswara,16,Banswara,False
+S20,135,Dungarpur,16,Banswara,16,Banswara,False
+S20,127,Pratapgarh,17,Salumber,17,Salumber,False
+S20,136,Aspur,17,Salumber,17,Salumber,False
+S20,137,Lasadia,17,Salumber,17,Salumber,False
+S20,144,Salumber,17,Salumber,17,Salumber,False
+S20,145,Sarada,17,Salumber,17,Salumber,False
+S20,146,Kherwara,17,Salumber,17,Salumber,False
+S20,147,Phalasia,17,Salumber,17,Salumber,False
+S20,148,Gongunda,17,Salumber,17,Salumber,False
+S20,138,Vallabhnagar,18,Udaipur,18,Udaipur,False
+S20,139,Mavli,18,Udaipur,18,Udaipur,False
+S20,140,Rajsamand,18,Udaipur,18,Udaipur,False
+S20,141,Nathdwara,18,Udaipur,18,Udaipur,False
+S20,142,Udaipur,18,Udaipur,18,Udaipur,False
+S20,143,Udaipur Rural,18,Udaipur,18,Udaipur,False
+S20,149,Kumbhalgarh,18,Udaipur,18,Udaipur,False
+S20,150,Bhim,18,Udaipur,18,Udaipur,False
+S20,108,Ladpura,19,Chittorgarh,19,Chittorgarh,False
+S20,115,Ramganjmandi,19,Chittorgarh,19,Chittorgarh,False
+S20,121,Begun,19,Chittorgarh,19,Chittorgarh,False
+S20,122,Gangrar,19,Chittorgarh,19,Chittorgarh,False
+S20,123,Kapasin,19,Chittorgarh,19,Chittorgarh,False
+S20,124,Chittorgarh,19,Chittorgarh,19,Chittorgarh,False
+S20,125,Nimbahera,19,Chittorgarh,19,Chittorgarh,False
+S20,126,Badi Sadri,19,Chittorgarh,19,Chittorgarh,False
+S20,151,Mandal,20,Bhilwara,20,Bhilwara,False
+S20,152,Sahada,20,Bhilwara,20,Bhilwara,False
+S20,153,Bhilwara,20,Bhilwara,20,Bhilwara,False
+S20,154,Mandalgarh,20,Bhilwara,20,Bhilwara,False
+S20,155,Jahazpur,20,Bhilwara,20,Bhilwara,False
+S20,156,Shahpura,20,Bhilwara,20,Bhilwara,False
+S20,157,Banera,20,Bhilwara,20,Bhilwara,False
+S20,158,Asind,20,Bhilwara,20,Bhilwara,False
+S20,159,Jaitaran,21,Pali,21,Pali,False
+S20,160,Raipur,21,Pali,21,Pali,False
+S20,161,Sojat,21,Pali,21,Pali,False
+S20,162,Kharchi,21,Pali,21,Pali,False
+S20,163,Desuri,21,Pali,21,Pali,False
+S20,164,Pali,21,Pali,21,Pali,False
+S20,165,Sumerpur,21,Pali,21,Pali,False
+S20,166,Bali,21,Pali,21,Pali,False
+S20,167,Sirohi,22,Jalore,22,Jalore,False
+S20,168,Pindwara Abu,22,Jalore,22,Jalore,False
+S20,169,Reodar,22,Jalore,22,Jalore,False
+S20,170,Sanchore,22,Jalore,22,Jalore,False
+S20,171,Raniwara,22,Jalore,22,Jalore,False
+S20,172,Bhinmal,22,Jalore,22,Jalore,False
+S20,173,Jalore,22,Jalore,22,Jalore,False
+S20,174,Ahore,22,Jalore,22,Jalore,False
+S20,175,Siwana,23,Barmer,23,Barmer,False
+S20,176,Pachpadra,23,Barmer,23,Barmer,False
+S20,177,Barmer,23,Barmer,23,Barmer,False
+S20,178,Gudamalani,23,Barmer,23,Barmer,False
+S20,179,Chohtan,23,Barmer,23,Barmer,False
+S20,180,Sheo,23,Barmer,23,Barmer,False
+S20,181,Jaisalmer,23,Barmer,23,Barmer,False
+S20,182,Shergarh,23,Barmer,23,Barmer,False
+S20,183,Jodhpur,24,Jodhpur,21,Pali,True
+S20,184,Sardarpura,24,Jodhpur,23,Barmer,True
+S20,185,Sursagar,24,Jodhpur,21,Pali,True
+S20,186,Luni,24,Jodhpur,23,Barmer,True
+S20,187,BIiara,24,Jodhpur,21,Pali,True
+S20,188,Bhopalgarh,24,Jodhpur,21,Pali,True
+S20,189,Osian,24,Jodhpur,21,Pali,True
+S20,190,Phalodi,24,Jodhpur,23,Barmer,True
+S20,191,Nagaur,25,Nagaur,25,Nagaur,False
+S20,194,Deedwana,25,Nagaur,25,Nagaur,False
+S20,195,Nawan,25,Nagaur,25,Nagaur,False
+S20,196,Makrana,25,Nagaur,25,Nagaur,False
+S20,197,Parbatsar,25,Nagaur,25,Nagaur,False
+S20,198,Degana,25,Nagaur,25,Nagaur,False
+S20,199,Merta,25,Nagaur,25,Nagaur,False
+S20,200,Mundwa,25,Nagaur,25,Nagaur,False
+S22,1,Royapuram,1,Madras North,0,,True
+S22,2,Harbour,1,Madras North,0,,True
+S22,3,Dr. Radhakrishnan Nagar,1,Madras North,2,Madras Central,True
+S22,5,Perambur,1,Madras North,2,Madras Central,True
+S22,17,Thiruvottiyur,1,Madras North,1,Madras North,False
+S22,18,Villivakkam,1,Madras North,1,Madras North,False
+S22,4,Park Town,2,Madras Central,2,Madras Central,False
+S22,6,Purasawalkam,2,Madras Central,2,Madras Central,False
+S22,7,Egmore,2,Madras Central,2,Madras Central,False
+S22,8,Anna Nagar,2,Madras Central,2,Madras Central,False
+S22,10,Thousand Lights,2,Madras Central,2,Madras Central,False
+S22,11,Chepauk,2,Madras Central,0,,True
+S22,9,Theagaraya Nagar,3,Madras South,2,Madras Central,True
+S22,12,Triplicane,3,Madras South,0,,True
+S22,13,Mylapore,3,Madras South,0,,True
+S22,14,Saidapet,3,Madras South,3,Madras South,False
+S22,19,Alandur,3,Madras South,3,Madras South,False
+S22,20,Tambaram,3,Madras South,3,Madras South,False
+S22,15,Gummidipundi,4,Sriperumbudur,4,Sriperumbudur,False
+S22,16,Ponneri,4,Sriperumbudur,4,Sriperumbudur,False
+S22,27,Sriperumbudur,4,Sriperumbudur,4,Sriperumbudur,False
+S22,28,Poonamallee,4,Sriperumbudur,4,Sriperumbudur,False
+S22,29,Tiruvallur,4,Sriperumbudur,4,Sriperumbudur,False
+S22,30,Tiruttani,4,Sriperumbudur,4,Sriperumbudur,False
+S22,21,Tirupporur,5,Chengalpattu,5,Chengalpattu,False
+S22,22,Chengalpattu,5,Chengalpattu,5,Chengalpattu,False
+S22,23,Maduranthakam,5,Chengalpattu,5,Chengalpattu,False
+S22,24,Acharapakkam,5,Chengalpattu,5,Chengalpattu,False
+S22,25,Uthiramerur,5,Chengalpattu,5,Chengalpattu,False
+S22,26,Kancheepuram,5,Chengalpattu,5,Chengalpattu,False
+S22,31,Pallipet,6,Arkonam,6,Arakkonam,False
+S22,32,Arkonam,6,Arkonam,6,Arakkonam,False
+S22,33,Sholinghur,6,Arkonam,6,Arakkonam,False
+S22,34,Ranipet,6,Arkonam,6,Arakkonam,False
+S22,35,Arcot,6,Arkonam,6,Arakkonam,False
+S22,50,Cheyyar,6,Arkonam,6,Arakkonam,False
+S22,36,Katpadi,7,Vellore,7,Vellore,False
+S22,37,Gudiyatham,7,Vellore,7,Vellore,False
+S22,38,Pernambut,7,Vellore,7,Vellore,False
+S22,47,Anaicut,7,Vellore,7,Vellore,False
+S22,48,Vellore,7,Vellore,7,Vellore,False
+S22,49,Arni,7,Vellore,7,Vellore,False
+S22,39,Vaniayambadi,8,Tiruppattur,8,Tiruppattur,False
+S22,40,Natrampalli,8,Tiruppattur,8,Tiruppattur,False
+S22,41,Tiruppattur,8,Tiruppattur,8,Tiruppattur,False
+S22,42,Chengam,8,Tiruppattur,8,Tiruppattur,False
+S22,43,Thandarambattu,8,Tiruppattur,8,Tiruppattur,False
+S22,45,Kalasapakkam,8,Tiruppattur,8,Tiruppattur,False
+S22,44,Tiruvannamalai,9,Wandiwash,9,Vandavasi,False
+S22,46,Polur,9,Wandiwash,9,Vandavasi,False
+S22,51,Vandavasi,9,Wandiwash,9,Vandavasi,False
+S22,52,Peranamallur,9,Wandiwash,9,Vandavasi,False
+S22,53,Melmalayanur,9,Wandiwash,9,Vandavasi,False
+S22,54,Gingee,9,Wandiwash,10,Tindivanam,True
+S22,55,Tindivanam,10,Tindivanam,10,Tindivanam,False
+S22,56,Vanur,10,Tindivanam,10,Tindivanam,False
+S22,57,Kandamangalam,10,Tindivanam,10,Tindivanam,False
+S22,58,Villupuram,10,Tindivanam,10,Tindivanam,False
+S22,59,Mugaiyur,10,Tindivanam,10,Tindivanam,False
+S22,60,Thirunavalur,10,Tindivanam,10,Tindivanam,False
+S22,61,Ulundurpet,11,Cuddalore,11,Cuddalore,False
+S22,62,Nellikuppam,11,Cuddalore,11,Cuddalore,False
+S22,63,Cuddalore,11,Cuddalore,11,Cuddalore,False
+S22,64,Panruti,11,Cuddalore,11,Cuddalore,False
+S22,71,Rishivandiam,11,Cuddalore,11,Cuddalore,False
+S22,73,Sankarapuram,11,Cuddalore,11,Cuddalore,False
+S22,65,Kurinjipadi,12,Chidambaram,11,Cuddalore,True
+S22,66,Bhuvanagiri,12,Chidambaram,12,Chidambaram,False
+S22,67,Kattumannarkoil,12,Chidambaram,12,Chidambaram,False
+S22,68,Chidambaram,12,Chidambaram,12,Chidambaram,False
+S22,69,Vridhachalam,12,Chidambaram,12,Chidambaram,False
+S22,70,Mangalore,12,Chidambaram,12,Chidambaram,False
+S22,79,Harur,13,Dharmapuri,13,Dharmapuri,False
+S22,80,Morappur,13,Dharmapuri,13,Dharmapuri,False
+S22,82,Dharmapuri,13,Dharmapuri,13,Dharmapuri,False
+S22,83,Pennagaram,13,Dharmapuri,13,Dharmapuri,False
+S22,84,Mettur,13,Dharmapuri,13,Dharmapuri,False
+S22,85,Taramangalam,13,Dharmapuri,13,Dharmapuri,False
+S22,74,Hosur,14,Krishnagiri,14,Krishnagiri,False
+S22,75,Thalli,14,Krishnagiri,14,Krishnagiri,False
+S22,76,Kaveripattinam,14,Krishnagiri,14,Krishnagiri,False
+S22,77,Krishnagiri,14,Krishnagiri,14,Krishnagiri,False
+S22,78,Bargur,14,Krishnagiri,14,Krishnagiri,False
+S22,81,Palacode,14,Krishnagiri,14,Krishnagiri,False
+S22,72,Chinnasalem,15,Rasipuram,15,Rasipuram,False
+S22,92,Attur,15,Rasipuram,15,Rasipuram,False
+S22,93,Talavasal,15,Rasipuram,15,Rasipuram,False
+S22,94,Rasipuram,15,Rasipuram,15,Rasipuram,False
+S22,95,Sendamangalam,15,Rasipuram,15,Rasipuram,False
+S22,96,Namakkal,15,Rasipuram,15,Rasipuram,False
+S22,86,Omalur,16,Salem,16,Salem,False
+S22,87,Yercaud,16,Salem,16,Salem,False
+S22,88,Salem-I,16,Salem,16,Salem,False
+S22,89,Salem-II,16,Salem,16,Salem,False
+S22,90,Veerapandi,16,Salem,16,Salem,False
+S22,91,Panamarathupatty,16,Salem,16,Salem,False
+S22,97,Kapilamalai,17,Tiruchengode,17,Tiruchengode,False
+S22,98,Tiruchengode,17,Tiruchengode,17,Tiruchengode,False
+S22,99,Sankari,17,Tiruchengode,17,Tiruchengode,False
+S22,100,Edapadi,17,Tiruchengode,17,Tiruchengode,False
+S22,118,Modakurichi,17,Tiruchengode,17,Tiruchengode,False
+S22,120,Erode,17,Tiruchengode,17,Tiruchengode,False
+S22,101,Mettupalayam,18,Nilgiris,18,Nilgiris,False
+S22,102,Avanashi,18,Nilgiris,18,Nilgiris,False
+S22,103,Thondamuthur,18,Nilgiris,21,Pollachi,True
+S22,126,Coonoor,18,Nilgiris,18,Nilgiris,False
+S22,127,Ootacamund,18,Nilgiris,18,Nilgiris,False
+S22,128,Gudalur,18,Nilgiris,18,Nilgiris,False
+S22,119,Perundurai,19,Gobichettipalayam,19,Gobichettipalayam,False
+S22,121,Bhavani,19,Gobichettipalayam,19,Gobichettipalayam,False
+S22,122,Andhiyur,19,Gobichettipalayam,19,Gobichettipalayam,False
+S22,123,Gobichettipalayam,19,Gobichettipalayam,19,Gobichettipalayam,False
+S22,124,Bhavanisagar,19,Gobichettipalayam,18,Nilgiris,True
+S22,125,Sathyamangalam,19,Gobichettipalayam,18,Nilgiris,True
+S22,104,Singanallur,20,Coimbatore,20,Coimbatore,False
+S22,105,Coimbatore West,20,Coimbatore,20,Coimbatore,False
+S22,106,Coimbatore East,20,Coimbatore,20,Coimbatore,False
+S22,107,Perur,20,Coimbatore,21,Pollachi,True
+S22,115,Palladam,20,Coimbatore,20,Coimbatore,False
+S22,116,Tiruppur,20,Coimbatore,20,Coimbatore,False
+S22,108,Kinathukkadavu,21,Pollachi,21,Pollachi,False
+S22,109,Pollachi,21,Pollachi,21,Pollachi,False
+S22,110,Valparai,21,Pollachi,21,Pollachi,False
+S22,111,Udumalpet,21,Pollachi,21,Pollachi,False
+S22,112,Dharapuram,21,Pollachi,21,Pollachi,False
+S22,114,Pongalur,21,Pollachi,21,Pollachi,False
+S22,113,Vellakoil,22,Palani,22,Palani,False
+S22,117,Kangayam,22,Palani,22,Palani,False
+S22,129,Palani,22,Palani,23,Dindigul,True
+S22,130,Oddanchatram,22,Palani,23,Dindigul,True
+S22,147,Natham,22,Palani,23,Dindigul,True
+S22,150,Vedasandur,22,Palani,26,Karur,True
+S22,137,Thirumangalam,23,Dindigul,35,Sivakasi,True
+S22,138,Usilampatti,23,Dindigul,25,Periyakulam,True
+S22,139,Nilakottai,23,Dindigul,23,Dindigul,False
+S22,140,Sholavandan,23,Dindigul,25,Periyakulam,True
+S22,148,Dindigul,23,Dindigul,23,Dindigul,False
+S22,149,Athoor,23,Dindigul,23,Dindigul,False
+S22,141,Tirupparankundram,24,Madurai,24,Madurai,False
+S22,142,Madurai West,24,Madurai,24,Madurai,False
+S22,143,Madurai Central,24,Madurai,24,Madurai,False
+S22,144,Madurai East,24,Madurai,24,Madurai,False
+S22,145,Samayanallur,24,Madurai,24,Madurai,False
+S22,146,Melur,24,Madurai,24,Madurai,False
+S22,131,Periyakulam,25,Periyakulam,23,Dindigul,True
+S22,132,Theni,25,Periyakulam,25,Periyakulam,False
+S22,133,Bodinayakkanur,25,Periyakulam,25,Periyakulam,False
+S22,134,Cumbum,25,Periyakulam,25,Periyakulam,False
+S22,135,Andipatti,25,Periyakulam,25,Periyakulam,False
+S22,136,Sedapatti,25,Periyakulam,25,Periyakulam,False
+S22,151,Aravakurichi,26,Karur,26,Karur,False
+S22,152,Karur,26,Karur,26,Karur,False
+S22,153,Krishnarayapuram,26,Karur,26,Karur,False
+S22,154,Marungapuri,26,Karur,26,Karur,False
+S22,155,Kulithalai,26,Karur,26,Karur,False
+S22,156,Thottiam,26,Karur,26,Karur,False
+S22,158,Musiri,27,Tiruchirappalli,27,Tiruchirappalli,False
+S22,159,Lalgudi,27,Tiruchirappalli,27,Tiruchirappalli,False
+S22,165,Srirangam,27,Tiruchirappalli,27,Tiruchirappalli,False
+S22,166,Tiruchirapalli-I,27,Tiruchirappalli,27,Tiruchirappalli,False
+S22,167,Tiruchirapalli-II,27,Tiruchirappalli,27,Tiruchirappalli,False
+S22,168,Thiruverambur,27,Tiruchirappalli,27,Tiruchirappalli,False
+S22,157,Uppiliapuram,28,Perambalur,28,Perambalur,False
+S22,160,Perambalur,28,Perambalur,28,Perambalur,False
+S22,161,Varahur,28,Perambalur,28,Perambalur,False
+S22,162,Ariyalur,28,Perambalur,28,Perambalur,False
+S22,163,Andimadam,28,Perambalur,28,Perambalur,False
+S22,164,Jayankondam,28,Perambalur,28,Perambalur,False
+S22,169,Sirkali,29,Mayuram,29,Mayiladuturai,False
+S22,170,Poompuhar,29,Mayuram,29,Mayiladuturai,False
+S22,171,Mayuram,29,Mayuram,29,Mayiladuturai,False
+S22,172,Kuttalam,29,Mayuram,29,Mayiladuturai,False
+S22,187,Kumbakonam,29,Mayuram,29,Mayiladuturai,False
+S22,188,Thiruvidamarudur,29,Mayuram,29,Mayiladuturai,False
+S22,173,Nannilam,30,Nagapattinam,30,Nagapattinam,False
+S22,174,Tiruvarur,30,Nagapattinam,30,Nagapattinam,False
+S22,175,Nagapattinam,30,Nagapattinam,30,Nagapattinam,False
+S22,176,Vedaranyam,30,Nagapattinam,30,Nagapattinam,False
+S22,177,Tiruthuraipundi,30,Nagapattinam,30,Nagapattinam,False
+S22,178,Mannargudi,30,Nagapattinam,30,Nagapattinam,False
+S22,181,Orathanad,31,Thanjavur,31,Thanjavur,False
+S22,182,Thiruvonam,31,Thanjavur,31,Thanjavur,False
+S22,183,Thanjavur,31,Thanjavur,31,Thanjavur,False
+S22,184,Tiruvaiyaru,31,Thanjavur,31,Thanjavur,False
+S22,185,Papanasam,31,Thanjavur,31,Thanjavur,False
+S22,186,Valangiman,31,Thanjavur,31,Thanjavur,False
+S22,179,Pattukkottai,32,Pudukkottai,32,Pudukkottai,False
+S22,180,Peravurani,32,Pudukkottai,32,Pudukkottai,False
+S22,190,Kolathur,32,Pudukkottai,32,Pudukkottai,False
+S22,191,Pudukkottai,32,Pudukkottai,32,Pudukkottai,False
+S22,192,Alangudi,32,Pudukkottai,32,Pudukkottai,False
+S22,193,Arantangi,32,Pudukkottai,34,Ramanathapuram,True
+S22,189,Thirumayam,33,Sivaganga,33,Sivaganga,False
+S22,194,Tiruppattur,33,Sivaganga,33,Sivaganga,False
+S22,195,Karaikudi,33,Sivaganga,33,Sivaganga,False
+S22,196,Tiruvadanai,33,Sivaganga,33,Sivaganga,False
+S22,197,Ilayangudi,33,Sivaganga,33,Sivaganga,False
+S22,198,Sivaganga,33,Sivaganga,33,Sivaganga,False
+S22,199,Manamadurai,34,Ramanathapuram,34,Ramanathapuram,False
+S22,200,Paramakudi,34,Ramanathapuram,34,Ramanathapuram,False
+S22,201,Ramanathapuram,34,Ramanathapuram,34,Ramanathapuram,False
+S22,202,Kadaladi,34,Ramanathapuram,34,Ramanathapuram,False
+S22,203,Mudukulathur,34,Ramanathapuram,34,Ramanathapuram,False
+S22,204,Aruppukottai,34,Ramanathapuram,34,Ramanathapuram,False
+S22,205,Sattur,35,Sivakasi,35,Sivakasi,False
+S22,206,Virudhunagar,35,Sivakasi,35,Sivakasi,False
+S22,207,Sivakasi,35,Sivakasi,35,Sivakasi,False
+S22,208,Srivilliputhur,35,Sivakasi,37,Tenkasi,True
+S22,209,Rajapalayam,35,Sivakasi,37,Tenkasi,True
+S22,212,Koilpatti,35,Sivakasi,36,Tirunelveli,True
+S22,210,Vilathikulam,36,Tirunelveli,36,Tirunelveli,False
+S22,211,Pottapidaram,36,Tirunelveli,36,Tirunelveli,False
+S22,218,Tirunelveli,36,Tirunelveli,38,Tiruchendur,True
+S22,219,Palayamcottai,36,Tirunelveli,38,Tiruchendur,True
+S22,226,Srivaikuntam,36,Tirunelveli,36,Tirunelveli,False
+S22,227,Tuticorin,36,Tirunelveli,36,Tirunelveli,False
+S22,213,Sankaranayanarkoil,37,Tenkasi,37,Tenkasi,False
+S22,214,Vasudevanallur,37,Tenkasi,37,Tenkasi,False
+S22,215,Kadayanallur,37,Tenkasi,37,Tenkasi,False
+S22,216,Tenkasi,37,Tenkasi,37,Tenkasi,False
+S22,217,Alangulam,37,Tenkasi,38,Tiruchendur,True
+S22,221,Ambasamudram,37,Tenkasi,38,Tiruchendur,True
+S22,220,Cheranmahadevi,38,Tiruchendur,38,Tiruchendur,False
+S22,222,Nanguneri,38,Tiruchendur,38,Tiruchendur,False
+S22,223,Radhapuram,38,Tiruchendur,38,Tiruchendur,False
+S22,224,Sattangulam,38,Tiruchendur,36,Tirunelveli,True
+S22,225,Tiruchendur,38,Tiruchendur,36,Tirunelveli,True
+S22,228,Kanniyakumari,38,Tiruchendur,39,Nagercoil,True
+S22,229,Nagercoil,39,Nagercoil,39,Nagercoil,False
+S22,230,Colachel,39,Nagercoil,39,Nagercoil,False
+S22,231,Padmanabhapuram,39,Nagercoil,39,Nagercoil,False
+S22,232,Thiruvattar,39,Nagercoil,39,Nagercoil,False
+S22,233,Vilavancode,39,Nagercoil,39,Nagercoil,False
+S22,234,Killiyoor,39,Nagercoil,39,Nagercoil,False
+S23,1,Simna,1,Tripura West,1,Tripura West,False
+S23,2,Mohanpur,1,Tripura West,1,Tripura West,False
+S23,3,Bamutia,1,Tripura West,1,Tripura West,False
+S23,4,Barjala,1,Tripura West,1,Tripura West,False
+S23,5,Khayerpur,1,Tripura West,1,Tripura West,False
+S23,6,Agartala,1,Tripura West,1,Tripura West,False
+S23,7,Ramnagar,1,Tripura West,0,,True
+S23,8,Town Bordowali,1,Tripura West,1,Tripura West,False
+S23,9,Banamalipur,1,Tripura West,1,Tripura West,False
+S23,10,Majlishpur,1,Tripura West,1,Tripura West,False
+S23,11,Mandaibazar,1,Tripura West,1,Tripura West,False
+S23,12,Takarjala,1,Tripura West,1,Tripura West,False
+S23,13,Pratapgarh,1,Tripura West,1,Tripura West,False
+S23,14,Badharghat,1,Tripura West,1,Tripura West,False
+S23,15,Kamalasagar,1,Tripura West,1,Tripura West,False
+S23,16,Bishalgarh,1,Tripura West,1,Tripura West,False
+S23,17,Golaghati,1,Tripura West,1,Tripura West,False
+S23,18,Charilam,1,Tripura West,1,Tripura West,False
+S23,19,Boxanagar,1,Tripura West,1,Tripura West,False
+S23,20,Nalchar,1,Tripura West,1,Tripura West,False
+S23,21,Sonamura,1,Tripura West,1,Tripura West,False
+S23,22,Dhanpur,1,Tripura West,1,Tripura West,False
+S23,30,Bagma,1,Tripura West,1,Tripura West,False
+S23,31,Salgarh,1,Tripura West,1,Tripura West,False
+S23,32,Radhakishorepur,1,Tripura West,1,Tripura West,False
+S23,33,Matarbari,1,Tripura West,1,Tripura West,False
+S23,34,Kakraban,1,Tripura West,1,Tripura West,False
+S23,35,Rajnagar,1,Tripura West,1,Tripura West,False
+S23,36,Belonia,1,Tripura West,1,Tripura West,False
+S23,37,Santirbazar,1,Tripura West,1,Tripura West,False
+S23,23,Ramchandraghat,2,Tripura East,2,Tripura East,False
+S23,24,Khowai,2,Tripura East,2,Tripura East,False
+S23,25,Asharambari,2,Tripura East,2,Tripura East,False
+S23,26,Pramodenagar,2,Tripura East,2,Tripura East,False
+S23,27,Kalyanpur,2,Tripura East,2,Tripura East,False
+S23,28,Krishnapur,2,Tripura East,1,Tripura West,True
+S23,29,Teliamura,2,Tripura East,2,Tripura East,False
+S23,38,Hrishyamukh,2,Tripura East,2,Tripura East,False
+S23,39,Jolaibari,2,Tripura East,2,Tripura East,False
+S23,40,Manu,2,Tripura East,2,Tripura East,False
+S23,41,Sabroom,2,Tripura East,2,Tripura East,False
+S23,42,Ampinagar,2,Tripura East,2,Tripura East,False
+S23,43,Birganj,2,Tripura East,2,Tripura East,False
+S23,44,Raima Valley,2,Tripura East,2,Tripura East,False
+S23,45,Kamalpur,2,Tripura East,2,Tripura East,False
+S23,46,Surma,2,Tripura East,2,Tripura East,False
+S23,47,Salema,2,Tripura East,2,Tripura East,False
+S23,48,Kulai,2,Tripura East,2,Tripura East,False
+S23,49,Chhawmanu,2,Tripura East,2,Tripura East,False
+S23,50,Pabiachhara,2,Tripura East,2,Tripura East,False
+S23,51,Fatikroy,2,Tripura East,2,Tripura East,False
+S23,52,Chandipur,2,Tripura East,2,Tripura East,False
+S23,53,Kailasahar,2,Tripura East,2,Tripura East,False
+S23,54,Kurti,2,Tripura East,2,Tripura East,False
+S23,55,Kadamtala,2,Tripura East,2,Tripura East,False
+S23,56,Dharmanagar,2,Tripura East,2,Tripura East,False
+S23,57,Jubarajnagar,2,Tripura East,2,Tripura East,False
+S23,58,Pencharthal,2,Tripura East,2,Tripura East,False
+S23,59,Panisagar,2,Tripura East,2,Tripura East,False
+S23,60,Kanchanpur,2,Tripura East,2,Tripura East,False
+S25,2,Sitalkuchi,1,Cooch Behar,1,Cooch Behar,False
+S25,3,Mathabhanga,1,Cooch Behar,1,Cooch Behar,False
+S25,4,Cooch Behar North,1,Cooch Behar,1,Cooch Behar,False
+S25,5,Cooch Behar West,1,Cooch Behar,1,Cooch Behar,False
+S25,6,Sitai,1,Cooch Behar,1,Cooch Behar,False
+S25,7,Dinhata,1,Cooch Behar,1,Cooch Behar,False
+S25,8,Natabari,1,Cooch Behar,1,Cooch Behar,False
+S25,9,Tufanganj,2,Alipurduars,2,Alipurduars,False
+S25,10,Kumargram,2,Alipurduars,2,Alipurduars,False
+S25,11,Kalchini,2,Alipurduars,2,Alipurduars,False
+S25,12,Alipurduars,2,Alipurduars,2,Alipurduars,False
+S25,13,Falakata,2,Alipurduars,2,Alipurduars,False
+S25,14,Madarihat,2,Alipurduars,2,Alipurduars,False
+S25,16,Nagrakata,2,Alipurduars,2,Alipurduars,False
+S25,1,Mekliganj,3,Jalpaiguri,3,Jalpaiguri,False
+S25,15,Dhupguri,3,Jalpaiguri,3,Jalpaiguri,False
+S25,17,Mainaguri,3,Jalpaiguri,3,Jalpaiguri,False
+S25,18,Mal,3,Jalpaiguri,3,Jalpaiguri,False
+S25,19,Kranti,3,Jalpaiguri,3,Jalpaiguri,False
+S25,20,Jalpaiguri,3,Jalpaiguri,3,Jalpaiguri,False
+S25,21,Rajganj,3,Jalpaiguri,3,Jalpaiguri,False
+S25,22,Kalimpong,4,Darjeeling,4,Darjeeling,False
+S25,23,Darjeeling,4,Darjeeling,4,Darjeeling,False
+S25,24,Kurseong,4,Darjeeling,4,Darjeeling,False
+S25,25,Siliguri,4,Darjeeling,4,Darjeeling,False
+S25,26,Phansidewa,4,Darjeeling,4,Darjeeling,False
+S25,27,Chopra,4,Darjeeling,4,Darjeeling,False
+S25,28,Islampur,4,Darjeeling,4,Darjeeling,False
+S25,29,Goalpokhar,5,Raiganj,5,Raiganj,False
+S25,30,Karandighi,5,Raiganj,5,Raiganj,False
+S25,31,Raiganj,5,Raiganj,5,Raiganj,False
+S25,34,Itahar,5,Raiganj,5,Raiganj,False
+S25,41,Kharba,5,Raiganj,5,Raiganj,False
+S25,42,Harishchandrapur,5,Raiganj,5,Raiganj,False
+S25,43,Ratua,5,Raiganj,5,Raiganj,False
+S25,32,Kaliaganj,6,Balurghat,6,Balurghat,False
+S25,33,Kushmandi,6,Balurghat,6,Balurghat,False
+S25,35,Gangarampur,6,Balurghat,6,Balurghat,False
+S25,36,Tapan,6,Balurghat,6,Balurghat,False
+S25,37,Kumarganj,6,Balurghat,6,Balurghat,False
+S25,38,Balurghat,6,Balurghat,6,Balurghat,False
+S25,40,Gajol,6,Balurghat,6,Balurghat,False
+S25,39,Habibpur,7,Malda,7,Malda,False
+S25,44,Araidanga,7,Malda,7,Malda,False
+S25,45,Malda,7,Malda,7,Malda,False
+S25,46,Englishbazar,7,Malda,7,Malda,False
+S25,47,Manikchak,7,Malda,7,Malda,False
+S25,48,Suzapur,7,Malda,7,Malda,False
+S25,49,Kaliachak,7,Malda,7,Malda,False
+S25,50,Farakka,8,Jangipur,1,Rajmahal,True
+S25,51,Aurangabad,8,Jangipur,8,Jangipur,False
+S25,52,Suti,8,Jangipur,8,Jangipur,False
+S25,53,Sagardighi,8,Jangipur,8,Jangipur,False
+S25,54,Jangipur,8,Jangipur,8,Jangipur,False
+S25,57,Nabagram,8,Jangipur,8,Jangipur,False
+S25,66,Khargram,8,Jangipur,8,Jangipur,False
+S25,55,Lalgola,9,Murshidabad,9,Murshidabad,False
+S25,56,Bhagabangola,9,Murshidabad,9,Murshidabad,False
+S25,58,Murshidabad,9,Murshidabad,9,Murshidabad,False
+S25,59,Jalangi,9,Murshidabad,9,Murshidabad,False
+S25,60,Domkal,9,Murshidabad,9,Murshidabad,False
+S25,62,Hariharpara,9,Murshidabad,9,Murshidabad,False
+S25,69,Karimpur,9,Murshidabad,9,Murshidabad,False
+S25,61,Naoda,10,Berhampore,10,Berhampore,False
+S25,63,Berhampore,10,Berhampore,10,Berhampore,False
+S25,64,Beldanga,10,Berhampore,10,Berhampore,False
+S25,65,Kandi,10,Berhampore,10,Berhampore,False
+S25,67,Barwan,10,Berhampore,10,Berhampore,False
+S25,68,Bharatpur,10,Berhampore,10,Berhampore,False
+S25,282,Ketugram,10,Berhampore,10,Berhampore,False
+S25,70,Palashipara,11,Krishnagar,11,Krishnagar,False
+S25,71,Nakashipara,11,Krishnagar,11,Krishnagar,False
+S25,72,Kaliganj,11,Krishnagar,11,Krishnagar,False
+S25,73,Chapra,11,Krishnagar,11,Krishnagar,False
+S25,74,Krishnaganj,11,Krishnagar,11,Krishnagar,False
+S25,75,Krishnagar East,11,Krishnagar,11,Krishnagar,False
+S25,76,Krishnagar West,11,Krishnagar,12,Nabadwip,True
+S25,77,Nabadwip,12,Nabadwip,12,Nabadwip,False
+S25,78,Santipur,12,Nabadwip,12,Nabadwip,False
+S25,79,Hanskhali,12,Nabadwip,12,Nabadwip,False
+S25,80,Ranaghat East,12,Nabadwip,12,Nabadwip,False
+S25,81,Ranaghat West,12,Nabadwip,12,Nabadwip,False
+S25,82,Chakdaha,12,Nabadwip,12,Nabadwip,False
+S25,83,Haringhata,12,Nabadwip,12,Nabadwip,False
+S25,84,Bagdaha,13,Barasat,13,Barasat,False
+S25,85,Bongaon,13,Barasat,13,Barasat,False
+S25,86,Gaighata,13,Barasat,13,Barasat,False
+S25,87,Habra,13,Barasat,13,Barasat,False
+S25,88,Ashokenagar,13,Barasat,13,Barasat,False
+S25,90,Barasat,13,Barasat,13,Barasat,False
+S25,92,Deganga,13,Barasat,13,Barasat,False
+S25,93,Swarupnagar,14,Basirhat,14,Basirhat,False
+S25,94,Baduria,14,Basirhat,14,Basirhat,False
+S25,95,Basirhat,14,Basirhat,14,Basirhat,False
+S25,96,Hasnabad,14,Basirhat,14,Basirhat,False
+S25,97,Haroa,14,Basirhat,14,Basirhat,False
+S25,99,Hingalganj,14,Basirhat,15,Joynagar,True
+S25,107,Bhangar,14,Basirhat,14,Basirhat,False
+S25,98,Sandeshkhali,15,Joynagar,15,Joynagar,False
+S25,100,Gosaba,15,Joynagar,15,Joynagar,False
+S25,101,Basanti,15,Joynagar,15,Joynagar,False
+S25,102,Kultali,15,Joynagar,0,,True
+S25,103,Joynagar,15,Joynagar,15,Joynagar,False
+S25,105,Canning West,15,Joynagar,15,Joynagar,False
+S25,106,Canning East,15,Joynagar,15,Joynagar,False
+S25,121,Magrahat East,16,Mathurapur,18,Jadavpur,True
+S25,122,Mandirbazar,16,Mathurapur,16,Mathurapur,False
+S25,123,Mathurapur,16,Mathurapur,16,Mathurapur,False
+S25,124,Kulpi,16,Mathurapur,16,Mathurapur,False
+S25,125,Patharpratima,16,Mathurapur,16,Mathurapur,False
+S25,126,Kakdwip,16,Mathurapur,16,Mathurapur,False
+S25,127,Sagar,16,Mathurapur,0,,True
+S25,111,Bishnupur West,17,Diamond Harbour,17,Diamond Harbour,False
+S25,114,Garden Reach,17,Diamond Harbour,24,Howrah,True
+S25,115,Maheshtala,17,Diamond Harbour,17,Diamond Harbour,False
+S25,116,Budge Budge,17,Diamond Harbour,17,Diamond Harbour,False
+S25,117,Satgachia,17,Diamond Harbour,17,Diamond Harbour,False
+S25,118,Falta,17,Diamond Harbour,17,Diamond Harbour,False
+S25,119,Diamond Harbour,17,Diamond Harbour,17,Diamond Harbour,False
+S25,104,Baruipur,18,Jadavpur,18,Jadavpur,False
+S25,108,Jadavpur,18,Jadavpur,18,Jadavpur,False
+S25,110,Bishnupur East,18,Jadavpur,18,Jadavpur,False
+S25,112,Behala East,18,Jadavpur,18,Jadavpur,False
+S25,113,Behala West,18,Jadavpur,18,Jadavpur,False
+S25,120,Magrahat West,18,Jadavpur,18,Jadavpur,False
+S25,147,Kabitirtha,18,Jadavpur,18,Jadavpur,False
+S25,89,Amdanga,19,Barrackpore,19,Barrackpore,False
+S25,128,Bijpur,19,Barrackpore,19,Barrackpore,False
+S25,129,Naihati,19,Barrackpore,19,Barrackpore,False
+S25,130,Bhatpara,19,Barrackpore,19,Barrackpore,False
+S25,131,Jagatdal,19,Barrackpore,19,Barrackpore,False
+S25,132,Noapara,19,Barrackpore,26,Serampore,True
+S25,133,Titagarh,19,Barrackpore,26,Serampore,True
+S25,91,Rajarhat,20,Dum Dum,20,Dum Dum,False
+S25,134,Khardah,20,Dum Dum,20,Dum Dum,False
+S25,135,Panihati,20,Dum Dum,20,Dum Dum,False
+S25,136,Kamarhati,20,Dum Dum,20,Dum Dum,False
+S25,137,Baranagar,20,Dum Dum,24,Howrah,True
+S25,138,Dum Dum,20,Dum Dum,20,Dum Dum,False
+S25,139,Belgachia East,20,Dum Dum,22,Calcutta North East,True
+S25,140,Cossipur,21,Calcutta North West,24,Howrah,True
+S25,141,Shyampukur,21,Calcutta North West,24,Howrah,True
+S25,142,Jorabagan,21,Calcutta North West,24,Howrah,True
+S25,143,Jorasanko,21,Calcutta North West,24,Howrah,True
+S25,144,Bara Bazar,21,Calcutta North West,18,Jadavpur,True
+S25,145,Bow Bazar,21,Calcutta North West,23,Calcutta South,True
+S25,154,Taltola,21,Calcutta North West,22,Calcutta North East,True
+S25,153,Entally,22,Calcutta North East,23,Calcutta South,True
+S25,155,Beliaghata,22,Calcutta North East,22,Calcutta North East,False
+S25,156,Sealdah,22,Calcutta North East,23,Calcutta South,True
+S25,157,Vidyasagar,22,Calcutta North East,21,Calcutta North West,True
+S25,158,Burtola,22,Calcutta North East,21,Calcutta North West,True
+S25,159,Manicktola,22,Calcutta North East,22,Calcutta North East,False
+S25,160,Belgachia West,22,Calcutta North East,21,Calcutta North West,True
+S25,109,Sonarpur,23,Calcutta South,23,Calcutta South,False
+S25,146,Chowringhee,23,Calcutta South,18,Jadavpur,True
+S25,148,Alipore,23,Calcutta South,18,Jadavpur,True
+S25,149,Rashbehari Avenue,23,Calcutta South,18,Jadavpur,True
+S25,150,Tollygunge,23,Calcutta South,18,Jadavpur,True
+S25,151,Dhakuria,23,Calcutta South,18,Jadavpur,True
+S25,152,Ballygunge,23,Calcutta South,23,Calcutta South,False
+S25,161,Bally,24,Howrah,24,Howrah,False
+S25,162,Howrah North,24,Howrah,24,Howrah,False
+S25,163,Howrah Central,24,Howrah,24,Howrah,False
+S25,164,Howrah South,24,Howrah,18,Jadavpur,True
+S25,165,Shibpur,24,Howrah,24,Howrah,False
+S25,166,Domjur,24,Howrah,24,Howrah,False
+S25,169,Sankrail,24,Howrah,26,Serampore,True
+S25,170,Uluberia North,25,Uluberia,25,Uluberia,False
+S25,171,Uluberia South,25,Uluberia,25,Uluberia,False
+S25,172,Shyampur,25,Uluberia,25,Uluberia,False
+S25,173,Bagnan,25,Uluberia,25,Uluberia,False
+S25,174,Kalyanpur,25,Uluberia,25,Uluberia,False
+S25,175,Amta,25,Uluberia,25,Uluberia,False
+S25,176,Udaynarayanpur,25,Uluberia,25,Uluberia,False
+S25,167,Jagatballavpur,26,Serampore,26,Serampore,False
+S25,168,Panchla,26,Serampore,26,Serampore,False
+S25,177,Jangipara,26,Serampore,26,Serampore,False
+S25,178,Chanditala,26,Serampore,26,Serampore,False
+S25,179,Uttarpara,26,Serampore,26,Serampore,False
+S25,180,Serampore,26,Serampore,26,Serampore,False
+S25,181,Champdani,26,Serampore,26,Serampore,False
+S25,182,Chandernagore,27,Hooghly,27,Hooghly,False
+S25,183,Singur,27,Hooghly,27,Hooghly,False
+S25,184,Haripal,27,Hooghly,27,Hooghly,False
+S25,186,Chinsurah,27,Hooghly,27,Hooghly,False
+S25,187,Bansberia,27,Hooghly,27,Hooghly,False
+S25,190,Polba,27,Hooghly,27,Hooghly,False
+S25,191,Dhaniakhali,27,Hooghly,27,Hooghly,False
+S25,185,Tarakeswar,28,Arambagh,28,Arambagh,False
+S25,192,Pursurah,28,Arambagh,28,Arambagh,False
+S25,193,Khanakul,28,Arambagh,28,Arambagh,False
+S25,194,Arambagh,28,Arambagh,28,Arambagh,False
+S25,195,Goghat,28,Arambagh,28,Arambagh,False
+S25,196,Chandrakona,28,Arambagh,28,Arambagh,False
+S25,197,Ghatal,28,Arambagh,28,Arambagh,False
+S25,198,Daspur,29,Panskura,29,Panskura,False
+S25,199,Nandanpur,29,Panskura,29,Panskura,False
+S25,200,Panskura West,29,Panskura,29,Panskura,False
+S25,216,Sabang,29,Panskura,29,Panskura,False
+S25,217,Pingla,29,Panskura,29,Panskura,False
+S25,218,Debra,29,Panskura,29,Panskura,False
+S25,219,Keshpur,29,Panskura,29,Panskura,False
+S25,201,Panskura East,30,Tamluk,30,Tamluk,False
+S25,202,Tamluk,30,Tamluk,30,Tamluk,False
+S25,203,Moyna,30,Tamluk,30,Tamluk,False
+S25,204,Mahishadal,30,Tamluk,30,Tamluk,False
+S25,205,Sutahata,30,Tamluk,30,Tamluk,False
+S25,206,Nandigram,30,Tamluk,30,Tamluk,False
+S25,207,Narghat,30,Tamluk,30,Tamluk,False
+S25,208,Bhagabanpur,31,Contai,31,Contai,False
+S25,209,Khajuri,31,Contai,31,Contai,False
+S25,210,Contai North,31,Contai,31,Contai,False
+S25,211,Contai South,31,Contai,31,Contai,False
+S25,212,Ramnagar,31,Contai,31,Contai,False
+S25,213,Egra,31,Contai,31,Contai,False
+S25,214,Mugberia,31,Contai,31,Contai,False
+S25,215,Pataspur,32,Midnapore,32,Midnapore,False
+S25,223,Midnapore,32,Midnapore,32,Midnapore,False
+S25,224,Kharagpur Town,32,Midnapore,32,Midnapore,False
+S25,225,Kharagpur Rural,32,Midnapore,32,Midnapore,False
+S25,226,Keshiari,32,Midnapore,32,Midnapore,False
+S25,227,Narayangarh,32,Midnapore,32,Midnapore,False
+S25,228,Dantan,32,Midnapore,32,Midnapore,False
+S25,220,Garhbeta East,33,Jhargram,33,Jhargram,False
+S25,221,Garhbeta West,33,Jhargram,33,Jhargram,False
+S25,222,Salbani,33,Jhargram,33,Jhargram,False
+S25,229,Nayagram,33,Jhargram,33,Jhargram,False
+S25,230,Gopiballavpur,33,Jhargram,33,Jhargram,False
+S25,231,Jhargram,33,Jhargram,33,Jhargram,False
+S25,232,Binpur,33,Jhargram,33,Jhargram,False
+S25,233,Banduan,34,Purulia,34,Purulia,False
+S25,234,Manbazar,34,Purulia,34,Purulia,False
+S25,235,Balrampur,34,Purulia,34,Purulia,False
+S25,236,Arsa,34,Purulia,34,Purulia,False
+S25,237,Jhalda,34,Purulia,34,Purulia,False
+S25,238,Jaipur,34,Purulia,34,Purulia,False
+S25,239,Purulia,34,Purulia,34,Purulia,False
+S25,240,Para,35,Bankura,35,Bankura,False
+S25,241,Raghunathpur,35,Bankura,35,Bankura,False
+S25,242,Kashipur,35,Bankura,35,Bankura,False
+S25,243,Hura,35,Bankura,35,Bankura,False
+S25,248,Chhatna,35,Bankura,35,Bankura,False
+S25,251,Bankura,35,Bankura,35,Bankura,False
+S25,252,Onda,35,Bankura,35,Bankura,False
+S25,244,Taldangra,36,Vishnupur,36,Vishnupur,False
+S25,245,Raipur,36,Vishnupur,36,Vishnupur,False
+S25,246,Ranibandh,36,Vishnupur,36,Vishnupur,False
+S25,247,Indpur,36,Vishnupur,36,Vishnupur,False
+S25,253,Vishnupur,36,Vishnupur,36,Vishnupur,False
+S25,254,Kotulpur,36,Vishnupur,36,Vishnupur,False
+S25,255,Indas,36,Vishnupur,36,Vishnupur,False
+S25,249,Gangajalghati,37,Durgapur,37,Durgapur,False
+S25,250,Barjora,37,Durgapur,37,Durgapur,False
+S25,256,Sonamukhi,37,Durgapur,37,Durgapur,False
+S25,264,Durgapur-I,37,Durgapur,37,Durgapur,False
+S25,265,Durgapur-II,37,Durgapur,37,Durgapur,False
+S25,266,Kanksa,37,Durgapur,37,Durgapur,False
+S25,269,Galsi,37,Durgapur,37,Durgapur,False
+S25,257,Kulti,38,Asansol,38,Asansol,False
+S25,258,Barabani,38,Asansol,38,Asansol,False
+S25,259,Hirapur,38,Asansol,38,Asansol,False
+S25,260,Asansol,38,Asansol,38,Asansol,False
+S25,261,Raniganj,38,Asansol,38,Asansol,False
+S25,262,Jamuria,38,Asansol,38,Asansol,False
+S25,263,Ukhra,38,Asansol,38,Asansol,False
+S25,268,Bhatar,39,Burdwan,39,Burdwan,False
+S25,270,Burdwan North,39,Burdwan,39,Burdwan,False
+S25,271,Burdwan South,39,Burdwan,39,Burdwan,False
+S25,272,Khandaghosh,39,Burdwan,36,Vishnupur,True
+S25,273,Raina,39,Burdwan,39,Burdwan,False
+S25,274,Jamalpur,39,Burdwan,39,Burdwan,False
+S25,275,Memari,39,Burdwan,39,Burdwan,False
+S25,188,Balagarh,40,Katwa,40,Katwa,False
+S25,189,Pandua,40,Katwa,40,Katwa,False
+S25,276,Kalna,40,Katwa,40,Katwa,False
+S25,277,Nadanghat,40,Katwa,40,Katwa,False
+S25,278,Manteswar,40,Katwa,40,Katwa,False
+S25,279,Purbasthali,40,Katwa,40,Katwa,False
+S25,280,Katwa,40,Katwa,40,Katwa,False
+S25,267,Ausgram,41,Bolpur,41,Bolpur,False
+S25,281,Mangalkot,41,Bolpur,41,Bolpur,False
+S25,283,Nanur,41,Bolpur,41,Bolpur,False
+S25,284,Bolpur,41,Bolpur,41,Bolpur,False
+S25,285,Labhpur,41,Bolpur,41,Bolpur,False
+S25,286,Dubrajpur,41,Bolpur,41,Bolpur,False
+S25,290,Mayureswar,41,Bolpur,41,Bolpur,False
+S25,287,Rajnagar,42,Birbhum,42,Birbhum,False
+S25,288,Suri,42,Birbhum,42,Birbhum,False
+S25,289,Mahammad Bazar,42,Birbhum,42,Birbhum,False
+S25,291,Rampurhat,42,Birbhum,42,Birbhum,False
+S25,292,Hansan,42,Birbhum,42,Birbhum,False
+S25,293,Nalhati,42,Birbhum,42,Birbhum,False
+S25,294,Murarai,42,Birbhum,42,Birbhum,False

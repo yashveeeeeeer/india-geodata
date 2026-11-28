@@ -329,6 +329,40 @@
       }
     },
     {
+      "id": "pre2008-pc-reconstructed",
+      "level": "PC",
+      "region": "India",
+      "label": "1977-2008 -- reconstructed, 16 states",
+      "vintage": "1976 framework, assembled from pre-2008 assembly polygons",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/BOUNDARY_SOURCES.md",
+      "license": "Research use with credit to Sandip Sukhtankar and Manasa Patnam",
+      "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+      "caution": "338 seats in 16 states. Research use with credit; approximate boundaries.",
+      "details": "Reconstructed from 2,584 assembly polygons using ECI constituency membership. Complete state coverage within the 16 included states; not a complete national map. The source parent-PC fields are not used. See the linked method, composition and provenance files.",
+      "validation": {
+        "features": 338,
+        "unique_keys": 338,
+        "display_only_features": 0,
+        "invalid_geometries": 0,
+        "duplicate_extra_rows": 0,
+        "crs": "EPSG:4326"
+      },
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v3/india-pc-pre2008-reconstructed.parquet",
+          "bytes": 1773409,
+          "sha256": "baf9c527f0d215cd91ef8fdbab306e92fdd2e6a998e2bb73f755306d45485fad"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v3/india-pc-pre2008-reconstructed.geojson",
+          "bytes": 9305603,
+          "sha256": "b5612f4fd8000ff61fbd670cdbaeaf03787115be0c0cc0821ce3f179e8411310"
+        }
+      ]
+    },
+    {
       "id": "jk-ac-2022",
       "level": "AC",
       "region": "Jammu & Kashmir",

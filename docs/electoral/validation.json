@@ -3035,6 +3035,22 @@
           "bytes": 8825360
         }
       ]
+    },
+    "pre2008-pc-reconstructed": {
+      "features": 338,
+      "unique_keys": 338,
+      "display_only_features": 0,
+      "invalid_geometries": 0,
+      "duplicate_extra_rows": 0,
+      "crs": "EPSG:4326",
+      "method": "Dissolve verified complete 1976 assembly memberships; make_valid before union; source and composition hashes pinned.",
+      "constituency_features": 338,
+      "null_keys": 0,
+      "duplicate_keys": [],
+      "invalid_keys": [],
+      "assembly_features": 2584,
+      "source_parent_number_disagreements": 248,
+      "details": "See data/electoral/results/historical-pc-audit.json for reconstruction inputs and limitations."
     }
   },
   "eci_state_files": [

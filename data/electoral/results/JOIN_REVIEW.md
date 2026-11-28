@@ -1,10 +1,14 @@
 # Electoral boundary join review
 
+This records the v2 release review. The subsequent
+[boundary source review](BOUNDARY_SOURCES.md) adds historical parliamentary
+coverage and reports the current totals.
+
 Reviewed on 28 November 2026. This review distinguishes source defects,
 incomplete geographic coverage and mistakes in the original join rules.
 Original source files are unchanged. Detailed counts are in `join-review.json`.
 
-| Collection | Previously mapped winners | Now mapped winners | Additional unresolved contests with geometry |
+| Collection | Previously mapped winners | Mapped winners in v2 | Additional unresolved contests with geometry |
 | --- | ---: | ---: | ---: |
 | in-rolls | 3,021 | 3,358 | 0 |
 | ECI 2024 | 542 | 542 | 0 |
