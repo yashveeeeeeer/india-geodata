@@ -1,0 +1,205 @@
+{
+  "checked_on": "2026-11-29",
+  "research_use": "Publicly accessible candidates were downloaded and inspected locally. Restricted redistribution is recorded separately from research usefulness.",
+  "sources": [
+    {
+      "id": "ddl-shrug",
+      "url": "https://docs.devdatalab.org/SHRUG-Construction-Details/shrug-open-source-polygons/",
+      "publisher": "Development Data Lab",
+      "status": "administrative_inputs_already_local",
+      "finding": "Open village, town, subdistrict, district, state and shrid polygons. Constituency geometry used internally is not released under an open licence. AC keys are not split-PC geometry. Satellite statistics use proprietary polygons.",
+      "next": "Reuse local inputs; seek access to constituency geometry if available. Do not infer access from research purpose."
+    },
+    {
+      "id": "ddl-handbooks",
+      "url": "https://census.devdatalab.org/district-handbooks-archive/2001/",
+      "publisher": "Development Data Lab",
+      "status": "corrected_map_acquisition_lead",
+      "finding": "Attributes historical maps to FLAME via ramSeraph and reports corrections. Inspected page embeds rendered SVG paths. No corrected downloadable GIS identified.",
+      "next": "Obtain coordinate data and correction log. Compare districts individually before dissolving."
+    },
+    {
+      "id": "flame",
+      "url": "https://www.indiastatestory.in/datadownloads",
+      "publisher": "FLAME University, India State Stories",
+      "status": "existing_inputs_screened",
+      "finding": "Historical state/district data already local and released. Selected 1981/1991/2001 outlines have major island/enclave placement and component limitations; see local-checks.json.",
+      "next": "Reuse only where geography is verified; obtain higher-detail source geometry or corrected editions."
+    },
+    {
+      "id": "flame-isded",
+      "url": "https://doi.org/10.7910/DVN/D1AGUR",
+      "publisher": "FLAME University, India State Stories",
+      "status": "metadata_checked_download_not_inspected",
+      "finding": "ISDED 1872-2025 version 1.1 is listed under CC BY 4.0. Direct Harvard API returned HTTP 403; complete file contents were not verified.",
+      "next": "Inspect accessible source files before claiming they contain new GIS or applying their terms to older files."
+    },
+    {
+      "id": "billion-ballots",
+      "url": "https://billionballots.com/about/",
+      "publisher": "Billion Ballots",
+      "status": "downloaded_for_local_research",
+      "finding": "Downloaded publicly served pc_boundaries_2004.topojson, 543 unique IDs, valid geometry. Screened all 21 target PCs. Website notes approximate Delhi/Uttarakhand internal lines. Goa and Delhi state unions disagree with SOI references; Lakshadweep is about 660.706 sq km. No seat accepted as a verified replacement.",
+      "terms": "Mixed underlying source terms; publisher asks before map reuse. Local research inspection performed; no source geometry mirrored in the repository or release.",
+      "next": "Resolve positional differences and obtain detailed provenance. Public download URL and SHA256 are recorded separately."
+    },
+    {
+      "id": "boundaries",
+      "url": "https://boundaries.in/",
+      "publisher": "Boundaries",
+      "status": "catalogue_and_limitations_checked",
+      "finding": "State manifest lists Goa/Puducherry coming soon; Delhi/Uttarakhand/J&K live. AC archive, not a ready PC replacement. Shares source lineage with the corrected pre-2008 AC file.",
+      "terms_url": "https://boundaries.in/terms.html",
+      "limitations_url": "https://boundaries.in/limitations.html",
+      "next": "Obtain state data and source corrections through documented access. Do not bypass sign-in. Resolve split-AC membership."
+    },
+    {
+      "id": "skthewimp",
+      "url": "https://github.com/skthewimp/india-constituency-maps/blob/main/scripts/build.py",
+      "publisher": "skthewimp",
+      "status": "same_source_not_independent_fix",
+      "finding": "pre_parliamentary copies PC_Data coordinate rings and the writer supplies WGS84_PRJ. No coordinate correction in that operation.",
+      "next": "Reuse local original archive; verify coordinates independently instead of treating a PRJ file as a fix."
+    },
+    {
+      "id": "library1977",
+      "url": "https://geodiscovery.uwm.edu/catalog/princeton-dctd96kg917",
+      "publisher": "Princeton library catalogue via AGSL",
+      "status": "restricted_existing_dataset",
+      "finding": "1977 parliamentary GIS exists and lists historical seat names. Catalogue explicitly marks access Restricted. Its vintage is not automatically the later Goa/Uttaranchal framework.",
+      "next": "Use authorized institutional/vendor access if available, then verify geography and historical amendments. Research purpose alone is not evidence of account access."
+    },
+    {
+      "id": "library-preac",
+      "url": "https://geo.nyu.edu/catalog/princeton-xw42nc39k",
+      "publisher": "NYU/Princeton catalogue",
+      "status": "existing_licensed_candidate",
+      "finding": "Pre-2008 assembly constituency dataset catalogued. Related ML InfoMap collection is licensed through subscribing institutions.",
+      "terms_url": "https://guides.library.upenn.edu/IndiaGISdatasets/IndiaElectionsGIS",
+      "next": "Check institutional access and exact edition; useful candidate even if republication is unavailable."
+    },
+    {
+      "id": "sukhtankar",
+      "url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+      "publisher": "Sandip Sukhtankar",
+      "status": "already_downloaded",
+      "finding": "Corrected pre-delimitation AC dataset already in local cache. Includes Uttaranchal contribution; known residual placement problems documented in prior review.",
+      "next": "Reuse rather than redownload or recreate. Exact PCs still need split-segment geometry in Delhi/Uttaranchal."
+    },
+    {
+      "id": "goa-order",
+      "url": "https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008%28English%29.pdf",
+      "publisher": "Election Commission of India",
+      "status": "framework_reference",
+      "finding": "Official delimitation reference. Separate 1989 Goa membership already checked in prior review; modern names/boundaries are not a historical replacement.",
+      "next": "Check 40 old ACs and PC membership against 1989 schedule."
+    },
+    {
+      "id": "uk-map",
+      "url": "https://ceo.uk.gov.in/document-category/01-tehri-garhwal-seat-bye-election-2007/",
+      "download_url": "https://cdnbbsr.s3waas.gov.in/s3cbf8710b43df3f2c1553e649403426df/uploads/2025/09/202509261569322838.pdf",
+      "publisher": "Chief Electoral Officer Uttarakhand",
+      "status": "already_downloaded_official_reference",
+      "finding": "Official five-PC map already visually reviewed. No absolute coordinate grid or adequate controls. Supports topology, not independent positional accuracy.",
+      "next": "Use historical control locations and split-AC schedules to verify candidate lines."
+    },
+    {
+      "id": "delhi-table",
+      "url": "https://web.archive.org/web/20111006180007id_/http://www.delhi.gov.in/DoIT/DoIT_CEO/parliamentary.pdf",
+      "publisher": "Delhi Chief Electoral Officer, archived",
+      "status": "already_downloaded_membership_reference",
+      "finding": "2004 PC composition splits 13 ACs; whole-AC dissolution cannot be exact.",
+      "next": "Verify subdivisions for ACs 1,2,3,4,8,12,54,55,58,61,62,65,69."
+    },
+    {
+      "id": "delhi-research-map",
+      "url": "https://www.chance2sustain.eu/fileadmin/Website/Dokumente/Dokumente/Publications/pub_2013/C2S_FR_No03_WP6__Fiscal_Decentralisation__Participatory_Processes___Inclusive_Development.pdf",
+      "publisher": "Chance2Sustain",
+      "status": "indexed_map_lead_not_downloaded",
+      "finding": "Search index identifies Figure 17 with old Delhi PCs for 2004-2009 MPLAD. Direct HTTPS retrieval failed hostname certificate verification. Source GIS and positional controls not inspected.",
+      "next": "Locate a valid publisher mirror or source GIS; do not treat indexed figure as verified geometry."
+    },
+    {
+      "id": "eacpm-ladakh",
+      "url": "https://eacpm.gov.in/wp-content/uploads/2024/02/Politics-in-Action-EAC-PM-Working-Paper.pdf",
+      "publisher": "Economic Advisory Council to the Prime Minister",
+      "status": "published_method_no_derivative_identified",
+      "finding": "Study describes Ladakh as union of Leh/Kargil districts using DDL data; no downloadable derivative identified in the sources inspected.",
+      "next": "Find replication geometry before rebuilding; confirm district vintage and administered electoral extent."
+    },
+    {
+      "id": "tb-paper",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/tmi.13574",
+      "publisher": "Tropical Medicine and International Health",
+      "status": "same_source_reference",
+      "finding": "Methods identify DataMeet 2019 PC polygons. District edits do not establish independently corrected historical PC geometry.",
+      "next": "Do not count as an independent historical-PC source."
+    },
+    {
+      "id": "andaman2001",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/32982/download/36800/36278_2001_PPT.pdf",
+      "publisher": "Census of India",
+      "status": "official_map_reference_identified",
+      "finding": "2001 provisional population maps provide island/geographic references. Separate 2001 district handbook already local.",
+      "next": "Inspect named islands and coordinate controls; resolve pre-tsunami coastline before acceptance."
+    },
+    {
+      "id": "daman2001",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27707/download/30876/DH_25_2001_DAM.pdf",
+      "publisher": "Census of India",
+      "status": "already_downloaded_official_reference",
+      "finding": "Maps include Simbor inset; DataMeet candidate omits it. New research candidate has three components but still differs from SOI district references.",
+      "next": "Verify complete enclave and component placement, rather than requiring only a three-part count."
+    },
+    {
+      "id": "simbor",
+      "url": "https://dwiep.ncscm.res.in/Island/IslandDetails/INDD002",
+      "publisher": "National Centre for Sustainable Coastal Management",
+      "status": "official_island_reference_lead",
+      "finding": "Indexed official island inventory identifies St Anthony of Simbor. Direct web fetch timed out. Island footprint does not represent the whole enclave.",
+      "next": "Use for island identification with Census maps; inspect original accessible map before coordinate claims."
+    },
+    {
+      "id": "lakshadweep2001",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27740/download/30909/DH_31_2001_LAK.pdf",
+      "publisher": "Census of India",
+      "status": "already_downloaded_official_reference",
+      "finding": "Named islands and 2001 land-area reference, distinct from reefs/lagoons.",
+      "next": "Match all named islands/islets and distinguish land footprint from water."
+    },
+    {
+      "id": "ird-reefs",
+      "url": "https://doi.org/10.23708/OCEC0S",
+      "download_url": "https://dataverse.ird.fr/api/access/datafile/38685",
+      "publisher": "Serge Andrefouet, IRD / DataSuds",
+      "status": "downloaded_for_local_research",
+      "terms": "CC BY-NC-SA 4.0. Used for non-commercial research inspection; not excluded from local use on licensing grounds.",
+      "finding": "All eight layers inspected. Year attribute 2012, about 10.375485 sq km marked land, five invalid source features. Some islands absent. Not a complete 2004 constituency.",
+      "next": "Use as partial coastal placement reference. Do not include lagoon/reef polygons in a land-only nightlights boundary."
+    },
+    {
+      "id": "pondicherry2001",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27853/download/31022/DH_34_2001_PUD.pdf",
+      "publisher": "Census of India",
+      "status": "already_downloaded_official_reference",
+      "finding": "Regional maps for Pondicherry, Yanam, Mahe and Karaikal; current all-region agreement conceals Yanam differences.",
+      "next": "Validate four regions independently, with enclave coverage and source-year checks."
+    },
+    {
+      "id": "yanam",
+      "url": "https://yanam.gov.in/",
+      "publisher": "Yanam district administration",
+      "status": "official_regional_reference",
+      "finding": "Official site states 30.0 sq km for the region and provides a master-plan lead. Current planning material does not alone prove a historical boundary.",
+      "next": "Check dated map and administrative history before using as 2004 geometry."
+    },
+    {
+      "id": "electionsarchive",
+      "url": "https://www.electionsarchive.in/about/",
+      "publisher": "Elections Archive",
+      "status": "results_display_not_verified_historical_geometry",
+      "finding": "Publisher describes maps as available SVG paths with unmatched constituencies across delimitation changes. Historical results pages are not proof of historical map vintage.",
+      "next": "Require source/vintage evidence; do not equate a 2004 results heading with a 2004 boundary."
+    }
+  ]
+}
