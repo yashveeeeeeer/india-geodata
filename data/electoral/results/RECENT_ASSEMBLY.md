@@ -4,6 +4,10 @@ This update adds attributed ECI results-map references to the joined GIS
 downloads and provides local GeoParquet and GeoJSON boundary downloads.
 It follows the [historical boundary review](BOUNDARY_SOURCES.md).
 
+This review records the v4 boundary update. The subsequent
+[Sangha correction](SANGHA.md) retains non-territorial results separately from
+unmatched territorial contests; the polygon counts below remain unchanged.
+
 ## Sources and scope
 
 The geometry comes from the pinned

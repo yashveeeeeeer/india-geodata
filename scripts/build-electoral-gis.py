@@ -21,6 +21,7 @@ import pyarrow.parquet as pq
 import shapely
 
 ROOT = Path(__file__).resolve().parents[1]
+SANGHA_SOURCE = 'https://ceo.sikkim.gov.in/Home/ElectionLinkDesc?EID=10013'
 
 
 def norm(value):
@@ -47,6 +48,12 @@ def state(value):
 def seat_name(value):
     # Reservation labels are not part of the constituency name.
     return norm(re.sub(r'\s*\((?:S\.?\s*[CT]\.?|GEN|ex\s+[^)]*)\)\s*', '', str(value), flags=re.I))
+
+
+def is_nonterritorial(row):
+    return (row['level'] == 'AC' and state(row['state']) == 'sikkim'
+            and pd.notna(row['seat_no']) and float(row['seat_no']) == 32
+            and seat_name(row['constituency']) == 'sangha')
 
 
 # Reviewed spelling variants, scoped by state. No fuzzy matching is performed.
@@ -240,7 +247,8 @@ class Boundaries:
         st, year, level = state(r['state']), float(r['year']), r['level']
         number = int(r['seat_no']) if pd.notna(r['seat_no']) else None
         if level == 'AC' and st == 'sikkim' and number == 32:
-            return None, 'non-territorial constituency'
+            return None, ('non-territorial constituency' if is_nonterritorial(r)
+                          else 'Sangha seat number and constituency name disagree')
         delim = r.get('delim_id')
         if level == 'PC':
             if year >= 2024:
@@ -469,8 +477,13 @@ def winners(path, collection):
 def write_package(slug, rows, boundary, out, notes):
     folder = out / slug
     folder.mkdir(parents=True, exist_ok=True)
-    matches, unmatched, unresolved = [], [], []
+    matches, unmatched, unresolved, nonterritorial = [], [], [], []
     for r in rows.to_dict('records'):
+        if is_nonterritorial(r):
+            nonterritorial.append({**r, 'constituency_type': 'nonterritorial',
+                'geometry_status': 'not_applicable_nonterritorial', 'boundary_id': None,
+                'geography_source': SANGHA_SOURCE})
+            continue
         b, reason = boundary.match(r)
         r['join_status'] = r.get('result_issue') or reason
         if b and not r.get('result_issue'):
@@ -484,6 +497,9 @@ def write_package(slug, rows, boundary, out, notes):
     matched.to_parquet(folder / 'winners.parquet', compression='zstd', row_group_size=512)
     unmatched_frame = pd.DataFrame(unmatched, columns=[*rows.columns, 'join_status'])
     unmatched_frame.to_csv(folder / 'unmatched.csv', index=False)
+    nonterritorial_frame = pd.DataFrame(nonterritorial, columns=[*rows.columns,
+        'constituency_type', 'geometry_status', 'boundary_id', 'geography_source'])
+    nonterritorial_frame.to_csv(folder / 'nonterritorial-results.csv', index=False)
     # A single boundary layer and a registered spatial view avoid duplicating
     # large polygons for every historical election in the GeoPackage.
     unresolved_frame = gpd.GeoDataFrame(unresolved, columns=matched.columns.drop('result_id'), crs=4326)
@@ -509,6 +525,9 @@ def write_package(slug, rows, boundary, out, notes):
         conn.execute("INSERT INTO gpkg_contents (table_name,data_type,identifier,description,srs_id,min_x,min_y,max_x,max_y) SELECT 'winners','features','winners','Election winners joined to compatible boundary editions',srs_id,min_x,min_y,max_x,max_y FROM gpkg_contents WHERE table_name='boundaries'")
         conn.execute("INSERT INTO gpkg_geometry_columns SELECT 'winners',column_name,geometry_type_name,srs_id,z,m FROM gpkg_geometry_columns WHERE table_name='boundaries'")
         conn.execute("INSERT INTO gpkg_contents (table_name,data_type,identifier,description) VALUES ('results','attributes','results','Winner attributes linked by boundary_id')")
+        if nonterritorial:
+            nonterritorial_frame.to_sql('nonterritorial_results', conn, index=False)
+            conn.execute("INSERT INTO gpkg_contents (table_name,data_type,identifier,description) VALUES ('nonterritorial_results','attributes','nonterritorial_results','Non-territorial constituency results; geometry is not applicable')")
         if len(unmatched_frame):
             unmatched_frame.to_sql('unmatched', conn, index=False)
             conn.execute("INSERT INTO gpkg_contents (table_name,data_type,identifier,description) VALUES ('unmatched','attributes','unmatched','Unmapped contests with reasons')")
@@ -522,6 +541,10 @@ def write_package(slug, rows, boundary, out, notes):
     assert len(check) == len(matched) and check.geometry.is_valid.all()
     assert not check.geometry.is_empty.any() and not check.geometry.isna().any()
     report = dict(collection=slug, total_contests=len(rows), mapped_winners=len(matched),
+        territorial_contests=len(rows)-len(nonterritorial),
+        nonterritorial_contests=len(nonterritorial),
+        nonterritorial_winners=sum(not r.get('result_issue') for r in nonterritorial),
+        territorial_contests_without_geometry=len(rows)-len(nonterritorial)-len(matched)-len(unresolved),
         unresolved_results_with_geometry=len(unresolved),
         contests_with_geometry=len(matched)+len(unresolved),
         contests_without_geometry=len(rows)-len(matched)-len(unresolved),

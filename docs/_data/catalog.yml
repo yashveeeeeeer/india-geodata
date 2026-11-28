@@ -1228,7 +1228,7 @@
   coverage:
     spatial: India; see file-specific coverage
     temporal: 1977–2015 (dataset-level coverage; inspect per-file coverage)
-  checked_on: '2026-11-28'
+  checked_on: '2026-11-29'
   metadata_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/electoral/results/bhavnani/metadata.json
   license_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/GIS.md
   files:
@@ -1239,8 +1239,8 @@
     description: Winning candidates, parties and votes attached to constituency polygons.
       Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
     label: Constituency winners and boundaries
-    size_bytes: 260572592
-    sha256: c0066651741bb407ad4bf6e5b5a3c0346b9f473d58c490c31c4aa96f2f672e60
+    size_bytes: 260576483
+    sha256: 61d72a08be507fb21abc0b8c15af5ec146945ddd98e509c85f777e2da9e95051
     source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/gis-audit.json
     row_count: 36695
     election_type: Lok Sabha & Vidhan Sabha
@@ -1248,7 +1248,7 @@
     edition: 1977–2015
     coordinate_system: EPSG:4326
     derived: true
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28-v3/bhavnani-electoral-gis.zip
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v5/bhavnani-electoral-gis.zip
   - name: bhavnani-national-v2.dta
     format: dta
     size: 15.3 MB
@@ -1448,8 +1448,8 @@
     description: Winning candidates, parties and votes attached to constituency polygons.
       Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
     label: Constituency winners and boundaries
-    size_bytes: 122518773
-    sha256: fc55b13de7b4af6d8593f3299cc30661dc377098bcb6265dabf4754efcc7c54c
+    size_bytes: 122521898
+    sha256: 0ade45aef0fc21bb19decbc79d953d58f9846848bcc7b547b4e04601eeadadf8
     source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/in-rolls/gis-audit.json
     row_count: 3491
     election_type: Lok Sabha & Vidhan Sabha
@@ -1457,7 +1457,7 @@
     edition: 2016–2026
     coordinate_system: EPSG:4326
     derived: true
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/in-rolls-electoral-gis.zip
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v5/in-rolls-electoral-gis.zip
   - name: GE_2024.csv.gz
     format: csv.gz
     size: 249.2 KB
@@ -1675,8 +1675,8 @@
     description: Winning candidates, parties and votes attached to constituency polygons.
       Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
     label: Constituency winners and boundaries
-    size_bytes: 263142638
-    sha256: 4f3c7c9b13e9b88bf0bc45a2aa820fee790399cefec2f518563e5f4d2c8d15e0
+    size_bytes: 263146702
+    sha256: d36ab37c7d0e36efcf3ddc4e318cf0ada6a0a12ac230780ac49e9b64082d2019
     source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json
     row_count: 46545
     election_type: Lok Sabha & Vidhan Sabha
@@ -1684,7 +1684,7 @@
     edition: 1977–2023
     coordinate_system: EPSG:4326
     derived: true
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/tcpd-electoral-gis.zip
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v5/tcpd-electoral-gis.zip
   - name: All_States_GE.csv.gz
     format: csv.gz
     size: 3.1 MB

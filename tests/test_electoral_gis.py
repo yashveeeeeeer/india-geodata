@@ -1,5 +1,6 @@
 import importlib.util
 import json
+import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
@@ -24,6 +25,45 @@ review = load_script('review-electoral-joins')
 
 
 class ElectoralGISTests(unittest.TestCase):
+    def test_sangha_is_retained_without_geometry_and_not_counted_as_a_missing_boundary(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            path=root/'sikkim.parquet'
+            gpd.GeoDataFrame(dict(state=['Sikkim']*2,ac=[31,32],
+                ac_name=['Lachen Mangan','Sangha']),geometry=[
+                    Polygon([(88,27),(89,27),(89,28),(88,27)])]*2,crs=4326).to_parquet(path)
+            boundary=gis.Boundaries({'ac-2014':path},reviewed_path=None)
+            row=dict(state='Sikkim',year=2019,level='AC',seat_no=32,constituency='Sangha',
+                candidate='Sonam Lama',party='SKM',votes=1488,result_issue='',
+                source_file='source.csv',source_row=1)
+            for change in [{'state':'Assam'},{'level':'PC'},{'seat_no':31},{'constituency':'Different'}]:
+                self.assertFalse(gis.is_nonterritorial({**row,**change}))
+            rows=pd.DataFrame([row,{**row,'year':2020,'candidate':None,'party':None,
+                'votes':None,'result_issue':'ambiguous result','source_row':2},
+                {**row,'seat_no':31,'constituency':'Lachen Mangan','source_row':3},
+                {**row,'constituency':'Different','source_row':4}])
+            report=gis.write_package('fixture',rows,boundary,root,{})
+            self.assertEqual(report['mapped_winners'],1)
+            self.assertEqual(report['nonterritorial_contests'],2)
+            self.assertEqual(report['nonterritorial_winners'],1)
+            self.assertEqual(report['territorial_contests_without_geometry'],1)
+            self.assertEqual(report['unmatched_contests'],1)
+            self.assertEqual(report['total_contests'],report['mapped_winners']+
+                report['nonterritorial_contests']+report['unmatched_contests'])
+            kept=pd.read_csv(root/'fixture/nonterritorial-results.csv')
+            self.assertEqual(kept.iloc[0].candidate,'Sonam Lama')
+            self.assertEqual(kept.iloc[0].votes,1488)
+            self.assertTrue(kept.iloc[1][['candidate','party','votes']].isna().all())
+            self.assertTrue(kept.boundary_id.isna().all())
+            self.assertTrue(kept.geometry_status.eq('not_applicable_nonterritorial').all())
+            self.assertTrue(kept.geography_source.eq(gis.SANGHA_SOURCE).all())
+            with sqlite3.connect(root/'fixture/election-results.gpkg') as conn:
+                self.assertEqual(conn.execute('SELECT count(*) FROM nonterritorial_results').fetchone()[0],2)
+                self.assertEqual(conn.execute("SELECT data_type FROM gpkg_contents WHERE table_name='nonterritorial_results'").fetchone()[0],'attributes')
+                self.assertEqual(conn.execute("SELECT count(*) FROM gpkg_geometry_columns WHERE table_name='nonterritorial_results'").fetchone()[0],0)
+                self.assertEqual(conn.execute('SELECT count(*) FROM boundaries WHERE boundary_seat=32').fetchone()[0],0)
+            conn.close()
+
     def test_geometry_repair_retains_polygonal_parts(self):
         repaired = gis.polygonal(Polygon([(75,20),(76,21),(76,20),(75,21),(75,20)]))
         self.assertTrue(repaired.is_valid)

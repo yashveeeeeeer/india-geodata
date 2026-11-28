@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://github.com/yashveeeeeeer/india-geodata'
-TAG = 'electoral-gis-2026-11-29-v4'
+TAG = 'electoral-gis-2026-11-29-v5'
 
 
 def sha(path):
@@ -89,7 +89,18 @@ def main():
             description='Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).'
             note=("542 reported constituencies mapped. Surat's uncontested result is absent from this source." if slug=='eci' else
                 f'{count:,} of {total:,} contests mapped. Unmatched contests and their reasons are included.')+' Community boundaries are approximate.'
+            nonterritorial=report.get('nonterritorial_contests',0)
+            if nonterritorial:
+                territorial=report['territorial_contests']
+                sangha=f'{nonterritorial} non-territorial Sangha result'+('s' if nonterritorial!=1 else '')+' included separately.'
+                note=f'{count:,} of {territorial:,} territorial contests mapped. {sangha} Community boundaries are approximate.'
             usage='Open election-results.gpkg and choose the winners layer. It is a registered spatial view joining results to boundaries by boundary_id, tested with GDAL. winners.parquet provides the same joined features as a GeoParquet file. Filter by level (AC or PC), year, state and source_file before mapping one election.\n\nThe boundaries layer stores each geometry once. The results table retains source_file and source_row (one-based data row, excluding a CSV header) for traceability. Boundary IDs are edition-specific, not stable constituency identifiers across delimitation. unmatched.csv retains every contest excluded from winners and its reason. Where its boundary is verified, an unresolved contest also appears in unresolved-results.parquet and the unresolved_results GeoPackage layer, with candidate, party and votes blank. Bhavnani decimal election years are preserved, including 2005.1.\n\nWinners exclude NOTA. Ambiguous votes or ranks remain unresolved. Source-declared or individually verified uncontested outcomes have result_status=unopposed; their original missing or zero vote values are preserved. A targeted correction for the duplicate date-string candidate in Andipatti 2019 retains the genuine candidate row, with result_status=verified_source_correction. Missing outcomes are not invented. Cross-archive name evidence is in verified-joins.csv; both original and boundary names are retained. These are research maps, not certified legal or survey boundaries.'
+            if nonterritorial:
+                usage=usage.replace('unmatched.csv retains every contest excluded from winners and its reason.',
+                    'unmatched.csv retains unresolved territorial contests and their reasons.')
+                usage+='\n\nSangha has no geographical boundary, as confirmed by the Chief Electoral Officer, Sikkim. Its results are retained in the nonterritorial_results GeoPackage attribute table and nonterritorial-results.csv, with geometry_status=not_applicable_nonterritorial and no boundary_id. They are counted separately from missing boundaries. See SANGHA.md and sangha-provenance.json for the official evidence. No state polygon, monastery footprint or point is substituted for this electorate.'
+                for name in ['SANGHA.md','sangha-provenance.json']:
+                    shutil.copyfile(ROOT/'data/electoral/results'/name,folder/name)
             reviews=ROOT/'data/electoral/results/verified-joins.csv'
             if reviews.exists():
                 import pandas as pd
@@ -144,7 +155,7 @@ def main():
         write_json(folder/'audit.json',report)
         write_json(directory/'gis-audit.json',report)
         # A zero-unmatched download still has a readable CSV header.
-        if not is_sage and report['unmatched_contests']==0:
+        if not is_sage and report['unmatched_contests']==0 and not (folder/'unmatched.csv').exists():
             (folder/'unmatched.csv').write_text('state,year,level,seat_no,constituency,join_status\n',encoding='utf-8')
         files=sorted(p for p in folder.iterdir() if p.is_file() and p.name!='SHA256SUMS')
         (folder/'SHA256SUMS').write_text(''.join(f'{sha(p)}  {p.name}\n' for p in files),encoding='utf-8')

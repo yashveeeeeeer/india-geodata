@@ -82,5 +82,11 @@ test('published index and validation agree, including non-seat regions', () => {
   assert.equal(report.editions['india-pc-2024'].display_only_features, 2);
   assert.equal(report.editions['jk-ac-2022'].display_only_features, 1);
   assert.equal(report.editions['sikkim-ac-2024'].features, 31);
+  const sikkim = payload.editions.find(e => e.id === 'sikkim-ac-2024');
+  assert.deepEqual(sikkim.nonterritorial_constituencies, [{
+    number: 32, name: 'Sangha', geometry: null,
+    geometry_status: 'not_applicable_nonterritorial',
+    source_url: 'https://ceo.sikkim.gov.in/Home/ElectionLinkDesc?EID=10013'
+  }]);
   assert.equal(report.eci_state_files.length, 65);
 });

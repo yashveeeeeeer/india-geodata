@@ -231,6 +231,11 @@ def main():
             "Approximate display map; extra areas are not seats." if id != "sikkim-ac-2024" else "31 territorial seats. Sangha (32) has no territorial polygon.",
             "Community geometry, not a certified boundary survey. The author warns about image-georeferencing errors. Original geometry and all source attributes are retained; translated labels are unverified. Use is_constituency to exclude display-only areas. Geometric validity does not establish positional accuracy.",
             f"{SUPPLEMENT}/blob/{SUPPLEMENT_COMMIT}/LICENSE")
+        if id == 'sikkim-ac-2024':
+            entry['caution'] = '31 territorial seats; Sangha (32) is non-territorial.'
+            entry['nonterritorial_constituencies'] = [dict(number=32, name='Sangha',
+                geometry=None, geometry_status='not_applicable_nonterritorial',
+                source_url='https://ceo.sikkim.gov.in/Home/ElectionLinkDesc?EID=10013')]
         excluded = frame[id_col].astype(str).eq(sentinel)
         expected = {"jk-ac-2022": (90, 1), "assam-pc-2023": (14, 0),
                     "jk-pc-2022": (5, 1), "ladakh-pc-2024": (1, 1),

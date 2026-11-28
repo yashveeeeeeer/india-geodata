@@ -1,0 +1,35 @@
+{
+  "checked_on": "2026-11-29",
+  "constituency": {
+    "state": "Sikkim",
+    "level": "AC",
+    "number": 32,
+    "name": "Sangha"
+  },
+  "classification": "nonterritorial",
+  "geometry_status": "not_applicable_nonterritorial",
+  "finding": "The official CEO Sikkim poster explicitly states that Sangha has no geographical boundary; the official map shows territorial constituencies 1-31.",
+  "representation": "Retain election results in a GeoPackage attribute table and CSV with no boundary_id or geometry; count separately from territorial boundary gaps.",
+  "evidence": [
+    {
+      "title": "About 32 Sangha Assembly Constituency",
+      "url": "https://ceo.sikkim.gov.in/Home/ElectionLinkDesc?EID=10013",
+      "image_sha256": "0376f1676bd0a4261626bce1a91d465b0e14ba1c3d763914800f77eca75af5ed",
+      "bytes": 473160
+    },
+    {
+      "title": "Sikkim State Assembly Constituencies Map",
+      "url": "https://ceo.sikkim.gov.in/Home/ElectionLinkDesc?EID=10041",
+      "image_sha256": "1f5c15eca03dfe114eab6f9261a68db355c952c8c7947e07fbe3e9b05761aafd",
+      "bytes": 2941577
+    },
+    {
+      "title": "Representation of the People Act, 1950, section 25A",
+      "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1663?view_type=search",
+      "direct_pdf_url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_3_20_00016_195043_1517807321506&filename=03_representation_of_the_people_act%2C_1950.pdf&type=actfile",
+      "finding": "Eligibility for the Sangha electoral roll is defined through recognised monasteries."
+    }
+  ],
+  "credits": "Chief Electoral Officer, Sikkim; India Code / Legislative Department",
+  "source_handling": "Official images inspected for geographic classification; no geometry digitised and no official image bytes republished. Result-source terms remain unchanged."
+}

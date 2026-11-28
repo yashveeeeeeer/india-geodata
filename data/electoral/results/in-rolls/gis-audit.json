@@ -2,10 +2,14 @@
   "collection": "in-rolls",
   "total_contests": 3492,
   "mapped_winners": 3491,
+  "territorial_contests": 3491,
+  "nonterritorial_contests": 1,
+  "nonterritorial_winners": 1,
+  "territorial_contests_without_geometry": 0,
   "unresolved_results_with_geometry": 0,
   "contests_with_geometry": 3491,
   "contests_without_geometry": 1,
-  "unmatched_contests": 1,
+  "unmatched_contests": 0,
   "unique_boundaries": 3397,
   "crs": "EPSG:4326",
   "invalid_output_geometries": 0,
@@ -133,9 +137,7 @@
     "GE_2024.csv.gz": 542,
     "GE_byelections_2022_2026.csv.gz": 9
   },
-  "unmatched_reasons": {
-    "non-territorial constituency": 1
-  },
+  "unmatched_reasons": {},
   "boundary_sources": [
     {
       "edition": "ac-2014",

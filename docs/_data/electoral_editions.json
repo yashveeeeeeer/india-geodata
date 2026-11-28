@@ -545,7 +545,7 @@
       "vintage": "2008 framework; 2024 election reference",
       "source_url": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
       "license": "Unlicense (Shijith P. K.)",
-      "caution": "31 territorial seats. Sangha (32) has no territorial polygon.",
+      "caution": "31 territorial seats; Sangha (32) is non-territorial.",
       "details": "Community geometry, not a certified boundary survey. The author warns about image-georeferencing errors. Original geometry and all source attributes are retained; translated labels are unverified. Use is_constituency to exclude display-only areas. Geometric validity does not establish positional accuracy.",
       "downloads": [
         {
@@ -570,7 +570,16 @@
         "duplicate_extra_rows": 0,
         "crs": "EPSG:4326"
       },
-      "source_download_url": "https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/ea7b72fc761815bfd2392b19793d5af2deb52455/sikkim_assembly_updated.geojson"
+      "source_download_url": "https://raw.githubusercontent.com/shijithpk/2024_maps_supplement/ea7b72fc761815bfd2392b19793d5af2deb52455/sikkim_assembly_updated.geojson",
+      "nonterritorial_constituencies": [
+        {
+          "number": 32,
+          "name": "Sangha",
+          "geometry": null,
+          "geometry_status": "not_applicable_nonterritorial",
+          "source_url": "https://ceo.sikkim.gov.in/Home/ElectionLinkDesc?EID=10013"
+        }
+      ]
     },
     {
       "id": "eci-2026-assam",

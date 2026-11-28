@@ -63,8 +63,12 @@ are independently verified before publication. No correction to a name alone
 can override a conflicting seat code or boundary edition.
 
 Unverified earlier vintages, incompatible delimitation IDs, missing shapes, unresolved names and
-non-territorial Sangha are excluded from polygon joins. Exclusions are recorded
-per contest. Lack of a join does not mean that the constituency did not exist.
+non-territorial Sangha are excluded from polygon joins. Sangha results are retained
+in `nonterritorial-results.csv` and the `nonterritorial_results` GeoPackage attribute
+table, separately from unmatched territorial contests. The official source confirms
+that Sangha has no geographical boundary; see [its representation](SANGHA.md).
+Other exclusions are recorded per contest. Lack of a join does not mean that
+the constituency did not exist.
 The five Assam by-elections of November 2024 retain their old boundaries, as
 specified by ECI/PN/150/2024. DataMeet fills reviewed missing Susewind polygons
 only; matching multipart features are dissolved by state and seat number.

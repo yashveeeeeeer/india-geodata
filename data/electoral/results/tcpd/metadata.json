@@ -59,7 +59,7 @@
       "filename": "tcpd-electoral-gis.zip",
       "label": "Constituency winners and boundaries",
       "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
-      "coverage_note": "46,545 of 64,649 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+      "coverage_note": "46,545 of 64,640 territorial contests mapped. 9 non-territorial Sangha results included separately. Community boundaries are approximate.",
       "download_kind": "GIS data",
       "derived": true,
       "election_type": "Lok Sabha & Vidhan Sabha",
@@ -69,12 +69,12 @@
       "coordinate_system": "EPSG:4326",
       "row_count": 46545,
       "row_unit": "matched constituency election winner",
-      "size_bytes": 263142638,
+      "size_bytes": 263146702,
       "size": "251.0 MB",
-      "sha256": "4f3c7c9b13e9b88bf0bc45a2aa820fee790399cefec2f518563e5f4d2c8d15e0",
+      "sha256": "d36ab37c7d0e36efcf3ddc4e318cf0ada6a0a12ac230780ac49e9b64082d2019",
       "storage": "release",
-      "release_tag": "electoral-gis-2026-11-29-v4",
-      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v4/tcpd-electoral-gis.zip",
+      "release_tag": "electoral-gis-2026-11-29-v5",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v5/tcpd-electoral-gis.zip",
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json",
       "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/GIS.md",
       "checked_on": "2026-11-29"
@@ -423,7 +423,7 @@
   "gis": {
     "file_id": "tcpd-gis",
     "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json",
-    "coverage_note": "46,545 of 64,649 contests mapped. Unmatched contests and their reasons are included. Community boundaries are approximate.",
+    "coverage_note": "46,545 of 64,640 territorial contests mapped. 9 non-territorial Sangha results included separately. Community boundaries are approximate.",
     "boundary_sources": [
       {
         "edition": "ac-2014",
