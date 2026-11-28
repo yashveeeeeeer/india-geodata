@@ -73,8 +73,8 @@ test('each usable boundary has all five products in CSV and Parquet', () => {
   const files = read('downloads.json');
   const editions = read('boundary-editions.json').editions;
   const products = ['dmsp', 'viirs', 'harmonized', 'viirs-monthly-2026', 'viirs-partial-2026'];
-  assert.equal(editions.filter(e => e.available).length, 25);
-  assert.equal(files.length, 250);
+  assert.equal(editions.filter(e => e.available).length, 26);
+  assert.equal(files.length, 260);
   const keys = files.map(f => [f.boundary_edition, f.product, f.file.split('.').at(-1)].join('|'));
   assert.equal(new Set(keys).size, files.length);
   for (const edition of editions) {
@@ -158,4 +158,32 @@ test('retained historical subset preserves the 230 existing files and passes ind
   assert.equal(report.verified_reference_year, 2004);
   assert.equal(report.independent_annual_checks, 805);
   assert.equal(report.independent_monthly_and_partial_checks, 77);
+});
+
+test('Goa adds only reviewed research data and preserves all 250 previous records', () => {
+  const evidence = path.join(root, 'data/electoral/historical-review/goa-2004');
+  const previous = JSON.parse(fs.readFileSync(path.join(evidence, 'baseline-downloads.json'), 'utf8'));
+  const current = read('downloads.json');
+  assert.equal(previous.length, 250);
+  assert.deepEqual(current.slice(0, 250), previous);
+  const added = current.filter(f => f.boundary_edition === 'historical-pc-goa-2004');
+  assert.equal(added.length, 10);
+  const report = read('goa-verification.json');
+  assert.equal(report.publication_gate, 'passed_for_approximate_research_use');
+  assert.equal(report.new_geometry_regions, 2);
+  assert.equal(report.unchanged_editions_rebuilt, 0);
+  assert.equal(report.independent_annual_polygon_checks, 230);
+  assert.equal(report.independent_monthly_and_partial_checks, 22);
+  assert.equal(report.geometry_review.geometry_review, 'passed_research_screening');
+  assert.equal(report.geometry_review.held_out_registration_residual_metres.length, 3);
+  const remote = read('goa-public-verification.json');
+  assert.equal(remote.all_checks_passed, true);
+  assert.equal(remote.files, 27);
+  for (const file of [...report.boundaries, ...added]) {
+    const check = remote.checks.find(c => c.url === file.url);
+    assert.ok(check);
+    assert.equal(check.sha256, file.sha256);
+    assert.equal(check.bytes, file.bytes);
+    assert.equal(check.credentials_used, false);
+  }
 });

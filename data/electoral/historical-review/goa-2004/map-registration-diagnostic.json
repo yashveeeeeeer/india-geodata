@@ -1,0 +1,142 @@
+{
+  "controls": [
+    [
+      "Betki",
+      455,
+      405,
+      73.9898695,
+      15.4936748
+    ],
+    [
+      "Tivren",
+      369,
+      436,
+      73.9646226,
+      15.5014271
+    ],
+    [
+      "Keri",
+      499,
+      625,
+      74.0014684,
+      15.4563472
+    ],
+    [
+      "Usgaon",
+      809,
+      712,
+      74.064959,
+      15.4445175
+    ],
+    [
+      "Madkai",
+      255,
+      760,
+      73.9424689,
+      15.4185458
+    ],
+    [
+      "Veling",
+      399,
+      735,
+      73.9704483,
+      15.4328658
+    ],
+    [
+      "Durbhat",
+      382,
+      894,
+      73.9756775,
+      15.3744194
+    ],
+    [
+      "Kodar",
+      768,
+      870,
+      74.0629472,
+      15.4002906
+    ],
+    [
+      "Nirankala",
+      786,
+      1006,
+      74.0798298,
+      15.3663451
+    ],
+    [
+      "Shiroda",
+      679,
+      1152,
+      74.0257034,
+      15.3181273
+    ],
+    [
+      "Panchvadi",
+      888,
+      1338,
+      74.09004,
+      15.2791983
+    ]
+  ],
+  "fitted_indices": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+  ],
+  "residual_metres": [
+    1288.091761465006,
+    655.5689733674,
+    695.8769013952174,
+    1345.557382319502,
+    469.8296606707248,
+    1165.0841578564587,
+    1204.3228361447489,
+    822.2547250994842,
+    1923.8606559099778,
+    1361.010467066099,
+    496.62916691445986
+  ],
+  "affine": [
+    [
+      25.082185388711167,
+      1.1597216366456196
+    ],
+    [
+      -0.5930306461378905,
+      -27.392573827706883
+    ],
+    [
+      380320.90931579267,
+      1725029.573182498
+    ]
+  ],
+  "source_pdf": "north-goa-2001",
+  "physical_page": 391,
+  "render_scale": 2,
+  "render_size_pixels": [
+    1190,
+    1684
+  ],
+  "pixel_origin": "top left",
+  "control_fields": [
+    "name",
+    "pixel_x",
+    "pixel_y",
+    "longitude",
+    "latitude"
+  ],
+  "control_source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/habitations/SOI_places.parquet",
+  "control_source_sha256": "396ab67c5d9f91958a58ddc845090a98d487ca0ac72299c9db0e730adc8a317f",
+  "fit_crs": "EPSG:32643",
+  "method": "Least-squares affine registration from eight selected village labels; three held-out labels. Diagnostic only; no boundary coordinates were transformed.",
+  "held_out_indices": [
+    2,
+    3,
+    8
+  ]
+}

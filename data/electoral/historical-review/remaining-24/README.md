@@ -1,5 +1,7 @@
 # Historical PC map review
 
+**Later follow-up:** [Two Goa research reconstructions](../goa-2004/README.md) raise coverage to 524 of 543 identities. [19 remain unverified](../geographic-followup-2026-11/README.md). The 24-seat review and its checks below are retained as the earlier release record.
+
 Checked 29 November 2026. Three of the 24 previously unresolved seats now have screened research alternatives: **Srinagar, Anantnag and Udhampur**. Together with the previous releases, coverage is **522 of 543 identities (96.1%)** in the 2004 roster. **21 remain unverified.** This is identity coverage, not a measure of boundary accuracy.
 
 [Boundaries and all five nightlights products](https://github.com/yashveeeeeeer/india-geodata/releases/tag/historical-pc-jk-2026-11) use unchanged DataMeet 2019 polygons and previously published values. Select **2004 reference -- 3 J&K PCs** on the [boundary](https://yashveeeeeeer.github.io/india-geodata/electoral/) or [nightlights](https://yashveeeeeeer.github.io/india-geodata/nightlights/) page. These are later research polygons representing a retained framework, not exact historical surveys or certified boundaries. Original archives and existing URLs remain unchanged.

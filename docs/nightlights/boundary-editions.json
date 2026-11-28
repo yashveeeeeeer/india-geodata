@@ -499,7 +499,7 @@
         }
       ],
       "available": false,
-      "reason": "CRS datum and boundary accuracy unverified. Research alternatives cover 522 of 543 seats."
+      "reason": "CRS datum and boundary accuracy unverified. Research alternatives cover 524 of 543 seats."
     },
     {
       "id": "pre2008-ac",
@@ -1392,6 +1392,50 @@
       "computed_regions": 3,
       "reused_regions": 3,
       "prepared_sha256": "81ea9b7b308cf883e803dc6685f49fa2edda1b60bd34b967648ef404bf0b5560"
+    },
+    {
+      "id": "historical-pc-goa-2004",
+      "level": "PC",
+      "region": "Goa (2 seats)",
+      "label": "2004 reference -- Goa research (2 PCs)",
+      "vintage": "1989 framework; later taluka and coastal research geometry",
+      "source_url": "https://www.goaprintingpress.gov.in/downloads/8889/8889-43-SI-EOG-1.pdf",
+      "license": "CC BY-NC-SA 4.0; source-specific attribution retained",
+      "license_url": "https://docs.devdatalab.org/Getting-Started/license/",
+      "caution": "Approximate Panaji and Mormugao land footprints. Later coastline; sub-kilometre accuracy is not established.",
+      "details": "Existing SHRUG talukas and coastal island polygons, grouped using all 40 AC descriptions in the 1989 order. Checked against 2001 Census maps. Fixed research boundaries, not certified historical surveys or legal marine jurisdiction.",
+      "downloads": [
+        {
+          "bytes": 124529,
+          "sha256": "8243da65eef5fe90c5354c0a59a7b55e4b73a442d9a80ccf98458bfcc62a911c",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/india-pc-goa-2004-research.geojson",
+          "format": "GeoJSON"
+        },
+        {
+          "bytes": 84894,
+          "sha256": "c3e8b74a7e5a97b7e26d5a0d2a9caf617fd60e4d28fc174c9523a76f983e78c0",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-goa-2026-11/india-pc-goa-2004-research.parquet",
+          "format": "GeoParquet"
+        }
+      ],
+      "validation": {
+        "features": 2,
+        "unique_keys": 2,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "verified_election_year": 2004,
+        "geometry_status": "approximate research reconstruction",
+        "geometry_review": "passed_research_screening",
+        "overlap_square_metres": 0
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/goa-2004",
+      "available": true,
+      "rows": 2,
+      "computed_regions": 2,
+      "reused_regions": 0,
+      "prepared_sha256": "26dc981e7bb71c815c7fdc6d25d590c7657e5d2bdbceb974702125b91d0dfc3e"
     }
   ],
   "monthly_grid": {
