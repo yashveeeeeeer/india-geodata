@@ -1,12 +1,12 @@
 {
   "collection": "in-rolls",
   "total_contests": 3492,
-  "mapped_winners": 3358,
+  "mapped_winners": 3491,
   "unresolved_results_with_geometry": 0,
-  "contests_with_geometry": 3358,
-  "contests_without_geometry": 134,
-  "unmatched_contests": 134,
-  "unique_boundaries": 3265,
+  "contests_with_geometry": 3491,
+  "contests_without_geometry": 1,
+  "unmatched_contests": 1,
+  "unique_boundaries": 3397,
   "crs": "EPSG:4326",
   "invalid_output_geometries": 0,
   "boundary_inputs": {
@@ -57,6 +57,18 @@
     "pc-wb2014": {
       "filename": "Susewind_Parliament_Constituencies_2014.parquet",
       "sha256": "c642d9ff0a695ea97244dceb2a3c5d6cc0db604625e154f57eb933122759c23c"
+    },
+    "pc-pre2008": {
+      "filename": "india-pc-pre2008-reconstructed.parquet",
+      "sha256": "baf9c527f0d215cd91ef8fdbab306e92fdd2e6a998e2bb73f755306d45485fad"
+    },
+    "ac-assam2023": {
+      "filename": "assam-ac-2023-reference.parquet",
+      "sha256": "fbb079df4cae64944245cdf491a10430646fccfdb790eef8a3178d6de5bd15cf"
+    },
+    "ac-wb2016": {
+      "filename": "west-bengal-ac-2026-reference.parquet",
+      "sha256": "1e8a6aba3183c454ff8597ced7b8fdb09b8fdb3cff35a1182127e661c1a2cd75"
     }
   },
   "source_geometry_repairs": {
@@ -67,7 +79,10 @@
     "ac-jk2022": 1,
     "ac-sikkim2024": 0,
     "ac-datameet": 4,
-    "pc-wb2014": 0
+    "pc-wb2014": 0,
+    "pc-pre2008": 0,
+    "ac-assam2023": 0,
+    "ac-wb2016": 0
   },
   "source_audit": {
     "AE_2023_2026.csv.gz": {
@@ -112,15 +127,13 @@
     }
   },
   "mapped_by_source": {
-    "AE_2023_2026.csv.gz": 2646,
+    "AE_2023_2026.csv.gz": 2778,
     "AE_adjourned_2016_2023.csv.gz": 5,
-    "AE_byelections_2022_2026.csv.gz": 156,
+    "AE_byelections_2022_2026.csv.gz": 157,
     "GE_2024.csv.gz": 542,
     "GE_byelections_2022_2026.csv.gz": 9
   },
   "unmatched_reasons": {
-    "2023 Assam assembly boundaries not cleared for redistribution": 126,
-    "2016 enclave boundary adjustments require a verified edition": 7,
     "non-territorial constituency": 1
   },
   "boundary_sources": [
@@ -129,6 +142,12 @@
       "source": "https://doi.org/10.4119/unibi/2674065",
       "license": "CC BY-NC-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "edition": "ac-assam2023",
+      "source": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
+      "license": "Data licence not specified by the mirror; original source terms apply",
+      "license_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/RECENT_ASSEMBLY.md#credits-and-source-terms"
     },
     {
       "edition": "ac-datameet",
@@ -147,6 +166,12 @@
       "source": "https://github.com/shijithpk/2024_maps_supplement/tree/ea7b72fc761815bfd2392b19793d5af2deb52455",
       "license": "Unlicense (Shijith P. K.)",
       "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE"
+    },
+    {
+      "edition": "ac-wb2016",
+      "source": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
+      "license": "Data licence not specified by the mirror; original source terms apply",
+      "license_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/RECENT_ASSEMBLY.md#credits-and-source-terms"
     },
     {
       "edition": "pc-2019",

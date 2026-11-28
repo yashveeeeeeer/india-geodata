@@ -1,0 +1,127 @@
+{
+  "checked_on": "2026-11-29",
+  "title": "Assam and West Bengal assembly results-map references",
+  "source_credit": "Election Commission of India; GeoJSON conversion and mirror by saisantoshv3 / assemnbly_gis_files",
+  "source_terms": "No data licence specified by the mirror. ECI website terms are linked; no CC or public-domain licence is inferred. Attribution does not change the source terms.",
+  "source_terms_url": "https://www.eci.gov.in/terms-and-conditions",
+  "primary_source_access": [
+    {
+      "file": "S03.js",
+      "url": "https://results.eci.gov.in/ResultAcGenMay2026/ac/S03.js",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "file": "S25.js",
+      "url": "https://results.eci.gov.in/ResultAcGenMay2026/ac/S25.js",
+      "error": "HTTP Error 404: Not Found"
+    }
+  ],
+  "limitations": [
+    "The mirror attributes these files to ECI results maps. The primary JS endpoints returned 404 during this check, so a byte-for-byte comparison with the primary files was not possible.",
+    "Constituency identities, framework compatibility and computational geometry validity are checked. Every legal boundary segment has not been independently surveyed or reconstructed.",
+    "West Bengal uses the 2026 results-map reference for the same numbered post-2016 constituencies. It is not an independently certified 2016 survey."
+  ],
+  "evidence": {
+    "assam_final_order": {
+      "file": "assam-final-order.pdf",
+      "url": "https://www.eci.gov.in/Documents/Delimitation/FinalOrderandNotification.pdf",
+      "status": 200,
+      "bytes": 6925403,
+      "sha256": "dce6860c5e2a8706ce446194b99289e923ebc2c2d046838a10456e6e19f7c6d9",
+      "title": "ECI final delimitation order, Assam, 11 August 2023"
+    },
+    "assam_roster": {
+      "url": "https://www.eci.gov.in/Documents/Delimitation/FINAL-PAPERS1-7.pdf",
+      "sha256": "0e3a40ddf519c5c01572e058c7f5ae8249feeaa1e0f4e962d2427595da98472b",
+      "physical_pdf_pages": [
+        13,
+        14,
+        15
+      ],
+      "checked_constituencies": 126,
+      "roster_file": "assam-2023-roster.csv",
+      "roster_sha256": "f792c5216c3aebb7e09dafee12c45033e2febf20b5d9d8f95d924208050e25fc"
+    },
+    "west_bengal_amendment": {
+      "file": "wb-final-order.pdf",
+      "url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIrhHcmH0H1zVwTA6nR%2Fy1iLt%2FSTLBOCP3SSlWCJGetsovlQU5tQA0dlOH5BqG1dRQEUznkVNb156eBYvAcmid8vH9E%2BzMSZp3eCfkWpn8FL9jBIaoSuPKgaynbi71NSIZkr2kkg88rye%2BcICxvvV2IgNpyRkZjEIXIazJLm8BDu6CHliT4wLqRGsNbsr%2Fd3YcQ%3D%3D",
+      "status": 200,
+      "bytes": 1121183,
+      "sha256": "e54472b6ef73f72c115d7db1d640b9cb908534ec4c8ed2a2f4ea5b64fe6cf475",
+      "title": "ECI final amendment order, West Bengal, 15 March 2016",
+      "physical_pdf_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "affected_assembly_seats": [
+        1,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  "editions": {
+    "assam": {
+      "state_code": "S03",
+      "state": "assam",
+      "features": 126,
+      "build_id": "ac-assam2023",
+      "output_stem": "assam-ac-2023-reference",
+      "source_filename": "eci-2026-assam.geojson",
+      "source_sha256": "2b3efc17aea2adedf25bb598dd0256f878ed01f74de5299a2e0b02790536fb25",
+      "mirror_url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/assam_S03/assam.geojson",
+      "repository_url": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
+      "eligible_results": "Assembly results from 2026 with delimitation ID 5. The five November 2024 by-elections retain their older geometry.",
+      "name_variants": {
+        "88": {
+          "source_name": "DIBRUGRAH",
+          "result_names": [
+            "DIBRUGARH"
+          ],
+          "evidence": "ECI final papers, physical PDF page 15, identifies this numbered constituency. Reviewed spelling variant only; source names and election attributes are preserved."
+        },
+        "109": {
+          "source_name": "HOWARGHAT (ST)",
+          "result_names": [
+            "HOWRAGHAT"
+          ],
+          "evidence": "ECI final papers, physical PDF page 15, identifies this numbered constituency. Reviewed spelling variant only; source names and election attributes are preserved."
+        },
+        "117": {
+          "source_name": "BARKHOLA",
+          "result_names": [
+            "BORKHOLA"
+          ],
+          "evidence": "ECI final papers, physical PDF page 15, identifies this numbered constituency. Reviewed spelling variant only; source names and election attributes are preserved."
+        },
+        "126": {
+          "source_name": "RAM KRISHANA NAGAR (SC)",
+          "result_names": [
+            "RAM KRISHNA NAGAR"
+          ],
+          "evidence": "ECI final papers, physical PDF page 15, identifies this numbered constituency. Reviewed spelling variant only; source names and election attributes are preserved."
+        }
+      }
+    },
+    "west_bengal": {
+      "state_code": "S25",
+      "state": "westbengal",
+      "features": 294,
+      "build_id": "ac-wb2016",
+      "output_stem": "west-bengal-ac-2026-reference",
+      "source_filename": "eci-2026-west_bengal.geojson",
+      "source_sha256": "62755085e5d904d0985e06bdccbe664b7ba22de5bda5c671735a54d19e6eaf2c",
+      "mirror_url": "https://raw.githubusercontent.com/saisantoshv3/assemnbly_gis_files/730263a08afa3cf7a0cd12db68bcddc90aefcc03/2026_assembly_election/west_bengal_S25/west_bengal.geojson",
+      "repository_url": "https://github.com/saisantoshv3/assemnbly_gis_files/tree/730263a08afa3cf7a0cd12db68bcddc90aefcc03",
+      "eligible_results": "Only ACs 1, 5, 6, 7, 8 and 9 from 2016 onward, with delimitation ID 4 or absent. Other existing joins retain their geometry."
+    }
+  }
+}

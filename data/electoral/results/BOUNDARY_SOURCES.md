@@ -1,5 +1,9 @@
 # Boundary source review -- 28 November 2026
 
+This records the historical-boundary v3 review. The subsequent
+[recent assembly update](RECENT_ASSEMBLY.md) adds the attributed Assam and West
+Bengal map references and supersedes the recent-boundary exclusions below.
+
 This review adds a reconstruction of 338 historical parliamentary constituencies
 across 16 states. It does not establish a redistributable post-2023 Assam assembly
 map or a verified post-2016 edition for the six affected West Bengal assembly

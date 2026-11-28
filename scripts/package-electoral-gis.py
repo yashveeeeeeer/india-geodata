@@ -4,11 +4,12 @@ import hashlib
 import json
 import shutil
 import zipfile
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://github.com/yashveeeeeeer/india-geodata'
-TAG = 'electoral-gis-2026-11-28-v3'
+TAG = 'electoral-gis-2026-11-29-v4'
 
 
 def sha(path):
@@ -43,13 +44,16 @@ def main():
     parser.add_argument('--output',type=Path,default=ROOT/'.cache/electoral-gis-release')
     parser.add_argument('--collections',nargs='+',default=['in-rolls','eci','tcpd','sage','bhavnani'])
     parser.add_argument('--tag',default=TAG)
+    parser.add_argument('--checked-on',default=date.today().isoformat())
     args=parser.parse_args()
+    checked=date.fromisoformat(args.checked_on)
     args.output.mkdir(parents=True,exist_ok=True)
     editions={e['id']:e for e in json.loads((ROOT/'docs/_data/electoral_editions.json').read_text(encoding='utf-8'))['editions']}
     boundary_map={'ac-2014':'susewind-ac','ac-pre2008':'pre2008-ac',
         'pc-2019':'datameet-pc','pc-2024':'india-pc-2024','ac-jk2022':'jk-ac-2022',
         'ac-sikkim2024':'sikkim-ac-2024','ac-datameet':'datameet-ac','pc-wb2014':'susewind-pc'}
     boundary_map['pc-pre2008']='pre2008-pc-reconstructed'
+    boundary_map.update({'ac-assam2023':'eci-2026-assam','ac-wb2016':'eci-2026-west_bengal'})
     credits={'in-rolls':'ECI, in-rolls and TCPD','eci':'Election Commission of India',
         'tcpd':'TCPD, Ashoka University','bhavnani':'Rikhil R. Bhavnani','sage':'Noah Dasanaike / SAGE'}
     summaries={
@@ -116,6 +120,10 @@ def main():
             credits_text+='\n- 2014 assembly geometry: Raphael Susewind (2014), GIS shapefiles for India’s parliamentary and assembly constituencies, DOI 10.4119/unibi/2674065. Converted by ramSeraph / indian_admin_boundaries; invalid polygons repaired in this derivative.'
         if 'ac-datameet' in used:
             credits_text+='\n- Additional assembly geometry: DataMeet Trust, CC BY 2.5 India. Reviewed missing seats only; matching multipart features are dissolved.'
+        if any(x in used for x in ['ac-assam2023','ac-wb2016']):
+            credits_text+='\n- Recent Assam and West Bengal assembly references: Election Commission of India results maps, attributed and converted by saisantoshv3 / assemnbly_gis_files. The mirror does not specify a data licence; no CC or public-domain licence is asserted. Source links, immutable file hashes, official constituency evidence and limits of verification are in recent-ac-provenance.json. Assam uses the 2023 framework for 2026 results; the five November 2024 by-elections retain older geometry. West Bengal uses the 2026 map reference for the six affected post-2016 seats only. Invalid source polygons are repaired in these derivatives.'
+            for name in ['recent-ac-provenance.json','recent-ac-audit.json','assam-2023-roster.csv']:
+                shutil.copyfile(ROOT/'data/electoral/results'/name,folder/name)
         if 'pc-wb2014' in used:
             credits_text+='\n- Pre-enclave-transfer parliamentary geometry for West Bengal seats 1, 2 and 3: Raphael Susewind (2014), DOI 10.4119/unibi/2674065; CC BY-NC-SA 4.0.'
         if any(x in used for x in ['pc-2019','pc-2024']):
@@ -145,7 +153,7 @@ def main():
         zipped=args.output/filename
         with zipfile.ZipFile(zipped,'w',zipfile.ZIP_DEFLATED,compresslevel=6) as archive:
             for file in files:
-                info=zipfile.ZipInfo(file.name,date_time=(2026,11,28,0,0,0))
+                info=zipfile.ZipInfo(file.name,date_time=(checked.year,checked.month,checked.day,0,0,0))
                 info.compress_type=zipfile.ZIP_DEFLATED
                 with file.open('rb') as src,archive.open(info,'w',force_zip64=True) as dest:
                     shutil.copyfileobj(src,dest,1024*1024)
@@ -160,8 +168,8 @@ def main():
             size_bytes=zipped.stat().st_size,size=f'{zipped.stat().st_size/1048576:.1f} MB',sha256=sha(zipped),
             storage='release',release_tag=args.tag,download_url=f'{BASE}/releases/download/{args.tag}/{filename}',
             source_url=f'{BASE}/blob/main/data/electoral/results/{slug}/gis-audit.json',
-            terms_url=f'{BASE}/blob/main/data/electoral/results/{slug}/GIS.md',checked_on='2026-11-28')
-        metadata.update(files=[gisfile]+originals,description=summaries[slug],credit_short=credits[slug],
+            terms_url=f'{BASE}/blob/main/data/electoral/results/{slug}/GIS.md',checked_on=args.checked_on)
+        metadata.update(files=[gisfile]+originals,description=summaries[slug],credit_short=credits[slug],checked_on=args.checked_on,
             geographic_status='Polling-station points with votes' if is_sage else 'Constituency polygons with winners',
             formats=list(dict.fromkeys(['zip']+metadata['formats'])),coordinate_system='EPSG:4326 for GIS package; source files vary',
             guide_label='Choose GIS data & download',gis={'file_id':gisfile['id'],'audit_url':gisfile['source_url'],
@@ -170,7 +178,7 @@ def main():
             metadata['validation_sources']=validation_sources
         component_terms(metadata,slug)
         write_json(directory/'metadata.json',metadata)
-        write_json(directory/'manifest.json',dict(checked_on='2026-11-28',release_tag=metadata['storage']['release_tag'],files=metadata['files']))
+        write_json(directory/'manifest.json',dict(checked_on=args.checked_on,release_tag=metadata['storage']['release_tag'],files=metadata['files']))
         (directory/'SHA256SUMS').write_text(''.join(f"{f['sha256']}  {f['filename']}\n" for f in metadata['files']),encoding='utf-8')
         (directory/'GIS.md').write_text(README,encoding='utf-8')
         readme=(directory/'README.md').read_text(encoding='utf-8')

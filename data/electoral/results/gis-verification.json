@@ -4,11 +4,11 @@
     "check": "Both original source rows agree on state, year, level, seat number, candidate and votes; target attributes preserved"
   },
   "in-rolls": {
-    "winner_rows_traced_to_original_records": 3358,
+    "winner_rows_traced_to_original_records": 3491,
     "files": {
-      "AE_2023_2026.csv.gz": 2646,
+      "AE_2023_2026.csv.gz": 2778,
       "AE_adjourned_2016_2023.csv.gz": 5,
-      "AE_byelections_2022_2026.csv.gz": 156,
+      "AE_byelections_2022_2026.csv.gz": 157,
       "GE_2024.csv.gz": 542,
       "GE_byelections_2022_2026.csv.gz": 9
     },
@@ -22,9 +22,9 @@
     "unresolved_contests_with_geometry": 0
   },
   "tcpd": {
-    "winner_rows_traced_to_original_records": 46532,
+    "winner_rows_traced_to_original_records": 46545,
     "files": {
-      "All_States_AE.csv.gz": 41781,
+      "All_States_AE.csv.gz": 41794,
       "All_States_GE.csv.gz": 4751
     },
     "unresolved_contests_with_geometry": 73

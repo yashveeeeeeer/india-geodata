@@ -208,10 +208,12 @@ class Boundaries:
                     st, number, name = 'Jammu & Kashmir', row.seat_id, row.seat_name_en
                 elif edition == 'ac-sikkim2024':
                     st, number, name = 'Sikkim', row.ac_num, row.ac_name
+                elif edition in {'ac-assam2023', 'ac-wb2016'}:
+                    st, number, name = row.ST_NAME, row.AC_NO, row.AC_NAME
                 else:
                     raise ValueError(edition)
                 number = int(number)
-                if edition == 'pc-pre2008':
+                if edition in {'pc-pre2008', 'ac-assam2023', 'ac-wb2016'}:
                     self.name_variants[(edition, state(st), number)] = {
                         seat_name(n) for n in str(row.get('name_variants', '')).split('|') if n}
                 if state(st) == 'sikkim' and edition.startswith('ac-') and number == 32:
@@ -260,9 +262,15 @@ class Boundaries:
                 # ECI/PN/150/2024 explicitly uses pre-delimitation ACs.
                 edition = 'ac-2014'
             elif st == 'assam' and year >= 2023:
-                return None, '2023 Assam assembly boundaries not cleared for redistribution'
+                if year >= 2026 and delim == 5:
+                    edition = 'ac-assam2023'
+                else:
+                    return None, 'Assam election must identify the compatible boundary framework'
             elif st == 'westbengal' and year >= 2016 and number in {1,5,6,7,8,9}:
-                return None, '2016 enclave boundary adjustments require a verified edition'
+                if pd.isna(delim) or delim == 4:
+                    edition = 'ac-wb2016'
+                else:
+                    return None, 'West Bengal election has an incompatible delimitation ID'
             elif st == 'sikkim' and year >= 2024:
                 edition = 'ac-sikkim2024'
             elif pd.notna(delim):

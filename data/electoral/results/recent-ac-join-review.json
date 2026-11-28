@@ -1,0 +1,41 @@
+{
+  "checked_on": "2026-11-29",
+  "previous_release": "electoral-gis-2026-11-28-v3",
+  "release": "electoral-gis-2026-11-29-v4",
+  "collections": {
+    "in-rolls": {
+      "total_contests": 3492,
+      "mapped_winners": 3491,
+      "unmatched_contests": 1,
+      "unresolved_results_with_geometry": 0,
+      "contests_without_geometry": 1,
+      "previous_mapped_winners": 3358,
+      "added_winners": 133,
+      "removed_previously_mapped_winners": 0,
+      "changed_existing_source_attributes": 0,
+      "changed_existing_boundary_ids": 0,
+      "changed_existing_geometry_bytes": 0,
+      "added_by_edition": {
+        "ac-assam2023": 126,
+        "ac-wb2016": 7
+      }
+    },
+    "tcpd": {
+      "total_contests": 64649,
+      "mapped_winners": 46545,
+      "unmatched_contests": 18104,
+      "unresolved_results_with_geometry": 73,
+      "contests_without_geometry": 18031,
+      "previous_mapped_winners": 46532,
+      "added_winners": 13,
+      "removed_previously_mapped_winners": 0,
+      "changed_existing_source_attributes": 0,
+      "changed_existing_boundary_ids": 0,
+      "changed_existing_geometry_bytes": 0,
+      "added_by_edition": {
+        "ac-wb2016": 13
+      }
+    }
+  },
+  "note": "Counts refer to records in overlapping archives. Existing winner attributes and geometry bytes are unchanged. Primary ECI JS endpoints returned 404; attribution to ECI comes from the pinned mirror."
+}

@@ -1,0 +1,133 @@
+{
+  "checked_on": "2026-11-29",
+  "editions": {
+    "assam": {
+      "features": 126,
+      "unique_keys": 126,
+      "crs": "EPSG:4326",
+      "invalid_input_geometries": 20,
+      "invalid_output_geometries": 0,
+      "repaired_constituencies": [
+        {
+          "AC_NO": 4,
+          "AC_NAME": "BAOKHUNGRI"
+        },
+        {
+          "AC_NO": 5,
+          "AC_NAME": "PARBATJHORA"
+        },
+        {
+          "AC_NO": 16,
+          "AC_NAME": " ABHAYAPURI"
+        },
+        {
+          "AC_NO": 17,
+          "AC_NAME": "SRIJANGRAM"
+        },
+        {
+          "AC_NO": 22,
+          "AC_NAME": "MANDIA"
+        },
+        {
+          "AC_NO": 24,
+          "AC_NAME": "BARPETA (SC)"
+        },
+        {
+          "AC_NO": 25,
+          "AC_NAME": "PAKABETBARI"
+        },
+        {
+          "AC_NO": 27,
+          "AC_NAME": "CHAMARIA"
+        },
+        {
+          "AC_NO": 28,
+          "AC_NAME": "BOKO-CHAYGAON (ST)"
+        },
+        {
+          "AC_NO": 44,
+          "AC_NAME": "GORESWAR"
+        },
+        {
+          "AC_NO": 49,
+          "AC_NAME": "SIPAJHAR"
+        },
+        {
+          "AC_NO": 52,
+          "AC_NAME": "JAGIROAD (SC)"
+        },
+        {
+          "AC_NO": 56,
+          "AC_NAME": "RUPAHIHAT"
+        },
+        {
+          "AC_NO": 63,
+          "AC_NAME": "HOJAI"
+        },
+        {
+          "AC_NO": 86,
+          "AC_NAME": "TINSUKIA"
+        },
+        {
+          "AC_NO": 114,
+          "AC_NAME": "LAKHIPUR"
+        },
+        {
+          "AC_NO": 120,
+          "AC_NAME": "DHOLAI (SC)"
+        },
+        {
+          "AC_NO": 122,
+          "AC_NAME": "ALGAPUR-KATLICHERRA"
+        },
+        {
+          "AC_NO": 123,
+          "AC_NAME": "KARIMGANJ NORTH"
+        },
+        {
+          "AC_NO": 124,
+          "AC_NAME": "KARIMGANJ SOUTH"
+        }
+      ],
+      "source_sha256": "2b3efc17aea2adedf25bb598dd0256f878ed01f74de5299a2e0b02790536fb25",
+      "files": {
+        "assam-ac-2023-reference.parquet": {
+          "bytes": 3840059,
+          "sha256": "fbb079df4cae64944245cdf491a10430646fccfdb790eef8a3178d6de5bd15cf"
+        },
+        "assam-ac-2023-reference.geojson": {
+          "bytes": 12431130,
+          "sha256": "2debe7746f9d1f1dbfa5abf092db1a650013418c8a079ba69cd3dc1bac38263a"
+        },
+        "eci-2026-assam.geojson": {
+          "bytes": 11431537,
+          "sha256": "2b3efc17aea2adedf25bb598dd0256f878ed01f74de5299a2e0b02790536fb25"
+        }
+      }
+    },
+    "west_bengal": {
+      "features": 294,
+      "unique_keys": 294,
+      "crs": "EPSG:4326",
+      "invalid_input_geometries": 0,
+      "invalid_output_geometries": 0,
+      "repaired_constituencies": [],
+      "source_sha256": "62755085e5d904d0985e06bdccbe664b7ba22de5bda5c671735a54d19e6eaf2c",
+      "files": {
+        "west-bengal-ac-2026-reference.parquet": {
+          "bytes": 2241960,
+          "sha256": "1e8a6aba3183c454ff8597ced7b8fdb09b8fdb3cff35a1182127e661c1a2cd75"
+        },
+        "west-bengal-ac-2026-reference.geojson": {
+          "bytes": 9685640,
+          "sha256": "3b8403ac963aad82b1ba8fcc89bcd8fdbee5a20e11a9377b836786dacefb268f"
+        },
+        "eci-2026-west_bengal.geojson": {
+          "bytes": 8825360,
+          "sha256": "62755085e5d904d0985e06bdccbe664b7ba22de5bda5c671735a54d19e6eaf2c"
+        }
+      }
+    }
+  },
+  "provenance_sha256": "09f1ff744e616acf68fa70ae8d1349e52fbb9708e9df63676f8e1e361fdaeb3c"
+}
