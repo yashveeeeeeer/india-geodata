@@ -147,6 +147,8 @@ def main():
                 keys, name, state = ["state", "pc"], "pc_name", "state"
             elif eid == "datameet-pc-simplified":
                 keys, name, state = ["st_code", "pc_no"], "pc_name", "st_name"
+            elif eid == "pre2008-pc-reconstructed":
+                keys, name, state = ["state_code", "pc"], "pc_name", "state"
             elif eid in ("datameet-ac", "pre2008-ac") or eid.startswith("eci-2026-"):
                 keys, name, state = ["ST_CODE", "AC_NO"], "AC_NAME", "ST_NAME"
                 if eid == "pre2008-ac":

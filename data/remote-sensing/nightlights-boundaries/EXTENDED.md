@@ -1,12 +1,14 @@
 # Boundary editions and partial-year VIIRS
 
-The [download selector](https://yashveeeeeeer.github.io/india-geodata/nightlights/) offers five products for 19 electoral editions and Census 2011 districts: original DMSP, annual VIIRS, harmonized Li and Chen, monthly VIIRS 2026, and a separate partial-year VIIRS composite. CSV and Parquet contain the same values. The original annual files and their URLs are preserved.
+The [download selector](https://yashveeeeeeer.github.io/india-geodata/nightlights/) offers five products for 20 electoral editions and Census 2011 districts: original DMSP, annual VIIRS, harmonized Li and Chen, monthly VIIRS 2026, and a separate partial-year VIIRS composite. CSV and Parquet contain the same values. The original annual files and their URLs are preserved.
 
 ## Boundary versions
 
 Select the source edition, not a data year, to choose geometry. Older maps stay fixed when applied to later rasters; a 2026 data row does not imply a 2026 boundary. The [edition index](https://yashveeeeeeer.github.io/india-geodata/nightlights/boundary-editions.json) records source URLs, exact input paths and hashes, seat counts, licenses and exclusions. Two historical ECI archives have unresolved coordinate systems and no estimates.
 
 The preparation script repairs polygonal copies and unions repeated rows belonging to one seat. It rejects conflicting names for a repeated seat key. Sangha, display areas and nonpositive seat codes have blank statistics. Census district code 0 remains explicitly labelled as an unassigned area. Pre-2008 state identifiers use `ST_CODE` because some source state names conflict with their codes. Source overlaps between different seats remain; constituency sums are not additive national totals.
+
+The index's `table_boundary_edition` field identifies the edition value inside each file. Existing panel identifiers are preserved.
 
 ## January–October 2026
 
@@ -22,6 +24,7 @@ Use Python 3.12 and `requirements-constituency-data.txt`. Retain the verified an
 
 ```sh
 python scripts/prepare-nightlights-editions.py --local-gis INDIA_GIS --electoral-cache inputs/electoral --original-build .cache/boundary-nightlights --output .cache/extended/geometry
+python scripts/verify-historical-pc-nightlights.py --geometry .cache/extended/geometry --parliamentary-source inputs/electoral/release/india-pc-pre2008-reconstructed.parquet --output .cache/extended/historical-pc-geometry-check.json
 python scripts/build-nightlights-editions.py --geometry .cache/extended/geometry --cache .cache/ntl --original-build .cache/boundary-nightlights --output .cache/extended
 python scripts/build-viirs-partial-year.py --geometry .cache/extended/geometry --monthly .cache/extended/monthly --output .cache/extended/monthly-panels
 python scripts/package-nightlights-editions.py --build .cache/extended --original-release .cache/nightlights-release --output .cache/extended-release --release-url RELEASE_DOWNLOAD_URL

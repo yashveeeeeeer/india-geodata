@@ -22,17 +22,19 @@ def main():
     for record in json.loads((args.release / "extension-downloads.json").read_text()):
         assert digest(args.release / record["file"]) == record["sha256"]
     for filename in ("downloads.json", "original-downloads.json", "extension-downloads.json", "boundary-editions.json",
-                     "extension-validation.json", "extension-annual-validation.json", "monthly-validation.json", "SHA256SUMS.txt"):
+                     "extension-validation.json", "extension-annual-validation.json", "monthly-validation.json",
+                     "historical-pc-geometry-check.json", "SHA256SUMS.txt"):
         shutil.copyfile(args.release / filename, ROOT / "docs/nightlights" / filename)
     metadata_path = ROOT / "data/remote-sensing/nightlights-boundaries/metadata.json"
     metadata = json.loads(metadata_path.read_text())
     metadata["description"] = "Original and harmonized nightlights by boundary version, plus monthly and partial-year VIIRS for January–October 2026."
     metadata["coverage"] = {"spatial": "India and state-specific editions; source coverage varies",
                             "temporal": "DMSP: 1992-2013; annual VIIRS: 2012-2025; monthly VIIRS: Jan-Oct 2026 (partial-year); Li: 1992-2024; Chen: 1992-2025",
-                            "admin_level": "19 electoral editions and Census 2011 districts"}
+                            "admin_level": "20 electoral editions and Census 2011 districts"}
     metadata["license"]["name"] = "Source-specific boundary and raster terms apply"
     metadata["storage"]["release_tag"] = "nightlights-editions-2026-11"
     metadata["build_script"] = "scripts/build-nightlights-editions.py"
+    metadata["last_updated"] = "2026-11-29"
     metadata["guide_label"] = "Choose boundary & download"
     metadata["sources"] += [
         {"name": "Monthly VIIRS V1 vcmslcfg", "url": "https://eogdata.mines.edu/products/vnl/", "authority": "Earth Observation Group, Colorado School of Mines"},

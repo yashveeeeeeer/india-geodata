@@ -69,6 +69,14 @@ def main():
     new = [e for e in editions if not e.get("reuse_original_level")]
     hashes = {e["id"]: digest(geometry / e["prepared_file"]) for e in editions}
     assert hashes == {e["id"]: e["prepared_sha256"] for e in editions}
+    historical = json.loads((args.build / "historical-pc-geometry-check.json").read_text())
+    assert historical["code_sha256"] == digest(ROOT / "scripts/verify-historical-pc-nightlights.py")
+    assert historical["assembly_geometry_sha256"] == hashes["pre2008-ac"]
+    assert historical["membership_sha256"] == digest(ROOT / "data/electoral/results/historical-pc-membership.csv")
+    assert historical["parliamentary_source_sha256"] == next(e for e in editions if e["id"] == "pre2008-pc-reconstructed")["input"]["sha256"]
+    assert historical["constituencies_checked"] == 338 and historical["assembly_members_checked"] == 2584
+    assert historical["maximum_symmetric_difference_square_degrees"] <= 1e-10
+    shutil.copyfile(args.build / "historical-pc-geometry-check.json", args.output / "historical-pc-geometry-check.json")
     regions = {e["id"]: pd.read_parquet(geometry / e["prepared_file"], columns=["region_id"]).region_id.tolist() for e in editions}
     for edition in editions:
         table_editions = pd.read_parquet(geometry / edition["prepared_file"], columns=["boundary_edition"]).boundary_edition.unique()
@@ -84,6 +92,8 @@ def main():
         assert audit["manifest_item"] == item and audit["boundary_sha256"] == expected
         assert audit["code_sha256"] == digest(ROOT / "scripts/build-nightlights-editions.py")
         assert audit["shared_code_sha256"] == digest(ROOT / "scripts/constituency_data.py")
+        if "merged_batches" in audit:
+            assert audit["merged_batches"]["code_sha256"] == digest(ROOT / "scripts/merge-nightlights-edition-build.py")
         if item["series"] == "viirs":
             assert audit["observation_coverage"]["applied"]
             assert audit["observation_coverage"]["code_sha256"] == digest(ROOT / "scripts/mask-boundary-viirs.py")
@@ -128,6 +138,8 @@ def main():
     monthly_folder = args.build / "monthly-panels"
     monthly = json.loads((monthly_folder / "validation.json").read_text())
     assert monthly["code_sha256"] == digest(ROOT / "scripts/build-viirs-partial-year.py")
+    if "merged_batches" in monthly:
+        assert monthly["merged_batches"]["code_sha256"] == digest(ROOT / "scripts/merge-nightlights-edition-build.py")
     assert monthly["boundary_sha256"] == hashes and monthly["partial_year"] is True
     assert monthly["months"] == [f"2026-{i:02d}" for i in range(1, len(monthly["months"])+1)]
     assert monthly["months"][-1] == "2026-10", "This release must include October, the latest verified EOG month"
@@ -161,9 +173,10 @@ def main():
     assert len(all_files) == len(editions)*5*2
     choices = [(r["boundary_edition"], r["product"], r["file"].split(".")[-1]) for r in all_files]
     assert len(choices) == len(set(choices))
-    summary = {"checked_on": "2026-11-28", "packaging_code_sha256": digest(__file__),
+    summary = {"checked_on": "2026-11-29", "source_availability_checked_on": "2026-11-28", "packaging_code_sha256": digest(__file__),
                "available_geographies": len(editions), "unavailable_editions": [e["id"] for e in registry["editions"] if not e["available"]],
                "new_annual_editions": len(new), "annual_source_rasters": len(annual),
+               "historical_pc_polygons_independently_checked": historical["constituencies_checked"],
                "months": monthly["months"], "partial_year": True, "period_end": "2026-10-31",
                "new_data_files": len(files), "reused_data_files": len(reused), "total_data_files": len(all_files),
                "independent_region_year_checks": sum(len(c) for a in annual for c in a["independent_checks"].values()),
