@@ -1,0 +1,729 @@
+{
+  "checked_on": "2026-11-29",
+  "code_sha256": "cdcef55d45602f4ed8648ff43d8b3d352e656d3a61e5b3753a4d32f2ee8d572a",
+  "build_code_sha256": "95f41fdc8c769f5361fba714ba77dbfd65d907ae41c803693c1da1f18d05591d",
+  "provenance_sha256": "c89b20f9c1be8d978a27aa71dec20583ac27185dc9285b11729e84a118823d0b",
+  "boundary_sha256": "d8bb5bd86acf6fc429099d4cb41e7980f31b8e6df806d4131c01de5fb52ac400",
+  "geometry_review": "passed_research_screening",
+  "screening_scope": "Whole-UT 2004 identity and broad placement of a later generalized research extent, including tidal/water areas",
+  "source_conservation_difference_square_degrees": 0.0,
+  "district_overlap_square_degrees": 0,
+  "fort_supplement_square_metres": 336.8235184518999,
+  "components": [
+    {
+      "name": "Daman",
+      "bounds": [
+        72.8046029,
+        20.366417,
+        72.9041172,
+        20.47803
+      ],
+      "area_km2": 71.45940209580051
+    },
+    {
+      "name": "Diu and Ghoghla",
+      "bounds": [
+        70.870788,
+        20.6995065,
+        71.007381,
+        20.7431268
+      ],
+      "area_km2": 38.3260014858517
+    },
+    {
+      "name": "Simbor offshore envelope and fort",
+      "bounds": [
+        71.1498735,
+        20.7590634,
+        71.1554387,
+        20.7639262
+      ],
+      "area_km2": 0.1358135619647877
+    },
+    {
+      "name": "Simbor western bank envelope",
+      "bounds": [
+        71.1459188,
+        20.7582504,
+        71.1497605,
+        20.7714368
+      ],
+      "area_km2": 0.41344151864034995
+    }
+  ],
+  "simbor_coastal_polygons_covered": [
+    7084,
+    7085,
+    7086,
+    7087,
+    7088,
+    7089,
+    7090
+  ],
+  "grid_registration": {
+    "DD04": {
+      "heldout_grid_residual_metres": [
+        11.757086845864574,
+        7.447538163256948,
+        11.697979162345542,
+        7.461553163407537
+      ],
+      "manual_pixel_uncertainty": 2
+    },
+    "DD06": {
+      "heldout_grid_residual_metres": [
+        1.203490924686928,
+        1.147657779886618,
+        1.1489630437324165,
+        1.2020630584087235
+      ],
+      "manual_pixel_uncertainty": 2
+    }
+  },
+  "boundary_samples": [
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        478,
+        346
+      ],
+      "distance_metres": 77.57068563454165
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        470,
+        395
+      ],
+      "distance_metres": 18.726080964873812
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        520,
+        448
+      ],
+      "distance_metres": 21.22658928336208
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        462,
+        488
+      ],
+      "distance_metres": 34.786815470979164
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        401,
+        467
+      ],
+      "distance_metres": 236.20538873402873
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        398,
+        625
+      ],
+      "distance_metres": 25.32465727642217
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        426,
+        606
+      ],
+      "distance_metres": 97.1190047363211
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        476,
+        609
+      ],
+      "distance_metres": 16.702640012465316
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        494,
+        594
+      ],
+      "distance_metres": 45.345302500657084
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        533,
+        597
+      ],
+      "distance_metres": 36.75079558296304
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        559,
+        631
+      ],
+      "distance_metres": 33.78137096547467
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        572,
+        639
+      ],
+      "distance_metres": 31.43400288283193
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        559,
+        661
+      ],
+      "distance_metres": 49.17010363864501
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        565,
+        671
+      ],
+      "distance_metres": 71.24195072248934
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        558,
+        695
+      ],
+      "distance_metres": 13.270132492724507
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        527,
+        709
+      ],
+      "distance_metres": 178.31720513333778
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        478,
+        735
+      ],
+      "distance_metres": 47.14041024825987
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        441,
+        748
+      ],
+      "distance_metres": 9.19801999939179
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        449,
+        796
+      ],
+      "distance_metres": 79.38789206399791
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        481,
+        824
+      ],
+      "distance_metres": 128.67384769921952
+    },
+    {
+      "sheet": "DD04",
+      "kind": "Daman inland state boundary",
+      "pixel": [
+        529,
+        859
+      ],
+      "distance_metres": 28.43539794814573
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        397,
+        258
+      ],
+      "distance_metres": 151.04353826272614
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        432,
+        231
+      ],
+      "distance_metres": 164.97668901928049
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        510,
+        216
+      ],
+      "distance_metres": 93.2446476294505
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        555,
+        210
+      ],
+      "distance_metres": 222.52470072495558
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        599,
+        187
+      ],
+      "distance_metres": 37.88136444589313
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        645,
+        157
+      ],
+      "distance_metres": 109.57603706011797
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        665,
+        148
+      ],
+      "distance_metres": 56.74216119532167
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        685,
+        163
+      ],
+      "distance_metres": 93.25059580585675
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        700,
+        183
+      ],
+      "distance_metres": 83.96218984149515
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        728,
+        187
+      ],
+      "distance_metres": 57.50031489304904
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        767,
+        217
+      ],
+      "distance_metres": 211.03884026890185
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        793,
+        211
+      ],
+      "distance_metres": 15.747324199199074
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        855,
+        200
+      ],
+      "distance_metres": 19.01721187912886
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        912,
+        187
+      ],
+      "distance_metres": 2.372205230642382
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        936,
+        195
+      ],
+      "distance_metres": 21.563082829535567
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        945,
+        226
+      ],
+      "distance_metres": 1.336984494368538
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        980,
+        241
+      ],
+      "distance_metres": 125.86337917792395
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        1034,
+        261
+      ],
+      "distance_metres": 10.611204005715699
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        1055,
+        277
+      ],
+      "distance_metres": 50.79690296236245
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        1065,
+        242
+      ],
+      "distance_metres": 12.656964725572472
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        1076,
+        216
+      ],
+      "distance_metres": 32.691120678249
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        1110,
+        211
+      ],
+      "distance_metres": 149.1980243860612
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        1157,
+        171
+      ],
+      "distance_metres": 55.001924061566946
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu northern state boundary",
+      "pixel": [
+        1171,
+        151
+      ],
+      "distance_metres": 14.085235271845841
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        398,
+        348
+      ],
+      "distance_metres": 142.20054665779517
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        450,
+        353
+      ],
+      "distance_metres": 95.24529482178433
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        500,
+        376
+      ],
+      "distance_metres": 79.9818523777968
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        525,
+        413
+      ],
+      "distance_metres": 56.361791826520566
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        550,
+        415
+      ],
+      "distance_metres": 77.34725467443963
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        574,
+        415
+      ],
+      "distance_metres": 2.0003685031682292
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        605,
+        409
+      ],
+      "distance_metres": 4.113216648832993
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        649,
+        356
+      ],
+      "distance_metres": 83.57077983614907
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        700,
+        344
+      ],
+      "distance_metres": 1.1701138255392898
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        735,
+        351
+      ],
+      "distance_metres": 177.69953262292904
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        759,
+        365
+      ],
+      "distance_metres": 316.04705143879426
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        820,
+        377
+      ],
+      "distance_metres": 47.310643695377436
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        869,
+        389
+      ],
+      "distance_metres": 31.47025825997449
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        908,
+        377
+      ],
+      "distance_metres": 44.63859551138528
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        950,
+        372
+      ],
+      "distance_metres": 105.98842117376336
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        978,
+        372
+      ],
+      "distance_metres": 82.68114381775875
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        1006,
+        395
+      ],
+      "distance_metres": 6.904476147241492
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        1034,
+        409
+      ],
+      "distance_metres": 183.2361099654479
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        1084,
+        367
+      ],
+      "distance_metres": 108.0535209293578
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        1140,
+        344
+      ],
+      "distance_metres": 7.88857327117958
+    },
+    {
+      "sheet": "DD06",
+      "kind": "Diu southern shore",
+      "pixel": [
+        1157,
+        329
+      ],
+      "distance_metres": 0.6024472380551054
+    }
+  ],
+  "maximum_sample_distance_metres": 316.04705143879426,
+  "named_location_checks": [
+    {
+      "name": "Diu Island",
+      "code": "INDD006",
+      "lon": 70.9239,
+      "lat": 20.717,
+      "covered_by_polygon": true,
+      "distance_metres": 0.0
+    },
+    {
+      "name": "Pani Kotha",
+      "code": "INDD005",
+      "lon": 70.9957,
+      "lat": 20.718999999999998,
+      "covered_by_polygon": true,
+      "distance_metres": 0.0
+    },
+    {
+      "name": "Fort St. Anthony of Simbor",
+      "code": "INDD002",
+      "lon": 71.15100000000001,
+      "lat": 20.763,
+      "covered_by_polygon": false,
+      "distance_metres": 16.072475117207954
+    }
+  ],
+  "comparison": {
+    "datameet_iou": 0.8525534087382269,
+    "datameet_area_km2": 95.56665739161348,
+    "research_extent_area_km2": 110.33465866225737,
+    "research_outside_datameet_km2": 15.577947175609383,
+    "datameet_outside_research_km2": 0.8099459049653065,
+    "interpretation": "Different tidal extent plus Simbor and Pani Kotha coverage; do not interpret IoU as positional accuracy."
+  },
+  "limitations": [
+    "Survey date of the source vectors is not established. A 2004 identity does not make this a 2004 shoreline.",
+    "SOI/Census/CZMP materials can share base-map lineage. Separate checks are not an independent land survey.",
+    "Map samples test selected boundary positions, not every vertex. Manual image reading adds approximately 35-90 metres of uncertainty.",
+    "Daman includes a wider tidal foreshore than DataMeet. Diu and Simbor envelopes include generalized water/channel areas; do not use as a precise land-area or cadastral mask.",
+    "The published Simbor fort point lies slightly outside the mapped coastal polygon. Record its distance, without moving either the point or polygon.",
+    "Exact historical shoreline, legal marine jurisdiction, and certified positional accuracy are not established."
+  ],
+  "not_established": [
+    "exact 2004 coastline",
+    "land-only mask",
+    "legal marine jurisdiction",
+    "certified boundary accuracy"
+  ],
+  "nightlights_review": "Separate packaged verification required before download publication"
+}

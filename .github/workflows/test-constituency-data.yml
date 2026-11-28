@@ -9,6 +9,9 @@ on:
       - 'scripts/*goa-historical-pc.py'
       - 'data/electoral/historical-review/goa-2004/**'
       - 'tests/test_goa_historical_pc.py'
+      - 'scripts/*daman-diu*.py'
+      - 'data/electoral/historical-review/daman-diu-2004/**'
+      - 'tests/test_daman_diu_historical_pc.py'
       - 'data/electoral/historical-review/remaining-31/**'
       - 'tests/test_retained_historical_pc.py'
       - 'scripts/*viirs.py'
@@ -32,6 +35,9 @@ on:
       - 'scripts/*goa-historical-pc.py'
       - 'data/electoral/historical-review/goa-2004/**'
       - 'tests/test_goa_historical_pc.py'
+      - 'scripts/*daman-diu*.py'
+      - 'data/electoral/historical-review/daman-diu-2004/**'
+      - 'tests/test_daman_diu_historical_pc.py'
       - 'data/electoral/historical-review/remaining-31/**'
       - 'tests/test_retained_historical_pc.py'
       - 'scripts/*viirs.py'
@@ -62,6 +68,7 @@ jobs:
       - run: python -m unittest discover -s tests -p test_nightlights_editions.py
       - run: python -m unittest discover -s tests -p test_retained_historical_pc.py
       - run: python -m unittest discover -s tests -p test_goa_historical_pc.py
+      - run: python -m unittest discover -s tests -p test_daman_diu_historical_pc.py
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
