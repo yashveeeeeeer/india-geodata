@@ -33,6 +33,10 @@ def sha(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
+def read_json(path):
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
 def geometry_keys(geometries):
     return [hashlib.sha256(shapely.to_wkb(shapely.normalize(g))).hexdigest() for g in geometries]
 
@@ -171,7 +175,7 @@ def main():
     parser.add_argument("--release-base", required=True)
     parser.add_argument("--existing-index", type=Path)
     args = parser.parse_args()
-    records = json.loads((args.sources / "sources-verified.json").read_text())
+    records = read_json(args.sources / "sources-verified.json")
     args.output.mkdir(parents=True, exist_ok=True)
     paths = {"country": ROOT / "data/administrative/country/india-composite.geojson",
         "hyderabad": ROOT / "data/environment/landuse/hyderabad/Hyderabad_Landuse.geojson",
@@ -183,7 +187,7 @@ def main():
     goa = states.loc[states.ST_NM.eq("Goa")].geometry.union_all()
     assert not goa.is_empty
     existing = shapely.STRtree(list(shapely.make_valid(hyderabad.geometry.array)) + [shapely.make_valid(goa)])
-    prior = json.loads(args.existing_index.read_text()) if args.existing_index and args.existing_index.exists() else {"editions": []}
+    prior = read_json(args.existing_index) if args.existing_index and args.existing_index.exists() else {"editions": []}
     editions = list(prior["editions"])
     for date in sorted({r["snapshot_date"] for r in records}):
         print(f"Reading source snapshot {date}", flush=True)
