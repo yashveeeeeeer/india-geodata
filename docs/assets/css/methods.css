@@ -1,0 +1,14 @@
+.methods-note { max-width: 800px; padding-top: 2.5rem; padding-bottom: 3rem; }
+.methods-note h1 { font-size: clamp(1.8rem, 5vw, 2.5rem); line-height: 1.15; margin: .5rem 0 1rem; }
+.methods-note h2 { margin-top: 1.8rem; font-size: 1.2rem; }
+.methods-note p { line-height: 1.65; margin-bottom: 1rem; }
+.methods-kicker, .methods-references { font-size: .85rem; }
+.methods-lead { font-size: 1.1rem; }
+.methods-downloads { display: flex; flex-wrap: wrap; gap: .7rem 1.2rem; margin: 1.5rem 0; }
+.methods-downloads a { font-weight: 600; }
+.methods-note pre { overflow-x: auto; padding: 1rem; background: #f3f4f5; border-radius: 4px; line-height: 1.7; }
+.methods-note code { font-size: .85em; overflow-wrap: anywhere; }
+.methods-note pre code { overflow-wrap: normal; }
+.method-equation { padding: .8rem 1rem; border-left: 3px solid #45624e; }
+.methods-references { padding-left: 1.3rem; line-height: 1.5; }
+.methods-references li { margin: .5rem 0; }

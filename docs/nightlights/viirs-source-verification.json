@@ -1,0 +1,4308 @@
+{
+  "checks": [
+    {
+      "year": 2012,
+      "reference_kind": "eog_original",
+      "eog_file": "VNL_v21_npp_201204-201212_global_vcmcfg_c202205302300.average_masked.dat.tif.gz",
+      "eog_url": "https://eogdata.mines.edu/nighttime_light/annual/v21/2012/VNL_v21_npp_201204-201212_global_vcmcfg_c202205302300.average_masked.dat.tif.gz",
+      "eog_sha256": "b370ac6bd9e758b4469f8d93a49afb7d3c50f63289b72c8c3e9edb651836106d",
+      "mirror_sha256": "3f42ce6d34cd2e7ccd206430afa1874103f90983886d1e213bfb0228c5d5cb1d",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "coverage_file": {
+        "year": 2012,
+        "name": "VNL_v21_npp_201204-201212_global_vcmcfg_c202205302300.cf_cvg.dat.tif.gz",
+        "url": "https://eogdata.mines.edu/nighttime_light/annual/v21/2012/VNL_v21_npp_201204-201212_global_vcmcfg_c202205302300.cf_cvg.dat.tif.gz",
+        "bytes": 1690433001,
+        "sha256": "064f8f360214847f1353b2c094d5c11310bcc8e8054620f2c19650f6882c2cb8"
+      },
+      "regions_with_no_observation_pixels": {
+        "district": [
+          {
+            "region_id": "district-census2011:241",
+            "pixels_without_observations": 14
+          },
+          {
+            "region_id": "district-census2011:062",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "district-census2011:056",
+            "pixels_without_observations": 5
+          },
+          {
+            "region_id": "district-census2011:242",
+            "pixels_without_observations": 1
+          }
+        ],
+        "ac": [
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:007",
+            "pixels_without_observations": 5
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:042",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "ac-susewind2014:Sikkim:030",
+            "pixels_without_observations": 2
+          },
+          {
+            "region_id": "ac-susewind2014:Sikkim:001",
+            "pixels_without_observations": 12
+          }
+        ],
+        "pc": [
+          {
+            "region_id": "pc-datameet2019:05:01",
+            "pixels_without_observations": 5
+          },
+          {
+            "region_id": "pc-datameet2019:05:03",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "pc-datameet2019:11:01",
+            "pixels_without_observations": 20
+          }
+        ]
+      }
+    },
+    {
+      "year": 2013,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V21/20130101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "e0e5a61a9da64ae4047f9b3ba66acbbf0e62fa8f23103d9773a61de93e8663ff",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2013_0_0.zip",
+          "sha256": "a7e2488fc1d0e07830777e7384e1acf3a0eedd84dee2ecd64f5e2b64f2e24d17",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2013_0_1900.zip",
+          "sha256": "d0c08984abd55697b68bb2eb8b5d5780f92c33de2c5c5ddbf20aae3174f12fe7",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2013_0_3800.zip",
+          "sha256": "8493f232152fbeaaeea26818191ca0ef07aebf2245928a970473ed3079abb1a3",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2013_0_5700.zip",
+          "sha256": "a98f08fe3f40a60224cfa8b3e006349be920bcd0e2fb7ac7c43e872aa2a1d3ba",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2013_1900_0.zip",
+          "sha256": "c0d84520cebb65d9618c6b90bf05c10e6262950f6699c6e6ee0a0d7ca8df9a88",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2013_1900_1900.zip",
+          "sha256": "bf29492072019a60ad7285c297ed0ba089da9c7171c436484ae3de4cc9ca9c76",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2013_1900_3800.zip",
+          "sha256": "f770c20bd5e5957f198ab00a8ac2415ba0edbb2525873718f38e5a0369a6ef65",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2013_1900_5700.zip",
+          "sha256": "f9bb915cd6b6ce581edf9f20148be933e0540937b959f31bcfeec8d8722deb50",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2013_3800_0.zip",
+          "sha256": "55c67ce2dcac02891968c91000dcc123d3990fe2551390f1120484b6a0950a0e",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2013_3800_1900.zip",
+          "sha256": "98df337d1b060edb6f9521b7480e2057cc9bb629274577c0b849d66e121de4dc",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2013_3800_3800.zip",
+          "sha256": "db8c2288d4b505e1d06f5aa8ca97b03cd72c01ec73a7d7af6e89dc7751358683",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2013_3800_5700.zip",
+          "sha256": "3cbee247d77e9c7369a3fb25de0348a256d49562d1abfe840f0ac86c13997a1f",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2013_5700_0.zip",
+          "sha256": "157702c966f0caa6ee4ec33cfb32c62fbac43327fea51585dee4a6877144fbaa",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2013_5700_1900.zip",
+          "sha256": "f4288a2f2c81ef543590fd3ba4d3640e31b6610bfa04ee0d515c0af32c38fd3e",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2013_5700_3800.zip",
+          "sha256": "283b357eb1b5175a061dd4eef4e619b6c1cac6b640d710047f89d25de33f8cfc",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2013_5700_5700.zip",
+          "sha256": "4eb9d7b8dc1597403a59fe2276e23ab3322addef5e2c0adc90f101cd50b43e76",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [
+          {
+            "region_id": "district-census2011:000",
+            "pixels_without_observations": 140
+          }
+        ],
+        "ac": [],
+        "pc": [
+          {
+            "region_id": "pc-datameet2019:01:04",
+            "pixels_without_observations": 140
+          }
+        ]
+      }
+    },
+    {
+      "year": 2014,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V21/20140101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "12536ec701ec321975e9e50d80178ad070e9b1e7ce0f32fc99eeab4201bf1161",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2014_0_0.zip",
+          "sha256": "aa6e5671302f2b5566634cebf7f2cd0e3f2258724ba7f1bd834667fb4591c192",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2014_0_1900.zip",
+          "sha256": "667795d4d9a31aca323297c115a55bcc2368031ebf910cb8dd57511f82b281b0",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2014_0_3800.zip",
+          "sha256": "8286872e5dc1154e9753213007e28a9ca250984a56bb8e9fee6e6bd06a9d50e6",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2014_0_5700.zip",
+          "sha256": "96992c3e10ed861a8eb1670af2face7fe824a23a37fbc06fe9845ed0852f018e",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2014_1900_0.zip",
+          "sha256": "51c29c8a126bbefcca99895a1d0c0c56935529b9048a0f2ed98226799dbe94ca",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2014_1900_1900.zip",
+          "sha256": "4c64495d8fe465f671273337f89ab48646eb9767e3d2ed7351b4d080f0daabb4",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2014_1900_3800.zip",
+          "sha256": "5f4f12caad06488e86d5243a4ac1680c5776fafe20187940a1fb65627c8d73c0",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2014_1900_5700.zip",
+          "sha256": "eb0a4280d3ded409f4c2250a5a3808e78cd826c47ee5d63ea96d32cfa10e08d7",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2014_3800_0.zip",
+          "sha256": "a17c5f0fb9c8359d1633c47e64bc3c1f5ec3ffb18805aa5f3c02ba0380739884",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2014_3800_1900.zip",
+          "sha256": "c1063721dc798d0675b9f7d37465c77d31a227f4d196a0e24abe931ec7f21e9a",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2014_3800_3800.zip",
+          "sha256": "70aeec2afc2912cb8937d6bbb3c3bf46edc6273c8a47ce71a17afebec7779b55",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2014_3800_5700.zip",
+          "sha256": "c9dd9e95b086ce72585b98685439a5f88e30f51d1afd6521e55f5775028d9660",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2014_5700_0.zip",
+          "sha256": "41fd9a666b073b15c94502f42fd0c477a1ce207c19105652903097446ad1df93",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2014_5700_1900.zip",
+          "sha256": "028a86de693c93bbfe81be310c7e75d9457f19e4d1e6685dfc77e5294d0b54e9",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2014_5700_3800.zip",
+          "sha256": "9c7b6181bf0146177cdb52b5a8ff6ec28414b296caa90a9ec3fe37e6eee28a57",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2014_5700_5700.zip",
+          "sha256": "f5a6087995f42330cfd483feb5707ef81be3cf20d834e4a1ad162e823e6686b5",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [
+          {
+            "region_id": "district-census2011:000",
+            "pixels_without_observations": 32
+          },
+          {
+            "region_id": "district-census2011:241",
+            "pixels_without_observations": 3
+          }
+        ],
+        "ac": [
+          {
+            "region_id": "ac-susewind2014:Sikkim:001",
+            "pixels_without_observations": 2
+          }
+        ],
+        "pc": [
+          {
+            "region_id": "pc-datameet2019:11:01",
+            "pixels_without_observations": 7
+          },
+          {
+            "region_id": "pc-datameet2019:01:04",
+            "pixels_without_observations": 32
+          }
+        ]
+      }
+    },
+    {
+      "year": 2015,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V21/20150101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "27b3daeeb560b00898caf8b97288e86cbf722e7bea515d0cb93b9015c4a91bc0",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2015_0_0.zip",
+          "sha256": "a08b6fffdc2f92d6b050e0c8d26ecf97c6c227cd535d47232d0e620966569f49",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2015_0_1900.zip",
+          "sha256": "8a1cf381c07c573403bd633611c8355fb1de9fd18dbd5e60e3012410c23a22ff",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2015_0_3800.zip",
+          "sha256": "2e9d5a4f8931c66392518fb9c049071f871dc929796e14ce9fd5cbe1e8a97160",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2015_0_5700.zip",
+          "sha256": "78acd6d258fbbcc2f04adf642f4059645cc019c80d20fab2e64002892f671f97",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2015_1900_0.zip",
+          "sha256": "5484d73b3f175f938de7204dbadde1e7bcd8df9c4e11623a0c88cae7ab31c1cd",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2015_1900_1900.zip",
+          "sha256": "05c53bd3087bb7928ad2d4eeb06a4edb2668f195abbf93337d7a928690d1d056",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2015_1900_3800.zip",
+          "sha256": "93bf9738e91d95c9231121c0860bbaab390c19fc54bc7006d575279719647f2c",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2015_1900_5700.zip",
+          "sha256": "317e5d91f6e8403426c830abbc731b3e85cdcaccf61724d2412a233f371ba236",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2015_3800_0.zip",
+          "sha256": "13339c808032ca3569007112821023760ce790575041d1e8dc8267307fbf64c8",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2015_3800_1900.zip",
+          "sha256": "6c8d5a2f701948fdd388cce6d19747749eaaa93cb3b2121923e5d3ec8552f127",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2015_3800_3800.zip",
+          "sha256": "8bdf5bf4a9d0273f6dabce3f60b513ca2cd189cf7934f67c3966799eabded653",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2015_3800_5700.zip",
+          "sha256": "dc7ad43316e52c2557ab8ba1069deffb258d7bffc839c1c860d082840f6d0ff2",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2015_5700_0.zip",
+          "sha256": "7b5f82e752997f0b727c5950f408a7a7fc7edf8bd720356c56f390832fab748b",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2015_5700_1900.zip",
+          "sha256": "643eba4a9aa1873c5b73398815f362817021b94e64ddc2260cd3839fdcc1b36b",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2015_5700_3800.zip",
+          "sha256": "f7e76bc1d61fd4c4ead2135d955c77932707d35f555ae1dac335e84cb9f4fbbf",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2015_5700_5700.zip",
+          "sha256": "adfbf18f1d9baa4d67ad91d54a376e9858f45ea299eb8a75acc0f110abb55ffa",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [
+          {
+            "region_id": "district-census2011:057",
+            "pixels_without_observations": 33
+          },
+          {
+            "region_id": "district-census2011:000",
+            "pixels_without_observations": 119
+          },
+          {
+            "region_id": "district-census2011:241",
+            "pixels_without_observations": 25
+          },
+          {
+            "region_id": "district-census2011:056",
+            "pixels_without_observations": 3
+          },
+          {
+            "region_id": "district-census2011:242",
+            "pixels_without_observations": 7
+          }
+        ],
+        "ac": [
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:007",
+            "pixels_without_observations": 3
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:042",
+            "pixels_without_observations": 5
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:046",
+            "pixels_without_observations": 28
+          },
+          {
+            "region_id": "ac-susewind2014:Sikkim:030",
+            "pixels_without_observations": 7
+          },
+          {
+            "region_id": "ac-susewind2014:Sikkim:001",
+            "pixels_without_observations": 24
+          }
+        ],
+        "pc": [
+          {
+            "region_id": "pc-datameet2019:05:01",
+            "pixels_without_observations": 3
+          },
+          {
+            "region_id": "pc-datameet2019:05:02",
+            "pixels_without_observations": 33
+          },
+          {
+            "region_id": "pc-datameet2019:11:01",
+            "pixels_without_observations": 36
+          },
+          {
+            "region_id": "pc-datameet2019:01:04",
+            "pixels_without_observations": 119
+          }
+        ]
+      }
+    },
+    {
+      "year": 2016,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V21/20160101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "26d7d16b367fd2e480a4152e7cf8d18ae272707ed3a420afba944cdd6364c98f",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2016_0_0.zip",
+          "sha256": "49e4707d6401c3887a730ebfd21f76ccaef085d712af680611bbce60ef792a38",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2016_0_1900.zip",
+          "sha256": "8b62073d67d24b936b6b503169e7bea5ef6fb02aa07038b8da561740ca477ba8",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2016_0_3800.zip",
+          "sha256": "81b67475f8c20f2295c8f372e65306e3f96159657aafc89b1f31695c88ff3fef",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2016_0_5700.zip",
+          "sha256": "cd1e54e4f96abd3cd44e8341644db188b54bca3c369477c8cea7b9b285a8b65c",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2016_1900_0.zip",
+          "sha256": "2b447638cf23f29ec87ed0ef092d3a3a8291ac3e33bf7f8018a72cbfc9005ccc",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2016_1900_1900.zip",
+          "sha256": "207067337f60a976d67c91dba6c0f298d029e43d27d0ce58de690d80ac45baf9",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2016_1900_3800.zip",
+          "sha256": "870db4f9a6ec3f7c41842f0b659d19426de69a86cdf9175b9e1cdcd4824a538d",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2016_1900_5700.zip",
+          "sha256": "5002c6196aee0dcd1e903f2b43506b49c82f857e691249250a9617d9902b3b2e",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2016_3800_0.zip",
+          "sha256": "c3e8792f2568d54dcd207d8220d1b313408ad335d443a1c164b7bb609798a2ad",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2016_3800_1900.zip",
+          "sha256": "fa26bbe7f626596637cc47a5431e33479a7fe44e3c37c5bc2abab6c4277ae44b",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2016_3800_3800.zip",
+          "sha256": "14be66ac9ba4eff17ac88605ffceed47f7b7ed3f29bfa5fe67d3abde3df3c178",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2016_3800_5700.zip",
+          "sha256": "04763480493e0c1bad236ba1b903910ce640650341a1be7f6e2a4e69aad0286e",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2016_5700_0.zip",
+          "sha256": "7e6a6da975d1334160fb38524d69a4192504417e1c9b0a93aa001a7a3f39659b",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2016_5700_1900.zip",
+          "sha256": "def6f26f5e5bb8b08fce668026e1bfb50775199a278ae70cdc4a9ec1c5da2439",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2016_5700_3800.zip",
+          "sha256": "0ae3288ea7aea719cfafeabe7fa73e2e22c1940cdf7b7726bcc9fc6b644a5418",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2016_5700_5700.zip",
+          "sha256": "ae009f0d0a8ebfffb09871a9ee3974db543c334d252b58e4ecf03d3053597775",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [
+          {
+            "region_id": "district-census2011:057",
+            "pixels_without_observations": 40
+          },
+          {
+            "region_id": "district-census2011:000",
+            "pixels_without_observations": 127
+          },
+          {
+            "region_id": "district-census2011:241",
+            "pixels_without_observations": 18
+          },
+          {
+            "region_id": "district-census2011:242",
+            "pixels_without_observations": 3
+          }
+        ],
+        "ac": [
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:042",
+            "pixels_without_observations": 14
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:046",
+            "pixels_without_observations": 26
+          },
+          {
+            "region_id": "ac-susewind2014:Sikkim:001",
+            "pixels_without_observations": 21
+          }
+        ],
+        "pc": [
+          {
+            "region_id": "pc-datameet2019:05:02",
+            "pixels_without_observations": 40
+          },
+          {
+            "region_id": "pc-datameet2019:11:01",
+            "pixels_without_observations": 28
+          },
+          {
+            "region_id": "pc-datameet2019:01:04",
+            "pixels_without_observations": 127
+          }
+        ]
+      }
+    },
+    {
+      "year": 2017,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V21/20170101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "48c64bdeca7b3f8a1f602905ae2f059313d02ab82162f2db4f5aa2221b01d6e7",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2017_0_0.zip",
+          "sha256": "c4b346b75fbae0b3d08bd6e8c7ad2b7aa526a500d679f4c06e026c9c3635e715",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2017_0_1900.zip",
+          "sha256": "42388b226f9c93195fe62b5e80083d88ca307f4fc16153a3c55ccac0c368bcd2",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2017_0_3800.zip",
+          "sha256": "975cc0b33f20257762fd19e4a9a215d02f27fc52e7cf3b78c5f8f76416ed241d",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2017_0_5700.zip",
+          "sha256": "789de57909c8c2cf22638cb62ab956a0d0c7e01e9e23f57ee129cfb3ea077398",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2017_1900_0.zip",
+          "sha256": "f9a010fb7e975ca39bc68fc167b6b553c65866b30055252be3bb7b023b865aee",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2017_1900_1900.zip",
+          "sha256": "9fddd925808f8f16f948d950123ca41d1a68d4da87e4c8b45924e514849c6aab",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2017_1900_3800.zip",
+          "sha256": "cc63364488cf1c949d24e52a9eed95c42032176c062d95bef95426d9ae02b984",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2017_1900_5700.zip",
+          "sha256": "f3686bbbc4a2ffb74b97c5a164dd29175ccbf49dd33402b589ca61378f67e522",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2017_3800_0.zip",
+          "sha256": "9e7a5c642300fa4e0c98bf17f733ba66952fdd034f2ef3515410da11a0517a31",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2017_3800_1900.zip",
+          "sha256": "4346bbd0c800ae4580acb412ca0743d1dcb81cd49e2461af878a25e9ff9e807f",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2017_3800_3800.zip",
+          "sha256": "1af7f534238455be60f258a371c8dc3fa4d93130331f43ad2273d9c34ab383de",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2017_3800_5700.zip",
+          "sha256": "070f747a919193d10db01e75b0a63162ac81a7c70ac047dab429e8a4f8e38f4c",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2017_5700_0.zip",
+          "sha256": "a37310d7f6fed901d2fed5af7fe17ee452bbacaf78d1888d7c688f3f72e2cab3",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2017_5700_1900.zip",
+          "sha256": "781abb1081bab1ef825c51370c0e356c94844918b8cdfacb013f5a760c5ee35d",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2017_5700_3800.zip",
+          "sha256": "c357f7a99fc80e28ebf76171f69aa1191c97a478d41cc60cc7c7f0df876151ac",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2017_5700_5700.zip",
+          "sha256": "fa59fac211ad0aa7f3ee7f4cb005cd824c2982b16570a037b5577c1467d74876",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [
+          {
+            "region_id": "district-census2011:023",
+            "pixels_without_observations": 18
+          },
+          {
+            "region_id": "district-census2011:057",
+            "pixels_without_observations": 45
+          },
+          {
+            "region_id": "district-census2011:000",
+            "pixels_without_observations": 219
+          },
+          {
+            "region_id": "district-census2011:024",
+            "pixels_without_observations": 2
+          },
+          {
+            "region_id": "district-census2011:241",
+            "pixels_without_observations": 4
+          }
+        ],
+        "ac": [
+          {
+            "region_id": "ac-susewind2014:Himachal Pradesh:019",
+            "pixels_without_observations": 12
+          },
+          {
+            "region_id": "ac-susewind2014:Himachal Pradesh:002",
+            "pixels_without_observations": 8
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:042",
+            "pixels_without_observations": 12
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:046",
+            "pixels_without_observations": 33
+          },
+          {
+            "region_id": "ac-susewind2014:Sikkim:030",
+            "pixels_without_observations": 2
+          },
+          {
+            "region_id": "ac-susewind2014:Sikkim:001",
+            "pixels_without_observations": 1
+          }
+        ],
+        "pc": [
+          {
+            "region_id": "pc-datameet2019:02:01",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "pc-datameet2019:02:02",
+            "pixels_without_observations": 19
+          },
+          {
+            "region_id": "pc-datameet2019:05:02",
+            "pixels_without_observations": 45
+          },
+          {
+            "region_id": "pc-datameet2019:11:01",
+            "pixels_without_observations": 5
+          },
+          {
+            "region_id": "pc-datameet2019:01:04",
+            "pixels_without_observations": 219
+          }
+        ]
+      }
+    },
+    {
+      "year": 2018,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V21/20180101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "547edb03f185123836f4ba0be69adb03e497811c4b96e1464ca2b510595e3582",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2018_0_0.zip",
+          "sha256": "fdae42e3746554500fb57f2dc3b5575a95c37f7bc3c1e5e8a8c574ae06e43c46",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2018_0_1900.zip",
+          "sha256": "348cab874a23aa095cd6b62983d029c5f3e6d50576511ca493e081e0fdd967b1",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2018_0_3800.zip",
+          "sha256": "b4902e289039912f32fdbb6a21406c2c361d83484c76545d79ca3ea2f38ade9a",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2018_0_5700.zip",
+          "sha256": "ecec7e971869aadd42be566e06f7ddba3f45fb14531fd56cbc0c1014c0915f0d",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2018_1900_0.zip",
+          "sha256": "7641efaedf8e052dcf66300ae0f30bc479982cbd9a8fac7b95e5f3dece50e7f6",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2018_1900_1900.zip",
+          "sha256": "15518ab043bc58d66dc0985a1d22d9fdc6b8c8846d7585c7aad31eb40305c9f2",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2018_1900_3800.zip",
+          "sha256": "6e83114873c3aa842475e077fe3b30d9ac5bf12670ba183ddf8d2cb803ebf370",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2018_1900_5700.zip",
+          "sha256": "edc3c61859d82bbfe75fe8bd961877ab04659bf7954c252a1b901a98977ff249",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2018_3800_0.zip",
+          "sha256": "079d609066764e29d1a0c861469b08373d41e72b24bb46c27ce309e9fb16ed86",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2018_3800_1900.zip",
+          "sha256": "0b780284b34470cdca337b17ba11323a58979cc33e07e186dda3236637ec59b1",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2018_3800_3800.zip",
+          "sha256": "8510c1fcfcf32bcbb64edddedea91962e5e78535111d7d677b4c4fa41a933bb0",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2018_3800_5700.zip",
+          "sha256": "522d3898843c921f1de20a686b94ed767b5f98ab60382650fc1e2c664d78379b",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2018_5700_0.zip",
+          "sha256": "e8ba5ce8062ad21c19114e29b46b1ebdaea77704b3538ef3bd718fe79d8586f0",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2018_5700_1900.zip",
+          "sha256": "5e3d83c1352dd7c77117c0d008de4065d3615add239ba87268ad4e7e1ef15637",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2018_5700_3800.zip",
+          "sha256": "eae8629e6cad81f3609797aafa1afb1d54c6de7b9180251b7211c29c4cbb3bcd",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2018_5700_5700.zip",
+          "sha256": "7fb5369c81ed988c30475277f145cdf6c8118141e25283e1fbeb91250c5cad6b",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [
+          {
+            "region_id": "district-census2011:023",
+            "pixels_without_observations": 19
+          },
+          {
+            "region_id": "district-census2011:057",
+            "pixels_without_observations": 90
+          },
+          {
+            "region_id": "district-census2011:000",
+            "pixels_without_observations": 129
+          },
+          {
+            "region_id": "district-census2011:024",
+            "pixels_without_observations": 2
+          },
+          {
+            "region_id": "district-census2011:241",
+            "pixels_without_observations": 7
+          },
+          {
+            "region_id": "district-census2011:056",
+            "pixels_without_observations": 15
+          }
+        ],
+        "ac": [
+          {
+            "region_id": "ac-susewind2014:Himachal Pradesh:019",
+            "pixels_without_observations": 16
+          },
+          {
+            "region_id": "ac-susewind2014:Himachal Pradesh:002",
+            "pixels_without_observations": 5
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:007",
+            "pixels_without_observations": 18
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:042",
+            "pixels_without_observations": 21
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:046",
+            "pixels_without_observations": 66
+          },
+          {
+            "region_id": "ac-susewind2014:Sikkim:001",
+            "pixels_without_observations": 6
+          }
+        ],
+        "pc": [
+          {
+            "region_id": "pc-datameet2019:02:01",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "pc-datameet2019:02:02",
+            "pixels_without_observations": 20
+          },
+          {
+            "region_id": "pc-datameet2019:05:01",
+            "pixels_without_observations": 15
+          },
+          {
+            "region_id": "pc-datameet2019:05:02",
+            "pixels_without_observations": 90
+          },
+          {
+            "region_id": "pc-datameet2019:11:01",
+            "pixels_without_observations": 11
+          },
+          {
+            "region_id": "pc-datameet2019:01:04",
+            "pixels_without_observations": 129
+          }
+        ]
+      }
+    },
+    {
+      "year": 2019,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V21/20190101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "bba1dba976db326a836d0a284030b31db8123237278ec8a52dedbaae70820b7d",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2019_0_0.zip",
+          "sha256": "fd2be74fbcf405ff2b3f783f0697e9fc629b422112f07a2240cd1857e30c23e5",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2019_0_1900.zip",
+          "sha256": "b3b572bc030131c63648d8fbe12f9551770c383b2c2e188bdb668d10dcfaddba",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2019_0_3800.zip",
+          "sha256": "73d9183258a1b5bdc2d1a7a97c87fb0ccb108a620b444fe5f7378021afcbdf29",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2019_0_5700.zip",
+          "sha256": "3d27115611ac81a69892088c16e539ac93c520dc5a00494bb9445f93975093c8",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2019_1900_0.zip",
+          "sha256": "a2567824ca8a53a9895443e673a1fca2a9af2dff32b8bfd3eca3f8de5ebd7681",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2019_1900_1900.zip",
+          "sha256": "1034041ddee4a37af765dfd8af92081ea2596791247953db467b1b94952a49a3",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2019_1900_3800.zip",
+          "sha256": "0e301cbd1a158efad14422b2a0d04f1af0bda25e2e03aab05882a38f1766bf44",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2019_1900_5700.zip",
+          "sha256": "3e7d768dc93dba3d676ff242db90eddfa549c75af73bfee6634068898d0a9f12",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2019_3800_0.zip",
+          "sha256": "9a172887568b53f841f1a9f686c91660428705c078a9d77810fd0716cc41d2a5",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2019_3800_1900.zip",
+          "sha256": "5b38b974a131eabacd562f80499564bfaead680b141004954e03b3705124775b",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2019_3800_3800.zip",
+          "sha256": "6b92ddbd8b3fa9060f77bbc558c28a45ba314e657efa1282b247390cc52531d5",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2019_3800_5700.zip",
+          "sha256": "539185d2a68b24772ee6093475e0c7996b3620dc22d3ece2d800804d050f566e",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2019_5700_0.zip",
+          "sha256": "67a109f72ab6b79efc8f36b492e2ac6e269721b83efbb0c8f00fc6967117a84f",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2019_5700_1900.zip",
+          "sha256": "724e7767453658d1263d3241836d040a39097a063f27161af3fa76b8a17f5a06",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2019_5700_3800.zip",
+          "sha256": "ab35f04479e1d647e7029bd0a27386149c99bd2248afe47f75f32fbf31b88ae9",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2019_5700_5700.zip",
+          "sha256": "2f7eff025dadc4bd48251850cf2e1ff9bcf2402d2ef4bb375b8f9b6b7f264a90",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [
+          {
+            "region_id": "district-census2011:023",
+            "pixels_without_observations": 36
+          },
+          {
+            "region_id": "district-census2011:057",
+            "pixels_without_observations": 82
+          },
+          {
+            "region_id": "district-census2011:000",
+            "pixels_without_observations": 92
+          },
+          {
+            "region_id": "district-census2011:024",
+            "pixels_without_observations": 3
+          },
+          {
+            "region_id": "district-census2011:241",
+            "pixels_without_observations": 3
+          },
+          {
+            "region_id": "district-census2011:056",
+            "pixels_without_observations": 11
+          }
+        ],
+        "ac": [
+          {
+            "region_id": "ac-susewind2014:Himachal Pradesh:018",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "ac-susewind2014:Himachal Pradesh:019",
+            "pixels_without_observations": 17
+          },
+          {
+            "region_id": "ac-susewind2014:Himachal Pradesh:002",
+            "pixels_without_observations": 21
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:007",
+            "pixels_without_observations": 12
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:042",
+            "pixels_without_observations": 19
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:046",
+            "pixels_without_observations": 62
+          },
+          {
+            "region_id": "ac-susewind2014:Sikkim:001",
+            "pixels_without_observations": 3
+          }
+        ],
+        "pc": [
+          {
+            "region_id": "pc-datameet2019:02:01",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "pc-datameet2019:02:02",
+            "pixels_without_observations": 38
+          },
+          {
+            "region_id": "pc-datameet2019:05:01",
+            "pixels_without_observations": 10
+          },
+          {
+            "region_id": "pc-datameet2019:05:02",
+            "pixels_without_observations": 83
+          },
+          {
+            "region_id": "pc-datameet2019:11:01",
+            "pixels_without_observations": 5
+          },
+          {
+            "region_id": "pc-datameet2019:01:04",
+            "pixels_without_observations": 92
+          }
+        ]
+      }
+    },
+    {
+      "year": 2020,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V21/20200101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "db659a16903623ede34645f3f2c964fc9a492b220a71e33dfec19187cb791f57",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2020_0_0.zip",
+          "sha256": "a73dc041f08d6cb2c5ef31af8c5057f1be169aef8e688cf923bb0b4a89c4212c",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2020_0_1900.zip",
+          "sha256": "5c1950651df06baea83c66d5d702a60d9be5b2588170b93eca0ba38e8e8225bd",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2020_0_3800.zip",
+          "sha256": "56b98872b3bc7495e817a2d5dd5e94628371ecbc37908fcb503dc177747a4d58",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2020_0_5700.zip",
+          "sha256": "2a51a3a8dadcf8e4318834680839d48f8e6ae9564a88423c5a8252c104a5dc3f",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2020_1900_0.zip",
+          "sha256": "4fc18fdfb0e19a04d29dd7b39dd0bafeff3629bddf278e8238433d5a42fe48cc",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2020_1900_1900.zip",
+          "sha256": "1ee2c311c87628620c9d5209082afa3b0f24406700d9dd552bdd669f56dd6197",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2020_1900_3800.zip",
+          "sha256": "f0a3dad30133faac2880d9f0bc975131c791bce7fec4cc855a0cb0b5868cbe3f",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2020_1900_5700.zip",
+          "sha256": "a1fac9bf84103b46372b329aee97532046e90654252c7b6b3d2f03a5dd80873a",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2020_3800_0.zip",
+          "sha256": "4e2b74e3488ff4e45306f12fd7ec418a73e555d3ef06ade5fd8b6a5ddb0accb9",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2020_3800_1900.zip",
+          "sha256": "40e3c60969555e67b3ccc552c7a91209f591e993bbe9f9b1cfafe2b01c924193",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2020_3800_3800.zip",
+          "sha256": "e5f5184250954d6c9be6944a06ee37b3b0c3a3efbc6f3d57b36a3ee8bdfdaf45",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2020_3800_5700.zip",
+          "sha256": "1cc0bb08a36f08b3ee87c2bc49da4b0fdc2944bb7a0bff7f05b26835f6e8f057",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2020_5700_0.zip",
+          "sha256": "b25ea54d610b821ca42e38251976a573123ee128170944eb34a6d4ae7bb8fffe",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2020_5700_1900.zip",
+          "sha256": "1c0d63fe09eb10b8ea02031fffa2572b4c640055e2b8ac089e508022670b2fbf",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2020_5700_3800.zip",
+          "sha256": "71cabd146a566e1ae9570dbf848f0bb2ba054b72a6e1433b0fcd3a220b49e843",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2020_5700_5700.zip",
+          "sha256": "749a5a9597a953f26bab13a7fee5b7ea953613228619c312cb722c0cbf2d1bd8",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [],
+        "ac": [],
+        "pc": []
+      }
+    },
+    {
+      "year": 2021,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V21/20210101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "48ec27aaa0e9f23de1a6201fc0ab8f31eedc29fa59c7a267f167dde254cc30cc",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2021_0_0.zip",
+          "sha256": "85b8c581e0cab5b12aa286c0adf2378eb290949d62687a19fae8709ae156fb4b",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2021_0_1900.zip",
+          "sha256": "d67319b208877021762ccbd84a77a5d5c1ba0e0c2987df211b9da35f457dcd6c",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2021_0_3800.zip",
+          "sha256": "9e3a60272478adcf032a0b73b5cf35d9e5007a2f37b97c75d36569a1790142fa",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2021_0_5700.zip",
+          "sha256": "c1ce1eebd824a1506ab9013f22e6ce7d1f004c990bd144230a52d51e4fa35ed9",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2021_1900_0.zip",
+          "sha256": "b4208f366e1e929be79a394850a134fbb527b5ea76084edb793a4a2086177a26",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2021_1900_1900.zip",
+          "sha256": "865c7385b48f9b755be18f3884b3733dea2f1085e6f42012d7fd1ba1e565e9a4",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2021_1900_3800.zip",
+          "sha256": "7b924d6613d4c8abbe148ec17d8ab61e452c41fa4f3ba831a31337b664f59f64",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2021_1900_5700.zip",
+          "sha256": "3661860619698fd7682ecddc3793fc7aa27a658df5390755e3e933e818881f97",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2021_3800_0.zip",
+          "sha256": "7e2282a601d37b870c535af0afe6aef0c4b74c33e3c983ef8c222e3625e1d418",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2021_3800_1900.zip",
+          "sha256": "730ac2b9c16ab40ba3ca20c1860638dfbb0072128e8452a99c5ed66c6ab64905",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2021_3800_3800.zip",
+          "sha256": "6a077f574facbcf23815b2a58f176e1f1f32d183b30e98921b13c6b5b8070a0d",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2021_3800_5700.zip",
+          "sha256": "b123d94c10103c9dfc90d2a429624d1d03c3f25c88e9e743593e70ba4c0a84be",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2021_5700_0.zip",
+          "sha256": "7180d8c3a5774b67a4df57028aeb4f37efee71ae6b40d9ea86292f3622b7c312",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2021_5700_1900.zip",
+          "sha256": "986df8e77db95a2a77ed2a11bb9c066840a786cf29864c63fd4cfe11451b9bef",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2021_5700_3800.zip",
+          "sha256": "6e1f3e9c7b24ea267dc6c1e87e89c1a92d92db13dfd761524da3f077cb42b49a",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2021_5700_5700.zip",
+          "sha256": "949ff3d51caa2e6c0a7934d39dff4dbd1f03a0ab5f6f8953941c3a6c8364908f",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [],
+        "ac": [],
+        "pc": []
+      }
+    },
+    {
+      "year": 2022,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V22/20220101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "1e43da475da33cf85ef42570edc18a2ed2f9b6ef90bbf90a67c5c48fe9d1a9dd",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2022_0_0.zip",
+          "sha256": "04af1845da315e8c557e8921d3ce33bb13892e0931ff3cfef08c1316d8887ecb",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2022_0_1900.zip",
+          "sha256": "ad89a96613fc68edc0cfd1a11f8df07978f3c0781e3c0cdd7afa5b5363246926",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2022_0_3800.zip",
+          "sha256": "61f441bd20108fb98b3e9a24eb9c88d2911220c345a1bfe906e1155ea670f0b7",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2022_0_5700.zip",
+          "sha256": "ee5fad3a8ec92425103dd304d18c5c44c80f8441c06c3eb2c405a57ed4643568",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2022_1900_0.zip",
+          "sha256": "e4e87d71538f1228aa6ccf530652024a9221c9d12cafa3d0f7151a11ba59d268",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2022_1900_1900.zip",
+          "sha256": "7e3621110496e6e2f2adc971f2160872a3f46890e39c7adce6dd35d7b9245a9a",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2022_1900_3800.zip",
+          "sha256": "3a0d1c84afbd987d6db762cb238826b70ff2d7f98ac71acb8139f01425b04f04",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2022_1900_5700.zip",
+          "sha256": "6fe7a884be49cf1a76c779cd275bad1bdc4602570ff950488bffdcc5aced633d",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2022_3800_0.zip",
+          "sha256": "f8f716be1e0c37ffec58e9b66368963ee2df7dd26fc9ad3cabb69c74e406ba63",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2022_3800_1900.zip",
+          "sha256": "d16685f3052e6c832efc91768e379cf8db6b890bb7a6f5a0423f5d16993b23be",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2022_3800_3800.zip",
+          "sha256": "87f3d01382c96fffa32c0b5c71421cd04de228052421d850947c9b92757147b5",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2022_3800_5700.zip",
+          "sha256": "c274a682cfd38e83147aff5c93d75a44a9a71d6b716b766d27bc8761e6985ba1",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2022_5700_0.zip",
+          "sha256": "6c53b22bd81432c2de4849f9b17f2bed31bbc71fc2b42fae2e7d2e978cf02afb",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2022_5700_1900.zip",
+          "sha256": "bdeabb535e3ee0f102dbf363e8f4a5882fe0da126ad0cb8bfb4acef33a8c71fc",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2022_5700_3800.zip",
+          "sha256": "c5bbb46760113bee3d4f37809a6dbe0fb8d747ddf4beb3ee7c76b5c092e98f89",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2022_5700_5700.zip",
+          "sha256": "cd5bf5a5f2f8dcff67a988189fc5e4d3826ccd859722c406bc3c31204fcdc532",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [],
+        "ac": [],
+        "pc": []
+      }
+    },
+    {
+      "year": 2023,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V22/20230101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "3bd2599af169fdb5b3facd6cbaf019df578ce454f6da36454c0d9fbed97aaa4d",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2023_0_0.zip",
+          "sha256": "a5d463af0de1723bd0841295a1d234c7b5ce4dd28de8d276f9f45a50d8015d7b",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2023_0_1900.zip",
+          "sha256": "7a142a25882a32a66424ab84f025fb70442a95b851572e84fd74ee6064f99615",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2023_0_3800.zip",
+          "sha256": "54f177b056a930dbe92af766eef9e1c9c29b6cba6fd7bce15d6c25ce57f44840",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2023_0_5700.zip",
+          "sha256": "22e0eff8c5a71f391f5cc30a7e59f36b15ae1d3f18b062df22c7948f1cbc941c",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2023_1900_0.zip",
+          "sha256": "849c1fc97ec5d1e5faf53cb407be25355bb24a326180ea27d76eca27d2f7a62c",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2023_1900_1900.zip",
+          "sha256": "5b1596e085c9a0b997bca44dacf5191710a03b402efd71f699a7a46e02cb56f7",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2023_1900_3800.zip",
+          "sha256": "5767434b5f50ea5e45c5fd44ae2ccb3abde8d25b2c5e61a6e9f9b370e720f741",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2023_1900_5700.zip",
+          "sha256": "49dd8ca9e4af49fe053a7bdda6d494a667ec40c6e4a226177222d5b873c49307",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2023_3800_0.zip",
+          "sha256": "f3a10c0186354243cd47bc9e1b138836157de8ea5705af2f0359a8feca2d2e47",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2023_3800_1900.zip",
+          "sha256": "c1dbb04f9ec5e3a34eeda08e702bf227d53893248dd18685fc72d51328d5bd84",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2023_3800_3800.zip",
+          "sha256": "e8fd3d9b106bb8820b2604cb7efb98f8d1ce309ad69b435cd077300f630f472c",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2023_3800_5700.zip",
+          "sha256": "b55e6dc00746ff85c5e34586952a30178374ac86d8d42745506ffec413f7a6e7",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2023_5700_0.zip",
+          "sha256": "22a9bc05e6973106c364f8a91ebd6ada37b12243d1b0916dda58c1a407d4a03b",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2023_5700_1900.zip",
+          "sha256": "b57f8b9a344367481d32edeee5934787d7c1e496eb8a5780e0bf602eb43a167d",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2023_5700_3800.zip",
+          "sha256": "0a606b17821ed7a2f4df5a387bf550bd8aea5fe00aed6f66cdabce61263506ec",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2023_5700_5700.zip",
+          "sha256": "67ecd206284804b50dbfb49ea09d94b31d3181890a471a14b83b183487a6fe68",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [],
+        "ac": [],
+        "pc": []
+      }
+    },
+    {
+      "year": 2024,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V22/20240101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "d1b8049a74023bb0345a35c765fc18b3d9918f8fdc56ba555dc3509ee772e4b8",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2024_0_0.zip",
+          "sha256": "ba5ea3f98356364e40aaa60e6ef926eb3a5f55aeafeeedbf649493e99edf6d0b",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2024_0_1900.zip",
+          "sha256": "12c6b0dee19d98d84fce7a57342699f489e935b523e6943a9fd0fa788682e22a",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2024_0_3800.zip",
+          "sha256": "f2f6b84b10e95cfc693dc0f25aaeffd195a71b4a612b1e84cfd19aa64397fa47",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2024_0_5700.zip",
+          "sha256": "233a06b43b4aaa95ee2c62dcaf663f4f304e8e52a9fd6f90926981380cd00290",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2024_1900_0.zip",
+          "sha256": "ee8f7e57d60dee8a5da1a9b4d5e248cb3c8e5a484a29bf4ee50bfaa2db8785f0",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2024_1900_1900.zip",
+          "sha256": "d390b4f54bae1bb8feb53bbf9a25c4380870ed0469665b173c903338d44e7794",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2024_1900_3800.zip",
+          "sha256": "1e630f885a0e303418085c0aa82454534f0b24a38c44e43a0431558e7306569a",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2024_1900_5700.zip",
+          "sha256": "61b461a18a0c76116f05e995bfec0f15831d348531c12adbddf50527210a37c5",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2024_3800_0.zip",
+          "sha256": "cf68771112df8ca5204cc8112257720f2da4d61dc1ebf97315db8a917ccebad2",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2024_3800_1900.zip",
+          "sha256": "921bfe39454aba51774278297e975daebe165b087cd69fba88105504e8f8d7c5",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2024_3800_3800.zip",
+          "sha256": "80c99464aba381b1fa66b9a62884164ce98e7161c427e7cd09a86d631cfc6ba9",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2024_3800_5700.zip",
+          "sha256": "8d15e6a39992dd08802db897d4fb4f689ea6390da68a3a8de5aecae8bae07bbe",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2024_5700_0.zip",
+          "sha256": "4072898d3aa746f08da57f034696e73a4ac19104785d90d9c19b02904f5bfa21",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2024_5700_1900.zip",
+          "sha256": "9c8e50d962077e7b29c43ace2cf9cb0f85979b77c2c4629a30ad60856bdaf1c6",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2024_5700_3800.zip",
+          "sha256": "e621a1166ec42dd15d6a98a357b9d7a454a5966926f3a858a3af115ac9c56403",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2024_5700_5700.zip",
+          "sha256": "540da53454a71316d4474afd72fdd92dfe78c89e543deb1b4322a563b93278cf",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [
+          {
+            "region_id": "district-census2011:260",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "district-census2011:258",
+            "pixels_without_observations": 2
+          },
+          {
+            "region_id": "district-census2011:252",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "district-census2011:249",
+            "pixels_without_observations": 4
+          }
+        ],
+        "ac": [
+          {
+            "region_id": "ac-susewind2014:Arunachal Pradesh:041",
+            "pixels_without_observations": 3
+          },
+          {
+            "region_id": "ac-susewind2014:Arunachal Pradesh:045",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "ac-susewind2014:Arunachal Pradesh:022",
+            "pixels_without_observations": 4
+          }
+        ],
+        "pc": [
+          {
+            "region_id": "pc-datameet2019:12:01",
+            "pixels_without_observations": 4
+          },
+          {
+            "region_id": "pc-datameet2019:12:02",
+            "pixels_without_observations": 4
+          }
+        ]
+      }
+    },
+    {
+      "year": 2025,
+      "reference_kind": "earth_engine",
+      "asset": "NOAA/VIIRS/DNB/ANNUAL_V22/20250101",
+      "bands": [
+        "average_masked",
+        "cf_cvg"
+      ],
+      "nodata_export_value": -9999,
+      "mirror_sha256": "ad443749fe7b6ab851be9800c010c5bb14a5f0c75836b4472c26833aeaaf5fff",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "tiles": [
+        {
+          "row": 0,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2025_0_0.zip",
+          "sha256": "1c5ea6eec8aa9aae9218af1f727d8bc990e19b16bd3f505325d07f768f92ab09",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2025_0_1900.zip",
+          "sha256": "1cfbb3fb1cfa91202839403cc61dd7698b330b99538ec256c2b390fed8595b1a",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2025_0_3800.zip",
+          "sha256": "c10669064b777b7b7cb191c3750050332c196720085f6803e8685f3e868d8ee3",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 0,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            37.08124969665
+          ],
+          "file": "2025_0_5700.zip",
+          "sha256": "44b9881a34deadee2ef96f68cf9d285531d5c060de33d67eff819a15c0d7b488",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2025_1900_0.zip",
+          "sha256": "b3f0ed3d9b29bbb9caa9cac91aabbf272807f74a643129f48a4cb2c651ee1d12",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2025_1900_1900.zip",
+          "sha256": "7a65224d72e2e58db93e4568434517c79cf2d2ad8f31a3bfb28c59fc16030621",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2025_1900_3800.zip",
+          "sha256": "f5793568754b661930c320fecb79849d6eceb7255989f6816699f3a817e429d0",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 1900,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            29.16458296665
+          ],
+          "file": "2025_1900_5700.zip",
+          "sha256": "211a44b514e8c250154613dad06b3ef49ee8fb740d1117ddaf9f10fd81d5e711",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 0,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2025_3800_0.zip",
+          "sha256": "5ddedaa3507a263f27bad1739fd35e37be1fd99b1be295befa26f86329c0ff99",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 1900,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2025_3800_1900.zip",
+          "sha256": "5566b735d552cc1300d397361017035946d83ba9562468abf0fe980b068fc1ac",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 3800,
+          "width": 1900,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2025_3800_3800.zip",
+          "sha256": "b7e34505ff65656f7eb821d270ecf9c28869f0eb622621b8a4fbf10c5f29553f",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 3800,
+          "col": 5700,
+          "width": 1339,
+          "height": 1900,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            21.24791623665
+          ],
+          "file": "2025_3800_5700.zip",
+          "sha256": "71e1d7bbde6eb63d15888e54d5dc28271a2089e437c2f692803e945494a686a5",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 0,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            68.08958531805001,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2025_5700_0.zip",
+          "sha256": "be2ed3f9e08d266fa3a2beccde8a27131d8a334aca6fd7ed3999db5808bd351c",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 1900,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            76.00625204805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2025_5700_1900.zip",
+          "sha256": "81ba39985f408163a9b856a9fc63084ae7c4294c69a091fddffc39803e00d49d",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 3800,
+          "width": 1900,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            83.92291877805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2025_5700_3800.zip",
+          "sha256": "77daa043f2399cc9d1bf1fd41374384966f4481952c5e3a32cd6cb9eeefe2990",
+          "differing_pixel_bits": 0
+        },
+        {
+          "row": 5700,
+          "col": 5700,
+          "width": 1339,
+          "height": 1579,
+          "transform": [
+            0.0041666667,
+            0,
+            91.83958550805002,
+            0,
+            -0.0041666667,
+            13.331249506649996
+          ],
+          "file": "2025_5700_5700.zip",
+          "sha256": "363ed44d4e6e64cc21c605f902aedca453d8202400045ac36185bafb671fa4e5",
+          "differing_pixel_bits": 0
+        }
+      ],
+      "regions_with_no_observation_pixels": {
+        "district": [
+          {
+            "region_id": "district-census2011:256",
+            "pixels_without_observations": 11
+          },
+          {
+            "region_id": "district-census2011:249",
+            "pixels_without_observations": 4
+          },
+          {
+            "region_id": "district-census2011:250",
+            "pixels_without_observations": 1
+          }
+        ],
+        "ac": [
+          {
+            "region_id": "ac-susewind2014:Arunachal Pradesh:033",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "ac-susewind2014:Arunachal Pradesh:022",
+            "pixels_without_observations": 15
+          }
+        ],
+        "pc": [
+          {
+            "region_id": "pc-datameet2019:12:01",
+            "pixels_without_observations": 16
+          }
+        ]
+      }
+    }
+  ],
+  "boundary_sha256": {
+    "district": "3a6136dce87030a8629577b9ee38551e14a816cd78aface88c4311926bb0571e",
+    "ac": "4ddcabbbbaea00dca36f633e09fa64dded739820ce935799160c42b5839663eb",
+    "pc": "00ed4ad7b610cf97dd3798265471af8bcee8fc59e631edd20f58f505c60f6693"
+  },
+  "all_study_regions_have_observations": false,
+  "pixels_without_observations_excluded_from_panels": true,
+  "reports": [
+    {
+      "file": "viirs-eog-2012-verification.json",
+      "sha256": "2956d40fe6c3b9e570251f30af2b4614b87c021bfbc085f3c5fda2cf05d6e6f6"
+    },
+    {
+      "file": "viirs-earthengine-verification.json",
+      "sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "scope": "All pixels in the bounding rectangle of the three prepared boundary editions, on the unchanged source grid.",
+  "checks": [
+    {
+      "year": 2012,
+      "reference_kind": "eog_original",
+      "eog_file": "VNL_v21_npp_201204-201212_global_vcmcfg_c202205302300.average_masked.dat.tif.gz",
+      "eog_url": "https://eogdata.mines.edu/nighttime_light/annual/v21/2012/VNL_v21_npp_201204-201212_global_vcmcfg_c202205302300.average_masked.dat.tif.gz",
+      "eog_sha256": "b370ac6bd9e758b4469f8d93a49afb7d3c50f63289b72c8c3e9edb651836106d",
+      "mirror_sha256": "3f42ce6d34cd2e7ccd206430afa1874103f90983886d1e213bfb0228c5d5cb1d",
+      "compared_pixels": 51236881,
+      "differing_pixel_bits": 0,
+      "coverage_file": {
+        "year": 2012,
+        "name": "VNL_v21_npp_201204-201212_global_vcmcfg_c202205302300.cf_cvg.dat.tif.gz",
+        "url": "https://eogdata.mines.edu/nighttime_light/annual/v21/2012/VNL_v21_npp_201204-201212_global_vcmcfg_c202205302300.cf_cvg.dat.tif.gz",
+        "bytes": 1690433001,
+        "sha256": "064f8f360214847f1353b2c094d5c11310bcc8e8054620f2c19650f6882c2cb8"
+      },
+      "regions_with_no_observation_pixels": {
+        "district": [
+          {
+            "region_id": "district-census2011:241",
+            "pixels_without_observations": 14
+          },
+          {
+            "region_id": "district-census2011:062",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "district-census2011:056",
+            "pixels_without_observations": 5
+          },
+          {
+            "region_id": "district-census2011:242",
+            "pixels_without_observations": 1
+          }
+        ],
+        "ac": [
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:007",
+            "pixels_without_observations": 5
+          },
+          {
+            "region_id": "ac-susewind2014:Uttarakhand:042",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "ac-susewind2014:Sikkim:030",
+            "pixels_without_observations": 2
+          },
+          {
+            "region_id": "ac-susewind2014:Sikkim:001",
+            "pixels_without_observations": 12
+          }
+        ],
+        "pc": [
+          {
+            "region_id": "pc-datameet2019:05:01",
+            "pixels_without_observations": 5
+          },
+          {
+            "region_id": "pc-datameet2019:05:03",
+            "pixels_without_observations": 1
+          },
+          {
+            "region_id": "pc-datameet2019:11:01",
+            "pixels_without_observations": 20
+          }
+        ]
+      }
+    }
+  ],
+  "code_sha256": "22269364a02e91f1c3e19d4073e9c67df6b5ddc0959e8724891680eb41c54159",
+  "boundary_sha256": {
+    "district": "3a6136dce87030a8629577b9ee38551e14a816cd78aface88c4311926bb0571e",
+    "ac": "4ddcabbbbaea00dca36f633e09fa64dded739820ce935799160c42b5839663eb",
+    "pc": "00ed4ad7b610cf97dd3798265471af8bcee8fc59e631edd20f58f505c60f6693"
+  },
+  "all_study_regions_have_observations": false
+}

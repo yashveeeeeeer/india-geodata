@@ -1,0 +1,581 @@
+{
+  "products": [
+    "harmonized",
+    "viirs",
+    "dmsp"
+  ],
+  "panels": {
+    "district_dmsp_like": {
+      "rows": 21153,
+      "regions": 641,
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "empty_rows": 0,
+      "excluded_rows": 0
+    },
+    "ac_dmsp_like": {
+      "rows": 134508,
+      "regions": 4076,
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "empty_rows": 129,
+      "excluded_rows": 33
+    },
+    "pc_dmsp_like": {
+      "rows": 17919,
+      "regions": 543,
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "empty_rows": 0,
+      "excluded_rows": 0
+    },
+    "district_viirs_like": {
+      "rows": 21794,
+      "regions": 641,
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "empty_rows": 0,
+      "excluded_rows": 0
+    },
+    "ac_viirs_like": {
+      "rows": 138584,
+      "regions": 4076,
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "empty_rows": 102,
+      "excluded_rows": 34
+    },
+    "pc_viirs_like": {
+      "rows": 18462,
+      "regions": 543,
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "empty_rows": 0,
+      "excluded_rows": 0
+    },
+    "district_viirs": {
+      "rows": 8974,
+      "regions": 641,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "empty_rows": 0,
+      "excluded_rows": 0
+    },
+    "ac_viirs": {
+      "rows": 57064,
+      "regions": 4076,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "empty_rows": 42,
+      "excluded_rows": 14
+    },
+    "pc_viirs": {
+      "rows": 7602,
+      "regions": 543,
+      "years": [
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "empty_rows": 0,
+      "excluded_rows": 0
+    },
+    "district_dmsp": {
+      "rows": 21794,
+      "regions": 641,
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "empty_rows": 0,
+      "excluded_rows": 0
+    },
+    "ac_dmsp": {
+      "rows": 138584,
+      "regions": 4076,
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "empty_rows": 136,
+      "excluded_rows": 34
+    },
+    "pc_dmsp": {
+      "rows": 18462,
+      "regions": 543,
+      "years": [
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "empty_rows": 0,
+      "excluded_rows": 0
+    }
+  },
+  "packaging_code_sha256": "f938b316b982723962823a33f2c3136b00bb8ff19962c7f7b5e367e384137dbc",
+  "requirements_sha256": "e82cd8309bafbe5a5629028df65a995dadc046ea5d70ccd576207ac54bfe883f",
+  "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+  "annual_rasters_verified": 115,
+  "independent_region_year_checks": 2415,
+  "boundaries": {
+    "ac_source_sha256": "3b37011f4c5eaa5517aaeeca157ba42bb4c9d86834cf296fa1e061dc20b7ea1a",
+    "editions": {
+      "district": {
+        "features": 641,
+        "repaired": 1,
+        "excluded": [],
+        "prepared_sha256": "3a6136dce87030a8629577b9ee38551e14a816cd78aface88c4311926bb0571e"
+      },
+      "ac": {
+        "features": 4076,
+        "repaired": 3,
+        "excluded": [
+          "ac-susewind2014:Sikkim:032"
+        ],
+        "prepared_sha256": "4ddcabbbbaea00dca36f633e09fa64dded739820ce935799160c42b5839663eb"
+      },
+      "pc": {
+        "features": 543,
+        "repaired": 2,
+        "excluded": [],
+        "prepared_sha256": "00ed4ad7b610cf97dd3798265471af8bcee8fc59e631edd20f58f505c60f6693"
+      }
+    }
+  },
+  "source_shapefile_sha256": {
+    "data\\administrative\\districts\\census-2011\\2011_Dist.dbf": "2c7b03578fdf41a4c4e29941a564fa90bf0b0e4f865f5e54481ef7ac8494eb7d",
+    "data\\administrative\\districts\\census-2011\\2011_Dist.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    "data\\administrative\\districts\\census-2011\\2011_Dist.shp": "3636e627a519f67b4615b6a97df48c2b279e8c7b2566d3bfbc3eda1d06e33206",
+    "data\\administrative\\districts\\census-2011\\2011_Dist.shx": "12b6028dfac9e3f20686b3d0a44f9d3989acfdb3f3cda853881d1cf2d8579eab",
+    "data\\electoral\\parliamentary-constituencies\\national\\india_pc_2019.dbf": "3c0fb374de0ddf04f2555dfadb97b195cc85b46f78dfd9b97849b6342b96cb41",
+    "data\\electoral\\parliamentary-constituencies\\national\\india_pc_2019.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    "data\\electoral\\parliamentary-constituencies\\national\\india_pc_2019.shp": "b957908218b43eccf31bf6166bf2d01ed3a4576d6b218787334cb1756659ab51",
+    "data\\electoral\\parliamentary-constituencies\\national\\india_pc_2019.shx": "51ee75d53a908eb78daa5acfe713e514ff465729448e5870b9d23c1dc036be25"
+  },
+  "limitations": [
+    "Fixed boundary editions, not historical election boundaries for every year.",
+    "AC edition is incomplete; Sangha excluded as non-territorial.",
+    "District code 0 is an unassigned area, not a Census district.",
+    "Pixel-centre membership; means are per-pixel, sums are sums of values, not radiant flux."
+  ],
+  "native_viirs_source_verification_sha256": "2063c8c666442a0bf669e0c089423f41724ce449d84e831ab3e7659d3ae3ea6e",
+  "existing_district_comparison": {
+    "comparison_file_sha256": "30f5648f17519d6335f1af68f0bcbd8a9efdee64808892da6f5f05ac051ad64e",
+    "matched_rows": 21794,
+    "metrics": {
+      "dmsp_like_sum": {
+        "compared": 21153,
+        "exact_equal": 21120,
+        "max_absolute_change": 165.0,
+        "max_relative_change": 0.0012056341341488517,
+        "worst_rows": [
+          {
+            "district_id": 104,
+            "year": 2004,
+            "dmsp_like_sum_new": 68096.0,
+            "dmsp_like_sum_old": 68014.0
+          },
+          {
+            "district_id": 104,
+            "year": 2011,
+            "dmsp_like_sum_new": 98509.0,
+            "dmsp_like_sum_old": 98395.0
+          },
+          {
+            "district_id": 104,
+            "year": 1997,
+            "dmsp_like_sum_new": 48688.0,
+            "dmsp_like_sum_old": 48635.0
+          },
+          {
+            "district_id": 104,
+            "year": 1993,
+            "dmsp_like_sum_new": 35946.0,
+            "dmsp_like_sum_old": 35909.0
+          },
+          {
+            "district_id": 104,
+            "year": 2016,
+            "dmsp_like_sum_new": 139091.0,
+            "dmsp_like_sum_old": 138948.0
+          }
+        ]
+      },
+      "dmsp_like_sum_gt7": {
+        "compared": 21153,
+        "exact_equal": 21120,
+        "max_absolute_change": 165.0,
+        "max_relative_change": 0.0023695376646277622,
+        "worst_rows": [
+          {
+            "district_id": 104,
+            "year": 1997,
+            "dmsp_like_sum_gt7_new": 18190.0,
+            "dmsp_like_sum_gt7_old": 18147.0
+          },
+          {
+            "district_id": 104,
+            "year": 2004,
+            "dmsp_like_sum_gt7_new": 35397.0,
+            "dmsp_like_sum_gt7_old": 35315.0
+          },
+          {
+            "district_id": 104,
+            "year": 1995,
+            "dmsp_like_sum_gt7_new": 15118.0,
+            "dmsp_like_sum_gt7_old": 15086.0
+          },
+          {
+            "district_id": 104,
+            "year": 1992,
+            "dmsp_like_sum_gt7_new": 8112.0,
+            "dmsp_like_sum_gt7_old": 8095.0
+          },
+          {
+            "district_id": 104,
+            "year": 1996,
+            "dmsp_like_sum_gt7_new": 17513.0,
+            "dmsp_like_sum_gt7_old": 17480.0
+          }
+        ]
+      },
+      "viirs_like_sum": {
+        "compared": 21794,
+        "exact_equal": 304,
+        "max_absolute_change": 96.76999671458907,
+        "max_relative_change": 0.005293801421558099,
+        "worst_rows": [
+          {
+            "district_id": 104,
+            "year": 2004,
+            "viirs_like_sum_new": 10684.564109648745,
+            "viirs_like_sum_old": 10628.3
+          },
+          {
+            "district_id": 104,
+            "year": 1997,
+            "viirs_like_sum_new": 6089.753696074651,
+            "viirs_like_sum_old": 6058.71
+          },
+          {
+            "district_id": 14,
+            "year": 1999,
+            "viirs_like_sum_new": 0.9253367483615875,
+            "viirs_like_sum_old": 0.93
+          },
+          {
+            "district_id": 245,
+            "year": 2016,
+            "viirs_like_sum_new": 1.0046497583389282,
+            "viirs_like_sum_old": 1.0
+          },
+          {
+            "district_id": 242,
+            "year": 2006,
+            "viirs_like_sum_new": 0.02543224793043919,
+            "viirs_like_sum_old": 0.03
+          }
+        ]
+      }
+    }
+  }
+}

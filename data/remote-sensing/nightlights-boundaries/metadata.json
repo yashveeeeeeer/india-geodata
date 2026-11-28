@@ -1,0 +1,202 @@
+{
+  "name": "nightlights-boundaries",
+  "title": "Nightlights by district, AC and PC",
+  "description": "Original DMSP, original VIIRS and two harmonized series on fixed boundary editions. Choose the geography, product and file format.",
+  "category": "remote-sensing",
+  "level": "district, AC, PC",
+  "coverage": {
+    "spatial": "India; incomplete AC reference coverage",
+    "temporal": "DMSP V4: 1992-2013; VIIRS: 2012-2025; Li: 1992-2024; Chen: 1992-2025",
+    "admin_level": "Fixed Census 2011 districts, Susewind 2014 ACs and DataMeet 2019 PCs"
+  },
+  "sources": [
+    {
+      "name": "DMSP V4 stable lights and annual VIIRS V2.1/V2.2",
+      "url": "https://eogdata.mines.edu/products/",
+      "authority": "Earth Observation Group, Colorado School of Mines"
+    },
+    {
+      "name": "Harmonized DMSP-like data, Figshare version 10",
+      "url": "https://doi.org/10.6084/m9.figshare.9828827.v10",
+      "authority": "Li et al. (2020), Scientific Data; updated dataset"
+    },
+    {
+      "name": "VIIRS-like data, scientific Version 2, dataset version 10.1",
+      "url": "https://doi.org/10.7910/DVN/YGIVCD",
+      "authority": "Chen et al. (2026), Journal of Remote Sensing; updated dataset"
+    },
+    {
+      "name": "Census 2011 districts and full 2019 PC reference geometry",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet community"
+    },
+    {
+      "name": "AC reference geometry, 2014",
+      "url": "https://doi.org/10.4119/unibi/2674065",
+      "authority": "Raphael Susewind; GeoParquet conversion by ramSeraph/indian_admin_boundaries"
+    }
+  ],
+  "license": {
+    "id": "Source-specific",
+    "name": "Source terms apply; AC outputs retain CC BY-NC-SA 4.0 terms",
+    "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/remote-sensing/nightlights-boundaries#sources-and-terms"
+  },
+  "formats": [
+    "csv",
+    "parquet"
+  ],
+  "coordinate_system": "EPSG:4326 source rasters and boundaries; tabular output",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "nightlights-boundaries-2026-11"
+  },
+  "files": [
+    {
+      "filename": "nightlights_district_harmonized.csv",
+      "format": "csv",
+      "size": "7.6 MB",
+      "storage": "release",
+      "description": "DISTRICT: harmonized, 1992-2025, 21,794 rows",
+      "sha256": "6584eed92f5de70e4ecf481b62a7959a9179f62b0a68bee0834abca6b864a9ca"
+    },
+    {
+      "filename": "nightlights_district_harmonized.parquet",
+      "format": "parquet",
+      "size": "1.3 MB",
+      "storage": "release",
+      "description": "DISTRICT: harmonized, 1992-2025, 21,794 rows",
+      "sha256": "95444f7c79e84a88007b1ea90b73f05dcccfacb3b233f4462d60db694b442886"
+    },
+    {
+      "filename": "nightlights_district_viirs.csv",
+      "format": "csv",
+      "size": "2.0 MB",
+      "storage": "release",
+      "description": "DISTRICT: viirs, 2012-2025, 8,974 rows",
+      "sha256": "5ef92b8aa37d12e443b005da8aa70c5ff0a9185b57816aeb9c31c0864c88beac"
+    },
+    {
+      "filename": "nightlights_district_viirs.parquet",
+      "format": "parquet",
+      "size": "0.3 MB",
+      "storage": "release",
+      "description": "DISTRICT: viirs, 2012-2025, 8,974 rows",
+      "sha256": "9d421dbd183bea5e0478061eacfc387e13f974ca73e2d4e1be98c1ed4a233cf2"
+    },
+    {
+      "filename": "nightlights_district_dmsp.csv",
+      "format": "csv",
+      "size": "5.8 MB",
+      "storage": "release",
+      "description": "DISTRICT: dmsp, 1992-2013, 21,794 rows",
+      "sha256": "b1e751783f3be14958f23e1baa65eae293b02e05ff5ad974d26489712b34b05d"
+    },
+    {
+      "filename": "nightlights_district_dmsp.parquet",
+      "format": "parquet",
+      "size": "0.7 MB",
+      "storage": "release",
+      "description": "DISTRICT: dmsp, 1992-2013, 21,794 rows",
+      "sha256": "3a192977b886149b998d58ad30b6a3c349ad7c8e3e835eec164236ef02bd7ff9"
+    },
+    {
+      "filename": "nightlights_ac_harmonized.csv",
+      "format": "csv",
+      "size": "46.9 MB",
+      "storage": "release",
+      "description": "AC: harmonized, 1992-2025, 138,584 rows",
+      "sha256": "bacab7ddfb610b3453aa8fe6ffc56c1be0a32665e1169fb9e4e9618f7153cab3"
+    },
+    {
+      "filename": "nightlights_ac_harmonized.parquet",
+      "format": "parquet",
+      "size": "6.8 MB",
+      "storage": "release",
+      "description": "AC: harmonized, 1992-2025, 138,584 rows",
+      "sha256": "0c5a17a01ee0682b6f7b30c8b19c7ebc522a520e3b974261932b7de7741661da"
+    },
+    {
+      "filename": "nightlights_ac_viirs.csv",
+      "format": "csv",
+      "size": "12.8 MB",
+      "storage": "release",
+      "description": "AC: viirs, 2012-2025, 57,064 rows",
+      "sha256": "a060dee7bc9b15c1384bf732a333f392fd421f63de4064b617cfe9f01dae2332"
+    },
+    {
+      "filename": "nightlights_ac_viirs.parquet",
+      "format": "parquet",
+      "size": "1.7 MB",
+      "storage": "release",
+      "description": "AC: viirs, 2012-2025, 57,064 rows",
+      "sha256": "3c5714a65f71687b221b09e5edea9d04b36d5dfd5c80c0d51ef29d8d5744c750"
+    },
+    {
+      "filename": "nightlights_ac_dmsp.csv",
+      "format": "csv",
+      "size": "35.8 MB",
+      "storage": "release",
+      "description": "AC: dmsp, 1992-2013, 138,584 rows",
+      "sha256": "cbcfa95440d48c191a31924259712ef3af6c268d86bd6e15e55b91f7c8aea4b6"
+    },
+    {
+      "filename": "nightlights_ac_dmsp.parquet",
+      "format": "parquet",
+      "size": "2.7 MB",
+      "storage": "release",
+      "description": "AC: dmsp, 1992-2013, 138,584 rows",
+      "sha256": "0a8c42891a1e0a200b3e507a9888308e86b3a1300accfe12cb499684734c99ce"
+    },
+    {
+      "filename": "nightlights_pc_harmonized.csv",
+      "format": "csv",
+      "size": "6.3 MB",
+      "storage": "release",
+      "description": "PC: harmonized, 1992-2025, 18,462 rows",
+      "sha256": "4c40cfcf14c8413e4e65a8f4edeb989d94eabcf6b0916a6323f29bf2d0b45f41"
+    },
+    {
+      "filename": "nightlights_pc_harmonized.parquet",
+      "format": "parquet",
+      "size": "1.2 MB",
+      "storage": "release",
+      "description": "PC: harmonized, 1992-2025, 18,462 rows",
+      "sha256": "3e2c770faf44be41bc546450fd0b6572b7da87aea67164040d7fe20784097815"
+    },
+    {
+      "filename": "nightlights_pc_viirs.csv",
+      "format": "csv",
+      "size": "1.7 MB",
+      "storage": "release",
+      "description": "PC: viirs, 2012-2025, 7,602 rows",
+      "sha256": "765583bcdb678f5a40e785bd686333e8101696b28fdf29342c1a43065e1e8b3a"
+    },
+    {
+      "filename": "nightlights_pc_viirs.parquet",
+      "format": "parquet",
+      "size": "0.2 MB",
+      "storage": "release",
+      "description": "PC: viirs, 2012-2025, 7,602 rows",
+      "sha256": "a5985788fb0ac39866c372d5a67ce7eb7721213946a96674e93defeaac2f9beb"
+    },
+    {
+      "filename": "nightlights_pc_dmsp.csv",
+      "format": "csv",
+      "size": "4.8 MB",
+      "storage": "release",
+      "description": "PC: dmsp, 1992-2013, 18,462 rows",
+      "sha256": "938c952421345622c4afe4bf9c1dbb842f33a767b5cb8e4820aa37276fcec075"
+    },
+    {
+      "filename": "nightlights_pc_dmsp.parquet",
+      "format": "parquet",
+      "size": "0.6 MB",
+      "storage": "release",
+      "description": "PC: dmsp, 1992-2013, 18,462 rows",
+      "sha256": "0d4fcffbf2a6041b060e71df5aac19072f4f3f6595a9cb61ac819db2718050f7"
+    }
+  ],
+  "last_updated": "2026-11-28",
+  "build_script": "scripts/build-boundary-nightlights.py",
+  "guide_url": "/nightlights/"
+}
