@@ -117,7 +117,7 @@
 
 .status { font-size: 0.8rem; color: var(--color-muted); }
 .status strong { color: var(--color-text); font-weight: 600; }
-.status a { color: var(--color-accent); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
+.status a { color: var(--color-link); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; }
 .status.notice { color: #b91c1c; }
 .unmatched { display: flex; flex-direction: column; gap: 4px; max-height: 220px; overflow-y: auto; }
 .unmatched:empty { display: none; }

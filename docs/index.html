@@ -69,8 +69,8 @@ description: "Browse and download geospatial datasets and election results for I
                 <span class="tag tag-license">{{ item.license_id }}</span>
               </div>
             </div>
-            <button class="expand-toggle" aria-label="Toggle file list">
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <button class="expand-toggle" type="button" aria-label="Files for {{ item.title | escape }}" aria-expanded="false" aria-controls="files-{{ item.name }}">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
             </button>
           </div>
 
@@ -84,7 +84,7 @@ description: "Browse and download geospatial datasets and election results for I
               {% if item.guide_url %}
               <a href="{{ item.guide_url | relative_url }}" class="btn btn-download">{{ item.guide_label | default: "Choose version & download" | escape }}</a>
               {% else %}
-              <button class="btn btn-download expand-card-btn" type="button">Download ▾</button>
+              <button class="btn btn-download expand-card-btn" type="button" aria-label="Download files for {{ item.title | escape }}" aria-expanded="false" aria-controls="files-{{ item.name }}">Download ▾</button>
               {% endif %}
               <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/{{ item.url }}" class="btn btn-github" target="_blank" rel="noopener">Browse Files</a>
               {% if item.name == "nightlights-viirs" %}
@@ -93,7 +93,7 @@ description: "Browse and download geospatial datasets and election results for I
             {% endif %}
           </div>
 
-          <div class="dataset-files">
+          <div class="dataset-files" id="files-{{ item.name }}" hidden>
             {% if item.dataset_kind == "election-results" %}
             <p class="file-help"><a href="{{ item.metadata_url | escape }}">Sources &amp; metadata</a></p>
             {% endif %}

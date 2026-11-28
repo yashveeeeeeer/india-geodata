@@ -231,12 +231,24 @@
     }
   }
 
+  function setExpanded(card, expanded) {
+    var files = card.querySelector('.dataset-files');
+    if (!expanded && files.contains(document.activeElement)) {
+      card.querySelector('.expand-toggle').focus();
+    }
+    files.hidden = !expanded;
+    card.classList.toggle('expanded', expanded);
+    card.querySelectorAll('.expand-toggle, .expand-card-btn').forEach(function (control) {
+      control.setAttribute('aria-expanded', String(expanded));
+    });
+    var btn = card.querySelector('.expand-card-btn');
+    if (btn) btn.textContent = expanded ? 'Download ▴' : 'Download ▾';
+  }
+
   function collapseAllExcept(keepCard) {
     cards.forEach(function (c) {
       if (c !== keepCard && c.classList.contains('expanded')) {
-        c.classList.remove('expanded');
-        var btn = c.querySelector('.expand-card-btn');
-        if (btn) btn.textContent = 'Download ▾';
+        setExpanded(c, false);
       }
     });
   }
@@ -249,8 +261,7 @@
       if (card) {
         var opening = !card.classList.contains('expanded');
         collapseAllExcept(card);
-        card.classList.toggle('expanded');
-        expandBtn.textContent = card.classList.contains('expanded') ? 'Download ▴' : 'Download ▾';
+        setExpanded(card, opening);
         if (opening) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }
       return;
@@ -266,9 +277,7 @@
     if (card) {
       var opening = !card.classList.contains('expanded');
       collapseAllExcept(card);
-      card.classList.toggle('expanded');
-      var btn = card.querySelector('.expand-card-btn');
-      if (btn) btn.textContent = card.classList.contains('expanded') ? 'Download ▴' : 'Download ▾';
+      setExpanded(card, opening);
       if (opening) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
   });
@@ -295,9 +304,7 @@
         });
         applyFilters();
         collapseAllExcept(card);
-        card.classList.add('expanded');
-        var btn = card.querySelector('.expand-card-btn');
-        if (btn) btn.textContent = 'Download ▴';
+        setExpanded(card, true);
         card.scrollIntoView({ block: 'start' });
         return;
       }

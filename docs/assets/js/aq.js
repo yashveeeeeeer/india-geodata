@@ -1101,7 +1101,6 @@
     ui.value.textContent = v == null ? ' -- ' : v;
     ui.unit.textContent = cfg().unit;
     ui.versus.textContent = v == null ? '' : (v / cfg().naaqs).toFixed(1) + '× NAAQS';
-    ui.versus.style.color = v == null ? '' : BAND_COLOUR[band(v, current.pollutant)];
     setThin(false);
     drawGauge(v);
     drawStats([[c.n, c.n === 1 ? 'station' : 'stations']]);
@@ -1251,7 +1250,6 @@
       var colour = BAND_COLOUR[band(mean, p)];
       var ev = evidence(s, w);
       val.textContent = mean.toFixed(mean < 10 ? 1 : 0);
-      val.style.color = colour;
       tab.classList.toggle('is-thin', ev.thin);
 
       // Just the last running week, on its own data's span.
@@ -1449,7 +1447,6 @@
     ui.value.textContent = mean.toFixed(mean < 10 ? 1 : 0);
     ui.unit.textContent = cfg().unit;
     ui.versus.textContent = (mean / cfg().naaqs).toFixed(1) + '× NAAQS';
-    ui.versus.style.color = BAND_COLOUR[band(mean, current.pollutant)];
     setThin(ev.thin);
     drawGauge(mean, ev.thin);
     drawStats([[ev.days, 'days', ev.fewDays], [over, 'over NAAQS'],
