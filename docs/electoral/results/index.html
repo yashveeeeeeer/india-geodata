@@ -11,7 +11,7 @@ description: "Download Indian election results from ECI, in-rolls, TCPD, SAGE an
     <a href="{{ site.baseurl }}/electoral/results/" aria-current="page">Results &amp; votes</a>
   </nav>
   <h1>Election results &amp; votes</h1>
-  <p>Download election results as CSV, constituency maps with winners, or polling-station points with votes. Original source files are also available.</p>
+  <p>Download CSV results or available GIS boundaries and points.</p>
 
   <div id="resultsPicker" hidden>
     <div class="results-filters">
@@ -45,8 +45,12 @@ description: "Download Indian election results from ECI, in-rolls, TCPD, SAGE an
         <table class="boundary-table">
           <caption class="sr-only">{{ collection.title | escape }} downloads</caption>
           <thead><tr><th scope="col">File / coverage</th><th scope="col">Records</th><th scope="col">Download</th></tr></thead>
-          <tbody>{% for file in collection.files %}
-            <tr><td>{{ file.label | escape }}<small>{{ file.coverage_note | escape }}</small></td><td>{{ file.row_count | default: "n/a" }}</td><td><a href="{{ file.download_url | escape }}">Download {{ file.format | upcase | escape }}</a><small>{{ file.size | escape }}</small></td></tr>
+          {% assign csv_files = collection.files | where_exp: "file", "file.format == 'csv' or file.format == 'csv.gz'" %}
+          {% assign gis_files = collection.files | where: "download_kind", "GIS data" %}
+          {% assign other_files = collection.files | where_exp: "file", "file.format != 'csv' and file.format != 'csv.gz' and file.download_kind != 'GIS data'" %}
+          {% assign download_files = csv_files | concat: gis_files | concat: other_files %}
+          <tbody>{% for file in download_files %}
+            <tr><td>{{ file.label | escape }}<small>{{ file.coverage_note | split: "." | first | escape }}</small></td><td>{{ file.row_count | default: "n/a" }}</td><td><a href="{{ file.download_url | escape }}">Download {{ file.format | upcase | escape }}</a><small>{{ file.size | escape }}</small></td></tr>
           {% endfor %}</tbody>
         </table>
       </div>
