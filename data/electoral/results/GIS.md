@@ -29,6 +29,8 @@ The boundary inputs are the existing catalog editions:
 | ac-datameet | datameet-ac | Reviewed missing post-2008 assembly seats only |
 | pc-wb2014 | susewind-pc | West Bengal PCs 1, 2 and 3 before the 2016 enclave adjustment |
 | pc-pre2008 | pre2008-pc-reconstructed | 338 reconstructed PCs across 16 states, for 1977-2008 elections |
+| pc-pre2000 | pre2000-pc-reconstructed | 174 reconstructed PCs in undivided Bihar, MP and UP, for 1977-1999 |
+| pc-post2000 | post2000-pc-reconstructed | 174 reconstructed PCs in five successor states, for 2001-2008 |
 | ac-assam2023 | eci-2026-assam | Assam 2026 AC results with delimitation ID 5; 2023 framework |
 | ac-wb2016 | eci-2026-west_bengal | Current reference for West Bengal ACs 1, 5, 6, 7, 8 and 9 from 2016 |
 
@@ -54,6 +56,13 @@ The composition CSV, source hashes, name evidence and research-use terms are in
 has a row-specific boundary-key correction from 51 to 15; original result
 attributes remain unchanged. This does not permit general matching by name
 when seat codes disagree.
+
+Two additional parliamentary editions handle the 2000 state reorganisations,
+including changed membership rather than just renamed states or seat numbers.
+The reviewed assembly identity crosswalk and ten additional official spelling
+checks also recover compatible assembly joins. See
+[historical reorganisation evidence](HISTORICAL_REORGANISATION.md) for composition,
+period limits, source terms and remaining exclusions.
 
 `verified-joins.csv` records exceptions for blank or conflicting names. An
 independently compiled archive must agree on state, year, level, seat number,
@@ -129,7 +138,7 @@ not certify that all original election data or boundaries are error-free.
 Install `requirements-electoral-gis.txt`. Download the original result files
 listed in each collection's manifest to `.cache/electoral-results/<collection>/`.
 Download the boundary inputs from `docs/electoral/editions.json`. Create a JSON
-object mapping the eleven build IDs above to their local paths; use the 2019
+object mapping the build IDs above to their local paths; use the 2019
 DataMeet Shapefile, the historical corrected Shapefile, and the catalog
 GeoParquet files for the other editions. `ac-datameet` uses the repository's
 `data/electoral/assembly-constituencies/national/India_AC.shp`;
@@ -138,6 +147,9 @@ only the three affected seats. Shapefile sidecars must be present.
 For `pc-pre2008`, download the reconstructed GeoParquet from the boundary catalog
 or rebuild it using `build-historical-pc.py` and the pinned historical assembly
 Shapefile. The reconstruction is limited to the 16 states in its provenance.
+For `pc-pre2000` and `pc-post2000`, use the additional catalog GeoParquet files
+or rebuild them with `build-reorganisation-pc.py` and the same pinned assembly
+Shapefile. Their separate period gates protect the 2000 reorganisation changes.
 The two recent assembly references use repaired GeoParquet files prepared by
 `prepare-recent-electoral-boundaries.py`. Its provenance pins the mirrored
 originals and records the official rosters, spelling reviews and source terms.

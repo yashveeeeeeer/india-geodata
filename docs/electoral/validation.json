@@ -3105,6 +3105,54 @@
       "assembly_features": 2584,
       "source_parent_number_disagreements": 248,
       "details": "See data/electoral/results/historical-pc-audit.json for reconstruction inputs and limitations."
+    },
+    "pre2000-pc-reconstructed": {
+      "features": 174,
+      "unique_keys": 174,
+      "display_only_features": 0,
+      "invalid_geometries": 0,
+      "duplicate_extra_rows": 0,
+      "crs": "EPSG:4326",
+      "constituency_features": 174,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 174
+      },
+      "bounds": [
+        74.07876181915736,
+        17.752696140487277,
+        88.27896181915737,
+        30.38949614048727
+      ],
+      "method": "Dissolve pinned pre-2008 assembly polygons with verified parliamentary membership; separate editions across reorganisation. See historical-reorganisation-provenance.json."
+    },
+    "post2000-pc-reconstructed": {
+      "features": 174,
+      "unique_keys": 174,
+      "display_only_features": 0,
+      "invalid_geometries": 0,
+      "duplicate_extra_rows": 0,
+      "crs": "EPSG:4326",
+      "constituency_features": 174,
+      "duplicate_keys": [],
+      "null_keys": 0,
+      "invalid_keys": [],
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "MultiPolygon": 174
+      },
+      "bounds": [
+        74.07876181915736,
+        17.752696140487277,
+        88.27896181915737,
+        30.38949614048727
+      ],
+      "method": "Dissolve pinned pre-2008 assembly polygons with verified parliamentary membership; separate editions across reorganisation. See historical-reorganisation-provenance.json."
     }
   },
   "eci_state_files": [

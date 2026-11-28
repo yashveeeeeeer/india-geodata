@@ -1,0 +1,120 @@
+{
+  "checked_on": "2026-11-29",
+  "title": "Historical parliamentary reconstruction across the 2000 state reorganisations",
+  "assembly_source": {
+    "url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+    "credit": "Sandip Sukhtankar and Manasa Patnam",
+    "terms": "Research use with attribution; author requests sharing improvements. Not a blanket open or commercial-use licence.",
+    "files": {
+      "AC_All_Final.dbf": "2d022535128fb687dfd8a9663e05c8449bb3a56978ffd52dc81884f44fd8b636",
+      "AC_All_Final.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "AC_All_Final.shp": "952aa87762e9d8a641571a4ad0c9d78c8a2bf37d65af3a26996f7967ff595cff",
+      "AC_All_Final.shx": "e4870af5d087548fb3c92bdddad1938fa1c1aaa3de53de21acf80e8adf413e07"
+    }
+  },
+  "composition_source": {
+    "title": "ECI Delimitation of Parliamentary and Assembly Constituencies Order, 1976",
+    "archive_url": "https://www.eci.gov.in/146-archive-delimitation-orders",
+    "pdf_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIrAKrpRHHl6YJ4Q5EEVH2zMUwwV41By7LxYIONuVC9Vr%2F%2BN7sXnVcBsMXgIVrEWgvCh1zBtwm72mAwODimlm7Nzk%2BznOQZFhtTvKNHJqeI%2BB",
+    "sha256": "de0ad7820164477d450d7abb0300935fa169ee696a9522e896ad1922743164e6",
+    "page_reference": "One-based physical PDF page, not printed page number. Factual constituency membership is transcribed; no PDF redistribution or GIS licence is asserted for ECI material."
+  },
+  "numbering_source": {
+    "title": "ECI General Elections 2004, Volume I, List of Successful Candidates",
+    "pdf_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIsoA%2BXCXZnG6uydEggnVRZmGUymXljx52Ks9I6%2FE0G%2Bvsy%2FPaobJQQ78Lxwa6Q%2FNsnhE64UeF0L0Zo5BluaLP%2BtUpyGVFqMTjZoK%2FJnG4EEj",
+    "sha256": "62e99a3a663c6c908a64bb27a5e7c6a58d297b3b6d14aa0ae88a8e61a7c9e917",
+    "method": "Every successor-state parliamentary number and name is checked against the numbered successful-candidate roster in ECI General Elections 2004, Volume I, physical pages 88-99."
+  },
+  "statutory_sources": [
+    {
+      "name": "bihar2000",
+      "url": "https://www.mha.gov.in/files/acts_rules_documets/BiharReorAct2000_130913_0.pdf",
+      "sha256": "b7ccfb27d9cf5a5a64ae0bbdaebef98eb26d989eec6d3acdb5ce73ab8fdc0069",
+      "pages": 41,
+      "schedule_pages": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "name": "mp2000",
+      "url": "https://mha.gov.in/files/acts_rules_documets/MPReorgAct2000_130913_0.pdf",
+      "sha256": "1529dd642487e6f51ee2207a75d1216259f3b7d80c0b7a136e0bb417f51df4cb",
+      "pages": 39,
+      "schedule_pages": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "name": "up2000",
+      "url": "https://mha.gov.in/files/acts_rules_documets/UPReogAct2000_130913_0.pdf",
+      "sha256": "1745207ae9bd004db636af58cbaba204db3297c40d2f4509b81ddc27e870dfd6",
+      "pages": 39,
+      "schedule_pages": [
+        26
+      ]
+    }
+  ],
+  "editions": {
+    "pc-pre2000": {
+      "first_year": 1977,
+      "last_year": 1999,
+      "states": {
+        "bihar": 54,
+        "madhyapradesh": 40,
+        "uttarpradesh": 80
+      }
+    },
+    "pc-post2000": {
+      "first_year": 2001,
+      "last_year": 2008,
+      "states": {
+        "bihar": 40,
+        "madhyapradesh": 29,
+        "uttarpradesh": 80,
+        "jharkhand": 14,
+        "chhattisgarh": 11
+      }
+    }
+  },
+  "expected_source_counts": {
+    "S04": 243,
+    "S12": 230,
+    "S24": 403,
+    "S26": 90,
+    "S27": 81
+  },
+  "notes": [
+    "1976 memberships are visually checked against the original PDF. Each source assembly key and name is pinned in the crosswalk. No source parent-PC or district fields determine membership.",
+    "2000 is excluded from these automatic joins because result year alone does not establish the transition date and numbering scheme. Pre-1977 and post-2008 elections cannot use these editions.",
+    "The pre-2000 Uttar Pradesh reconstruction covers PCs 5 through 84. PCs 1 through 4 and 85 require unavailable historical hill polygons. ACs 56, 415 and 416 are consequently not consumed in that edition; the post-2000 edition includes them in Bareilly, Saharanpur and Muzaffarnagar as specified by the Act.",
+    "Bihar Act page 26 prints 41 for Bahragora in the Jamshedpur composition. Part B on page 29 identifies Bahragora as 44, consistent with the retained map roster; Jharia is 41. The reconstruction uses the Bahragora polygon 44.",
+    "Chhattisgarh assembly numbers are reordered in the source map. The old-to-source crosswalk follows unique reviewed constituency identities, not a uniform subtraction for all transferred seats.",
+    "Original source geometry remains approximate research geometry. This verifies composition and joins, not village-level positional accuracy. No new map licence is asserted."
+  ],
+  "input_tables": {
+    "historical-reorganisation-ac-crosswalk.csv": "3a84a293ad0c6a4f93e3ff18ea4da2fb2934ad48b11abd3bf02d4f0ac6f13592",
+    "historical-reorganisation-pc-composition.csv": "6d048b1a791e27a9ab6e5350af8ef428a81c2f977e869f83791bc6c612cb31f7",
+    "historical-ac-name-evidence.csv": "496502bd3ed8062d341d4cd86b5378dfe5f493119cf1bdad55942d1291d7fc1e"
+  },
+  "assembly_name_evidence": {
+    "file": "historical-ac-name-evidence.csv",
+    "eci_source": "composition_source",
+    "additional_source": {
+      "title": "Chief Electoral Officer Rajasthan, 2003 AC 106 Bundi results",
+      "url": "https://election.rajasthan.gov.in/acanalysis/ac106.htm"
+    },
+    "method": "Ten numbered identities checked against official contemporary rosters. Variants apply only to the specified pre-2008 assembly key; result spelling and boundary labels are preserved."
+  }
+}

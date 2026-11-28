@@ -1,0 +1,33 @@
+{
+  "features": 348,
+  "invalid_output_geometries": 0,
+  "unique_keys": 348,
+  "crs": "EPSG:4326",
+  "features_by_edition": {
+    "pc-post2000": 174,
+    "pc-pre2000": 174
+  },
+  "assembly_memberships_by_edition": {
+    "pc-post2000": 1047,
+    "pc-pre2000": 1044
+  },
+  "provenance_sha256": "561ae37474d6e1d9515f75fa240ae8dcef282bb16f7925ba19dcb09004fe1a09",
+  "files": {
+    "india-pc-post2000-reconstructed.parquet": {
+      "bytes": 1014120,
+      "sha256": "9e07acb819c6818670d5f5dec6d5ffa3b2930c6c7587750a346ec2219a232eea"
+    },
+    "india-pc-post2000-reconstructed.geojson": {
+      "bytes": 5408205,
+      "sha256": "eef27d2e8f71700076db45e4d8580816f2611172fc99bb8554e644fddc29339c"
+    },
+    "india-pc-pre2000-reconstructed.parquet": {
+      "bytes": 995736,
+      "sha256": "96641e14573195fbd42b8a4c59e7e004c5c0370aaf77f437d46306c97a3a5a80"
+    },
+    "india-pc-pre2000-reconstructed.geojson": {
+      "bytes": 5376380,
+      "sha256": "eb4a6c04591f64c7b3fefa22000af137d5a7f99689f9d2fc95c08387433aa5c7"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "corroborated_name_joins": {
-    "records": 1874,
+    "records": 1890,
     "check": "Both original source rows agree on state, year, level, seat number, candidate and votes; target attributes preserved"
   },
   "in-rolls": {
@@ -22,18 +22,18 @@
     "unresolved_contests_with_geometry": 0
   },
   "tcpd": {
-    "winner_rows_traced_to_original_records": 46545,
+    "winner_rows_traced_to_original_records": 48297,
     "files": {
-      "All_States_AE.csv.gz": 41794,
-      "All_States_GE.csv.gz": 4751
+      "All_States_AE.csv.gz": 41944,
+      "All_States_GE.csv.gz": 6353
     },
     "unresolved_contests_with_geometry": 73
   },
   "bhavnani": {
-    "winner_rows_traced_to_original_records": 36695,
+    "winner_rows_traced_to_original_records": 38403,
     "files": {
-      "bhavnani-national-v2.dta": 4079,
-      "bhavnani-state-v3.dta": 32616
+      "bhavnani-national-v2.dta": 5642,
+      "bhavnani-state-v3.dta": 32761
     },
     "unresolved_contests_with_geometry": 38
   },

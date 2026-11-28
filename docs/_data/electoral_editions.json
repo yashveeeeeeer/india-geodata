@@ -363,6 +363,76 @@
       ]
     },
     {
+      "id": "post2000-pc-reconstructed",
+      "level": "PC",
+      "region": "India",
+      "label": "2001-2008 -- five successor states",
+      "vintage": "1976 framework with the 2000 reorganisation changes",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/HISTORICAL_REORGANISATION.md",
+      "license": "Research use with attribution; share improvements",
+      "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+      "credit": "Sandip Sukhtankar and Manasa Patnam; ECI constituency composition",
+      "caution": "174 constituencies. Approximate reconstructed research boundaries.",
+      "details": "Bihar 40, Madhya Pradesh 29, Uttar Pradesh 80, Jharkhand 14 and Chhattisgarh 11 seats. Membership checked against the 1976 ECI order and 2000 reorganisation schedules. Elections in the transition year 2000 require separate review.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/india-pc-post2000-reconstructed.parquet",
+          "bytes": 1014120,
+          "sha256": "9e07acb819c6818670d5f5dec6d5ffa3b2930c6c7587750a346ec2219a232eea"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/india-pc-post2000-reconstructed.geojson",
+          "bytes": 5408205,
+          "sha256": "eef27d2e8f71700076db45e4d8580816f2611172fc99bb8554e644fddc29339c"
+        }
+      ],
+      "validation": {
+        "features": 174,
+        "unique_keys": 174,
+        "display_only_features": 0,
+        "invalid_geometries": 0,
+        "duplicate_extra_rows": 0,
+        "crs": "EPSG:4326"
+      }
+    },
+    {
+      "id": "pre2000-pc-reconstructed",
+      "level": "PC",
+      "region": "India",
+      "label": "1977-1999 -- Bihar, MP & UP",
+      "vintage": "1976 framework before the 2000 state reorganisations",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/HISTORICAL_REORGANISATION.md",
+      "license": "Research use with attribution; share improvements",
+      "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+      "credit": "Sandip Sukhtankar and Manasa Patnam; ECI constituency composition",
+      "caution": "174 constituencies. Approximate reconstructed research boundaries.",
+      "details": "Bihar 54, Madhya Pradesh 40 and Uttar Pradesh 80 seats; five historical hill seats unavailable. Membership checked against the 1976 ECI order and 2000 reorganisation schedules. Elections in the transition year 2000 require separate review.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/india-pc-pre2000-reconstructed.parquet",
+          "bytes": 995736,
+          "sha256": "96641e14573195fbd42b8a4c59e7e004c5c0370aaf77f437d46306c97a3a5a80"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/india-pc-pre2000-reconstructed.geojson",
+          "bytes": 5376380,
+          "sha256": "eb4a6c04591f64c7b3fefa22000af137d5a7f99689f9d2fc95c08387433aa5c7"
+        }
+      ],
+      "validation": {
+        "features": 174,
+        "unique_keys": 174,
+        "display_only_features": 0,
+        "invalid_geometries": 0,
+        "duplicate_extra_rows": 0,
+        "crs": "EPSG:4326"
+      }
+    },
+    {
       "id": "jk-ac-2022",
       "level": "AC",
       "region": "Jammu & Kashmir",

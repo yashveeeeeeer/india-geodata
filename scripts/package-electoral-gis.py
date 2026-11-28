@@ -9,7 +9,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://github.com/yashveeeeeeer/india-geodata'
-TAG = 'electoral-gis-2026-11-29-v5'
+TAG = 'electoral-gis-2026-11-29-v6'
 
 
 def sha(path):
@@ -53,6 +53,7 @@ def main():
         'pc-2019':'datameet-pc','pc-2024':'india-pc-2024','ac-jk2022':'jk-ac-2022',
         'ac-sikkim2024':'sikkim-ac-2024','ac-datameet':'datameet-ac','pc-wb2014':'susewind-pc'}
     boundary_map['pc-pre2008']='pre2008-pc-reconstructed'
+    boundary_map.update({'pc-pre2000':'pre2000-pc-reconstructed','pc-post2000':'post2000-pc-reconstructed'})
     boundary_map.update({'ac-assam2023':'eci-2026-assam','ac-wb2016':'eci-2026-west_bengal'})
     credits={'in-rolls':'ECI, in-rolls and TCPD','eci':'Election Commission of India',
         'tcpd':'TCPD, Ashoka University','bhavnani':'Rikhil R. Bhavnani','sage':'Noah Dasanaike / SAGE'}
@@ -126,6 +127,12 @@ def main():
             credits_text+='\n- Historical parliamentary geometry: reconstructed from Sandip Sukhtankar and Manasa Patnam assembly polygons using ECI\'s 1976 constituency composition. Research reuse with attribution; the author requests sharing improvements. The reconstruction covers 338 seats in 16 states and retains the approximate source geometry. See historical-pc-provenance.json and historical-pc-composition.csv in this download.'
             for name in ['historical-pc-composition.csv','historical-pc-provenance.json',
                          'historical-pc-membership.csv','historical-pc-audit.json']:
+                shutil.copyfile(ROOT/'data/electoral/results'/name,folder/name)
+        if any(x in used for x in ['pc-pre2000','pc-post2000']):
+            credits_text+='\n- Additional historical parliamentary geometry: Sandip Sukhtankar and Manasa Patnam assembly polygons, reconstructed with ECI 1976 membership and the Bihar, Madhya Pradesh and Uttar Pradesh Reorganisation Acts, 2000. Separate editions contain 174 seats for 1977-1999 and 174 for 2001-2008. Research use with attribution; share improvements. Composition, crosswalks, official spelling evidence and limitations are included in HISTORICAL_REORGANISATION.md and its companion files.'
+            for name in ['HISTORICAL_REORGANISATION.md','historical-reorganisation-provenance.json',
+                         'historical-reorganisation-pc-composition.csv','historical-reorganisation-ac-crosswalk.csv',
+                         'historical-reorganisation-audit.json','historical-ac-name-evidence.csv']:
                 shutil.copyfile(ROOT/'data/electoral/results'/name,folder/name)
         if 'ac-2014' in used:
             credits_text+='\n- 2014 assembly geometry: Raphael Susewind (2014), GIS shapefiles for India’s parliamentary and assembly constituencies, DOI 10.4119/unibi/2674065. Converted by ramSeraph / indian_admin_boundaries; invalid polygons repaired in this derivative.'

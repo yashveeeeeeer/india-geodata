@@ -203,7 +203,7 @@ class Boundaries:
                     st, number, name = row.ST_NAME, row.PC_CODE, row.PC_NAME
                 elif edition == 'pc-wb2014':
                     st, number, name = row.state, row.pc, row.pc_name
-                elif edition == 'pc-pre2008':
+                elif edition in {'pc-pre2008', 'pc-pre2000', 'pc-post2000'}:
                     st, number, name = row.state, row.pc, row.pc_name
                 elif edition == 'ac-2014':
                     st, number, name = row.state, row.ac, row.ac_name
@@ -220,7 +220,7 @@ class Boundaries:
                 else:
                     raise ValueError(edition)
                 number = int(number)
-                if edition in {'pc-pre2008', 'ac-assam2023', 'ac-wb2016'}:
+                if edition in {'pc-pre2008', 'pc-pre2000', 'pc-post2000', 'ac-assam2023', 'ac-wb2016'}:
                     self.name_variants[(edition, state(st), number)] = {
                         seat_name(n) for n in str(row.get('name_variants', '')).split('|') if n}
                 if state(st) == 'sikkim' and edition.startswith('ac-') and number == 32:
@@ -238,6 +238,28 @@ class Boundaries:
         if self.frame.boundary_id.duplicated().any():
             raise ValueError('Non-unique boundary IDs')
         self.lookup = {(r['boundary_edition'], r['boundary_state'], r['boundary_seat']): r for r in self.rows}
+        self.historical_ac = {}
+        identities = ROOT/'data/electoral/results/historical-reorganisation-ac-crosswalk.csv'
+        if identities.exists():
+            for r in pd.read_csv(identities, keep_default_na=False).to_dict('records'):
+                key = ('ac-pre2008', r['source_state'], int(r['source_ac_no']))
+                boundary = self.lookup.get(key)
+                if boundary is None:
+                    continue
+                if boundary['boundary_name'] != r['source_ac_name']:
+                    raise ValueError(f'Reviewed assembly identity differs: {key}')
+                self.name_variants.setdefault(key, set()).add(seat_name(r['official_ac_name']))
+                self.historical_ac[(r['historical_state'], int(r['historical_ac']))] = boundary
+        aliases = ROOT/'data/electoral/results/historical-ac-name-evidence.csv'
+        if aliases.exists():
+            for r in pd.read_csv(aliases, keep_default_na=False).to_dict('records'):
+                key = (r['boundary_edition'], r['state'], int(r['seat_no']))
+                boundary = self.lookup.get(key)
+                if boundary is None:
+                    continue
+                if boundary['boundary_name'] != r['boundary_name']:
+                    raise ValueError(f'Reviewed boundary spelling differs: {key}')
+                self.name_variants.setdefault(key, set()).add(seat_name(r['verified_name']))
         self.by_name = {}
         for r in self.rows:
             key = (r['boundary_edition'], r['boundary_state'], comparable_name(r['boundary_state'], r['boundary_name']))
@@ -257,6 +279,10 @@ class Boundaries:
                 edition = 'pc-2019'
             elif 1977 <= year < 2009 and (pd.isna(delim) or float(delim) == 3):
                 edition = 'pc-pre2008'
+                if st in {'bihar','madhyapradesh','uttarpradesh','jharkhand','chhattisgarh'}:
+                    if 2000 <= year < 2001:
+                        return None, '2000 parliamentary reorganisation transition requires a verified election date'
+                    edition = 'pc-pre2000' if year < 2000 else 'pc-post2000'
             else:
                 return None, 'no verified parliamentary boundary edition for this election'
             if st == 'jammukashmir' and 2022 <= year < 2024:
@@ -370,6 +396,15 @@ class Boundaries:
             candidates = self.by_name.get((edition, lookup_st, comparable_name(lookup_st, r['constituency'])), [])
             if len(candidates) == 1:
                 row = candidates[0]
+        historical_numbering = edition == 'ac-pre2008' and (
+            (st == 'bihar' and year <= 2000) or
+            (st == 'madhyapradesh' and year < 2000) or
+            (st == 'uttarpradesh' and year < 2002))
+        if historical_numbering:
+            verified = getattr(self, 'historical_ac', {}).get((st, number))
+            if verified:
+                row = verified
+                lookup_st, lookup_no = row['boundary_state'], row['boundary_seat']
         if row is None and edition == 'ac-2014':
             row = self.lookup.get(('ac-datameet', lookup_st, lookup_no))
         if number is None:

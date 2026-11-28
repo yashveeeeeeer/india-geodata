@@ -59,7 +59,7 @@
       "filename": "tcpd-electoral-gis.zip",
       "label": "Constituency winners and boundaries",
       "description": "Winning candidates, parties and votes attached to constituency polygons. Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).",
-      "coverage_note": "46,545 of 64,640 territorial contests mapped. 9 non-territorial Sangha results included separately. Community boundaries are approximate.",
+      "coverage_note": "48,297 of 64,640 territorial contests mapped. 9 non-territorial Sangha results included separately. Community boundaries are approximate.",
       "download_kind": "GIS data",
       "derived": true,
       "election_type": "Lok Sabha & Vidhan Sabha",
@@ -67,14 +67,14 @@
       "region": "India",
       "format": "zip",
       "coordinate_system": "EPSG:4326",
-      "row_count": 46545,
+      "row_count": 48297,
       "row_unit": "matched constituency election winner",
-      "size_bytes": 263146702,
-      "size": "251.0 MB",
-      "sha256": "d36ab37c7d0e36efcf3ddc4e318cf0ada6a0a12ac230780ac49e9b64082d2019",
+      "size_bytes": 266731454,
+      "size": "254.4 MB",
+      "sha256": "371d358b35caa2a6d1e4d161a13b472de1e43ee51fbc04ac0ff13de44f3b71af",
       "storage": "release",
-      "release_tag": "electoral-gis-2026-11-29-v5",
-      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v5/tcpd-electoral-gis.zip",
+      "release_tag": "electoral-gis-2026-11-29-v6",
+      "download_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/tcpd-electoral-gis.zip",
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json",
       "terms_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/GIS.md",
       "checked_on": "2026-11-29"
@@ -423,7 +423,7 @@
   "gis": {
     "file_id": "tcpd-gis",
     "audit_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json",
-    "coverage_note": "46,545 of 64,640 territorial contests mapped. 9 non-territorial Sangha results included separately. Community boundaries are approximate.",
+    "coverage_note": "48,297 of 64,640 territorial contests mapped. 9 non-territorial Sangha results included separately. Community boundaries are approximate.",
     "boundary_sources": [
       {
         "edition": "ac-2014",
@@ -454,6 +454,18 @@
         "source": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
         "license": "CC BY-SA 2.5 India",
         "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/"
+      },
+      {
+        "edition": "pc-post2000",
+        "source": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/HISTORICAL_REORGANISATION.md",
+        "license": "Research use with attribution; share improvements",
+        "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data"
+      },
+      {
+        "edition": "pc-pre2000",
+        "source": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/HISTORICAL_REORGANISATION.md",
+        "license": "Research use with attribution; share improvements",
+        "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data"
       },
       {
         "edition": "pc-pre2008",
