@@ -2,6 +2,8 @@
 
 Checked 29 November 2026. Original archives and previously shared download URLs are unchanged.
 
+**Follow-up:** [Seven retained-framework PCs and matching panels](remaining-31/README.md) now supplement the reconstructions below. Current research coverage is **519 of 543** identities in the 2004 roster, with **24 unverified gaps**. [Current coverage](remaining-31/current-coverage.csv) and [remaining work](remaining-31/assessment.csv) distinguish reconstructed geometry from later geometry representing a retained framework. The original audit and its 31-seat baseline below remain unchanged for reproducibility.
+
 | Archive | Existing geographic alternative | Finding |
 |---|---|---|
 | ECI AC, 4,109 records | [Corrected AC source ZIP](https://uva.theopenscholar.com/files/sandip-sukhtankar/files/ac_all_final_april_2012.zip) | All state/AC keys and normalized names match. Rubbersheeted research geometry, not an exact or certified boundary. |
@@ -16,7 +18,7 @@ The corrected AC alternative also has positional limitations: state-union inters
 
 ## Remaining work
 
-The [seat-level gap list](pc-reconstruction-gaps.csv) contains 31 seats: Arunachal Pradesh 2, Goa 2, J&K 6, Mizoram 1, Nagaland 1, Sikkim 1, Uttaranchal 5, Delhi 7 and the six single-seat UTs (Andaman & Nicobar Islands, Chandigarh, Dadra & Nagar Haveli, Daman & Diu, Lakshadweep and Puducherry).
+The [baseline gap list](pc-reconstruction-gaps.csv) contains 31 seats. The [follow-up assessment](remaining-31/assessment.csv) resolves seven through unchanged geometry and panel reuse. Remaining unverified: Goa 2, J&K 6, Uttaranchal 5, Delhi 7, Andaman & Nicobar Islands, Daman & Diu, Lakshadweep and Puducherry.
 
 - For states with compatible corrected ACs, establish the period-specific AC-to-PC composition in the applicable order, check every numbered member and name, then dissolve those existing polygons. Do not trust the source parent-PC field. Validate unique seat counts, the complete AC partition, geometry validity, union equality, overlap and independent placement before adding a new edition.
 - J&K's corrected source has 76 of the 87 numbered seats; 74 and 78-87 are absent. Earlier hill geometry is also missing: pre-2000 Uttar Pradesh PCs 1-4 and 85 cannot be reconstructed from Uttarakhand's later 70-seat map. Resolve those source/framework gaps before claiming complete coverage.

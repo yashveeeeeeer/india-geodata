@@ -73,8 +73,8 @@ test('each usable boundary has all five products in CSV and Parquet', () => {
   const files = read('downloads.json');
   const editions = read('boundary-editions.json').editions;
   const products = ['dmsp', 'viirs', 'harmonized', 'viirs-monthly-2026', 'viirs-partial-2026'];
-  assert.equal(editions.filter(e => e.available).length, 23);
-  assert.equal(files.length, 230);
+  assert.equal(editions.filter(e => e.available).length, 24);
+  assert.equal(files.length, 240);
   const keys = files.map(f => [f.boundary_edition, f.product, f.file.split('.').at(-1)].join('|'));
   assert.equal(new Set(keys).size, files.length);
   for (const edition of editions) {
@@ -143,4 +143,19 @@ test('historical additions preserve all 210 previously verified downloads', () =
   assert.equal(audit.new_data_files, 20);
   assert.equal(audit.independent_region_year_checks, 805);
   assert.equal(audit.independent_region_month_checks, 77);
+});
+
+test('retained historical subset preserves the 230 existing files and passes independent checks', () => {
+  const previous = JSON.parse(fs.readFileSync(path.join(root, 'data/electoral/historical-review/remaining-31/baseline-downloads.json'), 'utf8'));
+  const current = read('downloads.json');
+  assert.equal(previous.length, 230);
+  assert.deepEqual(current.slice(0, previous.length), previous);
+  const added = current.filter(f => f.boundary_edition === 'historical-pc-retained-2004');
+  assert.equal(added.length, 10);
+  const report = read('retained-verification.json');
+  assert.equal(report.publication_gate, 'passed');
+  assert.equal(report.geometry_reuses, 7);
+  assert.equal(report.verified_reference_year, 2004);
+  assert.equal(report.independent_annual_checks, 805);
+  assert.equal(report.independent_monthly_and_partial_checks, 77);
 });
