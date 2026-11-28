@@ -1,6 +1,7 @@
 """Package verified GIS outputs and update their download catalog records."""
 import argparse
 import hashlib
+import importlib.util
 import json
 import shutil
 import zipfile
@@ -9,7 +10,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://github.com/yashveeeeeeer/india-geodata'
-TAG = 'electoral-gis-2026-11-29-v6'
+TAG = 'electoral-gis-2026-11-29-v7'
 
 
 def sha(path):
@@ -60,15 +61,15 @@ def main():
     summaries={
         'in-rolls':'Recent election winners and parties joined to constituency boundaries, with original candidate results and by-election files.',
         'eci':'Lok Sabha 2024 winning candidates and parties joined to constituency boundaries, with the archived ECI results table.',
-        'tcpd':'Historical national and assembly winners joined to compatible constituency boundaries, alongside the TCPD candidate archive.',
-        'bhavnani':'Historical national and state election winners joined to compatible constituency boundaries, with Bhavnani’s original Stata files.',
+        'tcpd':'Election results in CSV, verified constituency boundaries in GIS, and the original TCPD candidate archive.',
+        'bhavnani':'Election results in CSV, verified constituency boundaries in GIS, and Bhavnani’s original Stata files.',
         'sage':'Polling-station points linked to candidate votes for Lok Sabha 2019, including leading-party attributes and source quality flags.'}
     combined={}
     for slug in args.collections:
         directory=ROOT/'data/electoral/results'/slug
         folder=args.input_dir/slug
         metadata=json.loads((directory/'metadata.json').read_text(encoding='utf-8'))
-        originals=[f for f in metadata['files'] if f.get('download_kind')!='GIS data']
+        originals=[f for f in metadata['files'] if f.get('download_kind')!='GIS data' and f.get('table_role')!='complete_contests']
         for file in originals:
             assert sha(args.source_dir/slug/file['filename'])==file['sha256'],file['filename']
             file['download_kind']='Derived tables' if file.get('derived') else 'Original data'
@@ -77,6 +78,26 @@ def main():
         is_sage=slug=='sage'
         count=report['mapped_stations' if is_sage else 'mapped_winners']
         total=report['total_stations' if is_sage else 'total_contests']
+        csvfiles=[]
+        if slug in {'tcpd','bhavnani'}:
+            spec=importlib.util.spec_from_file_location('electoral_csv',ROOT/'scripts/build-electoral-csv.py')
+            table_builder=importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(table_builder)
+            csv_report=table_builder.build(slug,args.input_dir,args.source_dir)
+            shutil.copyfile(folder/'csv-audit.json',directory/'csv-audit.json')
+            csv_name=f'{slug}-election-results.csv'
+            shutil.copyfile(folder/'results.csv',args.output/csv_name)
+            csvfiles.append(dict(id=f'{slug}-csv',filename=csv_name,label='All election contests -- CSV',
+                description='One row per constituency election, including results without a verified boundary. Winner fields remain blank where the source outcome is unresolved.',
+                coverage_note=f'{total:,} contests retained. GIS availability is recorded for each row.',
+                download_kind='CSV results',table_role='complete_contests',derived=True,
+                election_type='Lok Sabha & Vidhan Sabha',edition=f"{int(csv_report['earliest_year'])}-{int(csv_report['latest_year'])}",
+                region='India',format='csv',coordinate_system=None,row_count=total,row_unit='constituency-election contest',
+                columns=table_builder.FIELDS,
+                size_bytes=csv_report['csv']['bytes'],size=f"{csv_report['csv']['bytes']/1048576:.1f} MB",sha256=csv_report['csv']['sha256'],
+                storage='release',release_tag=args.tag,download_url=f'{BASE}/releases/download/{args.tag}/{csv_name}',
+                source_url=f'{BASE}/blob/main/data/electoral/results/{slug}/csv-audit.json',
+                terms_url=f'{BASE}/blob/main/data/electoral/results/{slug}/GIS.md',checked_on=args.checked_on))
         if is_sage:
             used=[]
             description='GeoPackage and GeoParquet points, plus all candidate votes linked by station_id. Coordinates use WGS 84 (EPSG:4326).'
@@ -146,6 +167,9 @@ def main():
             credits_text+='\n- Pre-enclave-transfer parliamentary geometry for West Bengal seats 1, 2 and 3: Raphael Susewind (2014), DOI 10.4119/unibi/2674065; CC BY-NC-SA 4.0.'
         if any(x in used for x in ['pc-2019','pc-2024']):
             credits_text+='\n- Parliamentary geometry: DataMeet Trust. The 2024 edition includes shijithpk / 2024_maps_supplement updates for Assam and Jammu & Kashmir.' if 'pc-2024' in used else '\n- Parliamentary geometry: DataMeet Trust.'
+        if csvfiles:
+            usage+='\n\nresults.csv contains every constituency-election contest in this archive, including mapped winners, unresolved outcomes, missing boundaries and non-territorial Sangha. It is also offered as a separate CSV download. geometry_status distinguishes verified_polygon, not_available and not_applicable_nonterritorial. A verified polygon does not imply a verified winner: check result_status and result_issue. boundary_id links available geometry to this package. Original candidate-level files remain available separately; the CSV is a derived contest summary. Historical source state labels and fractional election years are preserved. See csv-audit.json for the source accounting and CSV checks.'
+            credits_text+='\n- Retained Dadra and Nagar Haveli parliamentary extent: ECI confirms the 2008 boundary framework continues after the UT merger in its 16 March 2024 election schedule, section 17(A): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2015227 . The 2021 successor seat 2 links to the existing DataMeet predecessor seat 1 after name verification. Original result codes remain unchanged.'
         README=f"# {metadata['title']} -- GIS download\n\n{description}\n\n{note}\n\n## Use the data\n\n{usage}\n\n## Credits and reuse\n\n{metadata['citation']}\n\n{metadata['terms_summary']}\n\n{credits_text}\n\nResult attributes and boundary components retain their respective source terms. No blanket licence is asserted for this collection. The GeoPackage keeps the boundary and result tables separate; source restrictions on results do not remove rights granted for the boundary components.\n\n## Processing and validation\n\nState and seat codes must agree with reviewed constituency names and a compatible boundary edition. Matching does not use fuzzy names or point geocoding. Display-only regions and non-territorial Sangha are excluded from polygon joins. Invalid polygon inputs are repaired with make_valid and polygonal components retained. Original downloads are unchanged.\n\nSee audit.json for source hashes, counts and excluded records, and source-metadata.json for complete result citations and original download links. Build scripts and methodology: {BASE}/blob/main/data/electoral/results/GIS.md.\n"
         if is_sage:
             README=README.replace('State and seat codes must agree with reviewed constituency names and a compatible boundary edition. Matching does not use fuzzy names or point geocoding. Display-only regions and non-territorial Sangha are excluded from polygon joins. Invalid polygon inputs are repaired with make_valid and polygonal components retained.', 'All six source key fields (NAME1, NAME2, NAME3, NAME3_b, NAME3_c and year) match exactly, with nulls treated consistently. Every candidate row has a station_id. Source EPSG:3857 points are transformed to EPSG:4326 and checked against the source latitude and longitude. Missing locations are not inferred.')
@@ -187,9 +211,9 @@ def main():
             storage='release',release_tag=args.tag,download_url=f'{BASE}/releases/download/{args.tag}/{filename}',
             source_url=f'{BASE}/blob/main/data/electoral/results/{slug}/gis-audit.json',
             terms_url=f'{BASE}/blob/main/data/electoral/results/{slug}/GIS.md',checked_on=args.checked_on)
-        metadata.update(files=[gisfile]+originals,description=summaries[slug],credit_short=credits[slug],checked_on=args.checked_on,
+        metadata.update(files=[gisfile]+csvfiles+originals,description=summaries[slug],credit_short=credits[slug],checked_on=args.checked_on,
             geographic_status='Polling-station points with votes' if is_sage else 'Constituency polygons with winners',
-            formats=list(dict.fromkeys(['zip']+metadata['formats'])),coordinate_system='EPSG:4326 for GIS package; source files vary',
+            formats=list(dict.fromkeys(['zip']+(['csv'] if csvfiles else [])+metadata['formats'])),coordinate_system='EPSG:4326 for GIS package; source files vary',
             guide_label='Choose GIS data & download',gis={'file_id':gisfile['id'],'audit_url':gisfile['source_url'],
                 'coverage_note':note,'boundary_sources':boundary_credits})
         if validation_sources:
@@ -204,8 +228,12 @@ def main():
         if marker in readme:
             readme=readme.split(marker)[0]
         readme+=f'\n## GIS download\n\n[Download the GIS package]({gisfile["download_url"]}) ({gisfile["size"]}). {note}\n\nSee [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).\n'
+        if csvfiles:
+            readme+=f'\n[Download all election contests as CSV]({csvfiles[0]["download_url"]}) ({csvfiles[0]["size"]}). Includes all {total:,} contests, with result and geometry statuses.\n'
         (directory/'README.md').write_text(readme,encoding='utf-8')
         combined[slug]=dict(filename=filename,sha256=gisfile['sha256'],size_bytes=gisfile['size_bytes'],mapped=count,total=total)
+        if csvfiles:
+            combined[slug+'-csv']={k:csvfiles[0][k] for k in ['filename','sha256','size_bytes','row_count']}
         print(slug,combined[slug],flush=True)
     write_json(args.output/'manifest.json',combined)
     (args.output/'SHA256SUMS').write_text(''.join(f"{f['sha256']}  {f['filename']}\n" for f in combined.values()),encoding='utf-8')

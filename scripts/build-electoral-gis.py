@@ -63,6 +63,7 @@ SEAT_ALIASES = {
                      'narsaraopet':'narasaraopet','thirupathi':'tirupati'},
     'assam': {'guwahati':'gauhati','bihali':'behali'}, 'bihar': {'patliputra':'pataliputra'},
     'mergedut': {'dadarnagarhaveli':'dadranagarhaveli'},
+    'dadranagarhaveli': {'dadraandnagarhaveli':'dadranagarhaveli','dadarnagarhaveli':'dadranagarhaveli'},
     'maharashtra': {'hatkanangale':'hatkanangle','dhamangaonrailway':'dhamamgaonrailway'},
     'jammukashmir': {'channapora':'chanapora'},
     'telangana': {'secundrabad':'secunderabad','chelvella':'chevella'},
@@ -386,6 +387,11 @@ class Boundaries:
         if edition == 'pc-2024' and st in {'dadranagarhaveli', 'damandiu'}:
             lookup_st = 'mergedut'
             lookup_no = 2 if st == 'dadranagarhaveli' else 1
+        if edition == 'pc-2019' and st == 'mergedut' and 2021 <= year < 2024 and number in {1,2}:
+            # ECI's 2024 schedule confirms the retained 2008 extents after the
+            # UT merger. The 2021 DNH by-election uses the successor code 2.
+            lookup_st = 'damandiu' if number == 1 else 'dadranagarhaveli'
+            lookup_no = 1
         row = self.lookup.get((edition, lookup_st, lookup_no)) if lookup_no is not None else None
         if edition == 'ac-pre2008' and (st, lookup_st) in {
             ('bihar','jharkhand'),('madhyapradesh','chhattisgarh')

@@ -1197,12 +1197,13 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral/constituencies
 - name: electoral-results-bhavnani
   title: Historical Election Results -- Bhavnani, 1977–2015
-  description: Historical national and state election winners joined to compatible
-    constituency boundaries, with Bhavnani’s original Stata files.
+  description: Election results in CSV, verified constituency boundaries in GIS, and
+    Bhavnani’s original Stata files.
   category: electoral
   level: constituency
   formats:
   - zip
+  - csv
   - dta
   - pdf
   license_id: Varies by component
@@ -1234,21 +1235,38 @@
   files:
   - name: bhavnani-electoral-gis.zip
     format: zip
-    size: 251.8 MB
+    size: 253.0 MB
     storage: release
     description: Winning candidates, parties and votes attached to constituency polygons.
       Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
     label: Constituency winners and boundaries
-    size_bytes: 264080611
-    sha256: 472f3d202e6305791074d9b9584c6204277b40d1060ee046f8cbd96f6b60679c
+    size_bytes: 265316964
+    sha256: 362a64e08c31f5ab47e488743d1d5a30b4d6bf4eb903c1e172135a6e0abe4a0c
     source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/gis-audit.json
-    row_count: 38403
+    row_count: 38405
     election_type: Lok Sabha & Vidhan Sabha
     region: India
     edition: 1977–2015
     coordinate_system: EPSG:4326
     derived: true
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/bhavnani-electoral-gis.zip
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v7/bhavnani-electoral-gis.zip
+  - name: bhavnani-election-results.csv
+    format: csv
+    size: 7.7 MB
+    storage: release
+    description: One row per constituency election, including results without a verified
+      boundary. Winner fields remain blank where the source outcome is unresolved.
+    label: All election contests -- CSV
+    size_bytes: 8084938
+    sha256: 693c3093035a4a7295a9eb5d2c4317e51ba40c95f5425eda54c9b8dd2d43d33a
+    source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/bhavnani/csv-audit.json
+    row_count: 39710
+    election_type: Lok Sabha & Vidhan Sabha
+    region: India
+    edition: 1977-2015
+    coordinate_system: null
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v7/bhavnani-election-results.csv
   - name: bhavnani-national-v2.dta
     format: dta
     size: 15.3 MB
@@ -1625,12 +1643,13 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-sage-2026-11-28
 - name: electoral-results-tcpd
   title: Historical Election Results -- TCPD / Lok Dhaba
-  description: Historical national and assembly winners joined to compatible constituency
-    boundaries, alongside the TCPD candidate archive.
+  description: Election results in CSV, verified constituency boundaries in GIS, and
+    the original TCPD candidate archive.
   category: electoral
   level: constituency
   formats:
   - zip
+  - csv
   - csv.gz
   license_id: Varies by component
   storage: release
@@ -1670,21 +1689,38 @@
   files:
   - name: tcpd-electoral-gis.zip
     format: zip
-    size: 254.4 MB
+    size: 256.1 MB
     storage: release
     description: Winning candidates, parties and votes attached to constituency polygons.
       Includes GeoPackage and GeoParquet files in WGS 84 (EPSG:4326).
     label: Constituency winners and boundaries
-    size_bytes: 266731454
-    sha256: 371d358b35caa2a6d1e4d161a13b472de1e43ee51fbc04ac0ff13de44f3b71af
+    size_bytes: 268492284
+    sha256: 42cc7d8d2b602e31b88a358c7e2defd4c65afe354f7ffc937de763de5d8bca33
     source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/gis-audit.json
-    row_count: 48297
+    row_count: 48301
     election_type: Lok Sabha & Vidhan Sabha
     region: India
     edition: 1977–2023
     coordinate_system: EPSG:4326
     derived: true
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/tcpd-electoral-gis.zip
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v7/tcpd-electoral-gis.zip
+  - name: tcpd-election-results.csv
+    format: csv
+    size: 12.4 MB
+    storage: release
+    description: One row per constituency election, including results without a verified
+      boundary. Winner fields remain blank where the source outcome is unresolved.
+    label: All election contests -- CSV
+    size_bytes: 13039754
+    sha256: 0d98263a877a6fbfe66a45b8a1ae46488f7ec365a04d6d1e73f674917f024aa3
+    source_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/results/tcpd/csv-audit.json
+    row_count: 64649
+    election_type: Lok Sabha & Vidhan Sabha
+    region: India
+    edition: 1961-2023
+    coordinate_system: null
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v7/tcpd-election-results.csv
   - name: All_States_GE.csv.gz
     format: csv.gz
     size: 3.1 MB

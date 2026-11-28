@@ -90,7 +90,16 @@ test('picker metadata and manifests match canonical records; every download has 
       assert.ok(fs.readFileSync(path.join(directory, 'SHA256SUMS'), 'utf8').includes(file.sha256 + '  ' + file.filename));
     }
   }
-  assert.equal(ids.size, 19);
+  assert.equal(ids.size, 21);
+  for (const slug of ['tcpd','bhavnani']) {
+    const collection=payload.collections.find(c => c.collection_id===slug);
+    const complete=collection.files.find(f => f.table_role==='complete_contests');
+    const audit=JSON.parse(fs.readFileSync(path.join(root,'data/electoral/results',slug,'csv-audit.json'),'utf8'));
+    assert.equal(complete.download_kind,'CSV results');
+    assert.equal(complete.row_count,audit.contests);
+    assert.equal(complete.sha256,audit.csv.sha256);
+    assert.equal(complete.coordinate_system,null);
+  }
   const sage = payload.collections.find(c => c.collection_id === 'sage');
   assert.equal(sage.files.find(f => f.filename === 'sage-india-returns-v5.parquet').row_count, 14730288);
   assert.equal(sage.files.find(f => f.filename === 'sage-india-geometries-v5.parquet').coordinate_system, 'EPSG:3857');

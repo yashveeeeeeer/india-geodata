@@ -1,0 +1,31 @@
+{
+  "collection": "bhavnani",
+  "contests": 39710,
+  "verified_winners": 39658,
+  "unresolved_results": 52,
+  "geometry_status_counts": {
+    "verified_polygon": 38443,
+    "not_available": 1259,
+    "not_applicable_nonterritorial": 8
+  },
+  "earliest_year": 1977.0,
+  "latest_year": 2015.0,
+  "source_files": {
+    "bhavnani-national-v2.dta": {
+      "source_rows": 73081,
+      "contests": 5934,
+      "source_sha256": "4c15e5357057d321d020f50273257517bce1b3d332885ea99f78d00e79f67055"
+    },
+    "bhavnani-state-v3.dta": {
+      "source_rows": 327294,
+      "contests": 33776,
+      "source_sha256": "1ab0d6949e216e8f837b9a371ecf9f2f8372789e1f6245a88673fce883a11412"
+    }
+  },
+  "csv": {
+    "filename": "results.csv",
+    "sha256": "693c3093035a4a7295a9eb5d2c4317e51ba40c95f5425eda54c9b8dd2d43d33a",
+    "bytes": 8084938
+  },
+  "checks": "Every source contest appears once; source names, years, seat codes, parties and votes checked; eligible vote maxima, unique winners and source ranks checked independently; unresolved winners blank; geometry IDs match verified GIS outputs; CSV round-trip checked."
+}

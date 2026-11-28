@@ -1,16 +1,16 @@
 {
   "collection": "tcpd",
   "total_contests": 64649,
-  "mapped_winners": 48297,
+  "mapped_winners": 48301,
   "territorial_contests": 64640,
   "nonterritorial_contests": 9,
   "nonterritorial_winners": 9,
-  "territorial_contests_without_geometry": 16270,
+  "territorial_contests_without_geometry": 16266,
   "unresolved_results_with_geometry": 73,
-  "contests_with_geometry": 48370,
-  "contests_without_geometry": 16279,
-  "unmatched_contests": 16343,
-  "unique_boundaries": 9406,
+  "contests_with_geometry": 48374,
+  "contests_without_geometry": 16275,
+  "unmatched_contests": 16339,
+  "unique_boundaries": 9407,
   "crs": "EPSG:4326",
   "invalid_output_geometries": 0,
   "boundary_inputs": {
@@ -118,14 +118,14 @@
   },
   "mapped_by_source": {
     "All_States_AE.csv.gz": 41944,
-    "All_States_GE.csv.gz": 6353
+    "All_States_GE.csv.gz": 6357
   },
   "unmatched_reasons": {
     "no verified assembly boundary edition for this delimitation": 11614,
     "no verified parliamentary boundary edition for this election": 1587,
     "historical state reorganisation or boundary vintage not verified": 899,
     "earlier state-specific delimitation not represented": 566,
-    "boundary key absent": 393,
+    "boundary key absent": 392,
     "contest has no positive vote total": 206,
     "pre-2002 hill constituency geometry not available": 154,
     "contest has missing or negative candidate votes": 26,
@@ -224,7 +224,6 @@
     "name mismatch: boundary is Labpur": 3,
     "name mismatch: boundary is ARAKU (ST)": 3,
     "name mismatch: boundary is SURGUJA (ST)": 3,
-    "name mismatch: boundary is DADRA & NAGAR HAVELI": 3,
     "name mismatch: boundary is PALAMU (SC)": 3,
     "name mismatch: boundary is AHMEDNAGAR": 3,
     "name mismatch: boundary is TIRUVALLUR (SC)": 3,

@@ -43,3 +43,5 @@ data/electoral/results/historical-reorganisation-*.json -text whitespace=blank-a
 data/electoral/results/historical-ac-name-evidence.csv -text
 data/electoral/results/historical-joins-*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/electoral/results/historical-joins-*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/electoral/results/csv-gis-*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/electoral/results/csv-gis-*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -32,6 +32,8 @@ See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
 
 ## GIS download
 
-[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v6/tcpd-electoral-gis.zip) (254.4 MB). 48,297 of 64,640 territorial contests mapped. 9 non-territorial Sangha results included separately. Community boundaries are approximate.
+[Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v7/tcpd-electoral-gis.zip) (256.1 MB). 48,301 of 64,640 territorial contests mapped. 9 non-territorial Sangha results included separately. Community boundaries are approximate.
 
 See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).
+
+[Download all election contests as CSV](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v7/tcpd-election-results.csv) (12.4 MB). Includes all 64,649 contests, with result and geometry statuses.
