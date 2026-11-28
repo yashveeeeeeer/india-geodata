@@ -1,0 +1,541 @@
+{
+  "editions": [
+    {
+      "id": "osm-healthcare-2026-01-01",
+      "collection": "healthcare-facilities",
+      "theme": "healthcare",
+      "title": "Hospital and clinic boundaries",
+      "version": "2026-01-01",
+      "snapshot_date": "2026-01-01",
+      "coverage_note": "OSM-mapped sites only; coverage varies by location.",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "credit": "OpenStreetMap contributors; extracts by Geofabrik",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "content_sha256": "4df530305328202108af9cb09cc94295e4df37042ad2ab0df6e6cbd48ad16e69",
+      "feature_count": 6529,
+      "validation": {
+        "input_features": 6581,
+        "invalid_or_nonpolygon_excluded": 0,
+        "outside_country_outline_excluded": 43,
+        "existing_coverage_excluded": 0,
+        "conflicting_source_id_rows_excluded": 0,
+        "duplicate_geometry_rows_removed": 9,
+        "published_features": 6529,
+        "published_invalid_geometries": 0,
+        "published_duplicate_geometries": 0,
+        "other_theme_geometry_excluded": 0
+      },
+      "downloads": [
+        {
+          "format": "CSV (WKT) · gzip",
+          "filename": "osm-healthcare-2026-01-01.csv.gz",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-01-01.csv.gz",
+          "bytes": 887963,
+          "sha256": "f15d23095a2df6320049946f5e804d1979b3108b217bb1a3c90f29467f3cfd3d"
+        },
+        {
+          "format": "GeoPackage · ZIP",
+          "filename": "osm-healthcare-2026-01-01.gpkg.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-01-01.gpkg.zip",
+          "bytes": 1456241,
+          "sha256": "2017edc8e513b5d11c81148ed849ced78ef56fa0fda52371119d48d42177a38f"
+        },
+        {
+          "format": "GeoJSON · ZIP",
+          "filename": "osm-healthcare-2026-01-01.geojson.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-01-01.geojson.zip",
+          "bytes": 939688,
+          "sha256": "78258a30a118d66fe408cacbc3172385403b0bf1a1066759fa9d7958a5791258"
+        }
+      ],
+      "scope_inputs": {
+        "country": {
+          "path": "data/administrative/country/india-composite.geojson",
+          "sha256": "af3ef680ec9194c1c0b1ff166280d7c4ecd2a1305f9e6e770ef615eb2d218488"
+        },
+        "hyderabad": {
+          "path": "data/environment/landuse/hyderabad/Hyderabad_Landuse.geojson",
+          "sha256": "975ae360400a088158705a5bc46c517da376be8dfc9f8ad0cbfe492abfa4eb0a"
+        },
+        "states": {
+          "path": "data/administrative/states/datameet/Admin2.shp",
+          "sha256": "b61ebc11a7487ce1c340d55fc9d0c1a2b63af1f73191fef691c11693c726130d"
+        },
+        "states_dbf": {
+          "path": "data/administrative/states/datameet/Admin2.dbf",
+          "sha256": "4ec2f9b83263c85781bc9abf0d281d441b5e02377be124bda6b5d87bd9dc4ccd"
+        },
+        "states_prj": {
+          "path": "data/administrative/states/datameet/Admin2.prj",
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+        },
+        "states_shx": {
+          "path": "data/administrative/states/datameet/Admin2.shx",
+          "sha256": "dc428a44ed20384b02c3c5971f2b200b15d429923b6cc770cae940d0af21016a"
+        }
+      }
+    },
+    {
+      "id": "osm-parks-2026-01-01",
+      "collection": "env-landuse",
+      "theme": "parks",
+      "title": "Additional parks and playgrounds",
+      "version": "2026-01-01",
+      "snapshot_date": "2026-01-01",
+      "coverage_note": "OSM-mapped areas; excludes existing Hyderabad coverage and Goa. Partial coverage.",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "credit": "OpenStreetMap contributors; extracts by Geofabrik",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "content_sha256": "1abf515568c73f44b53e65e796a84768bf0426979855c3cf306d3147694b6a26",
+      "feature_count": 39672,
+      "validation": {
+        "input_features": 69633,
+        "invalid_or_nonpolygon_excluded": 0,
+        "outside_country_outline_excluded": 384,
+        "existing_coverage_excluded": 1803,
+        "conflicting_source_id_rows_excluded": 0,
+        "duplicate_geometry_rows_removed": 27774,
+        "published_features": 39672,
+        "published_invalid_geometries": 0,
+        "published_duplicate_geometries": 0,
+        "other_theme_geometry_excluded": 0
+      },
+      "downloads": [
+        {
+          "format": "CSV (WKT) · gzip",
+          "filename": "osm-parks-2026-01-01.csv.gz",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-01-01.csv.gz",
+          "bytes": 5056539,
+          "sha256": "3906859509dda22d456c7d002df05a66bcbb74d02c5d145d7e65624ce645e831"
+        },
+        {
+          "format": "GeoPackage · ZIP",
+          "filename": "osm-parks-2026-01-01.gpkg.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-01-01.gpkg.zip",
+          "bytes": 8422687,
+          "sha256": "349beecca1609e74be28e463e60c7be31a9c78a1926599a5e0915915af85d4c6"
+        },
+        {
+          "format": "GeoJSON · ZIP",
+          "filename": "osm-parks-2026-01-01.geojson.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-01-01.geojson.zip",
+          "bytes": 5344657,
+          "sha256": "422e49f561b8a633be7e9d43a448ab9472a2560dfe58c626c0b72bbd0c450934"
+        }
+      ],
+      "scope_inputs": {
+        "country": {
+          "path": "data/administrative/country/india-composite.geojson",
+          "sha256": "af3ef680ec9194c1c0b1ff166280d7c4ecd2a1305f9e6e770ef615eb2d218488"
+        },
+        "hyderabad": {
+          "path": "data/environment/landuse/hyderabad/Hyderabad_Landuse.geojson",
+          "sha256": "975ae360400a088158705a5bc46c517da376be8dfc9f8ad0cbfe492abfa4eb0a"
+        },
+        "states": {
+          "path": "data/administrative/states/datameet/Admin2.shp",
+          "sha256": "b61ebc11a7487ce1c340d55fc9d0c1a2b63af1f73191fef691c11693c726130d"
+        },
+        "states_dbf": {
+          "path": "data/administrative/states/datameet/Admin2.dbf",
+          "sha256": "4ec2f9b83263c85781bc9abf0d281d441b5e02377be124bda6b5d87bd9dc4ccd"
+        },
+        "states_prj": {
+          "path": "data/administrative/states/datameet/Admin2.prj",
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+        },
+        "states_shx": {
+          "path": "data/administrative/states/datameet/Admin2.shx",
+          "sha256": "dc428a44ed20384b02c3c5971f2b200b15d429923b6cc770cae940d0af21016a"
+        }
+      }
+    },
+    {
+      "id": "osm-landuse-2026-01-01",
+      "collection": "env-landuse",
+      "theme": "landuse",
+      "title": "Additional land-use polygons",
+      "version": "2026-01-01",
+      "snapshot_date": "2026-01-01",
+      "coverage_note": "Selected OSM land uses; excludes existing Hyderabad coverage and Goa. Partial coverage.",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "credit": "OpenStreetMap contributors; extracts by Geofabrik",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "content_sha256": "c31b2753427aec0b522d5c72b867efa00ab1919687690e3208363ba07be0c9c3",
+      "feature_count": 549056,
+      "validation": {
+        "input_features": 573318,
+        "invalid_or_nonpolygon_excluded": 0,
+        "outside_country_outline_excluded": 9239,
+        "existing_coverage_excluded": 7844,
+        "conflicting_source_id_rows_excluded": 0,
+        "duplicate_geometry_rows_removed": 6980,
+        "published_features": 549056,
+        "published_invalid_geometries": 0,
+        "published_duplicate_geometries": 0,
+        "other_theme_geometry_excluded": 199
+      },
+      "downloads": [
+        {
+          "format": "CSV (WKT) · gzip",
+          "filename": "osm-landuse-2026-01-01.csv.gz",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-01-01.csv.gz",
+          "bytes": 134122347,
+          "sha256": "26da9ce1f726971d6f86ba69b9c2b98a156c241de462b94aad07fedf0061c453"
+        },
+        {
+          "format": "GeoPackage · ZIP",
+          "filename": "osm-landuse-2026-01-01.gpkg.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-01-01.gpkg.zip",
+          "bytes": 220914941,
+          "sha256": "b848546834d0e5738764609c6ea62cc6c4df13107f5f4e72c0ce002f39fb6fad"
+        },
+        {
+          "format": "GeoJSON · ZIP",
+          "filename": "osm-landuse-2026-01-01.geojson.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-01-01.geojson.zip",
+          "bytes": 140741331,
+          "sha256": "1287b13bac6ad5612470df9404bd2a9fe3405a78587871c5fe4b713384a1c86f"
+        }
+      ],
+      "scope_inputs": {
+        "country": {
+          "path": "data/administrative/country/india-composite.geojson",
+          "sha256": "af3ef680ec9194c1c0b1ff166280d7c4ecd2a1305f9e6e770ef615eb2d218488"
+        },
+        "hyderabad": {
+          "path": "data/environment/landuse/hyderabad/Hyderabad_Landuse.geojson",
+          "sha256": "975ae360400a088158705a5bc46c517da376be8dfc9f8ad0cbfe492abfa4eb0a"
+        },
+        "states": {
+          "path": "data/administrative/states/datameet/Admin2.shp",
+          "sha256": "b61ebc11a7487ce1c340d55fc9d0c1a2b63af1f73191fef691c11693c726130d"
+        },
+        "states_dbf": {
+          "path": "data/administrative/states/datameet/Admin2.dbf",
+          "sha256": "4ec2f9b83263c85781bc9abf0d281d441b5e02377be124bda6b5d87bd9dc4ccd"
+        },
+        "states_prj": {
+          "path": "data/administrative/states/datameet/Admin2.prj",
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+        },
+        "states_shx": {
+          "path": "data/administrative/states/datameet/Admin2.shx",
+          "sha256": "dc428a44ed20384b02c3c5971f2b200b15d429923b6cc770cae940d0af21016a"
+        }
+      }
+    },
+    {
+      "id": "osm-healthcare-2026-11-27",
+      "collection": "healthcare-facilities",
+      "theme": "healthcare",
+      "title": "Hospital and clinic boundaries",
+      "version": "2026-11-27",
+      "snapshot_date": "2026-11-27",
+      "coverage_note": "OSM-mapped sites only; coverage varies by location.",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "credit": "OpenStreetMap contributors; extracts by Geofabrik",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "content_sha256": "2b85124f591d90fa4aff55d1cc599eeea8d08e52d8af7bfa5a6b4001c1614523",
+      "feature_count": 6855,
+      "validation": {
+        "input_features": 6910,
+        "invalid_or_nonpolygon_excluded": 0,
+        "outside_country_outline_excluded": 44,
+        "existing_coverage_excluded": 0,
+        "conflicting_source_id_rows_excluded": 0,
+        "duplicate_geometry_rows_removed": 11,
+        "published_features": 6855,
+        "published_invalid_geometries": 0,
+        "published_duplicate_geometries": 0,
+        "other_theme_geometry_excluded": 0
+      },
+      "downloads": [
+        {
+          "format": "CSV (WKT) · gzip",
+          "filename": "osm-healthcare-2026-11-27.csv.gz",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-11-27.csv.gz",
+          "bytes": 931851,
+          "sha256": "3aaf331d62ef2c93ed3081db01270c2c0395d3e623a9563b8e0c5d33d0a7adc5"
+        },
+        {
+          "format": "GeoPackage · ZIP",
+          "filename": "osm-healthcare-2026-11-27.gpkg.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-11-27.gpkg.zip",
+          "bytes": 1527733,
+          "sha256": "90983b3e64be420d3cb4dd9947f993ce8b7454dd0fe8b7e7de6eb987f7aa5feb"
+        },
+        {
+          "format": "GeoJSON · ZIP",
+          "filename": "osm-healthcare-2026-11-27.geojson.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-11-27.geojson.zip",
+          "bytes": 986167,
+          "sha256": "3d5e97649e2232ca24ed8714657c69346b368447502678e7553c54bd3a5d39a6"
+        }
+      ],
+      "scope_inputs": {
+        "country": {
+          "path": "data/administrative/country/india-composite.geojson",
+          "sha256": "af3ef680ec9194c1c0b1ff166280d7c4ecd2a1305f9e6e770ef615eb2d218488"
+        },
+        "hyderabad": {
+          "path": "data/environment/landuse/hyderabad/Hyderabad_Landuse.geojson",
+          "sha256": "975ae360400a088158705a5bc46c517da376be8dfc9f8ad0cbfe492abfa4eb0a"
+        },
+        "states": {
+          "path": "data/administrative/states/datameet/Admin2.shp",
+          "sha256": "b61ebc11a7487ce1c340d55fc9d0c1a2b63af1f73191fef691c11693c726130d"
+        },
+        "states_dbf": {
+          "path": "data/administrative/states/datameet/Admin2.dbf",
+          "sha256": "4ec2f9b83263c85781bc9abf0d281d441b5e02377be124bda6b5d87bd9dc4ccd"
+        },
+        "states_prj": {
+          "path": "data/administrative/states/datameet/Admin2.prj",
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+        },
+        "states_shx": {
+          "path": "data/administrative/states/datameet/Admin2.shx",
+          "sha256": "dc428a44ed20384b02c3c5971f2b200b15d429923b6cc770cae940d0af21016a"
+        }
+      }
+    },
+    {
+      "id": "osm-parks-2026-11-27",
+      "collection": "env-landuse",
+      "theme": "parks",
+      "title": "Additional parks and playgrounds",
+      "version": "2026-11-27",
+      "snapshot_date": "2026-11-27",
+      "coverage_note": "OSM-mapped areas; excludes existing Hyderabad coverage and Goa. Partial coverage.",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "credit": "OpenStreetMap contributors; extracts by Geofabrik",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "content_sha256": "f070677ea2308f8ad4ef27ddb0dea295f9103a00c6af5a67640fd4fbc6e8a5c0",
+      "feature_count": 41467,
+      "validation": {
+        "input_features": 72685,
+        "invalid_or_nonpolygon_excluded": 0,
+        "outside_country_outline_excluded": 399,
+        "existing_coverage_excluded": 1867,
+        "conflicting_source_id_rows_excluded": 0,
+        "duplicate_geometry_rows_removed": 28952,
+        "published_features": 41467,
+        "published_invalid_geometries": 0,
+        "published_duplicate_geometries": 0,
+        "other_theme_geometry_excluded": 0
+      },
+      "downloads": [
+        {
+          "format": "CSV (WKT) · gzip",
+          "filename": "osm-parks-2026-11-27.csv.gz",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-11-27.csv.gz",
+          "bytes": 5312112,
+          "sha256": "dd8b577e8ff14ff0769ab2aba34cfd5474f9a02d47531924f4ddb825bb45725c"
+        },
+        {
+          "format": "GeoPackage · ZIP",
+          "filename": "osm-parks-2026-11-27.gpkg.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-11-27.gpkg.zip",
+          "bytes": 8850740,
+          "sha256": "af9aa17a0a387a6505838584e9cfbff179c9a33cce1715488f5e8bd2074d3804"
+        },
+        {
+          "format": "GeoJSON · ZIP",
+          "filename": "osm-parks-2026-11-27.geojson.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-11-27.geojson.zip",
+          "bytes": 5613317,
+          "sha256": "d7a3b5e8a92fcd9d81d6511a1b75470f1c0e243965c66f9c68dce8c8758ed683"
+        }
+      ],
+      "scope_inputs": {
+        "country": {
+          "path": "data/administrative/country/india-composite.geojson",
+          "sha256": "af3ef680ec9194c1c0b1ff166280d7c4ecd2a1305f9e6e770ef615eb2d218488"
+        },
+        "hyderabad": {
+          "path": "data/environment/landuse/hyderabad/Hyderabad_Landuse.geojson",
+          "sha256": "975ae360400a088158705a5bc46c517da376be8dfc9f8ad0cbfe492abfa4eb0a"
+        },
+        "states": {
+          "path": "data/administrative/states/datameet/Admin2.shp",
+          "sha256": "b61ebc11a7487ce1c340d55fc9d0c1a2b63af1f73191fef691c11693c726130d"
+        },
+        "states_dbf": {
+          "path": "data/administrative/states/datameet/Admin2.dbf",
+          "sha256": "4ec2f9b83263c85781bc9abf0d281d441b5e02377be124bda6b5d87bd9dc4ccd"
+        },
+        "states_prj": {
+          "path": "data/administrative/states/datameet/Admin2.prj",
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+        },
+        "states_shx": {
+          "path": "data/administrative/states/datameet/Admin2.shx",
+          "sha256": "dc428a44ed20384b02c3c5971f2b200b15d429923b6cc770cae940d0af21016a"
+        }
+      }
+    },
+    {
+      "id": "osm-landuse-2026-11-27",
+      "collection": "env-landuse",
+      "theme": "landuse",
+      "title": "Additional land-use polygons",
+      "version": "2026-11-27",
+      "snapshot_date": "2026-11-27",
+      "coverage_note": "Selected OSM land uses; excludes existing Hyderabad coverage and Goa. Partial coverage.",
+      "source_url": "https://download.geofabrik.de/asia/india/",
+      "credit": "OpenStreetMap contributors; extracts by Geofabrik",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "content_sha256": "a4e10aed9f6aa9ccc04ce6a9183762fe24a532711d3001f56941fd649fd155b2",
+      "feature_count": 589792,
+      "validation": {
+        "input_features": 617352,
+        "invalid_or_nonpolygon_excluded": 26,
+        "outside_country_outline_excluded": 9844,
+        "existing_coverage_excluded": 10185,
+        "conflicting_source_id_rows_excluded": 0,
+        "duplicate_geometry_rows_removed": 7310,
+        "published_features": 589792,
+        "published_invalid_geometries": 0,
+        "published_duplicate_geometries": 0,
+        "other_theme_geometry_excluded": 195
+      },
+      "downloads": [
+        {
+          "format": "CSV (WKT) · gzip",
+          "filename": "osm-landuse-2026-11-27.csv.gz",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-11-27.csv.gz",
+          "bytes": 141418113,
+          "sha256": "7faa06af553cd02b1d85cb3f8ec257726f85953d5362c2e24a75a2e3bee3d429"
+        },
+        {
+          "format": "GeoPackage · ZIP",
+          "filename": "osm-landuse-2026-11-27.gpkg.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-11-27.gpkg.zip",
+          "bytes": 233078648,
+          "sha256": "e0957c4c16ce1f2142e39d3c33535c92f3bfa7338c04bfa9c48bba6f1cf6393c"
+        },
+        {
+          "format": "GeoJSON · ZIP",
+          "filename": "osm-landuse-2026-11-27.geojson.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-11-27.geojson.zip",
+          "bytes": 148444342,
+          "sha256": "55a69250977522b34e0c7bc94c54e5ea45b646c09c12154834e4dcc5531889b7"
+        }
+      ],
+      "scope_inputs": {
+        "country": {
+          "path": "data/administrative/country/india-composite.geojson",
+          "sha256": "af3ef680ec9194c1c0b1ff166280d7c4ecd2a1305f9e6e770ef615eb2d218488"
+        },
+        "hyderabad": {
+          "path": "data/environment/landuse/hyderabad/Hyderabad_Landuse.geojson",
+          "sha256": "975ae360400a088158705a5bc46c517da376be8dfc9f8ad0cbfe492abfa4eb0a"
+        },
+        "states": {
+          "path": "data/administrative/states/datameet/Admin2.shp",
+          "sha256": "b61ebc11a7487ce1c340d55fc9d0c1a2b63af1f73191fef691c11693c726130d"
+        },
+        "states_dbf": {
+          "path": "data/administrative/states/datameet/Admin2.dbf",
+          "sha256": "4ec2f9b83263c85781bc9abf0d281d441b5e02377be124bda6b5d87bd9dc4ccd"
+        },
+        "states_prj": {
+          "path": "data/administrative/states/datameet/Admin2.prj",
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+        },
+        "states_shx": {
+          "path": "data/administrative/states/datameet/Admin2.shx",
+          "sha256": "dc428a44ed20384b02c3c5971f2b200b15d429923b6cc770cae940d0af21016a"
+        }
+      }
+    },
+    {
+      "id": "hyderabad-existing",
+      "collection": "env-landuse",
+      "theme": "hyderabad",
+      "title": "Hyderabad land use (original)",
+      "version": "Existing edition; date undocumented",
+      "snapshot_date": null,
+      "coverage_note": "Hyderabad only; includes parks and playgrounds.",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/b5466223263aaa92a4405eb05de3691747f00663/data/environment/landuse/hyderabad/Readme.md",
+      "credit": "Hyderabad Municipal Spatial Data; original ArcGIS Online source map",
+      "license": "CC-BY-SA-2.5-IN",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/",
+      "feature_count": 8887,
+      "downloads": [
+        {
+          "format": "GeoJSON",
+          "filename": "Hyderabad_Landuse.geojson",
+          "url": "https://raw.githubusercontent.com/yashveeeeeeer/india-geodata/b5466223263aaa92a4405eb05de3691747f00663/data/environment/landuse/hyderabad/Hyderabad_Landuse.geojson",
+          "bytes": 13715720,
+          "sha256": "ee77bb2f101ef525dfde01162299daa296677ca99a52c51c8c716be9e23c6867"
+        },
+        {
+          "format": "Shapefile · ZIP",
+          "filename": "Hyderabad_Landuse.zip",
+          "url": "https://raw.githubusercontent.com/yashveeeeeeer/india-geodata/b5466223263aaa92a4405eb05de3691747f00663/data/environment/landuse/hyderabad/Hyderabad_Landuse.zip",
+          "bytes": 3275731,
+          "sha256": "02b6d81858c8c184b3650ad4bb2d93828c3bf5d378e86bf99906ad232297aabe"
+        }
+      ]
+    },
+    {
+      "id": "nic-healthcare-existing",
+      "collection": "healthcare-facilities",
+      "theme": "nic-points",
+      "title": "Healthcare facility points (NIC)",
+      "version": "Existing edition; date undocumented",
+      "snapshot_date": null,
+      "coverage_note": "NIC facility point locations.",
+      "source_url": "https://healthgis.in/",
+      "credit": "NIC HealthGIS / National Health Mission",
+      "license": "India-OGL",
+      "license_url": "https://data.gov.in/government-open-data-license-india",
+      "feature_count": 147957,
+      "downloads": [
+        {
+          "format": "GeoJSON",
+          "filename": "INDIA_HEALTH_FACILITIES_NIC.geojson",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/healthcare/facilities/INDIA_HEALTH_FACILITIES_NIC.geojson",
+          "bytes": 49502037,
+          "sha256": "2a9100cfa6ed33c90a3888e40b63400d876106d64ba4ab9148f3c0fd3c616f70"
+        }
+      ]
+    }
+  ],
+  "scope_inputs": {
+    "country": {
+      "path": "data/administrative/country/india-composite.geojson",
+      "sha256": "af3ef680ec9194c1c0b1ff166280d7c4ecd2a1305f9e6e770ef615eb2d218488"
+    },
+    "hyderabad": {
+      "path": "data/environment/landuse/hyderabad/Hyderabad_Landuse.geojson",
+      "sha256": "975ae360400a088158705a5bc46c517da376be8dfc9f8ad0cbfe492abfa4eb0a"
+    },
+    "states": {
+      "path": "data/administrative/states/datameet/Admin2.shp",
+      "sha256": "b61ebc11a7487ce1c340d55fc9d0c1a2b63af1f73191fef691c11693c726130d"
+    },
+    "states_dbf": {
+      "path": "data/administrative/states/datameet/Admin2.dbf",
+      "sha256": "4ec2f9b83263c85781bc9abf0d281d441b5e02377be124bda6b5d87bd9dc4ccd"
+    },
+    "states_prj": {
+      "path": "data/administrative/states/datameet/Admin2.prj",
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    "states_shx": {
+      "path": "data/administrative/states/datameet/Admin2.shx",
+      "sha256": "dc428a44ed20384b02c3c5971f2b200b15d429923b6cc770cae940d0af21016a"
+    }
+  },
+  "scope_policy": "Whole features only. Land use and parks exclude Hyderabad mapped coverage and all Goa conservatively. Healthcare adds polygon geometry; NIC points are separate and not joined.",
+  "published_on": "2026-11-29"
+}

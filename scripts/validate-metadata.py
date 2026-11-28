@@ -140,6 +140,8 @@ def validate_metadata_file(filepath):
     for field in REQUIRED_TOP_LEVEL_FIELDS:
         if field not in data:
             errors.append(f"Missing required field '{field}'")
+    if "name" in data and (not isinstance(data["name"], str) or not data["name"].strip()):
+        errors.append("'name' must be a non-empty string")
 
     # Validate individual sections if they exist
     if "coverage" in data:
@@ -156,6 +158,23 @@ def validate_metadata_file(filepath):
 
     if "storage" in data:
         validate_storage(data["storage"], errors)
+
+    seen_files = set()
+    files = data.get("files", [])
+    if not isinstance(files, list):
+        errors.append("'files' must be a list")
+        files = []
+    for file in files:
+        if not isinstance(file, dict):
+            errors.append("Each download entry must be a dict")
+            continue
+        identity = (file.get("storage", "repo"), file.get("release_tag"), file.get("filename", file.get("name")))
+        if any(value is not None and not isinstance(value, str) for value in identity):
+            errors.append("Download filename, storage and release tag must be strings")
+            continue
+        if identity in seen_files:
+            errors.append(f"Repeated download entry: {identity[-1]}")
+        seen_files.add(identity)
 
     return errors
 
@@ -198,11 +217,19 @@ def main():
     total = 0
     passed = 0
     failed = 0
+    names = {}
 
     for filepath in metadata_files:
         total += 1
         rel_path = os.path.relpath(filepath, start=os.getcwd())
         errors = validate_metadata_file(filepath)
+        if not errors:
+            with open(filepath, encoding="utf-8") as stream:
+                name = json.load(stream)["name"]
+            if name in names:
+                errors.append(f"Duplicate dataset name '{name}' also used by {names[name]}")
+            else:
+                names[name] = rel_path
 
         if errors:
             failed += 1

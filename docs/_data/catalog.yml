@@ -2350,17 +2350,23 @@
   files: []
 - name: env-landuse
   title: Land Use / Land Cover
-  description: Land use and land cover (LULC) classification polygons for India covering
-    cropland, forest, built-up, water, and barren categories. From Esri.
+  description: Land-use and park polygons, with dated OSM additions and the original
+    Hyderabad files.
   category: environment
   level: landuse
   formats:
-  - geojson
-  - shapefile
-  license_id: CC-BY-SA-2.5
-  storage: repo
-  release_tag: null
+  - CSV (WKT) · gzip
+  - GeoPackage · ZIP
+  - GeoJSON · ZIP
+  - GeoJSON
+  - Shapefile · ZIP
+  license_id: Per source
+  storage: both
+  release_tag: osm-polygons-2026-11-29
   url: data/environment/landuse
+  guide_url: /polygons/#env-landuse
+  guide_label: Choose version & download
+  dataset_kind: versioned-polygons
   sources:
   - name: GHMC / HMDA (Hyderabad Metropolitan Development Authority)
     url: https://www.hmda.gov.in/
@@ -2368,27 +2374,171 @@
   - name: ArcGIS Online
     url: https://www.arcgis.com/
     authority: Esri (community-contributed layer)
+  - name: OpenStreetMap contributors / Geofabrik
+    url: https://download.geofabrik.de/asia/india/
+    authority: OpenStreetMap contributors; regional extracts by Geofabrik
   coverage:
-    spatial: India (national)
-    temporal: '2024'
+    spatial: India; partial mapped coverage varies by source and edition
+    temporal: See dated editions; legacy source dates are undocumented
     admin_level: null
-  license_url: https://creativecommons.org/licenses/by-sa/2.5/
+  metadata_url: /india-geodata/polygons/editions.json
+  license_url: https://yashveeeeeeer.github.io/india-geodata/polygons/#env-landuse
   files:
+  - name: osm-parks-2026-01-01.csv.gz
+    format: CSV (WKT) · gzip
+    size: 4.8 MB
+    storage: release
+    description: Additional parks and playgrounds
+    size_bytes: 5056539
+    sha256: 3906859509dda22d456c7d002df05a66bcbb74d02c5d145d7e65624ce645e831
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-01-01'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-01-01.csv.gz
+  - name: osm-parks-2026-01-01.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 8.0 MB
+    storage: release
+    description: Additional parks and playgrounds
+    size_bytes: 8422687
+    sha256: 349beecca1609e74be28e463e60c7be31a9c78a1926599a5e0915915af85d4c6
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-01-01'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-01-01.gpkg.zip
+  - name: osm-parks-2026-01-01.geojson.zip
+    format: GeoJSON · ZIP
+    size: 5.1 MB
+    storage: release
+    description: Additional parks and playgrounds
+    size_bytes: 5344657
+    sha256: 422e49f561b8a633be7e9d43a448ab9472a2560dfe58c626c0b72bbd0c450934
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-01-01'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-01-01.geojson.zip
+  - name: osm-landuse-2026-01-01.csv.gz
+    format: CSV (WKT) · gzip
+    size: 127.9 MB
+    storage: release
+    description: Additional land-use polygons
+    size_bytes: 134122347
+    sha256: 26da9ce1f726971d6f86ba69b9c2b98a156c241de462b94aad07fedf0061c453
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-01-01'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-01-01.csv.gz
+  - name: osm-landuse-2026-01-01.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 210.7 MB
+    storage: release
+    description: Additional land-use polygons
+    size_bytes: 220914941
+    sha256: b848546834d0e5738764609c6ea62cc6c4df13107f5f4e72c0ce002f39fb6fad
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-01-01'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-01-01.gpkg.zip
+  - name: osm-landuse-2026-01-01.geojson.zip
+    format: GeoJSON · ZIP
+    size: 134.2 MB
+    storage: release
+    description: Additional land-use polygons
+    size_bytes: 140741331
+    sha256: 1287b13bac6ad5612470df9404bd2a9fe3405a78587871c5fe4b713384a1c86f
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-01-01'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-01-01.geojson.zip
+  - name: osm-parks-2026-11-27.csv.gz
+    format: CSV (WKT) · gzip
+    size: 5.1 MB
+    storage: release
+    description: Additional parks and playgrounds
+    size_bytes: 5312112
+    sha256: dd8b577e8ff14ff0769ab2aba34cfd5474f9a02d47531924f4ddb825bb45725c
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-11-27'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-11-27.csv.gz
+  - name: osm-parks-2026-11-27.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 8.4 MB
+    storage: release
+    description: Additional parks and playgrounds
+    size_bytes: 8850740
+    sha256: af9aa17a0a387a6505838584e9cfbff179c9a33cce1715488f5e8bd2074d3804
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-11-27'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-11-27.gpkg.zip
+  - name: osm-parks-2026-11-27.geojson.zip
+    format: GeoJSON · ZIP
+    size: 5.4 MB
+    storage: release
+    description: Additional parks and playgrounds
+    size_bytes: 5613317
+    sha256: d7a3b5e8a92fcd9d81d6511a1b75470f1c0e243965c66f9c68dce8c8758ed683
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-11-27'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-parks-2026-11-27.geojson.zip
+  - name: osm-landuse-2026-11-27.csv.gz
+    format: CSV (WKT) · gzip
+    size: 134.9 MB
+    storage: release
+    description: Additional land-use polygons
+    size_bytes: 141418113
+    sha256: 7faa06af553cd02b1d85cb3f8ec257726f85953d5362c2e24a75a2e3bee3d429
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-11-27'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-11-27.csv.gz
+  - name: osm-landuse-2026-11-27.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 222.3 MB
+    storage: release
+    description: Additional land-use polygons
+    size_bytes: 233078648
+    sha256: e0957c4c16ce1f2142e39d3c33535c92f3bfa7338c04bfa9c48bba6f1cf6393c
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-11-27'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-11-27.gpkg.zip
+  - name: osm-landuse-2026-11-27.geojson.zip
+    format: GeoJSON · ZIP
+    size: 141.6 MB
+    storage: release
+    description: Additional land-use polygons
+    size_bytes: 148444342
+    sha256: 55a69250977522b34e0c7bc94c54e5ea45b646c09c12154834e4dcc5531889b7
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-11-27'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-landuse-2026-11-27.geojson.zip
   - name: hyderabad/Hyderabad_Landuse.geojson
-    format: geojson
+    format: GeoJSON
     size: 13.1 MB
     storage: repo
+    description: Hyderabad land use (original)
+    size_bytes: 13715720
+    sha256: ee77bb2f101ef525dfde01162299daa296677ca99a52c51c8c716be9e23c6867
+    source_url: https://github.com/yashveeeeeeer/india-geodata/blob/b5466223263aaa92a4405eb05de3691747f00663/data/environment/landuse/hyderabad/Readme.md
+    edition: Existing edition; date undocumented
+    coordinate_system: EPSG:4326
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/landuse/hyderabad/Hyderabad_Landuse.geojson
   - name: hyderabad/Hyderabad_Landuse.zip
-    format: zip
+    format: Shapefile · ZIP
     size: 3.1 MB
     storage: repo
+    description: Hyderabad land use (original)
+    size_bytes: 3275731
+    sha256: 02b6d81858c8c184b3650ad4bb2d93828c3bf5d378e86bf99906ad232297aabe
+    source_url: https://github.com/yashveeeeeeer/india-geodata/blob/b5466223263aaa92a4405eb05de3691747f00663/data/environment/landuse/hyderabad/Readme.md
+    edition: Existing edition; date undocumented
+    coordinate_system: EPSG:4326
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/landuse/hyderabad/Hyderabad_Landuse.zip
-  - name: hyderabad/Readme.md
-    format: md
-    size: 662 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/landuse/hyderabad/Readme.md
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/osm-polygons-2026-11-29
 - name: env-seismic-zones
   title: Seismic Zones of India
   description: India seismic hazard zonation map delineating five earthquake risk
@@ -2498,18 +2648,21 @@
   files: []
 - name: healthcare-facilities
   title: Healthcare Facilities
-  description: Point locations of public health facilities across India -- primary
-    health centres (PHCs), community health centres (CHCs), sub-centres, district
-    hospitals, and other medical facilities with name, type, district, and state attributes
-    from NIC HealthGIS.
+  description: Healthcare facility points and dated hospital and clinic boundaries.
   category: healthcare
   level: facilities
   formats:
-  - geojson
-  license_id: India-OGL
+  - CSV (WKT) · gzip
+  - GeoPackage · ZIP
+  - GeoJSON · ZIP
+  - GeoJSON
+  license_id: Per source
   storage: release
   release_tag: healthcare/facilities
   url: data/healthcare/facilities
+  guide_url: /polygons/#healthcare-facilities
+  guide_label: Choose version & download
+  dataset_kind: versioned-polygons
   sources:
   - name: National Health Mission
     url: https://nhm.gov.in/
@@ -2517,17 +2670,92 @@
   - name: NIC HealthGIS
     url: https://healthgis.in/
     authority: National Informatics Centre
+  - name: OpenStreetMap contributors / Geofabrik
+    url: https://download.geofabrik.de/asia/india/
+    authority: OpenStreetMap contributors; regional extracts by Geofabrik
   coverage:
-    spatial: India (national)
-    temporal: '2023'
+    spatial: India; partial mapped coverage varies by source and edition
+    temporal: See dated editions; legacy source dates are undocumented
     admin_level: null
-  license_url: https://data.gov.in/government-open-data-license-india
+  metadata_url: /india-geodata/polygons/editions.json
+  license_url: https://yashveeeeeeer.github.io/india-geodata/polygons/#healthcare-facilities
   files:
-  - name: INDIA_HEALTH_FACILITIES_NIC.geojson
-    format: geojson
-    size: 47 MB
+  - name: osm-healthcare-2026-01-01.csv.gz
+    format: CSV (WKT) · gzip
+    size: 0.8 MB
     storage: release
-    description: Point locations of public health facilities across India
+    description: Hospital and clinic boundaries
+    size_bytes: 887963
+    sha256: f15d23095a2df6320049946f5e804d1979b3108b217bb1a3c90f29467f3cfd3d
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-01-01'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-01-01.csv.gz
+  - name: osm-healthcare-2026-01-01.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 1.4 MB
+    storage: release
+    description: Hospital and clinic boundaries
+    size_bytes: 1456241
+    sha256: 2017edc8e513b5d11c81148ed849ced78ef56fa0fda52371119d48d42177a38f
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-01-01'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-01-01.gpkg.zip
+  - name: osm-healthcare-2026-01-01.geojson.zip
+    format: GeoJSON · ZIP
+    size: 0.9 MB
+    storage: release
+    description: Hospital and clinic boundaries
+    size_bytes: 939688
+    sha256: 78258a30a118d66fe408cacbc3172385403b0bf1a1066759fa9d7958a5791258
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-01-01'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-01-01.geojson.zip
+  - name: osm-healthcare-2026-11-27.csv.gz
+    format: CSV (WKT) · gzip
+    size: 0.9 MB
+    storage: release
+    description: Hospital and clinic boundaries
+    size_bytes: 931851
+    sha256: 3aaf331d62ef2c93ed3081db01270c2c0395d3e623a9563b8e0c5d33d0a7adc5
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-11-27'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-11-27.csv.gz
+  - name: osm-healthcare-2026-11-27.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 1.5 MB
+    storage: release
+    description: Hospital and clinic boundaries
+    size_bytes: 1527733
+    sha256: 90983b3e64be420d3cb4dd9947f993ce8b7454dd0fe8b7e7de6eb987f7aa5feb
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-11-27'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-11-27.gpkg.zip
+  - name: osm-healthcare-2026-11-27.geojson.zip
+    format: GeoJSON · ZIP
+    size: 0.9 MB
+    storage: release
+    description: Hospital and clinic boundaries
+    size_bytes: 986167
+    sha256: 3d5e97649e2232ca24ed8714657c69346b368447502678e7553c54bd3a5d39a6
+    source_url: https://download.geofabrik.de/asia/india/
+    edition: '2026-11-27'
+    coordinate_system: EPSG:4326
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/osm-polygons-2026-11-29/osm-healthcare-2026-11-27.geojson.zip
+  - name: INDIA_HEALTH_FACILITIES_NIC.geojson
+    format: GeoJSON
+    size: 47.2 MB
+    storage: release
+    description: Healthcare facility points (NIC)
+    size_bytes: 49502037
+    sha256: 2a9100cfa6ed33c90a3888e40b63400d876106d64ba4ab9148f3c0fd3c616f70
+    source_url: https://healthgis.in/
+    edition: Existing edition; date undocumented
+    coordinate_system: EPSG:4326
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/healthcare/facilities/INDIA_HEALTH_FACILITIES_NIC.geojson
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/healthcare/facilities
 - name: indian_communications
