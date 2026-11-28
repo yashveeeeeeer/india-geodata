@@ -88,6 +88,21 @@ class RetainedHistoricalTests(unittest.TestCase):
         self.assertEqual(build["code_sha256"], hashlib.sha256((ROOT / "scripts/package-reviewed-pc-reuse.py").read_bytes()).hexdigest())
         self.assertEqual(report["build_receipt_sha256"], hashlib.sha256((directory / "build.json").read_bytes()).hexdigest())
 
+    def test_jk_public_assets_match_the_local_build(self):
+        directory = ROOT / "data/electoral/historical-review/remaining-24"
+        index = json.loads((directory / "public-index.json").read_text(encoding="utf-8"))
+        report = json.loads((directory / "public-verification.json").read_text(encoding="utf-8"))
+        self.assertEqual(report["files"], 26)
+        self.assertTrue(report["all_checks_passed"])
+        self.assertEqual(report["index_sha256"], hashlib.sha256((directory / "public-index.json").read_bytes()).hexdigest())
+        checked = {row["file"]: row for row in report["checks"]}
+        for record in index:
+            self.assertEqual(checked[record["file"]]["sha256"], record["sha256"])
+            self.assertEqual(checked[record["file"]]["bytes"], record["bytes"])
+            self.assertFalse(checked[record["file"]]["credentials_used"])
+        receipt = json.loads((directory / "public-report-receipt.json").read_text(encoding="utf-8"))
+        self.assertEqual(receipt["sha256"], hashlib.sha256((directory / "public-verification.json").read_bytes()).hexdigest())
+
 
 if __name__ == "__main__":
     unittest.main()
