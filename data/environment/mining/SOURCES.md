@@ -1,6 +1,6 @@
 # Official mining layers: source assessment
 
-Checked on 29 November 2026. The [PM GatiShakti Public / UGI portal](https://ugi.pmgatishakti.gov.in/) works in a normal browser with authorized sign-in. The earlier HTTP 403 came from automated public-page requests and did not establish that the portal was unavailable. All three mining layers, totalling 39,675 records, have now been captured and validated privately from live query responses. Public redistribution terms remain unverified.
+Checked on 29 November 2026. The [PM GatiShakti Public / UGI portal](https://ugi.pmgatishakti.gov.in/) works in a normal browser with authorized sign-in. The earlier HTTP 403 came from automated public-page requests and did not establish that the portal was unavailable. All three mining layers, totalling 39,675 records, have now been captured and validated from live query responses. [Public download derivatives and a map preview](https://yashveeeeeeer.github.io/india-geodata/mining/) retain source IDs and coordinates while omitting contact and lessee-name fields. Public redistribution terms remain unverified.
 
 ## Verified live layers
 
@@ -30,7 +30,7 @@ Validation found 2,575 nonempty MultiPolygons, 211,806 vertices including ring c
 
 Mine-click WMS responses also contain geometry, but its detail changes with map scale. A wider view returned up to 50 features with substantially simplified outlines. Those responses were excluded from the full-detail dataset. The query geometry is not evidence of cadastral accuracy, a recent survey, current lease validity or operating status. Source `lease_area` units and the actual update date remain unverified.
 
-The complete files remain private because redistribution terms have not been established and the full source schema includes contact fields. This is a verified account-level capture, not a provider-supported public GIS download.
+The complete original capture remains private, including contact fields. [Published derivatives](ugi/README.md) retain all source polygons and IDs with a documented field whitelist. Redistribution terms remain unverified; no open license is claimed. This is a verified account-level capture, not a provider-supported public GIS export.
 
 ## Verified minor-lease and auction-block captures
 
@@ -86,4 +86,4 @@ Mineral resources, deposits and occurrences are separate evidence of geology. Th
 
 The [India Maus v2 selection](README.md) is an openly licensed, imagery-based 2019 mining land footprint product. It is a separate product from the government concessions and auction-block layers. The full upstream file and actual India records were downloaded and validated; the public data license is CC BY-SA 4.0.
 
-National capture and geometry validation are complete for all three observed layers: 2,575 major leases, 36,864 minor leases and 236 auctioned/reserved blocks. [Issue #85](https://github.com/yashveeeeeeer/india-geodata/issues/85) remains open for source-specific redistribution terms, a provider-supported public export, actual update dates, authoritative field units and the auction datum. Positional review flags remain unresolved. No provider was contacted, and no exact-layer geometry or contact fields are published here.
+National capture and geometry validation are complete for all three observed layers: 2,575 major leases, 36,864 minor leases and 236 auctioned/reserved blocks. [Issue #85](https://github.com/yashveeeeeeer/india-geodata/issues/85) remains open for source-specific redistribution terms, a provider-supported public export, actual update dates, authoritative field units and the auction datum. Positional review flags remain unresolved. No provider was contacted. [Public derivatives](ugi/README.md) now provide exact source geometry with contact and lessee-name fields omitted. Original response bytes remain private; publication does not resolve source terms, datum, dates or quality flags.

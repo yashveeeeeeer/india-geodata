@@ -1,22 +1,68 @@
 ---
 layout: default
-title: "India mining land footprints"
-description: "Download 1,204 India mining land polygons from 2019 imagery. Maus et al. version 2, with source IDs and CC BY-SA 4.0 terms."
+title: "India mining leases and blocks"
+description: "Explore 39,675 PM GatiShakti mining lease and auction-block polygons. Download GeoJSON, district files and a combined GeoPackage."
 ---
-<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/electoral.css">
-<section class="electoral-page container">
-  <a href="{{ site.baseurl }}/">&larr; All datasets</a>
-  <h1>Mining land footprints</h1>
-  <p><strong>2019 imagery &middot; Maus et al. v2 (2022)</strong><br>1,204 India polygons &middot; 2,293.41 km&sup2; &middot; WGS 84</p>
-  <p>Mapped mining land, including pits, tailings, waste areas and processing sites. Coverage is incomplete. These files do not show current operating status or legal leases and are not the PM GatiShakti layer.</p>
-  <div class="boundary-download">
-    <a class="btn btn-download" href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/india_mining_polygons_maus_v2_2019.gpkg">Download GeoPackage (632 KB)</a>
-    <a class="btn btn-download" href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/india_mining_polygons_maus_v2_2019.geojson">Download GeoJSON (785 KB)</a>
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/mining.css?v=1">
+<section class="mining-page container">
+  <a class="mining-back" href="{{ site.baseurl }}/">&larr; All datasets</a>
+  <header class="mining-heading">
+    <p class="mining-eyebrow">MINISTRY OF MINES &middot; PM GATISHAKTI / UGI</p>
+    <h1>Mining leases &amp; blocks</h1>
+    <p>39,675 source polygons across three layers. Explore their locations and download the coordinates.</p>
+    <p class="mining-muted">Retrieved 29 November 2026. Coverage matches the observed portal inventory; it does not establish every Indian lease or current operating status.</p>
+  </header>
+  <div class="mining-downloads" id="downloads">
+    <article class="mining-card" id="major-leases">
+      <p class="mining-layer-label"><span class="mining-dot mining-major"></span>MAJOR LEASES</p>
+      <h2>2,575 <span>polygons</span></h2><p>Existing major lease concessions</p>
+      <a class="btn btn-download" href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/major_lease_concessions.geojson">Download GeoJSON (8.5 MB)</a>
+      <div class="mining-card-links"><a href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/major_lease_concessions_by_district.zip">District ZIP</a><a href="#preview" data-preview="major_lease_concessions">Preview &rarr;</a></div>
+    </article>
+    <article class="mining-card" id="minor-leases">
+      <p class="mining-layer-label"><span class="mining-dot mining-minor"></span>MINOR LEASES</p>
+      <h2>36,864 <span>polygons</span></h2><p>Existing minor lease concessions</p>
+      <a class="btn btn-download" href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/minor_lease_concessions.geojson">Download GeoJSON (22 MB)</a>
+      <div class="mining-card-links"><a href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/minor_lease_concessions_by_district.zip">District ZIP</a><a href="#preview" data-preview="minor_lease_concessions">Preview &rarr;</a></div>
+    </article>
+    <article class="mining-card" id="auction-blocks">
+      <p class="mining-layer-label"><span class="mining-dot mining-auction"></span>AUCTIONED / RESERVED</p>
+      <h2>236 <span>polygons</span></h2><p>Auctioned / reserved mineral blocks</p>
+      <a class="btn btn-download" href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/auctioned_reserved_mineral_blocks.geojson">Download GeoJSON (421 KB)</a>
+      <div class="mining-card-links"><a href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/auctioned_reserved_mineral_blocks_by_district.zip">District ZIP</a><a href="#preview" data-preview="auctioned_reserved_mineral_blocks">Preview &rarr;</a></div>
+    </article>
   </div>
-  <p>Open either file in QGIS. Both retain source feature IDs, country codes and area in km&sup2;. Use as a historical screening layer; verify present conditions and official concessions for route decisions.</p>
-  <p class="download-credits">Maus et al. (2022), PANGAEA &middot; <a href="https://doi.org/10.1594/PANGAEA.942325">Source</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Changes: India selection and file packaging.</p>
-  <p><a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/data/environment/mining">Fields, full citation and validation</a> &middot; <a href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/SHA256SUMS.txt">Checksums</a></p>
-  <h2>Looking for the GatiShakti layer?</h2>
-  <p>Sign in to <a href="https://ugi.pmgatishakti.gov.in/">PM GatiShakti Public / UGI</a>, open Visualization Map, then Layers &gt; Add Dataset and search <strong>lease</strong>. The Ministry of Mines catalogue lists major lease concessions (2,575), minor lease concessions (36,864) and auctioned/reserved blocks (236), checked 29 November 2026.</p>
-  <p>All three layers, totalling 39,675 records, were captured and validated privately from authorized query responses. Public hosting awaits source redistribution terms. Source geometry issues and the undeclared auction datum remain flagged; these records do not establish current operating status. <a href="https://github.com/yashveeeeeeer/india-geodata/blob/main/data/environment/mining/SOURCES.md">Validation, access steps and remaining gaps</a>.</p>
+  <div class="mining-combined"><div><strong>All three layers in one file</strong><p>Open the GeoPackage in QGIS and select the layers you need.</p></div><a class="btn btn-download" href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/india_ugi_mining_layers_2026-11-29.gpkg">Download GeoPackage (17 MB)</a></div>
+  <p class="mining-terms"><strong>Source reuse terms unverified.</strong> No open license is claimed for these UGI layers. Source IDs and coordinates are retained; contact details and lessee-name fields are omitted. <a href="https://github.com/yashveeeeeeer/india-geodata/blob/main/data/environment/mining/ugi/README.md">Fields, terms &amp; quality notes</a> &middot; <a href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/SHA256SUMS.txt">Checksums</a></p>
+  <section class="mining-preview" id="preview" aria-labelledby="preview-title" data-source="https://raw.githubusercontent.com/yashveeeeeeer/india-geodata/main/data/environment/mining/ugi" data-outline="{{ site.baseurl }}/maps/data/states.topo.json">
+    <div class="mining-section-heading"><h2 id="preview-title">Explore the layers</h2><span class="mining-muted">Source polygons &middot; India</span></div>
+    <div class="mining-filters">
+      <label>Layer<select id="mining-layer"><option value="major_lease_concessions">Major leases</option><option value="minor_lease_concessions">Minor leases</option><option value="auctioned_reserved_mineral_blocks">Auctioned / reserved blocks</option></select></label>
+      <label>State<select id="mining-state" disabled><option value="">All states</option></select></label>
+      <label>District<select id="mining-district" disabled><option value="">All districts</option></select></label>
+    </div>
+    <div class="mining-map-shell">
+      <canvas id="mining-map" tabindex="0" role="img" aria-label="Interactive preview of mining polygons" aria-describedby="mining-map-help mining-status">Use the layer downloads above to inspect the polygons in GIS software.</canvas>
+      <div class="mining-map-controls" aria-label="Map controls"><button type="button" id="mining-zoom-in" aria-label="Zoom in">+</button><button type="button" id="mining-zoom-out" aria-label="Zoom out">&minus;</button><button type="button" id="mining-fit">Fit</button></div>
+      <span class="mining-map-legend"><span id="mining-legend-dot" class="mining-dot mining-major"></span><span id="mining-legend">Major leases</span></span>
+    </div>
+    <div class="mining-map-status"><p id="mining-status" role="status" aria-live="polite">Loading major leases&hellip;</p><button type="button" id="mining-retry" hidden>Retry loading</button></div>
+    <p id="mining-map-help" class="mining-muted">Drag to pan; scroll or use + / &minus; to zoom. Click a polygon to inspect it. Small polygons use location markers until you zoom in. Keyboard: arrows to pan, + / &minus; to zoom, Home to fit.</p>
+    <div class="mining-inspect"><form id="mining-find"><label for="mining-gid">Find source ID</label><div><input id="mining-gid" type="number" min="1" step="1" placeholder="e.g. 1" required><button type="submit" id="mining-find-button" disabled>Find</button></div></form><p id="mining-feature" aria-live="polite">Select a polygon or enter its source gid to view details.</p></div>
+    <noscript><p>Enable JavaScript for the preview. All downloads above work without it.</p></noscript>
+  </section>
+  <div class="mining-notes">
+    <p><strong>Coordinates and quality.</strong> Major and minor leases use source EPSG:4326. The auction source datum is undeclared; this preview and the combined file assign EPSG:4326 provisionally without transforming coordinates. <a href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/auctioned_reserved_mineral_blocks_native_crs.gpkg">Auction GeoPackage with undefined CRS</a>.</p>
+    <p>46 invalid source geometries and 84 duplicate minor-lease pairs are retained. Dates, area units and some positions remain unverified. Check current concessions and site conditions before route decisions. <a href="https://github.com/yashveeeeeeer/india-geodata/blob/main/data/environment/mining/SOURCES.md">Source evidence and validation</a>.</p>
+  </div>
+  <section class="mining-footprints" id="imagery-footprints">
+    <p class="mining-eyebrow">SEPARATE IMAGERY DATASET</p><h2>Mining land footprints, 2019</h2>
+    <p>Maus et al. v2: 1,204 India polygons covering 2,293.41 km&sup2; of mapped mining land. Includes pits, tailings, waste and processing areas. Coverage is incomplete; these are not legal leases or current operating status.</p>
+    <div class="mining-footprint-links"><a href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/india_mining_polygons_maus_v2_2019.gpkg">Download GeoPackage (632 KB)</a><a href="https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/india_mining_polygons_maus_v2_2019.geojson">Download GeoJSON (785 KB)</a></div>
+    <p class="mining-muted">Maus et al. (2022), <a href="https://doi.org/10.1594/PANGAEA.942325">PANGAEA</a> &middot; <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Changes: India selection and file packaging. <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/data/environment/mining">Citation and validation</a>.</p>
+  </section>
 </section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" integrity="sha384-9dCJK6nh7skY14HrcvlLYlFga9/MehJjL9ONWRflmiXNRuf8p2jiF4Y5PR881PTq" crossorigin="anonymous"></script>
+<script src="{{ site.baseurl }}/assets/js/mining-core.js?v=1"></script>
+<script src="{{ site.baseurl }}/assets/js/mining.js?v=1"></script>

@@ -1,0 +1,68 @@
+.mining-page { padding-top: 30px; padding-bottom: 56px; }
+.mining-back { font-size: .88rem; }
+.mining-heading { margin: 28px 0; max-width: 760px; }
+.mining-eyebrow { font-size: .73rem; letter-spacing: .12em; font-weight: 700; color: var(--color-primary); margin-bottom: 10px; }
+.mining-heading h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; letter-spacing: -.035em; color: var(--color-primary); margin-bottom: 16px; }
+.mining-heading > p { margin-top: 12px; }
+.mining-muted { color: #52647b; font-size: .86rem; }
+.mining-downloads { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.mining-card { border: 1px solid var(--color-border); border-radius: 10px; padding: 22px 20px; background: #fff; }
+.mining-layer-label { display: flex; align-items: center; gap: 8px; font-size: .7rem; letter-spacing: .06em; font-weight: 700; color: #52647b; }
+.mining-dot { width: 9px; height: 9px; display: inline-block; border-radius: 50%; flex-shrink: 0; }
+.mining-major { background: #9a3412; }.mining-minor { background: #0369a1; }.mining-auction { background: #6d28d9; }
+.mining-card h2 { margin: 18px 0 4px; font-size: 1.85rem; line-height: 1.2; color: var(--color-primary); letter-spacing: -.02em; }
+.mining-card h2 span { font-size: .8rem; font-weight: 400; letter-spacing: 0; color: #52647b; }
+.mining-card > p:not(.mining-layer-label) { font-size: .84rem; margin-bottom: 22px; }
+.mining-page .btn-download { background: var(--color-primary); color: white; padding: 10px 14px; font-size: .86rem; border: 0; white-space: nowrap; }
+.mining-page .btn-download:hover { background: var(--color-primary-light); }
+.mining-card .btn { width: 100%; text-align: center; display: inline-block; }
+.mining-card-links { display: flex; justify-content: space-between; margin-top: 14px; gap: 8px; font-size: .8rem; }
+.mining-combined { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 20px; margin-top: 16px; border-radius: 8px; background: #f0f5fa; }
+.mining-combined p { font-size: .83rem; color: #52647b; margin-top: 3px; }
+.mining-terms { font-size: .82rem; color: #52647b; margin-top: 16px; line-height: 1.65; }
+.mining-terms strong { color: #475569; }
+.mining-preview { margin-top: 44px; scroll-margin-top: 80px; }
+.mining-section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.mining-section-heading h2, .mining-footprints h2 { color: var(--color-primary); font-size: 1.45rem; }
+.mining-filters { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+.mining-filters label, .mining-inspect label { font-size: .78rem; font-weight: 600; color: #475569; }
+.mining-page select, .mining-page input { display: block; width: 100%; margin-top: 5px; border: 1px solid #cbd5e1; border-radius: 5px; background: white; padding: 10px; font: inherit; color: var(--color-text); min-width: 0; }
+.mining-page select:disabled { background: #f1f5f9; }
+.mining-page :focus-visible { outline: 3px solid #d97706; outline-offset: 3px; }
+.mining-map-shell { position: relative; border: 1px solid #d6e0e8; border-radius: 8px; overflow: hidden; background: #edf3f7; }
+#mining-map { display: block; width: 100%; height: 550px; cursor: grab; touch-action: none; }
+#mining-map:active { cursor: grabbing; }
+.mining-map-controls { position: absolute; top: 14px; right: 14px; display: flex; flex-direction: column; box-shadow: 0 1px 5px #182f4522; border: 1px solid #cbd5e1; border-radius: 5px; overflow: hidden; }
+.mining-map-controls button { background: #fff; min-width: 40px; height: 38px; font-size: 1.2rem; color: var(--color-primary); }
+.mining-map-controls button + button { border-top: 1px solid #e2e8f0; }
+.mining-map-controls #mining-fit { font-size: .76rem; }
+.mining-map-controls button:hover { background: #f1f5f9; }
+.mining-map-legend { position: absolute; bottom: 12px; left: 12px; padding: 6px 10px; background: #fffffff0; border: 1px solid #e2e8f0; border-radius: 4px; font-size: .76rem; display: flex; gap: 7px; align-items: center; pointer-events: none; }
+.mining-map-status { display: flex; align-items: baseline; gap: 15px; margin: 10px 0 4px; font-size: .85rem; font-weight: 500; }
+#mining-retry { text-decoration: underline; color: #92400e; }
+.mining-inspect { margin-top: 18px; padding: 18px; display: flex; align-items: center; gap: 24px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; }
+#mining-find { flex: 0 0 200px; }
+#mining-find > div { display: flex; gap: 8px; align-items: center; }
+#mining-find button { padding: 10px 14px; margin-top: 5px; border-radius: 4px; background: #1e3a5f; color: #fff; }
+#mining-find button:disabled { opacity: .5; cursor: wait; }
+#mining-feature { font-size: .84rem; overflow-wrap: anywhere; }
+.mining-notes { border-left: 3px solid #cbd5e1; margin: 26px 0 40px; padding-left: 18px; font-size: .85rem; color: #52647b; }
+.mining-notes p + p { margin-top: 10px; }
+.mining-footprints { border-top: 1px solid #e2e8f0; padding-top: 28px; }
+.mining-footprints > p { margin-top: 12px; font-size: .88rem; }
+.mining-footprint-links { display: flex; gap: 24px; flex-wrap: wrap; margin: 18px 0; font-size: .86rem; }
+@media (max-width: 700px) {
+  .mining-downloads { grid-template-columns: 1fr; }
+  .mining-card { padding: 20px; }
+  .mining-card h2 { margin-top: 12px; }
+  .mining-card > p:not(.mining-layer-label) { margin-bottom: 14px; }
+  .mining-combined { align-items: stretch; flex-direction: column; gap: 14px; }
+  .mining-combined .btn { text-align: center; }
+  .mining-filters { grid-template-columns: 1fr 1fr; }
+  .mining-filters label:first-child { grid-column: 1 / -1; }
+  .mining-section-heading { display: block; }
+  .mining-section-heading span { display: block; margin-top: 5px; }
+  #mining-map { height: 440px; }
+  .mining-inspect { flex-direction: column; align-items: stretch; gap: 14px; }
+  #mining-find { flex-basis: auto; }
+}
