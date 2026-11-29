@@ -40,6 +40,8 @@ Polygon-based soil classification map of India extracted from the FAO-UNESCO Dig
 
 ## Source
 
+This classification map has no density field. For modelled density by coordinate and depth, see [SoilGrids bulk density](../soil-bulk-density/).
+
 **FAO Digital Soil Map of the World (DSMW)**
 - Scale: 1:5,000,000
 - Original source: FAO-UNESCO Soil Map of the World
