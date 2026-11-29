@@ -1,0 +1,270 @@
+{
+  "code_sha256": "ea5993fda7d901395a079d05b95ca3f874e65b6cdd9457e377660f0ea0c7a692",
+  "index_sha256": "4cfa799ec6574424e6cba29ebaa97ea9ab7c5e45914f82dbc61bc64063ef2da3",
+  "checked_at_utc": "2026-11-29T01:24:32.370078+00:00",
+  "files": 29,
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "file": "README.md",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/README.md",
+      "bytes": 4527,
+      "sha256": "1c1ff6f02b7742039e12549f31e9cb727428210770d2c93ae99be6581825caf7",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:31.609838+00:00"
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/SHA256SUMS.txt",
+      "bytes": 2917,
+      "sha256": "139f890467cdb0825888f0fc59706066d8689cd2ef53e54c9daf190bca554c41",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:32.156573+00:00"
+    },
+    {
+      "file": "build-hardwar-historical-pc.py",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/build-hardwar-historical-pc.py",
+      "bytes": 4571,
+      "sha256": "cb173a9e1eaab9d1f7f2e23a2a99c336a02a21967a1fed101015d4c1b4788984",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:27.200818+00:00"
+    },
+    {
+      "file": "current-coverage.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/current-coverage.csv",
+      "bytes": 80192,
+      "sha256": "33a4e6af7015c9422e267d667a960914136ff2e5c70217d63fcd19acfbebcf76",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:27.235643+00:00"
+    },
+    {
+      "file": "downloads.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/downloads.json",
+      "bytes": 5679,
+      "sha256": "87ef96fb898f762cd263442b5b3ed58f11fca0d6499c57657d23b200c6a0cc25",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:27.640791+00:00"
+    },
+    {
+      "file": "geometry-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/geometry-verification.json",
+      "bytes": 4703,
+      "sha256": "947ff31d2ed441b31ca3ca59d22ca039bcd18df4c1ffefc997a3186c8aeff863",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:27.200818+00:00"
+    },
+    {
+      "file": "hardwar-independent-map-check.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/hardwar-independent-map-check.json",
+      "bytes": 2689,
+      "sha256": "533ab21cd7134747a88a3acd2a6d293eb9ce6fb29e778b93deb5810d8e7ee3b3",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:27.936438+00:00"
+    },
+    {
+      "file": "hardwar-map-controls.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/hardwar-map-controls.csv",
+      "bytes": 2809,
+      "sha256": "8b56cb2fd96e43722820c2186f97fa362d4e77427cf1a76e652c6c0e721fc545",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:27.929376+00:00"
+    },
+    {
+      "file": "hardwar-reference-district.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/hardwar-reference-district.parquet",
+      "bytes": 80255,
+      "sha256": "cc7eaa7447349ecd02acee3e04ea5308df502a2d786e5ec7aeff133f5b0afd04",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:27.958649+00:00"
+    },
+    {
+      "file": "hardwar-reference-places.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/hardwar-reference-places.parquet",
+      "bytes": 12151,
+      "sha256": "d54206d21df7aceec479ecbc4eaf31d2c9efd37a2eee75c969da10bdd5984746",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:28.866717+00:00"
+    },
+    {
+      "file": "hardwar-source-district.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/hardwar-source-district.parquet",
+      "bytes": 41051,
+      "sha256": "92d192daf1368bc65febf3ab0dddbedda0066aa91a122afc82a1c542fca3f4b8",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:28.678503+00:00"
+    },
+    {
+      "file": "india-pc-hardwar-2004-research.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/india-pc-hardwar-2004-research.geojson",
+      "bytes": 55735,
+      "sha256": "80b869100b372c8d0928102c74b250941163dcbfc164472d11bd3b7287d1d31a",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:28.690815+00:00"
+    },
+    {
+      "file": "india-pc-hardwar-2004-research.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/india-pc-hardwar-2004-research.parquet",
+      "bytes": 45732,
+      "sha256": "25ff9f4772ed97a327fe738340c0a1da45f13186ec2f9bdba34cc89489245041",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:28.709924+00:00"
+    },
+    {
+      "file": "membership.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/membership.csv",
+      "bytes": 650,
+      "sha256": "13eec610e46e64e4a5813c9b4509ebafd00c0fd3bbabfb864ca8f7758ea26946",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:29.406839+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-hardwar-2004_dmsp.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_dmsp.csv",
+      "bytes": 12656,
+      "sha256": "2636f7e49fe9d4b869271c3914b0a78a0a90b96b5a736727fb8e55911e7ad02c",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:29.416724+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-hardwar-2004_dmsp.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_dmsp.parquet",
+      "bytes": 18485,
+      "sha256": "02479df4e3c07857f13ffc7d74dfd4ee4dd30228b03c3510f6bbd661e7d45c93",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:29.891600+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-hardwar-2004_harmonized.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_harmonized.csv",
+      "bytes": 15691,
+      "sha256": "f43502dda01159d54c2e15ff520038ae0c12d9862fd02c1ac2238529c4043f33",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:29.610295+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-hardwar-2004_harmonized.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_harmonized.parquet",
+      "bytes": 24065,
+      "sha256": "025cf33bed692486467b4b83eec0f65a82c80e71f1ac5b9e16fdad26c7f9fc6a",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:30.175342+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.csv",
+      "bytes": 5077,
+      "sha256": "e95362155b747709bdbaba2abc605a0bc4fde90b5022c685a4722961e454ea95",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:30.152801+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.parquet",
+      "bytes": 20702,
+      "sha256": "b92937ac6577cf89f017d16d521f50a0c06a3020f6f653ca30e87970c52f92f7",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:30.369582+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-hardwar-2004_viirs-partial-2026.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-partial-2026.csv",
+      "bytes": 989,
+      "sha256": "4818a24ca1649e26683661ebc7a492093b734d9a28c55060d80c56bacd5129b1",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:30.646521+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-hardwar-2004_viirs-partial-2026.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-partial-2026.parquet",
+      "bytes": 20258,
+      "sha256": "81aeac404caa7adf4b328019ba8c98dbb61ca5ac32eb059a8aa948082cd19647",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:30.880098+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-hardwar-2004_viirs.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs.csv",
+      "bytes": 4822,
+      "sha256": "a225506891c6ce1766c2dab9541b2b79f4a4be7261071927db61a35e355105af",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:30.878091+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-hardwar-2004_viirs.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs.parquet",
+      "bytes": 16784,
+      "sha256": "25feddf72b51554f5deb542fd758f39c1aaa86e84c0ef6efe7e8b9fa64f2b4a7",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:31.095474+00:00"
+    },
+    {
+      "file": "package-hardwar-historical-nightlights.py",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/package-hardwar-historical-nightlights.py",
+      "bytes": 8567,
+      "sha256": "5b7abefef9270aa286042b9b605f583a02992b8332fd29a6b15106056e8596ef",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:31.431857+00:00"
+    },
+    {
+      "file": "provenance.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/provenance.json",
+      "bytes": 5371,
+      "sha256": "fb7409a01b0a0073190025c897acfc66a1765592557db2cca15e5e816c98036c",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:31.627742+00:00"
+    },
+    {
+      "file": "register-hardwar-historical-pc.py",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/register-hardwar-historical-pc.py",
+      "bytes": 5425,
+      "sha256": "4ac568f8b6ce85e5759fe5aa8b655d1b4115c35f76827f681a46f42cdfe4848e",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:31.805343+00:00"
+    },
+    {
+      "file": "verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/verification.json",
+      "bytes": 72083,
+      "sha256": "a2d4f3810fecd37cb81fd7859a06bf702f2588b876950c40c65b6310ef913b67",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:32.362797+00:00"
+    },
+    {
+      "file": "verify-hardwar-historical-pc.py",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/verify-hardwar-historical-pc.py",
+      "bytes": 7059,
+      "sha256": "403737ca405f7551314a1810c1cdb7c4c5bc8b551281b488664bcc841c2c5f02",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T01:24:32.342989+00:00"
+    }
+  ]
+}
