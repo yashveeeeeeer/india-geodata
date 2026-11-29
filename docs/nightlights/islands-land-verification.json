@@ -1,0 +1,3304 @@
+{
+  "checked_on": "2026-11-29",
+  "publication_gate": "passed_for_approximate_research_use",
+  "packaging_code_sha256": "4c7cc6036fde647e94371a6d27e663d1e21a717d459007cff470216ac23784e2",
+  "geometry_review": {
+    "checked_on": "2026-11-29",
+    "geometry_review": "passed_research_screening",
+    "scope": "Current mapped coastline footprints for two whole-UT seat identities in the 2004 roster. Not exact 2004 boundaries, historical coastlines, maritime jurisdiction, or a complete minor-island inventory.",
+    "limitations": [
+      "Minor islets, rocks and tidal features are incompletely mapped. Do not call this an exhaustive land inventory.",
+      "Lakshadweep official maps show unmatched features INLK002, INLK021, INLK022, INLK024 and INLK025. Their dates and persistent high-tide status are unresolved.",
+      "NCSCM INLK016 and INLK017 maps depict the same Pitti island. INLK016 directory latitude is inconsistent with its map; OSM FID 61625 covers the map location.",
+      "GeoDOI has four nonintersecting Lakshadweep components totalling 0.117460 km2 and 18 nonintersecting Andaman components totalling 0.451661 km2. Different shoreline definitions and dates can contribute.",
+      "Official NCSCM closed-outline IoU varies from 0.6973 to 0.9705. Differences are largest proportionally at Bitra and Kadmat; this is a broad placement screen, not metre-level accuracy certification.",
+      "The 2004 tsunami changed some Andaman and Nicobar shorelines. Applying this later fixed footprint to early nightlights years is not recovery of the historical land or coast.",
+      "Coastline polygons are not an inland-water mask or maritime boundary.",
+      "Reference products may share imagery or mapping lineage. Cross-source agreement is not independent survey accuracy."
+    ],
+    "code_sha256": "d05c2d9229ed1d80479caa3c02532d2c66d3911b54bfa4b777ac880b48d240d9",
+    "build_code_sha256": "0b7731f8364b9e69087428e5a9b95bb5613f042d8833de16663bc2038453265d",
+    "provenance_sha256": "6ca95dc957d5677e6f7c8f5a049be848d7b434edc38e1b44cdc6f8bc1177ba7c",
+    "boundary_sha256": "8a55603ff0608c1654b24bf8bf3e66e16eee5a66000736b02a0b634e5bbb780c",
+    "source_screening_sha256": "6a212ab88a744c06d8d48abc523809a984e2a40281e163b68c42745486e14eb2",
+    "seat_count": 2,
+    "verified_election_year": 2004,
+    "geometry_vintage": 2026,
+    "regions": [
+      {
+        "state_code": "U01",
+        "components": 292,
+        "source_coordinate_changes": 0,
+        "source_difference_area_degrees2": 0.0,
+        "overlap_m2": 3.814697265625e-06,
+        "area_km2": 7410.214892912089,
+        "inhabited_directory_rows_checked": 52,
+        "inhabited_rows_outside_100m": 0,
+        "geodoi_iou": 0.9798528149675381,
+        "geodoi_reference_files": {
+          "AndamanNicobarIslandspoly.dbf": "5064e4cf07b44c84da641a470348f7f77d6544001570a006cf7d5f3a42f66963",
+          "AndamanNicobarIslandspoly.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+          "AndamanNicobarIslandspoly.sbn": "af2969ed29730ebe4870c18081f044c171cb3e030fb4a6ef89e937edee1aab0f",
+          "AndamanNicobarIslandspoly.sbx": "57f698210d93df16f831f518a7e6c9ef3953cd2e6402feba9d556dc6105994c1",
+          "AndamanNicobarIslandspoly.shp": "9ba815da9875dd5f3fb5bb09d640e2141845aa4b6e2a184b6fd301e00ba08eaf",
+          "AndamanNicobarIslandspoly.shp.xml": "87530ce41f7265df268d3b38f29433e9af73812ad90f741dc7e1c7e52ff89b91",
+          "AndamanNicobarIslandspoly.shx": "23488b66cc08a5fbc87ff35b1c0ce5d06e21ddd10f976488a3d236196e7e6013"
+        }
+      },
+      {
+        "state_code": "U06",
+        "components": 32,
+        "source_coordinate_changes": 0,
+        "source_difference_area_degrees2": 0.0,
+        "overlap_m2": 0.0,
+        "area_km2": 30.928559772093692,
+        "inhabited_directory_rows_checked": 13,
+        "inhabited_rows_outside_100m": 0,
+        "geodoi_iou": 0.95188636880964,
+        "geodoi_reference_files": {
+          "LakshadweepArchipelagopoly.dbf": "e4b8a2d188f6db7279c3df8828ffe8a9518b05bd507edf2e9d508ecad2dc0464",
+          "LakshadweepArchipelagopoly.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+          "LakshadweepArchipelagopoly.sbn": "b9b7ad53a528b4fcd258d7c075c5f321cb1b7c78067f53b286b5f26d300dfaaf",
+          "LakshadweepArchipelagopoly.sbx": "0e8a16d4a4913f23c1c8b82ba10f9ef76652a9eb050601540b66b40d1fd622f1",
+          "LakshadweepArchipelagopoly.shp": "e7a0adda8b0d0e312333e99a9bd500b57ae8ce1af25d56cae41deded1189109f",
+          "LakshadweepArchipelagopoly.shp.xml": "c72e6909666f5f041fa32dd578917f61fae6a2657a5167d16f2c36edce329e26",
+          "LakshadweepArchipelagopoly.shx": "1f2e847ccf607a97ee924047c531441690b4f9ffc3477d6d487b00005ba68056"
+        }
+      }
+    ],
+    "official_coastline_checks": [
+      {
+        "island": "Agatti",
+        "iou": 0.9094028603594253,
+        "centroid_difference_m": 53.95057571564833
+      },
+      {
+        "island": "Amini",
+        "iou": 0.9504731662266648,
+        "centroid_difference_m": 18.410570553877506
+      },
+      {
+        "island": "Androth",
+        "iou": 0.9705348254108049,
+        "centroid_difference_m": 9.17766911260859
+      },
+      {
+        "island": "Bitra",
+        "iou": 0.6973067301809476,
+        "centroid_difference_m": 31.081198787331708
+      },
+      {
+        "island": "Chetlat",
+        "iou": 0.9214678862107489,
+        "centroid_difference_m": 13.759831876038179
+      },
+      {
+        "island": "Kadmat",
+        "iou": 0.8216907506238916,
+        "centroid_difference_m": 130.00389258013027
+      },
+      {
+        "island": "Kalpeni",
+        "iou": 0.9432244729256024,
+        "centroid_difference_m": 84.89813809926247
+      },
+      {
+        "island": "Kavaratti",
+        "iou": 0.9596946976619564,
+        "centroid_difference_m": 19.889941854223434
+      },
+      {
+        "island": "Minicoy",
+        "iou": 0.9613184943747549,
+        "centroid_difference_m": 39.42680561852215
+      }
+    ],
+    "kiltan_partial_line_p95_m": 69.45564989453864,
+    "manual_review": "Official small-island map grids and Little Coco reference coordinates checked; unresolved omissions retained.",
+    "not_claimed": [
+      "exact historical coastlines",
+      "complete minor-island inventory",
+      "certified boundary accuracy"
+    ]
+  },
+  "prepared_geometry_sha256": "7104ab18bcd85c556f9c5748f30ee1c93f12caa39bb30c04604ac48b86b11e19",
+  "annual_source_rasters": 115,
+  "independent_annual_polygon_checks": 230,
+  "independent_monthly_and_partial_checks": 22,
+  "annual_audits_sha256": {
+    "dmsp_like_1992_": "7ce6e74b816837010527f5a745ad9f29b0bcc86fe852dc6952fc3136480d622a",
+    "dmsp_like_1993_": "55e202579d2f1af72a99bb84a43377d2e3e6049d9d707723990bebb80692233c",
+    "dmsp_like_1994_": "fa3b236a37a8061ef7e6cd65cf374cd7856fb1c121212162e8e3ce3ec105eca1",
+    "dmsp_like_1995_": "e8cfcf97e23389033abcb14d69636e73b0cd46bb88445c6bacfbc77be444a4f1",
+    "dmsp_like_1996_": "8decbd9e4e694b1cc4502a9606d7dc8da7884a8e73f4b315bd8eea41bfd762f5",
+    "dmsp_like_1997_": "2023dfc86b65e652d264dc3f1ef35e29caa5bf2707753b5d26d0797cc9e705f4",
+    "dmsp_like_1998_": "6ae37f553944c416e2387ae49798c5639c1d5aac31066cc5ee4272f4e68c370b",
+    "dmsp_like_1999_": "2c4c03f6e11d1558031c24c3061c0077df28329f355a45fdb995c188f96c6d30",
+    "dmsp_like_2000_": "5c9ff8c1c06f976d1f2d42e821d3f94778a1efb33a5ac384e9d94b003787e040",
+    "dmsp_like_2001_": "8527f69306c09d65c2b4601173c9ce9ce1f3903183c44d66ccfabb3eb8820013",
+    "dmsp_like_2002_": "40642e932df76a428c281cd7fb1845d6bef2dd91e4df714b0e51ed7929f36987",
+    "dmsp_like_2003_": "e39cd0165d9334833c17c3d69b28afc5a248d7d8c8b36056a49e3d422530ae03",
+    "dmsp_like_2004_": "a665cfb5f2923df25c1325331a00e0c2fd616b3a159507e99293fc82c519aa01",
+    "dmsp_like_2005_": "1cb905cec0c42065a84dfb60ee13a0880e146b624ac8954b3250535976b7186c",
+    "dmsp_like_2006_": "256e209385bef8c360e385ab755de7c06f2f7ca6921796e13ba99fe863c0eac7",
+    "dmsp_like_2007_": "0f0fb1ebb62a2af84eec015a51997d8611a96bdc69feea178d9c733578447fe1",
+    "dmsp_like_2008_": "7c791d9182be3a888046d03f1550c69ed79fc616f1d099728330eba94499962c",
+    "dmsp_like_2009_": "ad569d593ad8f99306a14c76664c74b4bac153370d8816926aad679c8c40e0cd",
+    "dmsp_like_2010_": "1b0075608b9abdd0c00ab4dccaac8753c5ae12007ae97984844955bba17fcb14",
+    "dmsp_like_2011_": "bb03a027dfec72916fed637caad2808356d6e2d53f2fedbb206759f94c3a20f5",
+    "dmsp_like_2012_": "8f16936d41701760a2ea38f12abacb54ec984920a511990183e5ca02099deaa4",
+    "dmsp_like_2013_": "809fdc9f6026b343ba48c1ddad9d88cfec550faa317cb20c4d2f01eddbfa73c4",
+    "dmsp_like_2014_": "483d6257926c91e3c01f2e39d9d965075da224cf75709403536c2eb54834fbd9",
+    "dmsp_like_2015_": "1c7982bff8e74d8c944c932d57143147a3eea41251c7e1a6357a62afd87d84ea",
+    "dmsp_like_2016_": "f4c16d13695a17e0e6cc40cdba3aeef0a616dd6c0ca5fdefa071becacffd1c1e",
+    "dmsp_like_2017_": "470e4ecd6d3df0fa9ccbf4d4fbe84128acc86d81d4e2a6fb5c14ba8ad50109a4",
+    "dmsp_like_2018_": "5f52ee2c3a0c93385497fa286706297832efb14b586d8f68965ab8ab99bd34d6",
+    "dmsp_like_2019_": "619f13917cc19db00ef81b1b35249699b28ed6dfbafec53807b8e000b0fb5b1c",
+    "dmsp_like_2020_": "3bf55b69e0107544906bbf9b61b95101bddd67919d5bdf76b51936cd78cde996",
+    "dmsp_like_2021_": "377fa687e9e16e14a0bb3cc6d9b8b464593361bb4980a062c34ac77458863b43",
+    "dmsp_like_2022_": "32b227337e77bb242093450c48b536142b30f0c72abd7b7c4a064bdeefa4bf08",
+    "dmsp_like_2023_": "324cb964c597bf63b25106141fc68ad10f8c899b8a9326d8dc343bcbdec1ce13",
+    "dmsp_like_2024_": "5a314cbc555bdfe031f65f1b63c15049a830241c6a114581378dc985501b0fb6",
+    "viirs_like_1992_": "4ff37dfb15afd540e87555e03dd04544680c51b4f5386c982c232a0ea9c692b8",
+    "viirs_like_1993_": "c56392e96e0ebe886f877c26358ea885221439c1955c52f62f8dab39c1dc0c5a",
+    "viirs_like_1994_": "024746392f5f2934e73a52226edf073062f8a91d4b4b6800b7a1d866cd2082f1",
+    "viirs_like_1995_": "3c8397bb839b2772dd6ac67c03a5f687b9fc523792bf677009d2b1181dca72ee",
+    "viirs_like_1996_": "42eeb76647f024f9e14b81a528f91bb61c3d858a5a5f4eaad1a395a4103fd081",
+    "viirs_like_1997_": "9b3613493ff6e46ced015b735b594b37d59255db3313865402faf305c0851f4e",
+    "viirs_like_1998_": "140918a448a227b59d987eea0cd753febe5488b829e7abcfbca12556f88bb29d",
+    "viirs_like_1999_": "e584aecf47519ff7f1c51745c29d923ffe2aa6d4d6f5c72aaac58f9e30047475",
+    "viirs_like_2000_": "3eee66e66ea6c708f3d0cdea9289bfb022e0915ec170f5383378dd9c0aa31e67",
+    "viirs_like_2001_": "f1f45b91ef78619ab60aad2f801b03c86008c11aa07c8e273762822470633f70",
+    "viirs_like_2002_": "ae2675ff35ad5adb878629ab3f8b5fc060ad382396c15313b71d1a5b1f3e2098",
+    "viirs_like_2003_": "c1d69914ae09e8fa33cc75b1e668b2a125f174915d586fac7cc6863d0bc8e040",
+    "viirs_like_2004_": "7d5a169eecf3450e33cab0a2a921c11c05377c62920fc089aee0a49a57cd22f2",
+    "viirs_like_2005_": "1886b37fa1d30e3f89bfe11fcbf2e5d4d18c90e31c00c717f9c384c639a59223",
+    "viirs_like_2006_": "a27824a1833dec49baa7fc30e7701881ae2218635dc60b03415dd12aff1e5b8a",
+    "viirs_like_2007_": "f8a2575f0d191e469f6231e35cc1ac75f46ce845501f1b8da630cd5fa308a4e8",
+    "viirs_like_2008_": "a72491772b0aed283e6aa7216bb1cc597a5ffc7ec9158e902fa22f1e4a692028",
+    "viirs_like_2009_": "c9555158e4d520c95f02c8c296a34417a38b858e51911962d5c87a479677bcce",
+    "viirs_like_2010_": "cf8a0084f9ec63a4d31f061f3c5970ccaf89451193704268147f4c04195de77d",
+    "viirs_like_2011_": "90ce6e756122105ea9010920dd89077c1679cc462d811ad84a021c49dfa17234",
+    "viirs_like_2012_": "c2d6d68a93e5ddd7f0201c17637bbe3bf96dafec0088b27621109f5831551776",
+    "viirs_like_2013_": "0631983a081219fa07f1b1a9670de4dbbd48b45c26435dda89ff6c65dba07aff",
+    "viirs_like_2014_": "e4161cd6ed3ebbb3cd648946433edccab2892fc368564a319ec286135d9b087f",
+    "viirs_like_2015_": "6e5e9a35fd55e1171ebc2faf67be9d3ab6500e620c88bb7d6e23802d43c80703",
+    "viirs_like_2016_": "e4e6c0eb9d74125dab9cddae039cc6209fbfca709e19493cbcc1729fcd62ffaa",
+    "viirs_like_2017_": "05a032441cbf64ecf136f4c14b07765ceb0df5feaf3807bf5840399034ad9ff4",
+    "viirs_like_2018_": "2940e72b7d77ec8b1e29e10d54bf649adfa984c0b219b12dbb0b01a779eb2986",
+    "viirs_like_2019_": "df0c5aaf1f61f8e49801bab7d82ab9296a294ff21a1d5c86bd9cd3b13ea30bf5",
+    "viirs_like_2020_": "8fb853f56df047d767e841b42ba145b70edd5e117a415d26fca107523bfe8da9",
+    "viirs_like_2021_": "5bbd7316ac7f658a6daa1fb21d2bede430e3d34423f4193d04561624ca28d24c",
+    "viirs_like_2022_": "c780ec69cc2f00503dbe3e9d7627ba2cf822a10a24c9d1b992ea4f70eed05682",
+    "viirs_like_2023_": "ba1cde6ed0b284001fb916823e5e94b52d1fc052ca6d7f527493cc152e78c019",
+    "viirs_like_2024_": "b18e2f3998146e0c23cd0bd219e42d1b3f553a953044c7844dc2a0ae715f5178",
+    "viirs_like_2025_": "73168857cf42979425efa16de5a675260f89aabf606296283b89e23aebf5f3de",
+    "viirs_2012_": "ee3daf3ddfe63332d673d2e7fc426c2e4915107901d1a72ef9516f4cee0c5ae7",
+    "viirs_2013_": "37e30ccab7c85481f284fe799f215587d76e474412f5674421a1f057798c3888",
+    "viirs_2014_": "40c0948d827bbbe2205d9647a3364d9023edfc5a2f965d65848fcff0f18794f2",
+    "viirs_2015_": "bfff8dffc64aa1fad7571e8bdc13d4c25fac1efd156b1285e774742e4e30ac12",
+    "viirs_2016_": "7a3f7a3817b7ba4d42f8b9130b1b70e70c15e5ef4b65b48c15e81e188649460e",
+    "viirs_2017_": "7a64b1182befe02115c7cdb8a32ea9b0cbf3fd6769fddfd43c24da8caabb0a53",
+    "viirs_2018_": "2fa01c4414e8330ed807b1c2a0c27c56cb359bf0c37ddca21930465a8b31cfa4",
+    "viirs_2019_": "0cc7128ba1ffbb94ce77f636b922e1b9eda3853c03d292bfbdc2efd104098ce1",
+    "viirs_2020_": "a92237b91c197e68dd003bfaf952ffae0e32188d8788d559258dc55416981bd7",
+    "viirs_2021_": "12ad35afab05a90798e7c82f87147d7412c7ed40a0aeb5bde7c1eddf8f3d7f30",
+    "viirs_2022_": "c2b0fe12ff8c5d5ac8ca69718582d9f724689411c2eb45b2c33bbaca99b7384b",
+    "viirs_2023_": "356f841f046582bb6f54e332bc5b5db751b72554c74c07cf21e2cf211c790841",
+    "viirs_2024_": "9b9a607a87875e066c6808b14614330ab7008257cbdef23dc6361ac6cc26b838",
+    "viirs_2025_": "2a91aefa63de46b22fd5e5145309c82e0dd18def5a90ed9898e99b9ccf69f8b7",
+    "dmsp_1992_F10": "647e847dace26e7333340f0bb497d6cd096bf9d82098ff06dceec2f001aa0416",
+    "dmsp_1993_F10": "cc87f1620578ccdd1fc55625bfb6194811f03c046c139050ab2db05aeebfd2d6",
+    "dmsp_1994_F10": "5e417f04a7c9488350efeeb2979faf8fc0cb45fdd524887777348467b96669b3",
+    "dmsp_1994_F12": "aa310ee24f6c3a45198ea6898262b397a57163174a3ab5c928a88700e6fd4270",
+    "dmsp_1995_F12": "a2366675788d42184ddf216e71e4f59ae0795f8c3dae2f3c7055697fc4b94ae8",
+    "dmsp_1996_F12": "03295b7996ac5f5100aad1ac8a651bdd91fc4f8695182e4b4105c022b0f2d0b2",
+    "dmsp_1997_F12": "7eed2d8c28899135a704b4460e2ba3a80909fcc4b806c8d9e1c4264c1a3dde3d",
+    "dmsp_1998_F12": "a19ec1f80d52360d8b04354698277f5c8f9358990edb8cc02bab7311acc5227c",
+    "dmsp_1999_F12": "e378add6f1110912759c6e680dee32590083294ca6e4f9827c4d869be5d0e671",
+    "dmsp_1997_F14": "6dd9efdb921a5a05f75e91a100c7c75389d8431df781d51770e82e320c8fe392",
+    "dmsp_1998_F14": "4caf83eca84cd874a3cfe44ca6d0d5b438a344b6a6a81cd6a34d9caecedd5eee",
+    "dmsp_1999_F14": "f5f4c90aaa902bcc8cc8ebf25b27ecf4d2401f6fb9a150113305a05d86d187df",
+    "dmsp_2000_F14": "36a3518ea3986c1ec3ab061b61edad4468c0d8b44c5582024520bcf3d574e990",
+    "dmsp_2001_F14": "48a763258d3ed63f5697349cf379448394966034b63d90fd0deef96b3bd3ad3a",
+    "dmsp_2002_F14": "b6ad2542db9c3358cec2e82f936a88ccc5b0c796657253ee96f079102125e4ee",
+    "dmsp_2003_F14": "5717f29af216cc65486eafeb1319c5f29555c5fe8bf28778bc60186a5fb0b60e",
+    "dmsp_2000_F15": "80a676002bc07c4b8f5fe14ab26c595ae06f1d897e6c07c0447b9eab74e248c7",
+    "dmsp_2001_F15": "0b8d9512053245059812211b06d708726a531fb497cf39ecb1ad5f7feca3a52b",
+    "dmsp_2002_F15": "5c59196f98a6a90df83712b12a5bc8c98fa365fe5f0eb39953042e544026707c",
+    "dmsp_2003_F15": "a1b2b4f1daf467f77e29daeff265923d46a6e316694b90f5b3a8f2b3cdde874e",
+    "dmsp_2004_F15": "b62b5b2733ce0e2f630e7aaa09bc8f0900172bf9c00d0fa1e994af60629b28f9",
+    "dmsp_2005_F15": "ccec1d82b2637c0dca34397cb0a437264a6b1c23599b69565daf3d6c1afada5b",
+    "dmsp_2006_F15": "2292eb9158527376611a2f1d5d2888c67b96f867201a300a3115ddab84e7a78f",
+    "dmsp_2007_F15": "0ef18f98f8fc4c6faf6f4d0cdce3da6d3ab778034287d7a5e8349910a5e89e0d",
+    "dmsp_2004_F16": "0c9fcb44e7f114dcb68b7d927422dfdcd63920ebc875a3df72045363f7344b20",
+    "dmsp_2005_F16": "2bd4400e9f2743f1e4d97e5ad4d991f36e9c3114ce94b4ce96f58654d54368fd",
+    "dmsp_2006_F16": "462791deceadd2b50c5f3b1bdde04c982c55a49bcfa7f1ba4fe0a692a7be9fee",
+    "dmsp_2007_F16": "d81b4f981603bc97a9c030dccf0e31d70aeb2cba0123d883d3fb1eaccb373b39",
+    "dmsp_2008_F16": "4101337375a20bbb0f375545dadbc087d52228780555ca7d54d1af007ae9bfcc",
+    "dmsp_2009_F16": "71e405ddf4cc9894713418cc3335ee7388e2ec8744268598387fce6d16c1ce4b",
+    "dmsp_2010_F18": "feef32775df5fa94c6c862940d4d53c609968f01eed1b4df6e8d2ef8eacd3084",
+    "dmsp_2011_F18": "4d2192db2c764d33ed82051ff61636ce3c045b6ad4819808d71c713c98452d51",
+    "dmsp_2012_F18": "336e4e361487ac0a4f76ce5a72cd65bb79e8c79916be6ad6ae6efd2badc41776",
+    "dmsp_2013_F18": "48997ec1e14336af515d713de1611c754a0f71839ec28dff12c40dbb5ac2e274"
+  },
+  "monthly_audit_sha256": "94923838a8f813f420643727b506b61315a6a6fdb381032f98365617e413b88b",
+  "annual_checks": [
+    {
+      "series": "dmsp_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2177.0,
+          "production_sum": 2177.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 41.0,
+          "production_sum": 41.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3826.0,
+          "production_sum": 3826.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 125.0,
+          "production_sum": 125.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3661.0,
+          "production_sum": 3661.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 102.0,
+          "production_sum": 102.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5092.0,
+          "production_sum": 5092.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 116.0,
+          "production_sum": 116.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4926.0,
+          "production_sum": 4926.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 145.0,
+          "production_sum": 145.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3627.0,
+          "production_sum": 3627.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 116.0,
+          "production_sum": 116.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4905.0,
+          "production_sum": 4905.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 132.0,
+          "production_sum": 132.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4623.0,
+          "production_sum": 4623.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 120.0,
+          "production_sum": 120.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5545.0,
+          "production_sum": 5545.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 117.0,
+          "production_sum": 117.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5639.0,
+          "production_sum": 5639.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 96.0,
+          "production_sum": 96.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6326.0,
+          "production_sum": 6326.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 125.0,
+          "production_sum": 125.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5424.0,
+          "production_sum": 5424.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 119.0,
+          "production_sum": 119.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7781.0,
+          "production_sum": 7781.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 131.0,
+          "production_sum": 131.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5785.0,
+          "production_sum": 5785.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 110.0,
+          "production_sum": 110.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5001.0,
+          "production_sum": 5001.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 83.0,
+          "production_sum": 83.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7489.0,
+          "production_sum": 7489.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 118.0,
+          "production_sum": 118.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6125.0,
+          "production_sum": 6125.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 111.0,
+          "production_sum": 111.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8827,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7245.0,
+          "production_sum": 7245.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 43,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 161.0,
+          "production_sum": 161.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8827,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8463.0,
+          "production_sum": 8463.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 43,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 142.0,
+          "production_sum": 142.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8827,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7540.0,
+          "production_sum": 7540.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 43,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 181.0,
+          "production_sum": 181.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7723.0,
+          "production_sum": 7723.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 159.0,
+          "production_sum": 159.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7134.0,
+          "production_sum": 7134.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 155.0,
+          "production_sum": 155.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4015.0,
+          "production_sum": 4015.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 63.0,
+          "production_sum": 63.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4341.0,
+          "production_sum": 4341.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 105.0,
+          "production_sum": 105.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3927.0,
+          "production_sum": 3927.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 77.0,
+          "production_sum": 77.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5139.0,
+          "production_sum": 5139.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 149.0,
+          "production_sum": 149.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5814.0,
+          "production_sum": 5814.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 136.0,
+          "production_sum": 136.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5481.0,
+          "production_sum": 5481.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 146.0,
+          "production_sum": 146.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6510.0,
+          "production_sum": 6510.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 58.0,
+          "production_sum": 58.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6099.0,
+          "production_sum": 6099.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 194.0,
+          "production_sum": 194.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6291.0,
+          "production_sum": 6291.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 200.0,
+          "production_sum": 200.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8694.0,
+          "production_sum": 8694.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 228.0,
+          "production_sum": 228.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8327.0,
+          "production_sum": 8327.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 230.0,
+          "production_sum": 230.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 387.28704815916717,
+          "production_sum": 387.28704815916717
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 0.0,
+          "production_sum": 0.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 512.3050745408982,
+          "production_sum": 512.3050745408982
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13.530528917908669,
+          "production_sum": 13.530528917908669
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 549.1443447269849,
+          "production_sum": 549.1443447269849
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10.479838445782661,
+          "production_sum": 10.479838445782661
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 609.2939426973462,
+          "production_sum": 609.2939426973462
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7.447900733910501,
+          "production_sum": 7.447900733910501
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 529.4029339895351,
+          "production_sum": 529.4029339895351
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5.477396972477436,
+          "production_sum": 5.477396972477436
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 570.8578967497451,
+          "production_sum": 570.8578967497451
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4.260715663433075,
+          "production_sum": 4.260715663433075
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 479.27899274555966,
+          "production_sum": 479.27899274555966
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15.191131565719843,
+          "production_sum": 15.191131565719843
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 534.28975951951,
+          "production_sum": 534.28975951951
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10.111951004713774,
+          "production_sum": 10.111951004713774
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 553.0904978988692,
+          "production_sum": 553.0904978988692
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1.1853504069149494,
+          "production_sum": 1.1853504069149494
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 680.4196593832512,
+          "production_sum": 680.4196593832512
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10.223889455199242,
+          "production_sum": 10.223889455199242
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 909.8396299176766,
+          "production_sum": 909.8396299176766
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 34.34936770541481,
+          "production_sum": 34.34936770541481
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 736.7107425005015,
+          "production_sum": 736.7107425005015
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8.339660190045834,
+          "production_sum": 8.339660190045834
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 814.7722039909777,
+          "production_sum": 814.7722039909777
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3.1122315004467964,
+          "production_sum": 3.1122315004467964
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 644.721343833211,
+          "production_sum": 644.721343833211
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12.654959133826196,
+          "production_sum": 12.654959133826196
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 954.4004408524461,
+          "production_sum": 954.4004408524461
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16.947167549282312,
+          "production_sum": 16.947167549282312
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1001.8880215804384,
+          "production_sum": 1001.8880215804384
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8.957511246204376,
+          "production_sum": 8.957511246204376
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 777.8164087619607,
+          "production_sum": 777.8164087619607
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13.475347381085157,
+          "production_sum": 13.475347381085157
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1138.6835064715633,
+          "production_sum": 1138.6835064715633
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10.55138048529625,
+          "production_sum": 10.55138048529625
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1289.9257884126637,
+          "production_sum": 1289.9257884126637
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1.774928167462349,
+          "production_sum": 1.774928167462349
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4406.899888105036,
+          "production_sum": 4406.899888105036
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 189.01409268379211,
+          "production_sum": 189.01409268379211
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5555.329715773929,
+          "production_sum": 5555.329715773929
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 124,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 135.72557780891657,
+          "production_sum": 135.72557780891657
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 962.7632645368576,
+          "production_sum": 962.7632645368576
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 125,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 0.0,
+          "production_sum": 0.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1384.7150262594223,
+          "production_sum": 1384.7150262594223
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 125,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2.597599983215332,
+          "production_sum": 2.597599983215332
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1331.9487788677216,
+          "production_sum": 1331.9487788677216
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 125,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3.4982268810272217,
+          "production_sum": 3.4982268810272217
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1282.883692741394,
+          "production_sum": 1282.883692741394
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 125,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1.9551488161087036,
+          "production_sum": 1.9551488161087036
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1247.6584476232529,
+          "production_sum": 1247.6584476232529
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 125,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2.1575117111206055,
+          "production_sum": 2.1575117111206055
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1332.9199975728989,
+          "production_sum": 1332.9199975728989
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 125,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 0.0,
+          "production_sum": 0.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1528.8000090122223,
+          "production_sum": 1528.8000090122223
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 125,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 0.0,
+          "production_sum": 0.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1463.335005402565,
+          "production_sum": 1463.335005402565
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 125,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 0.0,
+          "production_sum": 0.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30452,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1322.6749957799911,
+          "production_sum": 1322.6749957799911
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 125,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 0.0,
+          "production_sum": 0.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30438,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1456.329997062683,
+          "production_sum": 1456.329997062683
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 132,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13.204999446868896,
+          "production_sum": 13.204999446868896
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30453,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1472.6049993038177,
+          "production_sum": 1472.6049993038177
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 121,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5.754999876022339,
+          "production_sum": 5.754999876022339
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30453,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1760.3750042915344,
+          "production_sum": 1760.3750042915344
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 121,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 0.0,
+          "production_sum": 0.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 30453,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1696.6149985790253,
+          "production_sum": 1696.6149985790253
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 121,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 0.0,
+          "production_sum": 0.0
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2145.4549830857577,
+          "production_sum": 2145.4549830857577
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 80.90058828890324,
+          "production_sum": 80.90058828890324
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2658.450028527528,
+          "production_sum": 2658.450028527528
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 91.9880368411541,
+          "production_sum": 91.9880368411541
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2884.422952009365,
+          "production_sum": 2884.422952009365
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 93.33759669959545,
+          "production_sum": 93.33759669959545
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2766.0464333854616,
+          "production_sum": 2766.0464333854616
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 103.05708818137646,
+          "production_sum": 103.05708818137646
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2756.723708237987,
+          "production_sum": 2756.723708237987
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 90.99794492125511,
+          "production_sum": 90.99794492125511
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2903.57072673738,
+          "production_sum": 2903.57072673738
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 117.2607501745224,
+          "production_sum": 117.2607501745224
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3246.8941754698753,
+          "production_sum": 3246.8941754698753
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 124.08645905554295,
+          "production_sum": 124.08645905554295
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3375.0077966451645,
+          "production_sum": 3375.0077966451645
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 138.16277685761452,
+          "production_sum": 138.16277685761452
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3597.357371479273,
+          "production_sum": 3597.357371479273
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 162.85155540704727,
+          "production_sum": 162.85155540704727
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3079.6989892721176,
+          "production_sum": 3079.6989892721176
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 177.69574689865112,
+          "production_sum": 177.69574689865112
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2894.9326849728823,
+          "production_sum": 2894.9326849728823
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 171.94116473197937,
+          "production_sum": 171.94116473197937
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3281.638787537813,
+          "production_sum": 3281.638787537813
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 188.60162496566772,
+          "production_sum": 188.60162496566772
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3743.1573996841908,
+          "production_sum": 3743.1573996841908
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 200.87099793553352,
+          "production_sum": 200.87099793553352
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35335,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3883.5071682035923,
+          "production_sum": 3883.5071682035923
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 198.92640575766563,
+          "production_sum": 198.92640575766563
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1992,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2177.0,
+          "production_sum": 2177.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 41.0,
+          "production_sum": 41.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1993,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3826.0,
+          "production_sum": 3826.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 125.0,
+          "production_sum": 125.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3661.0,
+          "production_sum": 3661.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 102.0,
+          "production_sum": 102.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3175.0,
+          "production_sum": 3175.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 62.0,
+          "production_sum": 62.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1995,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5092.0,
+          "production_sum": 5092.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 116.0,
+          "production_sum": 116.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1996,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4926.0,
+          "production_sum": 4926.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 145.0,
+          "production_sum": 145.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4658.0,
+          "production_sum": 4658.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 130.0,
+          "production_sum": 130.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4894.0,
+          "production_sum": 4894.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 133.0,
+          "production_sum": 133.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4327.0,
+          "production_sum": 4327.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 129.0,
+          "production_sum": 129.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2815.0,
+          "production_sum": 2815.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 88.0,
+          "production_sum": 88.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3860.0,
+          "production_sum": 3860.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 102.0,
+          "production_sum": 102.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3553.0,
+          "production_sum": 3553.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 92.0,
+          "production_sum": 92.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4231.0,
+          "production_sum": 4231.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 89.0,
+          "production_sum": 89.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4337.0,
+          "production_sum": 4337.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 73.0,
+          "production_sum": 73.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4900.0,
+          "production_sum": 4900.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 95.0,
+          "production_sum": 95.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4199.0,
+          "production_sum": 4199.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 91.0,
+          "production_sum": 91.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4207.0,
+          "production_sum": 4207.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 144.0,
+          "production_sum": 144.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5333.0,
+          "production_sum": 5333.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 142.0,
+          "production_sum": 142.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5721.0,
+          "production_sum": 5721.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 131.0,
+          "production_sum": 131.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3870.0,
+          "production_sum": 3870.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 93.0,
+          "production_sum": 93.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4541.0,
+          "production_sum": 4541.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 86.0,
+          "production_sum": 86.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3670.0,
+          "production_sum": 3670.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 95.0,
+          "production_sum": 95.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4523.0,
+          "production_sum": 4523.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 94.0,
+          "production_sum": 94.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3972.0,
+          "production_sum": 3972.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 74.0,
+          "production_sum": 74.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6891.0,
+          "production_sum": 6891.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 123.0,
+          "production_sum": 123.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4265.0,
+          "production_sum": 4265.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 83.0,
+          "production_sum": 83.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4520.0,
+          "production_sum": 4520.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 82.0,
+          "production_sum": 82.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7097.0,
+          "production_sum": 7097.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 115.0,
+          "production_sum": 115.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2008,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5770.0,
+          "production_sum": 5770.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 109.0,
+          "production_sum": 109.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2009,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5845.0,
+          "production_sum": 5845.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 101.0,
+          "production_sum": 101.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2010,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10511.0,
+          "production_sum": 10511.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 156.0,
+          "production_sum": 156.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2011,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7596.0,
+          "production_sum": 7596.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 153.0,
+          "production_sum": 153.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2012,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7723.0,
+          "production_sum": 7723.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 159.0,
+          "production_sum": 159.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2013,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 8804,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7134.0,
+          "production_sum": 7134.0
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 35,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 155.0,
+          "production_sum": 155.0
+        }
+      ]
+    }
+  ],
+  "monthly_checks": [
+    {
+      "period": "2026-01",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35334,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8813.460013516247,
+          "production_sum": 8813.460013516247
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 189.37999979406595,
+          "production_sum": 189.37999979406595
+        }
+      ]
+    },
+    {
+      "period": "2026-02",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35334,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11144.2299956996,
+          "production_sum": 11144.2299956996
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 184.36000031977892,
+          "production_sum": 184.36000031977892
+        }
+      ]
+    },
+    {
+      "period": "2026-03",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35334,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14751.790026180446,
+          "production_sum": 14751.790026180446
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 254.05999967455864,
+          "production_sum": 254.05999967455864
+        }
+      ]
+    },
+    {
+      "period": "2026-04",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35334,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18050.829947322607,
+          "production_sum": 18050.829947322607
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 180.00999864935875,
+          "production_sum": 180.00999864935875
+        }
+      ]
+    },
+    {
+      "period": "2026-05",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35334,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8089.3999945465475,
+          "production_sum": 8089.3999945465475
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 161.999999538064,
+          "production_sum": 161.999999538064
+        }
+      ]
+    },
+    {
+      "period": "2026-06",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35334,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7774.319997418672,
+          "production_sum": 7774.319997418672
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 184.19999992847443,
+          "production_sum": 184.19999992847443
+        }
+      ]
+    },
+    {
+      "period": "2026-07",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35334,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9132.099972328171,
+          "production_sum": 9132.099972328171
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 143.45999978482723,
+          "production_sum": 143.45999978482723
+        }
+      ]
+    },
+    {
+      "period": "2026-08",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35334,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14291.069977026433,
+          "production_sum": 14291.069977026433
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 247.519999563694,
+          "production_sum": 247.519999563694
+        }
+      ]
+    },
+    {
+      "period": "2026-09",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35334,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6949.409986661747,
+          "production_sum": 6949.409986661747
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 243.5599983036518,
+          "production_sum": 243.5599983036518
+        }
+      ]
+    },
+    {
+      "period": "2026-10",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35334,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12217.270008949563,
+          "production_sum": 12217.270008949563
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 208.54999987781048,
+          "production_sum": 208.54999987781048
+        }
+      ]
+    },
+    {
+      "period": "partial-year",
+      "checks": [
+        {
+          "region_id": "historical-pc-islands-land-2026:U01:1",
+          "checked_pixels": 35334,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13729.38302109212,
+          "production_sum": 13729.38302109212
+        },
+        {
+          "region_id": "historical-pc-islands-land-2026:U06:1",
+          "checked_pixels": 153,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 204.27752868159482,
+          "production_sum": 204.27752868159482
+        }
+      ]
+    }
+  ],
+  "monthly_temporal_check": {
+    "sampled_pixels": 4096,
+    "differing_values": 0,
+    "reference": "Separate stacked month-by-pixel weighted reduction"
+  },
+  "csv_parquet_roundtrip": "passed",
+  "new_geometry_regions": 2,
+  "unchanged_editions_rebuilt": 0,
+  "boundaries": [
+    {
+      "file": "india-pc-islands-land-2026.geojson",
+      "sha256": "e13ed4f16fa24b0a8a62706b9633dc19e30fbd11d9623572af0b4044333e44d4",
+      "bytes": 3254571,
+      "format": "GeoJSON",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/india-pc-islands-land-2026.geojson"
+    },
+    {
+      "file": "india-pc-islands-land-2026.parquet",
+      "sha256": "8a55603ff0608c1654b24bf8bf3e66e16eee5a66000736b02a0b634e5bbb780c",
+      "bytes": 1903399,
+      "format": "GeoParquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/india-pc-islands-land-2026.parquet"
+    }
+  ],
+  "files": [
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-islands-land-2026",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-islands-land-2026_dmsp.csv",
+      "bytes": 33817,
+      "sha256": "22cb1ec7126b41166781c41c41c6a0f1db887ed49a8cc7161c65acbae15aa0e6",
+      "rows": 68,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_dmsp.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-islands-land-2026",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-islands-land-2026_dmsp.parquet",
+      "bytes": 23813,
+      "sha256": "a1ae9f976ff370ddcf1c839ca8d3ab2af4ef8191d55cf512a6a48187f9d3713d",
+      "rows": 68,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_dmsp.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-islands-land-2026",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-islands-land-2026_viirs.csv",
+      "bytes": 13298,
+      "sha256": "faf7ff50bdd6fceba8c96cbe5b58f9e67b0a9bf181b5a0926c459355063ea6f6",
+      "rows": 28,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-islands-land-2026",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-islands-land-2026_viirs.parquet",
+      "bytes": 21702,
+      "sha256": "fbbf1b8eacb252756de2bc8c348e317e3502f504b92362ad530dd05a21b92fc0",
+      "rows": 28,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-islands-land-2026",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-islands-land-2026_harmonized.csv",
+      "bytes": 39487,
+      "sha256": "05ce72791ab79bcbfccc1cba34647381d481dbb510fba18da0e86c7b7a933ed6",
+      "rows": 68,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_harmonized.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-islands-land-2026",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-islands-land-2026_harmonized.parquet",
+      "bytes": 30295,
+      "sha256": "cd52f93935ee702c9c73d131f236f0b58c2a2acadd2234f6708837b44fc74136",
+      "rows": 68,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_harmonized.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-islands-land-2026",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-islands-land-2026_viirs-monthly-2026.csv",
+      "bytes": 12687,
+      "sha256": "f4f210301757ba5be420f152836fb6be6c7711fc1fe7ed8265684265184504f5",
+      "rows": 20,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs-monthly-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-islands-land-2026",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-islands-land-2026_viirs-monthly-2026.parquet",
+      "bytes": 25829,
+      "sha256": "dde6ea2dda87114e4b93b0c5a7cf53b1bc8384ae87193a91d48bd16c0fe477d4",
+      "rows": 20,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs-monthly-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-islands-land-2026",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-islands-land-2026_viirs-partial-2026.csv",
+      "bytes": 1881,
+      "sha256": "44d84762c4eb3f58b6b49cdebea8fa7c4bd9dce75eda898024ad98590beffc0e",
+      "rows": 2,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs-partial-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-islands-land-2026",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-islands-land-2026_viirs-partial-2026.parquet",
+      "bytes": 24789,
+      "sha256": "f8945292d081b56818c02f9e6e69a976e43e0e9f3c7233751d22cb40ef70a506",
+      "rows": 2,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs-partial-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    }
+  ]
+}

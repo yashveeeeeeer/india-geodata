@@ -997,6 +997,50 @@
         "overlap_square_metres": 0
       },
       "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/hardwar-2004"
+    },
+    {
+      "id": "historical-pc-islands-land-2026",
+      "level": "PC",
+      "region": "Andaman & Nicobar Islands; Lakshadweep",
+      "label": "Islands -- 2026 OSM land (2 PCs)",
+      "vintage": "2004 whole-UT identities; OSM land snapshot 28 November 2026",
+      "identity_reference": 2004,
+      "geometry_vintage": 2026,
+      "source_snapshot_utc": "2026-11-28T01:54:16Z",
+      "fixed_boundary_series": true,
+      "license": "ODbL-1.0; Copyright OpenStreetMap contributors",
+      "source_url": "https://osmdata.openstreetmap.de/download/land-polygons-complete-4326.zip",
+      "caution": "Current mapped land footprint; minor islets and tidal features incomplete. Not a 2004 coastline or certified boundary.",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "downloads": [
+        {
+          "sha256": "e13ed4f16fa24b0a8a62706b9633dc19e30fbd11d9623572af0b4044333e44d4",
+          "bytes": 3254571,
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/india-pc-islands-land-2026.geojson"
+        },
+        {
+          "sha256": "8a55603ff0608c1654b24bf8bf3e66e16eee5a66000736b02a0b634e5bbb780c",
+          "bytes": 1903399,
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/india-pc-islands-land-2026.parquet"
+        }
+      ],
+      "validation": {
+        "features": 2,
+        "unique_keys": 2,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "identity_reference": 2004,
+        "geometry_vintage": 2026,
+        "geometry_review": "passed_current_mapped_land_scope",
+        "exact_historical_coastline_verified": false,
+        "minor_island_inventory_complete": false,
+        "overlap_square_metres": 0
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/islands-land-2026"
     }
   ]
 }

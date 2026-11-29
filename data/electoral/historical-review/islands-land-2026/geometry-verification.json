@@ -1,0 +1,119 @@
+{
+  "checked_on": "2026-11-29",
+  "geometry_review": "passed_research_screening",
+  "scope": "Current mapped coastline footprints for two whole-UT seat identities in the 2004 roster. Not exact 2004 boundaries, historical coastlines, maritime jurisdiction, or a complete minor-island inventory.",
+  "limitations": [
+    "Minor islets, rocks and tidal features are incompletely mapped. Do not call this an exhaustive land inventory.",
+    "Lakshadweep official maps show unmatched features INLK002, INLK021, INLK022, INLK024 and INLK025. Their dates and persistent high-tide status are unresolved.",
+    "NCSCM INLK016 and INLK017 maps depict the same Pitti island. INLK016 directory latitude is inconsistent with its map; OSM FID 61625 covers the map location.",
+    "GeoDOI has four nonintersecting Lakshadweep components totalling 0.117460 km2 and 18 nonintersecting Andaman components totalling 0.451661 km2. Different shoreline definitions and dates can contribute.",
+    "Official NCSCM closed-outline IoU varies from 0.6973 to 0.9705. Differences are largest proportionally at Bitra and Kadmat; this is a broad placement screen, not metre-level accuracy certification.",
+    "The 2004 tsunami changed some Andaman and Nicobar shorelines. Applying this later fixed footprint to early nightlights years is not recovery of the historical land or coast.",
+    "Coastline polygons are not an inland-water mask or maritime boundary.",
+    "Reference products may share imagery or mapping lineage. Cross-source agreement is not independent survey accuracy."
+  ],
+  "code_sha256": "d05c2d9229ed1d80479caa3c02532d2c66d3911b54bfa4b777ac880b48d240d9",
+  "build_code_sha256": "0b7731f8364b9e69087428e5a9b95bb5613f042d8833de16663bc2038453265d",
+  "provenance_sha256": "6ca95dc957d5677e6f7c8f5a049be848d7b434edc38e1b44cdc6f8bc1177ba7c",
+  "boundary_sha256": "8a55603ff0608c1654b24bf8bf3e66e16eee5a66000736b02a0b634e5bbb780c",
+  "source_screening_sha256": "6a212ab88a744c06d8d48abc523809a984e2a40281e163b68c42745486e14eb2",
+  "seat_count": 2,
+  "verified_election_year": 2004,
+  "geometry_vintage": 2026,
+  "regions": [
+    {
+      "state_code": "U01",
+      "components": 292,
+      "source_coordinate_changes": 0,
+      "source_difference_area_degrees2": 0.0,
+      "overlap_m2": 3.814697265625e-06,
+      "area_km2": 7410.214892912089,
+      "inhabited_directory_rows_checked": 52,
+      "inhabited_rows_outside_100m": 0,
+      "geodoi_iou": 0.9798528149675381,
+      "geodoi_reference_files": {
+        "AndamanNicobarIslandspoly.dbf": "5064e4cf07b44c84da641a470348f7f77d6544001570a006cf7d5f3a42f66963",
+        "AndamanNicobarIslandspoly.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+        "AndamanNicobarIslandspoly.sbn": "af2969ed29730ebe4870c18081f044c171cb3e030fb4a6ef89e937edee1aab0f",
+        "AndamanNicobarIslandspoly.sbx": "57f698210d93df16f831f518a7e6c9ef3953cd2e6402feba9d556dc6105994c1",
+        "AndamanNicobarIslandspoly.shp": "9ba815da9875dd5f3fb5bb09d640e2141845aa4b6e2a184b6fd301e00ba08eaf",
+        "AndamanNicobarIslandspoly.shp.xml": "87530ce41f7265df268d3b38f29433e9af73812ad90f741dc7e1c7e52ff89b91",
+        "AndamanNicobarIslandspoly.shx": "23488b66cc08a5fbc87ff35b1c0ce5d06e21ddd10f976488a3d236196e7e6013"
+      }
+    },
+    {
+      "state_code": "U06",
+      "components": 32,
+      "source_coordinate_changes": 0,
+      "source_difference_area_degrees2": 0.0,
+      "overlap_m2": 0.0,
+      "area_km2": 30.928559772093692,
+      "inhabited_directory_rows_checked": 13,
+      "inhabited_rows_outside_100m": 0,
+      "geodoi_iou": 0.95188636880964,
+      "geodoi_reference_files": {
+        "LakshadweepArchipelagopoly.dbf": "e4b8a2d188f6db7279c3df8828ffe8a9518b05bd507edf2e9d508ecad2dc0464",
+        "LakshadweepArchipelagopoly.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+        "LakshadweepArchipelagopoly.sbn": "b9b7ad53a528b4fcd258d7c075c5f321cb1b7c78067f53b286b5f26d300dfaaf",
+        "LakshadweepArchipelagopoly.sbx": "0e8a16d4a4913f23c1c8b82ba10f9ef76652a9eb050601540b66b40d1fd622f1",
+        "LakshadweepArchipelagopoly.shp": "e7a0adda8b0d0e312333e99a9bd500b57ae8ce1af25d56cae41deded1189109f",
+        "LakshadweepArchipelagopoly.shp.xml": "c72e6909666f5f041fa32dd578917f61fae6a2657a5167d16f2c36edce329e26",
+        "LakshadweepArchipelagopoly.shx": "1f2e847ccf607a97ee924047c531441690b4f9ffc3477d6d487b00005ba68056"
+      }
+    }
+  ],
+  "official_coastline_checks": [
+    {
+      "island": "Agatti",
+      "iou": 0.9094028603594253,
+      "centroid_difference_m": 53.95057571564833
+    },
+    {
+      "island": "Amini",
+      "iou": 0.9504731662266648,
+      "centroid_difference_m": 18.410570553877506
+    },
+    {
+      "island": "Androth",
+      "iou": 0.9705348254108049,
+      "centroid_difference_m": 9.17766911260859
+    },
+    {
+      "island": "Bitra",
+      "iou": 0.6973067301809476,
+      "centroid_difference_m": 31.081198787331708
+    },
+    {
+      "island": "Chetlat",
+      "iou": 0.9214678862107489,
+      "centroid_difference_m": 13.759831876038179
+    },
+    {
+      "island": "Kadmat",
+      "iou": 0.8216907506238916,
+      "centroid_difference_m": 130.00389258013027
+    },
+    {
+      "island": "Kalpeni",
+      "iou": 0.9432244729256024,
+      "centroid_difference_m": 84.89813809926247
+    },
+    {
+      "island": "Kavaratti",
+      "iou": 0.9596946976619564,
+      "centroid_difference_m": 19.889941854223434
+    },
+    {
+      "island": "Minicoy",
+      "iou": 0.9613184943747549,
+      "centroid_difference_m": 39.42680561852215
+    }
+  ],
+  "kiltan_partial_line_p95_m": 69.45564989453864,
+  "manual_review": "Official small-island map grids and Little Coco reference coordinates checked; unresolved omissions retained.",
+  "not_claimed": [
+    "exact historical coastlines",
+    "complete minor-island inventory",
+    "certified boundary accuracy"
+  ]
+}

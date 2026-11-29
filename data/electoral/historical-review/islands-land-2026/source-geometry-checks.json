@@ -1,0 +1,232 @@
+{
+  "scope": "Fixed current OSM coastline footprints assigned to historical whole-UT seat identities. Not historical coastlines, certified boundaries, or an exhaustive rock inventory.",
+  "regions": [
+    {
+      "region": "lakshadweep",
+      "candidate_file": "lakshadweep-candidate.parquet",
+      "candidate_sha256": "43503d622eafb7cc905ae6a06ba7147168203f2009593fe8c232913e31f7bd3c",
+      "source_features": 32,
+      "candidate_features": 32,
+      "valid_features": 32,
+      "empty_features": 0,
+      "changed_original_geometries": [],
+      "removed_FIDs": [],
+      "bounds": [
+        71.898399,
+        8.26566,
+        73.7026915,
+        12.3984345
+      ],
+      "area_km2": 30.928559772093692,
+      "overlap_km2": 0.0,
+      "interior_hole_count": 0,
+      "geodoi_area_km2": 31.09305852289919,
+      "intersection_over_union": 0.95188636880964,
+      "osm_only_km2": 0.6821612266074404,
+      "geodoi_only_km2": 0.8466599774129463,
+      "geodoi_no_intersection_count": 4,
+      "geodoi_no_intersection_area_km2": 0.11745950300344507,
+      "largest_absent_geodoi_km2": 0.11085198959199867,
+      "geodoi_larger_than_1km2_count": 9,
+      "geodoi_larger_than_1km2_min_fraction_inside_osm": 0.9549794330070844,
+      "comparison_caveat": "GeoDOI and OSM can share underlying imagery. Agreement is cross-source consistency, not an independent positional accuracy estimate."
+    },
+    {
+      "region": "andaman-nicobar",
+      "candidate_file": "andaman-nicobar-candidate.parquet",
+      "candidate_sha256": "c81e915ed14f2629247f8d48de136088596a8da79e5cd50513e4b0399df9da40",
+      "source_features": 293,
+      "candidate_features": 292,
+      "valid_features": 292,
+      "empty_features": 0,
+      "changed_original_geometries": [],
+      "removed_FIDs": [
+        115221
+      ],
+      "bounds": [
+        92.2042072,
+        6.7562674,
+        94.2780322,
+        13.6753133
+      ],
+      "area_km2": 7410.214892912089,
+      "overlap_km2": 3.814697265625e-12,
+      "interior_hole_count": 0,
+      "geodoi_area_km2": 7361.320908730523,
+      "intersection_over_union": 0.9798528149675381,
+      "osm_only_km2": 99.60532274029194,
+      "geodoi_only_km2": 50.71133855871926,
+      "geodoi_no_intersection_count": 18,
+      "geodoi_no_intersection_area_km2": 0.4516612207071082,
+      "largest_absent_geodoi_km2": 0.11353774757481798,
+      "geodoi_larger_than_1km2_count": 69,
+      "geodoi_larger_than_1km2_min_fraction_inside_osm": 0.8117136844386271,
+      "comparison_caveat": "GeoDOI and OSM can share underlying imagery. Agreement is cross-source consistency, not an independent positional accuracy estimate."
+    }
+  ],
+  "official_ncscm_closed_land_checks": [
+    {
+      "island": "Agatti",
+      "official_area_km2": 2.8569590766622657,
+      "osm_area_km2": 2.9968913610867514,
+      "osm_FIDs": [
+        84229
+      ],
+      "iou": 0.9094028603594253,
+      "centroid_separation_m": 53.95057571564833,
+      "official_fraction_in_osm": 0.9758798477725558,
+      "reference": "Existing cached NCSCM closed high-tide outlines. Different shoreline dates and definitions are unresolved."
+    },
+    {
+      "island": "Amini",
+      "official_area_km2": 2.573065967113934,
+      "osm_area_km2": 2.7004173951679786,
+      "osm_FIDs": [
+        226644
+      ],
+      "iou": 0.9504731662266648,
+      "centroid_separation_m": 18.410570553877506,
+      "official_fraction_in_osm": 0.9987264231112201,
+      "reference": "Existing cached NCSCM closed high-tide outlines. Different shoreline dates and definitions are unresolved."
+    },
+    {
+      "island": "Androth",
+      "official_area_km2": 4.8440860686237555,
+      "osm_area_km2": 4.990994372955306,
+      "osm_FIDs": [
+        61624
+      ],
+      "iou": 0.9705348254108049,
+      "centroid_separation_m": 9.17766911260859,
+      "official_fraction_in_osm": 0.9999840535128242,
+      "reference": "Existing cached NCSCM closed high-tide outlines. Different shoreline dates and definitions are unresolved."
+    },
+    {
+      "island": "Bitra",
+      "official_area_km2": 0.12374495667433322,
+      "osm_area_km2": 0.1750681320890686,
+      "osm_FIDs": [
+        84242
+      ],
+      "iou": 0.6973067301809476,
+      "centroid_separation_m": 31.081198787331708,
+      "official_fraction_in_osm": 0.992054730665199,
+      "reference": "Existing cached NCSCM closed high-tide outlines. Different shoreline dates and definitions are unresolved."
+    },
+    {
+      "island": "Chetlat",
+      "official_area_km2": 1.077839264610605,
+      "osm_area_km2": 1.1691589972862657,
+      "osm_FIDs": [
+        226646
+      ],
+      "iou": 0.9214678862107489,
+      "centroid_separation_m": 13.759831876038179,
+      "official_fraction_in_osm": 0.9997601223114332,
+      "reference": "Existing cached NCSCM closed high-tide outlines. Different shoreline dates and definitions are unresolved."
+    },
+    {
+      "island": "Kadmat",
+      "official_area_km2": 3.14123658041645,
+      "osm_area_km2": 3.430857354384584,
+      "osm_FIDs": [
+        226645
+      ],
+      "iou": 0.8216907506238916,
+      "centroid_separation_m": 130.00389258013027,
+      "official_fraction_in_osm": 0.943706314495417,
+      "reference": "Existing cached NCSCM closed high-tide outlines. Different shoreline dates and definitions are unresolved."
+    },
+    {
+      "island": "Kalpeni",
+      "official_area_km2": 2.327761736441717,
+      "osm_area_km2": 2.4159528153786143,
+      "osm_FIDs": [
+        314449
+      ],
+      "iou": 0.9432244729256024,
+      "centroid_separation_m": 84.89813809926247,
+      "official_fraction_in_osm": 0.9891726776438743,
+      "reference": "Existing cached NCSCM closed high-tide outlines. Different shoreline dates and definitions are unresolved."
+    },
+    {
+      "island": "Kavaratti",
+      "official_area_km2": 3.6314899441552,
+      "osm_area_km2": 3.784003382155136,
+      "osm_FIDs": [
+        226643
+      ],
+      "iou": 0.9596946976619564,
+      "centroid_separation_m": 19.889941854223434,
+      "official_fraction_in_osm": 0.9999997242555695,
+      "reference": "Existing cached NCSCM closed high-tide outlines. Different shoreline dates and definitions are unresolved."
+    },
+    {
+      "island": "Minicoy",
+      "official_area_km2": 4.504049521100346,
+      "osm_area_km2": 4.66989228000226,
+      "osm_FIDs": [
+        84217
+      ],
+      "iou": 0.9613184943747549,
+      "centroid_separation_m": 39.42680561852215,
+      "official_fraction_in_osm": 0.9983251172844366,
+      "reference": "Existing cached NCSCM closed high-tide outlines. Different shoreline dates and definitions are unresolved."
+    }
+  ],
+  "kiltan_partial_HTL_check": {
+    "official_line_features": 13,
+    "official_length_m": 7672.538923176979,
+    "osm_FIDs": [
+      84235
+    ],
+    "median_m": 12.254619470151644,
+    "p95_m": 69.45564989453864,
+    "maximum_m": 83.26347689965385,
+    "limitation": "Samples only existing line segments; gaps in the official reference are not validated."
+  },
+  "official_directory_point_screen": {
+    "andaman-nicobar": {
+      "parsed_rows": 64,
+      "within_100m": 63,
+      "inhabited_rows": 52,
+      "inhabited_beyond_100m": [],
+      "limitation": "Directory points are placement controls, not exhaustive island coverage. Source includes malformed and duplicate rows."
+    },
+    "lakshadweep": {
+      "parsed_rows": 32,
+      "within_100m": 26,
+      "inhabited_rows": 13,
+      "inhabited_beyond_100m": [],
+      "limitation": "Directory points are placement controls, not exhaustive island coverage. Source includes malformed and duplicate rows."
+    }
+  },
+  "disposition": {
+    "current_mapped_land_research_edition": "pass_with_recorded_limitations",
+    "exact_2004_coastline": "not_claimed",
+    "exhaustive_minor_island_inventory": "not_claimed",
+    "nightlights_publication": "requires_parent_raster_checks"
+  },
+  "export_check": {
+    "checks": [
+      {
+        "state_code": "U01",
+        "source_polygon_count": 292,
+        "candidate_component_count": 292,
+        "source_difference_area_degrees2": 0.0,
+        "geojson_topologically_equal": true
+      },
+      {
+        "state_code": "U06",
+        "source_polygon_count": 32,
+        "candidate_component_count": 32,
+        "source_difference_area_degrees2": 0.0,
+        "geojson_topologically_equal": true
+      }
+    ],
+    "no_coordinate_changes": true,
+    "identity_reference": 2004,
+    "geometry_snapshot_year": 2026,
+    "nightlights_checked": false
+  }
+}
