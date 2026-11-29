@@ -11,6 +11,7 @@ ward delineations, slum extents, and locality boundaries.
 | `wards/` | Ward boundary data from national-level sources | Pan-India |
 | `slums/` | Slum boundary delineations | Select cities/states |
 | `localities/` | Locality boundary data | Select cities |
+| `settlement-extents/` | GHSL 2025 urban-centre polygons and linked statistics | India, centres of 50,000+ people |
 
 ## Sources
 

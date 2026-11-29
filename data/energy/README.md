@@ -7,6 +7,7 @@ Energy infrastructure geospatial datasets for India.
 | Directory | Description | Source |
 |-----------|-------------|--------|
 | `power-plants/` | Power plant locations (coal, diesel, hydro) with capacity data | datta07/INDIAN-SHAPEFILES |
+| `power-grid/` | Dated power lines, cables and substation points/polygons | OpenStreetMap / Geofabrik |
 
 ## Sources
 

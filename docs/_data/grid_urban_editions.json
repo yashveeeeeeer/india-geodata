@@ -1,0 +1,291 @@
+{
+  "checked_on": "2026-11-29",
+  "editions": [
+    {
+      "id": "ghsl-india-urban-centres-R2024A-v1_2-2026-11-29",
+      "collection": "urban-settlement-extents",
+      "title": "Urban Settlement Extents",
+      "version": "R2024A v1.2 · 2026-11-29",
+      "snapshot_date": "2026-11-29",
+      "coverage_note": "2025 urban centres of 50,000+ people; 1 km grid-derived extents. Statistics span different years.",
+      "source_url": "https://human-settlement.emergency.copernicus.eu/download.php?ds=ucdb",
+      "credit": "European Commission, Joint Research Centre / GHSL",
+      "license": "CC-BY-4.0",
+      "license_url": "https://human-settlement.emergency.copernicus.eu/GHSLWeGenerateData.php",
+      "feature_count": 1925,
+      "content_sha256": "dff2c80170ae4728a474eafa03fc989db8ee7c265a81c6b9973f420f38d383ab",
+      "validation": {
+        "input_features": 2895,
+        "other_countries_excluded": 970,
+        "published_features": 1925,
+        "published_invalid_geometries": 0,
+        "published_duplicate_ids": 0,
+        "published_duplicate_geometries": 0,
+        "geometry_repairs": [
+          {
+            "ID_UC_G0": 10796,
+            "reason": "Ring Self-intersection[8105000 2176000]",
+            "area_change_m2": 0.0,
+            "boundary_displacement_m": 0.0
+          }
+        ],
+        "themes": [
+          {
+            "table": "ghsl",
+            "source_layer": "GHSL_UCDB_THEME_GHSL_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 551
+          },
+          {
+            "table": "climate",
+            "source_layer": "GHSL_UCDB_THEME_CLIMATE_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 109
+          },
+          {
+            "table": "emissions",
+            "source_layer": "GHSL_UCDB_THEME_EMISSIONS_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 590
+          },
+          {
+            "table": "exposure",
+            "source_layer": "GHSL_UCDB_THEME_EXPOSURE_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 1066
+          },
+          {
+            "table": "geography",
+            "source_layer": "GHSL_UCDB_THEME_GEOGRAPHY_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 37
+          },
+          {
+            "table": "greenness",
+            "source_layer": "GHSL_UCDB_THEME_GREENNESS_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 63
+          },
+          {
+            "table": "hazard_risk",
+            "source_layer": "GHSL_UCDB_THEME_HAZARD_RISK_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 118
+          },
+          {
+            "table": "health",
+            "source_layer": "GHSL_UCDB_THEME_HEALTH_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 17
+          },
+          {
+            "table": "infrastructures",
+            "source_layer": "GHSL_UCDB_THEME_INFRASTRUCTURES_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 17
+          },
+          {
+            "table": "lulc",
+            "source_layer": "GHSL_UCDB_THEME_LULC_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 49
+          },
+          {
+            "table": "natural_systems",
+            "source_layer": "GHSL_UCDB_THEME_NATURAL_SYSTEMS_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 23
+          },
+          {
+            "table": "sdg",
+            "source_layer": "GHSL_UCDB_THEME_SDG_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 43
+          },
+          {
+            "table": "socioeconomic",
+            "source_layer": "GHSL_UCDB_THEME_SOCIOECONOMIC_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 183
+          },
+          {
+            "table": "water",
+            "source_layer": "GHSL_UCDB_THEME_WATER_GLOBE_R2024A",
+            "rows": 1925,
+            "columns": 28
+          }
+        ],
+        "reference_epoch": 2025,
+        "source_grid_resolution_m": 1000,
+        "selection": "GC_CNT_GAD_2025 = 'India'; verified GC_CNT_UNN_2025 also equals India"
+      },
+      "downloads": [
+        {
+          "format": "CSV (WKT) · ZIP",
+          "filename": "ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.csv.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.csv.zip",
+          "bytes": 18457715,
+          "sha256": "4691c10b1290cdcbcbd0561a85339d25400ea327f5a00be69677cb8900023966"
+        },
+        {
+          "format": "GeoPackage · ZIP",
+          "filename": "ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.gpkg.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.gpkg.zip",
+          "bytes": 20711802,
+          "sha256": "68df3b5a45c52a0f121186ad098408a608d3193849871563e89fd7d1dc069a85"
+        },
+        {
+          "format": "GeoJSON · ZIP",
+          "filename": "ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.geojson.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.geojson.zip",
+          "bytes": 18526882,
+          "sha256": "e27431ffc3457c2b21839811a47efb967cd5a684e03e11b893df26154fda9876"
+        }
+      ]
+    },
+    {
+      "id": "osm-india-power-grid-2026-01-01",
+      "collection": "energy-power-grid",
+      "title": "Power Lines & Substations",
+      "version": "2026-01-01",
+      "snapshot_date": "2026-01-01",
+      "coverage_note": "Mapped lines, cables and substations within India; community coverage is incomplete.",
+      "source_url": "https://download.geofabrik.de/asia/india.html",
+      "credit": "OpenStreetMap contributors / Geofabrik",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "feature_count": 58419,
+      "content_sha256": "a87447a9ad4d33c5fed7a41605a921a29bad89f63cdea55196cc3020a38ae663",
+      "validation": {
+        "input_features": 58462,
+        "excluded_count": 43,
+        "published_features": 58419,
+        "published_duplicate_ids": 0,
+        "published_invalid_geometries": 0,
+        "coincident_geometry_rows": 1,
+        "duplicate_substation_polygons_removed": 1,
+        "clipped_features": 140,
+        "layer_counts": {
+          "power_lines": 43830,
+          "substation_polygons": 14356,
+          "substation_points": 233
+        },
+        "missing_voltage": 8645,
+        "extraction": {
+          "source_sha256": "7e0e5d1de2167709580ba1a3bf0b1a1ed553528f4afa297778088cf7cc8e4ee3",
+          "source_date": "2026-01-01",
+          "source_candidate_count": 58469,
+          "assembled_features": 58462,
+          "unassembled_count": 7,
+          "geometry_counts": {
+            "Point": 233,
+            "MultiPolygon": 14371,
+            "LineString": 43858
+          },
+          "power_counts": {
+            "substation": 14604,
+            "line": 43640,
+            "cable": 218
+          },
+          "invalid_geometry_count": 0,
+          "subset_sha256": "06ea0e7df499db58d69362912302ce16b2d54cfdbd32fa61bb714aedf1311b97"
+        }
+      },
+      "downloads": [
+        {
+          "format": "CSV (WKT) · ZIP",
+          "filename": "osm-india-power-grid-2026-01-01.csv.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/osm-india-power-grid-2026-01-01.csv.zip",
+          "bytes": 16560899,
+          "sha256": "8ceeb5cd436b692b52d6a665841bb8ad500929261fd054135a1be11a79e5db14"
+        },
+        {
+          "format": "GeoPackage · ZIP",
+          "filename": "osm-india-power-grid-2026-01-01.gpkg.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/osm-india-power-grid-2026-01-01.gpkg.zip",
+          "bytes": 26552367,
+          "sha256": "3e7a70762bc4fe7ffec46d9035ed3a463d634413ea7077a4ce7e8ea3b4717115"
+        },
+        {
+          "format": "GeoJSON · ZIP",
+          "filename": "osm-india-power-grid-2026-01-01.geojson.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/osm-india-power-grid-2026-01-01.geojson.zip",
+          "bytes": 17683129,
+          "sha256": "2f92acda8aeec172a403cc1ed1b542a0e0e52586c9f3fe3128cf8596590f144c"
+        }
+      ]
+    },
+    {
+      "id": "osm-india-power-grid-2026-11-27",
+      "collection": "energy-power-grid",
+      "title": "Power Lines & Substations",
+      "version": "2026-11-27",
+      "snapshot_date": "2026-11-27",
+      "coverage_note": "Mapped lines, cables and substations within India; community coverage is incomplete.",
+      "source_url": "https://download.geofabrik.de/asia/india.html",
+      "credit": "OpenStreetMap contributors / Geofabrik",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "feature_count": 63434,
+      "content_sha256": "ef4a86b06246c08dd3e079a4b24664f567b58eb08ecb80ea6e079cf0517c4a11",
+      "validation": {
+        "input_features": 63478,
+        "excluded_count": 44,
+        "published_features": 63434,
+        "published_duplicate_ids": 0,
+        "published_invalid_geometries": 0,
+        "coincident_geometry_rows": 3,
+        "duplicate_substation_polygons_removed": 2,
+        "clipped_features": 151,
+        "layer_counts": {
+          "power_lines": 46297,
+          "substation_polygons": 16876,
+          "substation_points": 261
+        },
+        "missing_voltage": 10283,
+        "extraction": {
+          "source_sha256": "faf4a1688f2a6af37e8e3b546b7574fedf73be4816f30a22eb8484b0db3e0687",
+          "source_date": "2026-11-27",
+          "source_candidate_count": 63484,
+          "assembled_features": 63478,
+          "unassembled_count": 6,
+          "geometry_counts": {
+            "Point": 261,
+            "MultiPolygon": 16892,
+            "LineString": 46325
+          },
+          "power_counts": {
+            "substation": 17153,
+            "line": 46064,
+            "cable": 261
+          },
+          "invalid_geometry_count": 0,
+          "subset_sha256": "638f29f9f2b16eaa23de0f27906dba9c02d63d8ed971115df4ae7c0faacde4d8"
+        }
+      },
+      "downloads": [
+        {
+          "format": "CSV (WKT) · ZIP",
+          "filename": "osm-india-power-grid-2026-11-27.csv.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/osm-india-power-grid-2026-11-27.csv.zip",
+          "bytes": 17211246,
+          "sha256": "fe171edb146d9e4545eac3203f5b471b7fdf3b81d33b89740d31f1354fc5657c"
+        },
+        {
+          "format": "GeoPackage · ZIP",
+          "filename": "osm-india-power-grid-2026-11-27.gpkg.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/osm-india-power-grid-2026-11-27.gpkg.zip",
+          "bytes": 27647327,
+          "sha256": "39e2f8b82a69936f805e6d43a07a82185de0693160a54c313096b18fb33f2100"
+        },
+        {
+          "format": "GeoJSON · ZIP",
+          "filename": "osm-india-power-grid-2026-11-27.geojson.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/osm-india-power-grid-2026-11-27.geojson.zip",
+          "bytes": 18390898,
+          "sha256": "a6927bd1d6a1d9697ef9cf0994cf19291745d70e617b321fc7c5bd1fa4b0fa8d"
+        }
+      ]
+    }
+  ]
+}

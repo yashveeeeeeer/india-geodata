@@ -1,0 +1,38 @@
+---
+layout: default
+title: Power-grid and urban-centre downloads
+description: "Dated power lines, substations and urban-centre polygons for India. CSV first, with GeoPackage and GeoJSON options."
+---
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/electoral.css">
+<section class="electoral-page container">
+  <a href="{{ site.baseurl }}/">&larr; All datasets</a>
+  <h1>Power grid and urban centres</h1>
+  <p>Choose a dataset and dated version.</p>
+  <div id="gridPicker" hidden>
+    <div class="boundary-filters">
+      <label>Dataset<select id="gridCollection"><option value="energy-power-grid">Power lines and substations</option><option value="urban-settlement-extents">Urban settlement extents</option></select></label>
+      <label>Version<select id="gridVersion"></select></label>
+    </div>
+    <div id="gridSelection" class="boundary-selection" hidden aria-live="polite">
+      <h2 id="gridTitle"></h2>
+      <p id="gridCoverage" class="results-coverage-note"></p>
+      <div class="boundary-download">
+        <label>Format<select id="gridFormat"></select></label>
+        <a id="gridDownload" class="btn btn-download">Download</a>
+        <span id="gridSize"></span>
+      </div>
+      <p class="download-credits"><span id="gridCredit"></span> · <a id="gridSource">Source</a> · <a id="gridLicense">Reuse terms</a> · <a href="editions.json">Metadata</a></p>
+    </div>
+    <p class="download-credits">Power versions show source extract dates. Urban extents use the 2025 reference year.</p>
+  </div>
+  <noscript>
+    {% for edition in site.data.grid_urban_editions.editions %}
+    <p><strong>{{ edition.title | escape }} · {{ edition.version | escape }}</strong><br>
+      {% for file in edition.downloads %}<a href="{{ file.url | escape }}">{{ file.format | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}
+      <br>{{ edition.coverage_note | escape }}<br>{{ edition.credit | escape }} · <a href="{{ edition.source_url | escape }}">Source</a> · <a href="{{ edition.license_url | escape }}">Reuse terms</a>
+    </p>
+    {% endfor %}
+  </noscript>
+</section>
+<script id="gridData" type="application/json">{{ site.data.grid_urban_editions | jsonify }}</script>
+<script src="{{ site.baseurl }}/assets/js/grid-urban-downloads.js"></script>

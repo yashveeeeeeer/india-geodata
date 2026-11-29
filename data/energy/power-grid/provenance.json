@@ -1,0 +1,297 @@
+{
+  "source": {
+    "url": "https://download.geofabrik.de/asia/india/india-261127.osm.pbf",
+    "file": "india-261127.osm.pbf",
+    "kind": "power",
+    "version": "2026-11-27",
+    "retrieved_utc": "2026-11-29T05:38:45.086137+00:00",
+    "bytes": 1718412538,
+    "sha256": "faf4a1688f2a6af37e8e3b546b7574fedf73be4816f30a22eb8484b0db3e0687",
+    "last_modified": "Sat, 28 Nov 2026 00:33:25 GMT",
+    "source_md5": "65a1c203a43d1fef948ac62e8af75d16"
+  },
+  "citation": "OpenStreetMap contributors, via dated Geofabrik India extracts. Derived power-grid database under ODbL 1.0. https://www.openstreetmap.org/copyright",
+  "credit": "OpenStreetMap contributors / Geofabrik",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "version": "2026-11-27",
+  "snapshot_date": "2026-11-27",
+  "validation": {
+    "input_features": 63478,
+    "excluded_count": 44,
+    "published_features": 63434,
+    "published_duplicate_ids": 0,
+    "published_invalid_geometries": 0,
+    "coincident_geometry_rows": 3,
+    "duplicate_substation_polygons_removed": 2,
+    "clipped_features": 151,
+    "layer_counts": {
+      "power_lines": 46297,
+      "substation_polygons": 16876,
+      "substation_points": 261
+    },
+    "missing_voltage": 10283,
+    "extraction": {
+      "source_sha256": "faf4a1688f2a6af37e8e3b546b7574fedf73be4816f30a22eb8484b0db3e0687",
+      "source_date": "2026-11-27",
+      "source_candidate_count": 63484,
+      "assembled_features": 63478,
+      "unassembled_count": 6,
+      "geometry_counts": {
+        "Point": 261,
+        "MultiPolygon": 16892,
+        "LineString": 46325
+      },
+      "power_counts": {
+        "substation": 17153,
+        "line": 46064,
+        "cable": 261
+      },
+      "invalid_geometry_count": 0,
+      "subset_sha256": "638f29f9f2b16eaa23de0f27906dba9c02d63d8ed971115df4ae7c0faacde4d8"
+    }
+  },
+  "excluded_records": [
+    {
+      "feature_id": "way/1043456895",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1043456896",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1043456897",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1198494189",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1217685489",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1287942859",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/135182660",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1415916182",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1429610304",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1429610305",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1431204175",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1431204176",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1431207538",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1431958072",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1448459787",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/172845213",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/211045457",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/211045486",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/211045541",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/257582946",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/299132414",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/322751261",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/376587368",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/376587377",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/421287167",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/421287181",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/421287182",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/421287185",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/421287205",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/466212429",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/466212430",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/512087954",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/617399842",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/645902577",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/662798218",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/793421411",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/825118114",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/849104758",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/849104759",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/849104760",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/849104761",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/849104762",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1370244829",
+      "reason": "verified_duplicate_substation_polygon",
+      "represented_by": "way/288035732",
+      "original_tags": {
+        "name": "Jath",
+        "operator": "MSETCL",
+        "operator:wikidata": "Q6733360",
+        "power": "substation",
+        "substation": "transmission"
+      }
+    },
+    {
+      "feature_id": "way/1572267187",
+      "reason": "verified_duplicate_substation_polygon",
+      "represented_by": "way/1571896244",
+      "original_tags": {
+        "name": "66 kV Nani Virani S/S",
+        "power": "substation"
+      }
+    },
+    {
+      "feature_id": "relation/5720660",
+      "power": "line",
+      "reason": "Route grouping omitted; member ways are exported separately when tagged as power lines or cables",
+      "relation": {
+        "type": "route",
+        "members": [
+          "w/484574340",
+          "w/393009687",
+          "w/360554655",
+          "w/837993570"
+        ]
+      }
+    },
+    {
+      "feature_id": "way/1047515278",
+      "power": "substation",
+      "reason": "Open substation way; no closed polygon in the source",
+      "relation": null
+    },
+    {
+      "feature_id": "way/1174995913",
+      "power": "substation",
+      "reason": "Open substation way; no closed polygon in the source",
+      "relation": null
+    },
+    {
+      "feature_id": "way/1336650067",
+      "power": "substation",
+      "reason": "Open substation way; no closed polygon in the source",
+      "relation": null
+    },
+    {
+      "feature_id": "way/230905861",
+      "power": "substation",
+      "reason": "Open substation way; no closed polygon in the source",
+      "relation": null
+    },
+    {
+      "feature_id": "way/279472255",
+      "power": "substation",
+      "reason": "Open substation way; no closed polygon in the source",
+      "relation": null
+    }
+  ],
+  "country_outline": {
+    "path": "data/administrative/country/india-composite.geojson",
+    "revision": "fa623069bc9128184c72746b517b767f96772879",
+    "sha256": "5e44c39b18aa8fe57267d8018fa4ad4a10eaa3aa4cb7cb7382a1813ef8eb8c53",
+    "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/fa623069bc9128184c72746b517b767f96772879/data/administrative/country/README.md",
+    "license": "CC-BY-4.0"
+  },
+  "geometry_processing": "Source OSM geometry assembled, invalid shapes withheld, clipped to repository India outline."
+}

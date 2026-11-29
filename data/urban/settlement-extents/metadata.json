@@ -1,0 +1,89 @@
+{
+  "name": "urban-settlement-extents",
+  "title": "Urban Settlement Extents",
+  "description": "GHSL urban-centre polygons for India with population, area and linked thematic statistics. Reference year 2025, with dated CSV and GIS downloads.",
+  "category": "urban",
+  "level": "settlement-extents",
+  "dataset_kind": "versioned-geodata",
+  "guide_url": "/grid-urban/#urban-settlement-extents",
+  "guide_label": "Choose version & download",
+  "coverage": {
+    "spatial": "2025 urban centres of 50,000+ people; 1 km grid-derived extents. Statistics span different years.",
+    "temporal": "See version and attribute dates",
+    "admin_level": null
+  },
+  "sources": [
+    {
+      "name": "European Commission, Joint Research Centre / GHSL",
+      "url": "https://human-settlement.emergency.copernicus.eu/download.php?ds=ucdb",
+      "authority": "European Commission, Joint Research Centre / GHSL"
+    }
+  ],
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "CC-BY-4.0",
+    "url": "https://human-settlement.emergency.copernicus.eu/GHSLWeGenerateData.php"
+  },
+  "citation": "Mari Rivero, I. et al. (2024). GHS-UCDB R2024A - GHS Urban Centre Database 2025. European Commission, Joint Research Centre. https://doi.org/10.2905/1a338be6-7eaf-480c-9664-3a8ade88cbcd. Version 1.2, India subset; reprojected and topology checked.",
+  "formats": [
+    "CSV (WKT) · ZIP",
+    "GeoPackage · ZIP",
+    "GeoJSON · ZIP"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "grid-urban-2026-11-29"
+  },
+  "last_updated": "2026-11-29",
+  "checked_on": "2026-11-29",
+  "files": [
+    {
+      "filename": "ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.csv.zip",
+      "format": "CSV (WKT) · ZIP",
+      "size_bytes": 18457715,
+      "size": "17.6 MB",
+      "sha256": "4691c10b1290cdcbcbd0561a85339d25400ea327f5a00be69677cb8900023966",
+      "edition": "R2024A v1.2 · 2026-11-29",
+      "storage": "release",
+      "release_tag": "grid-urban-2026-11-29",
+      "row_count": 1925,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    },
+    {
+      "filename": "ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 20711802,
+      "size": "19.8 MB",
+      "sha256": "68df3b5a45c52a0f121186ad098408a608d3193849871563e89fd7d1dc069a85",
+      "edition": "R2024A v1.2 · 2026-11-29",
+      "storage": "release",
+      "release_tag": "grid-urban-2026-11-29",
+      "row_count": 1925,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    },
+    {
+      "filename": "ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.geojson.zip",
+      "format": "GeoJSON · ZIP",
+      "size_bytes": 18526882,
+      "size": "17.7 MB",
+      "sha256": "e27431ffc3457c2b21839811a47efb967cd5a684e03e11b893df26154fda9876",
+      "edition": "R2024A v1.2 · 2026-11-29",
+      "storage": "release",
+      "release_tag": "grid-urban-2026-11-29",
+      "row_count": 1925,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    }
+  ],
+  "attributes": {
+    "ID_UC_G0": "Unique urban-centre ID and key for all thematic tables",
+    "GC_UCN_MAI_2025": "Source main name",
+    "GC_UCA_KM2_2025": "Source urban-centre area in square kilometres",
+    "GC_POP_TOT_2025": "Source population estimate for 2025",
+    "geometry_repaired": "True for a verified negligible native-coordinate topology repair",
+    "geometry_wkt": "EPSG:4326 polygon in CSV; other fields documented in the bundled original source manual"
+  }
+}
