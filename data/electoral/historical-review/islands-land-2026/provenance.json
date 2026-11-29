@@ -1,0 +1,133 @@
+{
+  "edition": "historical-pc-islands-land-2026",
+  "label": "Islands -- 2026 OSM land (2 PCs)",
+  "checked_on": "2026-11-29",
+  "identity_reference": 2004,
+  "geometry_vintage": 2026,
+  "source_snapshot_utc": "2026-11-28T01:54:16Z",
+  "fixed_boundary_series": true,
+  "scope": "Current mapped coastline footprints for two whole-UT seat identities in the 2004 roster. Not exact 2004 boundaries, historical coastlines, maritime jurisdiction, or a complete minor-island inventory.",
+  "inputs": {
+    "source-andaman-nicobar-osm-land.parquet": {
+      "sha256": "7cadf41defab40d158ece45962719651ebf0eb3342a755abafd31219bb6014c0",
+      "bytes": 1875297,
+      "credit": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "source_url": "https://osmdata.openstreetmap.de/download/land-polygons-complete-4326.zip"
+    },
+    "source-lakshadweep-osm-land.parquet": {
+      "sha256": "43503d622eafb7cc905ae6a06ba7147168203f2009593fe8c232913e31f7bd3c",
+      "bytes": 54596,
+      "credit": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "source_url": "https://osmdata.openstreetmap.de/download/land-polygons-complete-4326.zip"
+    }
+  },
+  "original_archive": {
+    "url": "https://osmdata.openstreetmap.de/download/land-polygons-complete-4326.zip",
+    "bytes": 926705884,
+    "sha256": "9539885eb9d4ec428b1692abd4a5f9badc305475d06b0b7abf5142ff7f259c18",
+    "headers": {
+      "Server": "nginx",
+      "Date": "Sun, 29 Nov 2026 00:55:46 GMT",
+      "Content-Type": "application/zip",
+      "Content-Length": "926705884",
+      "Last-Modified": "Sat, 28 Nov 2026 01:54:16 GMT",
+      "Connection": "close",
+      "ETag": "\"6b0a3448-373c68dc\"",
+      "X-Frame-Options": "DENY",
+      "X-XSS-Protection": "1; mode=block",
+      "X-Content-Type-Options": "nosniff",
+      "Accept-Ranges": "bytes"
+    },
+    "elapsed_seconds": 121.99313235282898
+  },
+  "roster_evidence": {
+    "title": "ECI General Elections 2004, Volume I, List of Successful Candidates",
+    "pdf_url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIsoA%2BXCXZnG6uydEggnVRZmGUymXljx52Ks9I6%2FE0G%2Bvsy%2FPaobJQQ78Lxwa6Q%2FNsnhE64UeF0L0Zo5BluaLP%2BtUpyGVFqMTjZoK%2FJnG4EEj",
+    "sha256": "62e99a3a663c6c908a64bb27a5e7c6a58d297b3b6d14aa0ae88a8e61a7c9e917",
+    "method": "ECI 2004 numbered roster identifies U01 PC 1 Andaman & Nicobar Islands and U06 PC 1 Lakshadweep.",
+    "physical_pages": [
+      99,
+      100
+    ]
+  },
+  "identity_sources": [
+    {
+      "title": "ECI consolidated delimitation order 2008, before/after seat counts",
+      "url": "https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008%28English%29.pdf",
+      "sha256": "9e1ac49aa952febc8e4f57ed23abd28218a21887f355f8dad1502ab5c0d65e69",
+      "physical_page": 6
+    },
+    {
+      "title": "Lakshadweep administration constituency description",
+      "url": "https://lakshadweep.gov.in/about-lakshadweep/administrative-setup/constituencies/",
+      "evidence": "Single parliamentary constituency represents the entire Union Territory."
+    },
+    {
+      "title": "Chief Electoral Officer Andaman and Nicobar, RTI organisation information",
+      "url": "https://www.ceoandaman.nic.in/election/downloads/RTI-information.pdf",
+      "evidence": "Single parliamentary constituency covers the three districts."
+    }
+  ],
+  "method": {
+    "selection": "Retain existing source polygons. Exclude only Andaman subset FID 115221, Little Coco Island in Myanmar. Dissolve the remaining polygons by whole-UT identity. No tracing, clipping, coordinate shift, smoothing, buffering or repair.",
+    "source_definition": "OSM natural=coastline convention is mean high-water springs. Source mapping and imagery dates vary; the snapshot date is not a survey date.",
+    "fixed_series": "Apply the same selected geometry to every nightlights year, with each sensor/product retained separately."
+  },
+  "excluded_feature": {
+    "FID": 115221,
+    "name": "Little Coco Island",
+    "jurisdiction": "Myanmar",
+    "area_km2": 4.153410259724,
+    "reference_url": "https://dma.gov.mm/wp-content/uploads/2017/02/garbage-guidance-update.pdf",
+    "reference_sha256": "18e80b3441ee2b0e27dcb354b49ab7a06a22bd975260ad2d192df4bd0e9fe98c",
+    "physical_page": 9,
+    "official_NW_point": {
+      "lon": 93.21916666666667,
+      "lat": 14.015277777777778
+    },
+    "official_S_point": {
+      "lon": 93.22277777777778,
+      "lat": 13.971666666666668
+    }
+  },
+  "terms": {
+    "license": "ODbL-1.0",
+    "attribution": "Copyright OpenStreetMap contributors",
+    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+    "copyright_url": "https://www.openstreetmap.org/copyright",
+    "source_license_url": "https://osmdata.openstreetmap.de/info/license.html",
+    "note": "Keep the OSM-derived database under ODbL. GeoDOI and NCSCM are comparison references, not geometry inputs. No official map pixels are redistributed."
+  },
+  "limitations": [
+    "Minor islets, rocks and tidal features are incompletely mapped. Do not call this an exhaustive land inventory.",
+    "Lakshadweep official maps show unmatched features INLK002, INLK021, INLK022, INLK024 and INLK025. Their dates and persistent high-tide status are unresolved.",
+    "NCSCM INLK016 and INLK017 maps depict the same Pitti island. INLK016 directory latitude is inconsistent with its map; OSM FID 61625 covers the map location.",
+    "GeoDOI has four nonintersecting Lakshadweep components totalling 0.117460 km2 and 18 nonintersecting Andaman components totalling 0.451661 km2. Different shoreline definitions and dates can contribute.",
+    "Official NCSCM closed-outline IoU varies from 0.6973 to 0.9705. Differences are largest proportionally at Bitra and Kadmat; this is a broad placement screen, not metre-level accuracy certification.",
+    "The 2004 tsunami changed some Andaman and Nicobar shorelines. Applying this later fixed footprint to early nightlights years is not recovery of the historical land or coast.",
+    "Coastline polygons are not an inland-water mask or maritime boundary.",
+    "Reference products may share imagery or mapping lineage. Cross-source agreement is not independent survey accuracy."
+  ],
+  "comparison_references": {
+    "reference-ncscm-land.parquet": {
+      "sha256": "f88c75e74d268ae5f1e39f4153ee85d7bc091d1cfef1d8b15154ac930c781387",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/NCSCM_CRZ_Regulation_Lines.parquet",
+      "role": "Comparison only, not used to construct OSM geometry",
+      "credit": "NCSCM; ramSeraph public coastal archive for vector references"
+    },
+    "reference-kiltan-htl.parquet": {
+      "sha256": "d962ba83917f380ddbcdc53980d679be85be5f1b3fd5ac496fbd99461125090e",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/NCSCM_CRZ_Regulation_Lines.parquet",
+      "role": "Comparison only, not used to construct OSM geometry",
+      "credit": "NCSCM; ramSeraph public coastal archive for vector references"
+    },
+    "reference-island-points.csv": {
+      "sha256": "5e04076127eef5d0ab79a43686ba196c156baffdd99cf8033a3f5b9a310f41ce",
+      "source_url": "https://dwiep.ncscm.res.in/Island/IslandDirectory",
+      "role": "Comparison only, not used to construct OSM geometry",
+      "credit": "NCSCM; ramSeraph public coastal archive for vector references"
+    }
+  }
+}

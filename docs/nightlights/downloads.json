@@ -4254,5 +4254,157 @@
     "partial_year": true,
     "period_start": "2026-01-01",
     "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-land-2026",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-islands-land-2026_dmsp.csv",
+    "bytes": 33817,
+    "sha256": "22cb1ec7126b41166781c41c41c6a0f1db887ed49a8cc7161c65acbae15aa0e6",
+    "rows": 68,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_dmsp.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-land-2026",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-islands-land-2026_dmsp.parquet",
+    "bytes": 23813,
+    "sha256": "a1ae9f976ff370ddcf1c839ca8d3ab2af4ef8191d55cf512a6a48187f9d3713d",
+    "rows": 68,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_dmsp.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-land-2026",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-islands-land-2026_viirs.csv",
+    "bytes": 13298,
+    "sha256": "faf7ff50bdd6fceba8c96cbe5b58f9e67b0a9bf181b5a0926c459355063ea6f6",
+    "rows": 28,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-land-2026",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-islands-land-2026_viirs.parquet",
+    "bytes": 21702,
+    "sha256": "fbbf1b8eacb252756de2bc8c348e317e3502f504b92362ad530dd05a21b92fc0",
+    "rows": 28,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-land-2026",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-islands-land-2026_harmonized.csv",
+    "bytes": 39487,
+    "sha256": "05ce72791ab79bcbfccc1cba34647381d481dbb510fba18da0e86c7b7a933ed6",
+    "rows": 68,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_harmonized.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-land-2026",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-islands-land-2026_harmonized.parquet",
+    "bytes": 30295,
+    "sha256": "cd52f93935ee702c9c73d131f236f0b58c2a2acadd2234f6708837b44fc74136",
+    "rows": 68,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_harmonized.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-land-2026",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-islands-land-2026_viirs-monthly-2026.csv",
+    "bytes": 12687,
+    "sha256": "f4f210301757ba5be420f152836fb6be6c7711fc1fe7ed8265684265184504f5",
+    "rows": 20,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs-monthly-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-land-2026",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-islands-land-2026_viirs-monthly-2026.parquet",
+    "bytes": 25829,
+    "sha256": "dde6ea2dda87114e4b93b0c5a7cf53b1bc8384ae87193a91d48bd16c0fe477d4",
+    "rows": 20,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs-monthly-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-land-2026",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-islands-land-2026_viirs-partial-2026.csv",
+    "bytes": 1881,
+    "sha256": "44d84762c4eb3f58b6b49cdebea8fa7c4bd9dce75eda898024ad98590beffc0e",
+    "rows": 2,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs-partial-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-land-2026",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-islands-land-2026_viirs-partial-2026.parquet",
+    "bytes": 24789,
+    "sha256": "f8945292d081b56818c02f9e6e69a976e43e0e9f3c7233751d22cb40ef70a506",
+    "rows": 2,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/pc-island-land-2026-11/nightlights_historical-pc-islands-land-2026_viirs-partial-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
   }
 ]

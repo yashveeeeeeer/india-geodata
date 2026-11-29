@@ -70,6 +70,12 @@ data/electoral/results/csv-gis-*.json -text whitespace=blank-at-eol,blank-at-eof
 
 scripts/build-daman-diu-historical-pc.py text eol=lf
 scripts/build-hardwar-historical-pc.py text eol=lf
+scripts/build-islands-land-pc.py text eol=lf
+scripts/verify-islands-land-pc.py text eol=lf
+scripts/register-islands-land-pc.py text eol=lf
+scripts/package-reviewed-pc-nightlights.py text eol=lf
+data/electoral/historical-review/islands-land-2026/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/electoral/historical-review/islands-land-2026/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 scripts/verify-hardwar-historical-pc.py text eol=lf
 scripts/package-hardwar-historical-nightlights.py text eol=lf
 scripts/register-hardwar-historical-pc.py text eol=lf
