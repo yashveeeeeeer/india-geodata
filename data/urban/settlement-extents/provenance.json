@@ -1,0 +1,126 @@
+{
+  "source": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_UCDB_GLOBE_R2024A/GHS_UCDB_REGION_R2024A/GHS_UCDB_REGION_CENTRAL_AND_SOUTHERN_ASIA_R2024A/V1-2/GHS_UCDB_REGION_CENTRAL_AND_SOUTHERN_ASIA_R2024A_V1_2.zip",
+    "file": "GHS_UCDB_REGION_CENTRAL_AND_SOUTHERN_ASIA_R2024A_V1_2.zip",
+    "kind": "urban",
+    "version": "R2024A v1.2",
+    "retrieved_utc": "2026-11-29T05:29:58.550267+00:00",
+    "bytes": 70568961,
+    "sha256": "1caac92f2cadb641fa933001fbc8e412864d71c5e7318e5004de5532e6c16851",
+    "last_modified": "Tue, 19 May 2026 14:35:11 GMT"
+  },
+  "citation": "Mari Rivero, I. et al. (2024). GHS-UCDB R2024A - GHS Urban Centre Database 2025. European Commission, Joint Research Centre. https://doi.org/10.2905/1a338be6-7eaf-480c-9664-3a8ade88cbcd. Version 1.2, India subset; reprojected and topology checked.",
+  "credit": "European Commission, Joint Research Centre / GHSL",
+  "license": "CC-BY-4.0",
+  "license_url": "https://human-settlement.emergency.copernicus.eu/GHSLWeGenerateData.php",
+  "version": "R2024A v1.2",
+  "snapshot_date": "2026-11-29",
+  "validation": {
+    "input_features": 2895,
+    "other_countries_excluded": 970,
+    "published_features": 1925,
+    "published_invalid_geometries": 0,
+    "published_duplicate_ids": 0,
+    "published_duplicate_geometries": 0,
+    "geometry_repairs": [
+      {
+        "ID_UC_G0": 10796,
+        "reason": "Ring Self-intersection[8105000 2176000]",
+        "area_change_m2": 0.0,
+        "boundary_displacement_m": 0.0
+      }
+    ],
+    "themes": [
+      {
+        "table": "ghsl",
+        "source_layer": "GHSL_UCDB_THEME_GHSL_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 551
+      },
+      {
+        "table": "climate",
+        "source_layer": "GHSL_UCDB_THEME_CLIMATE_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 109
+      },
+      {
+        "table": "emissions",
+        "source_layer": "GHSL_UCDB_THEME_EMISSIONS_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 590
+      },
+      {
+        "table": "exposure",
+        "source_layer": "GHSL_UCDB_THEME_EXPOSURE_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 1066
+      },
+      {
+        "table": "geography",
+        "source_layer": "GHSL_UCDB_THEME_GEOGRAPHY_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 37
+      },
+      {
+        "table": "greenness",
+        "source_layer": "GHSL_UCDB_THEME_GREENNESS_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 63
+      },
+      {
+        "table": "hazard_risk",
+        "source_layer": "GHSL_UCDB_THEME_HAZARD_RISK_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 118
+      },
+      {
+        "table": "health",
+        "source_layer": "GHSL_UCDB_THEME_HEALTH_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 17
+      },
+      {
+        "table": "infrastructures",
+        "source_layer": "GHSL_UCDB_THEME_INFRASTRUCTURES_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 17
+      },
+      {
+        "table": "lulc",
+        "source_layer": "GHSL_UCDB_THEME_LULC_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 49
+      },
+      {
+        "table": "natural_systems",
+        "source_layer": "GHSL_UCDB_THEME_NATURAL_SYSTEMS_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 23
+      },
+      {
+        "table": "sdg",
+        "source_layer": "GHSL_UCDB_THEME_SDG_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 43
+      },
+      {
+        "table": "socioeconomic",
+        "source_layer": "GHSL_UCDB_THEME_SOCIOECONOMIC_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 183
+      },
+      {
+        "table": "water",
+        "source_layer": "GHSL_UCDB_THEME_WATER_GLOBE_R2024A",
+        "rows": 1925,
+        "columns": 28
+      }
+    ],
+    "reference_epoch": 2025,
+    "source_grid_resolution_m": 1000,
+    "selection": "GC_CNT_GAD_2025 = 'India'; verified GC_CNT_UNN_2025 also equals India"
+  },
+  "excluded_records": [],
+  "country_outline": null,
+  "geometry_processing": "India-labelled source centres retained whole. Native Mollweide topology repaired only within 0.01 m and 0.01 square metres, then reprojected to EPSG:4326. Statistics and source field names preserved."
+}

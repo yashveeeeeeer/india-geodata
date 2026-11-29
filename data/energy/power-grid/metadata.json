@@ -1,0 +1,129 @@
+{
+  "name": "energy-power-grid",
+  "title": "Power Lines & Substations",
+  "description": "Mapped power lines, cables and substation points and polygons across India, with voltage and operator tags where available. Dated CSV and GIS downloads.",
+  "category": "energy",
+  "level": "power-grid",
+  "dataset_kind": "versioned-geodata",
+  "guide_url": "/grid-urban/#energy-power-grid",
+  "guide_label": "Choose version & download",
+  "coverage": {
+    "spatial": "Mapped lines, cables and substations within India; community coverage is incomplete.",
+    "temporal": "See version and attribute dates",
+    "admin_level": null
+  },
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors / Geofabrik",
+      "url": "https://download.geofabrik.de/asia/india.html",
+      "authority": "OpenStreetMap contributors / Geofabrik"
+    }
+  ],
+  "license": {
+    "id": "ODbL-1.0",
+    "name": "ODbL-1.0",
+    "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+  },
+  "citation": "OpenStreetMap contributors, via dated Geofabrik India extracts. Derived power-grid database under ODbL 1.0. https://www.openstreetmap.org/copyright",
+  "formats": [
+    "CSV (WKT) · ZIP",
+    "GeoPackage · ZIP",
+    "GeoJSON · ZIP"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "grid-urban-2026-11-29"
+  },
+  "last_updated": "2026-11-27",
+  "checked_on": "2026-11-29",
+  "files": [
+    {
+      "filename": "osm-india-power-grid-2026-11-27.csv.zip",
+      "format": "CSV (WKT) · ZIP",
+      "size_bytes": 17211246,
+      "size": "16.4 MB",
+      "sha256": "fe171edb146d9e4545eac3203f5b471b7fdf3b81d33b89740d31f1354fc5657c",
+      "edition": "2026-11-27",
+      "storage": "release",
+      "release_tag": "grid-urban-2026-11-29",
+      "row_count": 63434,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    },
+    {
+      "filename": "osm-india-power-grid-2026-11-27.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 27647327,
+      "size": "26.4 MB",
+      "sha256": "39e2f8b82a69936f805e6d43a07a82185de0693160a54c313096b18fb33f2100",
+      "edition": "2026-11-27",
+      "storage": "release",
+      "release_tag": "grid-urban-2026-11-29",
+      "row_count": 63434,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    },
+    {
+      "filename": "osm-india-power-grid-2026-11-27.geojson.zip",
+      "format": "GeoJSON · ZIP",
+      "size_bytes": 18390898,
+      "size": "17.5 MB",
+      "sha256": "a6927bd1d6a1d9697ef9cf0994cf19291745d70e617b321fc7c5bd1fa4b0fa8d",
+      "edition": "2026-11-27",
+      "storage": "release",
+      "release_tag": "grid-urban-2026-11-29",
+      "row_count": 63434,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    },
+    {
+      "filename": "osm-india-power-grid-2026-01-01.csv.zip",
+      "format": "CSV (WKT) · ZIP",
+      "size_bytes": 16560899,
+      "size": "15.8 MB",
+      "sha256": "8ceeb5cd436b692b52d6a665841bb8ad500929261fd054135a1be11a79e5db14",
+      "edition": "2026-01-01",
+      "storage": "release",
+      "release_tag": "grid-urban-2026-11-29",
+      "row_count": 58419,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    },
+    {
+      "filename": "osm-india-power-grid-2026-01-01.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 26552367,
+      "size": "25.3 MB",
+      "sha256": "3e7a70762bc4fe7ffec46d9035ed3a463d634413ea7077a4ce7e8ea3b4717115",
+      "edition": "2026-01-01",
+      "storage": "release",
+      "release_tag": "grid-urban-2026-11-29",
+      "row_count": 58419,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    },
+    {
+      "filename": "osm-india-power-grid-2026-01-01.geojson.zip",
+      "format": "GeoJSON · ZIP",
+      "size_bytes": 17683129,
+      "size": "16.9 MB",
+      "sha256": "2f92acda8aeec172a403cc1ed1b542a0e0e52586c9f3fe3128cf8596590f144c",
+      "edition": "2026-01-01",
+      "storage": "release",
+      "release_tag": "grid-urban-2026-11-29",
+      "row_count": 58419,
+      "coordinate_system": "EPSG:4326",
+      "derived": true
+    }
+  ],
+  "attributes": {
+    "feature_id": "OSM type/id, the unique CSV/GIS join key",
+    "power": "Original line, cable or substation tag",
+    "voltage": "Original OSM voltage tag; blank if unknown",
+    "tags_json": "All original source tags",
+    "source_aliases_json": "Original IDs and tags for verified duplicate substation footprints represented by this polygon",
+    "clipped_to_india": "Whether geometry was clipped to the repository country outline",
+    "geometry_wkt": "EPSG:4326 geometry in CSV"
+  }
+}

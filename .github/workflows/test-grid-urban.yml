@@ -1,0 +1,41 @@
+name: Check power-grid and urban-centre downloads
+on:
+  pull_request:
+    paths:
+      - 'scripts/*grid-urban.py'
+      - 'scripts/extract-power-grid.py'
+      - 'requirements-grid-urban.txt'
+      - 'data/energy/power-grid/**'
+      - 'data/urban/settlement-extents/**'
+      - 'docs/grid-urban/**'
+      - 'docs/_data/grid_urban_editions.json'
+      - 'docs/assets/js/grid-urban-downloads.js'
+      - 'tests/*grid*'
+      - '.github/workflows/test-grid-urban.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/*grid-urban.py'
+      - 'scripts/extract-power-grid.py'
+      - 'requirements-grid-urban.txt'
+      - 'data/energy/power-grid/**'
+      - 'data/urban/settlement-extents/**'
+      - 'docs/grid-urban/**'
+      - 'docs/_data/grid_urban_editions.json'
+      - 'docs/assets/js/grid-urban-downloads.js'
+      - 'tests/*grid*'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --test tests/grid-urban-downloads.test.js
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements-grid-urban.txt
+      - run: python -m unittest discover -s tests -p test_grid_urban.py
+      - run: python scripts/validate-metadata.py
