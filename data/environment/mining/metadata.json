@@ -1,0 +1,88 @@
+{
+  "name": "env-mining-footprints",
+  "title": "Mining Land Footprints (2019 imagery)",
+  "description": "1,204 India mining land polygons from Maus et al. v2. Historical imagery footprints, not current operating mines, legal leases or the PM GatiShakti layer.",
+  "category": "environment",
+  "level": "mining",
+  "coverage": {
+    "spatial": "India features assigned ISO3_CODE=IND by the source; incomplete mining coverage",
+    "temporal": "2019 imagery; published 2022",
+    "admin_level": null
+  },
+  "sources": [
+    {
+      "name": "Maus et al. (2022), Global-scale mining polygons (Version 2)",
+      "url": "https://doi.org/10.1594/PANGAEA.942325",
+      "authority": "Maus et al.; PANGAEA"
+    }
+  ],
+  "citation": "Maus, Victor; da Silva, Dieison M; Gutschlhofer, Jakob; da Rosa, Robson; Giljum, Stefan; Gass, Sidnei L B; Luckeneder, Sebastian; Lieber, Mirko; McCallum, Ian (2022): Global-scale mining polygons (Version 2) [dataset]. PANGAEA. https://doi.org/10.1594/PANGAEA.942325.",
+  "license": {
+    "id": "CC-BY-SA-4.0",
+    "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "formats": [
+    "gpkg",
+    "geojson"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": true,
+    "release_tag": null
+  },
+  "guide_url": "/mining/",
+  "guide_label": "Download mining footprints",
+  "dataset_kind": "imagery-based-mining-land-footprints",
+  "geographic_status": "Original source country selection; no boundary clipping",
+  "last_updated": "2022-03-14",
+  "checked_on": "2026-11-29",
+  "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/environment/mining/metadata.json",
+  "terms_summary": "Maus et al. (2022), PANGAEA. CC BY-SA 4.0 applies to the source and India subset. Credit the authors and source, identify changes, and share adaptations under the same terms. Changes: country selection and file packaging.",
+  "processing": {
+    "selection": "ISO3_CODE = 'IND'",
+    "source_id": "Original fid retained as FID primary key in GeoPackage and id/FID in GeoJSON",
+    "geometry_changes": "None",
+    "feature_count": 1204,
+    "publisher_area_km2": 2293.4084812351643,
+    "upstream_files": {
+      "global_mining_polygons_v2.gpkg": {
+        "url": "https://download.pangaea.de/dataset/942325/files/global_mining_polygons_v2.gpkg",
+        "bytes": 24657920,
+        "sha256": "6936e2743a21ba952b4de3e4b6f77099a0aa4479f7e2639d9d1b0787876a3ea1"
+      },
+      "global_mining_area_per_country_v2.csv": {
+        "url": "https://download.pangaea.de/dataset/942325/files/global_mining_area_per_country_v2.csv",
+        "bytes": 4934,
+        "sha256": "aab938005e61f62c9d182a8e5a69813530d405b134a808f92f5c1b626a912bbd"
+      }
+    }
+  },
+  "limitations": [
+    "2019 imagery, not current operational status.",
+    "Not the PM GatiShakti concession/auction layer.",
+    "No mine names, commodities, operators or lease status.",
+    "Incomplete inventory; original mapping search restricted to buffers around known mining coordinates.",
+    "Legal concession footprints, mineral occurrences and imagery land footprints are distinct."
+  ],
+  "files": [
+    {
+      "filename": "india_mining_polygons_maus_v2_2019.gpkg",
+      "format": "gpkg",
+      "size": "632 KB",
+      "storage": "repo",
+      "bytes": 647168,
+      "sha256": "d42f5d13ba7c5d79295169d21bde0628e4d4825d7a30ed46d0074b1f0f1e5bf0",
+      "description": "India subset, 2019 imagery; original IDs, attributes and coordinates retained."
+    },
+    {
+      "filename": "india_mining_polygons_maus_v2_2019.geojson",
+      "format": "geojson",
+      "size": "785 KB",
+      "storage": "repo",
+      "bytes": 803875,
+      "sha256": "6000598b63070de9820fdbb7c0d0628623c8438c9861b94d8f153d73f0bce202",
+      "description": "India subset, 2019 imagery; original IDs, attributes and coordinates retained."
+    }
+  ]
+}
