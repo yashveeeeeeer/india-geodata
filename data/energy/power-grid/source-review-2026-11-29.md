@@ -33,3 +33,5 @@ The 1,493 IDs absent from the extracted power dataset were checked against the f
 Reproduce the ID comparison by prefixing VEDAS `osm_id` with `way/` and comparing with `feature_id` from `extract-power-grid.py`. Scan only the remaining way IDs in the full dated PBF with pyosmium's `IdFilter` and retain their current tags. Original downloaded files remain in the local source cache; none is republished by this review.
 
 Remaining gaps: unmapped OSM assets, minor distribution infrastructure outside the selected scope, and the five unresolved open substation outlines. No national completeness percentage is asserted.
+
+Subsequent scope update on 2026-11-29: the 2026-11-27 v2 power edition includes verified OSM `power=minor_line` additions. The earlier comparison above describes the original edition. Unmapped assets, six overlapping minor-line candidates pending review, and five open substation outlines remain unresolved.

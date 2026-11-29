@@ -19,8 +19,8 @@ SPECS = {
         'credit': 'OpenStreetMap contributors / Geofabrik', 'license': 'ODbL-1.0',
         'source_url': 'https://download.geofabrik.de/asia/india.html',
         'license_url': 'https://opendatacommons.org/licenses/odbl/1-0/',
-        'note': 'Mapped lines, cables and substations within India; community coverage is incomplete.',
-        'description': 'Mapped power lines, cables and substation points and polygons across India, with voltage and operator tags where available. Dated CSV and GIS downloads.',
+        'note': 'Mapped power and minor distribution lines, cables and substations; OSM coverage is incomplete.',
+        'description': 'Mapped power lines, minor distribution lines, cables and substations across India, with voltage and operator tags where available. Dated CSV and GIS downloads.',
         'citation': 'OpenStreetMap contributors, via dated Geofabrik India extracts. Derived power-grid database under ODbL 1.0. https://www.openstreetmap.org/copyright',
     },
     'urban': {
@@ -65,6 +65,26 @@ def polygonal(geometry):
     return shapely.MultiPolygon(parts)
 
 
+def minor_line_overlaps(frame):
+    """Find shared line segments, not crossings or shared endpoints."""
+    minor = frame.loc[frame.power.eq('minor_line')].reset_index(drop=True)
+    lines = frame.loc[frame.power.isin(('line','cable','minor_line'))].reset_index(drop=True)
+    pairs = lines.sindex.query(minor.geometry, predicate='intersects')
+    result = {}
+    for left, right in zip(*pairs):
+        a, b = minor.iloc[left], lines.iloc[right]
+        if a.feature_id == b.feature_id:
+            continue
+        length = a.geometry.intersection(b.geometry).length
+        if length > 0:
+            result.setdefault(a.feature_id, []).append({
+                'feature_id': b.feature_id, 'power': b.power,
+                'exact_geometry': a.geometry.equals(b.geometry),
+                'fully_covered': b.geometry.covers(a.geometry),
+                'overlap_fraction': length / a.geometry.length})
+    return result
+
+
 def clean_power(frame, country):
     frame = frame.copy()
     shapely.prepare(country)
@@ -73,7 +93,7 @@ def clean_power(frame, country):
     for row in frame.to_dict('records'):
         geometry = row['geometry']
         identifier = row['feature_id']
-        allowed = ('LineString', 'MultiLineString') if row['power'] in ('line', 'cable') else ('Point', 'Polygon', 'MultiPolygon')
+        allowed = ('LineString', 'MultiLineString') if row['power'] in ('line', 'cable', 'minor_line') else ('Point', 'Polygon', 'MultiPolygon')
         if geometry is None or geometry.is_empty or not geometry.is_valid or geometry.geom_type not in allowed:
             excluded.append({'feature_id': identifier, 'reason': 'invalid_or_unsupported_geometry'})
             continue
@@ -99,7 +119,7 @@ def clean_power(frame, country):
             geometry = polygonal(geometry)
         if geometry.geom_type in ('LineString', 'MultiLineString'):
             geometry = shapely.MultiLineString([geometry]) if geometry.geom_type == 'LineString' else geometry
-            layer = 'power_lines'
+            layer = 'minor_distribution_lines' if row['power'] == 'minor_line' else 'power_lines'
         else:
             layer = 'substation_points' if geometry.geom_type == 'Point' else 'substation_polygons'
         row.update(geometry=geometry, layer=layer)
@@ -129,6 +149,16 @@ def clean_power(frame, country):
         excluded.append({'feature_id':duplicate_id,'reason':'verified_duplicate_substation_polygon',
                          'represented_by':primary_id,'original_tags':alias['tags']})
     result = result.drop(index=duplicate_indices).reset_index(drop=True)
+    # A shared segment can mean duplicate mapping or distinct circuits. Without
+    # independent evidence, withhold new minor-line candidates rather than
+    # change the existing records or invent a merged/trimmed physical asset.
+    minor_input = int(result.power.eq('minor_line').sum())
+    overlaps = minor_line_overlaps(result) if minor_input else {}
+    for identifier, matches in sorted(overlaps.items()):
+        row = result.loc[result.feature_id.eq(identifier)].iloc[0]
+        excluded.append({'feature_id': identifier, 'reason': 'minor_line_overlap_requires_review',
+                         'overlaps': matches, 'original_tags': json.loads(row.tags_json)})
+    result = result.loc[~result.feature_id.isin(overlaps)].reset_index(drop=True)
     # Identical physical shapes with different OSM IDs remain visible for review:
     # coincident circuits can carry different voltages or operators.
     report = {'input_features': len(frame), 'excluded_count': len(excluded),
@@ -139,6 +169,10 @@ def clean_power(frame, country):
               'clipped_features': int(result.clipped_to_india.sum()),
               'layer_counts': {k: int(v) for k, v in result.layer.value_counts().items()},
               'missing_voltage': int(result.voltage.eq('').sum())}
+    if minor_input:
+        assert not minor_line_overlaps(result), 'A new minor line still shares a mapped line segment'
+        report.update(minor_line_candidates_inside_india=minor_input, minor_overlap_candidates_withheld=len(overlaps),
+                      published_minor_lines=int(result.power.eq('minor_line').sum()), published_minor_shared_segment_pairs=0)
     assert len(frame) == len(result) + len(excluded)
     assert result.is_valid.all() and result.feature_id.is_unique
     return result, report, excluded
@@ -238,9 +272,17 @@ def zipped(path, files, extras):
             archive.writestr(name, value)
 
 
-def package(frame, tables, kind, version, date, source, report, excluded, extras, output, base, country_info=None):
-    spec = SPECS[kind]
+def package(frame, tables, kind, version, date, source, report, excluded, extras, output, base, country_info=None, edition_revision=1):
+    spec = dict(SPECS[kind])
+    with_minor = kind == 'power' and 'minor_line' in report.get('extraction', {}).get('selected_power_tags', [])
+    if kind == 'power' and not with_minor:
+        spec['note'] = 'Mapped lines, cables and substations within India; community coverage is incomplete.'
     stem = spec['prefix'] + '-' + (version.replace(' ', '-').replace('.', '_') + '-' if kind == 'urban' else '') + date
+    if edition_revision > 1:
+        stem += '-v'+str(edition_revision)
+    display_version = version + (' · ' + date if kind == 'urban' else '')
+    if kind == 'power' and edition_revision > 1:
+        display_version += f' · v{edition_revision}' + (' (minor lines included)' if with_minor else '')
     work = output / stem
     work.mkdir(parents=True, exist_ok=True)
     key = 'feature_id' if kind == 'power' else 'ID_UC_G0'
@@ -250,10 +292,16 @@ def package(frame, tables, kind, version, date, source, report, excluded, extras
                 'country_outline': country_info,
                 'geometry_processing': ('Source OSM geometry assembled, invalid shapes withheld, clipped to repository India outline.' if kind == 'power' else
                     'India-labelled source centres retained whole. Native Mollweide topology repaired only within 0.01 m and 0.01 square metres, then reprojected to EPSG:4326. Statistics and source field names preserved.')}
-    readme = f"# {spec['title']}\n\n{spec['note']}\n\nVersion: {version}. Snapshot: {date}. CRS: EPSG:4326.\n\n{spec['citation']}\n\nCredit: {spec['credit']}.\nReuse: {spec['license']} ({spec['license_url']}).\n\n"
+    if edition_revision > 1:
+        evidence['edition_revision'] = edition_revision
+    readme = f"# {spec['title']}\n\n{spec['note']}\n\nVersion: {display_version}. Source snapshot: {date}. CRS: EPSG:4326.\n\n{spec['citation']}\n\nCredit: {spec['credit']}.\nReuse: {spec['license']} ({spec['license_url']}).\n\n"
     if kind == 'power':
-        readme += ('OSM power=line and power=cable ways and power=substation nodes/areas are included. '
-                   'Minor distribution lines, towers, generators and power plants are outside this extract. '
+        readme += (('OSM power=line, power=cable and power=minor_line ways and power=substation nodes/areas are included. '
+                    'Minor lines are community-tagged distribution lines, usually overhead on poles; no voltage threshold is inferred. '
+                    'Minor-line candidates sharing a segment with existing linework or another minor line are withheld pending review; crossings and shared endpoints are retained. '
+                    'Towers, generators and power plants are outside this extract. ' if with_minor else
+                    'OSM power=line and power=cable ways and power=substation nodes/areas are included. '
+                    'Minor distribution lines, towers, generators and power plants are outside this extract. ')+
                    'Voltage is retained as tagged, including multiple values; missing voltage is blank. '
                    'Tags do not establish an authoritative transmission/distribution classification or operating status. '
                    'Non-area relations are not converted into invented substation polygons. '
@@ -262,6 +310,8 @@ def package(frame, tables, kind, version, date, source, report, excluded, extras
                    'source_date is the Geofabrik edition date; osm_updated_utc is an edit timestamp, not an observation date. '
                    'The boundary mask is a selection convention, not a statement on disputed borders.\n\n'
                    'Join formats using feature_id. The CSV has WKT geometry; the GeoPackage separates power_lines, substation_points and substation_polygons. '
+                   + ('Minor distribution lines use the minor_distribution_lines layer in GeoPackage and the layer/power fields in CSV and GeoJSON. '
+                      'Earlier editions remain available and do not contain minor distribution lines. ' if with_minor else '')+
                    'Keep OpenStreetMap attribution and the ODbL licence with redistributed or derived databases.\n')
     else:
         readme += ('These are model-derived 2025 urban-centre extents, not municipal or legal boundaries. '
@@ -319,7 +369,8 @@ def package(frame, tables, kind, version, date, source, report, excluded, extras
     zipped(geojson_zip, [(geojson, geojson.name)] + csv_files[1:], extras)
     write_json(output / (stem + '-provenance.json'), evidence)
     return {'id': stem, 'collection': spec['collection'], 'title': spec['title'],
-            'version': version + (' · ' + date if kind == 'urban' else ''), 'snapshot_date': date, 'coverage_note': spec['note'],
+            'version': display_version, 'snapshot_date': date, 'coverage_note': spec['note'],
+            **({'edition_revision': edition_revision} if edition_revision > 1 else {}),
             'source_url': spec['source_url'], 'credit': spec['credit'], 'license': spec['license'], 'license_url': spec['license_url'],
             'feature_count': len(frame), 'content_sha256': content_digest(frame, tables), 'validation': report,
             'downloads': [{'format': fmt, 'filename': path.name, 'url': base+'/'+path.name, 'bytes': path.stat().st_size, 'sha256': sha(path)}
@@ -341,7 +392,7 @@ def register(index, output, origin):
     for path in ['docs/grid-urban/editions.json', 'docs/_data/grid_urban_editions.json']:
         write_json(ROOT/path, index)
     for spec in SPECS.values():
-        entries = sorted([e for e in index['editions'] if e['collection'] == spec['collection']], key=lambda e: e['snapshot_date'], reverse=True)
+        entries = sorted([e for e in index['editions'] if e['collection'] == spec['collection']], key=lambda e: (e['snapshot_date'], e.get('edition_revision',1)), reverse=True)
         latest = entries[0]
         folder = ROOT / 'data' / spec['category'] / spec['folder']
         files = [{'filename': f['filename'], 'format': f['format'], 'size_bytes': f['bytes'],
@@ -358,7 +409,7 @@ def register(index, output, origin):
                     'citation':spec['citation'], 'formats':[f['format'] for f in latest['downloads']],
                     'coordinate_system':'EPSG:4326', 'storage':{'repo_files':False,'release_tag':files[0]['release_tag']},
                     'last_updated':latest['snapshot_date'], 'checked_on':index['checked_on'], 'files':files,
-                    'attributes': ({'feature_id':'OSM type/id, the unique CSV/GIS join key', 'power':'Original line, cable or substation tag',
+                    'attributes': ({'feature_id':'OSM type/id, the unique CSV/GIS join key', 'power':'Original line, cable, minor_line or substation tag; minor_line appears in v2 onward',
                                     'voltage':'Original OSM voltage tag; blank if unknown', 'tags_json':'All original source tags',
                                     'source_aliases_json':'Original IDs and tags for verified duplicate substation footprints represented by this polygon',
                                     'clipped_to_india':'Whether geometry was clipped to the repository country outline', 'geometry_wkt':'EPSG:4326 geometry in CSV'}
@@ -401,6 +452,8 @@ def main():
     parser.add_argument('--snapshot-date', required=True)
     parser.add_argument('--release-tag', required=True)
     parser.add_argument('--register', action='store_true')
+    parser.add_argument('--include-minor-lines', action='store_true', help='Publish power edition v2 with minor distribution lines')
+    parser.add_argument('--power-date', help='Build only this dated power extract from the source manifest')
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     manifest = read_json(args.sources/'sources.json')
@@ -416,7 +469,9 @@ def main():
     index_path = ROOT/'docs/grid-urban/editions.json'
     old = read_json(index_path)['editions'] if index_path.exists() else []
     additions = []
-    for source in manifest['sources']:
+    selected_sources = [s for s in manifest['sources'] if s['kind']=='power' and s['version']==args.power_date] if args.power_date else manifest['sources']
+    assert selected_sources, 'No source manifest entry matches the requested date'
+    for source in selected_sources:
         path = args.sources/source['file']
         assert sha(path) == source['sha256'] and path.stat().st_size == source['bytes']
         kind, version = source['kind'], source['version']
@@ -424,6 +479,7 @@ def main():
             date = version
             extraction = read_json(args.extracted/('power-'+date+'-extraction.json'))
             assert extraction['source_sha256'] == source['sha256']
+            assert ('minor_line' in extraction.get('selected_power_tags', [])) == args.include_minor_lines, 'Extraction scope does not match requested edition'
             frame, report, excluded = clean_power(gpd.read_parquet(args.extracted/('power-'+date+'.parquet')),country)
             report['extraction'] = {k:v for k,v in extraction.items() if k!='excluded_records'}
             excluded += extraction['excluded_records']
@@ -433,7 +489,8 @@ def main():
             frame, tables, report, extras = select_urban(path, args.output)
             excluded = []
         digest = content_digest(frame,tables)
-        prior = next((e for e in old if e['collection']==SPECS[kind]['collection'] and e['snapshot_date']==date), None)
+        revision_number = 2 if kind == 'power' and args.include_minor_lines else 1
+        prior = next((e for e in old if e['collection']==SPECS[kind]['collection'] and e['snapshot_date']==date and e.get('edition_revision',1)==revision_number and not e.get('layer')), None)
         if prior:
             assert prior['content_sha256']==digest and prior['validation']==report, 'Existing dated data changed'
             for f in prior['downloads']:
@@ -442,7 +499,7 @@ def main():
             additions.append(prior)
         else:
             additions.append(package(frame,tables,kind,version,date,source,report,excluded,extras,args.output,
-                                     origin+'/releases/download/'+args.release_tag,country_info if kind=='power' else None))
+                                     origin+'/releases/download/'+args.release_tag,country_info if kind=='power' else None, revision_number))
         print(kind,version,len(frame),'validated',flush=True)
     index = {'checked_on': args.snapshot_date, 'editions':retain_editions(old,additions)}
     write_json(args.output/'editions.json',index)

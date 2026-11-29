@@ -17,9 +17,9 @@
   "version": "2026-11-27",
   "snapshot_date": "2026-11-27",
   "validation": {
-    "input_features": 63478,
-    "excluded_count": 44,
-    "published_features": 63434,
+    "input_features": 65169,
+    "excluded_count": 51,
+    "published_features": 65118,
     "published_duplicate_ids": 0,
     "published_invalid_geometries": 0,
     "coincident_geometry_rows": 3,
@@ -28,27 +28,39 @@
     "layer_counts": {
       "power_lines": 46297,
       "substation_polygons": 16876,
+      "minor_distribution_lines": 1684,
       "substation_points": 261
     },
-    "missing_voltage": 10283,
+    "missing_voltage": 11384,
+    "minor_line_candidates_inside_india": 1690,
+    "minor_overlap_candidates_withheld": 6,
+    "published_minor_lines": 1684,
+    "published_minor_shared_segment_pairs": 0,
     "extraction": {
       "source_sha256": "faf4a1688f2a6af37e8e3b546b7574fedf73be4816f30a22eb8484b0db3e0687",
       "source_date": "2026-11-27",
-      "source_candidate_count": 63484,
-      "assembled_features": 63478,
+      "source_candidate_count": 65175,
+      "assembled_features": 65169,
       "unassembled_count": 6,
       "geometry_counts": {
         "Point": 261,
         "MultiPolygon": 16892,
-        "LineString": 46325
+        "LineString": 48016
       },
       "power_counts": {
         "substation": 17153,
         "line": 46064,
+        "minor_line": 1691,
         "cable": 261
       },
       "invalid_geometry_count": 0,
-      "subset_sha256": "638f29f9f2b16eaa23de0f27906dba9c02d63d8ed971115df4ae7c0faacde4d8"
+      "subset_sha256": "6281bef4fab009b6666ccf761eb8a29bcc08fb8cbe7f466c52e2d35d53dee56b",
+      "selected_power_tags": [
+        "line",
+        "cable",
+        "substation",
+        "minor_line"
+      ]
     }
   },
   "excluded_records": [
@@ -62,6 +74,10 @@
     },
     {
       "feature_id": "way/1043456897",
+      "reason": "outside_india_outline"
+    },
+    {
+      "feature_id": "way/1183713768",
       "reason": "outside_india_outline"
     },
     {
@@ -242,6 +258,112 @@
       }
     },
     {
+      "feature_id": "way/1162453936",
+      "reason": "minor_line_overlap_requires_review",
+      "overlaps": [
+        {
+          "feature_id": "way/1418986740",
+          "power": "line",
+          "exact_geometry": false,
+          "fully_covered": false,
+          "overlap_fraction": 0.9784425374290319
+        }
+      ],
+      "original_tags": {
+        "cables": "6",
+        "circuits": "2",
+        "frequency": "50",
+        "power": "minor_line"
+      }
+    },
+    {
+      "feature_id": "way/1287685544",
+      "reason": "minor_line_overlap_requires_review",
+      "overlaps": [
+        {
+          "feature_id": "way/1287685545",
+          "power": "minor_line",
+          "exact_geometry": false,
+          "fully_covered": false,
+          "overlap_fraction": 0.04911601117940366
+        }
+      ],
+      "original_tags": {
+        "cables": "3",
+        "power": "minor_line",
+        "voltage": "11000"
+      }
+    },
+    {
+      "feature_id": "way/1287685545",
+      "reason": "minor_line_overlap_requires_review",
+      "overlaps": [
+        {
+          "feature_id": "way/1287685544",
+          "power": "minor_line",
+          "exact_geometry": false,
+          "fully_covered": false,
+          "overlap_fraction": 0.0476630449585418
+        }
+      ],
+      "original_tags": {
+        "cables": "3",
+        "power": "minor_line",
+        "voltage": "11000"
+      }
+    },
+    {
+      "feature_id": "way/1527485751",
+      "reason": "minor_line_overlap_requires_review",
+      "overlaps": [
+        {
+          "feature_id": "way/1527485753",
+          "power": "line",
+          "exact_geometry": false,
+          "fully_covered": true,
+          "overlap_fraction": 1.0
+        }
+      ],
+      "original_tags": {
+        "operator": "Kerala State Electricity Board",
+        "operator:short": "KSEB",
+        "operator:wikidata": "Q6393422",
+        "power": "minor_line"
+      }
+    },
+    {
+      "feature_id": "way/440206060",
+      "reason": "minor_line_overlap_requires_review",
+      "overlaps": [
+        {
+          "feature_id": "way/1419093899",
+          "power": "line",
+          "exact_geometry": true,
+          "fully_covered": true,
+          "overlap_fraction": 1.0
+        }
+      ],
+      "original_tags": {
+        "power": "minor_line"
+      }
+    },
+    {
+      "feature_id": "way/440206061",
+      "reason": "minor_line_overlap_requires_review",
+      "overlaps": [
+        {
+          "feature_id": "way/1419093898",
+          "power": "line",
+          "exact_geometry": true,
+          "fully_covered": true,
+          "overlap_fraction": 1.0
+        }
+      ],
+      "original_tags": {
+        "power": "minor_line"
+      }
+    },
+    {
       "feature_id": "relation/5720660",
       "power": "line",
       "reason": "Route grouping omitted; member ways are exported separately when tagged as power lines or cables",
@@ -288,10 +410,11 @@
   ],
   "country_outline": {
     "path": "data/administrative/country/india-composite.geojson",
-    "revision": "fa623069bc9128184c72746b517b767f96772879",
+    "revision": "a682896a438cd18f35aec49e423daecf478c2065",
     "sha256": "5e44c39b18aa8fe57267d8018fa4ad4a10eaa3aa4cb7cb7382a1813ef8eb8c53",
-    "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/fa623069bc9128184c72746b517b767f96772879/data/administrative/country/README.md",
+    "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/a682896a438cd18f35aec49e423daecf478c2065/data/administrative/country/README.md",
     "license": "CC-BY-4.0"
   },
-  "geometry_processing": "Source OSM geometry assembled, invalid shapes withheld, clipped to repository India outline."
+  "geometry_processing": "Source OSM geometry assembled, invalid shapes withheld, clipped to repository India outline.",
+  "edition_revision": 2
 }

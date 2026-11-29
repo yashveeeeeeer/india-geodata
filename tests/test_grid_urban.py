@@ -65,6 +65,48 @@ class DataChecks(unittest.TestCase):
         self.assertEqual(result.iloc[0].voltage,'')
         self.assertEqual(report['input_features'],report['published_features']+len(excluded))
 
+    def test_minor_lines_keep_way_geometry_and_cannot_reuse_legacy_cache(self):
+        xml = '''<osm version="0.6">
+        <node id="1" lat="1" lon="1"/><node id="2" lat="1" lon="2"/><node id="3" lat="2" lon="2"/>
+        <node id="4" lat="0" lon="0"/><node id="5" lat="0" lon="1"/>
+        <way id="10"><nd ref="4"/><nd ref="5"/><tag k="power" v="line"/></way>
+        <way id="11"><nd ref="1"/><nd ref="2"/><nd ref="3"/><nd ref="1"/><tag k="power" v="minor_line"/><tag k="voltage" v="11000"/></way>
+        <relation id="20"><member type="way" ref="11" role=""/><tag k="type" v="route"/><tag k="power" v="minor_line"/></relation>
+        </osm>'''
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder);source=path/'source.osm';source.write_text(xml)
+            legacy,_=extract.extract(source,path/'legacy','2026-11-27')
+            self.assertEqual(legacy.feature_id.tolist(),['way/10'])
+            with self.assertRaisesRegex(AssertionError,'different power tags'):
+                extract.extract(source,path/'legacy','2026-11-27',True)
+            frame,report=extract.extract(source,path/'expanded','2026-11-27',True)
+            self.assertEqual(set(frame.feature_id),{'way/10','way/11'})
+            self.assertEqual(frame.set_index('feature_id').loc['way/11'].geometry.geom_type,'LineString')
+            self.assertEqual(report['unassembled_count'],1)
+            result,_,_=build.clean_power(frame,shapely.box(0,0,3,3))
+            self.assertEqual(result.set_index('feature_id').loc['way/11'].layer,'minor_distribution_lines')
+            self.assertEqual(result.set_index('feature_id').loc['way/11'].voltage,'11000')
+
+    def test_duplicate_source_ids_are_rejected(self):
+        frame=gpd.GeoDataFrame([{'feature_id':'way/1','power':'minor_line','voltage':'','geometry':shapely.LineString([(0,0),(1,1)])}]*2,crs=4326)
+        with self.assertRaisesRegex(AssertionError,'Duplicate OSM source IDs'):
+            build.clean_power(frame,shapely.box(-1,-1,2,2))
+
+    def test_minor_overlap_review_distinguishes_segments_from_crossings(self):
+        common={'voltage':'','tags_json':'{"power":"minor_line"}'}
+        frame=gpd.GeoDataFrame([
+            dict(common,feature_id='way/1',power='line',geometry=shapely.LineString([(0,1),(4,1)])),
+            dict(common,feature_id='way/2',power='minor_line',geometry=shapely.LineString([(4,1),(0,1)])),
+            dict(common,feature_id='way/3',power='minor_line',geometry=shapely.LineString([(1,1),(2,1),(2,2)])),
+            dict(common,feature_id='way/4',power='minor_line',geometry=shapely.LineString([(3,0),(3,2)])),
+            dict(common,feature_id='way/5',power='minor_line',geometry=shapely.LineString([(0,1),(0,2)])),
+        ],crs=4326)
+        result,report,excluded=build.clean_power(frame,shapely.box(-1,-1,5,3))
+        self.assertEqual(set(result.feature_id),{'way/1','way/4','way/5'})
+        self.assertEqual(report['minor_overlap_candidates_withheld'],2)
+        self.assertEqual(report['published_minor_shared_segment_pairs'],0)
+        self.assertEqual({e['feature_id'] for e in excluded},{'way/2','way/3'})
+
     def test_topology_repair_preserves_boundary_and_rejects_shape_changes(self):
         touching = shapely.Polygon([(0,0),(1,0),(1,1),(2,1),(2,2),(1,2),(1,1),(0,1),(0,0)])
         fixed = build.polygon_repair(touching)

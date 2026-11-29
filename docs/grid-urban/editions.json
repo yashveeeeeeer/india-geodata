@@ -361,6 +361,91 @@
           "sha256": "4e97c1352252cd4d73d34a56732401d285db0b5281f0387ae8795baec4dcaf49"
         }
       ]
+    },
+    {
+      "id": "osm-india-power-grid-2026-11-27-v2",
+      "collection": "energy-power-grid",
+      "title": "Power Lines & Substations",
+      "version": "2026-11-27 · v2 (minor lines included)",
+      "snapshot_date": "2026-11-27",
+      "coverage_note": "Mapped power and minor distribution lines, cables and substations; OSM coverage is incomplete.",
+      "edition_revision": 2,
+      "source_url": "https://download.geofabrik.de/asia/india.html",
+      "credit": "OpenStreetMap contributors / Geofabrik",
+      "license": "ODbL-1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "feature_count": 65118,
+      "content_sha256": "a6a5aabef19db74f3bfde052b260da7df8b9a5e5cecd41ea33073f6cfbb2ef8d",
+      "validation": {
+        "input_features": 65169,
+        "excluded_count": 51,
+        "published_features": 65118,
+        "published_duplicate_ids": 0,
+        "published_invalid_geometries": 0,
+        "coincident_geometry_rows": 3,
+        "duplicate_substation_polygons_removed": 2,
+        "clipped_features": 151,
+        "layer_counts": {
+          "power_lines": 46297,
+          "substation_polygons": 16876,
+          "minor_distribution_lines": 1684,
+          "substation_points": 261
+        },
+        "missing_voltage": 11384,
+        "minor_line_candidates_inside_india": 1690,
+        "minor_overlap_candidates_withheld": 6,
+        "published_minor_lines": 1684,
+        "published_minor_shared_segment_pairs": 0,
+        "extraction": {
+          "source_sha256": "faf4a1688f2a6af37e8e3b546b7574fedf73be4816f30a22eb8484b0db3e0687",
+          "source_date": "2026-11-27",
+          "source_candidate_count": 65175,
+          "assembled_features": 65169,
+          "unassembled_count": 6,
+          "geometry_counts": {
+            "Point": 261,
+            "MultiPolygon": 16892,
+            "LineString": 48016
+          },
+          "power_counts": {
+            "substation": 17153,
+            "line": 46064,
+            "minor_line": 1691,
+            "cable": 261
+          },
+          "invalid_geometry_count": 0,
+          "subset_sha256": "6281bef4fab009b6666ccf761eb8a29bcc08fb8cbe7f466c52e2d35d53dee56b",
+          "selected_power_tags": [
+            "line",
+            "cable",
+            "substation",
+            "minor_line"
+          ]
+        }
+      },
+      "downloads": [
+        {
+          "format": "CSV (WKT) · ZIP",
+          "filename": "osm-india-power-grid-2026-11-27-v2.csv.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/power-grid-2026-11-27-v2/osm-india-power-grid-2026-11-27-v2.csv.zip",
+          "bytes": 17346042,
+          "sha256": "d5f0377f80ad7cb7607d412df378f1dc0d4f979927e3231f076db214a01dddb3"
+        },
+        {
+          "format": "GeoPackage · ZIP",
+          "filename": "osm-india-power-grid-2026-11-27-v2.gpkg.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/power-grid-2026-11-27-v2/osm-india-power-grid-2026-11-27-v2.gpkg.zip",
+          "bytes": 27899467,
+          "sha256": "20e64962df0e5b3020df52a7bc5f05830334fa7885c2cc532142e53d9c621576"
+        },
+        {
+          "format": "GeoJSON · ZIP",
+          "filename": "osm-india-power-grid-2026-11-27-v2.geojson.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/power-grid-2026-11-27-v2/osm-india-power-grid-2026-11-27-v2.geojson.zip",
+          "bytes": 18543737,
+          "sha256": "c102be99b9d3a68ce63fa8f81a25a4c7b77714b3589f07dc877557f8d55bdb56"
+        }
+      ]
     }
   ]
 }

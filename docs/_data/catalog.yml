@@ -1815,8 +1815,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/electoral-results-tcpd-2026-11-28
 - name: energy-power-grid
   title: Power Lines & Substations
-  description: Mapped power lines, cables and substation points and polygons across
-    India, with voltage and operator tags where available. Dated CSV and GIS downloads.
+  description: Mapped power lines, minor distribution lines, cables and substations
+    across India, with voltage and operator tags where available. Dated CSV and GIS
+    downloads.
   category: energy
   level: power-grid
   formats:
@@ -1825,7 +1826,7 @@
   - GeoJSON · ZIP
   license_id: ODbL-1.0
   storage: release
-  release_tag: grid-urban-2026-11-29
+  release_tag: power-grid-2026-11-27-v2
   url: data/energy/power-grid
   guide_url: /grid-urban/#energy-power-grid
   guide_label: Choose version & download
@@ -1837,14 +1838,47 @@
   citation: OpenStreetMap contributors, via dated Geofabrik India extracts. Derived
     power-grid database under ODbL 1.0. https://www.openstreetmap.org/copyright
   coverage:
-    spatial: Mapped lines, cables and substations within India; community coverage
-      is incomplete.
+    spatial: Mapped power and minor distribution lines, cables and substations; OSM
+      coverage is incomplete.
     temporal: See version and attribute dates
     admin_level: null
   last_updated: '2026-11-27'
   checked_on: '2026-11-29'
   license_url: https://opendatacommons.org/licenses/odbl/1-0/
   files:
+  - name: osm-india-power-grid-2026-11-27-v2.csv.zip
+    format: CSV (WKT) · ZIP
+    size: 16.5 MB
+    storage: release
+    size_bytes: 17346042
+    sha256: d5f0377f80ad7cb7607d412df378f1dc0d4f979927e3231f076db214a01dddb3
+    row_count: 65118
+    edition: 2026-11-27 · v2 (minor lines included)
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/power-grid-2026-11-27-v2/osm-india-power-grid-2026-11-27-v2.csv.zip
+  - name: osm-india-power-grid-2026-11-27-v2.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 26.6 MB
+    storage: release
+    size_bytes: 27899467
+    sha256: 20e64962df0e5b3020df52a7bc5f05830334fa7885c2cc532142e53d9c621576
+    row_count: 65118
+    edition: 2026-11-27 · v2 (minor lines included)
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/power-grid-2026-11-27-v2/osm-india-power-grid-2026-11-27-v2.gpkg.zip
+  - name: osm-india-power-grid-2026-11-27-v2.geojson.zip
+    format: GeoJSON · ZIP
+    size: 17.7 MB
+    storage: release
+    size_bytes: 18543737
+    sha256: c102be99b9d3a68ce63fa8f81a25a4c7b77714b3589f07dc877557f8d55bdb56
+    row_count: 65118
+    edition: 2026-11-27 · v2 (minor lines included)
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/power-grid-2026-11-27-v2/osm-india-power-grid-2026-11-27-v2.geojson.zip
   - name: osm-india-power-grid-2026-11-27.csv.zip
     format: CSV (WKT) · ZIP
     size: 16.4 MB
@@ -1911,7 +1945,7 @@
     coordinate_system: EPSG:4326
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/osm-india-power-grid-2026-01-01.geojson.zip
-  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/grid-urban-2026-11-29
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/power-grid-2026-11-27-v2
 - name: energy-power-plants
   title: Power Plants
   description: Point locations of power plants across India -- coal, diesel, and hydroelectric
