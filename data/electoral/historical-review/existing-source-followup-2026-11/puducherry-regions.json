@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-29",
+  "scope": "Independent bounded placement and component screen of DataMeet PONDICHERRY PC against official coastal maps for Puducherry, Karaikal and Mahe. Yanam excluded for separate review.",
+  "disposition": "NO-GO for claiming the complete historical PC independently verified or publishing a newly corrected boundary from these checks alone.",
+  "sources": {
+    "official_index": "https://dste.py.gov.in/pczma/Map.html",
+    "official_pdf_hashes": "source-receipts.json",
+    "datameet": "DataMeet india_pc_2019.shp, PC_NAME=PONDICHERRY",
+    "soi": "SOI_Districts.parquet; original district records"
+  },
+  "map_dates": "Sheets state Mapped During 2017-18 and PREPARED AS PER COASTAL REGULATION ZONE NOTIFICATION, 2011. The notification year is not a 2011 observation date. These maps do not independently establish a 2004 shoreline or historical jurisdiction.",
+  "registration": {
+    "method": "WGS1984 UTM, zone43N for Mahe and zone44N for Puducherry/Karaikal inferred from longitude. Four manually inspected yellow graticule intersections per map, three fitted and fourth held out. No boundary shape used to fit registration. Pixel coordinates refer to 72dpi full-page renders.",
+    "holdout_error_m": {
+      "Mahe": 11.943992531027742,
+      "Puducherry_1": 8.775190322167193,
+      "Puducherry_2": 12.904306313071256,
+      "Puducherry_3": 12.901911728468669,
+      "Karaikal_1": 0.6467926964538653,
+      "Karaikal_2": 0.6396536532356808,
+      "Karaikal_3": 8.768169307947492
+    },
+    "warning": "Held-out grid points test registration consistency, not source map positional accuracy. Selected district boundary checkpoints are only a small sample; their 20m reading uncertainty excludes cartographic generalization and historical change."
+  },
+  "regions": [
+    {
+      "region": "PUDUCHERRY",
+      "datameet_parts": 12,
+      "soi_parts": 14,
+      "datameet_area_sq_km": 298.4288351139084,
+      "soi_area_sq_km": 298.4426616146981,
+      "iou": 0.9859081166481239,
+      "wholly_outside_sheet_frame_part_indices": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        11,
+        14,
+        15
+      ],
+      "maximum_frame_coverage_fraction": 0.4358096317597706
+    },
+    {
+      "region": "KARAIKAL",
+      "datameet_parts": 4,
+      "soi_parts": 5,
+      "datameet_area_sq_km": 161.0311230891469,
+      "soi_area_sq_km": 158.70459456510076,
+      "iou": 0.9798188533679488,
+      "wholly_outside_sheet_frame_part_indices": [
+        17,
+        18
+      ],
+      "maximum_frame_coverage_fraction": 0.9182109683799784
+    },
+    {
+      "region": "MAHE",
+      "datameet_parts": 2,
+      "soi_parts": 2,
+      "datameet_area_sq_km": 8.848873585012491,
+      "soi_area_sq_km": 8.96687033081647,
+      "iou": 0.9515329503643688,
+      "wholly_outside_sheet_frame_part_indices": [],
+      "maximum_frame_coverage_fraction": 0.8445302622685964
+    }
+  ],
+  "concrete_findings": [
+    {
+      "region": "PUDUCHERRY",
+      "finding": "DataMeet omits a detached small region shown by both SOI component5 and the official Puducherry_2 grey district outline.",
+      "soi_part_index": 5,
+      "bounds": [
+        79.7912494,
+        11.8834849,
+        79.7933218,
+        11.8849994
+      ],
+      "soi_area_sq_km": 0.024004702,
+      "overlap_with_datameet": 0,
+      "status": "Confirmed omission relative to these modern references; historical membership still requires dated administrative corroboration before adding."
+    },
+    {
+      "region": "PUDUCHERRY",
+      "finding": "SOI component7 also has zero DataMeet intersection, but the official coastal map does not draw this component.",
+      "soi_part_index": 7,
+      "bounds": [
+        79.7890209,
+        11.8945482,
+        79.7909943,
+        11.89584
+      ],
+      "soi_area_sq_km": 0.0179017025,
+      "status": "Conflicting/incomplete references; do not add solely from SOI."
+    },
+    {
+      "region": "PUDUCHERRY",
+      "finding": "Eight of twelve DataMeet parts are wholly west of79.75E and outside these detailed sheet frames. Most of the region cannot be independently verified with these coastal sheets. Index maps are insufficient for precise enclave validation.",
+      "part_indices": [
+        3,
+        5,
+        6,
+        9,
+        10,
+        11,
+        14,
+        15
+      ]
+    },
+    {
+      "region": "KARAIKAL",
+      "finding": "SOI has five parts versus four DataMeet parts. Three small SOI parts overlap DataMeet only partly (about49.6%,73.6%,41.6%); one appears attached to the DataMeet main part. Their westward locations are outside the detailed coastal sheet frames. Count difference alone is not proof that an entire region is omitted."
+    },
+    {
+      "region": "MAHE",
+      "finding": "Both sources contain two parts. Northern part extends to11.7628N beyond the official sheet northern boundary11.75N. Reviewed inland corners differ from the official grey outline by about65-142m in DataMeet and52-134m in SOI; this exceeds grid registration residual but may involve source generalization. No whole-component omission established."
+    },
+    {
+      "region": "ALL",
+      "finding": "Covered coast and inland outlines are broadly placed correctly; no gross CRS displacement found in this bounded screen. Coastal differences cannot automatically be treated as errors in historical geometry because the source map is2017-18."
+    }
+  ],
+  "required_next_work": [
+    "Obtain a dated administrative/cadastral source for Puducherry inland enclave completeness and identities, particularly the two small SOI components.",
+    "Verify Karaikal western detached/attached small components and western extent outside79.75E using a full-region official reference.",
+    "Verify Mahe northern portion beyond11.75N and reconcile its selected65-142m outline discrepancies.",
+    "Separate unchanged electoral jurisdiction evidence from physical shoreline observation year; explicitly label any fixed later research geometry.",
+    "Do not regenerate nightlights until an accepted geometry change is recorded; keep existing geometry and panels untouched meanwhile."
+  ]
+}

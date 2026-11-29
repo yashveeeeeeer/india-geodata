@@ -1,0 +1,170 @@
+{
+  "checked_on": "2026-11-29",
+  "reference_roster": 2004,
+  "covered_identities": 525,
+  "unverified_identities": 18,
+  "new_accepted_boundaries": 0,
+  "new_nightlights_panels": 0,
+  "geometry_area_crs": "EPSG:6933",
+  "ipums": {
+    "rows": 590,
+    "valid": 586,
+    "mahe_area_km2": 139.00585188172585,
+    "mahe_vs_soi_intersection_over_union": 0.0,
+    "soi_mahe_area_km2": 8.973280141111534,
+    "decision": "Not accepted as a whole-PC replacement",
+    "missing": 1,
+    "invalid": 3
+  },
+  "geodoi_geometry": [
+    {
+      "source": "LakshadweepArchipelagoshp",
+      "count": 28,
+      "named_count": 24,
+      "crs": "EPSG:4326",
+      "valid_count": 28,
+      "empty_count": 0,
+      "bounds": [
+        72.08696100000004,
+        8.265754000000111,
+        73.70276854300003,
+        11.705524293000028
+      ],
+      "area_equal_area_km2": 31.09305852289918,
+      "supplied_area_km2": 31.093060803486203,
+      "overlap_km2": -1.1175870895385742e-14
+    },
+    {
+      "source": "KiltanAtollshp",
+      "count": 1,
+      "named_count": 1,
+      "crs": "EPSG:4326",
+      "valid_count": 1,
+      "empty_count": 0,
+      "bounds": [
+        72.99742900000005,
+        11.468174000000062,
+        73.01109900000002,
+        11.497295000000094
+      ],
+      "area_equal_area_km2": 1.7488457727870768,
+      "supplied_area_km2": 1.74884590153,
+      "overlap_km2": 0.0
+    },
+    {
+      "source": "AndamanNicobarIslandsshp",
+      "count": 211,
+      "named_count": 81,
+      "crs": "EPSG:4326",
+      "valid_count": 211,
+      "empty_count": 0,
+      "bounds": [
+        92.19888087700005,
+        6.756381000000019,
+        94.27734481100008,
+        13.676906000000013
+      ],
+      "area_equal_area_km2": 7361.320908730512,
+      "supplied_area_km2": 7361.320919001916,
+      "overlap_km2": -1.049041748046875e-11
+    }
+  ],
+  "ncscm_lakshadweep_comparisons": [
+    {
+      "island": "Agatti",
+      "reference": "cached NCSCM high tide closed outlines",
+      "official_area_km2": 2.8569590766622657,
+      "geodoi_area_km2": 3.1075519833160397,
+      "intersection_over_union": 0.874667781970206,
+      "centroid_separation_m": 84.07567760460863,
+      "symmetric_difference_km2": 0.39876153407015225,
+      "note": "Reference can contain multiple land components; differing dates and shoreline definition unresolved."
+    },
+    {
+      "island": "Amini",
+      "reference": "cached NCSCM high tide closed outlines",
+      "official_area_km2": 2.573065967113934,
+      "geodoi_area_km2": 2.685374919316582,
+      "intersection_over_union": 0.9549347242664894,
+      "centroid_separation_m": 19.15832762183845,
+      "symmetric_difference_km2": 0.12121790335698883,
+      "note": "Reference can contain multiple land components; differing dates and shoreline definition unresolved."
+    },
+    {
+      "island": "Androth",
+      "reference": "cached NCSCM high tide closed outlines",
+      "official_area_km2": 4.8440860686237555,
+      "geodoi_area_km2": 4.973698050023546,
+      "intersection_over_union": 0.9731157714253098,
+      "centroid_separation_m": 10.590753444660235,
+      "symmetric_difference_km2": 0.13376992681580918,
+      "note": "Reference can contain multiple land components; differing dates and shoreline definition unresolved."
+    },
+    {
+      "island": "Bitra",
+      "reference": "cached NCSCM high tide closed outlines",
+      "official_area_km2": 0.12374495667433322,
+      "geodoi_area_km2": 0.17385313791238508,
+      "intersection_over_union": 0.7033356395465742,
+      "centroid_separation_m": 29.586977090099627,
+      "symmetric_difference_km2": 0.051831680352927664,
+      "note": "Reference can contain multiple land components; differing dates and shoreline definition unresolved."
+    },
+    {
+      "island": "Chetlat",
+      "reference": "cached NCSCM high tide closed outlines",
+      "official_area_km2": 1.077839264610605,
+      "geodoi_area_km2": 1.1804500294084785,
+      "intersection_over_union": 0.9108158089881886,
+      "centroid_separation_m": 13.368862472629688,
+      "symmetric_difference_km2": 0.10540194549906495,
+      "note": "Reference can contain multiple land components; differing dates and shoreline definition unresolved."
+    },
+    {
+      "island": "Kadmat",
+      "reference": "cached NCSCM high tide closed outlines",
+      "official_area_km2": 3.14123658041645,
+      "geodoi_area_km2": 3.4465033255757365,
+      "intersection_over_union": 0.8193095649424031,
+      "centroid_separation_m": 128.02581940216038,
+      "symmetric_difference_km2": 0.6542820488594004,
+      "note": "Reference can contain multiple land components; differing dates and shoreline definition unresolved."
+    },
+    {
+      "island": "Kalpeni",
+      "reference": "cached NCSCM high tide closed outlines",
+      "official_area_km2": 2.327761736441717,
+      "geodoi_area_km2": 2.492410294886791,
+      "intersection_over_union": 0.9327756251941834,
+      "centroid_separation_m": 85.57275227874801,
+      "symmetric_difference_km2": 0.1676516648071797,
+      "note": "Reference can contain multiple land components; differing dates and shoreline definition unresolved."
+    },
+    {
+      "island": "Kavaratti",
+      "reference": "cached NCSCM high tide closed outlines",
+      "official_area_km2": 3.6314899441552,
+      "geodoi_area_km2": 3.7858437860801732,
+      "intersection_over_union": 0.9581387014983007,
+      "centroid_separation_m": 17.75158781650297,
+      "symmetric_difference_km2": 0.1585685534587087,
+      "note": "Reference can contain multiple land components; differing dates and shoreline definition unresolved."
+    },
+    {
+      "island": "Minicoy",
+      "reference": "cached NCSCM high tide closed outlines",
+      "official_area_km2": 4.504049521100346,
+      "geodoi_area_km2": 4.705405097339977,
+      "intersection_over_union": 0.9494160025348062,
+      "centroid_separation_m": 39.129396369103056,
+      "symmetric_difference_km2": 0.23896953162858114,
+      "note": "Reference can contain multiple land components; differing dates and shoreline definition unresolved."
+    }
+  ],
+  "limits": [
+    "Map registration residuals are not boundary positional accuracy.",
+    "Point inclusion does not establish complete island coverage.",
+    "No source imagery date or exact 2004 shoreline is established.",
+    "Source download access does not by itself establish permission to mirror."
+  ]
+}

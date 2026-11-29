@@ -1,0 +1,352 @@
+[
+  {
+    "label": "north_mainland_1",
+    "pdf_xy": [
+      250,
+      473
+    ],
+    "kind": "boundary",
+    "lon": 82.25922285202361,
+    "lat": 16.720053198755128,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 1235.6,
+        "contains": true
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 86.4,
+        "contains": false
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 56.0,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "north_mainland_2",
+    "pdf_xy": [
+      350,
+      455
+    ],
+    "kind": "boundary",
+    "lon": 82.26750392233566,
+    "lat": 16.721438845209526,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 1103.9,
+        "contains": true
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 142.3,
+        "contains": false
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 33.0,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "north_mainland_3",
+    "pdf_xy": [
+      460,
+      381
+    ],
+    "kind": "boundary",
+    "lon": 82.27664192221548,
+    "lat": 16.727282922120438,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 569.4,
+        "contains": true
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 576.7,
+        "contains": false
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 22.9,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "southwest_island_NW",
+    "pdf_xy": [
+      212,
+      636
+    ],
+    "kind": "boundary",
+    "lon": 82.25599474378106,
+    "lat": 16.70707900310823,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 412.2,
+        "contains": true
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 1341.0,
+        "contains": true
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 398.1,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "southwest_island_E",
+    "pdf_xy": [
+      365.5,
+      674
+    ],
+    "kind": "boundary",
+    "lon": 82.26867082537274,
+    "lat": 16.703974728006564,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 167.7,
+        "contains": true
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 1354.5,
+        "contains": true
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 883.4,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "southwest_island_SE",
+    "pdf_xy": [
+      379,
+      738.5
+    ],
+    "kind": "boundary",
+    "lon": 82.26975346307995,
+    "lat": 16.69882677683952,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 409.0,
+        "contains": false
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 773.5,
+        "contains": true
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 317.5,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "southwest_island_inside",
+    "pdf_xy": [
+      300,
+      680
+    ],
+    "kind": "interior",
+    "lon": 82.26325024062216,
+    "lat": 16.703528685652184,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 162.2,
+        "contains": true
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 1435.6,
+        "contains": true
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 591.2,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "southwest_island_southern_tail",
+    "pdf_xy": [
+      340,
+      729
+    ],
+    "kind": "interior",
+    "lon": 82.2665328831507,
+    "lat": 16.699603234295942,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 297.4,
+        "contains": false
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 934.0,
+        "contains": true
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 460.4,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "main_island_eastern_line_1",
+    "pdf_xy": [
+      865,
+      355
+    ],
+    "kind": "boundary",
+    "lon": 82.31015691955193,
+    "lat": 16.729151404571038,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 180.8,
+        "contains": false
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 883.5,
+        "contains": false
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 385.3,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "main_island_eastern_line_2",
+    "pdf_xy": [
+      857.5,
+      405.5
+    ],
+    "kind": "boundary",
+    "lon": 82.3095090855212,
+    "lat": 16.725129950810096,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 274.1,
+        "contains": false
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 744.0,
+        "contains": false
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 318.9,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "main_island_eastern_line_3",
+    "pdf_xy": [
+      834,
+      464
+    ],
+    "kind": "boundary",
+    "lon": 82.30753350437763,
+    "lat": 16.720478971253918,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 338.0,
+        "contains": false
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 561.7,
+        "contains": false
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 347.7,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "main_island_southern_line",
+    "pdf_xy": [
+      772.5,
+      529
+    ],
+    "kind": "boundary",
+    "lon": 82.3024114238395,
+    "lat": 16.71532913967881,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 221.1,
+        "contains": false
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 250.5,
+        "contains": false
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 429.8,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "southern_mainland_water_line",
+    "pdf_xy": [
+      550,
+      665
+    ],
+    "kind": "boundary",
+    "lon": 82.28393537070443,
+    "lat": 16.704600598103003,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 72.8,
+        "contains": false
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 598.9,
+        "contains": true
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 368.1,
+        "contains": true
+      }
+    }
+  },
+  {
+    "label": "main_island_east_interior",
+    "pdf_xy": [
+      840,
+      410
+    ],
+    "kind": "interior",
+    "lon": 82.30805909925263,
+    "lat": 16.724780181106055,
+    "note": "Manual point initially picked from the 2023 raster; independently located on the approved 2011-framework scan. The solid grey outline is District Boundary in that scan. Interior samples are within that mapped outline. Allow roughly 20-40 m picking/map-line ambiguity; this does not establish 2004 applicability.",
+    "candidate": {
+      "SOI": {
+        "distance_to_boundary_m": 157.4,
+        "contains": false
+      },
+      "IPUMS": {
+        "distance_to_boundary_m": 585.2,
+        "contains": false
+      },
+      "DataMeet": {
+        "distance_to_boundary_m": 445.2,
+        "contains": true
+      }
+    }
+  }
+]
