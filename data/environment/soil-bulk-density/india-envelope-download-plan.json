@@ -1,0 +1,394 @@
+{
+  "source": "ISRIC SoilGrids 2.0 bdod (rolling latest URL; source hashes below)",
+  "created_at": "2026-11-29T00:33:02.155947+00:00",
+  "license": "CC-BY-4.0",
+  "depths": [
+    "0-5cm",
+    "5-15cm",
+    "15-30cm",
+    "30-60cm",
+    "60-100cm",
+    "100-200cm"
+  ],
+  "statistics": [
+    "mean",
+    "median",
+    "q05",
+    "q95"
+  ],
+  "source_units": "cg/cm3",
+  "csv_units": "g/cm3 (numerically equal to kg/dm3)",
+  "conversion_divisor": 100,
+  "sampling": "Containing native 250 m grid cell; no interpolation",
+  "bbox_wgs84": [
+    68.0,
+    6.0,
+    98.0,
+    38.0
+  ],
+  "country_mask_applied": false,
+  "outputs": [
+    {
+      "layer": "bdod_0-5cm_mean",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_0-5cm_Q0.5",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_0-5cm_Q0.05",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_0-5cm_Q0.95",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_5-15cm_mean",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_5-15cm_Q0.5",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_5-15cm_Q0.05",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_5-15cm_Q0.95",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_15-30cm_mean",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_15-30cm_Q0.5",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_15-30cm_Q0.05",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_15-30cm_Q0.95",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_30-60cm_mean",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_30-60cm_Q0.5",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_30-60cm_Q0.05",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_30-60cm_Q0.95",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_60-100cm_mean",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_60-100cm_Q0.5",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_60-100cm_Q0.05",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_60-100cm_Q0.95",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_100-200cm_mean",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_100-200cm_Q0.5",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_100-200cm_Q0.05",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    },
+    {
+      "layer": "bdod_100-200cm_Q0.95",
+      "source_tiles": 490,
+      "width": 16781,
+      "height": 14250,
+      "uncompressed_output_bytes": 478258500
+    }
+  ],
+  "sources": {
+    "bdod_0-5cm_mean.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_0-5cm_mean.vrt",
+      "retrieved_at": "2026-11-29T00:25:52.132963+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:21:08 GMT",
+      "etag": "\"10770602262-1591111268-3511543\"",
+      "sha256": "2f5e0479814740b347e08abfdeef888c0d3d9f1015e82baab2684294d2599b53",
+      "bytes": 3511543
+    },
+    "bdod_0-5cm_Q0.5.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_0-5cm_Q0.5.vrt",
+      "retrieved_at": "2026-11-29T00:26:06.129180+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:24:07 GMT",
+      "etag": "\"10768702085-1591111447-3511543\"",
+      "sha256": "9a13f440b5a8cfc961812ec74ddfdc4274c80468857658c5c1d4368b173dfe33",
+      "bytes": 3511543
+    },
+    "bdod_0-5cm_Q0.05.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_0-5cm_Q0.05.vrt",
+      "retrieved_at": "2026-11-29T00:26:43.094146+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:24:40 GMT",
+      "etag": "\"10770896699-1591111480-3519224\"",
+      "sha256": "d0e3f1f2f2f2a1200d9a8501219156c10ec7bde3b6f754c09eb2edaeb65abe0b",
+      "bytes": 3519224
+    },
+    "bdod_0-5cm_Q0.95.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_0-5cm_Q0.95.vrt",
+      "retrieved_at": "2026-11-29T00:26:56.974362+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:26:36 GMT",
+      "etag": "\"10771435827-1591111596-3519224\"",
+      "sha256": "6bbcac5aad4c0d99855eefbcf31c1fdd092998064ea037618a2582bc1205934b",
+      "bytes": 3519224
+    },
+    "bdod_5-15cm_mean.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_5-15cm_mean.vrt",
+      "retrieved_at": "2026-11-29T00:27:10.886799+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:25:06 GMT",
+      "etag": "\"10770761103-1591111506-3519224\"",
+      "sha256": "f0f5d57305acaab3eff3443e0f38a22aa94894a076f01ea35f8f9b40ccc7b2bd",
+      "bytes": 3519224
+    },
+    "bdod_5-15cm_Q0.5.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_5-15cm_Q0.5.vrt",
+      "retrieved_at": "2026-11-29T00:27:28.159299+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:24:41 GMT",
+      "etag": "\"10770803500-1591111481-3519224\"",
+      "sha256": "bdfa3041d1fd44ca51198cbfd9c72cc175aaed8aeb8b1437780ed72259a23e8d",
+      "bytes": 3519224
+    },
+    "bdod_5-15cm_Q0.05.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_5-15cm_Q0.05.vrt",
+      "retrieved_at": "2026-11-29T00:27:41.965909+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:24:52 GMT",
+      "etag": "\"10771502671-1591111492-3526905\"",
+      "sha256": "956337b27027bf210952e6a98a45ae74801a70cd00b983f0a81f39baa90ad5cd",
+      "bytes": 3526905
+    },
+    "bdod_5-15cm_Q0.95.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_5-15cm_Q0.95.vrt",
+      "retrieved_at": "2026-11-29T00:27:55.774216+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:21:33 GMT",
+      "etag": "\"10771075882-1591111293-3526905\"",
+      "sha256": "52550ff137a71dfd42f848bffcee67fe3d444c6ae4d89ab8d94402933b8ce5f4",
+      "bytes": 3526905
+    },
+    "bdod_15-30cm_mean.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_15-30cm_mean.vrt",
+      "retrieved_at": "2026-11-29T00:28:09.735861+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:26:00 GMT",
+      "etag": "\"10771075874-1591111560-3526905\"",
+      "sha256": "4e405434d5d02981e474cb5e9674438ed8a3736edf77b184bd619664333a4203",
+      "bytes": 3526905
+    },
+    "bdod_15-30cm_Q0.5.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_15-30cm_Q0.5.vrt",
+      "retrieved_at": "2026-11-29T00:28:23.702992+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:22:04 GMT",
+      "etag": "\"10770761101-1591111324-3526905\"",
+      "sha256": "746d9c6d108c5569ba1aa1086a00a7ec8625812dbd6644a8f2a2a2352096c2e9",
+      "bytes": 3526905
+    },
+    "bdod_15-30cm_Q0.05.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_15-30cm_Q0.05.vrt",
+      "retrieved_at": "2026-11-29T00:28:40.007490+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:23:21 GMT",
+      "etag": "\"10771316063-1591111401-3534586\"",
+      "sha256": "cbba4f553592dfc12f308768f7cf4c74f707ad4caa71fccb09953bc09d0be46c",
+      "bytes": 3534586
+    },
+    "bdod_15-30cm_Q0.95.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_15-30cm_Q0.95.vrt",
+      "retrieved_at": "2026-11-29T00:28:54.062801+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:20:54 GMT",
+      "etag": "\"10771316065-1591111254-3534586\"",
+      "sha256": "0ef1d94a842e67ee9c2ccaac3f21dc93da145f843894bb9fed16326609bb00d6",
+      "bytes": 3534586
+    },
+    "bdod_30-60cm_mean.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_30-60cm_mean.vrt",
+      "retrieved_at": "2026-11-29T00:29:08.191176+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:25:05 GMT",
+      "etag": "\"10770287487-1591111505-3526905\"",
+      "sha256": "0a1795d46265c1a27a1b408e0895cca2852bfb465f2d057b185c7b22d903da1e",
+      "bytes": 3526905
+    },
+    "bdod_30-60cm_Q0.5.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_30-60cm_Q0.5.vrt",
+      "retrieved_at": "2026-11-29T00:29:22.287749+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:27:01 GMT",
+      "etag": "\"10771435830-1591111621-3526905\"",
+      "sha256": "472bc96790436919726799964a38ec28fb5f9bf1800f265a6af12ab7587f935d",
+      "bytes": 3526905
+    },
+    "bdod_30-60cm_Q0.05.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_30-60cm_Q0.05.vrt",
+      "retrieved_at": "2026-11-29T00:29:43.905422+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:22:23 GMT",
+      "etag": "\"10770761102-1591111343-3534586\"",
+      "sha256": "66c5317bace913af735141b30122813ae6308dccf3b630a8259550f8d1af7131",
+      "bytes": 3534586
+    },
+    "bdod_30-60cm_Q0.95.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_30-60cm_Q0.95.vrt",
+      "retrieved_at": "2026-11-29T00:29:58.205292+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:25:48 GMT",
+      "etag": "\"10771116254-1591111548-3534586\"",
+      "sha256": "4ea37a68aa9ee658684add7b09dfdbfcab999374b5da3b525be0ed6ad0c21b55",
+      "bytes": 3534586
+    },
+    "bdod_60-100cm_mean.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_60-100cm_mean.vrt",
+      "retrieved_at": "2026-11-29T00:30:13.253281+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:26:37 GMT",
+      "etag": "\"10770287491-1591111597-3534586\"",
+      "sha256": "acdbd6f70172de20d09e7c0675640a05d91a0717b3fd02bdd74e119f621aa1e3",
+      "bytes": 3534586
+    },
+    "bdod_60-100cm_Q0.5.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_60-100cm_Q0.5.vrt",
+      "retrieved_at": "2026-11-29T00:30:32.575645+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:26:37 GMT",
+      "etag": "\"10771502674-1591111597-3534586\"",
+      "sha256": "e2d602d9f1f0756e5f046048402c595338785f72d768dd1761237e167a0e87a3",
+      "bytes": 3534586
+    },
+    "bdod_60-100cm_Q0.05.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_60-100cm_Q0.05.vrt",
+      "retrieved_at": "2026-11-29T00:30:49.075140+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:26:36 GMT",
+      "etag": "\"10771075886-1591111596-3542267\"",
+      "sha256": "ab76aee8a6b9a9cbec33ddc0cc01c6e62fc3b0cc240f0e3ae86a0a6e642a3017",
+      "bytes": 3542267
+    },
+    "bdod_60-100cm_Q0.95.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_60-100cm_Q0.95.vrt",
+      "retrieved_at": "2026-11-29T00:31:05.981020+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:24:52 GMT",
+      "etag": "\"10770602266-1591111492-3542267\"",
+      "sha256": "e4adf72e45990e371c52720b7612adfe61876bcf08c41b92ba7de6d487a4199a",
+      "bytes": 3542267
+    },
+    "bdod_100-200cm_mean.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_100-200cm_mean.vrt",
+      "retrieved_at": "2026-11-29T00:31:20.051252+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:24:51 GMT",
+      "etag": "\"10770896703-1591111491-3541805\"",
+      "sha256": "dac7a229dc90ed0652cbee7b6d1b664a7bb1291127faaa5200baad22427181bc",
+      "bytes": 3541805
+    },
+    "bdod_100-200cm_Q0.5.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_100-200cm_Q0.5.vrt",
+      "retrieved_at": "2026-11-29T00:31:34.067127+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:25:06 GMT",
+      "etag": "\"10770761099-1591111506-3541805\"",
+      "sha256": "c2a6e87dba2a8e9dacda74549fc7675af2db422886eb149b513dd8fbf51af06d",
+      "bytes": 3541805
+    },
+    "bdod_100-200cm_Q0.05.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_100-200cm_Q0.05.vrt",
+      "retrieved_at": "2026-11-29T00:31:48.071794+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:22:37 GMT",
+      "etag": "\"10771075870-1591111357-3549948\"",
+      "sha256": "25746e1e23604ba27f61f2f3d64a31c6ab143801da71de8aa625b029732e68db",
+      "bytes": 3549948
+    },
+    "bdod_100-200cm_Q0.95.vrt": {
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/bdod_100-200cm_Q0.95.vrt",
+      "retrieved_at": "2026-11-29T00:32:02.190902+00:00",
+      "last_modified": "Tue, 02 Jun 2020 15:24:06 GMT",
+      "etag": "\"10771075872-1591111446-3549485\"",
+      "sha256": "f56f9e742597612dfa10b121ee9987c3d4f2a0fc79eacbbd6665311635904c1d",
+      "bytes": 3549485
+    }
+  }
+}

@@ -84,3 +84,7 @@ data/environment/mining/*.geojson -text
 data/environment/mining/*.gpkg binary
 data/environment/mining/source/*.csv -text
 scripts/build-mining-footprints.py text eol=lf
+
+# Preserve soil extracts and provenance bytes covered by published checksums.
+data/environment/soil-bulk-density/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/environment/soil-bulk-density/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

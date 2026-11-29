@@ -1,0 +1,200 @@
+{
+  "name": "env-soil-bulk-density",
+  "title": "Soil Bulk Density by Coordinate (SoilGrids 2.0)",
+  "description": "Modelled fine-earth bulk density at 250 m. Choose among six depths; CSV and small raster examples include prediction uncertainty. Python tools extract your coordinates or region.",
+  "category": "environment",
+  "level": "soil-bulk-density",
+  "coverage": {
+    "spatial": "Extraction route for India; downloadable examples cover three land coordinates, two nodata checks, and a small northern India raster window",
+    "temporal": "SoilGrids 2.0, RUN03; rolling source files retrieved 2026-11-29. Not an annual series",
+    "depths_cm": [
+      "0-5",
+      "5-15",
+      "15-30",
+      "30-60",
+      "60-100",
+      "100-200"
+    ]
+  },
+  "sources": [
+    {
+      "name": "ISRIC SoilGrids 2.0 bulk density",
+      "url": "https://maps.isric.org/generated/soilgrids/bdod.html",
+      "authority": "ISRIC - World Soil Information"
+    },
+    {
+      "name": "Original bdod VRT indexes and GeoTIFF tiles",
+      "url": "https://files.isric.org/soilgrids/latest/data/bdod/",
+      "authority": "ISRIC - World Soil Information"
+    }
+  ],
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "formats": [
+    "csv",
+    "geotiff",
+    "zip"
+  ],
+  "coordinate_system": "CSV: EPSG:4326, named longitude and latitude; rasters: native Interrupted Goode Homolosine on WGS84, 250 m",
+  "storage": {
+    "repo_files": true,
+    "release_tag": null
+  },
+  "guide_url": "/soil-bulk-density/",
+  "guide_label": "Choose depth & extract",
+  "last_updated": "2026-11-29",
+  "checked_on": "2026-11-29",
+  "citation": "ISRIC - World Soil Information, SoilGrids 2.0; Poggio et al. (2021), https://doi.org/10.5194/soil-7-217-2021. Coordinate extraction and regional subsets by India Geodata.",
+  "terms_summary": "CC BY 4.0. Attribute ISRIC and the source publication; identify extraction and unit conversion. Retain source uncertainty.",
+  "property": "Bulk density of fine earth (bdod), modelled; soil density definition must be chosen for the application",
+  "units": {
+    "source_integer": "cg/cm3",
+    "csv_converted": "g/cm3; numerically equal to kg/dm3",
+    "conversion_divisor": 100,
+    "raster_nodata": -32768,
+    "csv_nodata": "blank with status=nodata"
+  },
+  "statistics": [
+    "mean",
+    "median",
+    "q05",
+    "q95"
+  ],
+  "source_version": {
+    "product": "SoilGrids 2.0",
+    "vrt_code_version": "v2.0.0",
+    "vrt_outputs_version": "RUN03",
+    "snapshot_manifest": "india-example-bulk-density.manifest.json"
+  },
+  "files": [
+    {
+      "filename": "india-example-bulk-density.csv",
+      "format": "csv",
+      "description": "Five example coordinates; all six depths and four statistics",
+      "storage": "repo",
+      "size": "12.7 KB"
+    },
+    {
+      "filename": "example-points.csv",
+      "format": "csv",
+      "description": "Input template: named longitude and latitude",
+      "storage": "repo",
+      "size": "0.2 KB"
+    },
+    {
+      "filename": "india-example-bulk-density.manifest.json",
+      "format": "json",
+      "description": "Exact source URLs, checksums and retrieval details",
+      "storage": "repo",
+      "size": "43.8 KB"
+    },
+    {
+      "filename": "validation.json",
+      "format": "json",
+      "description": "Independent WCS comparisons with original tile values and masks",
+      "storage": "repo",
+      "size": "26.9 KB"
+    },
+    {
+      "filename": "integrity.json",
+      "format": "json",
+      "description": "Published download checksums and data checks",
+      "storage": "repo",
+      "size": "13.3 KB"
+    },
+    {
+      "filename": "examples-0-5cm.csv",
+      "format": "csv",
+      "description": "0-5cm: five example coordinates, four statistics",
+      "storage": "repo",
+      "size": "2.1 KB"
+    },
+    {
+      "filename": "rasters-0-5cm.zip",
+      "format": "zip",
+      "description": "0-5cm: four native 250 m example GeoTIFFs and provenance manifest",
+      "storage": "repo",
+      "size": "12.0 KB"
+    },
+    {
+      "filename": "examples-5-15cm.csv",
+      "format": "csv",
+      "description": "5-15cm: five example coordinates, four statistics",
+      "storage": "repo",
+      "size": "2.2 KB"
+    },
+    {
+      "filename": "rasters-5-15cm.zip",
+      "format": "zip",
+      "description": "5-15cm: four native 250 m example GeoTIFFs and provenance manifest",
+      "storage": "repo",
+      "size": "11.5 KB"
+    },
+    {
+      "filename": "examples-15-30cm.csv",
+      "format": "csv",
+      "description": "15-30cm: five example coordinates, four statistics",
+      "storage": "repo",
+      "size": "2.2 KB"
+    },
+    {
+      "filename": "rasters-15-30cm.zip",
+      "format": "zip",
+      "description": "15-30cm: four native 250 m example GeoTIFFs and provenance manifest",
+      "storage": "repo",
+      "size": "11.4 KB"
+    },
+    {
+      "filename": "examples-30-60cm.csv",
+      "format": "csv",
+      "description": "30-60cm: five example coordinates, four statistics",
+      "storage": "repo",
+      "size": "2.2 KB"
+    },
+    {
+      "filename": "rasters-30-60cm.zip",
+      "format": "zip",
+      "description": "30-60cm: four native 250 m example GeoTIFFs and provenance manifest",
+      "storage": "repo",
+      "size": "11.2 KB"
+    },
+    {
+      "filename": "examples-60-100cm.csv",
+      "format": "csv",
+      "description": "60-100cm: five example coordinates, four statistics",
+      "storage": "repo",
+      "size": "2.2 KB"
+    },
+    {
+      "filename": "rasters-60-100cm.zip",
+      "format": "zip",
+      "description": "60-100cm: four native 250 m example GeoTIFFs and provenance manifest",
+      "storage": "repo",
+      "size": "11.3 KB"
+    },
+    {
+      "filename": "examples-100-200cm.csv",
+      "format": "csv",
+      "description": "100-200cm: five example coordinates, four statistics",
+      "storage": "repo",
+      "size": "2.3 KB"
+    },
+    {
+      "filename": "rasters-100-200cm.zip",
+      "format": "zip",
+      "description": "100-200cm: four native 250 m example GeoTIFFs and provenance manifest",
+      "storage": "repo",
+      "size": "11.4 KB"
+    },
+    {
+      "filename": "india-envelope-download-plan.json",
+      "format": "json",
+      "description": "Dry-run plan: 490 source tiles per layer for the broad India envelope; no national data archive",
+      "storage": "repo",
+      "size": "14.3 KB"
+    }
+  ]
+}

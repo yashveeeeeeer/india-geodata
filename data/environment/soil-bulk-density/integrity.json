@@ -1,0 +1,528 @@
+{
+  "checked_at": "2026-11-29T00:33:39.675390+00:00",
+  "csv_rows": 120,
+  "valid_csv_rows": 72,
+  "nodata_csv_rows": 48,
+  "wcs_checks": 48,
+  "raster_checks": [
+    {
+      "file": "bdod_0-5cm_mean.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 136,
+      "max_raw": 151,
+      "source_tile_sha256": "0b44f1ca686670da491e9c2a524d47993df3efcf75aa82876b56c1e2bb4dd3bc",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_0-5cm_Q0.5.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 140,
+      "max_raw": 154,
+      "source_tile_sha256": "d4e738d5c3adf9bf41f28f42ae64a788c78b802c5623677993fa6e9940247532",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_0-5cm_Q0.05.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 80,
+      "max_raw": 107,
+      "source_tile_sha256": "8b6371d5185682f336f242a580079aeb60b38562a15ec98aa5dad7181a947a96",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_0-5cm_Q0.95.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 176,
+      "max_raw": 190,
+      "source_tile_sha256": "33380d98d0f1796b36e8ea8e8d30c437d9d350520f71ca275fb3c60a91514c07",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_5-15cm_mean.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 136,
+      "max_raw": 151,
+      "source_tile_sha256": "297f47331782187cf6ca7fe9023788375e687a1afd7943ab1ca1168185c29aee",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_5-15cm_Q0.5.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 140,
+      "max_raw": 154,
+      "source_tile_sha256": "9bd8f42242e1b0dba36783737b932c3e9752941cbd63dffabdb7f99c13770bcf",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_5-15cm_Q0.05.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 80,
+      "max_raw": 110,
+      "source_tile_sha256": "1b684f8cce8a0a99ac9f5243815853c1c2b207e5dfa4c4a08e32ba94beadaced",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_5-15cm_Q0.95.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 176,
+      "max_raw": 190,
+      "source_tile_sha256": "abc42296cbbbeb736b554382ed27b753778d94a215fd6094bd6e9077f52896c4",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_15-30cm_mean.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 139,
+      "max_raw": 153,
+      "source_tile_sha256": "fdba3d2c28b10172e6a6044a0472e3f9196b9c342ec855f5f7e940468e8b4d68",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_15-30cm_Q0.5.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 140,
+      "max_raw": 154,
+      "source_tile_sha256": "c8e94dcbddb3c1e5a416c75f94e6e439d65c34402d0419b610150f76ce52441c",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_15-30cm_Q0.05.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 83,
+      "max_raw": 112,
+      "source_tile_sha256": "576d2b1379c140ec8ddd223cf487efbe5590db42bbafe816b5194fb8ed71c51d",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_15-30cm_Q0.95.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 184,
+      "max_raw": 190,
+      "source_tile_sha256": "f9bc86c73a05dfd4eebad54f60242cd0765a536739b03e10d2eea21e672acc8f",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_30-60cm_mean.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 142,
+      "max_raw": 161,
+      "source_tile_sha256": "06a1c7b60d2f3649e8e68588ef22c13bbb592549f24335c6d87ce0b37020f7c3",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_30-60cm_Q0.5.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 146,
+      "max_raw": 160,
+      "source_tile_sha256": "66168a7044778bc77cffc35c7031469063d79d1e09234a4637e40ef9a599bd5d",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_30-60cm_Q0.05.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 88,
+      "max_raw": 120,
+      "source_tile_sha256": "c52075181c77f22be6569e19b213036fcc4f53ddf73264bfb6be8b310b099b69",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_30-60cm_Q0.95.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 184,
+      "max_raw": 195,
+      "source_tile_sha256": "b9926bb154fb8fe2d094c3b2d7d87773d072b72ba9dab12858e97ce22df0af63",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_60-100cm_mean.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 144,
+      "max_raw": 162,
+      "source_tile_sha256": "6b98750f6dbdb2dcdfc296720c0eb676f31d5cd25137d4d58d7acf4fa4adeeac",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_60-100cm_Q0.5.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 148,
+      "max_raw": 160,
+      "source_tile_sha256": "82d1a2e0da65c8d962394ea1c1d8da64c9d2641d58da3ee2903fb38517d7bedc",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_60-100cm_Q0.05.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 87,
+      "max_raw": 121,
+      "source_tile_sha256": "29013a902650b91633ec5a16c4fbeafb54e23dbfcc213f244c74ad216c8a0e08",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_60-100cm_Q0.95.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 188,
+      "max_raw": 195,
+      "source_tile_sha256": "e2682eee4f28710a5d4658beddf09d24b30a681073955529d1356319fc2d9b71",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_100-200cm_mean.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 144,
+      "max_raw": 162,
+      "source_tile_sha256": "3fd0c282bf5eb0dfec8c7940058ec6421a84b65670cce822d7919e9ab37e083c",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_100-200cm_Q0.5.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 147,
+      "max_raw": 160,
+      "source_tile_sha256": "d9934ce3115847773523e48055a83d188b35ee25ac072cf08b713922ea46cbc9",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_100-200cm_Q0.05.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 76,
+      "max_raw": 121,
+      "source_tile_sha256": "043cff565a24ee394d9d533295979bdb394ec26f150bcec3a149cf0236288248",
+      "all_pixels_equal_original_tile": true
+    },
+    {
+      "file": "bdod_100-200cm_Q0.95.tif",
+      "shape": [
+        46,
+        57
+      ],
+      "resolution_m": [
+        250.0,
+        250.0
+      ],
+      "nodata": -32768.0,
+      "valid_cells": 2593,
+      "missing_cells": 29,
+      "min_raw": 189,
+      "max_raw": 196,
+      "source_tile_sha256": "c711618beaa62f829cde426e079743c306ca770fbc990972cddc1085bdf0668d",
+      "all_pixels_equal_original_tile": true
+    }
+  ],
+  "files": [
+    {
+      "file": "example-points.csv",
+      "bytes": 176,
+      "sha256": "37aa7f9b988f26c899f9bbd8251ca7b555acbed64e2a259e8ca07b1192c7f37b"
+    },
+    {
+      "file": "examples-0-5cm.csv",
+      "bytes": 2185,
+      "sha256": "01ea4f130a62fbed46af45142a5ff5c7268d9f80ce2315ae9d2d7407da0b69e6"
+    },
+    {
+      "file": "examples-100-200cm.csv",
+      "bytes": 2343,
+      "sha256": "8aaa60313a027b9654654c5148130e39f406cfb84e9db148e99b3b587af665c1"
+    },
+    {
+      "file": "examples-15-30cm.csv",
+      "bytes": 2265,
+      "sha256": "fb59947c37034c3157334c80a8de8ece9caf14f492ccd92d70901c6b148f10b1"
+    },
+    {
+      "file": "examples-30-60cm.csv",
+      "bytes": 2264,
+      "sha256": "86f319546856d3ef69cf98641702368cb0e2eb8bf4669ad6b3c24b73527ee836"
+    },
+    {
+      "file": "examples-5-15cm.csv",
+      "bytes": 2223,
+      "sha256": "7a562ce2360db3ada4f50f6c1167c315ff5bf99dafab70c4c47a4bbbcb3db9f0"
+    },
+    {
+      "file": "examples-60-100cm.csv",
+      "bytes": 2304,
+      "sha256": "60e8bd1a6ffdd409a9d9f8ae36233695f68655371a89da2d14a22f080570701a"
+    },
+    {
+      "file": "india-envelope-download-plan.json",
+      "bytes": 14667,
+      "sha256": "6f59775bed6ea9d871ae143b735e21f75c4de38caff2c59233a6a4088a82fd3e"
+    },
+    {
+      "file": "india-example-bulk-density.csv",
+      "bytes": 12974,
+      "sha256": "06b4178de00b732f2a67c2c78cd5fe77c57a0f9b475633e80ffc2eeedea7c66a"
+    },
+    {
+      "file": "india-example-bulk-density.manifest.json",
+      "bytes": 44827,
+      "sha256": "a92387a3d05e639be1e9e0f97ee60bb1437b9185129e89ef03ef744bb19f9934"
+    },
+    {
+      "file": "rasters-0-5cm.zip",
+      "bytes": 12288,
+      "sha256": "6d67f038db6b5cb58e5150d26cc04ff506438c050a5264b49a9c5f514ff7f5f6"
+    },
+    {
+      "file": "rasters-100-200cm.zip",
+      "bytes": 11706,
+      "sha256": "2daa601ccc213d2a9c1e50aa966869802ce107d1cc829af9af43448b32f4a022"
+    },
+    {
+      "file": "rasters-15-30cm.zip",
+      "bytes": 11635,
+      "sha256": "25d7799f7dee8ced6a3835f642419f7420acfcff82896d239517f19ae1a4fc48"
+    },
+    {
+      "file": "rasters-30-60cm.zip",
+      "bytes": 11520,
+      "sha256": "83c162839069b5e21029e7468840942bcd6b2a6ec8c0a97fccbf4af270e5723a"
+    },
+    {
+      "file": "rasters-5-15cm.zip",
+      "bytes": 11804,
+      "sha256": "8a18694c1443ccf802b9616dead56ffe922b68f2d023423b7071478ca1eab59b"
+    },
+    {
+      "file": "rasters-60-100cm.zip",
+      "bytes": 11581,
+      "sha256": "b46c48da7532433e20fe02b076885214d747e4907d18c97a4c3a65fed7d504fb"
+    },
+    {
+      "file": "validation.json",
+      "bytes": 27563,
+      "sha256": "cde86c7fda0d1e9a5f9e7d82bd9b0dfabab608a67a5d2631ab6090bbf7527afe"
+    }
+  ]
+}
