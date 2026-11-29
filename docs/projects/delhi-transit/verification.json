@@ -1,0 +1,180 @@
+{
+  "checked_on": "2026-11-29",
+  "scope": "Complete source-to-GIS comparison; source timetable diagnostics, not a GTFS certification or survey of positional accuracy.",
+  "feeds": {
+    "bus": {
+      "source_sha256": "8eb05d9c21e7a6b42d7b49de45cb095b70ddee5b8f7716859330c9784c322f05",
+      "counts": {
+        "stops": 6862,
+        "routes": 2574,
+        "trips": 80357,
+        "stop_times": 2737136,
+        "shapes": 3498,
+        "shape_vertices": 965607,
+        "route_shape_pairs": 3498
+      },
+      "calendar": [
+        {
+          "service_id": "1",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "1",
+          "sunday": "1",
+          "start_date": "20250101",
+          "end_date": "20400101"
+        }
+      ],
+      "missing_foreign_keys": 0,
+      "duplicate_primary_ids": 0,
+      "routes_with_geometry": 2574,
+      "original_zip_unchanged": true,
+      "shapes_without_line_geometry": [
+        "shp_3_2561",
+        "shp_3_2626"
+      ],
+      "route_shape_pairs_without_line_geometry": [
+        [
+          "3565",
+          "shp_3_2561"
+        ],
+        [
+          "3738",
+          "shp_3_2626"
+        ]
+      ],
+      "stop_shape_pairs_without_line_geometry": 2,
+      "all_exported_coordinates_match_source": true,
+      "geopackage_integrity": "ok",
+      "time_diagnostics": {
+        "departure_before_arrival": 0,
+        "backwards_between_stops": 0
+      },
+      "stop_times_at_or_after_24h": 18457,
+      "stop_shape_pairs": 109566,
+      "stop_shape_distance_over_100m": 81,
+      "stop_shape_distance_over_500m": 0,
+      "max_stop_shape_distance_m": 131.78
+    },
+    "metro": {
+      "source_sha256": "bd184a7e13907a223032b3b7886babe52ac16b6149f8404f508712b87492fc1b",
+      "counts": {
+        "stops": 262,
+        "routes": 36,
+        "trips": 5438,
+        "stop_times": 128434,
+        "shapes": 36,
+        "shape_vertices": 6643,
+        "route_shape_pairs": 36
+      },
+      "calendar": [
+        {
+          "service_id": "weekday",
+          "monday": "1",
+          "tuesday": "1",
+          "wednesday": "1",
+          "thursday": "1",
+          "friday": "1",
+          "saturday": "0",
+          "sunday": "0",
+          "start_date": "20190101",
+          "end_date": "20251231"
+        },
+        {
+          "service_id": "saturday",
+          "monday": "0",
+          "tuesday": "0",
+          "wednesday": "0",
+          "thursday": "0",
+          "friday": "0",
+          "saturday": "1",
+          "sunday": "0",
+          "start_date": "20190101",
+          "end_date": "20251231"
+        },
+        {
+          "service_id": "sunday",
+          "monday": "0",
+          "tuesday": "0",
+          "wednesday": "0",
+          "thursday": "0",
+          "friday": "0",
+          "saturday": "0",
+          "sunday": "1",
+          "start_date": "20190101",
+          "end_date": "20251231"
+        }
+      ],
+      "missing_foreign_keys": 0,
+      "duplicate_primary_ids": 0,
+      "routes_with_geometry": 36,
+      "original_zip_unchanged": true,
+      "shapes_without_line_geometry": [],
+      "route_shape_pairs_without_line_geometry": [],
+      "stop_shape_pairs_without_line_geometry": 0,
+      "all_exported_coordinates_match_source": true,
+      "geopackage_integrity": "ok",
+      "time_diagnostics": {
+        "departure_before_arrival": 0,
+        "backwards_between_stops": 0
+      },
+      "stop_times_at_or_after_24h": 1410,
+      "stop_shape_pairs": 830,
+      "stop_shape_distance_over_100m": 26,
+      "stop_shape_distance_over_500m": 0,
+      "max_stop_shape_distance_m": 188.69
+    }
+  },
+  "independent_location_spot_checks": {
+    "credit": "OpenStreetMap contributors (ODbL); Nominatim lookup on 2026-11-29",
+    "scope": "Four named places; station or terminal centers can differ from boarding positions. This is not a check of every stop or surveyed accuracy.",
+    "checks": [
+      {
+        "network": "metro",
+        "stop_id": "8",
+        "source_name": "Kashmere Gate",
+        "reference_url": "https://www.openstreetmap.org/way/80431079",
+        "reference_name": "Kashmere Gate",
+        "distance_m": 28.87,
+        "threshold_m": 250
+      },
+      {
+        "network": "metro",
+        "stop_id": "50",
+        "source_name": "Rajiv Chowk",
+        "reference_url": "https://www.openstreetmap.org/node/6539894851",
+        "reference_name": "Rajiv Chowk",
+        "distance_m": 33.13,
+        "threshold_m": 250
+      },
+      {
+        "network": "bus",
+        "stop_id": "1",
+        "source_name": "Rohini Sec 22 Terminal",
+        "reference_url": "https://www.openstreetmap.org/way/1172450748",
+        "reference_name": "Rohini Bus Terminal",
+        "distance_m": 39.66,
+        "threshold_m": 250
+      },
+      {
+        "network": "bus",
+        "stop_id": "10473",
+        "source_name": "REWARI BUS STAND",
+        "reference_url": "https://www.openstreetmap.org/way/162136541",
+        "reference_name": "Rewari Bus Stand",
+        "distance_m": 96.76,
+        "threshold_m": 250
+      }
+    ]
+  },
+  "source_limitations": [
+    "Two bus shapes contain one distinct location; preserved as records with null line geometry. All 2574 bus route identities also have usable shapes.",
+    "Bus calendar 2025-01-01 to 2040-01-01 is the declared service range, not a historical time series or a guarantee of future service.",
+    "Metro calendar ends 2025-12-31; not a complete current 2026 metro network.",
+    "Bus feed_info.txt contains two publisher rows; preserved unchanged. No full GTFS validator certification is claimed.",
+    "81 bus and 26 metro unique stop/shape pairs exceed 100 m from their supplied shape; none exceed 500 m.",
+    "The older OTD bus and metro POST forms returned HTTP 504. Files were acquired from the public Delhi Transport Stack OTD endpoints; old portal counts and update dates do not describe these downloads."
+  ]
+}

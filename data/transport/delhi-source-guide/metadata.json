@@ -1,17 +1,22 @@
 {
   "name": "delhi-transit-source-guide",
-  "title": "Delhi transit sources",
-  "description": "Source guide for bus and metro GTFS, historical travel surveys and observed ridership. Includes access steps and coverage limits; source data stay with their publishers.",
+  "title": "Delhi bus and metro GIS",
+  "description": "Bus stops, metro stations and supplied route lines in GeoPackage and GeoJSON, plus original GTFS schedules. Downloaded 29 Nov 2026; metro calendar ends in 2025.",
   "category": "infrastructure",
   "level": "city",
-  "dataset_kind": "source-guide",
+  "dataset_kind": "gis-snapshot",
   "guide_url": "/projects/delhi-transit/",
-  "guide_label": "Read source guide",
+  "guide_label": "Choose GIS files & download",
   "coverage": {
-    "spatial": "Delhi; NCR for the historical survey report",
-    "temporal": "Dated source records; see guide"
+    "spatial": "Delhi and connected services in Haryana and Uttar Pradesh",
+    "temporal": "Snapshots retrieved 2026-11-29; bus calendar 2025-2040, metro 2019-2025"
   },
   "sources": [
+    {
+      "name": "Delhi Transport Stack OTD downloads",
+      "url": "https://delhi.transportstack.in/",
+      "authority": "Delhi Transport Stack; DTC, DIMTS and DMRC"
+    },
     {
       "name": "Delhi OTD bus static GTFS",
       "url": "https://otd.delhi.gov.in/data/static/",
@@ -39,38 +44,211 @@
     }
   ],
   "license": {
-    "id": "CC-BY-4.0 (guide only)",
-    "name": "Creative Commons Attribution 4.0 for the original source register and guide only",
-    "url": "https://creativecommons.org/licenses/by/4.0/"
+    "id": "Transport Stack source terms",
+    "name": "Delhi Transport Stack License Agreement; CC BY 4.0 applies only to authored source registers",
+    "url": "https://dts-backend.transportstack.in/api/document/download/5/02fde801-a396-4463-a7ba-3dab62638f68"
   },
-  "terms_summary": "This download contains source descriptions, not transit observations. GTFS feeds and report tables retain publisher-specific terms; no general redistribution permission is asserted.",
+  "terms_summary": "Source: Delhi Transport Stack and transit agencies. GIS format conversions; original GTFS ZIPs unchanged. Source license permits derivatives and collection redistribution with attribution and change notices; restricts standalone redistribution of the licensed work.",
   "formats": [
+    "gpkg",
+    "geojson",
+    "zip",
     "csv",
     "json"
   ],
-  "coordinate_system": "Not applicable: source register has no geometry",
+  "coordinate_system": "WGS84 (EPSG:4326)",
   "storage": {
     "repo_files": true,
-    "release_tag": null
+    "release_tag": "delhi-transit-gis-2026-11-29"
   },
   "checked_on": "2026-11-29",
   "last_updated": "2026-11-29",
   "files": [
     {
+      "filename": "delhi-bus.gpkg",
+      "label": "GeoPackage -- all GIS layers",
+      "format": "gpkg",
+      "storage": "release",
+      "size_bytes": 40185856,
+      "sha256": "d7757c7c630bd3c0ca2cac394ee008339b97a71ae43699d84cb95b889e9847af",
+      "description": "Bus -- DTC and DIMTS; GeoPackage -- all GIS layers",
+      "network": "bus",
+      "derived": true
+    },
+    {
+      "filename": "delhi-bus-stops.geojson",
+      "label": "Stops GeoJSON",
+      "format": "geojson",
+      "storage": "release",
+      "size_bytes": 2796780,
+      "sha256": "a97e9b3b8567769e710cb17b6a384773a67a3c6a55766c5f5094f014c7204d38",
+      "description": "Bus -- DTC and DIMTS; Stops GeoJSON",
+      "network": "bus",
+      "derived": true
+    },
+    {
+      "filename": "delhi-bus-routes.geojson",
+      "label": "Routes GeoJSON",
+      "format": "geojson",
+      "storage": "release",
+      "size_bytes": 22999752,
+      "sha256": "2014e219fe9910bfdd912c2e94a1233ea39c6211013977fd4bf42ef84bb63b99",
+      "description": "Bus -- DTC and DIMTS; Routes GeoJSON",
+      "network": "bus",
+      "derived": true
+    },
+    {
+      "filename": "delhi-bus-shapes.geojson",
+      "label": "Shapes GeoJSON",
+      "format": "geojson",
+      "storage": "release",
+      "size_bytes": 22188123,
+      "sha256": "e8c80ddd6c16af59bb402ef3a0c1a41451f24ff6db90ff01a292a1442a44a6bf",
+      "description": "Bus -- DTC and DIMTS; Shapes GeoJSON",
+      "network": "bus",
+      "derived": true
+    },
+    {
+      "filename": "delhi_buses_static_gtfs_v1.zip",
+      "label": "Original GTFS ZIP",
+      "format": "zip",
+      "storage": "release",
+      "size_bytes": 30058932,
+      "sha256": "8eb05d9c21e7a6b42d7b49de45cb095b70ddee5b8f7716859330c9784c322f05",
+      "description": "Bus -- DTC and DIMTS; Original GTFS ZIP",
+      "network": "bus",
+      "derived": false
+    },
+    {
+      "filename": "delhi-bus-routes.csv",
+      "label": "Route table CSV",
+      "format": "csv",
+      "storage": "release",
+      "size_bytes": 222374,
+      "sha256": "3480119c1f67e6c60f89286feb055d4173560671c1250804278f63612359a85c",
+      "description": "Bus -- DTC and DIMTS; Route table CSV",
+      "network": "bus",
+      "derived": true
+    },
+    {
+      "filename": "delhi-bus-route-shape-links.csv",
+      "label": "Route-to-shape CSV",
+      "format": "csv",
+      "storage": "release",
+      "size_bytes": 66878,
+      "sha256": "7c2e2545b605a2661fcd60b8062126bd1629e9da011212c26644b20ff2542704",
+      "description": "Bus -- DTC and DIMTS; Route-to-shape CSV",
+      "network": "bus",
+      "derived": true
+    },
+    {
+      "filename": "delhi-metro.gpkg",
+      "label": "GeoPackage -- all GIS layers",
+      "format": "gpkg",
+      "storage": "release",
+      "size_bytes": 479232,
+      "sha256": "9d32278e55bb0a0161f693d830a2757f605f3689e16b7b12e49126414632c945",
+      "description": "Metro -- DMRC feed; GeoPackage -- all GIS layers",
+      "network": "metro",
+      "derived": true
+    },
+    {
+      "filename": "delhi-metro-stops.geojson",
+      "label": "Stops GeoJSON",
+      "format": "geojson",
+      "storage": "release",
+      "size_bytes": 90457,
+      "sha256": "3964715628b1ef0204b3e98ed5b063de0eb7adf3ad83806202c61b805f140626",
+      "description": "Metro -- DMRC feed; Stops GeoJSON",
+      "network": "metro",
+      "derived": true
+    },
+    {
+      "filename": "delhi-metro-routes.geojson",
+      "label": "Routes GeoJSON",
+      "format": "geojson",
+      "storage": "release",
+      "size_bytes": 166359,
+      "sha256": "c2c8178e6cd3992525c4e73e4a97360c16ffd42a2e460265867a857d3167928d",
+      "description": "Metro -- DMRC feed; Routes GeoJSON",
+      "network": "metro",
+      "derived": true
+    },
+    {
+      "filename": "delhi-metro-shapes.geojson",
+      "label": "Shapes GeoJSON",
+      "format": "geojson",
+      "storage": "release",
+      "size_bytes": 154723,
+      "sha256": "cacad6ea65c00f74a08135f884aafce66b060107147e70aa76993fe9326098d6",
+      "description": "Metro -- DMRC feed; Shapes GeoJSON",
+      "network": "metro",
+      "derived": true
+    },
+    {
+      "filename": "dmrc_static_gtfs_v1.zip",
+      "label": "Original GTFS ZIP",
+      "format": "zip",
+      "storage": "release",
+      "size_bytes": 1134673,
+      "sha256": "bd184a7e13907a223032b3b7886babe52ac16b6149f8404f508712b87492fc1b",
+      "description": "Metro -- DMRC feed; Original GTFS ZIP",
+      "network": "metro",
+      "derived": false
+    },
+    {
+      "filename": "delhi-metro-routes.csv",
+      "label": "Route table CSV",
+      "format": "csv",
+      "storage": "release",
+      "size_bytes": 2361,
+      "sha256": "adc2f26662fb272f414b53d711a948a9d01132e998430440e1a2a5257c744be4",
+      "description": "Metro -- DMRC feed; Route table CSV",
+      "network": "metro",
+      "derived": true
+    },
+    {
+      "filename": "delhi-metro-route-shape-links.csv",
+      "label": "Route-to-shape CSV",
+      "format": "csv",
+      "storage": "release",
+      "size_bytes": 618,
+      "sha256": "3759938a43fc01dda9b6608c5a218f3dea6ff1cdd3b30038f1116b2a170c1da1",
+      "description": "Metro -- DMRC feed; Route-to-shape CSV",
+      "network": "metro",
+      "derived": true
+    },
+    {
       "filename": "sources.csv",
       "format": "csv",
       "storage": "repo",
-      "size_bytes": 3481,
-      "sha256": "633259cc078d93daf726dd4fb31e89073b3818421f5729ae5d7b1957390d6138",
-      "description": "Source register and access notes; not a GTFS feed or ridership panel"
+      "size_bytes": 4306,
+      "sha256": "04eca5311ebd34670f28fd882332240fe514a2b7f3347dc477c2e2f291f87f08",
+      "description": "Source register"
     },
     {
       "filename": "sources.json",
       "format": "json",
       "storage": "repo",
-      "size_bytes": 6851,
-      "sha256": "11a08fac38afe3f35ed17d6fb8ab99724843755f25e5254c3c7ebc003864311e",
-      "description": "Source inspection record with report hashes and unverified feed checks"
+      "size_bytes": 8129,
+      "sha256": "c072936f32d64956fcd358f5b0d54f5fca25ddb80b4f0f755bfb99f2a706d18e",
+      "description": "Source register"
+    },
+    {
+      "filename": "verification.json",
+      "format": "json",
+      "storage": "repo",
+      "size_bytes": 6154,
+      "sha256": "9f6e39f64e1ae4de5e878068b961d56468f15d5ce0a37ccc621730c134aef35c",
+      "description": "Verification and provenance"
+    },
+    {
+      "filename": "source-receipts.json",
+      "format": "json",
+      "storage": "repo",
+      "size_bytes": 3861,
+      "sha256": "b59e1c7d256e1973430f7731b85f55c58d62d4c1098e89c785508826544fee1d",
+      "description": "Verification and provenance"
     }
   ]
 }

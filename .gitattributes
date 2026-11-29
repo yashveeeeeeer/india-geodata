@@ -101,6 +101,10 @@ data/electoral/historical-review/daman-diu-2004/*.json -text whitespace=blank-at
 # Preserve source-register bytes and their published checksums.
 data/transport/delhi-source-guide/sources.* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 docs/projects/delhi-transit/sources.* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/transport/delhi-source-guide/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+docs/projects/delhi-transit/verification.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/build-delhi-transit-gis.py text eol=lf
+scripts/verify-delhi-transit-gis.py text eol=lf
 
 # Keep mining source and verified download bytes unchanged.
 data/environment/mining/*.geojson -text

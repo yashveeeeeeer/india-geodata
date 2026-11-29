@@ -12,3 +12,13 @@
 .method-equation { padding: .8rem 1rem; border-left: 3px solid #45624e; }
 .methods-references { padding-left: 1.3rem; line-height: 1.5; }
 .methods-references li { margin: .5rem 0; }
+.transit-picker { padding: 1.2rem; margin: 1.5rem 0; border: 1px solid #d3ded6; border-radius: 8px; background: #f6f8f6; }
+.transit-picker label { display: block; font-weight: 600; margin: .6rem 0 .3rem; }
+.transit-picker select { width: 100%; padding: .65rem; font: inherit; background: white; border: 1px solid #aebbb1; border-radius: 4px; }
+.transit-picker p { margin-top: 1rem; }
+.transit-picker .methods-kicker { overflow-wrap: anywhere; margin-bottom: 0; }
+.transit-network { padding: .25rem 0 1.2rem; border-bottom: 1px solid #dfe4df; }
+.transit-network li { margin: .7rem 0; overflow-wrap: anywhere; }
+.transit-page summary { cursor: pointer; font-weight: 600; }
+.transit-reports { margin-top: 2rem; }
+.transit-reports p { margin-top: 1rem; }

@@ -3229,23 +3229,29 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/healthcare/facilities/INDIA_HEALTH_FACILITIES_NIC.geojson
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/healthcare/facilities
 - name: delhi-transit-source-guide
-  title: Delhi transit sources
-  description: Source guide for bus and metro GTFS, historical travel surveys and
-    observed ridership. Includes access steps and coverage limits; source data stay
-    with their publishers.
+  title: Delhi bus and metro GIS
+  description: Bus stops, metro stations and supplied route lines in GeoPackage and
+    GeoJSON, plus original GTFS schedules. Downloaded 29 Nov 2026; metro calendar
+    ends in 2025.
   category: infrastructure
   level: city
   formats:
+  - gpkg
+  - geojson
+  - zip
   - csv
   - json
-  license_id: CC-BY-4.0 (guide only)
-  storage: repo
-  release_tag: null
+  license_id: Transport Stack source terms
+  storage: both
+  release_tag: delhi-transit-gis-2026-11-29
   url: data/transport/delhi-source-guide
   guide_url: /projects/delhi-transit/
-  guide_label: Read source guide
-  dataset_kind: source-guide
+  guide_label: Choose GIS files & download
+  dataset_kind: gis-snapshot
   sources:
+  - name: Delhi Transport Stack OTD downloads
+    url: https://delhi.transportstack.in/
+    authority: Delhi Transport Stack; DTC, DIMTS and DMRC
   - name: Delhi OTD bus static GTFS
     url: https://otd.delhi.gov.in/data/static/
     authority: Government of NCT of Delhi
@@ -3261,32 +3267,190 @@
   - name: Delhi SDG State Indicator Framework Status Report 2025, Data Snapshot
     url: https://des.delhi.gov.in/sites/default/files/DES/universal-tab/datasnapshotsdg2025.pdf
     authority: Government of NCT of Delhi
-  terms_summary: This download contains source descriptions, not transit observations.
-    GTFS feeds and report tables retain publisher-specific terms; no general redistribution
-    permission is asserted.
+  terms_summary: 'Source: Delhi Transport Stack and transit agencies. GIS format conversions;
+    original GTFS ZIPs unchanged. Source license permits derivatives and collection
+    redistribution with attribution and change notices; restricts standalone redistribution
+    of the licensed work.'
   coverage:
-    spatial: Delhi; NCR for the historical survey report
-    temporal: Dated source records; see guide
+    spatial: Delhi and connected services in Haryana and Uttar Pradesh
+    temporal: Snapshots retrieved 2026-11-29; bus calendar 2025-2040, metro 2019-2025
   last_updated: '2026-11-29'
   checked_on: '2026-11-29'
-  license_url: https://creativecommons.org/licenses/by/4.0/
+  license_url: https://dts-backend.transportstack.in/api/document/download/5/02fde801-a396-4463-a7ba-3dab62638f68
   files:
+  - name: delhi-bus.gpkg
+    format: gpkg
+    size: ''
+    storage: release
+    description: Bus -- DTC and DIMTS; GeoPackage -- all GIS layers
+    label: GeoPackage -- all GIS layers
+    size_bytes: 40185856
+    sha256: d7757c7c630bd3c0ca2cac394ee008339b97a71ae43699d84cb95b889e9847af
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus.gpkg
+  - name: delhi-bus-stops.geojson
+    format: geojson
+    size: ''
+    storage: release
+    description: Bus -- DTC and DIMTS; Stops GeoJSON
+    label: Stops GeoJSON
+    size_bytes: 2796780
+    sha256: a97e9b3b8567769e710cb17b6a384773a67a3c6a55766c5f5094f014c7204d38
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus-stops.geojson
+  - name: delhi-bus-routes.geojson
+    format: geojson
+    size: ''
+    storage: release
+    description: Bus -- DTC and DIMTS; Routes GeoJSON
+    label: Routes GeoJSON
+    size_bytes: 22999752
+    sha256: 2014e219fe9910bfdd912c2e94a1233ea39c6211013977fd4bf42ef84bb63b99
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus-routes.geojson
+  - name: delhi-bus-shapes.geojson
+    format: geojson
+    size: ''
+    storage: release
+    description: Bus -- DTC and DIMTS; Shapes GeoJSON
+    label: Shapes GeoJSON
+    size_bytes: 22188123
+    sha256: e8c80ddd6c16af59bb402ef3a0c1a41451f24ff6db90ff01a292a1442a44a6bf
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus-shapes.geojson
+  - name: delhi_buses_static_gtfs_v1.zip
+    format: zip
+    size: ''
+    storage: release
+    description: Bus -- DTC and DIMTS; Original GTFS ZIP
+    label: Original GTFS ZIP
+    size_bytes: 30058932
+    sha256: 8eb05d9c21e7a6b42d7b49de45cb095b70ddee5b8f7716859330c9784c322f05
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi_buses_static_gtfs_v1.zip
+  - name: delhi-bus-routes.csv
+    format: csv
+    size: ''
+    storage: release
+    description: Bus -- DTC and DIMTS; Route table CSV
+    label: Route table CSV
+    size_bytes: 222374
+    sha256: 3480119c1f67e6c60f89286feb055d4173560671c1250804278f63612359a85c
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus-routes.csv
+  - name: delhi-bus-route-shape-links.csv
+    format: csv
+    size: ''
+    storage: release
+    description: Bus -- DTC and DIMTS; Route-to-shape CSV
+    label: Route-to-shape CSV
+    size_bytes: 66878
+    sha256: 7c2e2545b605a2661fcd60b8062126bd1629e9da011212c26644b20ff2542704
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus-route-shape-links.csv
+  - name: delhi-metro.gpkg
+    format: gpkg
+    size: ''
+    storage: release
+    description: Metro -- DMRC feed; GeoPackage -- all GIS layers
+    label: GeoPackage -- all GIS layers
+    size_bytes: 479232
+    sha256: 9d32278e55bb0a0161f693d830a2757f605f3689e16b7b12e49126414632c945
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro.gpkg
+  - name: delhi-metro-stops.geojson
+    format: geojson
+    size: ''
+    storage: release
+    description: Metro -- DMRC feed; Stops GeoJSON
+    label: Stops GeoJSON
+    size_bytes: 90457
+    sha256: 3964715628b1ef0204b3e98ed5b063de0eb7adf3ad83806202c61b805f140626
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro-stops.geojson
+  - name: delhi-metro-routes.geojson
+    format: geojson
+    size: ''
+    storage: release
+    description: Metro -- DMRC feed; Routes GeoJSON
+    label: Routes GeoJSON
+    size_bytes: 166359
+    sha256: c2c8178e6cd3992525c4e73e4a97360c16ffd42a2e460265867a857d3167928d
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro-routes.geojson
+  - name: delhi-metro-shapes.geojson
+    format: geojson
+    size: ''
+    storage: release
+    description: Metro -- DMRC feed; Shapes GeoJSON
+    label: Shapes GeoJSON
+    size_bytes: 154723
+    sha256: cacad6ea65c00f74a08135f884aafce66b060107147e70aa76993fe9326098d6
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro-shapes.geojson
+  - name: dmrc_static_gtfs_v1.zip
+    format: zip
+    size: ''
+    storage: release
+    description: Metro -- DMRC feed; Original GTFS ZIP
+    label: Original GTFS ZIP
+    size_bytes: 1134673
+    sha256: bd184a7e13907a223032b3b7886babe52ac16b6149f8404f508712b87492fc1b
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/dmrc_static_gtfs_v1.zip
+  - name: delhi-metro-routes.csv
+    format: csv
+    size: ''
+    storage: release
+    description: Metro -- DMRC feed; Route table CSV
+    label: Route table CSV
+    size_bytes: 2361
+    sha256: adc2f26662fb272f414b53d711a948a9d01132e998430440e1a2a5257c744be4
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro-routes.csv
+  - name: delhi-metro-route-shape-links.csv
+    format: csv
+    size: ''
+    storage: release
+    description: Metro -- DMRC feed; Route-to-shape CSV
+    label: Route-to-shape CSV
+    size_bytes: 618
+    sha256: 3759938a43fc01dda9b6608c5a218f3dea6ff1cdd3b30038f1116b2a170c1da1
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro-route-shape-links.csv
   - name: sources.csv
     format: csv
     size: ''
     storage: repo
-    description: Source register and access notes; not a GTFS feed or ridership panel
-    size_bytes: 3481
-    sha256: 633259cc078d93daf726dd4fb31e89073b3818421f5729ae5d7b1957390d6138
+    description: Source register
+    size_bytes: 4306
+    sha256: 04eca5311ebd34670f28fd882332240fe514a2b7f3347dc477c2e2f291f87f08
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/transport/delhi-source-guide/sources.csv
   - name: sources.json
     format: json
     size: ''
     storage: repo
-    description: Source inspection record with report hashes and unverified feed checks
-    size_bytes: 6851
-    sha256: 11a08fac38afe3f35ed17d6fb8ab99724843755f25e5254c3c7ebc003864311e
+    description: Source register
+    size_bytes: 8129
+    sha256: c072936f32d64956fcd358f5b0d54f5fca25ddb80b4f0f755bfb99f2a706d18e
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/transport/delhi-source-guide/sources.json
+  - name: verification.json
+    format: json
+    size: ''
+    storage: repo
+    description: Verification and provenance
+    size_bytes: 6154
+    sha256: 9f6e39f64e1ae4de5e878068b961d56468f15d5ce0a37ccc621730c134aef35c
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/transport/delhi-source-guide/verification.json
+  - name: source-receipts.json
+    format: json
+    size: ''
+    storage: repo
+    description: Verification and provenance
+    size_bytes: 3861
+    sha256: b59e1c7d256e1973430f7731b85f55c58d62d4c1098e89c785508826544fee1d
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/transport/delhi-source-guide/source-receipts.json
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/delhi-transit-gis-2026-11-29
 - name: indian_communications
   title: Indian Communications Infrastructure
   description: Communication infrastructure for India -- BBNL/Bharatnet broadband
