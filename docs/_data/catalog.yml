@@ -2638,6 +2638,59 @@
     coordinate_system: EPSG:4326
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/landuse/hyderabad/Hyderabad_Landuse.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/osm-polygons-2026-11-29
+- name: env-mining-footprints
+  title: Mining Land Footprints (2019 imagery)
+  description: 1,204 India mining land polygons from Maus et al. v2. Historical imagery
+    footprints, not current operating mines, legal leases or the PM GatiShakti layer.
+  category: environment
+  level: mining
+  formats:
+  - gpkg
+  - geojson
+  license_id: CC-BY-SA-4.0
+  storage: repo
+  release_tag: null
+  url: data/environment/mining
+  guide_url: /mining/
+  guide_label: Download mining footprints
+  dataset_kind: imagery-based-mining-land-footprints
+  geographic_status: Original source country selection; no boundary clipping
+  sources:
+  - name: Maus et al. (2022), Global-scale mining polygons (Version 2)
+    url: https://doi.org/10.1594/PANGAEA.942325
+    authority: Maus et al.; PANGAEA
+  citation: 'Maus, Victor; da Silva, Dieison M; Gutschlhofer, Jakob; da Rosa, Robson;
+    Giljum, Stefan; Gass, Sidnei L B; Luckeneder, Sebastian; Lieber, Mirko; McCallum,
+    Ian (2022): Global-scale mining polygons (Version 2) [dataset]. PANGAEA. https://doi.org/10.1594/PANGAEA.942325.'
+  terms_summary: 'Maus et al. (2022), PANGAEA. CC BY-SA 4.0 applies to the source
+    and India subset. Credit the authors and source, identify changes, and share adaptations
+    under the same terms. Changes: country selection and file packaging.'
+  coverage:
+    spatial: India features assigned ISO3_CODE=IND by the source; incomplete mining
+      coverage
+    temporal: 2019 imagery; published 2022
+    admin_level: null
+  last_updated: '2022-03-14'
+  checked_on: '2026-11-29'
+  metadata_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/environment/mining/metadata.json
+  license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  files:
+  - name: india_mining_polygons_maus_v2_2019.gpkg
+    format: gpkg
+    size: 632 KB
+    storage: repo
+    description: India subset, 2019 imagery; original IDs, attributes and coordinates
+      retained.
+    sha256: d42f5d13ba7c5d79295169d21bde0628e4d4825d7a30ed46d0074b1f0f1e5bf0
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/india_mining_polygons_maus_v2_2019.gpkg
+  - name: india_mining_polygons_maus_v2_2019.geojson
+    format: geojson
+    size: 785 KB
+    storage: repo
+    description: India subset, 2019 imagery; original IDs, attributes and coordinates
+      retained.
+    sha256: 6000598b63070de9820fdbb7c0d0628623c8438c9861b94d8f153d73f0bce202
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/india_mining_polygons_maus_v2_2019.geojson
 - name: env-seismic-zones
   title: Seismic Zones of India
   description: India seismic hazard zonation map delineating five earthquake risk
