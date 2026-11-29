@@ -1,5 +1,7 @@
 # Remaining historical PCs: checked additions and exclusions
 
+Later source checks and three additional coarse research footprints are recorded in the [latest review](../source-verification-2026-11-29/README.md). This page preserves the earlier 526-seat snapshot.
+
 Checked 29 November 2026 against the 2004 roster. The public research collection covers **526 of 543 historical identities**, plus two separately labelled current-land alternatives. This is identity coverage, not a boundary-accuracy percentage. Original archives and existing download URLs are preserved.
 
 | Group from the remaining 18 | Result |

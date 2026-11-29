@@ -1,0 +1,42 @@
+{
+  "checked_on": "2026-11-29",
+  "publication_gate": "pending_peer_scope_review",
+  "raw_source_union_topologically_equal": false,
+  "union_order_symmetric_difference_square_degrees": 5.720807586196341e-18,
+  "union_order_projected_difference_m2": 0.0,
+  "union_order_limit": "Alternate union order leaves a floating-point sliver; no candidate coordinates changed.",
+  "base_area_removed_m2": 0,
+  "candidate_valid": true,
+  "parts": 1,
+  "interior_rings": 0,
+  "candidate_area_km2": 7503.459452244643,
+  "added_area_km2": 146.16944267428397,
+  "historical_name_controls": 599,
+  "control_matches": 595,
+  "failures_retained": [
+    {
+      "old_village": "Nah",
+      "old_district": "Rajauri",
+      "old_code": "00490600"
+    },
+    {
+      "old_village": "Rewar",
+      "old_district": "Jammu",
+      "old_code": "00583700"
+    },
+    {
+      "old_village": "Mandhera",
+      "old_district": "Kathua",
+      "old_code": "00643000"
+    },
+    {
+      "old_village": "Kanah",
+      "old_district": "Udhampur",
+      "old_code": "00393100"
+    }
+  ],
+  "cia2004_overlay_visually_inspected": true,
+  "exact_administered_boundary_verified": false,
+  "known_limits": "Coarse reference maps show narrow disagreements at the added-sector edge; Rewar remains a minor internal-edge discrepancy. No exact 1975 district or 2004 LoC claim.",
+  "candidate_file_sha256": "b7f05ca6bb989726f058697412e9609a439b938aa7d120de381bd245b38e225a"
+}

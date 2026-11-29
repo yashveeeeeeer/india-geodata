@@ -73,8 +73,8 @@ test('each usable boundary has all five products in CSV and Parquet', () => {
   const files = read('downloads.json');
   const editions = read('boundary-editions.json').editions;
   const products = ['dmsp', 'viirs', 'harmonized', 'viirs-monthly-2026', 'viirs-partial-2026'];
-  assert.equal(editions.filter(e => e.available).length, 29);
-  assert.equal(files.length, 290);
+  assert.equal(editions.filter(e => e.available).length, 31);
+  assert.equal(files.length, 310);
   const keys = files.map(f => [f.boundary_edition, f.product, f.file.split('.').at(-1)].join('|'));
   assert.equal(new Set(keys).size, files.length);
   for (const edition of editions) {
@@ -218,4 +218,106 @@ test('Daman and Diu includes reviewed detached territory and preserves all 260 p
   const sensitivity = read('daman-diu-footprint-sensitivity.json');
   assert.equal(sensitivity.rows, 126);
   assert.equal(sensitivity.old_regions_recomputed, 0);
+});
+
+test('Delhi adds only two coarse research seats and preserves all 290 previous records', () => {
+  const evidence = path.join(root, 'data/electoral/historical-review/source-verification-2026-11-29');
+  const report = name => JSON.parse(fs.readFileSync(path.join(evidence, name), 'utf8'));
+  const previous = report('delhi--baseline-downloads.json');
+  const current = read('downloads.json');
+  assert.equal(previous.length, 290);
+  assert.deepEqual(current.slice(0, 290), previous);
+  const id = 'historical-pc-delhi-2004-coarse-research';
+  const added = current.filter(f => f.boundary_edition === id);
+  assert.equal(added.length, 10);
+  assert.deepEqual(current.slice(290, 300), added);
+  const edition = read('boundary-editions.json').editions.find(e => e.id === id);
+  assert.equal(edition.label, '2004 -- Outer/East Delhi research (2 PCs)');
+  assert.equal(edition.rows, 2);
+  assert.equal(edition.validation.source_datum_verified, false);
+  assert.equal(edition.validation.fine_polling_area_splits_verified, false);
+  assert.equal(edition.validation.exact_polling_area_extent_verified, false);
+  assert.equal(edition.validation.diagnostic_is_accuracy_estimate, false);
+  for (const text of ['Coarse', 'unverified', '2.37 km', '99 sq km']) assert.ok(edition.caution.includes(text));
+  assert.match(edition.license, /archive license undocumented/);
+  assert.ok(edition.source_url.endsWith('/data/electoral/parliamentary-constituencies/eci-statewise'));
+  const verified = report('delhi--nightlights-verification.json');
+  const geometry = report('delhi--geometry-verification.json');
+  const independent = report('delhi-independent--repository-audit.json');
+  assert.deepEqual(geometry.pc_numbers, [3, 4]);
+  assert.equal(geometry.source_datum_verified, false);
+  assert.equal(geometry.fine_polling_area_splits_verified, false);
+  assert.equal(geometry.source_coordinates_unchanged, true);
+  assert.equal(verified.independent_annual_polygon_checks, 230);
+  assert.equal(verified.independent_monthly_and_partial_checks, 22);
+  assert.equal(verified.license_scope.source_terms_resolved, false);
+  assert.equal(verified.license_scope.grants_new_license, false);
+  assert.equal(verified.unchanged_editions_rebuilt, 0);
+  assert.equal(verified.geometry_metadata_and_source_flags, 'preserved');
+  assert.equal(verified.csv_parquet_all_columns_roundtrip, 'passed');
+  assert.equal(independent.status, 'passed_for_two_coarse_research_footprints');
+  assert.equal(independent.annual_source_count, 115);
+  assert.equal(independent.annual_polygon_checks, 230);
+  assert.equal(independent.monthly_and_partial_polygon_checks, 22);
+  assert.equal(independent.annual_checks.length + independent.monthly_checks.length, 252);
+  assert.equal(independent.geometry.prepared_geometry_sha256, edition.prepared_sha256);
+  assert.equal(geometry.prepared_geometry_sha256, edition.prepared_sha256);
+  assert.deepEqual(added, verified.files);
+  for (const file of added) {
+    const rows = {dmsp: 68, viirs: 28, harmonized: 68, 'viirs-monthly-2026': 20, 'viirs-partial-2026': 2};
+    assert.equal(file.rows, rows[file.product]);
+  }
+});
+
+test('Jammu retains its repair and uncertainty flags while preserving all 300 previous files', () => {
+  const evidence = path.join(root, 'data/electoral/historical-review/source-verification-2026-11-29');
+  const report = name => JSON.parse(fs.readFileSync(path.join(evidence, name), 'utf8'));
+  const previous = report('jammu--baseline-downloads.json');
+  const current = read('downloads.json');
+  assert.equal(previous.length, 300);
+  assert.deepEqual(current.slice(0, 300), previous);
+  const id = 'historical-pc-jammu-research-2004';
+  const added = current.filter(f => f.boundary_edition === id);
+  assert.equal(added.length, 10);
+  assert.deepEqual(current.slice(300), added);
+  const edition = read('boundary-editions.json').editions.find(e => e.id === id);
+  assert.equal(edition.label, '2004 -- Jammu research (1 PC)');
+  assert.equal(edition.rows, 1);
+  assert.equal(edition.validation.geometry_repaired, true);
+  assert.equal(edition.validation.exact_historical_extent_verified, false);
+  assert.equal(edition.validation.exact_administered_boundary_verified, false);
+  assert.equal(edition.validation.diagnostic_is_accuracy_estimate, false);
+  for (const text of ['Coarse', 'unverified', '6.26 km']) assert.ok(edition.caution.includes(text));
+  assert.match(edition.license, /CC BY-SA 2.5 India/);
+  assert.match(edition.license, /Government Open Data License India/);
+  const verified = report('jammu--nightlights-verification.json');
+  const geometry = report('jammu--geometry-verification.json');
+  const independent = report('jammu-independent--nightlights-verification.json');
+  assert.deepEqual(geometry.pc_numbers, [6]);
+  assert.equal(geometry.geometry_repaired, true);
+  assert.equal(geometry.exact_historical_extent_verified, false);
+  assert.equal(geometry.exact_administered_boundary_verified, false);
+  assert.equal(geometry.source_coordinates_transformed, false);
+  assert.equal(verified.independent_annual_polygon_checks, 115);
+  assert.equal(verified.independent_monthly_and_partial_checks, 11);
+  assert.equal(verified.license_scope.grants_new_license, false);
+  assert.equal(verified.unchanged_editions_rebuilt, 0);
+  assert.equal(verified.geometry_metadata_and_source_flags, 'preserved');
+  assert.equal(verified.csv_parquet_all_columns_roundtrip, 'passed');
+  assert.equal(independent.status, 'passed_for_one_coarse_jammu_research_footprint');
+  assert.equal(independent.annual_polygon_checks, 115);
+  assert.equal(independent.monthly_and_partial_polygon_checks, 11);
+  assert.equal(independent.annual_checks.length + independent.monthly_checks.length, 126);
+  assert.equal(independent.geometry.prepared_geometry_sha256, edition.prepared_sha256);
+  assert.equal(geometry.prepared_geometry_sha256, edition.prepared_sha256);
+  assert.deepEqual(added, verified.files);
+  for (const file of added) {
+    const rows = {dmsp: 34, viirs: 14, harmonized: 34, 'viirs-monthly-2026': 10, 'viirs-partial-2026': 1};
+    assert.equal(file.rows, rows[file.product]);
+  }
+  const archive = read('boundary-editions.json').editions.find(e => e.id === 'eci-archive-pc');
+  assert.match(archive.details, /529 of 543 historical identities: 516 reconstructed, 10 retained-framework and 3 coarse footprints/);
+  assert.match(archive.details, /Two current-land island alternatives are counted separately/);
+  const retained = read('boundary-editions.json').editions.find(e => e.id === 'historical-pc-jk-retained-2004');
+  assert.match(retained.details, /Jammu is available separately as coarse research; Baramulla and Ladakh remain unverified/);
 });

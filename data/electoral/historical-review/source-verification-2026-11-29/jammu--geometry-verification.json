@@ -1,0 +1,49 @@
+{
+  "checked_on": "2026-11-29",
+  "checks_passed": true,
+  "accepted_scope": "coarse_fixed_jammu_research_only",
+  "prepared_geometry_sha256": "a4bcda1ae75a910f2786f548c6ef8b6d68a611b3ccfca3d144042cb5b08683ba",
+  "input_geometry_sha256": "4d7f9a52cfe34c26f6a986facc2f0e14b19396c57fd06775f5f8ffb29e151ab8",
+  "pc_numbers": [
+    6
+  ],
+  "geometry_repaired": true,
+  "source_coordinates_transformed": false,
+  "exact_historical_extent_verified": false,
+  "exact_administered_boundary_verified": false,
+  "independent_evidence": [
+    {
+      "path": "root-scope-decision.json",
+      "sha256": "57636be75942317d3c01c440ffbe007854c34b11247d2507871e9fc7e0d0f0ae"
+    },
+    {
+      "path": "root-geometry-check.json",
+      "sha256": "29e2cbf5cb1afb75a4d9d0ff38d865feb0bd5cb89495fe49442ad5d1a8977266"
+    },
+    {
+      "path": "REVIEW.md",
+      "sha256": "4ef0fda0522897c2d684f207e48bf5e0215d991fe5c9cc117feb26baeca6aee8"
+    },
+    {
+      "path": "jammu-two-block-verification.json",
+      "sha256": "6cc835fd228d9b37eded5974c21c1fa2c8da80b0276a068910afd00687bbeeda"
+    },
+    {
+      "path": "build-jammu-research-pc.py",
+      "sha256": "cfa71227f4f7b5b76595444ad26649695e04b7c3d94d50d25221c9ec314f3a05"
+    },
+    {
+      "path": "jammu-independent-geometry-verification.json",
+      "sha256": "77a50bdfacb42a14385c34aa405c53dcdbf7d4d823732ca04836cf25684983e1"
+    }
+  ],
+  "scope": "Coarse fixed research footprint. Exact 2004 extent and administered edge unverified; outer map differences reach 6.26 km. See review for added-sector and forest limits.",
+  "material_limits": [
+    "Added area has 9.303 sq km west of the coarse CIA line and 20.626 sq km west of the approximate UN line, maximum widths 1.363 and 1.794 km.",
+    "Whole western boundary sample differences reach 6.256 km.",
+    "101.569 sq km of added area intersects an unlabelled Bhuvan unit, so old village identities do not certify its complete forest extent.",
+    "Rewar remains a minor internal-edge discrepancy; Nah, Mandhera and Kanah include unresolved label/identity ambiguity."
+  ],
+  "source_terms_resolved": true,
+  "source_terms": "DataMeet CC BY-SA 2.5 India; PMGSY Government Open Data License India; both attributions retained; no source-map images redistributed."
+}

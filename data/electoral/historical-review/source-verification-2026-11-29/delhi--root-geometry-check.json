@@ -1,0 +1,26 @@
+{
+  "checked_on": "2026-11-29",
+  "accepted_scope": "coarse_2004_reference_research_only",
+  "source_selection_original_wkb_unchanged": true,
+  "features": 2,
+  "pc_numbers": [
+    3,
+    4
+  ],
+  "invalid_geometries": 0,
+  "mutual_overlap_m2": 0,
+  "source_datum_verified": false,
+  "exact_polling_area_extent_verified": false,
+  "gridded_east_2005_overlay_visually_inspected": true,
+  "source_shp_sha256": "97e49d15ca7cc90ff24963fa84f3f98da0710b0dff7fcb1f96dcbcc866199f5e",
+  "candidate_subset_wkb_sha256": {
+    "3": "87b44b6cc7a03fcd1e9ced49115ad0a069a322c01e236b32386812e2a34499dd",
+    "4": "c49a03f5325bd587586bc8486e53701eadb7ba23aaed62835cbdbdbcd86d0d3d"
+  },
+  "peer_review_sha256": "93736accd6645783e4faebf58bee31832032f05a9c3db3af7c15694dbfc1b288",
+  "limitations": [
+    "Outer diagnostic IoU 0.891 and about 99.04 sq km symmetric disagreement.",
+    "East partial interior checks do not establish whole-PC completeness or false inclusion.",
+    "Map separations reach 2.37 km; urban nightlights can be sensitive to uncertain edges."
+  ]
+}

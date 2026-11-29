@@ -1,0 +1,120 @@
+{
+  "date": "2026-11-29",
+  "accepted_full_pc": false,
+  "verified_old_code_matches": 6,
+  "new_geometry_created": false,
+  "transfer_schedule_url": "https://www.rbi.org.in/SCRIPTs/BS_FemaNotifications.aspx?Id=3810",
+  "interpretation": "The 2007 schedule explicitly transfers Safapora halqa and named villages across old district lines. Official 2011 handbook indexes independently preserve six old Baramula codes in the later Ganderbal/Srinagar districts. Current district unions are not equivalent to 2004 PC scope.",
+  "units": [
+    {
+      "code2001": "00046700",
+      "name": "Safa Pora",
+      "source_name": "Safa Pora",
+      "later_district": "Ganderbal",
+      "source_document": "ganderbal2011-a.pdf",
+      "source_pdf_page": 114,
+      "source_polygon_km2": 1.8668620629645294,
+      "inside_modern_district_candidate_fraction": 0.3835139879517616,
+      "inside_retained_srinagar_fraction": 0.0,
+      "source_geometry_sha256": "5601f36a1f7d51a06c8e8b48cdcc48c27fcd88e75798b7fbe4449067b4db58e6"
+    },
+    {
+      "code2001": "00047100",
+      "name": "Chashma Manasbal",
+      "source_name": "Chashma Manasbal",
+      "later_district": "Ganderbal",
+      "source_document": "ganderbal2011-a.pdf",
+      "source_pdf_page": 138,
+      "source_polygon_km2": 1.628103531476271,
+      "inside_modern_district_candidate_fraction": 0.1145362749951038,
+      "inside_retained_srinagar_fraction": 0.38502003272018154,
+      "source_geometry_sha256": "04a11b8dca8785cf1430a2423619868c251b65a4906d142d380d67e2a792608f"
+    },
+    {
+      "code2001": "00047000",
+      "name": "Gulab Bagh (Pater Molla)",
+      "source_name": "Gulab Bagh (pater M",
+      "later_district": "Ganderbal",
+      "source_document": "ganderbal2011-a.pdf",
+      "source_pdf_page": 138,
+      "source_polygon_km2": 0.2281954928042796,
+      "inside_modern_district_candidate_fraction": 0.0,
+      "inside_retained_srinagar_fraction": 0.9999999999999998,
+      "source_geometry_sha256": "8ceb1dfbcad5854ddd471f5f40d9455d2dd2d788bf9a12cb1b9238420b83368b"
+    },
+    {
+      "code2001": "00046900",
+      "name": "Pahli Pora",
+      "source_name": "Pahli Pora",
+      "later_district": "Ganderbal",
+      "source_document": "ganderbal2011-a.pdf",
+      "source_pdf_page": 138,
+      "source_polygon_km2": 1.173414351096375,
+      "inside_modern_district_candidate_fraction": 0.0,
+      "inside_retained_srinagar_fraction": 0.3728155166470089,
+      "source_geometry_sha256": "ba113f619dca62de182c4b07f046e7265d620061fe3542b185848dc9e3c37530"
+    },
+    {
+      "code2001": "00068600",
+      "name": "Ranbirgarh Pratapgarh",
+      "source_name": "Ranbirgarh Pratapga",
+      "later_district": "Srinagar",
+      "source_document": "srinagar2011-a.pdf",
+      "source_pdf_page": 139,
+      "source_polygon_km2": 4.274296014650348,
+      "inside_modern_district_candidate_fraction": 0.34871612164770643,
+      "inside_retained_srinagar_fraction": 1.0000000000000009,
+      "source_geometry_sha256": "aaa5e546c14ec0a585883bc2243021e352988f8e27a4d7a6cca9601fa5f9fe8d"
+    },
+    {
+      "code2001": "00068700",
+      "name": "Abdullah Pora (Panji Nara)",
+      "source_name": "Abdullah Pora (panj",
+      "later_district": "Srinagar",
+      "source_document": "srinagar2011-a.pdf",
+      "source_pdf_page": 142,
+      "source_polygon_km2": 10.257798900668494,
+      "inside_modern_district_candidate_fraction": 0.0,
+      "inside_retained_srinagar_fraction": 0.9999999999999997,
+      "source_geometry_sha256": "fe81e00886f7a2e04059d38fca22b391f0be1ee2c096924ee1e5895d74edfdc9"
+    }
+  ],
+  "independent_source_polygon_placement": [
+    {
+      "soi_objectid": 818873,
+      "soi_label": "Ranbergad Prat<pgad",
+      "candidate_old_code": "00068600",
+      "distance_outside_candidate_village_m": 1745.7390528678222,
+      "inside_retained_srinagar": true,
+      "interpretation": "Place annotation checks placement, not a complete cadastral extent. Chak is a distinct settlement lead."
+    },
+    {
+      "soi_objectid": 818860,
+      "soi_label": "Chak Ranbergad Prat<pgad",
+      "candidate_old_code": "00068600",
+      "distance_outside_candidate_village_m": 1368.1878909279123,
+      "inside_retained_srinagar": false,
+      "interpretation": "Place annotation checks placement, not a complete cadastral extent. Chak is a distinct settlement lead."
+    },
+    {
+      "soi_objectid": 819012,
+      "soi_label": "Panj\\n<ra",
+      "candidate_old_code": "00068700",
+      "distance_outside_candidate_village_m": 2774.5605217082166,
+      "inside_retained_srinagar": false,
+      "interpretation": "Place annotation checks placement, not a complete cadastral extent. Chak is a distinct settlement lead."
+    }
+  ],
+  "published_srinagar_extent_error_proven": false,
+  "remaining": [
+    "Chewa of Kusumbagh halqa is specified in the 2007 schedule, but its later Census identity and the completeness of the Safapora halqa roster remain to be reconciled.",
+    "Code identity and source polygon validity do not verify complete village extent, historical boundary placement or the complete PC.",
+    "Safa Pora later CT area is 9.54 sq km in Ganderbal2011 p180, which is not automatically the same extent as its older source polygon.",
+    "SOI Ranbirgarh and Panji Nara labels are 1.75 km and 2.78 km outside their Bhuvan namesake polygons. These source polygons cannot establish a categorical whole-village error in the retained Srinagar boundary."
+  ],
+  "source_hashes": {
+    "Bhuvan_JK_Villages.parquet": "4b4edfa34b688f49a024fc7ded0c7f741e1f22132d614a287cb9c1469c817451",
+    "ganderbal2011-a.pdf": "34dbe6825be17bb8167e1f79dbf4a7483f5e57023dc04094ef79db32d11cf60b",
+    "srinagar2011-a.pdf": "ce0b13a3312accaa52916864463b448b6e8ce09c38fd332bf2e06e394b3caf25"
+  }
+}

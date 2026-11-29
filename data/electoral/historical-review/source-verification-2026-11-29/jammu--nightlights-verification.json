@@ -1,0 +1,2538 @@
+{
+  "checked_on": "2026-11-29",
+  "publication_status": "verified_research_package_not_uploaded",
+  "research_scope": "coarse_fixed_jammu_research_only",
+  "exact_or_certified_boundary_claim": false,
+  "code_sha256": "8b14ae61d04cd4ba9d2f0c1465a4a893271b4ad2df5643c623773936863b2aff",
+  "approval_sha256": "f0f97209b161ab35aa14546c7be886205a9344b233ecc13dc2d653e35f52b97a",
+  "geometry_review_sha256": "765be753f2d32b78bfa36fac9f9d0d4d50b0650b345fcb62117b911a32126b8a",
+  "geometry_review": {
+    "checked_on": "2026-11-29",
+    "checks_passed": true,
+    "accepted_scope": "coarse_fixed_jammu_research_only",
+    "prepared_geometry_sha256": "a4bcda1ae75a910f2786f548c6ef8b6d68a611b3ccfca3d144042cb5b08683ba",
+    "input_geometry_sha256": "4d7f9a52cfe34c26f6a986facc2f0e14b19396c57fd06775f5f8ffb29e151ab8",
+    "pc_numbers": [
+      6
+    ],
+    "geometry_repaired": true,
+    "source_coordinates_transformed": false,
+    "exact_historical_extent_verified": false,
+    "exact_administered_boundary_verified": false,
+    "independent_evidence": [
+      {
+        "path": "root-scope-decision.json",
+        "sha256": "57636be75942317d3c01c440ffbe007854c34b11247d2507871e9fc7e0d0f0ae"
+      },
+      {
+        "path": "root-geometry-check.json",
+        "sha256": "29e2cbf5cb1afb75a4d9d0ff38d865feb0bd5cb89495fe49442ad5d1a8977266"
+      },
+      {
+        "path": "REVIEW.md",
+        "sha256": "4ef0fda0522897c2d684f207e48bf5e0215d991fe5c9cc117feb26baeca6aee8"
+      },
+      {
+        "path": "jammu-two-block-verification.json",
+        "sha256": "6cc835fd228d9b37eded5974c21c1fa2c8da80b0276a068910afd00687bbeeda"
+      },
+      {
+        "path": "build-jammu-research-pc.py",
+        "sha256": "cfa71227f4f7b5b76595444ad26649695e04b7c3d94d50d25221c9ec314f3a05"
+      },
+      {
+        "path": "jammu-independent-geometry-verification.json",
+        "sha256": "77a50bdfacb42a14385c34aa405c53dcdbf7d4d823732ca04836cf25684983e1"
+      }
+    ],
+    "scope": "Coarse fixed research footprint. Exact 2004 extent and administered edge unverified; outer map differences reach 6.26 km. See review for added-sector and forest limits.",
+    "material_limits": [
+      "Added area has 9.303 sq km west of the coarse CIA line and 20.626 sq km west of the approximate UN line, maximum widths 1.363 and 1.794 km.",
+      "Whole western boundary sample differences reach 6.256 km.",
+      "101.569 sq km of added area intersects an unlabelled Bhuvan unit, so old village identities do not certify its complete forest extent.",
+      "Rewar remains a minor internal-edge discrepancy; Nah, Mandhera and Kanah include unresolved label/identity ambiguity."
+    ],
+    "source_terms_resolved": true,
+    "source_terms": "DataMeet CC BY-SA 2.5 India; PMGSY Government Open Data License India; both attributions retained; no source-map images redistributed."
+  },
+  "boundary_edition": {
+    "id": "historical-pc-jammu-research-2004",
+    "level": "PC",
+    "region": "Jammu and Kashmir",
+    "label": "2004 -- Jammu research (1 PC)",
+    "rows": 1,
+    "vintage": "2004 identity; DataMeet 2019 and PMGSY 2022 file revisions, survey dates unknown",
+    "source_url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+    "license": "CC BY-SA 2.5 India (DataMeet); Government Open Data License India (PMGSY)",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/",
+    "caution": "Coarse fixed research footprint. Exact 2004 extent and administered edge unverified; outer map differences reach 6.26 km. See review for added-sector and forest limits.",
+    "available": true,
+    "computed_regions": 1,
+    "prepared_file": "historical-pc-jammu-research-2004.parquet",
+    "prepared_sha256": "a4bcda1ae75a910f2786f548c6ef8b6d68a611b3ccfca3d144042cb5b08683ba",
+    "bounds": [
+      73.98500308422501,
+      32.440235665743444,
+      75.34359476458678,
+      33.99782709004825
+    ]
+  },
+  "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+  "independent_annual_polygon_checks": 115,
+  "independent_monthly_and_partial_checks": 11,
+  "annual_checks": [
+    {
+      "series": "dmsp_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 31235.0,
+          "production_sum": 31235.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28084.0,
+          "production_sum": 28084.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28303.0,
+          "production_sum": 28303.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 35780.0,
+          "production_sum": 35780.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39826.0,
+          "production_sum": 39826.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 38628.0,
+          "production_sum": 38628.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 42704.0,
+          "production_sum": 42704.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 40098.0,
+          "production_sum": 40098.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 42045.0,
+          "production_sum": 42045.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 45507.0,
+          "production_sum": 45507.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 49137.0,
+          "production_sum": 49137.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 43727.0,
+          "production_sum": 43727.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 55881.0,
+          "production_sum": 55881.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 58728.0,
+          "production_sum": 58728.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56757.0,
+          "production_sum": 56757.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 68864.0,
+          "production_sum": 68864.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 61083.0,
+          "production_sum": 61083.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 68582.0,
+          "production_sum": 68582.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 71408.0,
+          "production_sum": 71408.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 71063.0,
+          "production_sum": 71063.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 87550.0,
+          "production_sum": 87550.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 80929.0,
+          "production_sum": 80929.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 117679.0,
+          "production_sum": 117679.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 116638.0,
+          "production_sum": 116638.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 118132.0,
+          "production_sum": 118132.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 146302.0,
+          "production_sum": 146302.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 144247.0,
+          "production_sum": 144247.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 143399.0,
+          "production_sum": 143399.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 150232.0,
+          "production_sum": 150232.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 160693.0,
+          "production_sum": 160693.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 173287.0,
+          "production_sum": 173287.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 189092.0,
+          "production_sum": 189092.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 194136.0,
+          "production_sum": 194136.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6316.92571337158,
+          "production_sum": 6316.92571337158
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5966.711786966145,
+          "production_sum": 5966.711786966145
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5816.743598126472,
+          "production_sum": 5816.743598126472
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7248.288013369491,
+          "production_sum": 7248.288013369491
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7785.817177236833,
+          "production_sum": 7785.817177236833
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8200.015836452127,
+          "production_sum": 8200.015836452127
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10301.955197598334,
+          "production_sum": 10301.955197598334
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9428.016495883057,
+          "production_sum": 9428.016495883057
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9068.149124527365,
+          "production_sum": 9068.149124527365
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11480.069887209153,
+          "production_sum": 11480.069887209153
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15026.373417323335,
+          "production_sum": 15026.373417323335
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11506.71167043126,
+          "production_sum": 11506.71167043126
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13765.485881381135,
+          "production_sum": 13765.485881381135
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15838.946282235782,
+          "production_sum": 15838.946282235782
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14819.329507502103,
+          "production_sum": 14819.329507502103
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18466.937102673455,
+          "production_sum": 18466.937102673455
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17312.3159472839,
+          "production_sum": 17312.3159472839
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19246.494068557582,
+          "production_sum": 19246.494068557582
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22534.846761328376,
+          "production_sum": 22534.846761328376
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20952.827653264423,
+          "production_sum": 20952.827653264423
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24999.49450938533,
+          "production_sum": 24999.49450938533
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 38053.84884130955,
+          "production_sum": 38053.84884130955
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 40972.0041769743,
+          "production_sum": 40972.0041769743
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 41599.881742715836,
+          "production_sum": 41599.881742715836
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 42345.731682777405,
+          "production_sum": 42345.731682777405
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 46208.50383353233,
+          "production_sum": 46208.50383353233
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 46628.509979367256,
+          "production_sum": 46628.509979367256
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 41926.12999582291,
+          "production_sum": 41926.12999582291
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44473.73997116089,
+          "production_sum": 44473.73997116089
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35966,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 47159.679991841316,
+          "production_sum": 47159.679991841316
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35982,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 52594.2999881506,
+          "production_sum": 52594.2999881506
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35963,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 62195.69001734257,
+          "production_sum": 62195.69001734257
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35963,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 62653.119967103004,
+          "production_sum": 62653.119967103004
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 35963,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 58642.8949688673,
+          "production_sum": 58642.8949688673
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 55790.3509490937,
+          "production_sum": 55790.3509490937
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 59429.67566148937,
+          "production_sum": 59429.67566148937
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 55978.00320498645,
+          "production_sum": 55978.00320498645
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 55010.20765303075,
+          "production_sum": 55010.20765303075
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 55620.72217735648,
+          "production_sum": 55620.72217735648
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 61069.77676290274,
+          "production_sum": 61069.77676290274
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 60115.48792394996,
+          "production_sum": 60115.48792394996
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56210.51027917862,
+          "production_sum": 56210.51027917862
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 59567.24840039015,
+          "production_sum": 59567.24840039015
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 63643.47508171201,
+          "production_sum": 63643.47508171201
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 67090.84628775716,
+          "production_sum": 67090.84628775716
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 78243.67257076502,
+          "production_sum": 78243.67257076502
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 80192.1746378839,
+          "production_sum": 80192.1746378839
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 78826.26581093669,
+          "production_sum": 78826.26581093669
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1992,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 31235.0,
+          "production_sum": 31235.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1993,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28084.0,
+          "production_sum": 28084.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28303.0,
+          "production_sum": 28303.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 37364.0,
+          "production_sum": 37364.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1995,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 35780.0,
+          "production_sum": 35780.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1996,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39826.0,
+          "production_sum": 39826.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39607.0,
+          "production_sum": 39607.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 51680.0,
+          "production_sum": 51680.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 38583.0,
+          "production_sum": 38583.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 30689.0,
+          "production_sum": 30689.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 34093.0,
+          "production_sum": 34093.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 31978.0,
+          "production_sum": 31978.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 33315.0,
+          "production_sum": 33315.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 36205.0,
+          "production_sum": 36205.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39619.0,
+          "production_sum": 39619.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 34972.0,
+          "production_sum": 34972.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44716.0,
+          "production_sum": 44716.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 45583.0,
+          "production_sum": 45583.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 53230.0,
+          "production_sum": 53230.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 37860.0,
+          "production_sum": 37860.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 40000.0,
+          "production_sum": 40000.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 42793.0,
+          "production_sum": 42793.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 41239.0,
+          "production_sum": 41239.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 42164.0,
+          "production_sum": 42164.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 46528.0,
+          "production_sum": 46528.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 43426.0,
+          "production_sum": 43426.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 48821.0,
+          "production_sum": 48821.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 63375.0,
+          "production_sum": 63375.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2008,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56053.0,
+          "production_sum": 56053.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2009,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 57417.0,
+          "production_sum": 57417.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2010,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 86081.0,
+          "production_sum": 86081.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2011,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 71090.0,
+          "production_sum": 71090.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2012,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 87550.0,
+          "production_sum": 87550.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2013,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 10458,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 80929.0,
+          "production_sum": 80929.0
+        }
+      ]
+    }
+  ],
+  "annual_audits_sha256": {
+    "dmsp_like_1992_": "d8a62aab5c5ade2e899ae324ea6c6b7187549c2e5dd5722130ad01f1e342c1b7",
+    "dmsp_like_1993_": "55b41f9a96408e55fb1a503821fa0e5ea3854e931efb91d9c47d11397bb8510c",
+    "dmsp_like_1994_": "e03ab79398e0259c1990eb3798ac77d065fba76fd113917adb7db7de440b7555",
+    "dmsp_like_1995_": "c8825ec04f6fd2c25b4599e6ea963e61f6531724939b988b7e179e1efaf71241",
+    "dmsp_like_1996_": "753ada2cc19f8f5c1633bc6d29c71d98a814f5f6a61d307574ac1d27d114b5df",
+    "dmsp_like_1997_": "00becc45759c54876005993615a3fdb69a2b0e0f85ef4dc655c2974a0340551d",
+    "dmsp_like_1998_": "e6034d9495b9f39f5d8b3aa34e4b0aebd7bf83021d34ecb2d29ef9c5376cdf27",
+    "dmsp_like_1999_": "2c1448931be46811935a5fbc9012276c0c737ba83951c42df330ef8867579749",
+    "dmsp_like_2000_": "f49c2017eb7347712724b0ceb9ee89c3ce512045be4ae6dbb7c56f513a3ab375",
+    "dmsp_like_2001_": "4a2610e4b8e4f3e4b68026b06834d363215135db4c55d5c10b765c4748fa7a47",
+    "dmsp_like_2002_": "edadd4cb4b09e5113c94cbee2e2378e0a3ae11249308cb2b8251eacac637170d",
+    "dmsp_like_2003_": "c66f3784e631becd53c7dde173601aba0a6ff0d003724d749f5e18a51bf3f3e6",
+    "dmsp_like_2004_": "c05e33ad4290fcd8512bf20f6b7f8e8d39494b8522811e8908130a462f46ae25",
+    "dmsp_like_2005_": "9a2ecdc192641e3edbd30a3964ef0205894b32076d06acc5aec5ad3f0f5967bd",
+    "dmsp_like_2006_": "262ce2db5019c1d3434d4392c9a58d137d978765822bf738c24f9ef84a5534c6",
+    "dmsp_like_2007_": "045fc0f7672a9da9fd57a67a6c3a1aa1434c39b788e134f04ce1472b28fee01f",
+    "dmsp_like_2008_": "fde9acce34c8fab3fc8cef1392cc0d1ea33a83f02e3b4fd372baab9330a7a7de",
+    "dmsp_like_2009_": "5a8666aa2983197ad56c7ce6995bed9956112b6d99f605050f8166be46d7dcea",
+    "dmsp_like_2010_": "198b22097ec77bac4307995de7ca88010bc1e5fc45e50d9953f9aea5599ac0fa",
+    "dmsp_like_2011_": "deec3b41dea6a3fc24723ab7ec60cf4ecd15081a2e48dc96dc1155c5330fc18f",
+    "dmsp_like_2012_": "49191b961cdb9f5ad85da270836b9a76a34fedf556d68ee8e971ccde784b563b",
+    "dmsp_like_2013_": "328a0d29f10d4263212e5c9af47e7555199d68bee0a864602a158a55c9814b22",
+    "dmsp_like_2014_": "eff33f85198d4e87f1862e0963f04c20e9f8a0ca2f6e2d7db1ef6565cbb33601",
+    "dmsp_like_2015_": "82c176bd0d129659d779680936c837bb1ae8f6ee62e3518b66e3e037154b7ac7",
+    "dmsp_like_2016_": "8bd40bb43f488e427deeeaec49afda61b55ecbab0bd61681a1a1b8aac1b3975a",
+    "dmsp_like_2017_": "ea1fb76936d3a418f965c54c8f70d259b83ecefe1e5fda7da4a91e67fb389c73",
+    "dmsp_like_2018_": "e777206813d786e56e9092c753175237e9945ecc5c1e6ef72e2e9b7e1de1c1fc",
+    "dmsp_like_2019_": "b309f9882e31abdffbb8212269015814b0dbbd37e53c22d8b320757b7250b2fd",
+    "dmsp_like_2020_": "e8d17cf7c153959c81341c93195a4f257cc36f2c656fcde42b297aa50626b4fd",
+    "dmsp_like_2021_": "d340850ed7db6f08a27fd6076fa7ba1e93f145c39458d4594ab38f820d1cde2e",
+    "dmsp_like_2022_": "699a15665ea1214df6385acaac5421f3e3df4d172112abe6eb937ec076efdf14",
+    "dmsp_like_2023_": "af71a93c6e0afcd25792aa2353a3c44b8b114eca234cc60a03faccdf3fe2c8c1",
+    "dmsp_like_2024_": "7c80c55d6806e95267cfe451dfb7a7f623b93217527a455952502f6f3bde34ca",
+    "viirs_like_1992_": "0ffa7593fe555b943758e895b22cc962af1f2d9e6120932e67cba8105253bfac",
+    "viirs_like_1993_": "1b0708f32c7e3e3af3d8fc4fe80d4dcdc31098a4d099aeffd9d4cb6fed93009a",
+    "viirs_like_1994_": "74b032311d9aefa88ccf7586a22f2be6673bce2e7793eb13404e5e56233da284",
+    "viirs_like_1995_": "59e2fdc8b7a12771ec92222c5158064a106d7ee518bb61a27feafc2221e43baf",
+    "viirs_like_1996_": "0e15f35e940480e74d91649b02db59b481a936e802946c5dd82195aa8e59b746",
+    "viirs_like_1997_": "545afe2f23e91b2697acb7f0345171a682d95b7f38e440febc54d2473ac6de81",
+    "viirs_like_1998_": "9df90ff401df4c1660163083681b3eb2a04e2ee7e2fc96abfa20bacd45f10717",
+    "viirs_like_1999_": "93f27500890a0e3a28975372129be59e660091a32a12bc71351256cbd0864aa2",
+    "viirs_like_2000_": "755b369181894adcfcb12033f232d995a801c146c677db76b2406cbcbdc82acf",
+    "viirs_like_2001_": "3e410f54624d6d14f3fb9cd633093ccf94ef86cfa9ce6b5a593bc4e5735f6ec9",
+    "viirs_like_2002_": "54248f5d70ee40d7962a6b6f35d3a9c098a0b060efbe5cabf365808cc5fad5e7",
+    "viirs_like_2003_": "b9f04c300f085648ffb39d6cd25e3b360594bece04f079c90d903d3618f6a168",
+    "viirs_like_2004_": "f33b6e086dc2db32b01d1b023952216d7396629a9095409962beadfc3c73a6d0",
+    "viirs_like_2005_": "1587da98c102842abe23a96659189c51d57c2abbdb1d91c9c6ed243ba6c180fc",
+    "viirs_like_2006_": "42aec53b72ee4b085ac48b1649e94fd0966d06aec03bf98fca1170f4fb499613",
+    "viirs_like_2007_": "ddf4f6edc9f6004a4d6df66ed512bd36f05b59ee8231cd89c39576d535db6c64",
+    "viirs_like_2008_": "06a198ba1d0ee9f5108da4ad3fb8956841d838d766fa1c14702d38ffc61dd721",
+    "viirs_like_2009_": "f23d496e4d0976b09b26981ed73fc47b4ca438d1c2aad91fed8792925bdf4815",
+    "viirs_like_2010_": "393aabefb84357140939f5550621c6573379381d68b14042144b63cac20ffdce",
+    "viirs_like_2011_": "a1bb8015f6ba9a00f22090bc6350c683ac09595a19ef52fadaccbf329dc46245",
+    "viirs_like_2012_": "fecb80e47f377f3f04fb023e021ff5e56d7b408fee483eb19c98c12b5faf2946",
+    "viirs_like_2013_": "700d39004309119d4a39c52fc2b525d739760c1b93d3c6d843866593474ebba3",
+    "viirs_like_2014_": "fb2517ef676f4b50c249f8cbc95636034d867d2fdcb32211db67dc9626160995",
+    "viirs_like_2015_": "f2ebba6afc30abb3f4cece3da7e78208b7a0ffffc98557cad77bc8d5a9ad125a",
+    "viirs_like_2016_": "d2937cd08c19830ce70f4a7ce6c2fe1205295ce6254415ac22fdba0d0a415e9e",
+    "viirs_like_2017_": "adbfa623cf13b421f639c842e4c587d2408c2109338dddce9be7f3f5f4b0f338",
+    "viirs_like_2018_": "6dfea9c145ce56f77c068ceff7deb46c2c35e36266a37bfee3e4382c97a6b7b5",
+    "viirs_like_2019_": "09e4ebdccdf872e74c4f8a5e51d38849363822f52a538f8cf09ea640a597719a",
+    "viirs_like_2020_": "1ec40e3432dbc53d172539cc01151ec5cd4c11074712944ad15d619013cc97c2",
+    "viirs_like_2021_": "b692d07aaf4122c2383d9ca03d7faa3b5e512e88db46be6cf97669652441ea89",
+    "viirs_like_2022_": "3300ea21bb12086ba064c7fa40230096a5cd7d4c99332a6059d9dc73c2cfc959",
+    "viirs_like_2023_": "3babddfc0bdcad0e73a031b0d2dfaf9663b6bb8307c06ebc1584da8531b1a4cf",
+    "viirs_like_2024_": "b8b83d98e5c983dfabb3b76f3030debcf821e2eb672cf36d86cdf307333011a1",
+    "viirs_like_2025_": "ae6f640723ea167bb13cb7382766b37840dd4a246764bde8b39c7c152da90e56",
+    "viirs_2012_": "0bf22b5fd029200a63de4fe65a5acaf6fb790dc45a73540e69e8f08a1256add6",
+    "viirs_2013_": "3d759f95ad920fd59a320a95538713c9da6b602f9a78fd354a5ee0667e9070c7",
+    "viirs_2014_": "e2b2dc4e58a0104b53032c20416077a1cbd5e9f42ada31d4691270a17acbc96c",
+    "viirs_2015_": "f9f204029c07d7b0a7a6745ba6acaa434ef3dadd3ab33c3e677f107c1a8cd228",
+    "viirs_2016_": "4f97a1477352e4ae2a858005714e6d63c67779548401d9a1f976eb989916683b",
+    "viirs_2017_": "b85bcb3eafe6b5b3bbdf0e0dff86657b9b5c1e823ca1f04adbab90d1fb31c390",
+    "viirs_2018_": "1164f413e3cd293774a801999071f5e382a2cf31350958ccdc7c21d35cfce9a8",
+    "viirs_2019_": "b0defbf866063f5287f395c44886a93f3d09549ec36c9bb803b410861ab27b51",
+    "viirs_2020_": "61b4d11a31350fc327224cc0f2e00df6f78e50685f886dd0c79b46713c3c13eb",
+    "viirs_2021_": "4730c73f193c88fe116ee5c1b3d93ca8e788813d9f06b05f76603e6856d09b9e",
+    "viirs_2022_": "6d67b0f43d904abdde683f81e65d4b388e7eee82572008f72c39f5d544baae23",
+    "viirs_2023_": "4744d2eba3ff330de976fdac916cb5a89c6ab9c222f8c310f4617b7c7af89ba3",
+    "viirs_2024_": "991627ef82bc57fe27c5e070f6ec0625c7b0a1b0cfd522f5a3d63cfa47f15252",
+    "viirs_2025_": "b6a3f968addeefabf86553029f1ef4b4f6c2013d56de32a37e5b13d74bc79c33",
+    "dmsp_1992_F10": "f46d90c52b6027d6d0171bcfc8a3bb8566f676ecb3c70c59029ce7c52fdf6fc0",
+    "dmsp_1993_F10": "bdaf50856ecc2a3095941e8ff6b614b10103dc09b0479cc03a965265f97d8a41",
+    "dmsp_1994_F10": "0c82a499375e32314e5b84715511cdf4a62bc139e3f200d69874f6b5259855a5",
+    "dmsp_1994_F12": "083eda8a05a01546053756d74b6a2dd0704b417f3732f369c2149d0f5b6efea0",
+    "dmsp_1995_F12": "a1d432aa7b0362fc7e17d9e428257d8f7164d9ce304fc1256585b33f03d7bc6a",
+    "dmsp_1996_F12": "16fa5d1b9d3a5c06dfad4fa625d577f0d3b5f38c88dc69fce6857d8090b4d24d",
+    "dmsp_1997_F12": "91a02a47bc85e2b689376cf07839e70422530fb4eeec226c495c75f23cef76bb",
+    "dmsp_1998_F12": "6e0d163790f1d98b3fa62a20d684bbd317f4acc0049908eee0979f4c43fa1b26",
+    "dmsp_1999_F12": "ca68b87abf2d5e3536dea9bd27d8e47165a7572c1bbb7c069a7b2632986f211d",
+    "dmsp_1997_F14": "2e5271280d4e2d0aa1d7b33b9c4bd638fcb3cfbf145f4291089858e3232cd289",
+    "dmsp_1998_F14": "cda63f8a7d69db7ed3e353ea4fed0ac3456b04cdfce2e8c51e97cb41dd20bf9f",
+    "dmsp_1999_F14": "ffa27ddd6e29c61fad36199dbf2d5752b8787efa8a1567d8ff21ca967bfb291a",
+    "dmsp_2000_F14": "3b34bec46992f6e6a1e175e9d7e6d4a0a6a7382707dd6d900c61f51ecadc784c",
+    "dmsp_2001_F14": "353ce94a158137f5348523ad2d81317bc48a6dc702d5ae8380f3e59b32d3329f",
+    "dmsp_2002_F14": "220856d2d3b312fcb047a5b63d6d00e3ce1f9a61127fb0a12d78184a83db97ad",
+    "dmsp_2003_F14": "737d92dad3a1abbdbb709a40f8c05e4583c3d7b6434b0f1f1396ecb3de3fdf67",
+    "dmsp_2000_F15": "13497d9cdb7440719ef34376268beffb0118292bc51377ae51feb787c58a28d4",
+    "dmsp_2001_F15": "b63f70d7f62f8baca828513468e2c1c717de6f1b4bbc2bb2c7ce96606af23f3e",
+    "dmsp_2002_F15": "13ca85278bd885a06d1876385b54646e351ccc6cdedac341a64e71f2030539ac",
+    "dmsp_2003_F15": "c0bd43d34ca7b94a27751d5ed1b08aaf66c4a028c9c35e8436ec29ca63ca4bd2",
+    "dmsp_2004_F15": "8c6359591f79891a839f10675dbcc47028714eabe95269fb8673eb5eaf4ff215",
+    "dmsp_2005_F15": "dff1c51de30d9e86a12d62068d88f95aba15e53778bdfd83edc71ccb59eb1ac5",
+    "dmsp_2006_F15": "4cd449cf54a5369475bf24d27ce4c0ece5b0e784ff5af964f70157f8f82945f2",
+    "dmsp_2007_F15": "20083e137682c935063a07b6c40d293ea9d518041ca0acb21372337bae425ee5",
+    "dmsp_2004_F16": "3e7c98b517a30bf97f27b73e79e28169fa06e945fbe593df3c76730199b9c0c6",
+    "dmsp_2005_F16": "d793c54f4607437d6881c11196d7a03594f6bb85e67a0154345a82226d2e0144",
+    "dmsp_2006_F16": "e93636bcda27f836d1b1895947cbe0e494b229915ff55957ff863881fab7a768",
+    "dmsp_2007_F16": "aec1798202074db4399aec7fe1b06c6f29939c3c1bda74a3fb37ff24a8eb41ba",
+    "dmsp_2008_F16": "bb21daf78248f82732a0829a2ea3f0babcd18dabd0669b47037286a5c1443569",
+    "dmsp_2009_F16": "6685667386e165a5f3c650231ad64e4164a534b9f6c52e533baaec97c0cc8479",
+    "dmsp_2010_F18": "515d52984b3704db2c8c891823bc28e0a7dbe7e9efa6aec6afe252b6aa237817",
+    "dmsp_2011_F18": "1acb995b4f5e099b64360ed224715fbe25b6efd73c17bc4bba8f9d3806bec92a",
+    "dmsp_2012_F18": "579d93ad8a973a22b0d94e16c0ffe31142d16d7187388c059fe8d39afcccf8c0",
+    "dmsp_2013_F18": "b4067174dd19ff85d04c22ea5bf3bbd5c54b8cc74bb53487dcbbdc47f22d7568"
+  },
+  "native_viirs_coverage_masks": {
+    "2012": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2012.tif",
+      "mask_sha256": "8f0a8764a78547bf390a8dd82b1bbb41e5dfa048f97a9e946759d5bfa163db75",
+      "reference_kind": "eog_original",
+      "report_sha256": "2956d40fe6c3b9e570251f30af2b4614b87c021bfbc085f3c5fda2cf05d6e6f6",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "652479ddd33a85f85149a0464cc2122cded42db4a7e6ea168055f6b20d8aae59",
+      "panels_sha256": {
+        "district": "07b48227863275b71413f48f4293b2692e8feb6a24e38bb4171be006406cf697",
+        "ac": "386fe5b9b2e2cf1f5cfa1ad926b815cf7a4940e533329f3ad3061a8d0e2aca3d",
+        "pc": "ce7357d909877d05cc3a07f644e1d8fb0816f1fbe99de214505df83c8a406b71"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 21,
+        "ac": 20,
+        "pc": 26
+      }
+    },
+    "2013": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2013.tif",
+      "mask_sha256": "1ffc09a4ec0ab9fbb9f80c27d2b0d19dfd0bb2cef837c00ca2eac25789b22d15",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "498d9e3ddb35ada62e80669518166ffc592c921898d823b527a6a13f84c49f0c",
+      "panels_sha256": {
+        "district": "8beda22d99c8a0cc7fc8f48378431e5ecd3a6a1038b6e9e8f3ada7d28e359128",
+        "ac": "ea74f61f711a22c07ff7e9103832d05b3d4d74a33ff03d16ee1a6d134551d422",
+        "pc": "e09d1c13698e8d044c2fc41c3aec68493acab1714ab1d339cb833b07bd4c4cf3"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 140,
+        "ac": 0,
+        "pc": 140
+      }
+    },
+    "2014": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2014.tif",
+      "mask_sha256": "e41108ffe85902134c1d04877d21c7b4b5bf6c71d38a4938eb0021faafcee090",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "e3e139121240a2c94770ddcf796648c1dce05abc514ff0151cb818134c52eaf0",
+      "panels_sha256": {
+        "district": "ccc25936c15a0a7a644e3f6586b2b9f38383a86b893d40fbecd1cbbdfdbb0e40",
+        "ac": "4a82b2f5ccc9ded7b700b9bb06dd6556a2fe5328fbcdf779cb3169e3bd27d7e9",
+        "pc": "5fc2fdf27cd85dcffe2969f63223e52e11269cf9745715e680dba518b3fae5e7"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 35,
+        "ac": 2,
+        "pc": 39
+      }
+    },
+    "2015": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2015.tif",
+      "mask_sha256": "c4197f54155baa4f7d07ef018445c71e24538c1a5e324aa39d9070452f321ec7",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "fd1fb9a3b2c1aef0d0a2b8bb0a5be01b95be2ab19b68f034a64fe9c299e9ce75",
+      "panels_sha256": {
+        "district": "d3b3be161f1c8f14e379c275ba24df8bee71b5e2a241842637209fd2742e30aa",
+        "ac": "7b102cf5d453c56fb88ad31934da5775f1b151f3d907bfe33698eb60b9c2d8cd",
+        "pc": "155bed37178ff9a081b16e034aa446c37c931449ed616964be610dae919207a8"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 187,
+        "ac": 67,
+        "pc": 191
+      }
+    },
+    "2016": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2016.tif",
+      "mask_sha256": "2401a5718f5064da1b493889bbc358d17fc0a0ce1282b53a998b9d770780a4a8",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "c2e167d7e1a7c7910b2909876af50e1891441312f054343a4d58d92923821ffb",
+      "panels_sha256": {
+        "district": "22fb20a80ff022bccbe24603853c665fd5e25949420dbbe1638d8e0b58b80ac4",
+        "ac": "08413581e30b86be71534f5fd2fc296104c561ac6bfc5777a5a700328f07316e",
+        "pc": "40fcf0bc72bfe3ca57d7cbad8426ba279e3c17b9caae333b900e970f4648b236"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 188,
+        "ac": 61,
+        "pc": 195
+      }
+    },
+    "2017": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2017.tif",
+      "mask_sha256": "6285fe672d55384aecf4a54003e2af81d37a7a2594ef6e84dafcfdb6e35920b1",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "405c304387b1035781f54a5c8ea3cc5897bf32da89c4e814215410acad02b1a9",
+      "panels_sha256": {
+        "district": "54ce29e4d9fa34e2e2432bf75cdbd829764e0ed511883589dd18614c0bde78a0",
+        "ac": "2fbf5f22e243a734447f4fb132aea655e52f52f7b92f8bbd723110bbbc75da7d",
+        "pc": "e0f349a412fc581bda350a02c641331df69dc241a22360f862ff8edcb4d56710"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 288,
+        "ac": 68,
+        "pc": 289
+      }
+    },
+    "2018": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2018.tif",
+      "mask_sha256": "4e88b1749fea58d07f25a2a6982b3c48100bc8fba7b9f16c4f8617ebe3ceb0ef",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "972bf822848940d2309d9843cdfd93e661692ff77fb64f0adf1ed5299443cee9",
+      "panels_sha256": {
+        "district": "387a0835086cdf375491014c680504a62ddb95e9df32e892bdade67f2839a99e",
+        "ac": "4ff43400bc0bc4978b23606cdab9145898c2c014f4fe932ce0433abc94923001",
+        "pc": "53a15e8dc9590c71c51bb75ddd1a2833b310515e9e4b599d649e4d6d9e1ebb2b"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 262,
+        "ac": 132,
+        "pc": 266
+      }
+    },
+    "2019": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2019.tif",
+      "mask_sha256": "9e8ffab1ae51da56f201f87b77942387e6d38a8fa0a8ab89474bd0e787d98206",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "a477e7531bcc8ca72df7ee169b5d689df53750f961b0069deffbe36228f698b4",
+      "panels_sha256": {
+        "district": "7469e3097da2fecfe3437304ff5f759349c0e90d65ebb52c9985fb88a7f2e8a8",
+        "ac": "9815546cc8f2f6addb66ac945f5a019ba20b769d06ae40cd9b6b756b2ab88523",
+        "pc": "3ceb7b11de609bfad529a79dbe611d11783ec0f0ca77eaf480d09365ae175fa1"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 227,
+        "ac": 135,
+        "pc": 229
+      }
+    },
+    "2020": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2020.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "f07bfdc867275b97ffae85351b2a093a9c1b8007e1c0cb1fa94866a36268ef10",
+      "panels_sha256": {
+        "district": "0b333fda8b3232ef4cae7eca7c26acce18199c77260c97485ef8df9462e05d96",
+        "ac": "e0a073c61445b7a5881a6489fa7023180b82e7d451a56925dada6ccf15a4c665",
+        "pc": "85eb5865688a613c87019b0c39a086c2bbdb4ffce2d45d4b0854433c351ed215"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2021": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2021.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "8af0bae7a356a344c4a78d2a13ba7e4b7d8b75a079c727690526ae7587b47c7c",
+      "panels_sha256": {
+        "district": "dbc7d1b5b292ec69f095b57817608867290b7cdfb3eef21892cef607a98526be",
+        "ac": "15c4bc943c0fa8f614af63535b498c8f0436eb4f7de23580bed7739d7ec70646",
+        "pc": "f54cbd09bfaf0bd071b8b39b5e38645da75019784b018632ca63148209ef16b2"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2022": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2022.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "4cafb5635bef35cef731a6ffc3f5820fd21ee68b6abe1c38a48ff5dcd34c2cd6",
+      "panels_sha256": {
+        "district": "7b82216fd23d89b4f3413cbcb98903b6560fdaf813305972ceaceca10ad74290",
+        "ac": "743c20464b8a98a09d67c361903bcddc32e6416a1151012db1349a720c6eb9bb",
+        "pc": "3d1fb85b97224b53cf4ae1889e0b850c8cd6911520d477143f1e8d7b3f085d51"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2023": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2023.tif",
+      "mask_sha256": "c3976a7c55f8a36e27ec542093a4fe94dd682fa3badfe7b6dce0f8eaa8046b4b",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "d347e77825aec4f422fbd591c5709a5dfd8caf8b1d7fe7386ac564874bafc1f4",
+      "panels_sha256": {
+        "district": "b749654a3a05a38d5c167f775b2ec0ee518c7ddc092fae225f86a35b7ba30e8e",
+        "ac": "8f8322729da07f22f3f08c64aee6f853adebf68cb41e7fa79083077211c21075",
+        "pc": "c8b30588dba03956abe37740950075adf0f30d2ac95a5e7dd9df9395880442d3"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2024": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2024.tif",
+      "mask_sha256": "36f940a70ffe4eded3009de2d735cc5ce5a923fc3687c5b00cc27b954d409e78",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "4bc2e0760dd103490e9ba0f084b84d6abe2beae8b63ddcf8005033d594566056",
+      "panels_sha256": {
+        "district": "1f5ccc284e4090aa6120e5f0ab79ede9b5839868cc5712d997634bcee0efc035",
+        "ac": "88d1ea8c8c97582bef97d45bdd98f4272a9c4354b0e46e3a707e224b32247d21",
+        "pc": "741befb12f4485aff4f75122b2278887ea5f92ad6a77214f0219b14e651bd8c7"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 8,
+        "ac": 8,
+        "pc": 8
+      }
+    },
+    "2025": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2025.tif",
+      "mask_sha256": "2546011f48cb5e281ff9099d5910710c3e61aafb8e782773f422c52fe3eb9da7",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "68b562b32c5a2a5a40c30fb1f6ece4d524e8a1e2746e3bf4671b1bd6fbe37942",
+      "panels_sha256": {
+        "district": "3b3cc09006c75968664947068be41504fad04007e6c8a0c3f638493efa4cebe6",
+        "ac": "f357da5ca8c5b39c6ecfd338001f5c65263a1596596d50832b296fb1274b31aa",
+        "pc": "cc2d6ccbb457c92e333bfc6b620f514a64a024d211b4f07c3539d21e3ad6b228"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 16,
+        "ac": 16,
+        "pc": 16
+      }
+    }
+  },
+  "monthly_checks": [
+    {
+      "period": "2026-01",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 84011.72998513281,
+          "production_sum": 84011.72998513281
+        }
+      ]
+    },
+    {
+      "period": "2026-02",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 96657.10000580549,
+          "production_sum": 96657.10000580549
+        }
+      ]
+    },
+    {
+      "period": "2026-03",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 93779.59992030263,
+          "production_sum": 93779.59992030263
+        }
+      ]
+    },
+    {
+      "period": "2026-04",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 92610.54996594787,
+          "production_sum": 92610.54996594787
+        }
+      ]
+    },
+    {
+      "period": "2026-05",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 91346.24998534843,
+          "production_sum": 91346.24998534843
+        }
+      ]
+    },
+    {
+      "period": "2026-06",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 92557.38997184485,
+          "production_sum": 92557.38997184485
+        }
+      ]
+    },
+    {
+      "period": "2026-07",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 83030.03998813592,
+          "production_sum": 83030.03998813592
+        }
+      ]
+    },
+    {
+      "period": "2026-08",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 68845.64995138347,
+          "production_sum": 68845.64995138347
+        }
+      ]
+    },
+    {
+      "period": "2026-09",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 73707.40994742513,
+          "production_sum": 73707.40994742513
+        }
+      ]
+    },
+    {
+      "period": "2026-10",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 81899.69996787608,
+          "production_sum": 81899.69996787608
+        }
+      ]
+    },
+    {
+      "period": "partial-year",
+      "checks": [
+        {
+          "region_id": "historical-pc-jammu-research-2004:S09:6",
+          "checked_pixels": 41813,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 86034.16841210154,
+          "production_sum": 86034.16841210154
+        }
+      ]
+    }
+  ],
+  "monthly_audit_sha256": "ca37efe5b115571fee9a656ab3e6b9017e2446a40e09984e921226f75f435763",
+  "csv_parquet_all_columns_roundtrip": "passed",
+  "geometry_metadata_and_source_flags": "preserved",
+  "geojson_coordinate_tolerance_degrees": 1e-12,
+  "geojson_symmetric_difference_m2": [
+    0.0
+  ],
+  "license_scope": {
+    "boundary": "DataMeet Trust CC BY-SA 2.5 India; Ministry of Rural Development PMGSY, 2022 citation, Government Open Data License India. Preserve both source attributions and applicable terms.",
+    "nightlights": "Original DMSP, VIIRS, Li and Chen product terms remain separate; aggregation does not relicense inputs.",
+    "reference_maps": "Comparison only; no original source-map image redistributed.",
+    "publication_basis": "User-authorized separate coarse fixed research derivative, after independent geographic and raster checks; exact historical/administered extents remain unverified.",
+    "grants_new_license": false,
+    "source_terms_resolved": true
+  },
+  "unchanged_editions_rebuilt": 0,
+  "files": [
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-jammu-research-2004",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-jammu-research-2004_dmsp.csv",
+      "bytes": 79210,
+      "sha256": "edbe6a7eff26ffa0103fde8039b045ff1f4793c2431a280ace8f1acf53c0d6ad",
+      "rows": 34,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/nightlights_historical-pc-jammu-research-2004_dmsp.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-jammu-research-2004",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-jammu-research-2004_dmsp.parquet",
+      "bytes": 38279,
+      "sha256": "d40c76a7965c2a016242067cd386a4221ea10d505c90d5ce99433e0f4a632e00",
+      "rows": 34,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/nightlights_historical-pc-jammu-research-2004_dmsp.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-jammu-research-2004",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs.csv",
+      "bytes": 32400,
+      "sha256": "7e1b681f70432853f149df17b4e5b942ee2916bf8cccc260496eabd963b5355c",
+      "rows": 14,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/nightlights_historical-pc-jammu-research-2004_viirs.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-jammu-research-2004",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs.parquet",
+      "bytes": 36593,
+      "sha256": "a298c6496edd2f9656df7020f7d9b81e598b25d14248fbdb8b3757773edd75a0",
+      "rows": 14,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/nightlights_historical-pc-jammu-research-2004_viirs.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-jammu-research-2004",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-jammu-research-2004_harmonized.csv",
+      "bytes": 82279,
+      "sha256": "a7138a752b9547a0133f407d7a95ff58b4b98acfc097a68d2208f9deba266c10",
+      "rows": 34,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/nightlights_historical-pc-jammu-research-2004_harmonized.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-jammu-research-2004",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-jammu-research-2004_harmonized.parquet",
+      "bytes": 43906,
+      "sha256": "16dd88fd2926f0a47ff56305d9835d1a007ff8427db9fe2bbe4e16633a052ccf",
+      "rows": 34,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/nightlights_historical-pc-jammu-research-2004_harmonized.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-jammu-research-2004",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs-monthly-2026.csv",
+      "bytes": 24977,
+      "sha256": "c3e93d4f25edd4352cce3c56b23fb333a4a129732d17d95056ec65f27c483eb6",
+      "rows": 10,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/nightlights_historical-pc-jammu-research-2004_viirs-monthly-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-jammu-research-2004",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs-monthly-2026.parquet",
+      "bytes": 40640,
+      "sha256": "1860d9fdaddfad1359413f8c461910623df7bcdc7af6d7bb79ad98f09b21f9ba",
+      "rows": 10,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/nightlights_historical-pc-jammu-research-2004_viirs-monthly-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-jammu-research-2004",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs-partial-2026.csv",
+      "bytes": 3299,
+      "sha256": "a977c5abbdfb6c8c7533268a25c51b51eadf91c35cf0e49b901fa065f77aee46",
+      "rows": 1,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/nightlights_historical-pc-jammu-research-2004_viirs-partial-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-jammu-research-2004",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs-partial-2026.parquet",
+      "bytes": 40064,
+      "sha256": "9c6855d321815da9db8746d6d920734f6e3bddec58762c20d00163d707d17b98",
+      "rows": 1,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/nightlights_historical-pc-jammu-research-2004_viirs-partial-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    }
+  ],
+  "boundaries": [
+    {
+      "file": "historical-pc-jammu-research-2004.parquet",
+      "sha256": "a4bcda1ae75a910f2786f548c6ef8b6d68a611b3ccfca3d144042cb5b08683ba",
+      "rows": 1,
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/historical-pc-jammu-research-2004.parquet"
+    },
+    {
+      "file": "historical-pc-jammu-research-2004.geojson",
+      "sha256": "440ab00cd68f76395f457138ab150983bd8a96517aad5251e58a9cc4637039a8",
+      "rows": 1,
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/historical-pc-jammu-research-2004.geojson"
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "status": "conditional research-scope candidate for independent review, not certified and not published",
+  "method": "Exact union of unchanged DataMeet Jammu polygon and existing PMGSY Rajouri blocks4348 Nowshera and7934 Qila Darhal. No fitting, tracing, snapping, buffered padding or subtraction of neighbours.",
+  "historical_scope": "Jammu PC6,2004 identity retained1976framework. ECI2008physicalp166 specifies Jammu,Rajouri,Poonch districts as at1Aug1975. Modern Samba district labels are not used to reassign the retained internal edge.",
+  "geometry_vintage": "DataMeet2019file plus PMGSY2022citation. Exact geometry observation dates unknown; fixed research footprint, not exact2004border.",
+  "crs": "EPSG:4326 stored; all metric areas/distances EPSG:32643",
+  "base_area_sq_km": 7357.290009479367,
+  "candidate_area_sq_km": 7503.459452244643,
+  "addition_area_sq_km": 146.16944267428397,
+  "removed_area_sq_m": 0.0,
+  "candidate_valid": true,
+  "candidate_parts": 1,
+  "candidate_interior_rings": 0,
+  "bounds_lonlat": [
+    73.98500308422501,
+    32.440235665743444,
+    75.34359476458678,
+    33.99782709004825
+  ],
+  "base_wkb_sha256": "17bbb8f0576ff1469c114cd7d7b9e571a796f6b0b4616430ce7ff36c3bf4c9ee",
+  "candidate_wkb_sha256": "ab42f4823f195bf15acaf81e9836a5fd13a202ad376eceee7f85db680600aeda",
+  "addition_wkb_sha256": "0e2bdd4504dedd769ccfef99827db98902c2c76be3548f7d79c3d1e6ac5b2db4",
+  "block_geometries": [
+    {
+      "block_id": 4348,
+      "name": "Nowshera",
+      "district": "Rajouri453",
+      "valid": true,
+      "source_wkb_sha256": "0e82af27a36b2ea3c449c1d26d4facda2d53efb05d8b48217f99f8981c13cfbb",
+      "area_sq_km": 190.37858957928188,
+      "outside_base_sq_km": 67.91828820763908
+    },
+    {
+      "block_id": 7934,
+      "name": "Qila Darhal",
+      "district": "Rajouri453",
+      "valid": true,
+      "source_wkb_sha256": "7ea47cb5e35abc3feaaeda8bdf2357358f493789e0b53e80fbe9970a3b4d4be4",
+      "area_sq_km": 147.80432573186764,
+      "outside_base_sq_km": 78.25115440812685
+    }
+  ],
+  "source_geometry_file_revisions": {
+    "DataMeet": {
+      "commit": "78995e7e2e834fcce9fbc4394a2a3b10d628c3e3",
+      "file_revision_timestamp": "2019-04-02T14:19:04+05:30"
+    },
+    "PMGSY_blocks": {
+      "commit": "3eb608c0cb2c7fe64a6f79233a80e4e91ddf7526",
+      "file_revision_timestamp": "2022-02-23T12:28:25+05:30"
+    },
+    "warning": "Git file revision timestamps are not surveying or boundary observation dates."
+  },
+  "two_blocks_mutual_overlap_sq_m": 0.0,
+  "neighbour_checks": [
+    {
+      "pc_no": 2,
+      "pc_name": "Srinagar",
+      "intersection_sq_m": 0.0,
+      "addition_intersection_sq_m": 0.0,
+      "separation_distance_m": 0.0,
+      "source_wkb_sha256_epsg4326": "7e7fcf0771cf568f9d32d0496e8906f371740b84f14d24b78ddcb844c933a847"
+    },
+    {
+      "pc_no": 5,
+      "pc_name": "Udhampur",
+      "intersection_sq_m": 0.010705304476331426,
+      "addition_intersection_sq_m": 0.0,
+      "separation_distance_m": 0.0,
+      "source_wkb_sha256_epsg4326": "f8dd74fe5f3f104a48a9d40f7c034583d323191303060ce1554ad13867b82234"
+    },
+    {
+      "pc_no": 3,
+      "pc_name": "Anantnag",
+      "intersection_sq_m": 0.0,
+      "addition_intersection_sq_m": 0.0,
+      "separation_distance_m": 0.0,
+      "source_wkb_sha256_epsg4326": "ce9f8cb2ec74d7796924f2ae6fc61bbadb0db8118b8c79fd7e0802109576b251"
+    }
+  ],
+  "combined_four_pc_enclosed_gaps": {
+    "count": 3,
+    "total_sq_m": 0.07805069326076691,
+    "max_sq_m": 0.04965534242728609,
+    "meaning": "Only holes enclosed by these four polygons; not a certification of full six-PC coverage."
+  },
+  "historical_name_controls": {
+    "total": 599,
+    "matches": 595,
+    "failures": 4,
+    "caution": "Not an accuracy percentage. Name identities can be wrong and SOI map-label positions can differ from village locations; all failures retained."
+  },
+  "remaining_four_controls": [
+    {
+      "old_village": "Nah",
+      "old_district": "Rajauri",
+      "old_code": "00490600",
+      "soi_label": "N<h",
+      "soi_objectid": 802379,
+      "expected_in_jammu": true,
+      "inside_datameet": false,
+      "inside_pmgsy": true,
+      "inside_combination": true,
+      "distance_to_bhuvan_unit_km": 3.291806789669329,
+      "distance_to_combination_edge_km": 3.14508596667761,
+      "inside_repaired_candidate": false,
+      "distance_to_native_datameet_edge_km": 1.2794597962736085,
+      "distance_to_repaired_edge_km": 1.2794597962736085,
+      "matches_historical_expectation": false,
+      "interpretation": "SOI label conflicts with a separately mapped Nah habitation 3.119km away inside the unchanged base; not an established missing village."
+    },
+    {
+      "old_village": "Rewar",
+      "old_district": "Jammu",
+      "old_code": "00583700",
+      "soi_label": "Rewar",
+      "soi_objectid": 795539,
+      "expected_in_jammu": true,
+      "inside_datameet": false,
+      "inside_pmgsy": true,
+      "inside_combination": false,
+      "distance_to_bhuvan_unit_km": 1.0536758791569307,
+      "distance_to_combination_edge_km": 0.3419790836339231,
+      "inside_repaired_candidate": false,
+      "distance_to_native_datameet_edge_km": 0.34197908363300616,
+      "distance_to_repaired_edge_km": 0.34197908363300616,
+      "matches_historical_expectation": false,
+      "interpretation": "SOI point342m and separate habitation61m outside the unchanged internal edge; retain as a minor unresolved edge discrepancy."
+    },
+    {
+      "old_village": "Mandhera",
+      "old_district": "Kathua",
+      "old_code": "00643000",
+      "soi_label": "Mandhera",
+      "soi_objectid": 794430,
+      "expected_in_jammu": false,
+      "inside_datameet": true,
+      "inside_pmgsy": true,
+      "inside_combination": true,
+      "distance_to_bhuvan_unit_km": 7.982542244279448,
+      "distance_to_combination_edge_km": 4.051021838982423,
+      "inside_repaired_candidate": true,
+      "distance_to_native_datameet_edge_km": 4.051021838982423,
+      "distance_to_repaired_edge_km": 4.051021838982423,
+      "matches_historical_expectation": false,
+      "interpretation": "SOI label is7.983km from the old Kathua polygon and7.696km from its habitation namesake; likely false homonym, identity uncertain."
+    },
+    {
+      "old_village": "Kanah",
+      "old_district": "Udhampur",
+      "old_code": "00393100",
+      "soi_label": "Kan<h",
+      "soi_objectid": 802184,
+      "expected_in_jammu": false,
+      "inside_datameet": true,
+      "inside_pmgsy": true,
+      "inside_combination": true,
+      "distance_to_bhuvan_unit_km": 7.69138433783019,
+      "distance_to_combination_edge_km": 0.08318376781258201,
+      "inside_repaired_candidate": true,
+      "distance_to_native_datameet_edge_km": 0.08318376781217883,
+      "distance_to_repaired_edge_km": 0.08318376781217883,
+      "matches_historical_expectation": false,
+      "interpretation": "SOI label is7.691km from old Udhampur unit; two habitation namesakes in Jammu/Reasi. Ambiguous identity, point83m inside the unchanged edge."
+    }
+  ],
+  "unchanged_district_operational_controls": {
+    "districts": "Rajouri and Poonch",
+    "total": 1295,
+    "duplicate_hab_id_records": 0,
+    "outside": 9,
+    "outside_over_1km": 0,
+    "max_outside_km": 0.6863246653616936,
+    "caution": "These points share PMGSY source lineage; count is corroboration, not independent accuracy."
+  },
+  "independent_cia2004_added_area_screen": {
+    "area_west_of_manually_read_stroke_sq_km": 9.303355372393531,
+    "max_width_west_km": 1.3631886537641928,
+    "interpretation": "The new blocks broadly follow the India-administered side. Narrow crossings of the manually sampled small-scale stroke must not be called certified exclusions or precise LoC error. Registration held-out errors1.67-2.75pixels are not boundary accuracy."
+  },
+  "independent_un2011_added_area_screen": {
+    "area_west_of_approximate_line_sq_km": 20.626198660569596,
+    "max_width_west_km": 1.7936657101682105,
+    "interpretation": "Approximate UN line is a comparison, not ground truth and was not used to construct the geometry."
+  },
+  "un2011_sample_screen": {
+    "samples": 102,
+    "native_median_km": 1.7741893134575473,
+    "native_p95_km": 7.523724121067218,
+    "native_max_km": 10.332149009068736,
+    "repaired_median_km": 1.2320735817374597,
+    "repaired_p95_km": 4.34064504024872,
+    "repaired_max_km": 6.256483157770229,
+    "warning": "Full outer boundary retains kilometre-scale uncertainty. Do not describe as exact administered-area or certified historical boundary."
+  },
+  "broad_reference_comparison": {
+    "historically_corrected_reference_iou": 0.9239729485446029,
+    "centroid_separation_km": 2.358101563629647,
+    "candidate_outside_reference_sq_km": 353.42524776603227,
+    "reference_outside_candidate_sq_km": 234.8993554898883,
+    "warning": "Diagnostic only. Approximate UN mask and Bhuvan placement uncertainty; source independence is incomplete. Not boundary accuracy."
+  },
+  "rejected_alternatives": [
+    "One-block Nowshera-only repair left14 Rajouri habitation records over1km outside, all in Qila Darhal.",
+    "Whole modern district union misassigns post2001Kathua/Udhampur transfers to Samba.",
+    "Bhuvan transfer polygon subtraction has misplaced units and residual conflict; identity roster retained only."
+  ],
+  "sources": [
+    {
+      "local_file": "india_pc_2019.shp",
+      "sha256": "b957908218b43eccf31bf6166bf2d01ed3a4576d6b218787334cb1756659ab51",
+      "role": "Unchanged base PC source",
+      "url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+      "terms_or_limitations": "DataMeet Trust, CC BY-SA2.5 India"
+    },
+    {
+      "local_file": "JammuAndKashmir.zip",
+      "sha256": "bea8f01ef78af90a926cea8c31e9a7f56068643704ed58ad2089f3346b932197",
+      "role": "Two whole existing Rajouri block polygons",
+      "url": "https://geosadak-pmgsy.nic.in/OpenData",
+      "terms_or_limitations": "Ministry of Rural Development,2022 citation; Government Open Data License India; retain attribution"
+    },
+    {
+      "local_file": "MasterData.xls",
+      "sha256": "cecace44f6b639096d82b7edfd56ca683aa2c0f82d25dcef6ce0122eb7696f0b",
+      "role": "Block names and district identifiers",
+      "url": "https://github.com/datameet/pmgsy-geosadak",
+      "terms_or_limitations": "Same PMGSY source citation"
+    },
+    {
+      "local_file": "cia-kashmir-2004.pdf",
+      "sha256": "c1d3809cc9eaf9975d2f4625ced0a54697180199075dbc0c4d4a0ab563453698",
+      "role": "Independent administered-area screen dated2004",
+      "url": "https://maps.lib.utexas.edu/maps/middle_east_and_asia/kashmir_region_2004.pdf",
+      "terms_or_limitations": "U.S. government map, small scale; not a legal border survey"
+    },
+    {
+      "local_file": "un-kashmir-2011.pdf",
+      "sha256": "a0d97016ebdf2f90b3f58451611d936f7e03e4f394e89398a31a77b9b656e99b",
+      "role": "Independent approximate LoC screen",
+      "url": "https://digitallibrary.un.org/record/718165/files/3953_Rev-_4.pdf?ln=en",
+      "terms_or_limitations": "Reference only; no source raster redistributed"
+    },
+    {
+      "local_file": "order2008.pdf",
+      "sha256": "9e1ac49aa952febc8e4f57ed23abd28218a21887f355f8dad1502ab5c0d65e69",
+      "role": "Retained historical PC scope, physicalp166, district extent1Aug1975",
+      "url": "https://www.eci.gov.in/Documents/Delimitation/DelimitationofParliamentaryAssemblyConstituenciesOrder-2008%28English%29.pdf",
+      "terms_or_limitations": "Authoritative electoral identity reference"
+    },
+    {
+      "local_file": "JammuAndKashmir-habitations.parquet",
+      "sha256": "e24d772268cc829977637f0f92d08ec3bdb89cc700bf81498ed231d12a4909ee",
+      "role": "Operational settlement corroboration; shares PMGSY lineage",
+      "url": "https://geosadak-pmgsy.nic.in/OpenData",
+      "terms_or_limitations": "PMGSY Government Open Data License India"
+    },
+    {
+      "local_file": "jammu-independent-old-name-soi-controls.parquet",
+      "sha256": "55e0d7d40a5db67aef8b7c486b21b6dcd5cf412e25d64c2d8e1e13f01e06da65",
+      "role": "Full independent-coordinate historical-name selection, all failures retained",
+      "url": "",
+      "terms_or_limitations": "SOI geographic labels plus Bhuvan old district identity; no claim of perfect one-to-one identity"
+    },
+    {
+      "local_file": "JammuAndKashmir.zip",
+      "sha256": "17e3d697415c1ab7cfb7982c7d1616653d78d0b288ed11dd42da5e5527e70c6c",
+      "role": "Original operational point archive",
+      "url": "https://geosadak-pmgsy.nic.in/OpenData",
+      "terms_or_limitations": "Government Open Data License India; shares block source lineage"
+    },
+    {
+      "local_file": "Bhuvan_JK_Villages.parquet",
+      "sha256": "4b4edfa34b688f49a024fc7ded0c7f741e1f22132d614a287cb9c1469c817451",
+      "role": "Old Census code identity; geometry is not used for the repair",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries",
+      "terms_or_limitations": "Retain original source terms. Material placement errors prohibit treating every polygon as a true village perimeter."
+    },
+    {
+      "local_file": "SOI_places.parquet",
+      "sha256": "396ab67c5d9f91958a58ddc845090a98d487ca0ac72299c9db0e730adc8a317f",
+      "role": "Independent geographic label coordinates",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries",
+      "terms_or_limitations": "SOI map label anchors; not assumed exact settlement centres"
+    },
+    {
+      "local_file": "README.md",
+      "sha256": "bba0bc9ff2cea074771ec9d2a13922b3743446263c20169812c7c205e9f93a19",
+      "role": "Dataset-specific DataMeet geometry license",
+      "url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+      "terms_or_limitations": "CC BY-SA 2.5 India, distinct from repository software MIT license"
+    },
+    {
+      "local_file": "README.md",
+      "sha256": "1ac7027ecae52a5fa0c1f6abead5bb982d688dc09443c94c71d7e122aaad3f3e",
+      "role": "PMGSY source citation and terms",
+      "url": "https://github.com/datameet/pmgsy-geosadak",
+      "terms_or_limitations": "Government Open Data License India"
+    },
+    {
+      "local_file": "india_pc_2019.dbf",
+      "sha256": "3c0fb374de0ddf04f2555dfadb97b195cc85b46f78dfd9b97849b6342b96cb41",
+      "role": "DataMeet shapefile sidecar"
+    },
+    {
+      "local_file": "india_pc_2019.prj",
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "role": "DataMeet shapefile sidecar"
+    },
+    {
+      "local_file": "india_pc_2019.shx",
+      "sha256": "51ee75d53a908eb78daa5acfe713e514ff465729448e5870b9d23c1dc036be25",
+      "role": "DataMeet shapefile sidecar"
+    }
+  ],
+  "publishing_condition": "Independent reviewer must assess the added-sector map screen and residual mismatches. No nightlights or publication in this build. Retain DataMeet share-alike terms and both source attributions if released."
+}
