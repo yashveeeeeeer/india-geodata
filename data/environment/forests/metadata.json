@@ -1,12 +1,12 @@
 {
   "name": "env-forests",
   "title": "Forest Boundaries",
-  "description": "Forest cover maps and reserve/protected forest boundaries (2021–2024) from the Forest Survey of India, PM GatiShakti, and Survey of India.",
+  "description": "Forest administrative boundaries, Recorded Forest Area (RFA), wildlife areas and eco-sensitive zones from government sources. RFA is not forest cover.",
   "category": "environment",
   "level": "forests",
   "coverage": {
     "spatial": "India (national)",
-    "temporal": "2021-2024",
+    "temporal": "Source-specific; reference dates unverified",
     "admin_level": null
   },
   "sources": [
@@ -19,6 +19,18 @@
       "name": "Bharatmaps",
       "url": "https://bharatmaps.gov.in/",
       "authority": "National Informatics Centre"
+    },
+    {
+      "name": "Bharatmaps RFA layer 0, identified by upstream as Recorded Forest Area from FSI",
+      "url": "https://webgis1.nic.in/publishing/rest/services/bharatmapsnew/RFA/MapServer/0",
+      "authority": "Bharatmaps/NIC; FSI attribution from upstream release notes",
+      "access_note": "Direct request timed out on 2026-11-29; source capture date and service terms unverified."
+    },
+    {
+      "name": "Indian administrative boundaries, forests release",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/forests",
+      "authority": "ramSeraph community mirror",
+      "version_note": "India GeoData retains the 433025078-byte Bharatmaps_RFA.parquet with 422197 rows and SHA-256 b29af35fa4ba40e689f1712239a9c269735c0755098ba97cd3f9a587ffea59a3. It differs from the current upstream Parquet; see README.md for the source trail and archive hashes."
     },
     {
       "name": "PM GatiShakti",
@@ -34,7 +46,8 @@
   "license": {
     "id": "CC0-1.0",
     "name": "Creative Commons Zero",
-    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "note": "For Bharatmaps RFA, CC0 is the upstream maintainer's statement, not an independently verified government-service grant. Retain FSI, Bharatmaps/NIC, DataMeet and mirror attribution; see README.md."
   },
   "formats": [
     "parquet",
@@ -46,5 +59,5 @@
     "repo_files": false,
     "release_tag": "environment/forests"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2026-11-29"
 }
