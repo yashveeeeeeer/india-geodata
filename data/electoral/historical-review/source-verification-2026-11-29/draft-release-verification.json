@@ -1,0 +1,408 @@
+{
+  "checked_on": "2026-11-29",
+  "stage": "draft assets before public release",
+  "all_checks_passed": true,
+  "assets": 50,
+  "checks": [
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "boundary-downloads.json",
+      "sha256": "bff7a07104b1c85588fcb390c23faad3357b701633e1bce5e28999e31a2ec1c7",
+      "bytes": 667,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "downloads.json",
+      "sha256": "061f29809e4a237bbe0a0b9e47b1e582065d1571e8c49e17f98f6df4c816ffdf",
+      "bytes": 6082,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "geometry-verification.json",
+      "sha256": "a0dbe732e966d2d5946844386a518ed7b8f5d77ba031b854464a85c6c3a32670",
+      "bytes": 3650,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "historical-pc-delhi-2004-coarse-research.geojson",
+      "sha256": "6d305b33757fa580d9847333cb761c689063c2745250b1b5f6f790afdf04b4d1",
+      "bytes": 66441,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "historical-pc-delhi-2004-coarse-research.parquet",
+      "sha256": "7064c9ec8bd085b92429396bd1ab90bcb9712d3000adc8165a2ea3b9a2d16d23",
+      "bytes": 70196,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "nightlights-independent-verification.json",
+      "sha256": "97a5900cb89196adfe60a0feadd02ea28605b19ec7e7a1bd1b925564bffa67dd",
+      "bytes": 88496,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_dmsp.csv",
+      "sha256": "aed0309bdea9b86a965862aa30f6028b4a7ee6238887f4b3236efc79c8d13b58",
+      "bytes": 91436,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_dmsp.parquet",
+      "sha256": "b745ad50129db4465981215eb2222dcf2137a30ff77d3726c7b27e7a33fde5f2",
+      "bytes": 35653,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_harmonized.csv",
+      "sha256": "85f181711789169e04b741b5cced9a9f3fcd67461de4ebc494c196ad76ed409d",
+      "bytes": 96867,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_harmonized.parquet",
+      "sha256": "3390bdc238eec70e9addb364c4669a3b1d7aa6a11ba93ccfd30021ee0180c9ff",
+      "bytes": 42213,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs-monthly-2026.csv",
+      "sha256": "18dda23a9a133b106b08c9da4147a26cb4da6ba15872d9362387df664140c209",
+      "bytes": 29650,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs-monthly-2026.parquet",
+      "sha256": "4e8821e0a75457f7a312fc5e5f63f22b78b218c7bbd4a4f592ae84d51509f040",
+      "bytes": 37515,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs-partial-2026.csv",
+      "sha256": "8d478e10ecef189d65911e203cd6450f599354f55b0d2f19dd896233332bcbed",
+      "bytes": 3768,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs-partial-2026.parquet",
+      "sha256": "259b0462eae967a9a0279bb61c8b9340d7452211fca1d22e6c4e79d5cec0bafc",
+      "bytes": 36602,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs.csv",
+      "sha256": "d427e7abfd32998eae65a379eccd27f720d9862e0eb32fed2eaf0aaf572f5adc",
+      "bytes": 37045,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs.parquet",
+      "sha256": "ab008778f0d480fd1cab9da410e8269c5a093a64d29539b1c876ec85b7e19210",
+      "bytes": 33499,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "README.md",
+      "sha256": "438b399872aa1f2a87bc894f135816484a750a15079332144cdb1429f1152bbe",
+      "bytes": 1533,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "research-scope-approval.json",
+      "sha256": "e9a9b7f662ab440a264b4d6e15726383f859c67776a3a0c90f1aa4fac468c32e",
+      "bytes": 1522,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "REVIEW.md",
+      "sha256": "93736accd6645783e4faebf58bee31832032f05a9c3db3af7c15694dbfc1b288",
+      "bytes": 8177,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "root-geometry-check.json",
+      "sha256": "ac3dc044bdc05f2f180a249d1ac5ef8eddd5abb00d344ed718ca6178e7365068",
+      "bytes": 1079,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "SHA256SUMS.txt",
+      "sha256": "e24e85fc3b2e5d6b48a1f6b56770090b79f2e690f7af6624e4f23d78d17a26f4",
+      "bytes": 2578,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "SOURCE_TERMS.md",
+      "sha256": "8e27159f22ea379ee0dd600369017c55bd2318305358bb51e115a05de5723295",
+      "bytes": 836,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "sources.json",
+      "sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+      "bytes": 54024,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-delhi-2026-11",
+      "file": "verification.json",
+      "sha256": "c61b8e3777c720cf3ddd045e44f90ba38209a2622f8980492ae29f561100dc04",
+      "bytes": 124795,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "boundary-downloads.json",
+      "sha256": "4dcf6cf6ddeb840db752d75c4d9cd94fcebeb5131be1cb8ae597e25be9c10d42",
+      "bytes": 639,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "downloads.json",
+      "sha256": "6f03149e316497567244adc4bbd9f3fadbb13217404cd4167036a3108d543ea1",
+      "bytes": 5872,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "geometry-verification.json",
+      "sha256": "04d13c8ac7e0a0759b28ed5d5f79abe15c00a9c4bae4b3efd7ffee85cc8f42e4",
+      "bytes": 2305,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "historical-pc-jammu-research-2004.geojson",
+      "sha256": "440ab00cd68f76395f457138ab150983bd8a96517aad5251e58a9cc4637039a8",
+      "bytes": 204438,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "historical-pc-jammu-research-2004.parquet",
+      "sha256": "a4bcda1ae75a910f2786f548c6ef8b6d68a611b3ccfca3d144042cb5b08683ba",
+      "bytes": 108590,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "jammu-independent-geometry-verification.json",
+      "sha256": "77a50bdfacb42a14385c34aa405c53dcdbf7d4d823732ca04836cf25684983e1",
+      "bytes": 2569,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "nightlights-independent-verification.json",
+      "sha256": "40af99ba56eebbfed1dc2e41312cbef5943a9856f3fecf5482b0c28f052c6779",
+      "bytes": 53353,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "nightlights_historical-pc-jammu-research-2004_dmsp.csv",
+      "sha256": "edbe6a7eff26ffa0103fde8039b045ff1f4793c2431a280ace8f1acf53c0d6ad",
+      "bytes": 79210,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "nightlights_historical-pc-jammu-research-2004_dmsp.parquet",
+      "sha256": "d40c76a7965c2a016242067cd386a4221ea10d505c90d5ce99433e0f4a632e00",
+      "bytes": 38279,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "nightlights_historical-pc-jammu-research-2004_harmonized.csv",
+      "sha256": "a7138a752b9547a0133f407d7a95ff58b4b98acfc097a68d2208f9deba266c10",
+      "bytes": 82279,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "nightlights_historical-pc-jammu-research-2004_harmonized.parquet",
+      "sha256": "16dd88fd2926f0a47ff56305d9835d1a007ff8427db9fe2bbe4e16633a052ccf",
+      "bytes": 43906,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs-monthly-2026.csv",
+      "sha256": "c3e93d4f25edd4352cce3c56b23fb333a4a129732d17d95056ec65f27c483eb6",
+      "bytes": 24977,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs-monthly-2026.parquet",
+      "sha256": "1860d9fdaddfad1359413f8c461910623df7bcdc7af6d7bb79ad98f09b21f9ba",
+      "bytes": 40640,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs-partial-2026.csv",
+      "sha256": "a977c5abbdfb6c8c7533268a25c51b51eadf91c35cf0e49b901fa065f77aee46",
+      "bytes": 3299,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs-partial-2026.parquet",
+      "sha256": "9c6855d321815da9db8746d6d920734f6e3bddec58762c20d00163d707d17b98",
+      "bytes": 40064,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs.csv",
+      "sha256": "7e1b681f70432853f149df17b4e5b942ee2916bf8cccc260496eabd963b5355c",
+      "bytes": 32400,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "nightlights_historical-pc-jammu-research-2004_viirs.parquet",
+      "sha256": "a298c6496edd2f9656df7020f7d9b81e598b25d14248fbdb8b3757773edd75a0",
+      "bytes": 36593,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "README.md",
+      "sha256": "a2cde0868d08e9b2c4c3da29036952043800b39b337a0ba0777573d996c94900",
+      "bytes": 1958,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "research-scope-approval.json",
+      "sha256": "3dc23eb1fd7aedc38643b692b1c404a2ed8ab7d4859a3a696991d215cd866bf4",
+      "bytes": 1626,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "REVIEW.md",
+      "sha256": "4ef0fda0522897c2d684f207e48bf5e0215d991fe5c9cc117feb26baeca6aee8",
+      "bytes": 6117,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "root-geometry-check.json",
+      "sha256": "29e2cbf5cb1afb75a4d9d0ff38d865feb0bd5cb89495fe49442ad5d1a8977266",
+      "bytes": 1472,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "root-scope-decision.json",
+      "sha256": "57636be75942317d3c01c440ffbe007854c34b11247d2507871e9fc7e0d0f0ae",
+      "bytes": 1220,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "SHA256SUMS.txt",
+      "sha256": "cfb53ea3f44dd2dec35ccf04ebcf1c1b0704f403ac99e5cb69b4c3e6b2d44976",
+      "bytes": 2698,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "SOURCE_TERMS.md",
+      "sha256": "280b9b9e67f7656f4d390ffda6faea7ef72d5ffa28ac1b3f0d4bdd6fddc10d97",
+      "bytes": 855,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "sources.json",
+      "sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+      "bytes": 54024,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    },
+    {
+      "release": "historical-pc-jammu-2026-11",
+      "file": "verification.json",
+      "sha256": "c43338f1c2ed223facf7b65296b857f04e05042c96479dd01f89ebd0c0044ad3",
+      "bytes": 85994,
+      "github_digest_matched": true,
+      "downloaded_bytes_matched": true
+    }
+  ]
+}
