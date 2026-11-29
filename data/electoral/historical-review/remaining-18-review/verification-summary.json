@@ -1,0 +1,375 @@
+{
+  "checked_on": "2026-11-29",
+  "historical_reference": 2004,
+  "public_historical_research_identity_count": 526,
+  "reference_roster_seats": 543,
+  "separate_public_current_land_alternatives": 2,
+  "historical_gaps_still_open": 17,
+  "local_checked_research_regions": 3,
+  "public_nightlights_records": 290,
+  "previous_270_download_records_unchanged": true,
+  "live_selectors": [
+    {
+      "url": "https://yashveeeeeeer.github.io/india-geodata/electoral/editions.json",
+      "sha256": "9f31083e981716049e520b665d70eec0818ffeb34187e187a67e650b4ed3fae0",
+      "matches": {
+        "historical-pc-hardwar-2004": 1,
+        "historical-pc-islands-land-2026": 1
+      }
+    },
+    {
+      "url": "https://yashveeeeeeer.github.io/india-geodata/nightlights/boundary-editions.json",
+      "sha256": "131b49c03bd78f976e9e32a40e436bf628e38025d6dc81a68f4f16a11962bf9e",
+      "matches": {
+        "historical-pc-hardwar-2004": 1,
+        "historical-pc-islands-land-2026": 1
+      }
+    },
+    {
+      "url": "https://yashveeeeeeer.github.io/india-geodata/nightlights/downloads.json",
+      "sha256": "a903bd3bd6a0cad9afbfd69d77aa04eaee021a6b70104aea5ee244a879a4c4ae",
+      "matches": {
+        "historical-pc-hardwar-2004": 10,
+        "historical-pc-islands-land-2026": 10
+      }
+    }
+  ],
+  "local_builds": [
+    {
+      "boundary_edition": {
+        "id": "historical-pc-eastern-uttaranchal-2004-research",
+        "level": "PC",
+        "region": "Uttaranchal",
+        "label": "2004 reference -- Almora and Nainital research (2 PCs)",
+        "rows": 2,
+        "vintage": "2011 district shells; interpreted 1981 historical split; 2004 identities",
+        "source_url": "https://census.devdatalab.org/district-handbooks-archive/1981/?state=uttar-pradesh",
+        "license": "Source-specific terms. SHRUG CC BY-NC-SA 4.0; Census map-source reproduction terms unresolved.",
+        "caution": "Approximate fixed research geometry; kilometre-scale historical split uncertainty. Not certified, surveyed or annual geography.",
+        "available": true,
+        "computed_regions": 2,
+        "prepared_file": "historical-pc-eastern-uttaranchal-2004-research.parquet",
+        "prepared_sha256": "d26b5dede296ceadf1e8f7eed31a778a8887d42b7bed878ef10c4f5dfc5d850d",
+        "bounds": [
+          78.7260074,
+          28.7228784,
+          81.0380425,
+          30.799206400000006
+        ]
+      },
+      "publication_status": "local_research_files_only",
+      "geometry_review": {
+        "independent_candidate_difference_m2": [
+          4.3171871881371215e-06,
+          6.114326108332466e-06
+        ],
+        "source_conservation_and_no_overlap": true,
+        "map_fit_count": 13,
+        "map_heldout_count": 18,
+        "heldout_rmse_m": 1268.8608088748126,
+        "heldout_max_m": 2935.456919497877,
+        "village_membership_checks": 35,
+        "source_input_manifest_sha256": "6012c953ad824fc9f019d1b93804c45a085e7d488820d7677445287132ea1b57",
+        "independent_review_sha256": "b99e5cc9c9d6fad857be3b15db1ff8b187efa0c957b8692de5310ca0250a34e5",
+        "visual_review": "Root review of the official 1981 northern-edge map and recorded trace; terminal extrapolation and approximate village registration remain explicit.",
+        "checks_passed": true,
+        "checked_on": "2026-11-29",
+        "code_sha256": "51c52414c875b40a0780aa93139d3bfb2d2caf85e37287cb5f8abd7b1cebe267",
+        "prepared_geometry_sha256": "d26b5dede296ceadf1e8f7eed31a778a8887d42b7bed878ef10c4f5dfc5d850d",
+        "scope": "Approximate fixed research geometry; kilometre-scale historical split uncertainty. Not certified, surveyed or annual geography.",
+        "publication_status": "local_research_only",
+        "exact_or_certified_historical_boundary": false,
+        "source_terms_resolved": false
+      },
+      "independent_annual_polygon_checks": 230,
+      "independent_monthly_and_partial_checks": 22,
+      "csv_parquet_roundtrip": "passed",
+      "geojson_coordinate_tolerance_degrees": 1e-12,
+      "geojson_symmetric_difference_m2": [
+        0.0001642749490628982,
+        0.00010760841335555739
+      ],
+      "unchanged_editions_rebuilt": 0,
+      "source_terms_resolved": false,
+      "local_verification_sha256": "ec74c37502d2de2be66d0debeacf70e2fda19850c6d9c60ac51d1ecf4e8f7b0a",
+      "data_files": [
+        {
+          "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_dmsp.csv",
+          "bytes": 41822,
+          "sha256": "3964c24f3d9369a75025a415db04dc6b0c24e80840fb477d5be5973cc73763d1",
+          "rows": 68,
+          "years": [
+            1992,
+            2013
+          ],
+          "product": "dmsp"
+        },
+        {
+          "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_dmsp.parquet",
+          "bytes": 23588,
+          "sha256": "6f0606fc40e6bf2c6af4ac78f237b32b7f1353c3fa281da9cde30da203fae46c",
+          "rows": 68,
+          "years": [
+            1992,
+            2013
+          ],
+          "product": "dmsp"
+        },
+        {
+          "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs.csv",
+          "bytes": 16265,
+          "sha256": "58086847967aebb9b235b3fa07e8b809b655df1d8d83fb272bc48fa59bae5ef5",
+          "rows": 28,
+          "years": [
+            2012,
+            2025
+          ],
+          "product": "viirs"
+        },
+        {
+          "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs.parquet",
+          "bytes": 20959,
+          "sha256": "313508d35d0e8a2e8c4fd9e0d2dbc7814a978224ea414483de273fa7cbc567e2",
+          "rows": 28,
+          "years": [
+            2012,
+            2025
+          ],
+          "product": "viirs"
+        },
+        {
+          "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_harmonized.csv",
+          "bytes": 47782,
+          "sha256": "3fb28673be534add32be8e4de7b38d7590a15b59ce4d8371f97cdbc986f247c7",
+          "rows": 68,
+          "years": [
+            1992,
+            2025
+          ],
+          "product": "harmonized"
+        },
+        {
+          "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_harmonized.parquet",
+          "bytes": 30232,
+          "sha256": "f416fb62d8fa1d1ea0b3611961a12fcee8362caed57678c560d2dd197752e5f7",
+          "rows": 68,
+          "years": [
+            1992,
+            2025
+          ],
+          "product": "harmonized"
+        },
+        {
+          "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-monthly-2026.csv",
+          "bytes": 14892,
+          "sha256": "ef7bf741e2baa7b3049f92ef0e532871940b83172167914478d7465d3eac8a19",
+          "rows": 20,
+          "years": [
+            2026,
+            2026
+          ],
+          "product": "viirs-monthly-2026"
+        },
+        {
+          "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-monthly-2026.parquet",
+          "bytes": 25128,
+          "sha256": "f44afe0d4ff09523a6f541965310a5acf72a6869f46da46510907210d61c3346",
+          "rows": 20,
+          "years": [
+            2026,
+            2026
+          ],
+          "product": "viirs-monthly-2026"
+        },
+        {
+          "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-partial-2026.csv",
+          "bytes": 2066,
+          "sha256": "709d7ec0b0c51a240970c7101cbf087231304572a0256c7bd4cdc8586d6303eb",
+          "rows": 2,
+          "years": [
+            2026,
+            2026
+          ],
+          "product": "viirs-partial-2026"
+        },
+        {
+          "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-partial-2026.parquet",
+          "bytes": 24049,
+          "sha256": "fe1cd7e44916ae8da01842297d9ed006b31bc86e7ddaa8a5b98e3337e13b954d",
+          "rows": 2,
+          "years": [
+            2026,
+            2026
+          ],
+          "product": "viirs-partial-2026"
+        }
+      ]
+    },
+    {
+      "boundary_edition": {
+        "id": "historical-pc-puducherry-later-map-research",
+        "level": "PC",
+        "region": "Pondicherry",
+        "label": "Puducherry -- later-map research proxy (1 PC)",
+        "rows": 1,
+        "vintage": "2017-18 map interpretations and 2019 DataMeet footprint; 2004 whole-UT identity",
+        "source_url": "https://dste.py.gov.in/pczma/Map.html",
+        "license": "Source-specific terms. DataMeet CC BY-SA 2.5 India; official map component reuse terms unresolved.",
+        "caution": "Later-map fixed research proxy. Exact 2004 jurisdiction, disputed Yanam territory and historical coastlines remain unverified.",
+        "available": true,
+        "computed_regions": 1,
+        "prepared_file": "historical-pc-puducherry-later-map-research.parquet",
+        "prepared_sha256": "2b9e0a0f90a761bee0d4a24bfc264449e1eff6a00654a8606f0d9be1d76b560a",
+        "bounds": [
+          75.52663646510086,
+          10.827444928440741,
+          82.31108894497079,
+          16.76075461903048
+        ]
+      },
+      "publication_status": "local_research_files_only",
+      "geometry_review": {
+        "reviewed_geometry_matches_exactly": true,
+        "valid_components": 22,
+        "component_overlaps": 0,
+        "official_institution_points_rechecked": 59,
+        "official_source_sha256": "1d628d966eb9b71247afebec3108ac7c7045c80208a07b5e432eacb53a838e1e",
+        "lineage_report_sha256": "a283e39b52ee35dcb910edaed9ee07d681f101b770a4b46635c3f0090b1e454a",
+        "geometry_report_sha256": "9264fd67ffd86bfb249efca2d72e2e07cbb00357678878b1f68538f8dc0bb1d5",
+        "visual_review": "Root separately inspected the approved source-only grey southwest-island outline and river-curve outline. Sampled segments and island closure chords remain approximations.",
+        "historical_exclusion": "Exact 2004 Yanam geography and disputed 13 sq km remain unresolved.",
+        "checks_passed": true,
+        "checked_on": "2026-11-29",
+        "code_sha256": "51c52414c875b40a0780aa93139d3bfb2d2caf85e37287cb5f8abd7b1cebe267",
+        "prepared_geometry_sha256": "2b9e0a0f90a761bee0d4a24bfc264449e1eff6a00654a8606f0d9be1d76b560a",
+        "scope": "Later-map fixed research proxy. Exact 2004 jurisdiction, disputed Yanam territory and historical coastlines remain unverified.",
+        "publication_status": "local_research_only",
+        "exact_or_certified_historical_boundary": false,
+        "source_terms_resolved": false
+      },
+      "independent_annual_polygon_checks": 115,
+      "independent_monthly_and_partial_checks": 11,
+      "csv_parquet_roundtrip": "passed",
+      "geojson_coordinate_tolerance_degrees": 1e-12,
+      "geojson_symmetric_difference_m2": [
+        0.0
+      ],
+      "unchanged_editions_rebuilt": 0,
+      "source_terms_resolved": false,
+      "local_verification_sha256": "d3f5f334077f0321531b88bef39565f80569a37f5eb06d0883e3171821804df6",
+      "data_files": [
+        {
+          "file": "nightlights_historical-pc-puducherry-later-map-research_dmsp.csv",
+          "bytes": 28507,
+          "sha256": "1df1d6c50dfeafb596f4e4e7874b53b2777be1ac27d366d1b8f17de344f9d7ef",
+          "rows": 34,
+          "years": [
+            1992,
+            2013
+          ],
+          "product": "dmsp"
+        },
+        {
+          "file": "nightlights_historical-pc-puducherry-later-map-research_dmsp.parquet",
+          "bytes": 24017,
+          "sha256": "84669ded6be64961dbc93d3291fd9153eef8cbed0c54e64f906839dfe0a0b54f",
+          "rows": 34,
+          "years": [
+            1992,
+            2013
+          ],
+          "product": "dmsp"
+        },
+        {
+          "file": "nightlights_historical-pc-puducherry-later-map-research_viirs.csv",
+          "bytes": 11430,
+          "sha256": "be33e3a6e1ed27c21226ba62f0dc31b2ecf6d7ced28b2ff5335bab88f98e3b93",
+          "rows": 14,
+          "years": [
+            2012,
+            2025
+          ],
+          "product": "viirs"
+        },
+        {
+          "file": "nightlights_historical-pc-puducherry-later-map-research_viirs.parquet",
+          "bytes": 22458,
+          "sha256": "b614346ac061ba67b0eb786840f0eb4411578d7eace7b238b7c7fabd4be92b8d",
+          "rows": 14,
+          "years": [
+            2012,
+            2025
+          ],
+          "product": "viirs"
+        },
+        {
+          "file": "nightlights_historical-pc-puducherry-later-map-research_harmonized.csv",
+          "bytes": 31362,
+          "sha256": "ae1b2eb6d037f38a1d2da5e41c55ad7793311bbb480e1c52fd16a30851e7a6e4",
+          "rows": 34,
+          "years": [
+            1992,
+            2025
+          ],
+          "product": "harmonized"
+        },
+        {
+          "file": "nightlights_historical-pc-puducherry-later-map-research_harmonized.parquet",
+          "bytes": 29596,
+          "sha256": "8928d2f5e1b9102ce8851ef6f8f8c5839f2bb2482010dfc880f4ff9bdcad112b",
+          "rows": 34,
+          "years": [
+            1992,
+            2025
+          ],
+          "product": "harmonized"
+        },
+        {
+          "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.csv",
+          "bytes": 9880,
+          "sha256": "26a174c10a8c58118e9d156516e91da0e9e35a854807aa7acf62a744cd2a4650",
+          "rows": 10,
+          "years": [
+            2026,
+            2026
+          ],
+          "product": "viirs-monthly-2026"
+        },
+        {
+          "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.parquet",
+          "bytes": 26429,
+          "sha256": "80f7c62b5e31eef559d64356cd056058f3f8ec69e1884b3fa42b09685758a526",
+          "rows": 10,
+          "years": [
+            2026,
+            2026
+          ],
+          "product": "viirs-monthly-2026"
+        },
+        {
+          "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.csv",
+          "bytes": 1512,
+          "sha256": "c879dc72ecae047377ab0c078cad5f0293e22742bd636f698417eb83155887ba",
+          "rows": 1,
+          "years": [
+            2026,
+            2026
+          ],
+          "product": "viirs-partial-2026"
+        },
+        {
+          "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.parquet",
+          "bytes": 25930,
+          "sha256": "6a6e48a4818d39c775c38d7eec10332734434f6d6c774267fdfe90328693e937",
+          "rows": 1,
+          "years": [
+            2026,
+            2026
+          ],
+          "product": "viirs-partial-2026"
+        }
+      ]
+    }
+  ],
+  "scope": "Identity coverage is not an accuracy percentage. Current land alternatives and later proxies do not establish exact historical geography."
+}
