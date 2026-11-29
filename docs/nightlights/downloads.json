@@ -4102,5 +4102,157 @@
     "partial_year": true,
     "period_start": "2026-01-01",
     "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-hardwar-2004",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-hardwar-2004_dmsp.csv",
+    "bytes": 12656,
+    "sha256": "2636f7e49fe9d4b869271c3914b0a78a0a90b96b5a736727fb8e55911e7ad02c",
+    "rows": 34,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_dmsp.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-hardwar-2004",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-hardwar-2004_dmsp.parquet",
+    "bytes": 18485,
+    "sha256": "02479df4e3c07857f13ffc7d74dfd4ee4dd30228b03c3510f6bbd661e7d45c93",
+    "rows": 34,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_dmsp.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-hardwar-2004",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-hardwar-2004_viirs.csv",
+    "bytes": 4822,
+    "sha256": "a225506891c6ce1766c2dab9541b2b79f4a4be7261071927db61a35e355105af",
+    "rows": 14,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-hardwar-2004",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-hardwar-2004_viirs.parquet",
+    "bytes": 16784,
+    "sha256": "25feddf72b51554f5deb542fd758f39c1aaa86e84c0ef6efe7e8b9fa64f2b4a7",
+    "rows": 14,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-hardwar-2004",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-hardwar-2004_harmonized.csv",
+    "bytes": 15691,
+    "sha256": "f43502dda01159d54c2e15ff520038ae0c12d9862fd02c1ac2238529c4043f33",
+    "rows": 34,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_harmonized.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-hardwar-2004",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-hardwar-2004_harmonized.parquet",
+    "bytes": 24065,
+    "sha256": "025cf33bed692486467b4b83eec0f65a82c80e71f1ac5b9e16fdad26c7f9fc6a",
+    "rows": 34,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_harmonized.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-hardwar-2004",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.csv",
+    "bytes": 5077,
+    "sha256": "e95362155b747709bdbaba2abc605a0bc4fde90b5022c685a4722961e454ea95",
+    "rows": 10,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-hardwar-2004",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.parquet",
+    "bytes": 20702,
+    "sha256": "b92937ac6577cf89f017d16d521f50a0c06a3020f6f653ca30e87970c52f92f7",
+    "rows": 10,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-hardwar-2004",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-hardwar-2004_viirs-partial-2026.csv",
+    "bytes": 989,
+    "sha256": "4818a24ca1649e26683661ebc7a492093b734d9a28c55060d80c56bacd5129b1",
+    "rows": 1,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-partial-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-hardwar-2004",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-hardwar-2004_viirs-partial-2026.parquet",
+    "bytes": 20258,
+    "sha256": "81aeac404caa7adf4b328019ba8c98dbb61ca5ac32eb059a8aa948082cd19647",
+    "rows": 1,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-partial-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
   }
 ]

@@ -1,0 +1,116 @@
+{
+  "source_pdf": "hardwar2011-b.pdf",
+  "physical_page": 3,
+  "registration": "affine map coordinates to UTM43N using six PMGSY village controls",
+  "candidate_not_used_in_registration": true,
+  "fit_count": 6,
+  "heldout_count": 11,
+  "fit_rmse_m": 1304.227141828284,
+  "heldout_rmse_m": 1824.4232620867947,
+  "heldout_max_m": 3746.4480470368735,
+  "coefficients": [
+    [
+      155.40601146083853,
+      8.257942733441292
+    ],
+    [
+      12.907221182703097,
+      -149.86262914241888
+    ],
+    [
+      744336.736187226,
+      3356132.6803383604
+    ]
+  ],
+  "map_stroke_indices": [
+    685,
+    686,
+    704,
+    711,
+    712,
+    713,
+    714,
+    775,
+    787,
+    841,
+    845,
+    859,
+    862,
+    870,
+    886,
+    889,
+    891,
+    896,
+    908,
+    911,
+    913,
+    917,
+    919,
+    923,
+    924,
+    939,
+    940,
+    941,
+    942,
+    943,
+    944,
+    945,
+    948,
+    949,
+    952,
+    953,
+    954,
+    955,
+    956,
+    957,
+    958,
+    959,
+    960,
+    961,
+    962,
+    963,
+    964,
+    965,
+    966,
+    967
+  ],
+  "geometry_checks": {
+    "shrug_2011": {
+      "area_km2": 2279.8662986246723,
+      "valid": true,
+      "map_to_candidate_median_m": 982.1880236562021,
+      "map_to_candidate_p95_m": 2658.485483555205,
+      "candidate_to_map_median_m": 998.1957069038839,
+      "candidate_to_map_p95_m": 2721.6157155829096
+    },
+    "soi_district": {
+      "area_km2": 2293.045039839087,
+      "valid": true,
+      "map_to_candidate_median_m": 847.830586763848,
+      "map_to_candidate_p95_m": 2667.824054364174,
+      "candidate_to_map_median_m": 809.6384880461478,
+      "candidate_to_map_p95_m": 2742.9255604822943
+    },
+    "corrected_ac_union": {
+      "area_km2": 2067.903628089384,
+      "valid": true,
+      "map_to_candidate_median_m": 1838.665845276501,
+      "map_to_candidate_p95_m": 9330.892789817306,
+      "candidate_to_map_median_m": 2103.6392313932038,
+      "candidate_to_map_p95_m": 16089.490050184042
+    },
+    "original_pc": {
+      "area_km2": 2080.801843941558,
+      "valid": true,
+      "map_to_candidate_median_m": 2636.442540871143,
+      "map_to_candidate_p95_m": 10486.14509748564,
+      "candidate_to_map_median_m": 2092.2575837701033,
+      "candidate_to_map_p95_m": 6303.819937829861
+    },
+    "shrug_soi": {
+      "iou": 0.9395514189574596,
+      "centroid_distance_m": 870.9207485298729
+    }
+  },
+  "limitation": "Village symbols and habitation points do not identify identical survey monuments. Errors include map generalization and village localization. This is screening, not certified accuracy."
+}

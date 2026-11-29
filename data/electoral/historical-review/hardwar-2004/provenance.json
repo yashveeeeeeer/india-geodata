@@ -1,0 +1,83 @@
+{
+  "checked_on": "2026-11-29",
+  "edition": "historical-pc-hardwar-2004",
+  "scope": "One 2004 parliamentary identity represented by the unchanged Census 2011 Hardwar district research polygon. Not an exact historical coastline/river boundary or certified constituency survey.",
+  "inputs": {
+    "hardwar-source-district.parquet": {
+      "source_file": "shrug-district-pc11.parquet",
+      "source_sha256": "b804707bdbecbe86dffc01333f9295245724193cfc50b4ee3e3c127ccb556c07",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/census-2011/shrug-district-pc11.parquet",
+      "terms": "Development Data Lab SHRUG: CC BY-NC-SA 4.0",
+      "credit": "Development Data Lab, Census of India; ramSeraph mirror",
+      "identifiers": {
+        "pc11_state_id": "05",
+        "pc11_district_id": "068"
+      },
+      "sha256": "92d192daf1368bc65febf3ab0dddbedda0066aa91a122afc82a1c542fca3f4b8"
+    },
+    "hardwar-reference-district.parquet": {
+      "source_file": "SOI_Districts.parquet",
+      "source_sha256": "adcd7d176fe32c41a6fd154432b674a848682ae405056c6e35c271c192889568",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/districts/SOI_Districts.parquet",
+      "terms": "Survey of India reference, ramSeraph mirror attribution retained; not used to create candidate geometry",
+      "sha256": "cc7eaa7447349ecd02acee3e04ea5308df502a2d786e5ec7aeff133f5b0afd04"
+    },
+    "hardwar-reference-places.parquet": {
+      "source_file": "Uttarakhand.zip",
+      "source_sha256": "66a9527f88b3bdda3632cdc781a5d320cb0fc1955607b06bb4188f49a373800b",
+      "source_url": "https://github.com/datameet/pmgsy-geosadak/blob/master/data/Habitation/Uttarakhand.zip",
+      "official_source_url": "https://geosadak-pmgsy.nic.in/opendata/",
+      "terms": "Government Open Data License India, attribution to Ministry of Rural Development, 2022",
+      "terms_url": "https://geosadak-pmgsy.nic.in/MsFiles/TnC.html",
+      "sha256": "d54206d21df7aceec479ecbc4eaf31d2c9efd37a2eee75c969da10bdd5984746"
+    }
+  },
+  "membership_sha256": "13eec610e46e64e4a5813c9b4509ebafd00c0fd3bbabfb864ca8f7758ea26946",
+  "sources": [
+    {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3cbf8710b43df3f2c1553e649403426df/uploads/2025/05/20250513801229772.pdf",
+      "file": "eci2002-district-ac-list.pdf",
+      "sha256": "d7f46b0e2c8dca7f346c98cfb0a9abf021bb982c89167cd521451b7355696972",
+      "bytes": 8621,
+      "title": "ECI List of Districts and Assembly Constituencies, Uttaranchal, General Election 2002",
+      "physical_pages": [
+        1,
+        2
+      ]
+    },
+    {
+      "url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp%2FNFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e%2FzVx8fLfn2ReU7TfrqYobgIi%2FC0xB%2B38ZneCR4%2BSCzyBPviRCAsgGfv%2FjfnKX5%2FOPn4Xm35OOW15XamW3klM9F%2FnovJ1rHC6Wls0%2F9F5xHYn7a%2FYzRFXSTHVhrH1OF0P6s",
+      "sha256": "79b7f691a1fc64ec4b59180ad81b2d9eb48cc9ffe04f7896e2c4152de00e096d",
+      "bytes": 3341022,
+      "pages": 1334,
+      "title": "ECI General Elections 2004 Volume III, Uttaranchal Hardwar AC segments",
+      "physical_pages": [
+        1268,
+        1269
+      ]
+    },
+    {
+      "title": "Census of India 2011 Hardwar Part B",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/1315/download/4274/DH_2011_0513_PART_B_DCHB_HARDWAR.pdf",
+      "sha256": "b6b326eb4d74e6ea1883e55548f9c165f5764ceae7c609a12f9639d03dc360c5",
+      "physical_map_page": 3,
+      "physical_no_jurisdiction_change_page": 17
+    }
+  ],
+  "method": {
+    "identity": "ECI 2002 district list exhaustively assigns AC19-27 to Hardwar. ECI 2004 Volume III assigns those same nine whole ACs to PC5 Hardwar. Census 2011 Part B states that no district jurisdiction change occurred during 2001-2011.",
+    "geometry": "Select pc11_state_id 05 and pc11_district_id 068 from existing SHRUG 2011 district polygons. No coordinate shift, raster tracing, smoothing, clipping, or topology repair.",
+    "independent_checks": "Compare with Survey of India district polygon and official Census map registered with six PMGSY habitation locations, retaining eleven held-out locations. Village and map-symbol positions are approximate."
+  },
+  "geometry_vintage": 2011,
+  "target_election": 2004,
+  "terms": "Derivative CC BY-NC-SA 4.0. Credit Development Data Lab and Census of India. Retain SHRUG identifiers. PMGSY and Survey of India are comparison references, not geometry contributors.",
+  "terms_url": "https://docs.devdatalab.org/Getting-Started/license/",
+  "limitations": [
+    "Registration held-out RMSE is 1.824 km, maximum 3.746 km. This measures combined map generalization, feature matching and coordinate uncertainty, not certified boundary accuracy.",
+    "Independent map and vectors can share historical base-map lineage; these are not independent surveys.",
+    "Research polygon area is about 2277 sq km in EPSG6933, whereas official district tabulation is 2360.20 sq km. Administrative area, river coverage and research geometry are not identical.",
+    "Verified identity is the 2004 roster only; do not infer all historical election years from nightlights dates.",
+    "No global topology adjustment against neighbouring historical PCs has been made."
+  ]
+}

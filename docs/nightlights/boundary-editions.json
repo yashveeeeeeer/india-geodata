@@ -1480,6 +1480,49 @@
       "computed_regions": 1,
       "reused_regions": 0,
       "prepared_sha256": "e3ee11c1d354790209bac8786a501ac8610341a8a322679a970379a3d14febb2"
+    },
+    {
+      "id": "historical-pc-hardwar-2004",
+      "level": "PC",
+      "region": "Uttaranchal",
+      "label": "2004 reference -- Hardwar research (1 PC)",
+      "vintage": "2004 identity; unchanged 2011 district research geometry",
+      "license": "CC BY-NC-SA 4.0; Development Data Lab SHRUG and Census of India",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/census-2011/shrug-district-pc11.parquet",
+      "caution": "Later district footprint. Kilometre-scale map uncertainty; not a certified 2004 boundary or a seamless national partition.",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "downloads": [
+        {
+          "sha256": "80b869100b372c8d0928102c74b250941163dcbfc164472d11bd3b7287d1d31a",
+          "bytes": 55735,
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/india-pc-hardwar-2004-research.geojson"
+        },
+        {
+          "sha256": "25ff9f4772ed97a327fe738340c0a1da45f13186ec2f9bdba34cc89489245041",
+          "bytes": 45732,
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/india-pc-hardwar-2004-research.parquet"
+        }
+      ],
+      "validation": {
+        "features": 1,
+        "unique_keys": 1,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "verified_election_year": 2004,
+        "geometry_vintage": 2011,
+        "geometry_review": "passed_research_screening",
+        "overlap_square_metres": 0
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/hardwar-2004",
+      "available": true,
+      "rows": 1,
+      "computed_regions": 1,
+      "reused_regions": 0,
+      "prepared_sha256": "cf0d9dae1f22ac296e2f7d2de7699bc76a6c033579c9cc53800e5e477790df80"
     }
   ],
   "monthly_grid": {

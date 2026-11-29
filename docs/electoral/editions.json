@@ -282,7 +282,7 @@
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/parliamentary-constituencies/eci-statewise",
       "license": "Original ECI/DataMeet source terms; archive license undocumented",
       "caution": "543 roster matches; 9 invalid geometries. Original archive only.",
-      "details": "Coordinates are broadly geographic, unlike the displaced AC archive. Datum, seat-level accuracy and island discrepancies remain unresolved. Research alternatives cover 524 of the 543 seats in the 2004 roster: 514 reconstructed and 10 retained-framework polygons. A CRS label alone is insufficient.",
+      "details": "Coordinates are broadly geographic, unlike the displaced AC archive. Datum, seat-level accuracy and island discrepancies remain unresolved. Research alternatives cover 526 of the 543 seats in the 2004 roster: 516 reconstructed and 10 retained-framework polygons. Later source geometry and positional limits are documented per edition. A CRS label alone is insufficient.",
       "downloads": [
         {
           "format": "Shapefile ZIP · original coordinates",
@@ -959,6 +959,44 @@
         "overlap_square_metres": 0
       },
       "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/daman-diu-2004"
+    },
+    {
+      "id": "historical-pc-hardwar-2004",
+      "level": "PC",
+      "region": "Uttaranchal",
+      "label": "2004 reference -- Hardwar research (1 PC)",
+      "vintage": "2004 identity; unchanged 2011 district research geometry",
+      "license": "CC BY-NC-SA 4.0; Development Data Lab SHRUG and Census of India",
+      "source_url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/census-2011/shrug-district-pc11.parquet",
+      "caution": "Later district footprint. Kilometre-scale map uncertainty; not a certified 2004 boundary or a seamless national partition.",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "downloads": [
+        {
+          "sha256": "80b869100b372c8d0928102c74b250941163dcbfc164472d11bd3b7287d1d31a",
+          "bytes": 55735,
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/india-pc-hardwar-2004-research.geojson"
+        },
+        {
+          "sha256": "25ff9f4772ed97a327fe738340c0a1da45f13186ec2f9bdba34cc89489245041",
+          "bytes": 45732,
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/india-pc-hardwar-2004-research.parquet"
+        }
+      ],
+      "validation": {
+        "features": 1,
+        "unique_keys": 1,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "verified_election_year": 2004,
+        "geometry_vintage": 2011,
+        "geometry_review": "passed_research_screening",
+        "overlap_square_metres": 0
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/hardwar-2004"
     }
   ]
 }
