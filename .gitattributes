@@ -76,6 +76,13 @@ scripts/register-islands-land-pc.py text eol=lf
 scripts/package-reviewed-pc-nightlights.py text eol=lf
 scripts/prepare-research-nightlights.py text eol=lf
 scripts/package-local-research-nightlights.py text eol=lf
+scripts/build-jammu-research-pc.py text eol=lf
+scripts/package-public-research-nightlights.py text eol=lf
+# Preserve the independently executed audit bytes pinned in their reports.
+scripts/verify-delhi-research-nightlights.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/verify-jammu-research-nightlights.py -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/electoral/historical-review/source-verification-2026-11-29/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/electoral/historical-review/source-verification-2026-11-29/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/electoral/historical-review/remaining-18-review/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/electoral/historical-review/remaining-18-review/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/electoral/historical-review/islands-land-2026/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
