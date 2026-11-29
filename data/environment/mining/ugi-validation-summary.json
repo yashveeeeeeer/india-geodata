@@ -1,0 +1,112 @@
+{
+  "retrieved_on": "2026-11-29",
+  "source": "https://ugi.pmgatishakti.gov.in/",
+  "layer_label": "Existing major lease concession",
+  "source_layer": "india_major_lease_2022",
+  "scope": "Complete 2575-record major lease layer matching the live catalogue count and continuous source gid range 1..2575. Minor leases and auction blocks are separate layers.",
+  "access": "Normal signed-in Query Builder UI; response bodies saved using Edge Network Copy response. Saved bodies decoded locally using the format implemented in the downloaded portal client. No authentication bypass or altered requests.",
+  "source_geometry": "Original EWKB from query response geom.value, EPSG:4326. No simplification, clipping, repair or hand-created polygons.",
+  "catalogue_count": 2575,
+  "unique_records": 2575,
+  "source_gid_range": [
+    1,
+    2575
+  ],
+  "missing_source_gids": [],
+  "duplicate_capture_records_identical": 439,
+  "independent_nuagaon_record_identical": true,
+  "valid_geometries": 2547,
+  "invalid_geometries": 28,
+  "empty_geometries": 0,
+  "geometry_type": "MultiPolygon",
+  "source_crs": "EPSG:4326",
+  "vertices_including_ring_closures": 211806,
+  "exact_geometry_duplicate_groups": [],
+  "bounds_wgs84": [
+    68.5788829189246,
+    8.179934520469688,
+    93.59318247798905,
+    34.08796616256228
+  ],
+  "gpkg_exact_coordinate_wkb_roundtrip": true,
+  "geojson_exact_coordinate_wkb_roundtrip": true,
+  "gpkg_sqlite_integrity": "ok",
+  "district_zip_integrity": "ok",
+  "state_labels": 21,
+  "state_counts": {
+    "ANDHRA PRADESH": 251,
+    "ASSAM": 3,
+    "BIHAR": 6,
+    "CHHATTISGARH": 158,
+    "GOA": 7,
+    "GUJARAT": 442,
+    "HIMACHAL PRADESH": 33,
+    "JAMMU & KASHMIR (UT)": 24,
+    "JHARKHAND": 133,
+    "KARNATAKA": 237,
+    "KERALA": 4,
+    "MADHYA PRADESH": 383,
+    "MAHARASHTRA": 100,
+    "MEGHALAYA": 18,
+    "ODISHA": 121,
+    "RAJASTHAN": 165,
+    "TAMIL NADU": 422,
+    "TELANGANA": 61,
+    "UTTAR PRADESH": 2,
+    "UTTARAKHAND": 4,
+    "WEST BENGAL": 1
+  },
+  "district_file_groups": 185,
+  "district_group_rule": "Unicode, whitespace and case normalization for filenames and grouping only; all original labels retained in source attributes. No merging of different spellings.",
+  "lease_area_units": "Not declared in downloaded query or catalogue; original values retained without assigning units.",
+  "data_date": "Source layer name includes 2022; live catalogue states Quarterly but does not supply an actual data date. Retrieval date is not a survey or operational-status date.",
+  "redistribution": "Not published. Public redistribution permission remains unverified. Private responses and full-attribute outputs include source contact fields.",
+  "captures": [
+    {
+      "query": "district = 'Kendujhar'",
+      "records": 18,
+      "response": {
+        "file": "query-district-kendujhar-original.json",
+        "bytes": 63658,
+        "sha256": "78edf741c757f6c4862d1814bc7fab7e1ca4764f956147ea33d50980c11f96ce"
+      },
+      "decoded": {
+        "file": "query-district-kendujhar-original-decoded.json",
+        "bytes": 47107,
+        "sha256": "f549ac100680281a884433eb9feade3fb2abbd183de30a8717bf9191a29056be"
+      },
+      "decoded_sha256_integrity_verified": true
+    },
+    {
+      "query": "district != 'Kendujhar'",
+      "records": 2554,
+      "response": {
+        "file": "query-district-other-original.json",
+        "bytes": 12065382,
+        "sha256": "d5622c8826a2ad69777cc371dd87662018d3a1027aa223be1defa7dbe3a293f0"
+      },
+      "decoded": {
+        "file": "query-district-other-original-decoded.json",
+        "bytes": 9048399,
+        "sha256": "9764601b056aee1ddc2fd974d20ae5f4d9616e5d29d62d09907178ee538501aa"
+      },
+      "decoded_sha256_integrity_verified": true
+    },
+    {
+      "query": "state = 'GUJARAT'",
+      "records": 442,
+      "response": {
+        "file": "query-state-gujarat-original.json",
+        "bytes": 1561122,
+        "sha256": "59d6b01ed9652ba81dc155923661644288f4b361543437c472c937c62f8ff687"
+      },
+      "decoded": {
+        "file": "query-state-gujarat-original-decoded.json",
+        "bytes": 1170205,
+        "sha256": "47c879a303fdb3fd8820cf783e701ee6d0f633231067c5d4c0de716ba461f824"
+      },
+      "decoded_sha256_integrity_verified": true
+    }
+  ],
+  "public_artifacts": "Validation metadata only. Geometry, source contact fields and application source are not published."
+}
