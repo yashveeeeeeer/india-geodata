@@ -5258,7 +5258,7 @@
 - name: nightlights-boundaries
   title: Nightlights by district, AC and PC
   description: Original and harmonized nightlights by boundary version, plus monthly
-    and partial-year VIIRS for January–October 2026.
+    and partial-year VIIRS for January-October 2026.
   category: remote-sensing
   level: district, AC, PC
   formats:
@@ -5297,7 +5297,7 @@
     spatial: India and state-specific editions; source coverage varies
     temporal: 'DMSP: 1992-2013; annual VIIRS: 2012-2025; monthly VIIRS: Jan-Oct 2026
       (partial-year); Li: 1992-2024; Chen: 1992-2025'
-    admin_level: 22 electoral editions and Census 2011 districts
+    admin_level: Versioned district, AC and PC geometries
   license_url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/remote-sensing/nightlights-boundaries#sources-and-terms
   files:
   - name: nightlights_district_harmonized.csv

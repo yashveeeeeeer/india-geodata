@@ -1,0 +1,74 @@
+{
+  "reviewed_geometry_matches_exactly": true,
+  "valid_components": 22,
+  "component_overlaps": 0,
+  "official_institution_points_rechecked": 59,
+  "official_source_sha256": "1d628d966eb9b71247afebec3108ac7c7045c80208a07b5e432eacb53a838e1e",
+  "lineage_report_sha256": "cbeb45806a986435c7a89e9f71da5f3b2d599b49a0f7c035deca9e5c167221f2",
+  "geometry_report_sha256": "4f690d03ee909a3ef7f3a9fc69f1ae2c6ac26ee7d93e608b256a9d104aa79eee",
+  "visual_review": "Separate visual review inspected the approved grey southwest-island administrative outline and river-curve outline. Sampled segments and island closure chords remain approximations.",
+  "historical_exclusion": "Exact 2004 Yanam geography and disputed 13 sq km remain unresolved.",
+  "checks_passed": true,
+  "checked_on": "2026-11-29",
+  "code_sha256": "51c52414c875b40a0780aa93139d3bfb2d2caf85e37287cb5f8abd7b1cebe267",
+  "prepared_geometry_sha256": "2b9e0a0f90a761bee0d4a24bfc264449e1eff6a00654a8606f0d9be1d76b560a",
+  "scope": "Later-map fixed research proxy. Exact 2004 jurisdiction, disputed Yanam territory and historical coastlines remain unverified.",
+  "publication_status": "approved_fixed_research_scope",
+  "exact_or_certified_historical_boundary": false,
+  "source_terms_resolved": true,
+  "accepted_scope": "later_map_fixed_research_proxy_with_historical_Yanam_exclusion",
+  "independent_evidence": [
+    {
+      "path": "independent-geometry-verification.json",
+      "sha256": "4f690d03ee909a3ef7f3a9fc69f1ae2c6ac26ee7d93e608b256a9d104aa79eee",
+      "role": "independent_geometry"
+    },
+    {
+      "path": "independent-lineage-verification.json",
+      "sha256": "cbeb45806a986435c7a89e9f71da5f3b2d599b49a0f7c035deca9e5c167221f2",
+      "role": "independent_lineage"
+    },
+    {
+      "path": "map-source-term-review.json",
+      "sha256": "8bdf958d2ce1a60cff6eaa7ab956a4ea972811cfce56f177a84eb2521c314147",
+      "role": "administrative_map_source_terms"
+    },
+    {
+      "path": "raster-verification.json",
+      "sha256": "870e8fa3c497e73fc58e357eb40d5c16fa1c71c1e4eb00a78d4d9ed6591d0df3",
+      "role": "independent_numerical_checks"
+    }
+  ],
+  "original_build_receipts": {
+    "geometry_review_sha256": "27666d3228b7191028eb1a8950af704d482a87cd9faa762f5e0cfa61fd765a82",
+    "evidence": [
+      {
+        "role": "independent_geometry",
+        "sha256": "9264fd67ffd86bfb249efca2d72e2e07cbb00357678878b1f68538f8dc0bb1d5",
+        "public_report_path": "independent-geometry-verification.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "independent_lineage",
+        "sha256": "a283e39b52ee35dcb910edaed9ee07d681f101b770a4b46635c3f0090b1e454a",
+        "public_report_path": "independent-lineage-verification.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "administrative_map_source_terms",
+        "sha256": "99a7bd1b1358e060ee5fde6ca6b7324de0359d729c2d867afe338d5733ac9446",
+        "public_report_path": "map-source-term-review.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "independent_numerical_checks",
+        "sha256": "870e8fa3c497e73fc58e357eb40d5c16fa1c71c1e4eb00a78d4d9ed6591d0df3",
+        "public_report_path": "raster-verification.json",
+        "public_report_preserves_original_bytes": true
+      }
+    ],
+    "note": "Original build-stage receipt hashes are retained for lineage. Public evidence files have their own current hashes above.",
+    "lineage_report_sha256": "a283e39b52ee35dcb910edaed9ee07d681f101b770a4b46635c3f0090b1e454a",
+    "geometry_report_sha256": "9264fd67ffd86bfb249efca2d72e2e07cbb00357678878b1f68538f8dc0bb1d5"
+  }
+}

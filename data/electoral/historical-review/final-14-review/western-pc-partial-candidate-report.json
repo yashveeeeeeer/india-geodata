@@ -1,0 +1,57 @@
+{
+  "decision": "private partial candidate only; both complete-seat publication gates remain false",
+  "historical_scope": "1976 order, administrative reference 1 August 1975, 2000 reorganisation and 2004 PC identities",
+  "method": "Six fixed Census2011 district shells; original PC1 Rudraprayag edge; all168 verified former-Tehri village polygons; remove only documented 02/05-origin village units; explicit unassigned sectors; unchanged later Garhi cantonment component in PC2.",
+  "pc_area_km2": [
+    15453.893596556007,
+    14621.754402905313
+  ],
+  "excluded_total_km2": 95.39358938473347,
+  "sector_areas_km2": {
+    "Dehradun municipality and western cantonment": 79.21573928666571,
+    "Devaprayag source disagreement on Garhwal side": 0.7561821110493689,
+    "Rudraprayag eight units without 1991 lineage": 5.764636192608198,
+    "F4 later-map diagnostic outside documented village units": 9.657031794411317
+  },
+  "original_rudraprayag_part_km2": 521.3131963274461,
+  "corrected_rudraprayag_part_km2": 507.16267135057495,
+  "confirmed_foreign_overlap_removed_km2": 14.331400843780626,
+  "mapped_village_origin_count": 503,
+  "unknown_lineage_unit_count": 8,
+  "selected_village_count": 168,
+  "minimum_selected_village_coverage": 0.9999999999999636,
+  "maximum_selected_village_in_pc2": 1.267382283054453e-15,
+  "maximum_foreign_village_in_pc1_km2": 1.9968865672126412e-14,
+  "garhi_cantonment_reference_km2": 13.438635261258616,
+  "approximate_forest_assignment_km2": 256.20182856779405,
+  "pair_overlap_m2": 0.0,
+  "unexplained_shell_difference_m2": 0.0,
+  "geometry_valid": [
+    true,
+    true
+  ],
+  "numerical_reprojection_cleanup_area_m2": [
+    0.0,
+    0.0
+  ],
+  "limits": [
+    "The excluded urban footprint covers the unverified municipality and western cantonment; it does not claim to be the complete historical uncertainty bound.",
+    "F4 remains a material forest-lineage uncertainty. The 1991 record gives102.648 km2, but complete components are unresolved. The later colour diagnostic is not a legal boundary.",
+    "Bah Bazar assigned unchanged SHRUG part is only0.10143 km2 versus official2011 area1.00. Remaining source-disagreement geometry is explicitly withheld.",
+    "The existing Garhi component has kilometre/subkilometre map-localisation uncertainty;17 pillar samples do not certify every segment or1975continuity.",
+    "No new nightlights should be called complete historical-PC panels from these partial geometries."
+  ],
+  "input_sha256": {
+    "shrug-district-pc11.parquet": "9abd80ce2722cf2714c14b15c2dc2f5a70a72e4c6cc946cc09606a99f6df064a",
+    "original-pc.parquet": "97b84e863bbe8b493c112dc6de01e11f3202025876d2575849366b084e9d8e8a",
+    "shrug-rudraprayag-villages.parquet": "22e272cb9bd483e38363aa6c04fd850fe2a614664c105c59b0e69b7a9885dfa7",
+    "former-tehri-168-source-villages.parquet": "02b89670cccea2f9685fd0d0752adf33ecd90c5f55a1e31127cfe3971cdb1ed6",
+    "rudraprayag-all-origin-crosswalk.csv": "da0c19ea3fcbb7061e7f2e573652dbe3e3cc51cc770eeb1198ad4f27fc26070a",
+    "shrug-dehradun-villages.parquet": "c1de2730a3a63e75048bc757685cc18374f8e69413dc8cbfe080c56720012c11",
+    "bahbazar-2011-source-footprint.parquet": "d5750c2c0354dbf8454e066e2c996619e88416dc99ac277902d0b2667a1c71cb",
+    "devaprayag2011-town-parts.parquet": "4f5a81958d022de3a8f8d5be52e8d34ee5081003d7c9db0bcfebe1f9f587b5c5",
+    "SOI_villages-devaprayag.parquet": "e1b825c1042aa7a31e1b3e7a889e0357016b68cd58f1ed0bf86154a73e37782f",
+    "gisconvert-devprayag-data.json": "30f51745ead38e70015955dceb831f6e756c335040d10922d1a7a5fb356b611e",
+    "f4-map-colour-diagnostic.parquet": "8cba32bb2818ea0208dcb9079ae686b8cd607b3e1cbee2c58228c474cefaa0c2"
+  }
+}

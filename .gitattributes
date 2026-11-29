@@ -111,3 +111,21 @@ scripts/build-mining-footprints.py text eol=lf
 # Preserve soil extracts and provenance bytes covered by published checksums.
 data/environment/soil-bulk-density/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 data/environment/soil-bulk-density/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+# Preserve verified final-review code and report bytes.
+scripts/verify-research-nightlights.py text eol=lf
+scripts/package-eastern-research-panels.py text eol=lf
+data/electoral/historical-review/final-14-review/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/electoral/historical-review/final-14-review/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+scripts/build-jk-source-footprints.py text eol=lf
+data/electoral/historical-review/puducherry-later-map/evidence/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+# Original third-party declarations retain their original whitespace and bytes.
+data/electoral/historical-review/puducherry-later-map/evidence/source-terms/** -text -whitespace
+data/electoral/historical-review/puducherry-later-map/scripts/*.py text eol=lf
+scripts/build-delhi-whole-ac-proxy.py text eol=lf
+scripts/extend-research-nightlights-checks.py text eol=lf
+
+scripts/build-island-swbd-reference.py text eol=lf
+scripts/replace-barren-srtm-reference.py text eol=lf
+scripts/build-cached-research-nightlights.py text eol=lf
+scripts/prepare-island-research-nightlights.py text eol=lf

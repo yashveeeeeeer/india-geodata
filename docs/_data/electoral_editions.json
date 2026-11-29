@@ -282,7 +282,7 @@
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/parliamentary-constituencies/eci-statewise",
       "license": "Original ECI/DataMeet source terms; archive license undocumented",
       "caution": "543 roster matches; 9 invalid geometries. Original archive only.",
-      "details": "Coordinates are broadly geographic, but original datum and seat-level accuracy remain unverified. Research alternatives cover 529 of 543 historical identities: 516 reconstructed, 10 retained-framework and 3 coarse footprints. Two current-land island alternatives are counted separately. Geometry dates and uncertainty vary by edition; a CRS label alone is insufficient.",
+      "details": "Coordinates are broadly geographic, but original datum and seat-level accuracy remain unverified. Research alternatives cover 529 of 543 historical identities: 516 reconstructed, 10 retained-framework and 3 coarse footprints. Two current-land island alternatives are counted separately. Geometry dates and uncertainty vary by edition; a CRS label alone is insufficient. Additional fixed-source and later-map alternatives are listed separately; they do not establish a complete exact historical partition.",
       "downloads": [
         {
           "format": "Shapefile ZIP · original coordinates",
@@ -855,7 +855,7 @@
       "license": "CC BY-SA 2.5 India",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/",
       "caution": "Srinagar, Anantnag and Udhampur only. Later research geometry, not a certified historical map.",
-      "details": "Retained 1976 framework, checked against the 2004 roster and separate SOI district references. Geometry and all five nightlights products reused unchanged. Jammu is available separately as coarse research; Baramulla and Ladakh remain unverified.",
+      "details": "Retained 1976 framework, checked against the 2004 roster and separate SOI district references. Geometry and all five nightlights products reused unchanged. Jammu is available separately as coarse research. Baramulla and Ladakh now have separate fixed-source alternatives; exact historical extents remain unverified.",
       "downloads": [
         {
           "bytes": 561630,
@@ -1138,6 +1138,186 @@
         "unlabelled_forest_intersection_km2": 101.56930191649117
       },
       "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/source-verification-2026-11-29"
+    },
+    {
+      "id": "historical-pc-delhi-whole-ac-proxy",
+      "level": "PC",
+      "region": "NCT of Delhi",
+      "vintage": "Pre-2008 AC geometry, 2012 corrected source; CSDS 2000 dominant grouping and 2004 seat identities",
+      "source_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+      "license": "Research use with credit to Sandip Sukhtankar and Manasa Patnam; source-specific reference terms retained.",
+      "label": "Delhi -- whole-AC proxy (7 PCs)",
+      "caution": "Cartographic proxy. 13 historical AC splits are unresolved; 3 of 42 place checks fail. Not exact 2004 boundaries.",
+      "details": "One coherent seven-seat sensitivity edition from the corrected 70-AC source. All 57 whole-AC assignments match the official schedule. The 13 unresolved AC envelopes cover 315.577 sq km, not an estimate of error area. Do not combine five central proxies with the separate earlier Outer/East Delhi edition.",
+      "license_url": "https://uva.theopenscholar.com/sandip-sukhtankar/data",
+      "identity_reference": 2004,
+      "fixed_boundary_series": true,
+      "downloads": [
+        {
+          "file": "historical-pc-delhi-whole-ac-proxy.parquet",
+          "sha256": "a6240922073945e8af10ea48b8dbbd7ace869f5637b88659c533b071353d2f59",
+          "rows": 7,
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/historical-pc-delhi-whole-ac-proxy.parquet",
+          "bytes": 50205,
+          "format": "GeoParquet"
+        },
+        {
+          "file": "historical-pc-delhi-whole-ac-proxy.geojson",
+          "sha256": "72d68f4b41ee3dda1d58698da004d8e3397d329d84c00749b11488e190ce2f73",
+          "rows": 7,
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/historical-pc-delhi-whole-ac-proxy.geojson",
+          "bytes": 63809,
+          "format": "GeoJSON"
+        }
+      ],
+      "validation": {
+        "features": 7,
+        "unique_keys": 7,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "verified_identity_reference_year": 2004,
+        "geometry_review": "passed_for_declared_research_scope_only",
+        "exact_historical_extent_verified": false,
+        "seamless_historical_partition": false
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/final-14-review"
+    },
+    {
+      "id": "historical-pc-islands-srtm-reference",
+      "level": "PC",
+      "region": "Lakshadweep and Andaman and Nicobar Islands",
+      "vintage": "SWBD targets February 2000 with ancillary source exceptions; Barren SRTMGL3S V003 produced in 2012 with unresolved fill dates; 2004 seat identities",
+      "source_url": "https://catalog.data.gov/dataset/srtm-water-body-data",
+      "license": "USGS/NASA public-domain data with source attribution; no comparison-map or reference-vector geometry redistributed.",
+      "label": "SRTM reference -- island land (2 PCs)",
+      "caution": "SRTM source-reference land footprints; small islets remain omitted. Not exact 2004 shorelines or marine jurisdiction.",
+      "details": "Original SWBD land rings, with a separately documented Barren Island elevation-grid repair. The SRTM mission was in 2000; Version 3 void-fill sources can be later. Independent island and coastline checks do not establish all-islet completeness.",
+      "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "identity_reference": 2004,
+      "fixed_boundary_series": true,
+      "downloads": [
+        {
+          "file": "historical-pc-islands-srtm-reference.parquet",
+          "sha256": "4ed6c5af48ffc237e85e418fb67c4ce137ed1eb66a384569f15d77068c00ce0f",
+          "rows": 2,
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/historical-pc-islands-srtm-reference.parquet",
+          "bytes": 800697,
+          "format": "GeoParquet"
+        },
+        {
+          "file": "historical-pc-islands-srtm-reference.geojson",
+          "sha256": "aef69d766742f27eced6251629e91a82ceccd800d0103b146a287912c4fdda27",
+          "rows": 2,
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/historical-pc-islands-srtm-reference.geojson",
+          "bytes": 2624988,
+          "format": "GeoJSON"
+        }
+      ],
+      "validation": {
+        "features": 2,
+        "unique_keys": 2,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "verified_identity_reference_year": 2004,
+        "geometry_review": "passed_for_declared_research_scope_only",
+        "exact_historical_extent_verified": false,
+        "seamless_historical_partition": false
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/final-14-review"
+    },
+    {
+      "id": "historical-pc-puducherry-later-map-research",
+      "level": "PC",
+      "region": "Pondicherry",
+      "vintage": "2017-18 map interpretations and 2019 DataMeet footprint; 2004 whole-UT identity",
+      "source_url": "https://dste.py.gov.in/pczma/Map.html",
+      "license": "Source-specific terms: DataMeet CC BY-SA 2.5 India; Government of Puducherry DSTE attribution policy for interpreted administrative lines; SOI enclave distributor declaration retained.",
+      "label": "Later maps -- Puducherry research (1 PC)",
+      "caution": "Later-map proxy. Exact 2004 Yanam territory and disputed 13 sq km remain unresolved.",
+      "details": "22 components; 59 official institution controls checked. Retains DataMeet non-Yanam geometry and refines Yanam using Government of Puducherry administrative lines mapped in 2017-18. DSTE source policy independently checked.",
+      "license_url": "https://dste.py.gov.in/copyright-policy",
+      "identity_reference": 2004,
+      "fixed_boundary_series": true,
+      "downloads": [
+        {
+          "file": "historical-pc-puducherry-later-map-research.parquet",
+          "sha256": "2b9e0a0f90a761bee0d4a24bfc264449e1eff6a00654a8606f0d9be1d76b560a",
+          "rows": 1,
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/historical-pc-puducherry-later-map-research.parquet",
+          "bytes": 94640,
+          "format": "GeoParquet"
+        },
+        {
+          "file": "historical-pc-puducherry-later-map-research.geojson",
+          "sha256": "845394b7680a65a0e35da58345cc448cf3f6e11be6ae885c5fe6d1bca08a3741",
+          "rows": 1,
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/historical-pc-puducherry-later-map-research.geojson",
+          "bytes": 212592,
+          "format": "GeoJSON"
+        }
+      ],
+      "validation": {
+        "features": 1,
+        "unique_keys": 1,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "verified_identity_reference_year": 2004,
+        "geometry_review": "passed_for_declared_research_scope_only",
+        "exact_historical_extent_verified": false,
+        "seamless_historical_partition": false
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/final-14-review"
+    },
+    {
+      "id": "historical-pc-jk-source-footprints",
+      "level": "PC",
+      "region": "Jammu and Kashmir",
+      "vintage": "2022 PMGSY file revisions; geometry observation dates unknown; 2004 seat identities",
+      "source_url": "https://geosadak-pmgsy.nic.in/OpenData",
+      "license": "PMGSY: Government Open Data License India. Reused Baramulla interior pieces: DataMeet CC BY-SA 2.5 India. Source-specific attribution retained.",
+      "label": "Baramulla/Ladakh -- source footprints (2 PCs)",
+      "caution": "Fixed source footprints. Historical transfers, contested sectors and overlaps remain unresolved; not a seamless PC partition.",
+      "details": "Existing PMGSY polygons; Baramulla interior omissions repaired from DataMeet. Source file revisions are 2022, not survey dates. Baramulla overlaps retained Srinagar by 80.463 sq km; Ladakh overlaps retained Udhampur by 129.467 sq km. See the review for all overlaps and failed place checks.",
+      "license_url": "https://geosadak-pmgsy.nic.in/MsFiles/TnC.html",
+      "identity_reference": 2004,
+      "fixed_boundary_series": true,
+      "downloads": [
+        {
+          "file": "historical-pc-jk-source-footprints.parquet",
+          "sha256": "a67d0aeae121db3d728d9a320be7833e9891391b4cf0eb0c89f2193c6030c47c",
+          "rows": 2,
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/historical-pc-jk-source-footprints.parquet",
+          "bytes": 132912,
+          "format": "GeoParquet"
+        },
+        {
+          "file": "historical-pc-jk-source-footprints.geojson",
+          "sha256": "cf5d0035f07ffd832e519275ade4f4b5caa4029920c9d4fe5dce38b97314416d",
+          "rows": 2,
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/historical-pc-jk-source-footprints.geojson",
+          "bytes": 338408,
+          "format": "GeoJSON"
+        }
+      ],
+      "validation": {
+        "features": 2,
+        "unique_keys": 2,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "verified_identity_reference_year": 2004,
+        "geometry_review": "passed_for_declared_research_scope_only",
+        "exact_historical_extent_verified": false,
+        "seamless_historical_partition": false
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/final-14-review"
     }
   ]
 }

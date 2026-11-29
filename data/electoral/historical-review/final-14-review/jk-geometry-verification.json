@@ -1,0 +1,103 @@
+{
+  "baramulla": {
+    "raw_source_sha256": "bea8f01ef78af90a926cea8c31e9a7f56068643704ed58ad2089f3346b932197",
+    "selected_blocks": 62,
+    "source_wkb_hashes_verified": true,
+    "independent_rebuild_difference_sq_m": 0.0,
+    "valid": true,
+    "operational_points": 1614,
+    "operational_points_inside": 1614,
+    "separate_reference_points": 271,
+    "reference_inside": 124,
+    "candidate_wkb_sha256": "7da78f1169b40205cda955b8a829f8a143a25f44f0a352d229c9b33ed4f75763",
+    "area_sq_km_equal_area": 8364.755388911275
+  },
+  "ladakh": {
+    "raw_source_sha256": "ddc0e67058f9e6febd35e7835bee7a0e80049e993cdca46c23e1cdb34edc03a8",
+    "selected_blocks": 31,
+    "source_wkb_hashes_verified": true,
+    "independent_rebuild_difference_sq_m": 9.192422112391796e-08,
+    "valid": true,
+    "operational_points": 729,
+    "operational_points_inside": 729,
+    "separate_reference_points": 107,
+    "reference_inside": 107,
+    "candidate_wkb_sha256": "c3684ffd90a70c3b26520a8be760e0ad57ec5f49f431ed3665497af2190910c4",
+    "area_sq_km_equal_area": 65896.60680942795
+  },
+  "checks_passed": true,
+  "accepted_scope": "fixed_source_research_footprints_with_explicit_historical_and_shared_edge_limits",
+  "geographic_review": "Separately inspected CIA 2004 gridded-map overlay. Broad placement agrees. Contested sectors, residual historical controls and overlaps are exclusions from the accuracy claim, not resolved by valid coordinates.",
+  "exact_historical_extent_verified": false,
+  "source_manifest_sha256": "c3aca454b4620ef7d7d187573318f8318cd68455473684f946ee7ba9e76c40ae",
+  "producer_report_sha256": "8ea4edb0e2fbd79be057c1e032088f233a99792a1ad93440ea05496279a5a8d7",
+  "script_sha256": "db50e3d51b0028a813550c8a42f68d0f295f2b2b9d2e2a3951e5a2ad8b3090fe",
+  "prepared_geometry_sha256": "a67d0aeae121db3d728d9a320be7833e9891391b4cf0eb0c89f2193c6030c47c",
+  "independent_evidence": [
+    {
+      "path": "independent-geography-verification.json",
+      "sha256": "af871bf288e633182d761fc7b47ac36e8f66c09c808c3868a524380651b1e3b5",
+      "role": "independent_geometry"
+    },
+    {
+      "path": "source-geography-verification.json",
+      "sha256": "8ea4edb0e2fbd79be057c1e032088f233a99792a1ad93440ea05496279a5a8d7",
+      "role": "source_geometry_diagnostics"
+    },
+    {
+      "path": "boundary-source-register.json",
+      "sha256": "c3aca454b4620ef7d7d187573318f8318cd68455473684f946ee7ba9e76c40ae",
+      "role": "boundary_source_provenance"
+    },
+    {
+      "path": "baramulla-name-control-residuals.json",
+      "sha256": "930b0b6fd9155faa7ac628d4ebb54bdc785517051c49455040588c0fcb833cf8",
+      "role": "unresolved_name_controls"
+    },
+    {
+      "path": "raster-verification.json",
+      "sha256": "719e3fbd7773f00992e9b3245ca7ce78de1355e992eae2cf3a4c5f712ebf0e9c",
+      "role": "independent_numerical_checks"
+    }
+  ],
+  "source_terms_resolved": true,
+  "exact_or_certified_historical_boundary": false,
+  "original_build_receipts": {
+    "geometry_review_sha256": "0280cf25808a60cd0e5b34ac7a1051bc03b40a4c963e80761f36df6111d4cda7",
+    "evidence": [
+      {
+        "role": "independent_geometry",
+        "sha256": "af871bf288e633182d761fc7b47ac36e8f66c09c808c3868a524380651b1e3b5",
+        "public_report_path": "independent-geography-verification.json",
+        "public_report_preserves_original_bytes": true
+      },
+      {
+        "role": "source_geometry_diagnostics",
+        "sha256": "29f169b7256b55dc19078935f639fd80032d65ca064bed8926850b5c5a108ef5",
+        "public_report_path": "source-geography-verification.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "boundary_source_provenance",
+        "sha256": "37d09a08d48a074584f9ce84159d43adbefde0ec33b3bae2ca33b284236cd278",
+        "public_report_path": "boundary-source-register.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "unresolved_name_controls",
+        "sha256": "bb433bb4cf7b418eb008cef770c92684a254db61bdd835d1a3cf77d251794803",
+        "public_report_path": "baramulla-name-control-residuals.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "independent_numerical_checks",
+        "sha256": "719e3fbd7773f00992e9b3245ca7ce78de1355e992eae2cf3a4c5f712ebf0e9c",
+        "public_report_path": "raster-verification.json",
+        "public_report_preserves_original_bytes": true
+      }
+    ],
+    "note": "Original build-stage receipt hashes are retained for lineage. Public evidence files have their own current hashes above.",
+    "source_manifest_sha256": "37d09a08d48a074584f9ce84159d43adbefde0ec33b3bae2ca33b284236cd278",
+    "producer_report_sha256": "29f169b7256b55dc19078935f639fd80032d65ca064bed8926850b5c5a108ef5"
+  }
+}

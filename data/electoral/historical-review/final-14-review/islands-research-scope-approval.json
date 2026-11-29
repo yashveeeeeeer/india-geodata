@@ -1,0 +1,38 @@
+{
+  "approval_status": "approved_for_public_research_packaging",
+  "approved_scope": "dated_srtm_source_reference_research_footprint_only",
+  "edition_id": "historical-pc-islands-srtm-reference",
+  "prepared_geometry_sha256": "4ed6c5af48ffc237e85e418fb67c4ce137ed1eb66a384569f15d77068c00ce0f",
+  "geometry_review_sha256": "d7fedef3a008d2c8e8f0b002dfd9098e2367d29772d739d75a6ef2b13bf3b443",
+  "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+  "evidence": [
+    {
+      "path": "peer-review.json",
+      "sha256": "52f66738bb1d15b91b3083f052337290fb62985f6988b3a709c4dde8eb636cc4"
+    },
+    {
+      "path": "raster-verification.json",
+      "sha256": "fe277c8bae87fbd2cdc144cf7efa1d0ff477fb34697e973cc57bf868840c6a9b",
+      "private_original_sha256": "4d3f01920522cda5d1a20ed841b1632fbef8216890c26c0805f37f5a7b27fb35"
+    },
+    {
+      "path": "cached-extent-verification.json",
+      "sha256": "9a0735ba16ea95267dab1a195981cb8486190f0564e93b1f99a236f3479bf0fc"
+    },
+    {
+      "path": "build_island_cached_annual.py",
+      "sha256": "18a0b0c8334306d67f4e207de320bfa842a8a2c878c17aa5ded97956643e3248"
+    }
+  ],
+  "license_scope": {
+    "boundary": "USGS/NASA public-domain SWBD and SRTMGL3S data with NASA, NGA and USGS attribution retained. SRTM mirror bytes match the official NASA archive checksum.",
+    "nightlights": "Original EOG DMSP/VIIRS, Li and Chen product-specific terms and attribution remain separate.",
+    "reference_maps": "SAC, NCSCM, GeoDOI and OSM references were comparison evidence only. No original comparison map or reference-vector geometry is redistributed.",
+    "publication_basis": "Authorised separate fixed source-reference research edition after independent geometry and all-source raster checks; no exact 2004, certified historical shoreline, marine extent or all-islet completeness claim.",
+    "grants_new_license": false,
+    "source_terms_resolved": true
+  },
+  "private_original_approval_sha256": "633af0416315ccd90782800667950697b6872b45653ac15e0eebe3b165a526c9",
+  "private_original_geometry_review_sha256": "5cc84408eccbe23fec2ee20b29ad049a580dd0e37fc1c17fd45d66180fa3674f",
+  "private_original_source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b"
+}

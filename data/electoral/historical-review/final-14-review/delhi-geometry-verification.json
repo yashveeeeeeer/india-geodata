@@ -1,0 +1,83 @@
+{
+  "checks_passed": true,
+  "accepted_scope": "whole_AC_cartographic_sensitivity_proxy_with_statutory_splits_within_13_ACs_unresolved_and_three_failed_place_controls",
+  "prepared_geometry_sha256": "a6240922073945e8af10ea48b8dbbd7ace869f5637b88659c533b071353d2f59",
+  "exact_or_certified_historical_boundary": false,
+  "completed_2004_boundary_replacement": false,
+  "source_datum_verified": false,
+  "fine_polling_area_splits_verified": false,
+  "review_basis": "Separate independent review accepts the coherent seven-seat cartographic proxy only. Frozen source geometry matches the prepared edition exactly.",
+  "known_failed_controls": [
+    {
+      "label": "Bapu Dham",
+      "expected_pc": 2,
+      "proxy_pc": 1,
+      "distance_m": 711.0727985178313
+    },
+    {
+      "label": "Moti Bagh",
+      "expected_pc": 2,
+      "proxy_pc": 1,
+      "distance_m": 719.2718985758704
+    },
+    {
+      "label": "Sadar Bazar",
+      "expected_pc": 6,
+      "proxy_pc": 5,
+      "distance_m": 156.66800837886538
+    }
+  ],
+  "uncertainty": "The 315.577 km2 full-AC split envelope is not actual error or all registration uncertainty; the Sadar Bazar failure is outside it. State-outline fit p95 about 803 m is not internal boundary accuracy.",
+  "independent_evidence": [
+    {
+      "path": "boundary-independent-review.json",
+      "sha256": "8cb33ea646943e5f3eeffd6b414846ceb6fed2d3b451d98dc60cb04732ce70b3"
+    },
+    {
+      "path": "boundary-producer-verification-history.json",
+      "sha256": "09d1709fc60ccbfff52cbd9986a14c88c67661ae3bfc152ce306d6c7d185475d"
+    },
+    {
+      "path": "boundary-reproduction-verification.json",
+      "sha256": "3564a7111eeec556e296639995f1e02eae060ca3c3449b0edb1f7f257b92b6c3"
+    },
+    {
+      "path": "ndmc-block-perimeter-assessment.json",
+      "sha256": "516eeb79d0438c4d12e7b4baa66d9e0b983d50b421431085b9e4971deae84cff"
+    },
+    {
+      "path": "source-terms-review.json",
+      "sha256": "b7f012900e6cc4d01e59136604953204df350835d7d54960592210dff307c3da"
+    }
+  ],
+  "source_terms_resolved": true,
+  "source_terms": "Documented research-use permission covers this research derivative. It does not grant a blanket redistribution licence for unrelated source material. CSDS, Census, ECI and SOI maps remain reference evidence; their original PDFs, images and map-trace vertices are not reproduced.",
+  "source_terms_resolved_for_this_research_use": true,
+  "blanket_redistribution_license": false,
+  "original_maps_reproduced": false,
+  "statutory_split_scope": "Statutory splits within 13 ACs unresolved; all 70 AC polygons retained. This is not a completed 2004 boundary replacement.",
+  "retained_source_ac_count": 70,
+  "original_private_provenance": {
+    "geometry_review_sha256": "4f168abd0510fed30dac06b807cf1bd8522dd3e62cef38f2f6ad690d469d49ab",
+    "build_approval_sha256": "cf26ae9bbab05d59cbbc8fa03a17ed46d65948ba234100a12a4474464b69edfc",
+    "packaging_verification_sha256": "fd4c9263c9cc75ca5c21d28bf4be2c27c68c76adfa9939c1fdcd3c17ddc34dca",
+    "producer_verification_sha256": "14d85b6643352d9295877c9b7e08a7c3c90c8139ce391868bf6970914ac8b78f",
+    "original_ndmc_assessment_sha256": "a278ac2ddb9d55316b92a74ec6c852263b5b7892f7fb132a837455d5e686f415",
+    "role": "Historical private report hashes retained as original provenance. These do not assert that files with the same basename are included in this public package."
+  },
+  "known_unresolved_statutory_split_ac_ids": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    12,
+    54,
+    55,
+    58,
+    61,
+    62,
+    65,
+    69
+  ]
+}

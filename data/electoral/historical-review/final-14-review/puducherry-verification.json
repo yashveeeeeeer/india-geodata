@@ -1,0 +1,2581 @@
+{
+  "checked_on": "2026-11-29",
+  "publication_status": "verified_research_package_not_uploaded",
+  "research_scope": "later_map_fixed_research_proxy_with_historical_Yanam_exclusion",
+  "exact_or_certified_boundary_claim": false,
+  "code_sha256": "8b14ae61d04cd4ba9d2f0c1465a4a893271b4ad2df5643c623773936863b2aff",
+  "approval_sha256": "6d5f8e553be7941ecde116ee3e340aa58357240d5322d4faf864e17586945ac7",
+  "geometry_review_sha256": "4a8c421d1b4ed6886b9686481a87f168860a3eb3783746f06abe0441a76379ca",
+  "geometry_review": {
+    "reviewed_geometry_matches_exactly": true,
+    "valid_components": 22,
+    "component_overlaps": 0,
+    "official_institution_points_rechecked": 59,
+    "official_source_sha256": "1d628d966eb9b71247afebec3108ac7c7045c80208a07b5e432eacb53a838e1e",
+    "lineage_report_sha256": "cbeb45806a986435c7a89e9f71da5f3b2d599b49a0f7c035deca9e5c167221f2",
+    "geometry_report_sha256": "4f690d03ee909a3ef7f3a9fc69f1ae2c6ac26ee7d93e608b256a9d104aa79eee",
+    "visual_review": "Separate visual review inspected the approved grey southwest-island administrative outline and river-curve outline. Sampled segments and island closure chords remain approximations.",
+    "historical_exclusion": "Exact 2004 Yanam geography and disputed 13 sq km remain unresolved.",
+    "checks_passed": true,
+    "checked_on": "2026-11-29",
+    "code_sha256": "51c52414c875b40a0780aa93139d3bfb2d2caf85e37287cb5f8abd7b1cebe267",
+    "prepared_geometry_sha256": "2b9e0a0f90a761bee0d4a24bfc264449e1eff6a00654a8606f0d9be1d76b560a",
+    "scope": "Later-map fixed research proxy. Exact 2004 jurisdiction, disputed Yanam territory and historical coastlines remain unverified.",
+    "publication_status": "approved_fixed_research_scope",
+    "exact_or_certified_historical_boundary": false,
+    "source_terms_resolved": true,
+    "accepted_scope": "later_map_fixed_research_proxy_with_historical_Yanam_exclusion",
+    "independent_evidence": [
+      {
+        "path": "independent-geometry-verification.json",
+        "sha256": "4f690d03ee909a3ef7f3a9fc69f1ae2c6ac26ee7d93e608b256a9d104aa79eee",
+        "role": "independent_geometry"
+      },
+      {
+        "path": "independent-lineage-verification.json",
+        "sha256": "cbeb45806a986435c7a89e9f71da5f3b2d599b49a0f7c035deca9e5c167221f2",
+        "role": "independent_lineage"
+      },
+      {
+        "path": "map-source-term-review.json",
+        "sha256": "8bdf958d2ce1a60cff6eaa7ab956a4ea972811cfce56f177a84eb2521c314147",
+        "role": "administrative_map_source_terms"
+      },
+      {
+        "path": "raster-verification.json",
+        "sha256": "870e8fa3c497e73fc58e357eb40d5c16fa1c71c1e4eb00a78d4d9ed6591d0df3",
+        "role": "independent_numerical_checks"
+      }
+    ],
+    "original_build_receipts": {
+      "geometry_review_sha256": "27666d3228b7191028eb1a8950af704d482a87cd9faa762f5e0cfa61fd765a82",
+      "evidence": [
+        {
+          "role": "independent_geometry",
+          "sha256": "9264fd67ffd86bfb249efca2d72e2e07cbb00357678878b1f68538f8dc0bb1d5",
+          "public_report_path": "independent-geometry-verification.json",
+          "public_report_preserves_original_bytes": false
+        },
+        {
+          "role": "independent_lineage",
+          "sha256": "a283e39b52ee35dcb910edaed9ee07d681f101b770a4b46635c3f0090b1e454a",
+          "public_report_path": "independent-lineage-verification.json",
+          "public_report_preserves_original_bytes": false
+        },
+        {
+          "role": "administrative_map_source_terms",
+          "sha256": "99a7bd1b1358e060ee5fde6ca6b7324de0359d729c2d867afe338d5733ac9446",
+          "public_report_path": "map-source-term-review.json",
+          "public_report_preserves_original_bytes": false
+        },
+        {
+          "role": "independent_numerical_checks",
+          "sha256": "870e8fa3c497e73fc58e357eb40d5c16fa1c71c1e4eb00a78d4d9ed6591d0df3",
+          "public_report_path": "raster-verification.json",
+          "public_report_preserves_original_bytes": true
+        }
+      ],
+      "note": "Original build-stage receipt hashes are retained for lineage. Public evidence files have their own current hashes above.",
+      "lineage_report_sha256": "a283e39b52ee35dcb910edaed9ee07d681f101b770a4b46635c3f0090b1e454a",
+      "geometry_report_sha256": "9264fd67ffd86bfb249efca2d72e2e07cbb00357678878b1f68538f8dc0bb1d5"
+    }
+  },
+  "boundary_edition": {
+    "id": "historical-pc-puducherry-later-map-research",
+    "level": "PC",
+    "region": "Pondicherry",
+    "label": "Puducherry -- later-map research proxy (1 PC)",
+    "rows": 1,
+    "vintage": "2017-18 map interpretations and 2019 DataMeet footprint; 2004 whole-UT identity",
+    "source_url": "https://dste.py.gov.in/pczma/Map.html",
+    "license": "Source-specific terms: DataMeet CC BY-SA 2.5 India; Government of Puducherry DSTE attribution policy for interpreted administrative lines; SOI enclave distributor declaration retained.",
+    "caution": "Later-map fixed research proxy. Exact 2004 jurisdiction, disputed Yanam territory and historical coastlines remain unverified.",
+    "available": true,
+    "computed_regions": 1,
+    "prepared_file": "historical-pc-puducherry-later-map-research.parquet",
+    "prepared_sha256": "2b9e0a0f90a761bee0d4a24bfc264449e1eff6a00654a8606f0d9be1d76b560a",
+    "bounds": [
+      75.52663646510086,
+      10.827444928440741,
+      82.31108894497079,
+      16.76075461903048
+    ]
+  },
+  "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+  "independent_annual_polygon_checks": 115,
+  "independent_monthly_and_partial_checks": 11,
+  "annual_checks": [
+    {
+      "series": "dmsp_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6613.0,
+          "production_sum": 6613.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7183.0,
+          "production_sum": 7183.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7907.0,
+          "production_sum": 7907.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10123.0,
+          "production_sum": 10123.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10493.0,
+          "production_sum": 10493.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10104.0,
+          "production_sum": 10104.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10753.0,
+          "production_sum": 10753.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11653.0,
+          "production_sum": 11653.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12221.0,
+          "production_sum": 12221.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13692.0,
+          "production_sum": 13692.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14626.0,
+          "production_sum": 14626.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15440.0,
+          "production_sum": 15440.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15634.0,
+          "production_sum": 15634.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15363.0,
+          "production_sum": 15363.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15695.0,
+          "production_sum": 15695.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17126.0,
+          "production_sum": 17126.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17197.0,
+          "production_sum": 17197.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 586,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18123.0,
+          "production_sum": 18123.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 586,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18742.0,
+          "production_sum": 18742.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 586,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17592.0,
+          "production_sum": 17592.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20055.0,
+          "production_sum": 20055.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19729.0,
+          "production_sum": 19729.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17102.0,
+          "production_sum": 17102.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16914.0,
+          "production_sum": 16914.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16487.0,
+          "production_sum": 16487.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17319.0,
+          "production_sum": 17319.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17552.0,
+          "production_sum": 17552.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18824.0,
+          "production_sum": 18824.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17978.0,
+          "production_sum": 17978.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18227.0,
+          "production_sum": 18227.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19887.0,
+          "production_sum": 19887.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21555.0,
+          "production_sum": 21555.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22121.0,
+          "production_sum": 22121.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1253.7717206524685,
+          "production_sum": 1253.7717206524685
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1389.0404679439962,
+          "production_sum": 1389.0404679439962
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1680.8504757985938,
+          "production_sum": 1680.8504757985938
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2336.5191524041584,
+          "production_sum": 2336.5191524041584
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2841.2576342676184,
+          "production_sum": 2841.2576342676184
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2250.9904555203393,
+          "production_sum": 2250.9904555203393
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2727.732017873146,
+          "production_sum": 2727.732017873146
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2693.9729271680117,
+          "production_sum": 2693.9729271680117
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3058.5776820186584,
+          "production_sum": 3058.5776820186584
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4457.361733088139,
+          "production_sum": 4457.361733088139
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5004.590506088594,
+          "production_sum": 5004.590506088594
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5103.045447215365,
+          "production_sum": 5103.045447215365
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4543.04985787224,
+          "production_sum": 4543.04985787224
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4632.093213230721,
+          "production_sum": 4632.093213230721
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5217.538054671979,
+          "production_sum": 5217.538054671979
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5986.936745021652,
+          "production_sum": 5986.936745021652
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5527.487691784219,
+          "production_sum": 5527.487691784219
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6013.77303301121,
+          "production_sum": 6013.77303301121
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6355.504177872848,
+          "production_sum": 6355.504177872848
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6578.321008566214,
+          "production_sum": 6578.321008566214
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8110.101701838954,
+          "production_sum": 8110.101701838954
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7557.0456384420395,
+          "production_sum": 7557.0456384420395
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8465.264604449272,
+          "production_sum": 8465.264604449272
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8309.423811554909,
+          "production_sum": 8309.423811554909
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8399.594235658646,
+          "production_sum": 8399.594235658646
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8650.57586312294,
+          "production_sum": 8650.57586312294
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8456.93000626564,
+          "production_sum": 8456.93000626564
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8438.294999480247,
+          "production_sum": 8438.294999480247
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8058.36000752449,
+          "production_sum": 8058.36000752449
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2015,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7364.135011315346,
+          "production_sum": 7364.135011315346
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2016,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8922.55500972271,
+          "production_sum": 8922.55500972271
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2012,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10564.56504034996,
+          "production_sum": 10564.56504034996
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2012,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10473.764989495277,
+          "production_sum": 10473.764989495277
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2012,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12277.120008349419,
+          "production_sum": 12277.120008349419
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10915.406762629747,
+          "production_sum": 10915.406762629747
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10808.768645256758,
+          "production_sum": 10808.768645256758
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11317.02748465538,
+          "production_sum": 11317.02748465538
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10825.903475791216,
+          "production_sum": 10825.903475791216
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10877.128240525723,
+          "production_sum": 10877.128240525723
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11166.07946497202,
+          "production_sum": 11166.07946497202
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10812.781468808651,
+          "production_sum": 10812.781468808651
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10841.954233467579,
+          "production_sum": 10841.954233467579
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10632.052760481834,
+          "production_sum": 10632.052760481834
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10337.050164818764,
+          "production_sum": 10337.050164818764
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11182.142794072628,
+          "production_sum": 11182.142794072628
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13002.830356955528,
+          "production_sum": 13002.830356955528
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13675.266297578812,
+          "production_sum": 13675.266297578812
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15383.967312157154,
+          "production_sum": 15383.967312157154
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1992,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6613.0,
+          "production_sum": 6613.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1993,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7183.0,
+          "production_sum": 7183.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7907.0,
+          "production_sum": 7907.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9649.0,
+          "production_sum": 9649.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1995,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10123.0,
+          "production_sum": 10123.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1996,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10493.0,
+          "production_sum": 10493.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10461.0,
+          "production_sum": 10461.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11465.0,
+          "production_sum": 11465.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12344.0,
+          "production_sum": 12344.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8059.0,
+          "production_sum": 8059.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8580.0,
+          "production_sum": 8580.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9315.0,
+          "production_sum": 9315.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9777.0,
+          "production_sum": 9777.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11094.0,
+          "production_sum": 11094.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11980.0,
+          "production_sum": 11980.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12697.0,
+          "production_sum": 12697.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12103.0,
+          "production_sum": 12103.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13025.0,
+          "production_sum": 13025.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13634.0,
+          "production_sum": 13634.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10419.0,
+          "production_sum": 10419.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10737.0,
+          "production_sum": 10737.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11180.0,
+          "production_sum": 11180.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11699.0,
+          "production_sum": 11699.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11639.0,
+          "production_sum": 11639.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12869.0,
+          "production_sum": 12869.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11261.0,
+          "production_sum": 11261.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13093.0,
+          "production_sum": 13093.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15564.0,
+          "production_sum": 15564.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2008,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15671.0,
+          "production_sum": 15671.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2009,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15762.0,
+          "production_sum": 15762.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2010,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20517.0,
+          "production_sum": 20517.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2011,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17976.0,
+          "production_sum": 17976.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2012,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20055.0,
+          "production_sum": 20055.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2013,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 587,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19729.0,
+          "production_sum": 19729.0
+        }
+      ]
+    }
+  ],
+  "native_viirs_coverage_masks": {
+    "2012": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2012.tif",
+      "mask_sha256": "8f0a8764a78547bf390a8dd82b1bbb41e5dfa048f97a9e946759d5bfa163db75",
+      "reference_kind": "eog_original",
+      "report_sha256": "2956d40fe6c3b9e570251f30af2b4614b87c021bfbc085f3c5fda2cf05d6e6f6",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "652479ddd33a85f85149a0464cc2122cded42db4a7e6ea168055f6b20d8aae59",
+      "panels_sha256": {
+        "district": "07b48227863275b71413f48f4293b2692e8feb6a24e38bb4171be006406cf697",
+        "ac": "386fe5b9b2e2cf1f5cfa1ad926b815cf7a4940e533329f3ad3061a8d0e2aca3d",
+        "pc": "ce7357d909877d05cc3a07f644e1d8fb0816f1fbe99de214505df83c8a406b71"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 21,
+        "ac": 20,
+        "pc": 26
+      }
+    },
+    "2013": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2013.tif",
+      "mask_sha256": "1ffc09a4ec0ab9fbb9f80c27d2b0d19dfd0bb2cef837c00ca2eac25789b22d15",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "498d9e3ddb35ada62e80669518166ffc592c921898d823b527a6a13f84c49f0c",
+      "panels_sha256": {
+        "district": "8beda22d99c8a0cc7fc8f48378431e5ecd3a6a1038b6e9e8f3ada7d28e359128",
+        "ac": "ea74f61f711a22c07ff7e9103832d05b3d4d74a33ff03d16ee1a6d134551d422",
+        "pc": "e09d1c13698e8d044c2fc41c3aec68493acab1714ab1d339cb833b07bd4c4cf3"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 140,
+        "ac": 0,
+        "pc": 140
+      }
+    },
+    "2014": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2014.tif",
+      "mask_sha256": "e41108ffe85902134c1d04877d21c7b4b5bf6c71d38a4938eb0021faafcee090",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "e3e139121240a2c94770ddcf796648c1dce05abc514ff0151cb818134c52eaf0",
+      "panels_sha256": {
+        "district": "ccc25936c15a0a7a644e3f6586b2b9f38383a86b893d40fbecd1cbbdfdbb0e40",
+        "ac": "4a82b2f5ccc9ded7b700b9bb06dd6556a2fe5328fbcdf779cb3169e3bd27d7e9",
+        "pc": "5fc2fdf27cd85dcffe2969f63223e52e11269cf9745715e680dba518b3fae5e7"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 35,
+        "ac": 2,
+        "pc": 39
+      }
+    },
+    "2015": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2015.tif",
+      "mask_sha256": "c4197f54155baa4f7d07ef018445c71e24538c1a5e324aa39d9070452f321ec7",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "fd1fb9a3b2c1aef0d0a2b8bb0a5be01b95be2ab19b68f034a64fe9c299e9ce75",
+      "panels_sha256": {
+        "district": "d3b3be161f1c8f14e379c275ba24df8bee71b5e2a241842637209fd2742e30aa",
+        "ac": "7b102cf5d453c56fb88ad31934da5775f1b151f3d907bfe33698eb60b9c2d8cd",
+        "pc": "155bed37178ff9a081b16e034aa446c37c931449ed616964be610dae919207a8"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 187,
+        "ac": 67,
+        "pc": 191
+      }
+    },
+    "2016": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2016.tif",
+      "mask_sha256": "2401a5718f5064da1b493889bbc358d17fc0a0ce1282b53a998b9d770780a4a8",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "c2e167d7e1a7c7910b2909876af50e1891441312f054343a4d58d92923821ffb",
+      "panels_sha256": {
+        "district": "22fb20a80ff022bccbe24603853c665fd5e25949420dbbe1638d8e0b58b80ac4",
+        "ac": "08413581e30b86be71534f5fd2fc296104c561ac6bfc5777a5a700328f07316e",
+        "pc": "40fcf0bc72bfe3ca57d7cbad8426ba279e3c17b9caae333b900e970f4648b236"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 188,
+        "ac": 61,
+        "pc": 195
+      }
+    },
+    "2017": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2017.tif",
+      "mask_sha256": "6285fe672d55384aecf4a54003e2af81d37a7a2594ef6e84dafcfdb6e35920b1",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "405c304387b1035781f54a5c8ea3cc5897bf32da89c4e814215410acad02b1a9",
+      "panels_sha256": {
+        "district": "54ce29e4d9fa34e2e2432bf75cdbd829764e0ed511883589dd18614c0bde78a0",
+        "ac": "2fbf5f22e243a734447f4fb132aea655e52f52f7b92f8bbd723110bbbc75da7d",
+        "pc": "e0f349a412fc581bda350a02c641331df69dc241a22360f862ff8edcb4d56710"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 288,
+        "ac": 68,
+        "pc": 289
+      }
+    },
+    "2018": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2018.tif",
+      "mask_sha256": "4e88b1749fea58d07f25a2a6982b3c48100bc8fba7b9f16c4f8617ebe3ceb0ef",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "972bf822848940d2309d9843cdfd93e661692ff77fb64f0adf1ed5299443cee9",
+      "panels_sha256": {
+        "district": "387a0835086cdf375491014c680504a62ddb95e9df32e892bdade67f2839a99e",
+        "ac": "4ff43400bc0bc4978b23606cdab9145898c2c014f4fe932ce0433abc94923001",
+        "pc": "53a15e8dc9590c71c51bb75ddd1a2833b310515e9e4b599d649e4d6d9e1ebb2b"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 262,
+        "ac": 132,
+        "pc": 266
+      }
+    },
+    "2019": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2019.tif",
+      "mask_sha256": "9e8ffab1ae51da56f201f87b77942387e6d38a8fa0a8ab89474bd0e787d98206",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "a477e7531bcc8ca72df7ee169b5d689df53750f961b0069deffbe36228f698b4",
+      "panels_sha256": {
+        "district": "7469e3097da2fecfe3437304ff5f759349c0e90d65ebb52c9985fb88a7f2e8a8",
+        "ac": "9815546cc8f2f6addb66ac945f5a019ba20b769d06ae40cd9b6b756b2ab88523",
+        "pc": "3ceb7b11de609bfad529a79dbe611d11783ec0f0ca77eaf480d09365ae175fa1"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 227,
+        "ac": 135,
+        "pc": 229
+      }
+    },
+    "2020": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2020.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "f07bfdc867275b97ffae85351b2a093a9c1b8007e1c0cb1fa94866a36268ef10",
+      "panels_sha256": {
+        "district": "0b333fda8b3232ef4cae7eca7c26acce18199c77260c97485ef8df9462e05d96",
+        "ac": "e0a073c61445b7a5881a6489fa7023180b82e7d451a56925dada6ccf15a4c665",
+        "pc": "85eb5865688a613c87019b0c39a086c2bbdb4ffce2d45d4b0854433c351ed215"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2021": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2021.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "8af0bae7a356a344c4a78d2a13ba7e4b7d8b75a079c727690526ae7587b47c7c",
+      "panels_sha256": {
+        "district": "dbc7d1b5b292ec69f095b57817608867290b7cdfb3eef21892cef607a98526be",
+        "ac": "15c4bc943c0fa8f614af63535b498c8f0436eb4f7de23580bed7739d7ec70646",
+        "pc": "f54cbd09bfaf0bd071b8b39b5e38645da75019784b018632ca63148209ef16b2"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2022": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2022.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "4cafb5635bef35cef731a6ffc3f5820fd21ee68b6abe1c38a48ff5dcd34c2cd6",
+      "panels_sha256": {
+        "district": "7b82216fd23d89b4f3413cbcb98903b6560fdaf813305972ceaceca10ad74290",
+        "ac": "743c20464b8a98a09d67c361903bcddc32e6416a1151012db1349a720c6eb9bb",
+        "pc": "3d1fb85b97224b53cf4ae1889e0b850c8cd6911520d477143f1e8d7b3f085d51"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2023": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2023.tif",
+      "mask_sha256": "c3976a7c55f8a36e27ec542093a4fe94dd682fa3badfe7b6dce0f8eaa8046b4b",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "d347e77825aec4f422fbd591c5709a5dfd8caf8b1d7fe7386ac564874bafc1f4",
+      "panels_sha256": {
+        "district": "b749654a3a05a38d5c167f775b2ec0ee518c7ddc092fae225f86a35b7ba30e8e",
+        "ac": "8f8322729da07f22f3f08c64aee6f853adebf68cb41e7fa79083077211c21075",
+        "pc": "c8b30588dba03956abe37740950075adf0f30d2ac95a5e7dd9df9395880442d3"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2024": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2024.tif",
+      "mask_sha256": "36f940a70ffe4eded3009de2d735cc5ce5a923fc3687c5b00cc27b954d409e78",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "4bc2e0760dd103490e9ba0f084b84d6abe2beae8b63ddcf8005033d594566056",
+      "panels_sha256": {
+        "district": "1f5ccc284e4090aa6120e5f0ab79ede9b5839868cc5712d997634bcee0efc035",
+        "ac": "88d1ea8c8c97582bef97d45bdd98f4272a9c4354b0e46e3a707e224b32247d21",
+        "pc": "741befb12f4485aff4f75122b2278887ea5f92ad6a77214f0219b14e651bd8c7"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 8,
+        "ac": 8,
+        "pc": 8
+      }
+    },
+    "2025": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2025.tif",
+      "mask_sha256": "2546011f48cb5e281ff9099d5910710c3e61aafb8e782773f422c52fe3eb9da7",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "68b562b32c5a2a5a40c30fb1f6ece4d524e8a1e2746e3bf4671b1bd6fbe37942",
+      "panels_sha256": {
+        "district": "3b3cc09006c75968664947068be41504fad04007e6c8a0c3f638493efa4cebe6",
+        "ac": "f357da5ca8c5b39c6ecfd338001f5c65263a1596596d50832b296fb1274b31aa",
+        "pc": "cc2d6ccbb457c92e333bfc6b620f514a64a024d211b4f07c3539d21e3ad6b228"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 16,
+        "ac": 16,
+        "pc": 16
+      }
+    }
+  },
+  "monthly_checks": [
+    {
+      "period": "2026-01",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15730.360010355711,
+          "production_sum": 15730.360010355711
+        }
+      ]
+    },
+    {
+      "period": "2026-02",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16515.56999719143,
+          "production_sum": 16515.56999719143
+        }
+      ]
+    },
+    {
+      "period": "2026-03",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17108.120016753674,
+          "production_sum": 17108.120016753674
+        }
+      ]
+    },
+    {
+      "period": "2026-04",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18503.439974427223,
+          "production_sum": 18503.439974427223
+        }
+      ]
+    },
+    {
+      "period": "2026-05",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16242.929989099503,
+          "production_sum": 16242.929989099503
+        }
+      ]
+    },
+    {
+      "period": "2026-06",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9144.949972808361,
+          "production_sum": 9144.949972808361
+        }
+      ]
+    },
+    {
+      "period": "2026-07",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18434.830026566982,
+          "production_sum": 18434.830026566982
+        }
+      ]
+    },
+    {
+      "period": "2026-08",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16569.12002545595,
+          "production_sum": 16569.12002545595
+        }
+      ]
+    },
+    {
+      "period": "2026-09",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17891.479978084564,
+          "production_sum": 17891.479978084564
+        }
+      ]
+    },
+    {
+      "period": "2026-10",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17380.089991748333,
+          "production_sum": 17380.089991748333
+        }
+      ]
+    },
+    {
+      "period": "partial-year",
+      "checks": [
+        {
+          "region_id": "historical-pc-puducherry-later-map-research:U07:1",
+          "checked_pixels": 2342,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17065.93804664465,
+          "production_sum": 17065.93804664465
+        }
+      ]
+    }
+  ],
+  "csv_parquet_all_columns_roundtrip": "passed",
+  "geometry_metadata_and_source_flags": "preserved",
+  "geojson_coordinate_tolerance_degrees": 1e-12,
+  "geojson_symmetric_difference_m2": [
+    0.0
+  ],
+  "license_scope": {
+    "boundary": "DataMeet CC BY-SA 2.5 India for retained geometry. Government of Puducherry administrative-line interpretation under DSTE attribution and accurate-reproduction policy. Selected SOI enclave retains its distributor declaration and attribution. No blanket licence for other map layers.",
+    "nightlights": "Original EOG DMSP/VIIRS, Li and Chen product-specific terms and attribution remain separate.",
+    "reference_maps": "Approved 2017-18 DSTE administrative boundaries only; active DSTE policy independently checked. Original map PDFs and other thematic layers not redistributed.",
+    "publication_basis": "Authorised separate fixed research edition after independent geographic and numerical checks, with historical exclusions preserved.",
+    "grants_new_license": false,
+    "source_terms_resolved": true
+  },
+  "unchanged_editions_rebuilt": 0,
+  "files": [
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-puducherry-later-map-research",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-puducherry-later-map-research_dmsp.csv",
+      "bytes": 28507,
+      "sha256": "1df1d6c50dfeafb596f4e4e7874b53b2777be1ac27d366d1b8f17de344f9d7ef",
+      "rows": 34,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_dmsp.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-puducherry-later-map-research",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-puducherry-later-map-research_dmsp.parquet",
+      "bytes": 24017,
+      "sha256": "84669ded6be64961dbc93d3291fd9153eef8cbed0c54e64f906839dfe0a0b54f",
+      "rows": 34,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_dmsp.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-puducherry-later-map-research",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs.csv",
+      "bytes": 11430,
+      "sha256": "be33e3a6e1ed27c21226ba62f0dc31b2ecf6d7ced28b2ff5335bab88f98e3b93",
+      "rows": 14,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-puducherry-later-map-research",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs.parquet",
+      "bytes": 22458,
+      "sha256": "b614346ac061ba67b0eb786840f0eb4411578d7eace7b238b7c7fabd4be92b8d",
+      "rows": 14,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-puducherry-later-map-research",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-puducherry-later-map-research_harmonized.csv",
+      "bytes": 31362,
+      "sha256": "ae1b2eb6d037f38a1d2da5e41c55ad7793311bbb480e1c52fd16a30851e7a6e4",
+      "rows": 34,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_harmonized.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-puducherry-later-map-research",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-puducherry-later-map-research_harmonized.parquet",
+      "bytes": 29596,
+      "sha256": "8928d2f5e1b9102ce8851ef6f8f8c5839f2bb2482010dfc880f4ff9bdcad112b",
+      "rows": 34,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_harmonized.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-puducherry-later-map-research",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.csv",
+      "bytes": 9880,
+      "sha256": "26a174c10a8c58118e9d156516e91da0e9e35a854807aa7acf62a744cd2a4650",
+      "rows": 10,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-puducherry-later-map-research",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.parquet",
+      "bytes": 26429,
+      "sha256": "80f7c62b5e31eef559d64356cd056058f3f8ec69e1884b3fa42b09685758a526",
+      "rows": 10,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-puducherry-later-map-research",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.csv",
+      "bytes": 1512,
+      "sha256": "c879dc72ecae047377ab0c078cad5f0293e22742bd636f698417eb83155887ba",
+      "rows": 1,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-puducherry-later-map-research",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.parquet",
+      "bytes": 25930,
+      "sha256": "6a6e48a4818d39c775c38d7eec10332734434f6d6c774267fdfe90328693e937",
+      "rows": 1,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    }
+  ],
+  "boundaries": [
+    {
+      "file": "historical-pc-puducherry-later-map-research.parquet",
+      "sha256": "2b9e0a0f90a761bee0d4a24bfc264449e1eff6a00654a8606f0d9be1d76b560a",
+      "rows": 1,
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/historical-pc-puducherry-later-map-research.parquet"
+    },
+    {
+      "file": "historical-pc-puducherry-later-map-research.geojson",
+      "sha256": "845394b7680a65a0e35da58345cc448cf3f6e11be6ae885c5fe6d1bca08a3741",
+      "rows": 1,
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/historical-pc-puducherry-later-map-research.geojson"
+    }
+  ],
+  "original_build_receipts": {
+    "verification_sha256": "f07020d060aedaddb2e27475dd8621ce509e10c5cb49b2765bb274ab47234e3c",
+    "approval_sha256": "b770dd9d62c2077f822adeb86948b973509bb29cb386706732f42f1c44def3ee",
+    "geometry_review_sha256": "27666d3228b7191028eb1a8950af704d482a87cd9faa762f5e0cfa61fd765a82",
+    "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+    "annual_audits_sha256": {
+      "dmsp_like_1992_": "c32772bd2d85b5fa2482935f51aa21f2757b9e2ec4264c251c16d691a5ed3e43",
+      "dmsp_like_1993_": "afec64a9a92c04f3036d10bd9b38eb2eeff4302a9ca7c7067c38adca633e9cf8",
+      "dmsp_like_1994_": "4628193150187aea029af5b85b1d2d8c8b240ae82965a681fb362e67502fb682",
+      "dmsp_like_1995_": "c8b24aad0355acba8c94412a04559c2e1e952abd308c38e7e44b731002c4933c",
+      "dmsp_like_1996_": "3950b37a27f94ca3842b8ff71568aa754f7acd6720d0eb1164fbbdbfecc6fbee",
+      "dmsp_like_1997_": "90bd256dc1fbe146e9e9f2ae6578f626af9a73f80b9fcb1a9eb14cf08dce1b20",
+      "dmsp_like_1998_": "d0619006ec653a871ff4b0a0624d497a84f63f9dba3aa62ddb7e79153dad3398",
+      "dmsp_like_1999_": "2d463e2fb4884de2402f951d814514aa14ab20d6ea3d64692875862038bb0d73",
+      "dmsp_like_2000_": "86a3f0be9c7d540fa8b7aaec9e96b421437ffba0c53420614961c74359432ba4",
+      "dmsp_like_2001_": "198bdf3a6d8ed4bd3e757a1e5df978c4200ad8da71fc0e7e9ffc107882ad139c",
+      "dmsp_like_2002_": "7a81b78b409720043bb4e9f6951201854ebbf2682132ca3ec336fed2dd5fb060",
+      "dmsp_like_2003_": "99cccdd072fe5f07dfe469cc021813ed6907b035d472023cf29cac5c22acf3a1",
+      "dmsp_like_2004_": "704f0ac5e503950feb804edb12766f26bfc968380dab8513c6e4c4bf9be71531",
+      "dmsp_like_2005_": "2491096799d3525d7d616f8a8218c56977785fe734c3d95eb1a5748d55b6a1b1",
+      "dmsp_like_2006_": "b86961de0125fcf1528eeba9ead16a036495116bb5addb01a5a0c17ad3690def",
+      "dmsp_like_2007_": "80b836e233c9ae8e7534ee951fc3321e684521abe986c778785fdb3467499894",
+      "dmsp_like_2008_": "94822b45e0591751e69fa115d0e321b27007dbc4d30fb2063e9dd891e08cd02b",
+      "dmsp_like_2009_": "c4581329f12b5886d09a18c4797a25f76438a0f8d2e7386ac17f02eec7cccdfe",
+      "dmsp_like_2010_": "d074c91a2f84a3c75adb589b048d6a68442a8c5122266f0bb3f71c00b129fd9e",
+      "dmsp_like_2011_": "9aa290109e3f79dab6261b0f8c2e5251fb3821a38724078cbcc853d594745414",
+      "dmsp_like_2012_": "92c1cde204fd65d4c167640f77875458aea72ca56beed968ba2776903af50ebf",
+      "dmsp_like_2013_": "2c8ad7833021e4ec01edfb421c592910f224ebfa4c8b89365676f4c5472acafe",
+      "dmsp_like_2014_": "c7f54ecd6143f68366bf86b320499644a1a54c4f42753badd3774950093cec66",
+      "dmsp_like_2015_": "c9658c5f818a45510b00291b66364a5380699949c9c50fe7aec0a48f8e43912a",
+      "dmsp_like_2016_": "7235f8bff0d6f0072f8f627d9b62150f494f329aaabfd49e31da646dd6f2c134",
+      "dmsp_like_2017_": "c52093ae48d0c038e1634c986a3c69fabe268bc939b321ddafa1d70d24112776",
+      "dmsp_like_2018_": "338550e940be4190d9030350d6ecb3b2f8d0f2a0cfb1ef2150ad59d6b77665fc",
+      "dmsp_like_2019_": "1c23e26a33f6eba8e27453a9016c661b2cd28158ef2c20e76d09043992791332",
+      "dmsp_like_2020_": "4534197f85ad8e4a789bcb3d2a448891df2d48b71b6bf14881a759faf2b8dc20",
+      "dmsp_like_2021_": "1ac0e248c5d393c2896a6b21e5e237effd9386827e62bb26a78a7d69246a3f6d",
+      "dmsp_like_2022_": "8f1399ab433de79125ac27226cea668c06cfec5fd4fc009489b30a8d2ce5b859",
+      "dmsp_like_2023_": "2c2e38b4072c74f9d1403abd75dc137dd06b95500fbfb1445dd4a8410915b6c4",
+      "dmsp_like_2024_": "5130a279b20886b7ffd6c9b525f41b47057caf2f6f29396ea70ec82e0fa12e24",
+      "viirs_like_1992_": "39f6a822afddf022003fe47fe6124668289d16810b75ac6cfb94fb5781779bce",
+      "viirs_like_1993_": "8752307db7f266f8d018a75fbdd8a9a14d883a2f8ad01144c56d67cbd9a78164",
+      "viirs_like_1994_": "0b3fee82cc1d99316dbac006aaa30e5cf098d9b9702dc4566da0df5d659484ed",
+      "viirs_like_1995_": "b7892eb25f5f3d2f2b5ad6469827437bea4b14f53f74d1661dc6ee2c1b5046bb",
+      "viirs_like_1996_": "484f4aebe9a91ac4421b2a8ade844f9cb4af855868a7d381656d1fb358be59f9",
+      "viirs_like_1997_": "78a4f2e210e4f54a0516bd447a691920c28c59953975352bd6754c06918b31c4",
+      "viirs_like_1998_": "1725105948ff1bcbed78c0bf85f03d19c89d36a863e093811c0957546c3dcdc3",
+      "viirs_like_1999_": "5824caf932b553bc7f60487347da037994e93c3b8c859eea1114e8ee5c2808e3",
+      "viirs_like_2000_": "75d7e8f228e2a1c783623904ec756ac109c30fd208a87e4e516f76366688d8e7",
+      "viirs_like_2001_": "f6bf460cbdba1c7cb79787480962de1c85de678562c75745ee8293db59a3da35",
+      "viirs_like_2002_": "23a2fb940559536db749c61b77a31a1099222826e7a74e2f9c55545866513faf",
+      "viirs_like_2003_": "44eb85c6b0e356281cdafa3ef0d0db22edd107999c75308c5c661a5ad3a9e47e",
+      "viirs_like_2004_": "194fadff34ea3a5deaa0328fd8939f5b98f743b80ab47df6633b87d7196999bc",
+      "viirs_like_2005_": "e9c5c77f77c425d0a48ae5d83aeeec61ae937146e7df77ac26e1eb0787a58659",
+      "viirs_like_2006_": "9817cee9c8b20fc60626e23bd1711e028744ff88ecda7d7849a568b3bb732474",
+      "viirs_like_2007_": "1ef58d21b1f7887d2379188a1fcfa422a1a706f61fabcb1f36705003da49299b",
+      "viirs_like_2008_": "de2b5b602ec6401a6694f5c2fcbdc11c4faf12c745f2eea95d4926486199f3a8",
+      "viirs_like_2009_": "fe7783cea15495730b0d0d23df3e198f68f29a6cacb45f3a263bd42d7ca8cce9",
+      "viirs_like_2010_": "970e636a60aabd7b770e92abbb6e9d5ad8efb3b8057c13db00f52c7be7cd19d8",
+      "viirs_like_2011_": "9811a9496446b108b707e087b6397d56d7e0f625a2a5868e24fcb1e3261f510b",
+      "viirs_like_2012_": "2fecd9117e1309833cdfd3463aac2c2f3ee9d80b24907f497938b1741d29a10c",
+      "viirs_like_2013_": "f4b6401bd4f5d733a26e862299b65aa4fd0d8acf7872d0f9910e75cfc64c7b9c",
+      "viirs_like_2014_": "1a4e7d1ba7c0c5cf42075edb4e0154c87281cab58e8f5d57b20219ed6cbefcda",
+      "viirs_like_2015_": "ec0c6ca7ddf931328a694a354d730ed0f9c08c7de5bc70ff5780a77763cf967e",
+      "viirs_like_2016_": "d05769b6b9b3e3b000b1721636f1f9f9115275aa46031ca95914b5fd8b38f5d6",
+      "viirs_like_2017_": "f96334d357c78bf985c488fc995bbfef36645f16f462a271fbdbd6b6bbf505bc",
+      "viirs_like_2018_": "a799803b8aee7e8ea538bedbf9bf5aaecf63cbee7dae8f8a99d31c6cef08969d",
+      "viirs_like_2019_": "28cd3c5a4aa3b26f14337f00dd61f68f1741f71a1324477d9dab783c294b197f",
+      "viirs_like_2020_": "568bd6b8333747a309dac8a662f1f545969f6621a13412249f95203843f18fad",
+      "viirs_like_2021_": "16392ddbba5b3f5b537ea8522d6eed1b7ef9e05e5c1fc6adfc469a28c6c5046e",
+      "viirs_like_2022_": "2f071e366dc996ba835fbbf0c609600c3f8f3dc3860103ff446e6057f317fa88",
+      "viirs_like_2023_": "49ecfcba2343e047c1ba38fb3bb8164a835a64f38eb986a02d701ec7c37bbc25",
+      "viirs_like_2024_": "8f0a1c3fb0cb098329351c1d624f37e5681f12369765639dda417d4f7d55b5d0",
+      "viirs_like_2025_": "6e82805d9aaa9624ae5de1ba0f311696199e1071efb43f60de6844d2a83d6a22",
+      "viirs_2012_": "579e10dbd584e4957ed35c0f3b604a2a62715fa420707650ef0cf383d43c0a69",
+      "viirs_2013_": "e48359dc9ff3f98a6d6973bac74e1c46a567fedb99bd74b4bf182e7bfea9354b",
+      "viirs_2014_": "cd88b8ce9ba295123f2bc1c9cae5de3fa27de1448bb5fe1210feebca9a472a2d",
+      "viirs_2015_": "5dc00fc7b9b720372130a5431d83475feeae3ef95e1a30b4d4fc0bc335306464",
+      "viirs_2016_": "5ac5db9464f01ef5a21b5bcc3b2b984ff5b7d63dffdf375c08a783b5050273f2",
+      "viirs_2017_": "1c788f1300999f95f2f019f39cebb4049593b23a561e8e81e587add57fede40c",
+      "viirs_2018_": "e20d30270d36e40e89d158bfda3b03cadc99bd1cc27e81192ff575d750b0e6dc",
+      "viirs_2019_": "526895d548d4714e0f8c7e96576bbd1fb9f1b75b4434bb44f73c38afa1d9c5e8",
+      "viirs_2020_": "1419f241a76d405b49f2329faceeed0fdaed9f01846f10a07683e087082cd149",
+      "viirs_2021_": "7c99b40a8dd48b914078c9d635a89f005fdd776edafe3f39b6798c4ae772f06d",
+      "viirs_2022_": "e4e4eba1d66f268bda63819d559decd529b964af8d27c9ecb712566399bf1ac0",
+      "viirs_2023_": "51e94e1524e788d0473c35b162b7759914fa582c73a2db326c6efc3dc2c11629",
+      "viirs_2024_": "ccde416511a793f2e8b86d60e03e9c0b02067f1c68608c215d74918bc1e97371",
+      "viirs_2025_": "cf532585e6d6158face6c93fcd0389284439a53cb776736626457c02b582683a",
+      "dmsp_1992_F10": "afa00f9188defb2497e56c17030e56031182209093fed5033c9ec4a884d69c23",
+      "dmsp_1993_F10": "978eb8ac62629c3ac514f608eb8c49dfd303115bc4ec1ddfdfb5c4df37358cf3",
+      "dmsp_1994_F10": "03ec4474b0379817f6736561bcb54cab466586adf1c4d208b91295079fce6040",
+      "dmsp_1994_F12": "17afc4929b755720ce897421c5def28b7ecc0ae91f279fea93b1c37a51288532",
+      "dmsp_1995_F12": "dc4c45628463627ea5c60d51808eda12a544d9a4313616e04e87b7d544652871",
+      "dmsp_1996_F12": "574e7b9d018b0052258a6b997639792361cf03e82a7cc1c2501e571c2585f963",
+      "dmsp_1997_F12": "3b11149a8631b9ae715e8b12e0066b663dcdf4a5ffed7bc96a3e31469403d716",
+      "dmsp_1998_F12": "25e037f4a1ae1c837643859a607d0e4d87b4d59842ad514bd681360b405fd04a",
+      "dmsp_1999_F12": "6ed02f44a0d21ce0a8735fee4b242ed8b2e23a80fbd1eddbad6f9d3382eadb91",
+      "dmsp_1997_F14": "278af5886881673260df98a0d0a409b8d343c7c8ed33e87c4c07a900cf5f4967",
+      "dmsp_1998_F14": "76506e606bd222516570c21470027c3035ac87f156bf432e0294fa3185615b55",
+      "dmsp_1999_F14": "ba80d5730fc98a902104d3ca12cf4bf491b0616bb547ecc90818e02906a0e642",
+      "dmsp_2000_F14": "8a9225b9130fd5d7acec1531991509ffed9a72008740f64a09e7880fdc45443b",
+      "dmsp_2001_F14": "ee008fa5a1dc6d427a6dffd91f5df05e1501de1c970926221e499d2c5e0e9c69",
+      "dmsp_2002_F14": "27ecc9c693b9ec5d3f17c175fb1c90d08474daa5d41b21793740e9050ba8da49",
+      "dmsp_2003_F14": "ab6704d51ef1a4558eb875bb5d5a89489fa4f83c7cd9a97e39dc7801581a5848",
+      "dmsp_2000_F15": "fe714231e4bab4d3911fd647fae54a6469d88b7c6f35d8014bc7c151807af8e4",
+      "dmsp_2001_F15": "5bfe5382d7ae2ca96c32d80713e18d90d416bb6fc758bd17e8f4be889e9215b3",
+      "dmsp_2002_F15": "32160cca636930ffcbde39db808f2505999ef8e98778f0c26a1c607ac1e6a38c",
+      "dmsp_2003_F15": "88cf1215e4093573d846ddb91a9b6423c055d377f07f078018f9421507d36377",
+      "dmsp_2004_F15": "be3146fd9f401c98edba59bc58321ab273e893be5ac02c791705af5db60fa99d",
+      "dmsp_2005_F15": "1bc2896fec26e6abff63a38d883e65f5477343e53e004904a82beabe37f9e0e8",
+      "dmsp_2006_F15": "c11309cb2cdf362883049e123ee270e25f147272578ea4fa858b1767ae503c3c",
+      "dmsp_2007_F15": "1b2002854c2a72e328f38563be5a85824e001f521268c69d041369e1dec97cf1",
+      "dmsp_2004_F16": "75cb0b6bc03fffad34f26993dbd8bebb478445a349545a271f882b5b85e5b976",
+      "dmsp_2005_F16": "c4ca176d8752d12858176a0adb4d82bc7af71fc004b0b4a0650d02b7b134f58c",
+      "dmsp_2006_F16": "f509dd03ed197c3070410f964140b1856640bd256055f5f0f05e249f2f08476e",
+      "dmsp_2007_F16": "448afb0e14c6a7d1ff5c7f07ba713acb5ff22c5ba74b57c2c46cd23ac94b53e5",
+      "dmsp_2008_F16": "a199f981377a0259deb146520a543622c394f5ce5245c6c7ef6fe6a5b05e6022",
+      "dmsp_2009_F16": "106ccf5b8ddbc895e3f471272f87a11019bdf46bce3adfc8875df114d7a2295a",
+      "dmsp_2010_F18": "ea5b9bda4e66bde8b63091dbade7d82ee35a706b63fb2435680c39f8a339e50e",
+      "dmsp_2011_F18": "e7c65b1973a3d9fc5be4065f306b903da88fa0f6e218a62bb4a11a4c08a024a7",
+      "dmsp_2012_F18": "df19ac239c33940b13971f42b63aea462f6d474ee23128768400d12d0154272e",
+      "dmsp_2013_F18": "decff8a59fee325cbc2176cc58aa06881fb13b630b57edcd988fea7b7e23dec7"
+    },
+    "monthly_audit_sha256": "9c32f0e41cf5380755929bbf88f4fa57258c97f796aec81fdb9769392565c9ea",
+    "note": "Production validation receipts and original packaging receipts are hash commitments. The independent numerical report linked below is provided in this release."
+  },
+  "approval_path": "research-scope-approval.json",
+  "geometry_review_path": "geometry-verification.json",
+  "source_manifest_path": "sources.json",
+  "independent_numerical_review": {
+    "path": "raster-verification.json",
+    "sha256": "870e8fa3c497e73fc58e357eb40d5c16fa1c71c1e4eb00a78d4d9ed6591d0df3"
+  },
+  "evidence_index": {
+    "path": "evidence-index.json",
+    "sha256": "adc2c528043b90308500fdb3ca533e59eccc99374d89cbf59293002d3c840201"
+  },
+  "metadata_correction": "Public evidence linkage repaired without changing geometry, panels, numerical results, source permissions or accepted research scope."
+}

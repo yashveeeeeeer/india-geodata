@@ -1,0 +1,86 @@
+{
+  "approval_status": "approved_for_public_research_packaging",
+  "approved_scope": "fixed_source_research_footprints_with_explicit_historical_and_shared_edge_limits",
+  "edition_id": "historical-pc-jk-source-footprints",
+  "prepared_geometry_sha256": "a67d0aeae121db3d728d9a320be7833e9891391b4cf0eb0c89f2193c6030c47c",
+  "geometry_review_sha256": "ee8a358ad97c11fec14548a7deda2cfe22d3b5cf8a7fd3a3abed2598aeca06ab",
+  "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+  "evidence": [
+    {
+      "path": "independent-geography-verification.json",
+      "sha256": "af871bf288e633182d761fc7b47ac36e8f66c09c808c3868a524380651b1e3b5",
+      "role": "independent_geometry"
+    },
+    {
+      "path": "source-geography-verification.json",
+      "sha256": "8ea4edb0e2fbd79be057c1e032088f233a99792a1ad93440ea05496279a5a8d7",
+      "role": "source_geometry_diagnostics"
+    },
+    {
+      "path": "boundary-source-register.json",
+      "sha256": "c3aca454b4620ef7d7d187573318f8318cd68455473684f946ee7ba9e76c40ae",
+      "role": "boundary_source_provenance"
+    },
+    {
+      "path": "baramulla-name-control-residuals.json",
+      "sha256": "930b0b6fd9155faa7ac628d4ebb54bdc785517051c49455040588c0fcb833cf8",
+      "role": "unresolved_name_controls"
+    },
+    {
+      "path": "raster-verification.json",
+      "sha256": "719e3fbd7773f00992e9b3245ca7ce78de1355e992eae2cf3a4c5f712ebf0e9c",
+      "role": "independent_numerical_checks"
+    }
+  ],
+  "license_scope": {
+    "boundary": "PMGSY: Government Open Data License India, Ministry of Rural Development. Reused Baramulla interior pieces: DataMeet CC BY-SA 2.5 India. Ladakh uses no DataMeet geometry.",
+    "nightlights": "Original EOG DMSP/VIIRS, Li and Chen product-specific terms and attribution remain separate.",
+    "reference_maps": "CIA, UN, SOI and Census references are comparison evidence only. No original map images are republished.",
+    "publication_basis": "Authorised separate fixed research edition after independent geographic and numerical checks, with historical exclusions preserved.",
+    "grants_new_license": false,
+    "source_terms_resolved": true
+  },
+  "original_build_receipts": {
+    "approval_sha256": "39ff638698de310a6b9aecbf5c7825706203fd83a1c771980e6c5503b11a6965",
+    "geometry_review_sha256": "0280cf25808a60cd0e5b34ac7a1051bc03b40a4c963e80761f36df6111d4cda7",
+    "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+    "evidence": [
+      {
+        "role": "independent_geometry",
+        "sha256": "af871bf288e633182d761fc7b47ac36e8f66c09c808c3868a524380651b1e3b5",
+        "public_report_path": "independent-geography-verification.json",
+        "public_report_preserves_original_bytes": true
+      },
+      {
+        "role": "source_geometry_diagnostics",
+        "sha256": "29f169b7256b55dc19078935f639fd80032d65ca064bed8926850b5c5a108ef5",
+        "public_report_path": "source-geography-verification.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "boundary_source_provenance",
+        "sha256": "37d09a08d48a074584f9ce84159d43adbefde0ec33b3bae2ca33b284236cd278",
+        "public_report_path": "boundary-source-register.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "unresolved_name_controls",
+        "sha256": "bb433bb4cf7b418eb008cef770c92684a254db61bdd835d1a3cf77d251794803",
+        "public_report_path": "baramulla-name-control-residuals.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "independent_numerical_checks",
+        "sha256": "719e3fbd7773f00992e9b3245ca7ce78de1355e992eae2cf3a4c5f712ebf0e9c",
+        "public_report_path": "raster-verification.json",
+        "public_report_preserves_original_bytes": true
+      }
+    ]
+  },
+  "geometry_review_path": "geometry-verification.json",
+  "source_manifest_path": "sources.json",
+  "evidence_index": {
+    "path": "evidence-index.json",
+    "sha256": "cf31285ea5388d5f90be9ea3aa2b814231fce40f30cca60591194e74d5f88f3b"
+  }
+}

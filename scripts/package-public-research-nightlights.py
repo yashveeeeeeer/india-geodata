@@ -45,6 +45,7 @@ from urllib.parse import urlparse
 import geopandas as gpd
 import numpy as np
 import pandas as pd
+import shapely
 
 from constituency_data import ROOT, digest
 
@@ -116,6 +117,34 @@ def check_independent(checks, table, regions):
         require(check['unexplained_differences'] == 0, 'Independent pixel check failed')
         require(np.isclose(rows.loc[check['region_id'], 'sum'], check['production_sum'],
                            rtol=1e-12, atol=1e-8, equal_nan=True), 'Panel sum differs from checked production sum')
+
+
+def projected_roundtrip_diagnostics(original, reread, tolerance=0.001):
+    """Measure roundtrip differences using guarded diagnostic copies only.
+
+    A valid geographic polygon can acquire a microscopic self-touch during
+    projection. Never replace the published geometry with these metric copies.
+    Geographic validity and coordinate agreement must be checked separately.
+    """
+    require(len(original) == len(reread), 'Projected geometry count changed')
+    differences, diagnostics = [], []
+    for first, second in zip(original, reread):
+        pair, detail = [], {}
+        for label, geometry in [('original', first), ('readback', second)]:
+            valid = bool(geometry.is_valid)
+            metric = geometry if valid else shapely.make_valid(geometry)
+            delta = abs(metric.area-geometry.area)
+            require(metric.is_valid and np.isfinite(delta) and delta < tolerance,
+                    f'{label}: projected diagnostic cleanup exceeds tolerance')
+            detail[label] = {'valid_before':valid, 'validity_reason':shapely.is_valid_reason(geometry),
+                             'diagnostic_cleanup_area_delta_m2':float(delta)}
+            pair.append(metric)
+        difference = pair[0].symmetric_difference(pair[1]).area
+        require(np.isfinite(difference) and difference < tolerance,
+                'GeoJSON projected area difference exceeds tolerance')
+        differences.append(float(difference))
+        diagnostics.append(detail)
+    return differences, diagnostics
 
 
 def write_checked_panel(package, table, entry, product, output, release_url):
@@ -293,9 +322,11 @@ def main():
         pd.testing.assert_frame_equal(frame,gpd.read_parquet(output/f'{eid}.parquet'))
         reread=gpd.read_file(output/f'{eid}.geojson')
         equal_columns(frame,reread,[c for c in frame if c!='geometry'])
+        require(frame.crs.to_epsg()==reread.crs.to_epsg()==4326 and frame.is_valid.all() and
+                reread.is_valid.all(), 'Geographic source or GeoJSON readback is invalid')
         require(all(a.equals_exact(b,1e-12) for a,b in zip(frame.geometry,reread.geometry)), 'GeoJSON coordinate roundtrip changed')
-        differences=[a.symmetric_difference(b).area for a,b in zip(frame.to_crs(6933).geometry,reread.to_crs(6933).geometry)]
-        require(max(differences)<0.001,'GeoJSON projected area difference exceeds tolerance')
+        differences, projection_checks=projected_roundtrip_diagnostics(
+            frame.to_crs(6933).geometry, reread.to_crs(6933).geometry)
         boundaries=[{'file':f'{eid}.{ext}','sha256':digest(output/f'{eid}.{ext}'),'rows':n,
                      'url':args.release_url.rstrip('/')+f'/{eid}.{ext}'} for ext in ['parquet','geojson']]
         report={'checked_on':date.today().isoformat(),'publication_status':'verified_research_package_not_uploaded',
@@ -309,6 +340,7 @@ def main():
                 'monthly_audit_sha256':digest(monthly_dir/'validation.json'),
                 'csv_parquet_all_columns_roundtrip':'passed','geometry_metadata_and_source_flags':'preserved',
                 'geojson_coordinate_tolerance_degrees':1e-12,'geojson_symmetric_difference_m2':differences,
+                'projected_roundtrip_diagnostics':projection_checks,
                 'license_scope':terms,'unchanged_editions_rebuilt':0,'files':files,'boundaries':boundaries}
         for filename, value in [('verification.json',report),('geometry-verification.json',public_record(review)),
                                 ('research-scope-approval.json',public_record(approval)),('downloads.json',files),

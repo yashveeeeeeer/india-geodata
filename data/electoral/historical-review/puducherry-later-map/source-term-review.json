@@ -1,0 +1,38 @@
+{
+  "decision": "PASS for the narrow source-term correction; not a blanket open license or a guarantee of historical accuracy",
+  "policy_url": "https://dste.py.gov.in/copyright-policy",
+  "policy_html_sha256": "afb54f98a84282053e7dbe0d62382763b75c9526117ba8aef55acf663bde0a89",
+  "active_body_excludes_old_restriction": true,
+  "old_restriction_location": "HTML comment within content:encoded body, source line1765",
+  "active_conditions": [
+    "Reproduction without specific permission is allowed.",
+    "Reproduce accurately and avoid derogatory or misleading context.",
+    "Prominently acknowledge the source when publishing or issuing material to others.",
+    "The permission excludes material identified as third-party copyright; separate authorization is required for that material."
+  ],
+  "map_review": [
+    {
+      "file": ".cache\\historical-pc-existing-source-followup\\puducherry-czmp\\Yanam_2.pdf",
+      "sha256": "744123a11b66c0f6f1e0146ebd99eb3dc3cce85446598a22854be8f018a75701",
+      "pages": 1,
+      "source_panel_visually_reviewed": true
+    },
+    {
+      "file": ".cache\\historical-pc-existing-source-followup\\puducherry-czmp\\Yanam_3.pdf",
+      "sha256": "fb83abe960a9f7060f3973511841994b151df0ceed95908432cf5641d5da93ce",
+      "pages": 1,
+      "source_panel_visually_reviewed": true
+    }
+  ],
+  "scope": "Reviewed government administrative-boundary interpretation in approved Yanam sheets2and3 only. No blanket clearance of SOI hazard lines, NCSCM coastal features, draft maps, unrelated layers or third-party copyrighted content.",
+  "map_source_panels": {
+    "administrative_boundaries": "Government of Puducherry",
+    "hazard_line": "Survey of India",
+    "HTL_and_CRZ_IA": "National Centre for Sustainable Coastal Management",
+    "LTL_CRZ_categories_and_lines": "Institute of Remote Sensing"
+  },
+  "copyright_legend_observation": "No separate third-party copyright legend found on the two visually inspected approved sheets; government/agency source credits are present.",
+  "historical_disclaimer": "Preserve the 2001 Census distinction: Yanam counted17sqkm; disputed13sqkm excluded from both states. Later2017-18coastal mapping does not establish exact2004enumerated jurisdiction. Keep the product a clearly labelled fixed research proxy.",
+  "numerical_scope": "This review changes source-term interpretation only. It does not change boundary geometry, raster outputs, the existing115+11checks or their limitations.",
+  "web_recheck": "Web-tool request timed out; independent review used the root-acquired current saved HTML and unchanged original PDFs."
+}

@@ -1,0 +1,287 @@
+{
+  "sources": [
+    {
+      "filename": "india_pc_2019.shp",
+      "sha256": "b957908218b43eccf31bf6166bf2d01ed3a4576d6b218787334cb1756659ab51",
+      "bytes": 51221228,
+      "url": "https://raw.githubusercontent.com/datameet/maps/b3fbbde595310b397a55d718e0958ce249a4fa1f/parliamentary-constituencies/india_pc_2019.shp",
+      "role": "Original input, subset included as GeoParquet",
+      "reuse_terms": "CC BY-SA 2.5 India per directory README; DataMeet Trust attribution and share-alike retained"
+    },
+    {
+      "filename": "india_pc_2019.shx",
+      "sha256": "51ee75d53a908eb78daa5acfe713e514ff465729448e5870b9d23c1dc036be25",
+      "bytes": 4444,
+      "url": "https://raw.githubusercontent.com/datameet/maps/b3fbbde595310b397a55d718e0958ce249a4fa1f/parliamentary-constituencies/india_pc_2019.shx",
+      "role": "Original input, subset included as GeoParquet",
+      "reuse_terms": "CC BY-SA 2.5 India per directory README; DataMeet Trust attribution and share-alike retained"
+    },
+    {
+      "filename": "india_pc_2019.dbf",
+      "sha256": "3c0fb374de0ddf04f2555dfadb97b195cc85b46f78dfd9b97849b6342b96cb41",
+      "bytes": 282554,
+      "url": "https://raw.githubusercontent.com/datameet/maps/b3fbbde595310b397a55d718e0958ce249a4fa1f/parliamentary-constituencies/india_pc_2019.dbf",
+      "role": "Original input, subset included as GeoParquet",
+      "reuse_terms": "CC BY-SA 2.5 India per directory README; DataMeet Trust attribution and share-alike retained"
+    },
+    {
+      "filename": "india_pc_2019.prj",
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+      "bytes": 145,
+      "url": "https://raw.githubusercontent.com/datameet/maps/b3fbbde595310b397a55d718e0958ce249a4fa1f/parliamentary-constituencies/india_pc_2019.prj",
+      "role": "Original input, subset included as GeoParquet",
+      "reuse_terms": "CC BY-SA 2.5 India per directory README; DataMeet Trust attribution and share-alike retained"
+    },
+    {
+      "filename": "README.md",
+      "sha256": "bba0bc9ff2cea074771ec9d2a13922b3743446263c20169812c7c205e9f93a19",
+      "bytes": 778,
+      "url": "https://github.com/datameet/maps/blob/b3fbbde595310b397a55d718e0958ce249a4fa1f/parliamentary-constituencies/README.md",
+      "role": "Dataset-specific license declaration, unchanged copy included",
+      "reuse_terms": "Third-party README preserved unchanged"
+    },
+    {
+      "filename": "SOI_Districts.parquet",
+      "sha256": "adcd7d176fe32c41a6fd154432b674a848682ae405056c6e35c271c192889568",
+      "bytes": 28691382,
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/districts/SOI_Districts.parquet",
+      "role": "Existing local SOI distributor snapshot; only confirmed small enclave included",
+      "reuse_terms": "Distributor states CC0 1.0 and requests DataMeet and Survey of India attribution; does not license other package sources",
+      "snapshot_note": "The local snapshot hash differs from the current asset recorded in SOI_DISTRIBUTOR_RELEASE.json. The selected component is exactly equal to a component of this hashed local snapshot. The included source subset makes the build independent of the changing release asset.",
+      "selected_component_matches_local_snapshot": true
+    },
+    {
+      "file": "Yanam_1.pdf",
+      "url": "https://dste.py.gov.in/pczma/Map/Map_pdf/Yanam_1.pdf",
+      "bytes": 1713429,
+      "sha256": "35ace1bc14db0ecb2e7b81026415ca5fb4b868f30c43e55ad304179c1c4df4cd",
+      "pages": 1,
+      "crs_labels": [],
+      "filename": "Yanam_1.pdf",
+      "role": "Approved coastal map reference; original PDF omitted",
+      "reuse_terms": "Government/Institute of Remote Sensing source map; no blanket open license established by this package"
+    },
+    {
+      "file": "Yanam_2.pdf",
+      "url": "https://dste.py.gov.in/pczma/Map/Map_pdf/Yanam_2.pdf",
+      "bytes": 2640632,
+      "sha256": "744123a11b66c0f6f1e0146ebd99eb3dc3cce85446598a22854be8f018a75701",
+      "pages": 1,
+      "crs_labels": [],
+      "filename": "Yanam_2.pdf",
+      "role": "Approved coastal map reference; original PDF omitted",
+      "reuse_terms": "Government/Institute of Remote Sensing source map; no blanket open license established by this package"
+    },
+    {
+      "file": "Yanam_3.pdf",
+      "url": "https://dste.py.gov.in/pczma/Map/Map_pdf/Yanam_3.pdf",
+      "bytes": 3355621,
+      "sha256": "fb83abe960a9f7060f3973511841994b151df0ceed95908432cf5641d5da93ce",
+      "pages": 1,
+      "crs_labels": [],
+      "filename": "Yanam_3.pdf",
+      "role": "Approved coastal map reference; original PDF omitted",
+      "reuse_terms": "Government/Institute of Remote Sensing source map; no blanket open license established by this package"
+    },
+    {
+      "file": "Mahe.pdf",
+      "url": "https://dste.py.gov.in/pczma/Map/Map_pdf/Mahe.pdf",
+      "bytes": 1893492,
+      "sha256": "16af42de8a17d6df69da5143a4d5ea5f56d527cd076715e023429159841dce4a",
+      "pages": 1,
+      "crs_labels": [],
+      "filename": "Mahe.pdf",
+      "role": "Approved coastal map reference; original PDF omitted",
+      "reuse_terms": "Government/Institute of Remote Sensing source map; no blanket open license established by this package"
+    },
+    {
+      "file": "Puducherry_1.pdf",
+      "url": "https://dste.py.gov.in/pczma/Map/Map_pdf/Puducherry_1.pdf",
+      "bytes": 2353808,
+      "sha256": "1b88968a9955a52919cb1f229920d9d4c6074bb1d340a13843509def53330f93",
+      "pages": 1,
+      "crs_labels": [],
+      "filename": "Puducherry_1.pdf",
+      "role": "Approved coastal map reference; original PDF omitted",
+      "reuse_terms": "Government/Institute of Remote Sensing source map; no blanket open license established by this package"
+    },
+    {
+      "file": "Puducherry_2.pdf",
+      "url": "https://dste.py.gov.in/pczma/Map/Map_pdf/Puducherry_2.pdf",
+      "bytes": 4362496,
+      "sha256": "0707be13cab4519405ace1e377d72e38c4c090c1edbcedf2a0fcfae504312326",
+      "pages": 1,
+      "crs_labels": [],
+      "filename": "Puducherry_2.pdf",
+      "role": "Approved coastal map reference; original PDF omitted",
+      "reuse_terms": "Government/Institute of Remote Sensing source map; no blanket open license established by this package"
+    },
+    {
+      "file": "Puducherry_3.pdf",
+      "url": "https://dste.py.gov.in/pczma/Map/Map_pdf/Puducherry_3.pdf",
+      "bytes": 4285772,
+      "sha256": "6e8573f575e718571496b2cb65a11fe7d546905e270f9aba933983d0a117ab23",
+      "pages": 1,
+      "crs_labels": [],
+      "filename": "Puducherry_3.pdf",
+      "role": "Approved coastal map reference; original PDF omitted",
+      "reuse_terms": "Government/Institute of Remote Sensing source map; no blanket open license established by this package"
+    },
+    {
+      "file": "Karaikal_1.pdf",
+      "url": "https://dste.py.gov.in/pczma/Map/Map_pdf/Karaikal_1.pdf",
+      "bytes": 1696942,
+      "sha256": "f89da7b8dc453356e69104f6573caa9024fae1d3d44261f436c4debb9e10120d",
+      "pages": 1,
+      "crs_labels": [],
+      "filename": "Karaikal_1.pdf",
+      "role": "Approved coastal map reference; original PDF omitted",
+      "reuse_terms": "Government/Institute of Remote Sensing source map; no blanket open license established by this package"
+    },
+    {
+      "file": "Karaikal_2.pdf",
+      "url": "https://dste.py.gov.in/pczma/Map/Map_pdf/Karaikal_2.pdf",
+      "bytes": 6168871,
+      "sha256": "07b927c17e73376ff9f0b12ef131df3308ceb0354ee3145ef95689c141a02dae",
+      "pages": 1,
+      "crs_labels": [],
+      "filename": "Karaikal_2.pdf",
+      "role": "Approved coastal map reference; original PDF omitted",
+      "reuse_terms": "Government/Institute of Remote Sensing source map; no blanket open license established by this package"
+    },
+    {
+      "file": "Karaikal_3.pdf",
+      "url": "https://dste.py.gov.in/pczma/Map/Map_pdf/Karaikal_3.pdf",
+      "bytes": 2841457,
+      "sha256": "69acb817ed9bdcec7579c83b42beb68ec0cbf76cc156edaee529f3a92ccbfea6",
+      "pages": 1,
+      "crs_labels": [],
+      "filename": "Karaikal_3.pdf",
+      "role": "Approved coastal map reference; original PDF omitted",
+      "reuse_terms": "Government/Institute of Remote Sensing source map; no blanket open license established by this package"
+    },
+    {
+      "file": "yanam-czmp-2023-1.pdf",
+      "url": "https://cdn.s3waas.gov.in/s3ddb30680a691d157187ee1cf9e896d03/uploads/2023/02/2023022148.pdf",
+      "sha256": "5d574a0e9f972bbbbbb0ad859c91f91bcc79a5c1056cfc823417fe360e7d7d12",
+      "remote_sha256": "5d574a0e9f972bbbbbb0ad859c91f91bcc79a5c1056cfc823417fe360e7d7d12",
+      "remote_matches_local": true,
+      "bytes": 1070383,
+      "catalogue_url": "https://yanam.gov.in/document-category/czmp/",
+      "filename": "yanam-czmp-2023-1.pdf",
+      "role": "2023 draft map interpretation reference; original PDF omitted",
+      "reuse_terms": "Government draft map; no blanket open license established by this package"
+    },
+    {
+      "file": "yanam-czmp-2023-py09.pdf",
+      "url": "https://cdn.s3waas.gov.in/s3ddb30680a691d157187ee1cf9e896d03/uploads/2023/02/20230221100.pdf",
+      "sha256": "116469ac21e5bd27d7fa15c79a01ef08dcd35387c04eaacfa20281f7c916c80f",
+      "remote_sha256": "116469ac21e5bd27d7fa15c79a01ef08dcd35387c04eaacfa20281f7c916c80f",
+      "remote_matches_local": true,
+      "bytes": 1418428,
+      "catalogue_url": "https://yanam.gov.in/document-category/czmp/",
+      "filename": "yanam-czmp-2023-py09.pdf",
+      "role": "2023 draft map interpretation reference; original PDF omitted",
+      "reuse_terms": "Government draft map; no blanket open license established by this package"
+    },
+    {
+      "file": "yanam-czmp-2023-3.pdf",
+      "url": "https://cdn.s3waas.gov.in/s3ddb30680a691d157187ee1cf9e896d03/uploads/2023/02/2023022151.pdf",
+      "sha256": "95fd7e76cccfe1a5b511f8bf3840bb964cd57dfa5f7809ce191910da49a4044c",
+      "remote_sha256": "95fd7e76cccfe1a5b511f8bf3840bb964cd57dfa5f7809ce191910da49a4044c",
+      "remote_matches_local": true,
+      "bytes": 738114,
+      "catalogue_url": "https://yanam.gov.in/document-category/czmp/",
+      "filename": "yanam-czmp-2023-3.pdf",
+      "role": "2023 draft map interpretation reference; original PDF omitted",
+      "reuse_terms": "Government draft map; no blanket open license established by this package"
+    },
+    {
+      "file": "puducherry-plan-2036.pdf",
+      "url": "https://ppa.py.gov.in/sites/default/files/view-report-comprehensive-development-plan-puducherry-2036.pdf",
+      "bytes": 27799114,
+      "sha256": "1af192214083c472d5b91281fe106c41e7a94eeb26c5c3e61f4035bdbecdf983",
+      "filename": "puducherry-plan-2036.pdf",
+      "role": "Reference evidence only; PDF omitted",
+      "reuse_terms": "Source-specific government document terms; not assigned the geometry distributor license"
+    },
+    {
+      "file": "yanam-masterplan-2041.pdf",
+      "url": "https://cdn.s3waas.gov.in/s3ddb30680a691d157187ee1cf9e896d03/uploads/2026/03/17736630192024.pdf",
+      "bytes": 8866390,
+      "sha256": "a39dee76f5228237f904cd8baa401fe0c575a291c0b5d3322c0df434f8cacfeb",
+      "filename": "yanam-masterplan-2041.pdf",
+      "role": "Reference evidence only; PDF omitted",
+      "reuse_terms": "Source-specific government document terms; not assigned the geometry distributor license"
+    },
+    {
+      "url": "https://www.seci.co.in/uploads/tenders/Annexure-C_13_MW_Puducherry_tender_%28RTSPV-Tranche-V%29.pdf",
+      "bytes": 560947,
+      "sha256": "b517eca7a2553e353e4d1dd53fb08a09b2e1e4f5e500e1507faf473155d1b451",
+      "filename": "review_seci-buildings.pdf",
+      "role": "Reference evidence only; PDF omitted",
+      "reuse_terms": "Source-specific government document terms; not assigned the geometry distributor license"
+    },
+    {
+      "url": "https://ppa.py.gov.in/sites/default/files/Vambupet-2036.pdf",
+      "bytes": 1595092,
+      "sha256": "4c18f07d4f3e2aba99ec8ccbe9c1037ff8d93dfe9907d7b2833df9629a4bbfee",
+      "filename": "review_vambupet-2036.pdf",
+      "role": "Reference evidence only; PDF omitted",
+      "reuse_terms": "Source-specific government document terms; not assigned the geometry distributor license"
+    },
+    {
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27853/download/31022/DH_34_2001_PUD.pdf",
+      "bytes": 3504230,
+      "sha256": "913b290a5faa57db6b774c2ab3b2f883554369da847b548bdaec7f0d80db9234",
+      "filename": "pondicherry-2001.pdf",
+      "role": "Historical geography evidence, especially PDF pages30,38,50-51; PDF omitted",
+      "reuse_terms": "Census of India source attribution retained; no map redistribution in this package"
+    },
+    {
+      "filename": "police-coordinate-table.html",
+      "url": "https://police.py.gov.in/lat_log_police%20unit.php",
+      "sha256": "1d628d966eb9b71247afebec3108ac7c7045c80208a07b5e432eacb53a838e1e",
+      "role": "Independently published institution control coordinates; only factual point subset included",
+      "reuse_terms": "Puducherry Police source attribution, not a license for the candidate geometry"
+    },
+    {
+      "url": "https://www.seci.co.in/uploads/tenders/Annexure-C_13_MW_Puducherry_tender_%28RTSPV-Tranche-V%29.pdf",
+      "sha256": "b517eca7a2553e353e4d1dd53fb08a09b2e1e4f5e500e1507faf473155d1b451",
+      "role": "government school location",
+      "reuse_terms": "SECI document or OSM source-specific terms; OSM attribution retained; controls do not supply candidate geometry"
+    },
+    {
+      "url": "https://www.seci.co.in/uploads/tenders/Annexure-C_13_MW_Puducherry_tender_%28RTSPV-Tranche-V%29.pdf",
+      "sha256": "b517eca7a2553e353e4d1dd53fb08a09b2e1e4f5e500e1507faf473155d1b451",
+      "role": "government school location",
+      "reuse_terms": "SECI document or OSM source-specific terms; OSM attribution retained; controls do not supply candidate geometry"
+    },
+    {
+      "url": "https://www.seci.co.in/uploads/tenders/Annexure-C_13_MW_Puducherry_tender_%28RTSPV-Tranche-V%29.pdf",
+      "sha256": "b517eca7a2553e353e4d1dd53fb08a09b2e1e4f5e500e1507faf473155d1b451",
+      "role": "government school location",
+      "reuse_terms": "SECI document or OSM source-specific terms; OSM attribution retained; controls do not supply candidate geometry"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?q=Alankuppam%2C+Puducherry%2C+India&format=jsonv2&limit=3",
+      "sha256": "82fa5aae7c9fcbd229e37164c9b08971108e2f5801e590efe16beb40426d0d5f",
+      "role": "independently published OSM locality or landmark, historical location not established",
+      "reuse_terms": "SECI document or OSM source-specific terms; OSM attribution retained; controls do not supply candidate geometry"
+    },
+    {
+      "url": "https://nominatim.openstreetmap.org/search?q=Kizhur%2C+Puducherry%2C+India&format=jsonv2&limit=3",
+      "sha256": "e27d52cfa5072432ecc54298eee599e8ff0614f47724c6d33c413a4dc63ee803",
+      "role": "independently published OSM locality or landmark, historical location not established",
+      "reuse_terms": "SECI document or OSM source-specific terms; OSM attribution retained; controls do not supply candidate geometry"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/way/156782328/full",
+      "sha256": "ff7f60dea8acf50528ab60424d617d8eafbc497983498a452a7f46cbf34bfb31",
+      "role": "independently published geographic screen; boundary source lineage unverified, not an independent surveyed control",
+      "reuse_terms": "SECI document or OSM source-specific terms; OSM attribution retained; controls do not supply candidate geometry"
+    }
+  ],
+  "original_map_files_included": false,
+  "blanket_open_license": false
+}

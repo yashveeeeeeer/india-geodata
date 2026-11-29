@@ -1,0 +1,35 @@
+{
+  "scope": "Verification of partial research artifact, not approval of full historical seats",
+  "all_input_hashes_match": true,
+  "source_cache_geometry_equal": true,
+  "valid": [
+    true,
+    true
+  ],
+  "geojson_equal": [
+    false,
+    false
+  ],
+  "geojson_roundtrip_difference_m2": [
+    0.0,
+    0.0
+  ],
+  "numerical_area_tolerance_m2": 0.1,
+  "overlap_m2": 0.0,
+  "unexplained_gap_m2": 0.013996804380389388,
+  "outside_shell_m2": 9.731499242610006e-05,
+  "selected_count": 168,
+  "selected_max_outside_pc1_m2": 6.420328154217649e-07,
+  "selected_max_inside_pc2_m2": 5.927515246533643e-07,
+  "foreign_count": 503,
+  "foreign_max_inside_pc1_m2": 9.672950037522947e-07,
+  "garhi_reference_outside_pc2_m2": 1.4299371129954547e-06,
+  "excluded_area_km2": 95.39358938473463,
+  "full_pc_publication_pass": false,
+  "partial_artifact_numerical_checks_pass": true,
+  "material_failures": [
+    "Full 1975 municipality unresolved;79.216 km2 later municipal/western-cantonment review footprint is unassigned.",
+    "Approximate forest assignment256.202 km2 remains from original PC edge; F4 historical full territory is unresolved.",
+    "Bah Bazar only0.10143 km2 assigned, with additional source-disagreement sectors withheld; extent discrepancy remains."
+  ]
+}
