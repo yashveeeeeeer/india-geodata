@@ -32,6 +32,8 @@ _site/
 
 # Temporary
 downloads/
+!docs/downloads/
+!docs/downloads/**
 tmp/
 temp_downloads/
 temp_transport/

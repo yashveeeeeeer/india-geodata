@@ -21,6 +21,7 @@
     current = data.find(function (e) { return e.id === version.value && e.collection === collection.value && e.theme === theme.value; });
     get('Selection').hidden = !current;
     if (!current) { get('Download').removeAttribute('href'); return; }
+    if (get('Heading')) get('Heading').textContent = collection.value === 'env-landuse' ? 'Land use and parks' : 'Healthcare facilities';
     get('Title').textContent = current.title;
     get('Coverage').textContent = current.coverage_note;
     get('Credit').textContent = current.credit;

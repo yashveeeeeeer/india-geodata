@@ -4,72 +4,50 @@ title: "Download India's Open Geospatial Data"
 description: "Browse and download geospatial datasets and election results for India -- administrative boundaries, electoral maps, census data, forest cover, soil classification, flood inventory, flood atlas, seismic zones, DEM, land cover, NDVI, rainfall, rivers, lakes, watersheds, irrigation, wetlands, urban/Microsoft/Google building footprints, nighttime lights, roads, railways, airports, healthcare, education, population density, and more. Free Parquet, GeoJSON, Shapefile, PMTiles, and GeoTIFF formats."
 ---
 
-{% assign cats = "administrative,electoral,census,environment,water,infrastructure,energy,urban,postal,police,healthcare,education,survey-of-india,remote-sensing,external" | split: "," %}
-
-{% assign cat_labels = "Administrative Boundaries,Electoral Data,Census,Environment,Water & Hydrology,Infrastructure,Energy,Urban,Postal,Police,Healthcare,Education,Survey of India,Remote Sensing,External Datasets" | split: "," %}
-{% assign category_count = 0 %}
-{% for cat in cats %}
-  {% assign category_items = site.data.catalog | where: "category", cat %}
-  {% if category_items.size > 0 %}{% assign category_count = category_count | plus: 1 %}{% endif %}
-{% endfor %}
+{% assign cats = site.data.subjects | map: "id" %}
+{% assign cat_labels = site.data.subjects | map: "label" %}
 
 <section class="hero">
   <div class="hero-inner">
     <h1>Geospatial data for India</h1>
-    <p class="hero-subtitle">Boundaries, maps and data, ready to download.</p>
-    <p class="catalog-total">{{ site.data.catalog | size }} datasets across {{ category_count }} categories</p>
   </div>
 </section>
 
 <section class="catalog-section">
-  <label class="search-label" for="searchBox">Find a dataset</label>
-  <input class="search-box" id="searchBox" type="search" placeholder="Search districts, rainfall, nightlights…" aria-controls="datasetList">
-  <label class="category-select" for="categorySelect">Category
+  <label class="category-select" for="categorySelect">Jump to a category
     <select id="categorySelect" aria-controls="datasetList">
-      <option value="all">All categories</option>
+      <option value="">Choose a category</option>
       {% for cat in cats %}
         {% assign cat_items = site.data.catalog | where: "category", cat %}
-        {% if cat_items.size > 0 %}<option value="{{ cat }}">{{ cat_labels[forloop.index0] }} ({{ cat_items.size }})</option>{% endif %}
+        {% if cat_items.size > 0 %}<option value="{{ cat }}">{{ cat_labels[forloop.index0] }}</option>{% endif %}
       {% endfor %}
     </select>
   </label>
-  <div class="category-pills" id="categoryPills">
-    <button class="pill active" data-category="all" aria-pressed="true">All</button>
-    {% for cat in cats %}
-      {% assign cat_items = site.data.catalog | where: "category", cat %}
-      {% if cat_items.size > 0 %}
-      <button class="pill" data-category="{{ cat }}" aria-pressed="false">{{ cat_labels[forloop.index0] }} <span class="pill-count">{{ cat_items.size }}</span></button>
-      {% endif %}
-    {% endfor %}
-  </div>
-  <p class="result-count" id="resultCount" role="status" aria-live="polite" aria-atomic="true">Showing {{ site.data.catalog | size }} datasets</p>
-  <p class="catalog-note">Dates come from dataset records. Version selectors show dates and coverage for individual files.</p>
-  <p class="catalog-empty" id="noResults" hidden>No datasets match. Try another word or select All.</p>
 
   {% capture open_help %}<p class="file-help"><strong>Opening these files:</strong> <code>.parquet</code> files need no unzipping, but QGIS needs a GDAL build with Parquet support. If your installation cannot open them, use the GeoJSONL download instead. A <code>.7z</code> file has to be unzipped first: use 7-Zip on Windows, Keka or The Unarchiver on Mac (the built-in Archive Utility may not open it), or <code>7z x</code> on Linux. A download split into parts (<code>.7z.001</code>, <code>.7z.002</code>, ...) needs every part in one folder; open the <code>.001</code> file. Inside is a <code>.geojsonl</code> file with one shape per line; drag it into QGIS to open it. Files over 1 GB can take a few minutes to open in QGIS; the Parquet file is faster where it works.</p>{% endcapture %}
   <div id="datasetList">
     {% for cat in cats %}
       {% assign cat_items = site.data.catalog | where: "category", cat %}
       {% if cat_items.size > 0 %}
-      <div class="category-group" data-group="{{ cat }}" id="{{ cat }}">
-        <h2 class="category-heading">{{ cat_labels[forloop.index0] }}</h2>
+      {% assign subject = site.data.subjects | where: "id", cat | first %}
+      {% for alias in subject.aliases %}<span id="{{ alias }}" data-category-target="{{ cat }}" hidden></span>{% endfor %}
+      <details class="category-group" id="{{ cat }}">
+        <summary class="category-heading"><h2>{{ cat_labels[forloop.index0] }}<svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7.5 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></h2></summary>
+        <div class="category-content">
         {% if cat == "electoral" %}
         <p class="electoral-catalog-links"><a href="{{ site.baseurl }}/electoral/">Boundaries</a> · <a href="{{ site.baseurl }}/electoral/results/">Results &amp; votes</a></p>
         {% endif %}
 
         {% for item in cat_items %}
-        <div class="dataset-card" id="{{ item.name }}"
-             data-category="{{ item.category }}"
-             data-name="{{ item.title | downcase | escape }}"
-             data-description="{{ item.description | downcase | escape }}">
+        <div class="dataset-card" id="{{ item.name }}" data-category="{{ item.category }}">
 
           <div class="dataset-header">
             <div>
               <h3 class="dataset-title">{{ item.title }}</h3>
               <p class="dataset-desc">{{ item.description }}</p>
               <dl class="dataset-meta">
-                {% if item.coverage.temporal %}<div><dt>Recorded period</dt><dd>{{ item.coverage.temporal | escape }}</dd></div>{% endif %}
-                {% if item.last_updated %}<div><dt>Recorded update</dt><dd><time datetime="{{ item.last_updated | escape }}">{{ item.last_updated | date: "%d %b %Y" }}</time></dd></div>{% endif %}
+                {% if item.coverage.temporal %}<div><dt>Reference period</dt><dd>{{ item.coverage.temporal | escape }}</dd></div>{% endif %}
+                {% if item.last_updated %}<div><dt>Record updated</dt><dd><time datetime="{{ item.last_updated | escape }}">{{ item.last_updated | date: "%d %b %Y" }}</time></dd></div>{% endif %}
                 {% if item.checked_on %}<div><dt>Checked</dt><dd><time datetime="{{ item.checked_on | escape }}">{{ item.checked_on | date: "%d %b %Y" }}</time></dd></div>{% endif %}
               </dl>
               <div class="dataset-tags">
@@ -79,32 +57,15 @@ description: "Browse and download geospatial datasets and election results for I
                 <span class="tag tag-license">{{ item.license_id }}</span>
               </div>
             </div>
-            <button class="expand-toggle" type="button" aria-label="Files for {{ item.title | escape }}" aria-expanded="false" aria-controls="files-{{ item.name }}">
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </button>
           </div>
 
           <div class="dataset-actions">
-            {% if item.storage == "external" %}
-              <a href="{{ item.external_url }}" class="btn btn-download" target="_blank" rel="noopener">Download Portal</a>
-              {% if item.external_docs %}
-              <a href="{{ item.external_docs }}" class="btn btn-github" target="_blank" rel="noopener">Documentation</a>
-              {% endif %}
-            {% else %}
-              {% if item.guide_url %}
-              <a href="{{ item.guide_url | relative_url }}" class="btn btn-download">{{ item.guide_label | default: "Choose version & download" | escape }}</a>
-              {% else %}
-              <button class="btn btn-download expand-card-btn" type="button" aria-label="Download files for {{ item.title | escape }}" aria-expanded="false" aria-controls="files-{{ item.name }}">Download ▾</button>
-              {% endif %}
-              <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/{{ item.url }}" class="btn btn-github" target="_blank" rel="noopener">Browse Files</a>
-              {% if item.name == "nightlights-viirs" %}
-              <a href="https://github.com/yashveeeeeeer/india-district-nightlights-viirs" class="btn btn-github" target="_blank" rel="noopener">Source Repo</a>
-              {% endif %}
-            {% endif %}
+            <button class="btn expand-card-btn" type="button" aria-label="Downloads for {{ item.title | escape }}" aria-expanded="false" aria-controls="files-{{ item.name }}"><span class="download-label">Downloads</span><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
           </div>
 
           <details class="dataset-sources">
             <summary>Sources and terms<span class="sr-only"> for {{ item.title | escape }}</span></summary>
+            <p class="catalog-note">Reference periods describe the data. Record updates describe the catalogue entry. Unverified source dates are marked explicitly.</p>
             <ul>
               {% for source in item.sources %}
               <li>{% if source.url %}<a href="{{ source.url | escape }}" target="_blank" rel="noopener">{{ source.name | escape }}</a>{% else %}{{ source.name | escape }}{% endif %}</li>
@@ -115,17 +76,29 @@ description: "Browse and download geospatial datasets and election results for I
           </details>
 
           <div class="dataset-files" id="files-{{ item.name }}" hidden>
+            <div class="dataset-download-links">
+              {% if item.storage == "external" %}
+                <a href="{{ item.external_url }}" class="btn btn-download" target="_blank" rel="noopener">Download portal</a>
+                {% if item.external_docs %}<a href="{{ item.external_docs }}" target="_blank" rel="noopener">Documentation</a>{% endif %}
+              {% else %}
+                {% if item.guide_url %}<a href="{{ item.guide_url | relative_url }}" class="btn btn-download">{{ item.guide_label | default: "Choose version & download" | escape }}</a>{% endif %}
+                <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/{{ item.url }}" target="_blank" rel="noopener">Browse files on GitHub</a>
+                {% if item.name == "nightlights-viirs" %}<a href="https://github.com/yashveeeeeeer/india-district-nightlights-viirs" target="_blank" rel="noopener">Source repository</a>{% endif %}
+              {% endif %}
+            </div>
             {% if item.dataset_kind == "election-results" %}
             <p class="file-help"><a href="{{ item.metadata_url | escape }}">Sources &amp; metadata</a></p>
             {% endif %}
             {% if item.storage == "external" %}
             <div class="external-notice">
-              <p>This dataset is hosted externally. Click "Download Portal" above to access the data from the original provider.</p>
+              <p>This dataset is hosted by the original provider.</p>
               {% if item.external_docs %}
               <p>Refer to the <a href="{{ item.external_docs }}" target="_blank" rel="noopener">documentation</a> for format details and usage instructions.</p>
               {% endif %}
             </div>
             {% elsif item.files.size > 0 %}
+            {% if item.guide_url %}<details class="source-file-list"><summary>Individual source files</summary>{% endif %}
+            {% if item.formats contains "shapefile" %}<p class="file-help">Shapefiles need matching .shp, .shx and .dbf files, plus .prj for the coordinate system. Keep all components together; use a complete ZIP when available.</p>{% endif %}
             <div class="file-table-wrap">
             <table class="file-table">
               <thead>
@@ -135,7 +108,7 @@ description: "Browse and download geospatial datasets and election results for I
                 {% for file in item.files %}
                 <tr>
                   <td>{{ file.name }}</td>
-                  <td><span class="tag tag-{{ file.format | replace: '.', '' }}">{{ file.format }}</span></td>
+                  <td><span class="tag tag-{{ file.format | replace: '.', '' }}">{% if file.format == "shapefile" %}Shapefile component{% else %}{{ file.format }}{% endif %}</span></td>
                   <td>{{ file.size }}</td>
                   <td>{% if file.download_url %}<a href="{{ file.download_url }}" class="btn-file-dl">Download</a>{% endif %}</td>
                 </tr>
@@ -143,6 +116,7 @@ description: "Browse and download geospatial datasets and election results for I
               </tbody>
             </table>
             </div>
+            {% if item.guide_url %}</details>{% endif %}
             {% if item.release_url and item.dataset_kind != "versioned-polygons" and item.dataset_kind != "versioned-geodata" %}
             <p class="release-link"><a href="{{ item.release_url }}" target="_blank" rel="noopener">View all files on GitHub Releases &rarr;</a></p>
             {% endif %}
@@ -169,7 +143,8 @@ description: "Browse and download geospatial datasets and election results for I
           </div>
         </div>
         {% endfor %}
-      </div>
+        </div>
+      </details>
       {% endif %}
     {% endfor %}
   </div>

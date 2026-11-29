@@ -43,7 +43,7 @@ test('all five collections and every file resolve through their actual filters',
       assert.ok(nodes.resultsFile.children.some(option => option.value === file.id));
       nodes.resultsFile.change(file.id);
       assert.equal(nodes.resultsDownload.href, file.download_url);
-      assert.equal(nodes.resultsNote.textContent, (file.coverage_note || '').split('.')[0]);
+      assert.equal(nodes.resultsNote.textContent, file.coverage_note || '');
       assert.equal(nodes.resultsMetadata.href, collection.metadata_url);
       assert.equal(nodes.resultsLicense.href, file.terms_url || collection.license.url);
       assert.ok(nodes.resultsCoverage.textContent.includes(file.region));

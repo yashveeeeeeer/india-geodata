@@ -1,12 +1,12 @@
 {
   "name": "infra-rural-roads",
   "title": "Rural Roads (PMGSY)",
-  "description": "Rural road network lines and habitation point data from the PMGSY/GeoSadak program covering 29 states with road type, surface, and connectivity attributes.",
+  "description": "PMGSY road networks for 24 states and union territories. Separate block boundaries, facilities, habitations and road proposals cover 29 states and union territories. Choose a layer to see its coverage.",
   "category": "infrastructure",
   "level": "rural-roads",
   "coverage": {
     "spatial": "India (national)",
-    "temporal": "2024",
+    "temporal": "Source reference dates unverified; see individual files",
     "admin_level": null
   },
   "sources": [
@@ -30,5 +30,7 @@
     "repo_files": true,
     "release_tag": "infra/rural-roads-large"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2024-08-15",
+  "guide_url": "/downloads/#infra-rural-roads",
+  "guide_label": "Choose layer & state"
 }

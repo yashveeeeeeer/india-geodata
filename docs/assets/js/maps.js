@@ -388,6 +388,7 @@
     if (!rows.length) return;
 
     var level = current.level;
+    var previousValueHeader = valueHeaders[level];
     // title or blank rows above the real header (common in exported sheets)
     while (rows.length > 1 && rows[0].filter(function (c) { return c !== ''; }).length < 2) rows.shift();
     // column count: the widest row that at least two rows reach (a lone trailing note does not count)
@@ -465,6 +466,26 @@
       }
     }
 
+    // Resolve duplicates before replacing any of the existing map values.
+    var seenRows = {}, repeated = [];
+    rows.forEach(function (r) {
+      var nm = r[nameCol] || '';
+      if (!nm) return;
+      var f = codeCol >= 0 && digitsOnly(r[codeCol] || '')
+        ? idx.byCode[String(r[codeCol]).replace(/^0+/, '')] : null;
+      if (!f) f = matchName(nm, hintCol >= 0 ? (r[hintCol] || '') : '', idx);
+      var key = f && !f.ambiguous ? 'id:' + f.id : 'name:' + compact(nm) + '|' + compact(hintCol >= 0 ? r[hintCol] || '' : '');
+      if (seenRows[key] && repeated.indexOf(nm) === -1) repeated.push(nm);
+      seenRows[key] = true;
+    });
+    if (repeated.length) {
+      valueHeaders[level] = previousValueHeader;
+      setStatus('Data not applied. Repeated regions: ' + repeated.slice(0, 5).join(', ') +
+        (repeated.length > 5 ? ' and ' + (repeated.length - 5) + ' more' : '') +
+        '. Use one row per region, then apply again. Existing map values are unchanged.');
+      return;
+    }
+
     // a paste replaces the level's data
     var vals = values[level] = {};
     var matched = 0, empty = 0, unmatched = [], ambiguous = [];
@@ -474,9 +495,7 @@
     function parseValue(raw) { var n = toNumber(raw); return isNaN(n) ? raw : n; }
     function addFix(nm, raw, kind, cands) {
       var key = compact(nm);
-      var existing = kind === 'ambiguous' ? null : pendingFixes.filter(function (fx) { return fx.key === key && fx.kind === kind; })[0];
       var value = isEmptyToken(raw) ? null : parseValue(raw);
-      if (existing) { existing.count++; if (value != null) existing.value = value; return; }   // repeats fixed together
       pendingFixes.push({ name: nm, key: key, value: value, kind: kind, cands: cands, count: 1 });
     }
     rows.forEach(function (r) {
@@ -511,7 +530,7 @@
     if (!lastMatch) { ui.matchStatus.textContent = ''; ui.unmatched.innerHTML = ''; return; }
     var nUnmatched = pendingFixes.filter(function (fx) { return fx.kind === 'unmatched'; }).length;
     var nAmbiguous = pendingFixes.filter(function (fx) { return fx.kind === 'ambiguous'; }).length;
-    var parts = ['<strong>' + lastMatch.matched + '</strong> matched' + (assumed.length ? ' (' + assumed.length + ' guessed)' : '')];
+    var parts = ['<strong>' + lastMatch.matched + '</strong> rows matched to <strong>' + Object.keys(values[current.level]).length + '</strong> regions' + (assumed.length ? ' (' + assumed.length + ' guessed)' : '')];
     if (lastMatch.empty) parts.push('<strong>' + lastMatch.empty + '</strong> without a value');
     if (nUnmatched) parts.push('<strong>' + nUnmatched + '</strong> not found');
     if (nAmbiguous) {
@@ -607,6 +626,11 @@
     }
     var f = current.features.filter(function (x) { return x.id === sel.value; })[0];
     if (!f) return;
+    if (fx.value != null && values[current.level][f.id] != null) {
+      setStatus('This region already has a value. Resolve the repeated rows in your data, then apply again.');
+      sel.value = '';
+      return;
+    }
     if (fx.value != null) values[current.level][f.id] = fx.value;
     userAliases[current.level][fx.key] = f.id;   // remembered for next time, including which of two same-named regions
     pendingFixes.splice(+sel.dataset.fix, 1);

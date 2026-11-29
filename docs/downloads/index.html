@@ -1,0 +1,35 @@
+---
+layout: default
+title: District and rural road downloads
+description: Choose a layer, region, source edition and format for district boundaries or rural road data.
+---
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/electoral.css">
+<section class="electoral-page container" id="groupedDownloads" data-baseurl="{{ site.baseurl }}">
+  <a href="{{ site.baseurl }}/">&larr; All datasets</a>
+  <h1 id="groupedHeading">District and rural road downloads</h1>
+  <p id="groupedIntro">Choose a dataset to see its available downloads.</p>
+  <div id="groupedPicker" hidden>
+    <div class="boundary-filters">
+      <label id="groupedCollectionLabel">Dataset<select id="groupedCollection">{% for item in site.data.grouped_downloads %}<option value="{{ item.name }}">{{ item.title | escape }}</option>{% endfor %}</select></label>
+      <label id="groupedLayerLabel">Layer<select id="groupedLayer"></select></label>
+      <label id="groupedRegionLabel">Region<select id="groupedRegion"></select></label>
+      <label id="groupedEditionLabel">Year or version<select id="groupedEdition"></select></label>
+      <label id="groupedFormatLabel">Format<select id="groupedFormat"></select></label>
+    </div>
+    <div class="boundary-selection" aria-live="polite">
+      <h2 id="groupedTitle"></h2>
+      <p id="groupedCoverage"></p>
+      <p id="groupedTerms"></p>
+      <div class="boundary-download"><a class="btn btn-download" id="groupedDownload">Download</a><span id="groupedSize"></span></div>
+      <p><a id="groupedMetadata">Sources and terms</a> · <a id="groupedOriginals">Individual source files</a></p>
+    </div>
+  </div>
+  <noscript>
+    {% for item in site.data.grouped_downloads %}
+    <h2>{{ item.title | escape }}</h2><p>{{ item.description | escape }} Terms: {{ item.license_id | escape }}. <a href="{{ item.metadata_url | escape }}">Sources and terms</a>.</p>
+    <ul>{% for file in item.files %}<li><a href="{% if file.url contains 'https://' %}{{ file.url | escape }}{% else %}{{ file.url | relative_url }}{% endif %}">{{ file.layer | escape }} · {{ file.region | escape }} · {{ file.edition | escape }} · {{ file.format | escape }}</a></li>{% endfor %}</ul>
+    {% endfor %}
+  </noscript>
+</section>
+<script id="groupedData" type="application/json">{{ site.data.grouped_downloads | jsonify }}</script>
+<script src="{{ site.baseurl }}/assets/js/grouped-downloads.js?v=1"></script>

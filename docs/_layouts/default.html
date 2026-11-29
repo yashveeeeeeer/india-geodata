@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/main.css?v=18">
+  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/main.css?v=20">
   {% if page.url contains "/projects/district-to-ac/" or page.url contains "/nightlights/" or page.url contains "/projects/delhi-transit/" %}<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/methods.css?v=2">{% endif %}
   {% if page.url contains "/projects/air-quality/" %}<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/aq.css?v={{ site.time | date: '%s' }}">
@@ -27,13 +27,9 @@
         <span class="nav-drop">
           <a href="{{ site.baseurl }}/projects/">Tools<svg class="nav-caret" width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
           <span class="nav-drop-menu">
-            <a href="{{ site.baseurl }}/projects/air-quality/">Air Quality</a>
-            <a href="{{ site.baseurl }}/nightlights/">Nightlights</a>
-            <a href="{{ site.baseurl }}/projects/district-to-ac/">District to AC</a>
-            <a href="{{ site.baseurl }}/electoral/">Electoral boundaries</a>
-            <a href="{{ site.baseurl }}/electoral/results/">Election results</a>
-            <a href="{{ site.baseurl }}/polygons/">Land use &amp; healthcare</a>
-            <a href="{{ site.baseurl }}/earth-science/">Glaciers &amp; earthquakes</a>
+            {% for tool in site.data.tools %}{% unless tool.id == "maps" %}
+            <a href="{{ tool.url | relative_url }}">{{ tool.nav_label | escape }}</a>
+            {% endunless %}{% endfor %}
           </span>
         </span>
         <a href="{{ site.baseurl }}/about">About</a>
@@ -52,7 +48,7 @@
   </footer>
 
   {% if page.url == "/" %}
-  <script src="{{ site.baseurl }}/assets/js/catalog.js?v=6"></script>
+  <script src="{{ site.baseurl }}/assets/js/catalog.js?v=8"></script>
   {% endif %}
 </body>
 </html>

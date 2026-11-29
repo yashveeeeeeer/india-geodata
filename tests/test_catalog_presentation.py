@@ -1,0 +1,62 @@
+import hashlib
+import json
+from pathlib import Path
+import subprocess
+import unittest
+import zipfile
+
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class CatalogueTests(unittest.TestCase):
+    def test_subjects_and_metadata_stay_consistent(self):
+        catalog = yaml.safe_load((ROOT/'docs/_data/catalog.yml').read_text(encoding='utf-8'))
+        subjects = json.loads((ROOT/'docs/_data/subjects.json').read_text())
+        ids = {s['id'] for s in subjects}
+        self.assertEqual(len(catalog),len({e['name'] for e in catalog}))
+        for item in catalog:
+            self.assertIn(item['category'], ids)
+            metadata = ROOT / item['url'] / 'metadata.json'
+            if not metadata.exists():
+                continue
+            m = json.loads(metadata.read_text(encoding='utf-8'))
+            if m.get('name') == item['name']:
+                self.assertEqual(item['category'],m['category'])
+                self.assertEqual(item.get('guide_url'),m.get('guide_url'))
+                self.assertEqual(item.get('coverage'),m.get('coverage'))
+        by_id = {e['name']: e for e in catalog}
+        self.assertEqual(by_id['population-density']['category'],'census')
+        self.assertNotEqual(by_id['admin-districts']['coverage']['temporal'],'2024')
+        self.assertTrue(by_id['nightlights-dmsp-viirs']['guide_url'].endswith('#earlier-district-harmonized'))
+
+    def test_bundles_preserve_every_original_source_byte(self):
+        groups = json.loads((ROOT/'docs/_data/grouped_downloads.json').read_text())
+        for entry in groups[0]['files']:
+            archive = ROOT / 'docs' / entry['url'].lstrip('/')
+            self.assertEqual(hashlib.sha256(archive.read_bytes()).hexdigest(),entry['sha256'])
+            source = ROOT / 'data/administrative/districts' / entry['id']
+            with zipfile.ZipFile(archive) as z:
+                self.assertTrue({'.shp','.shx','.dbf','.prj'}.issubset({Path(f).suffix for f in z.namelist()}))
+                for file in source.iterdir():
+                    original = subprocess.check_output(['git','show','HEAD:'+file.relative_to(ROOT).as_posix()],cwd=ROOT)
+                    self.assertEqual(z.read(file.name), original)
+
+    def test_grouping_preserves_all_original_road_downloads(self):
+        groups = json.loads((ROOT/'docs/_data/grouped_downloads.json').read_text())
+        catalog = {e['name']: e for e in yaml.safe_load((ROOT/'docs/_data/catalog.yml').read_text(encoding='utf-8'))}
+        for group in groups[1:]:
+            self.assertEqual(sorted(f['url'] for f in group['files']), sorted(f['download_url'] for f in catalog[group['name']]['files']))
+
+    def test_all_public_tools_have_one_registry_entry(self):
+        tools = json.loads((ROOT/'docs/_data/tools.json').read_text())
+        self.assertEqual(len(tools),len({t['url'] for t in tools}))
+        for route in ['/mining/','/historical-states/','/soil-bulk-density/','/grid-urban/#energy-power-grid','/grid-urban/#urban-settlement-extents']:
+            self.assertIn(route,[t['url'] for t in tools])
+        for file in ['docs/projects/index.html','docs/_layouts/default.html']:
+            self.assertIn('site.data.tools',(ROOT/file).read_text())
+
+
+if __name__ == '__main__':
+    unittest.main()

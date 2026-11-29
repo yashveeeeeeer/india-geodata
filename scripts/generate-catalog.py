@@ -378,6 +378,9 @@ def main():
 
     print(f"Catalog written to {os.path.relpath(output_path, start=os.getcwd())}")
     print(f"  {len(catalog)} dataset(s), {total_files} file(s) indexed, {skipped} skipped.")
+    if os.path.normpath(args.output) == os.path.join('docs', '_data', 'catalog.yml'):
+        subprocess.run([sys.executable, os.path.join(repo_root, 'scripts', 'build-download-groups.py')],
+                       cwd=repo_root, check=True)
 
 
 if __name__ == "__main__":

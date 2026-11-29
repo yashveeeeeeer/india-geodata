@@ -7,8 +7,10 @@ const root = path.join(__dirname, '..');
 const indexDirectory = process.env.NIGHTLIGHTS_TEST_INDEX || path.join(root, 'docs/nightlights');
 const read = name => JSON.parse(fs.readFileSync(path.join(indexDirectory, name), 'utf8'));
 
-async function picker() {
+async function picker(hash = '') {
   const nodes = {};
+  const location = { hash };
+  const events = {};
   function element() {
     return { value: '', textContent: '', hidden: true, children: [], events: {}, attributes: {},
       replaceChildren() { this.children = []; this.value = ''; },
@@ -24,14 +26,37 @@ async function picker() {
   document.getElementById('nightlightsProduct').value = 'harmonized';
   document.getElementById('nightlightsFormat').value = 'csv';
   vm.runInNewContext(fs.readFileSync(path.join(root, 'docs/assets/js/nightlights.js'), 'utf8'), {
-    document, fetch: async (name, options) => {
+    document, location, URLSearchParams,
+    window: { addEventListener(name, fn) { events[name] = fn; } },
+    history: { replaceState(a, b, hash) { location.hash = hash; } },
+    fetch: async (name, options) => {
       assert.equal(options.cache, 'no-cache', 'Revalidate indexes for returning visitors');
       return { ok: true, json: async () => read(name) };
     }
   });
   await new Promise(resolve => setImmediate(resolve));
+  nodes.location = location;
+  nodes.navigate = hash => { location.hash = hash; events.hashchange(); };
   return nodes;
 }
+
+test('district links and every product and format survive sharing', async () => {
+  for (const product of ['harmonized', 'dmsp', 'viirs', 'viirs-monthly-2026', 'viirs-partial-2026']) {
+    const nodes = await picker('#geography=district&edition=district-census2011&product=' + product + '&format=parquet');
+    assert.equal(nodes.nightlightsGeography.value, 'district');
+    assert.equal(nodes.nightlightsProduct.value, product);
+    assert.equal(nodes.nightlightsFormat.value, 'parquet');
+    assert.ok(nodes.nightlightsDownload.href.includes('district'));
+    nodes.nightlightsFormat.change('csv');
+    const restored = await picker(nodes.location.hash);
+    assert.equal(restored.nightlightsDownload.href, nodes.nightlightsDownload.href);
+    nodes.navigate('#earlier-district-harmonized');
+    assert.equal(nodes.nightlightsGeography.value, 'district');
+    nodes.navigate('#geography=bad&edition=bad&product=bad&format=bad');
+    assert.equal(nodes.nightlightsGeography.value, 'ac');
+    assert.equal(nodes.nightlightsFormat.value, 'csv');
+  }
+});
 
 test('picker selects every indexed file with its edition, period and checksum', async () => {
   const nodes = await picker();

@@ -159,28 +159,7 @@
   // Mumbai's 33 monitors would speak for the whole of Maharashtra.
   function unitValues(level, p) {
     if (!coverage || !coverage.stationUnit) return {};
-    var key = level === 'states' ? 'state' : 'district';
-    var sv = stationValues(p);
-    // stage 1: average the monitors of one city inside one unit
-    var groups = {};
-    Object.keys(sv).forEach(function (sid) {
-      var u = coverage.stationUnit[sid];
-      if (!u || !u[key] || sv[sid] == null) return;
-      var gk = u[key] + '|' + (u.city || sid);
-      (groups[gk] = groups[gk] || { unit: u[key], vals: [] }).vals.push(sv[sid]);
-    });
-    // stage 2: the unit is the average of those cities, so a monitor-dense city
-    // does not speak for the whole unit
-    var byUnit = {};
-    Object.keys(groups).forEach(function (gk) {
-      var g = groups[gk];
-      (byUnit[g.unit] = byUnit[g.unit] || []).push(d3.mean(g.vals));
-    });
-    var out = {};
-    Object.keys(byUnit).forEach(function (k) {
-      out[k] = { v: d3.mean(byUnit[k]), cities: byUnit[k].length };
-    });
-    return out;
+    return AirQualityData.aggregate(stationValues(p), coverage, level === 'states' ? 'state' : 'district');
   }
 
   function unitMeta(level, id) {
@@ -366,7 +345,7 @@
         ? 'No ' + polWord() + ' readings on ' + current.day
         : thin
           ? 'Only a handful of ' + polWord() + ' monitors reported on ' + current.day
-          : 'Click to zoom · space + scroll';
+          : 'Select a place to zoom';
     empty = blank;              // either way the map is bare and says so
     ui.hint.classList.toggle('is-empty', !!empty);
     ui.hint.classList.toggle('is-thin', !!thin);
@@ -1829,7 +1808,11 @@
         return u && want[u.city];
       }).map(function (s) { return s.id; });
     }
-    return stations.filter(function (s) { return want[s.state]; })
+    return stations.filter(function (s) {
+      var u = coverage && coverage.stationUnit[s.id];
+      var state = u && coverage.states[u.state];
+      return state && want[state.name];
+    })
       .map(function (s) { return s.id; });
   }
 
@@ -1924,65 +1907,8 @@
           });
         });
       } else {
-        // city or state: average within a city first, then across cities, so a
-        // monitor-dense city does not speak for a whole state
-        var byState = dl.rows === 'state';
-        head = byState ? ['date', 'state', 'cities', 'monitors'].concat(pols)
-                       : ['date', 'city', 'state', 'monitors'].concat(pols);
-        Object.keys(table).sort().forEach(function (day) {
-          var cityAcc = {};
-          Object.keys(table[day]).forEach(function (sid) {
-            var st = meta[sid];
-            if (!st) return;
-            var key = st.city + '|' + st.state;
-            if (!cityAcc[key]) cityAcc[key] = { n: 0, sums: {}, counts: {} };
-            var a = cityAcc[key];
-            a.n++;
-            pols.forEach(function (p) {
-              var v = table[day][sid][p];
-              if (v == null) return;
-              a.sums[p] = (a.sums[p] || 0) + v;
-              a.counts[p] = (a.counts[p] || 0) + 1;
-            });
-          });
-          var cityMeans = {};
-          Object.keys(cityAcc).forEach(function (key) {
-            var a = cityAcc[key], m2 = { n: a.n, vals: {} };
-            pols.forEach(function (p) {
-              if (a.counts[p]) m2.vals[p] = a.sums[p] / a.counts[p];
-            });
-            cityMeans[key] = m2;
-          });
-
-          if (!byState) {
-            Object.keys(cityMeans).sort().forEach(function (key) {
-              var m2 = cityMeans[key], parts = key.split('|');
-              out.push([day, parts[0], parts[1], m2.n].concat(pols.map(function (p) {
-                return m2.vals[p] == null ? '' : Math.round(m2.vals[p] * 10) / 10;
-              })));
-            });
-          } else {
-            var stAcc = {};
-            Object.keys(cityMeans).forEach(function (key) {
-              var m2 = cityMeans[key], stName = key.split('|')[1];
-              if (!stAcc[stName]) stAcc[stName] = { cities: 0, n: 0, sums: {}, counts: {} };
-              var a = stAcc[stName];
-              a.cities++;
-              a.n += m2.n;
-              pols.forEach(function (p) {
-                if (m2.vals[p] == null) return;
-                a.sums[p] = (a.sums[p] || 0) + m2.vals[p];
-                a.counts[p] = (a.counts[p] || 0) + 1;
-              });
-            });
-            Object.keys(stAcc).sort().forEach(function (stName) {
-              var a = stAcc[stName];
-              out.push([day, stName, a.cities, a.n].concat(pols.map(function (p) {
-                return a.counts[p] ? Math.round(a.sums[p] / a.counts[p] * 10) / 10 : '';
-              })));
-            });
-          }
-        });
+        var exported = AirQualityData.exportRows(table, coverage, stations, pols, dl.rows);
+        head = exported[0]; out = exported.slice(1);
       }
 
       if (!out.length) {

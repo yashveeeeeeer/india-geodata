@@ -14,8 +14,13 @@
     return response.json();
   }
   Promise.all([read('downloads.json'), read('boundary-editions.json')]).then(([files, registry]) => {
-    function update() {
+    function update(writeHash = true) {
       const boundary = registry.editions.find(e => e.id === edition.value);
+      if (!boundary) return;
+      if (writeHash) {
+        const state = new URLSearchParams({ geography: geography.value, edition: edition.value, product: product.value, format: format.value });
+        history.replaceState(null, '', '#' + state.toString());
+      }
       const file = files.find(f => f.boundary_edition === edition.value && f.product === product.value && f.file.endsWith('.' + format.value));
       const link = get('nightlightsDownload');
       get('nightlightsTitle').textContent = label(boundary);
@@ -41,7 +46,7 @@
       get('nightlightsRows').textContent = file.rows.toLocaleString('en-IN') + ' rows · ' + file.file;
       get('nightlightsChecksum').textContent = file.sha256;
     }
-    function changeGeography() {
+    function changeGeography(writeHash = true) {
       edition.replaceChildren();
       registry.editions.filter(e => e.level === levels[geography.value]).forEach(boundary => {
         const option = document.createElement('option');
@@ -50,11 +55,25 @@
         edition.appendChild(option);
       });
       edition.value = defaults[geography.value];
-      update();
+      update(writeHash);
     }
-    geography.addEventListener('change', changeGeography);
-    [edition, product, format].forEach(control => control.addEventListener('change', update));
-    changeGeography();
+    function restore() {
+      const hash = location.hash.slice(1);
+      const state = new URLSearchParams(hash);
+      const requested = state.get('geography') || (hash === 'earlier-district-harmonized' ? 'district' : hash);
+      geography.value = Object.hasOwn(levels, requested) ? requested : 'ac';
+      changeGeography(false);
+      const boundary = registry.editions.find(e => e.id === state.get('edition') && e.level === levels[geography.value]);
+      if (boundary) edition.value = boundary.id;
+      const requestedProduct = state.get('product');
+      product.value = ['harmonized', 'dmsp', 'viirs', 'viirs-monthly-2026', 'viirs-partial-2026'].includes(requestedProduct) ? requestedProduct : 'harmonized';
+      format.value = state.get('format') === 'parquet' ? 'parquet' : 'csv';
+      update(false);
+    }
+    geography.addEventListener('change', () => changeGeography());
+    [edition, product, format].forEach(control => control.addEventListener('change', () => update()));
+    window.addEventListener('hashchange', restore);
+    restore();
     get('nightlightsPicker').hidden = false;
     get('nightlightsLoading').hidden = true;
   }).catch(() => {

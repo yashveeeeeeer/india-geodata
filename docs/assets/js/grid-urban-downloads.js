@@ -22,6 +22,7 @@
     current = data.find(function (e) { return e.id === version.value && e.collection === collection.value; });
     get('Selection').hidden = !current;
     if (!current) { get('Download').removeAttribute('href'); return; }
+    if (get('Heading')) get('Heading').textContent = collection.value === 'energy-power-grid' ? 'Power lines and substations' : 'Settlement extents';
     get('Title').textContent = current.title;
     get('Coverage').textContent = current.coverage_note;
     get('Credit').textContent = current.credit;

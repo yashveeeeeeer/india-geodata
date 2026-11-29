@@ -31,7 +31,7 @@
     el('Download').href = file.download_url;
     el('Download').textContent = 'Download ' + (formats[file.format] || file.format);
     el('Size').textContent = file.size;
-    el('Note').textContent = (file.coverage_note || '').split('.')[0];
+    el('Note').textContent = file.coverage_note || '';
     el('Credit').replaceChildren(link(collection.sources[0].url, collection.credit_short));
     el('Metadata').href = collection.metadata_url;
     el('License').href = file.terms_url || collection.license.url;

@@ -6,7 +6,7 @@
   "level": "district",
   "coverage": {
     "spatial": "India (national)",
-    "temporal": "2024",
+    "temporal": "Census 2001 and 2011; other source editions vary",
     "admin_level": 2
   },
   "sources": [
@@ -47,5 +47,7 @@
     "repo_files": true,
     "release_tag": "admin/districts"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2024-08-15",
+  "guide_url": "/downloads/#admin-districts",
+  "guide_label": "Choose boundary year & download"
 }
