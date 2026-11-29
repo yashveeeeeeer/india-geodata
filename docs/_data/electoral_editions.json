@@ -1318,6 +1318,53 @@
         "seamless_historical_partition": false
       },
       "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/final-14-review"
+    },
+    {
+      "id": "historical-pc-tehri-garhwal-approximated",
+      "level": "PC",
+      "region": "Uttarakhand",
+      "label": "Tehri Garhwal / Garhwal -- Approximated",
+      "vintage": "1976 framework; fixed later source polygons; 2004 seat identities",
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/western-approximation",
+      "license": "SHRUG components: CC BY-NC-SA 4.0, Development Data Lab. Original ECI archive terms undocumented; source-specific terms retained.",
+      "caution": "Approximated.",
+      "downloads": [
+        {
+          "file": "historical-pc-tehri-garhwal-approximated.parquet",
+          "sha256": "53b4ab9a8a6f6a8e23b92372f5a3db55ab5e63a13136469c2e38c0510f8f2fc4",
+          "rows": 2,
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/historical-pc-tehri-garhwal-approximated.parquet",
+          "bytes": 136817,
+          "format": "GeoParquet"
+        },
+        {
+          "file": "historical-pc-tehri-garhwal-approximated.geojson",
+          "sha256": "06075479157e122cb527e24b1d846d8777ff1a944595c627b5c0ffa08bf901d4",
+          "rows": 2,
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/historical-pc-tehri-garhwal-approximated.geojson",
+          "bytes": 204841,
+          "format": "GeoJSON"
+        }
+      ],
+      "license_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/SOURCE_TERMS.md",
+      "details": "Later city limits; original forest edge with documented village corrections. Approximate fixed research footprints.",
+      "approximated": true,
+      "identity_reference": 2004,
+      "fixed_boundary_series": true,
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/western-approximation",
+      "validation": {
+        "features": 2,
+        "unique_keys": 2,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "verified_identity_reference_year": 2004,
+        "approximated": true,
+        "geometry_review": "passed_for_declared_approximation",
+        "exact_historical_extent_verified": false,
+        "source_shell_partition_verified": true
+      }
     }
   ]
 }

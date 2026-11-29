@@ -1,0 +1,28 @@
+{
+  "checks_passed": true,
+  "accepted_scope": "fixed_later_source_partition",
+  "prepared_geometry_sha256": "53b4ab9a8a6f6a8e23b92372f5a3db55ab5e63a13136469c2e38c0510f8f2fc4",
+  "independent_evidence": [
+    {
+      "path": "independent-geometry-checks.json",
+      "sha256": "eccd18adb810cb3c348f7dcb3a8d576c19516ae0ca9f2a0fcef604703c979c6b"
+    },
+    {
+      "path": "build-report.json",
+      "sha256": "b775987cccb2715dc031704120ecd9868fcfbc8626651c14b9b56b8cf294bb96"
+    },
+    {
+      "path": "historical-source-review.json",
+      "sha256": "c8c0f39568df2c0adf703f7bc08edfd161d21d60cda497024e9c5f69ee179a34"
+    }
+  ],
+  "exact_historical_extent_verified": false,
+  "geometry_review": "The declared approximation passes source-operand, identity, village-membership, shell conservation, validity and export checks. Earlier geographic reference checks are retained; historical limits are not certified.",
+  "user_scope": "Separately publish an approximate boundary with a brief Approximated note.",
+  "limitations": [
+    "Census 2011 municipal and cantonment source polygons replace the unresolved 1975 urban limit.",
+    "The original PC edge supplies forest allocation outside documented village polygons.",
+    "Bah Bazar uses its existing small later source footprint.",
+    "Full source-shell coverage is not proof of historical territorial accuracy."
+  ]
+}

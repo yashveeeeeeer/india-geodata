@@ -119,7 +119,7 @@ def check_independent(checks, table, regions):
                            rtol=1e-12, atol=1e-8, equal_nan=True), 'Panel sum differs from checked production sum')
 
 
-def projected_roundtrip_diagnostics(original, reread, tolerance=0.001):
+def projected_roundtrip_diagnostics(original, reread, tolerance=0.001, geographic_identity_verified=False):
     """Measure roundtrip differences using guarded diagnostic copies only.
 
     A valid geographic polygon can acquire a microscopic self-touch during
@@ -129,6 +129,20 @@ def projected_roundtrip_diagnostics(original, reread, tolerance=0.001):
     require(len(original) == len(reread), 'Projected geometry count changed')
     differences, diagnostics = [], []
     for first, second in zip(original, reread):
+        # If valid geographic inputs were byte-identical before projection,
+        # identical metric copies prove a zero roundtrip change without a
+        # topology operation on a potentially self-touching projected copy.
+        # This flag is set only after geographic validity and WKB checks below.
+        if geographic_identity_verified and first.wkb == second.wkb:
+            detail = {'comparison_basis': 'identical_valid_geographic_coordinates'}
+            for label, geometry in [('original', first), ('readback', second)]:
+                detail[label] = {'valid_before': bool(geometry.is_valid),
+                                 'validity_reason': shapely.is_valid_reason(geometry),
+                                 'diagnostic_cleanup_applied': False,
+                                 'diagnostic_cleanup_area_delta_m2': 0.0}
+            differences.append(0.0)
+            diagnostics.append(detail)
+            continue
         pair, detail = [], {}
         for label, geometry in [('original', first), ('readback', second)]:
             valid = bool(geometry.is_valid)
@@ -326,7 +340,8 @@ def main():
                 reread.is_valid.all(), 'Geographic source or GeoJSON readback is invalid')
         require(all(a.equals_exact(b,1e-12) for a,b in zip(frame.geometry,reread.geometry)), 'GeoJSON coordinate roundtrip changed')
         differences, projection_checks=projected_roundtrip_diagnostics(
-            frame.to_crs(6933).geometry, reread.to_crs(6933).geometry)
+            frame.to_crs(6933).geometry, reread.to_crs(6933).geometry,
+            geographic_identity_verified=all(a.wkb == b.wkb for a,b in zip(frame.geometry,reread.geometry)))
         boundaries=[{'file':f'{eid}.{ext}','sha256':digest(output/f'{eid}.{ext}'),'rows':n,
                      'url':args.release_url.rstrip('/')+f'/{eid}.{ext}'} for ext in ['parquet','geojson']]
         report={'checked_on':date.today().isoformat(),'publication_status':'verified_research_package_not_uploaded',

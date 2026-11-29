@@ -347,7 +347,7 @@ test('new research editions preserve all 310 earlier records and carry limited g
   assert.match(delhi.caution, /13 historical AC splits are unresolved; 3 of 42 place checks fail/);
 });
 
-test('panel-only research does not expose a boundary download or hide incomplete western seats', () => {
+test('panel-only research and approximated western seats retain their distinct scope', () => {
   const directory = path.join(root, 'data/electoral/historical-review/final-14-review');
   const evidence = name => JSON.parse(fs.readFileSync(path.join(directory, name), 'utf8'));
   const verified = evidence('eastern-verification.json');
@@ -364,10 +364,50 @@ test('panel-only research does not expose a boundary download or hide incomplete
   const assessment = evidence('seat-assessment.json');
   assert.equal(assessment.length, 14);
   assert.equal(new Set(assessment.map(s => s.state_code + ':' + s.pc_no)).size, 14);
-  assert.equal(assessment.filter(s => s.boundary_download_available).length, 10);
-  assert.equal(assessment.filter(s => s.nightlights_available).length, 12);
+  assert.equal(assessment.filter(s => s.boundary_download_available).length, 12);
+  assert.equal(assessment.filter(s => s.nightlights_available).length, 14);
   assert.ok(assessment.every(s => s.exact_historical_boundary_verified === false));
-  const missing = assessment.filter(s => !s.nightlights_available);
-  assert.deepEqual(missing.map(s => s.pc_name).sort(), ['Garhwal', 'Tehri Garhwal']);
-  assert.ok(missing.every(s => s.boundary_download_available === false));
+  const western = assessment.filter(s => s.review_group === 'western');
+  assert.deepEqual(western.map(s => s.pc_name).sort(), ['Garhwal', 'Tehri Garhwal']);
+  assert.ok(western.every(s => s.boundary_download_available && s.nightlights_available && s.approximated));
+});
+
+test('western approximation preserves earlier downloads and publishes only its checked scope', () => {
+  const directory = path.join(root, 'data/electoral/historical-review/western-approximation');
+  const bytes = name => fs.readFileSync(path.join(directory, name));
+  const evidence = name => JSON.parse(bytes(name));
+  const current = read('downloads.json');
+  const previous = evidence('baseline-downloads.json');
+  assert.equal(previous.length, 360);
+  assert.deepEqual(current.slice(0, 360), previous);
+  const id = 'historical-pc-tehri-garhwal-approximated';
+  const added = current.filter(f => f.boundary_edition === id);
+  assert.equal(added.length, 10);
+  assert.deepEqual(current.slice(360, 370), added);
+  const edition = read('boundary-editions.json').editions.find(e => e.id === id);
+  assert.equal(edition.rows, 2);
+  assert.equal(edition.caution, 'Approximated.');
+  assert.equal(edition.approximated, true);
+  assert.equal(edition.validation.exact_historical_extent_verified, false);
+  assert.equal(edition.validation.source_shell_partition_verified, true);
+  const geometry = evidence('independent-geometry-checks.json');
+  assert.equal(geometry.checks_passed, true);
+  assert.equal(geometry.village_checks.length, 671);
+  const verified = evidence('verification.json');
+  assert.equal(verified.independent_annual_polygon_checks, 230);
+  assert.equal(verified.independent_monthly_and_partial_checks, 22);
+  assert.equal(verified.exact_or_certified_boundary_claim, false);
+  assert.equal(verified.unchanged_editions_rebuilt, 0);
+  assert.equal(verified.geometry_metadata_and_source_flags, 'preserved');
+  assert.equal(verified.csv_parquet_all_columns_roundtrip, 'passed');
+  assert.deepEqual(added, verified.files);
+  for (const file of added) {
+    const rows = {dmsp: 68, viirs: 28, harmonized: 68, 'viirs-monthly-2026': 20, 'viirs-partial-2026': 2};
+    assert.equal(file.rows, rows[file.product]);
+  }
+  for (const name of ['docs/electoral/index.html', 'docs/nightlights/index.html']) {
+    const html = fs.readFileSync(path.join(root, name), 'utf8');
+    assert.match(html, /Tehri Garhwal \/ Garhwal(?:<\/a>)?: Approximated\./);
+    assert.doesNotMatch(html, /verification pending/i);
+  }
 });

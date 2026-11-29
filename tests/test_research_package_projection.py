@@ -41,5 +41,20 @@ class ProjectedRoundtrip(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'area difference exceeds tolerance'):
             package.projected_roundtrip_diagnostics([box(0, 0, 1, 1)], [box(.1, 0, 1.1, 1)])
 
+    def test_identical_metric_copies_need_no_repair_after_geographic_identity_check(self):
+        geometry = Polygon([(0, 0), (1, 1), (0, 1), (1, 0), (0, 0)])
+        before = geometry.wkb
+        differences, checks = package.projected_roundtrip_diagnostics(
+            [geometry], [geometry], geographic_identity_verified=True)
+        self.assertEqual(differences, [0.0])
+        self.assertEqual(checks[0]['comparison_basis'], 'identical_valid_geographic_coordinates')
+        self.assertFalse(checks[0]['original']['diagnostic_cleanup_applied'])
+        self.assertEqual(geometry.wkb, before)
+
+    def test_geographic_identity_flag_cannot_hide_different_metric_coordinates(self):
+        with self.assertRaisesRegex(ValueError, 'area difference exceeds tolerance'):
+            package.projected_roundtrip_diagnostics(
+                [box(0, 0, 1, 1)], [box(.1, 0, 1.1, 1)], geographic_identity_verified=True)
+
 
 if __name__ == '__main__': unittest.main()

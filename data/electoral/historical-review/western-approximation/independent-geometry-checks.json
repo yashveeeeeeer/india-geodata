@@ -1,0 +1,4048 @@
+{
+  "checks_passed": true,
+  "accepted_scope": "fixed_later_source_partition",
+  "exact_historical_extent_verified": false,
+  "independent_method": "Check each source village, city and Bah Bazar operand and the remaining original forest-edge assignment separately, then verify shell conservation and exported coordinates. No builder import.",
+  "numerical_area_tolerance_m2": 0.1,
+  "area_checks": {
+    "unassigned_source_shell_m2": 0.0,
+    "outside_source_shell_m2": 0.0,
+    "pc_overlap_m2": 0.0,
+    "urban_source_outside_garhwal_m2": 0.0,
+    "bah_bazar_source_outside_tehri_m2": 0.0,
+    "unresolved_forest_source_rule_difference_m2": 0.0
+  },
+  "source_village_area_outside_fixed_shell_m2": 0.0,
+  "village_checks": [
+    {
+      "code2011": "042317",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042311",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042310",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042399",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042309",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042394",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042400",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042393",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042398",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042312",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042316",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042402",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 2.764318196568638e-08,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042396",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042303",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042404",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042403",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042304",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042302",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042319",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042401",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042306",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042314",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042305",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042313",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042392",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042318",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042395",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042315",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042397",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042307",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042308",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042738",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042664",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042616",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042635",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042731",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042660",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042667",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042609",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042694",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042668",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042619",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042722",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042665",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042650",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042703",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042732",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042669",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042613",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042708",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042620",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042653",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042651",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042677",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042730",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042718",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042737",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042624",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042608",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042698",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042612",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042638",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042626",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042709",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042683",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042663",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042723",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042679",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042721",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042727",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042637",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042719",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042691",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042606",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042676",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042636",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042701",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042632",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042726",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042696",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042642",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042645",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042615",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042717",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042684",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042678",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042688",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042702",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042654",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042622",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042659",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042644",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042729",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042736",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042711",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042710",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042639",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042682",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042621",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042627",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042720",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042706",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042657",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042724",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042687",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042623",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042625",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042672",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042633",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042675",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042643",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042725",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042628",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042614",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042630",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042611",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042705",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042713",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042733",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042693",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042631",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042692",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042716",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042648",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042699",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042661",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042652",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042685",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042604",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042700",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042666",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042655",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042728",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042617",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042649",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042707",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042689",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042646",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042647",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042662",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042658",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042690",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042739",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042634",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042640",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042714",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042673",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042686",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042618",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042641",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042704",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042680",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042674",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042610",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042735",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042695",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042671",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042697",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042740",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042715",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042670",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042629",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042605",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042734",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042681",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042607",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042656",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042712",
+      "origin_prefix": "03",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042195",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042192",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042110",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042158",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042098",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042142",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042066",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042131",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042122",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042109",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042146",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042099",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042170",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042126",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042127",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042076",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042088",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042081",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042190",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042082",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042169",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042157",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042136",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042141",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042103",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042186",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042198",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042107",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042071",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042154",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042073",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042113",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042161",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042139",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042159",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042165",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042133",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042129",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042065",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042130",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042105",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042054",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042168",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042118",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042058",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042055",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042132",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042174",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042160",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042150",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042106",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042092",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042152",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042100",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042121",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042180",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042079",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042080",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042183",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042068",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042125",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042091",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042086",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042179",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042087",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042151",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042144",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042143",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042184",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042072",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042070",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042188",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042120",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042097",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042084",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042148",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042182",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042093",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042094",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042102",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042085",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042176",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042167",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042062",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042123",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042089",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042175",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042171",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042196",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042078",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042191",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042185",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042128",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042075",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042162",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042137",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042124",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042059",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042101",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042194",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042063",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042177",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042145",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042135",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042173",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042166",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042115",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042181",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042197",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042069",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042155",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042074",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042077",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042056",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042117",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042116",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042114",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042149",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042119",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042104",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042187",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042108",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042147",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042057",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042140",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042134",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042164",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042095",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042111",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042064",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042163",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042193",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042083",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042172",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042067",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042060",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042112",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042090",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042061",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042189",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042156",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042096",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042138",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042153",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042178",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042233",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042228",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042234",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042218",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042230",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042299",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042252",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042253",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042251",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042200",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042214",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042272",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042240",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042211",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042267",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042219",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042205",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042284",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042280",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042263",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042277",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042260",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042215",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042274",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042226",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042291",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042212",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042249",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042266",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042283",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042279",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042222",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042264",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042213",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042282",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042286",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042269",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042271",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042204",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042298",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042293",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042227",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042217",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042201",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042242",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042237",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042285",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042290",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042245",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042297",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042223",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042243",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042231",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042225",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042247",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042248",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042254",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042246",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042261",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042273",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042262",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042236",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042255",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042232",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042241",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042287",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042281",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042265",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042250",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042238",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042209",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042220",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042268",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042256",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042296",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042258",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042199",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042203",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042270",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042208",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042292",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042224",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042257",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042239",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042229",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042235",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042288",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042278",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042276",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042275",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042259",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042202",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042295",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042207",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042206",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042216",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042244",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042210",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042294",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042289",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042541",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042419",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042447",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042466",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042486",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042553",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042439",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042435",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042448",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042517",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042452",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042478",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042442",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042505",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042412",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042438",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042577",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042531",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042422",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042405",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042494",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042501",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042576",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042454",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042461",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042570",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042450",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042540",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042524",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042556",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042469",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042550",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042555",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042443",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042446",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042561",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042480",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042484",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042430",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042460",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042567",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042536",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042521",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042497",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042433",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042587",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042533",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042424",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042415",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042491",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042525",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042514",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042418",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042544",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042420",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042589",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042572",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042459",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042485",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042511",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042594",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042467",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042477",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042557",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042493",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042423",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042530",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042464",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042579",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042593",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042426",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042526",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042470",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042432",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042558",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042535",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042507",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042554",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042479",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042552",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042545",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042582",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042562",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042503",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042488",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042518",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042421",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042474",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042523",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042547",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042414",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042431",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042539",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042529",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042456",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042581",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042411",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042584",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042546",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042465",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042578",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042580",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042568",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042571",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042437",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042472",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042498",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042591",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042499",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042416",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042527",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042543",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042475",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042590",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042508",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042585",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042476",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042532",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042512",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042569",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042551",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042548",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042440",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042453",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042471",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042455",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042573",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042574",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042428",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042586",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042565",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042559",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042575",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042449",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042407",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042564",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042502",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042538",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042490",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042496",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042495",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042481",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042537",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042468",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042515",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042406",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042504",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042595",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042425",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042534",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042451",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042417",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042413",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042560",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042492",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042409",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042519",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042434",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042444",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042483",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042520",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042410",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042445",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042458",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042522",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042563",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042566",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042588",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042510",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042463",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042528",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042457",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042408",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042542",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042429",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042473",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042489",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042441",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042549",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042427",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042583",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042436",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042506",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042592",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042462",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042487",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042300",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042301",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042596",
+      "origin_prefix": "02",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042367",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042382",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042345",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042335",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042338",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042390",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042373",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042385",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042388",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042329",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042386",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042364",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042350",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042366",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042333",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042324",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042343",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042344",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042363",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042353",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042346",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042374",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042357",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042371",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042340",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042328",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042339",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042360",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042342",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042352",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042380",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042361",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042391",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042330",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042369",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042355",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042349",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042347",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042322",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042377",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042336",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042368",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042331",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042381",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042359",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042348",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042365",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042389",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042320",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042321",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042356",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042384",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042362",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042358",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042332",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042334",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042387",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042370",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042327",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042372",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042351",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042376",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042354",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042325",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042326",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042378",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042375",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042379",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    },
+    {
+      "code2011": "042341",
+      "origin_prefix": "05",
+      "outside_assigned_pc_within_source_shell_m2": 0.0,
+      "source_outside_six_district_shell_m2": 0.0
+    }
+  ],
+  "source_hashes_checked": 6,
+  "geographic_limit": "These checks validate the stated approximation. Earlier official-map reviews retain uncertainty in historical municipal, cantonment, forest and Bah Bazar extents.",
+  "geometry_sha256": "ee62adeeb5d7731d5805833aa63e9dff5d9a4a10a1a3840630c6f70b3c785d8d",
+  "verifier_sha256": "e3cee4d530dba71ecbf3e3917bfc82e110f47e2fa2f42ab2216159d9c684f788"
+}

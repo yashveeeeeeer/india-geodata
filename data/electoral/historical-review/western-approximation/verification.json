@@ -1,0 +1,3557 @@
+{
+  "checked_on": "2026-11-29",
+  "publication_status": "verified_research_package_not_uploaded",
+  "research_scope": "fixed_later_source_partition",
+  "exact_or_certified_boundary_claim": false,
+  "code_sha256": "47a47a3fd69db95dc3efec9377ee49cb7a948688020ed8987b0527e8430c9dee",
+  "approval_sha256": "1313eb15143b4647ffd7fdba41f665126729a0c9d1e4b09ffdc789fcbdc5db23",
+  "geometry_review_sha256": "b48b90c062f87e64739a0c5d89b6532d63ba04200e117568460d03f5321a51c3",
+  "geometry_review": {
+    "checks_passed": true,
+    "accepted_scope": "fixed_later_source_partition",
+    "prepared_geometry_sha256": "53b4ab9a8a6f6a8e23b92372f5a3db55ab5e63a13136469c2e38c0510f8f2fc4",
+    "independent_evidence": [
+      {
+        "path": "independent-geometry-checks.json",
+        "sha256": "eccd18adb810cb3c348f7dcb3a8d576c19516ae0ca9f2a0fcef604703c979c6b"
+      },
+      {
+        "path": "build-report.json",
+        "sha256": "b775987cccb2715dc031704120ecd9868fcfbc8626651c14b9b56b8cf294bb96"
+      },
+      {
+        "path": "historical-source-review.json",
+        "sha256": "c8c0f39568df2c0adf703f7bc08edfd161d21d60cda497024e9c5f69ee179a34"
+      }
+    ],
+    "exact_historical_extent_verified": false,
+    "geometry_review": "The declared approximation passes source-operand, identity, village-membership, shell conservation, validity and export checks. Earlier geographic reference checks are retained; historical limits are not certified.",
+    "user_scope": "Separately publish an approximate boundary with a brief Approximated note.",
+    "limitations": [
+      "Census 2011 municipal and cantonment source polygons replace the unresolved 1975 urban limit.",
+      "The original PC edge supplies forest allocation outside documented village polygons.",
+      "Bah Bazar uses its existing small later source footprint.",
+      "Full source-shell coverage is not proof of historical territorial accuracy."
+    ]
+  },
+  "boundary_edition": {
+    "id": "historical-pc-tehri-garhwal-approximated",
+    "level": "PC",
+    "region": "Uttarakhand",
+    "label": "Tehri Garhwal / Garhwal -- Approximated",
+    "rows": 2,
+    "vintage": "1976 framework; fixed later source polygons; 2004 seat identities",
+    "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/western-approximation",
+    "license": "SHRUG components: CC BY-NC-SA 4.0, Development Data Lab. Original ECI archive terms undocumented; source-specific terms retained.",
+    "caution": "Approximated.",
+    "available": true,
+    "computed_regions": 2,
+    "prepared_file": "historical-pc-tehri-garhwal-approximated.parquet",
+    "prepared_sha256": "53b4ab9a8a6f6a8e23b92372f5a3db55ab5e63a13136469c2e38c0510f8f2fc4",
+    "bounds": [
+      77.5746298,
+      29.4347388,
+      80.102204,
+      31.4689964
+    ]
+  },
+  "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+  "independent_annual_polygon_checks": 230,
+  "independent_monthly_and_partial_checks": 22,
+  "annual_checks": [
+    {
+      "series": "dmsp_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10857.0,
+          "production_sum": 10857.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6036.0,
+          "production_sum": 6036.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10633.0,
+          "production_sum": 10633.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6695.0,
+          "production_sum": 6695.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10909.0,
+          "production_sum": 10909.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6731.0,
+          "production_sum": 6731.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15739.0,
+          "production_sum": 15739.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9248.0,
+          "production_sum": 9248.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16848.0,
+          "production_sum": 16848.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9836.0,
+          "production_sum": 9836.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15971.0,
+          "production_sum": 15971.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9000.0,
+          "production_sum": 9000.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18903.0,
+          "production_sum": 18903.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10733.0,
+          "production_sum": 10733.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27758.0,
+          "production_sum": 27758.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15607.0,
+          "production_sum": 15607.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 30825.0,
+          "production_sum": 30825.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18864.0,
+          "production_sum": 18864.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 33095.0,
+          "production_sum": 33095.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20082.0,
+          "production_sum": 20082.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 31370.0,
+          "production_sum": 31370.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16730.0,
+          "production_sum": 16730.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 31653.0,
+          "production_sum": 31653.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19413.0,
+          "production_sum": 19413.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 42255.0,
+          "production_sum": 42255.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27821.0,
+          "production_sum": 27821.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 40204.0,
+          "production_sum": 40204.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17158.0,
+          "production_sum": 17158.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44471.0,
+          "production_sum": 44471.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20171.0,
+          "production_sum": 20171.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 53701.0,
+          "production_sum": 53701.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26257.0,
+          "production_sum": 26257.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 51356.0,
+          "production_sum": 51356.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24794.0,
+          "production_sum": 24794.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20947,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 51443.0,
+          "production_sum": 51443.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19858,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19284.0,
+          "production_sum": 19284.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20947,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 58369.0,
+          "production_sum": 58369.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19858,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28037.0,
+          "production_sum": 28037.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20947,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56849.0,
+          "production_sum": 56849.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19858,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 31668.0,
+          "production_sum": 31668.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 63887.0,
+          "production_sum": 63887.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 33346.0,
+          "production_sum": 33346.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 60688.0,
+          "production_sum": 60688.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 31309.0,
+          "production_sum": 31309.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 63063.0,
+          "production_sum": 63063.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 33850.0,
+          "production_sum": 33850.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 67538.0,
+          "production_sum": 67538.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 36216.0,
+          "production_sum": 36216.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56951.0,
+          "production_sum": 56951.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27300.0,
+          "production_sum": 27300.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 87035.0,
+          "production_sum": 87035.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 52495.0,
+          "production_sum": 52495.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 81591.0,
+          "production_sum": 81591.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 53152.0,
+          "production_sum": 53152.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 87929.0,
+          "production_sum": 87929.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 48918.0,
+          "production_sum": 48918.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 91125.0,
+          "production_sum": 91125.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 51391.0,
+          "production_sum": 51391.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 112827.0,
+          "production_sum": 112827.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 83986.0,
+          "production_sum": 83986.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 138152.0,
+          "production_sum": 138152.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 97479.0,
+          "production_sum": 97479.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 164452.0,
+          "production_sum": 164452.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 127762.0,
+          "production_sum": 127762.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 187338.0,
+          "production_sum": 187338.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 160052.0,
+          "production_sum": 160052.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1171.9782490870748,
+          "production_sum": 1171.9782490870748
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1998.8929111354519,
+          "production_sum": 1998.8929111354519
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1226.6957049484859,
+          "production_sum": 1226.6957049484859
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2314.2313661239987,
+          "production_sum": 2314.2313661239987
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1129.5468083478409,
+          "production_sum": 1129.5468083478409
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2026.6179866129605,
+          "production_sum": 2026.6179866129605
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1432.600166823875,
+          "production_sum": 1432.600166823875
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2680.479576003505,
+          "production_sum": 2680.479576003505
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1579.3143232157308,
+          "production_sum": 1579.3143232157308
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2791.3811766632134,
+          "production_sum": 2791.3811766632134
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 1835.7891738681756,
+          "production_sum": 1835.7891738681756
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2622.509563590691,
+          "production_sum": 2622.509563590691
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2272.85562547492,
+          "production_sum": 2272.85562547492
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3073.2712257516396,
+          "production_sum": 3073.2712257516396
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3577.8827739632143,
+          "production_sum": 3577.8827739632143
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4376.492209352902,
+          "production_sum": 4376.492209352902
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3824.974960474283,
+          "production_sum": 3824.974960474283
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4432.095412645489,
+          "production_sum": 4432.095412645489
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5613.986326512992,
+          "production_sum": 5613.986326512992
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6105.110037188625,
+          "production_sum": 6105.110037188625
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4592.336519175699,
+          "production_sum": 4592.336519175699
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5894.5543422235,
+          "production_sum": 5894.5543422235
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5412.537442895998,
+          "production_sum": 5412.537442895998
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6043.083439812309,
+          "production_sum": 6043.083439812309
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6902.697139524404,
+          "production_sum": 6902.697139524404
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6202.492902967504,
+          "production_sum": 6202.492902967504
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6880.883231277436,
+          "production_sum": 6880.883231277436
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5982.371793599188,
+          "production_sum": 5982.371793599188
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7449.822129677626,
+          "production_sum": 7449.822129677626
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6789.114981377307,
+          "production_sum": 6789.114981377307
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9717.179768288688,
+          "production_sum": 9717.179768288688
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7207.327459662887,
+          "production_sum": 7207.327459662887
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8499.934038563872,
+          "production_sum": 8499.934038563872
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7305.947261292121,
+          "production_sum": 7305.947261292121
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10296.451302041845,
+          "production_sum": 10296.451302041845
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7441.343096451399,
+          "production_sum": 7441.343096451399
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10876.944126184488,
+          "production_sum": 10876.944126184488
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7394.126686380255,
+          "production_sum": 7394.126686380255
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12666.867761041623,
+          "production_sum": 12666.867761041623
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14287.336006582384,
+          "production_sum": 14287.336006582384
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11981.64996938032,
+          "production_sum": 11981.64996938032
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13179.78466011709,
+          "production_sum": 13179.78466011709
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12856.967406630516,
+          "production_sum": 12856.967406630516
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9303.266466140747,
+          "production_sum": 9303.266466140747
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13066.988450169563,
+          "production_sum": 13066.988450169563
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10274.475530147552,
+          "production_sum": 10274.475530147552
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13511.416985869408,
+          "production_sum": 13511.416985869408
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10261.482219934464,
+          "production_sum": 10261.482219934464
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12654.672737002373,
+          "production_sum": 12654.672737002373
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10145.053683519363,
+          "production_sum": 10145.053683519363
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14221.844698429108,
+          "production_sum": 14221.844698429108
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10535.729619383812,
+          "production_sum": 10535.729619383812
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14358.829994797707,
+          "production_sum": 14358.829994797707
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11164.149977087975,
+          "production_sum": 11164.149977087975
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15096.790009498596,
+          "production_sum": 15096.790009498596
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11480.290010094643,
+          "production_sum": 11480.290010094643
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16084.754991650581,
+          "production_sum": 16084.754991650581
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11391.880005598068,
+          "production_sum": 11391.880005598068
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72135,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20020.459972143173,
+          "production_sum": 20020.459972143173
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68343,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12964.140001177788,
+          "production_sum": 12964.140001177788
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72151,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24071.20498406887,
+          "production_sum": 24071.20498406887
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68346,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14607.390007853508,
+          "production_sum": 14607.390007853508
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72133,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27868.824954152107,
+          "production_sum": 27868.824954152107
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68338,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16863.985013723373,
+          "production_sum": 16863.985013723373
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72133,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 30536.004995703697,
+          "production_sum": 30536.004995703697
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68338,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18445.655025959015,
+          "production_sum": 18445.655025959015
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 72133,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 32141.790000081062,
+          "production_sum": 32141.790000081062
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 68338,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19726.044981241226,
+          "production_sum": 19726.044981241226
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28654.33357529342,
+          "production_sum": 28654.33357529342
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21248.55490978062,
+          "production_sum": 21248.55490978062
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26613.287118449807,
+          "production_sum": 26613.287118449807
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19495.235543578863,
+          "production_sum": 19495.235543578863
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26345.144709713757,
+          "production_sum": 26345.144709713757
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19432.199849963188,
+          "production_sum": 19432.199849963188
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27759.134230405092,
+          "production_sum": 27759.134230405092
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20209.625014021993,
+          "production_sum": 20209.625014021993
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25535.387022450566,
+          "production_sum": 25535.387022450566
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18738.559434853494,
+          "production_sum": 18738.559434853494
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28803.830255150795,
+          "production_sum": 28803.830255150795
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20476.153892308474,
+          "production_sum": 20476.153892308474
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26858.250434428453,
+          "production_sum": 26858.250434428453
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19786.840453624725,
+          "production_sum": 19786.840453624725
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27396.42446678877,
+          "production_sum": 27396.42446678877
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19627.73476859927,
+          "production_sum": 19627.73476859927
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27098.021027356386,
+          "production_sum": 27098.021027356386
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18666.24995648861,
+          "production_sum": 18666.24995648861
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 33361.98462700844,
+          "production_sum": 33361.98462700844
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21536.737473100424,
+          "production_sum": 21536.737473100424
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 36542.75946190953,
+          "production_sum": 36542.75946190953
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23200.171053290367,
+          "production_sum": 23200.171053290367
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 43625.45363712311,
+          "production_sum": 43625.45363712311
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27716.147916525602,
+          "production_sum": 27716.147916525602
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 46782.386304974556,
+          "production_sum": 46782.386304974556
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 29725.579441279173,
+          "production_sum": 29725.579441279173
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 50571.32107633352,
+          "production_sum": 50571.32107633352
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79408,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 32917.7159832418,
+          "production_sum": 32917.7159832418
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1992,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10857.0,
+          "production_sum": 10857.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6036.0,
+          "production_sum": 6036.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1993,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10633.0,
+          "production_sum": 10633.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6695.0,
+          "production_sum": 6695.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10909.0,
+          "production_sum": 10909.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 6731.0,
+          "production_sum": 6731.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13860.0,
+          "production_sum": 13860.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7654.0,
+          "production_sum": 7654.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1995,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15739.0,
+          "production_sum": 15739.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9248.0,
+          "production_sum": 9248.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1996,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16848.0,
+          "production_sum": 16848.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9836.0,
+          "production_sum": 9836.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18099.0,
+          "production_sum": 18099.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 9350.0,
+          "production_sum": 9350.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20008.0,
+          "production_sum": 20008.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10711.0,
+          "production_sum": 10711.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22937.0,
+          "production_sum": 22937.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12778.0,
+          "production_sum": 12778.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12217.0,
+          "production_sum": 12217.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7380.0,
+          "production_sum": 7380.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14534.0,
+          "production_sum": 14534.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8846.0,
+          "production_sum": 8846.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21488.0,
+          "production_sum": 21488.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12839.0,
+          "production_sum": 12839.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23823.0,
+          "production_sum": 23823.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15239.0,
+          "production_sum": 15239.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25732.0,
+          "production_sum": 25732.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16472.0,
+          "production_sum": 16472.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24489.0,
+          "production_sum": 24489.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13869.0,
+          "production_sum": 13869.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24592.0,
+          "production_sum": 24592.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15990.0,
+          "production_sum": 15990.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28599.0,
+          "production_sum": 28599.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19375.0,
+          "production_sum": 19375.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 29604.0,
+          "production_sum": 29604.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18311.0,
+          "production_sum": 18311.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 33479.0,
+          "production_sum": 33479.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20332.0,
+          "production_sum": 20332.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23623.0,
+          "production_sum": 23623.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15684.0,
+          "production_sum": 15684.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28369.0,
+          "production_sum": 28369.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18288.0,
+          "production_sum": 18288.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28541.0,
+          "production_sum": 28541.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14292.0,
+          "production_sum": 14292.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 30746.0,
+          "production_sum": 30746.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17198.0,
+          "production_sum": 17198.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 29826.0,
+          "production_sum": 29826.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11225.0,
+          "production_sum": 11225.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 34157.0,
+          "production_sum": 34157.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23414.0,
+          "production_sum": 23414.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28805.0,
+          "production_sum": 28805.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13698.0,
+          "production_sum": 13698.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 38059.0,
+          "production_sum": 38059.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18631.0,
+          "production_sum": 18631.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 48994.0,
+          "production_sum": 48994.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25245.0,
+          "production_sum": 25245.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2008,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 46952.0,
+          "production_sum": 46952.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23812.0,
+          "production_sum": 23812.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2009,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 42199.0,
+          "production_sum": 42199.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16054.0,
+          "production_sum": 16054.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2010,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 72781.0,
+          "production_sum": 72781.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 33735.0,
+          "production_sum": 33735.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2011,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 57756.0,
+          "production_sum": 57756.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 30645.0,
+          "production_sum": 30645.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2012,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 63887.0,
+          "production_sum": 63887.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 33346.0,
+          "production_sum": 33346.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2013,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 20953,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 60688.0,
+          "production_sum": 60688.0
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 19841,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 31309.0,
+          "production_sum": 31309.0
+        }
+      ]
+    }
+  ],
+  "annual_audits_sha256": {
+    "dmsp_like_1992_": "79c24fa7f985c4c950729baa5eba297f1e05647c8e67859e4d3414d92b373032",
+    "dmsp_like_1993_": "70aab8d29fbfccccb78871919ae3917c4b6584996962539d9462eb0354238acd",
+    "dmsp_like_1994_": "7e874d6ac36ca60cf1a039a19f0289fd367f7ccd7afec807507dd715d0ec96a9",
+    "dmsp_like_1995_": "650879b64280c50983b0aed829cff034cb10923be721e7770f481e6f28c79ae9",
+    "dmsp_like_1996_": "9de58a92f1dc09eb7b4893e2ea1493b193520d47492680e0a6accd8fc2cf3e2b",
+    "dmsp_like_1997_": "77920232ebb4b40ecc674a5ae5e09b93967708990778fd0b56b036a06b2f70d1",
+    "dmsp_like_1998_": "f24d9a85dbd5dc0312965abda21879f4c262a4c0e89ab0a04fac1af80665b278",
+    "dmsp_like_1999_": "d0f669ced35cd217844eea24d9324ea1dcc2ec6e69c1328ee113c39017544144",
+    "dmsp_like_2000_": "c31e8344ed1cfed478de1ce5637af574eb9b2fe2145378b5e465fd151a5fa258",
+    "dmsp_like_2001_": "3301032cdc117bce3dff8a164743cd8d9f94bc1bdbee46958fee8a92625d2992",
+    "dmsp_like_2002_": "55b56d4dda080a1520a6007b02c39def561d9ce83677736b6a8bff8aea5aafbc",
+    "dmsp_like_2003_": "97e4c2485369512ecaecd387b921f8fd88ed0e95a0275b95810b3c01f9eedd06",
+    "dmsp_like_2004_": "fdf196d46d06e072992a5057a6c062ac301881f4025a9aa61506c3870496371a",
+    "dmsp_like_2005_": "152f6542bdf6b486736b1551b9b732030e9de5e7f0dce0ecd41439ef3a1d9659",
+    "dmsp_like_2006_": "813f6b6f08f966a5c2ee6335684dde33b68700cf6c7adef381cf0fd054dca6e2",
+    "dmsp_like_2007_": "ff7fde28968b78f0741f59f73b8a815ffb5df35e0c4fd8a654db5f704608f202",
+    "dmsp_like_2008_": "7b02a987c3d342f4b39f32236fb9f909db0a66dee78befecec6023a6c3087182",
+    "dmsp_like_2009_": "62263d545160e4482745a014bea35af54747895ce4f2a71f192b654b2dcb60c4",
+    "dmsp_like_2010_": "4b5b84a762d840caa2e1751c35d9d9aba789057f2401a54c7639b2ae329bff30",
+    "dmsp_like_2011_": "669291e946556020c05994f9d0956b38e8e346d894e25c47f373294673da1c57",
+    "dmsp_like_2012_": "718ec1bda0d14a78164e647b825420c882e667926b3ef0ee25a369c3184db176",
+    "dmsp_like_2013_": "6319a23c46a76f4a55888fb088897aa64dfd91cfe353b12566ee78337cf7ae68",
+    "dmsp_like_2014_": "bc58226e3afd38bb591483ec0634a821c4bc1aed1d519715921cd8919a94d354",
+    "dmsp_like_2015_": "eb460b4c7ce98b9c75662cba5c64aaae616d236b92b15d24d06b6c660c45f012",
+    "dmsp_like_2016_": "c057ac8442b65e8ee69615c28afba70eef7320e3bdc7eae28b83990c106de587",
+    "dmsp_like_2017_": "55c33f02ae0edbf843f42a5c2ebf59ec7ac05eb8fca35a5940ecde4e9025afe3",
+    "dmsp_like_2018_": "50d6220f96261a3263a1345851c832434a9cc9678e6bcf7830742ce02f9ceafc",
+    "dmsp_like_2019_": "e8ae090897d2b245d6c037bc9f27df60568cdcbe38d3e0f940ccd72d13fc629e",
+    "dmsp_like_2020_": "9c10cef528623e347eaf118533a7f37716c8ed1485ad32068552cd239acb3c64",
+    "dmsp_like_2021_": "d545d1635c20277a7745b5767ce0194dba54807ae5ac272e7c34f8c5a1af53c1",
+    "dmsp_like_2022_": "941ea7ecf8a779849e3e827a7630be47599803137beea58020308951cfbb9359",
+    "dmsp_like_2023_": "a7547f82b572ef4e2542e6c0d0b92ceb84a385d740c9c1b9a8f6ec62e0f72b74",
+    "dmsp_like_2024_": "e82e8bc6b5adc9f29264215c4df94d9926cbef62c9afad0f82a7d570948d5477",
+    "viirs_like_1992_": "038538d2e89407f856e6b73e60a63988ea578d3519a6e8f36497e00a16df65d3",
+    "viirs_like_1993_": "d0d316f433d984be439a8e995b3d83b82b15073150c17f4d75aebf1b5b753661",
+    "viirs_like_1994_": "8ea4097c8baf1bfb30c5b285001305dac7622aed0d35c6987073accd4ab7f2b3",
+    "viirs_like_1995_": "8745f1e6385b88646e2574fe80afad333be6f4bc18f72fd02e6e864ce7a14086",
+    "viirs_like_1996_": "829300b83c34a0bcdcf720641e68fdb9f5d73297d554ce202386b02272986f35",
+    "viirs_like_1997_": "9b5a123c1226f15230c77be9256098cd407826f3c7d48b169d3cc1cf4b776b52",
+    "viirs_like_1998_": "d8190f69daf984226461c176a60db7993b079661fc1e1e5583b05b240cdff4a0",
+    "viirs_like_1999_": "097e0743864594ee7bf28e2527cf772b3f994b7166aa98b21d8cee59cc3c4e64",
+    "viirs_like_2000_": "c336bf41aacd05e75d0468b2676ba1cc9d54bb31fbd06af8b54b979e61fb1d09",
+    "viirs_like_2001_": "377a830bc7dcfdf60191f2af7fb7f1554302fa86a1692204d913158f49e5f060",
+    "viirs_like_2002_": "d56bb141824246708caedde79e7e24af551d4c6ebe6b74cdca1a21dcde43a189",
+    "viirs_like_2003_": "46295f0f8493081fb7aefbf42ad9ac42ad1fbe1d83f78e2e4171e885b4637099",
+    "viirs_like_2004_": "76f0f69832938bb204a2288107d1b751d208e620d5f6479dac9bf5210e58c970",
+    "viirs_like_2005_": "b7f1357b4c0a8583c00c50321141dcbe28d0be8139b07f9291fc168a13be9e07",
+    "viirs_like_2006_": "6c1f0ad6aade0a04b2f2832cc524cc914727482a95cb6ae564955bfe3780a2eb",
+    "viirs_like_2007_": "008d7752e0d18196b61bbd556b5c3316011114e334d13093ad96094287269836",
+    "viirs_like_2008_": "fb5465dd0d38191a6ccc66ace4ccdd968980d1ecfd06dfed9a4f20973307da38",
+    "viirs_like_2009_": "ab6e127c0f3b737888e1a5bd3ca251d279ea8529c3dca2b6d30dd02554ff4230",
+    "viirs_like_2010_": "7930078e8b614b54874d40b58ca5fb39b3c4427ed77a3199dff49f9cfb073426",
+    "viirs_like_2011_": "891eee1e4d4c3f92c290a75a64d06fa517d71ba81d4245cd95d91149fb07aba6",
+    "viirs_like_2012_": "b154045f4f7f97fe4b46f6d194df755a5fa6a8dd87a55e1053f20a510a8840d9",
+    "viirs_like_2013_": "9e1b2eb2554ce1ec7f979b5f0e52d5386401e1f45fe4dcb7d5641a118a34516e",
+    "viirs_like_2014_": "2611b0d6e99ac20f793c1b60c28cd68d99604fae003a4e5b6baceccf696437f2",
+    "viirs_like_2015_": "0b3e34bd4d42448ae7a46a9173e89bb16fe934119a91aef9b1219b01f136cf84",
+    "viirs_like_2016_": "9b09f31502dbdc654b3362c120f42e4641e30a73b1b257afc985c31bb972e257",
+    "viirs_like_2017_": "890d42c8724acea5fe9fe74cd28355eb469797d75217845ff99d16ef4c8738f6",
+    "viirs_like_2018_": "75632383a250890ebea8e955fdcfff1e8c839c222003aa9f3af7b5f85c1f1202",
+    "viirs_like_2019_": "d713746714cd7d55e0f5ac51719ce8b98744b5bf227015af7d4ac4f5e8b6ed3a",
+    "viirs_like_2020_": "b35113bef949841ebb927f228ea7a1f6800d08a3f2ec155c1492db156fbcf79a",
+    "viirs_like_2021_": "0cf063e535f71c36995bfe3dcb4565bde759cb32cc737596b0d7e8c30c37b880",
+    "viirs_like_2022_": "ce7802a2879fb9e944e05959959aed358429932fb094a9002e01fc5528fb11d2",
+    "viirs_like_2023_": "f2aaae372ad035595f045930ff2745247a33a96c257c9a45c676d12eede6657e",
+    "viirs_like_2024_": "677c5a75a5c0b58e6bc9551a0dd934fbfa60cde29e613b826b518fae63257bcb",
+    "viirs_like_2025_": "2fcdf34db0d70ed7dbfcdec12b00c6d74c70aabcf5259feeab119a8dfed15db0",
+    "viirs_2012_": "16f6a044478e1f0c3888ad065f666b2d66496d2e364a458e74fabff6ed06e156",
+    "viirs_2013_": "87d231d5e0758a04943b4168233ce2d622740e1444850a4e1d6b496e134ca61e",
+    "viirs_2014_": "f71c2e7c80c613305775bb78785d1b0ad590cf484cb1ab80cd3bd74cb863391a",
+    "viirs_2015_": "ebab9082606678242e5e87babc31f05ceb53264f3b8a96f9626b86afae075da8",
+    "viirs_2016_": "69d1d6756a0cf173752b0f68025d231a6443426dff9c1fea5477378390ca04ff",
+    "viirs_2017_": "e66435e4fb8684cf19e5c10fbd138402e24edfb5dcd7a89e03d831996c64cb10",
+    "viirs_2018_": "229deb66fc088637dc80cf18b21cef8560186d9c34d5105b1fe19402a1eb0232",
+    "viirs_2019_": "1c71a6903f1c5de3c0255b5730f3d19d811abef01bb878a07c37110a1b117b27",
+    "viirs_2020_": "e50ffacd8f5adfe8693bdbc19060a9beaca11ada225a1f5219590211e69a48bd",
+    "viirs_2021_": "9a096254e313176e7c9aa0d7452e3b3753641c5a336a3987b3f4f742e84b235b",
+    "viirs_2022_": "cc33c3053f72cd48425bd2707a589f2bd733ab50535e0de0511c3904ae182926",
+    "viirs_2023_": "69e91f777ca888a9581e7d389cdb28734d48d76eac6aa6bf2b24488cd33ac2da",
+    "viirs_2024_": "31b40585ab196f7221653ba129d75c8246710276de9654888c3bc64fb175cc60",
+    "viirs_2025_": "df69e898d1c7fb525165ceeb2eb3951959d047b3d3f290fbb2eae796e667eb66",
+    "dmsp_1992_F10": "99eeedd019604f960e80d0264f8f7b8f4c57c0bb61241cd66a72dcc97133b9da",
+    "dmsp_1993_F10": "c661e479dbb9575fe4df06dcf808868d996f068b499cc5ef0c6e6f812074404b",
+    "dmsp_1994_F10": "1afc1dc17326576debc29c455bcb198b88f0f305cdb778b6b21383c76b19c433",
+    "dmsp_1994_F12": "723f5f7bfd5244864039416350245b63808f42af78d08febefdc2e6e643c19b7",
+    "dmsp_1995_F12": "16e6e2a532b3480b59f3ea1e0ae9686b9317a0b0d353df5ed3c4c615f39e45a5",
+    "dmsp_1996_F12": "b666f31a04783614e92d3fc761190f89d65f5025b4842d32691e0d2dac73cec2",
+    "dmsp_1997_F12": "0aa9b0e9a3dec651b2ce6e800a29df7928a0d550327f8017c2bd4ca5f76ebe1a",
+    "dmsp_1998_F12": "6b2a80b4f4a18dcdd984cfbbc7553c87a4693ce1011dd98f9ccb84192cf538d6",
+    "dmsp_1999_F12": "a34c0094e62abdfac1c72f786f951bb46d960f4546ff96d1621cde48c4622a7f",
+    "dmsp_1997_F14": "7aac5899f59bcc127704f4d048ada798f36cfd9f77fce1b6bdd3f0a4b84bf7c8",
+    "dmsp_1998_F14": "fcec615b7f91f90c2440e5528e662e25be3043b81446bde730751bae667be2dd",
+    "dmsp_1999_F14": "f03403fb71c520895d8c5f470e189b4a8dc0e7c58091e4172b3c5831386684a4",
+    "dmsp_2000_F14": "36107817d38968a1ea076bf53c7540a7fafc8250ee64984e867d51001b11e58e",
+    "dmsp_2001_F14": "8123920fdb70a9e77dfafd1fc391e3561b134f959a429f9395ce6ad3041edc7a",
+    "dmsp_2002_F14": "69e7dbe591beed36072f82d0db4eaf010df5133198892565f43d618d508cf160",
+    "dmsp_2003_F14": "2274a193d2a06dcd2f2c2ea3682a64fb217688a77fb75c25ffa91276054c98fd",
+    "dmsp_2000_F15": "ab70f0e682fb33c695a718ac30cd48a0a21fd2c5bc29302cf3a9cd28290aa984",
+    "dmsp_2001_F15": "4847e0fedf8375040033c640effd9bebe1cd91cd5978d44347655e4b7e41c5e2",
+    "dmsp_2002_F15": "94551ec10f8727a822578a56b9393d409e018f454afe1fd423f9506258cd40dc",
+    "dmsp_2003_F15": "b197848bb57c622d558849929e81c3db4888ce5ae20dcd3e65e167bb8b099beb",
+    "dmsp_2004_F15": "6677fdf6d821bfbfdee985b0eb7f0bde02ab7d77fdf09b1b3603e5ba5d3ea2cc",
+    "dmsp_2005_F15": "0bcd5518f322693bd88aca0055ef1fccf7d283e2a7f05991060cea0903ffb2d2",
+    "dmsp_2006_F15": "8fef3c4721e7cacc7ddd366a60f77066a2d15a7d6bfb0a23f4e8ea599180097c",
+    "dmsp_2007_F15": "fc057b48809ec902ff3e300e4335b2a7d0fbb7965cc88d716d4b18f5d472a338",
+    "dmsp_2004_F16": "275a12533d2a9f5010dc81bf5fedb858f99aaafe93f16593074a9dd41212bcab",
+    "dmsp_2005_F16": "fa3d7cd48eb9d9d92e3ea81b397a105962a5edf0b75134fa4e84cab55dfdfcd5",
+    "dmsp_2006_F16": "d49da368fce911c301323129cdeda1e9a7f7369c3239c925494a1d7bf373dfa2",
+    "dmsp_2007_F16": "4efe6269007c12170364258107c351ac929d69a139cca07393c09fa1d6860b2e",
+    "dmsp_2008_F16": "a4e8ae43055073f69a70f6460e6b7b86c7acd86c0fe7648c4dee287dbe560ce7",
+    "dmsp_2009_F16": "0a18af4c1fa53792f704b65090649133572f59adebe5293bb15e416cf6186873",
+    "dmsp_2010_F18": "f1f6aafee6c10f910ebbe0d6bb81a8d327c52f04545342ae21f6f84b1c220266",
+    "dmsp_2011_F18": "78a7330dd5a96bdb08dfc1bb78475d9d10a90a9f73bbbfcefce987c23b3f6708",
+    "dmsp_2012_F18": "6631e7f92e657d551eee97b13d065119189d45cfaad90c8e53e93afd0f497687",
+    "dmsp_2013_F18": "d62eb46e871a1cc6d013b5eb6b7adcf998fbb8e8ec0abc5f4ace159763f6e39b"
+  },
+  "native_viirs_coverage_masks": {
+    "2012": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2012.tif",
+      "mask_sha256": "8f0a8764a78547bf390a8dd82b1bbb41e5dfa048f97a9e946759d5bfa163db75",
+      "reference_kind": "eog_original",
+      "report_sha256": "2956d40fe6c3b9e570251f30af2b4614b87c021bfbc085f3c5fda2cf05d6e6f6",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "652479ddd33a85f85149a0464cc2122cded42db4a7e6ea168055f6b20d8aae59",
+      "panels_sha256": {
+        "district": "07b48227863275b71413f48f4293b2692e8feb6a24e38bb4171be006406cf697",
+        "ac": "386fe5b9b2e2cf1f5cfa1ad926b815cf7a4940e533329f3ad3061a8d0e2aca3d",
+        "pc": "ce7357d909877d05cc3a07f644e1d8fb0816f1fbe99de214505df83c8a406b71"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 21,
+        "ac": 20,
+        "pc": 26
+      }
+    },
+    "2013": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2013.tif",
+      "mask_sha256": "1ffc09a4ec0ab9fbb9f80c27d2b0d19dfd0bb2cef837c00ca2eac25789b22d15",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "498d9e3ddb35ada62e80669518166ffc592c921898d823b527a6a13f84c49f0c",
+      "panels_sha256": {
+        "district": "8beda22d99c8a0cc7fc8f48378431e5ecd3a6a1038b6e9e8f3ada7d28e359128",
+        "ac": "ea74f61f711a22c07ff7e9103832d05b3d4d74a33ff03d16ee1a6d134551d422",
+        "pc": "e09d1c13698e8d044c2fc41c3aec68493acab1714ab1d339cb833b07bd4c4cf3"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 140,
+        "ac": 0,
+        "pc": 140
+      }
+    },
+    "2014": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2014.tif",
+      "mask_sha256": "e41108ffe85902134c1d04877d21c7b4b5bf6c71d38a4938eb0021faafcee090",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "e3e139121240a2c94770ddcf796648c1dce05abc514ff0151cb818134c52eaf0",
+      "panels_sha256": {
+        "district": "ccc25936c15a0a7a644e3f6586b2b9f38383a86b893d40fbecd1cbbdfdbb0e40",
+        "ac": "4a82b2f5ccc9ded7b700b9bb06dd6556a2fe5328fbcdf779cb3169e3bd27d7e9",
+        "pc": "5fc2fdf27cd85dcffe2969f63223e52e11269cf9745715e680dba518b3fae5e7"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 35,
+        "ac": 2,
+        "pc": 39
+      }
+    },
+    "2015": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2015.tif",
+      "mask_sha256": "c4197f54155baa4f7d07ef018445c71e24538c1a5e324aa39d9070452f321ec7",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "fd1fb9a3b2c1aef0d0a2b8bb0a5be01b95be2ab19b68f034a64fe9c299e9ce75",
+      "panels_sha256": {
+        "district": "d3b3be161f1c8f14e379c275ba24df8bee71b5e2a241842637209fd2742e30aa",
+        "ac": "7b102cf5d453c56fb88ad31934da5775f1b151f3d907bfe33698eb60b9c2d8cd",
+        "pc": "155bed37178ff9a081b16e034aa446c37c931449ed616964be610dae919207a8"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 187,
+        "ac": 67,
+        "pc": 191
+      }
+    },
+    "2016": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2016.tif",
+      "mask_sha256": "2401a5718f5064da1b493889bbc358d17fc0a0ce1282b53a998b9d770780a4a8",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "c2e167d7e1a7c7910b2909876af50e1891441312f054343a4d58d92923821ffb",
+      "panels_sha256": {
+        "district": "22fb20a80ff022bccbe24603853c665fd5e25949420dbbe1638d8e0b58b80ac4",
+        "ac": "08413581e30b86be71534f5fd2fc296104c561ac6bfc5777a5a700328f07316e",
+        "pc": "40fcf0bc72bfe3ca57d7cbad8426ba279e3c17b9caae333b900e970f4648b236"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 188,
+        "ac": 61,
+        "pc": 195
+      }
+    },
+    "2017": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2017.tif",
+      "mask_sha256": "6285fe672d55384aecf4a54003e2af81d37a7a2594ef6e84dafcfdb6e35920b1",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "405c304387b1035781f54a5c8ea3cc5897bf32da89c4e814215410acad02b1a9",
+      "panels_sha256": {
+        "district": "54ce29e4d9fa34e2e2432bf75cdbd829764e0ed511883589dd18614c0bde78a0",
+        "ac": "2fbf5f22e243a734447f4fb132aea655e52f52f7b92f8bbd723110bbbc75da7d",
+        "pc": "e0f349a412fc581bda350a02c641331df69dc241a22360f862ff8edcb4d56710"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 288,
+        "ac": 68,
+        "pc": 289
+      }
+    },
+    "2018": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2018.tif",
+      "mask_sha256": "4e88b1749fea58d07f25a2a6982b3c48100bc8fba7b9f16c4f8617ebe3ceb0ef",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "972bf822848940d2309d9843cdfd93e661692ff77fb64f0adf1ed5299443cee9",
+      "panels_sha256": {
+        "district": "387a0835086cdf375491014c680504a62ddb95e9df32e892bdade67f2839a99e",
+        "ac": "4ff43400bc0bc4978b23606cdab9145898c2c014f4fe932ce0433abc94923001",
+        "pc": "53a15e8dc9590c71c51bb75ddd1a2833b310515e9e4b599d649e4d6d9e1ebb2b"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 262,
+        "ac": 132,
+        "pc": 266
+      }
+    },
+    "2019": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2019.tif",
+      "mask_sha256": "9e8ffab1ae51da56f201f87b77942387e6d38a8fa0a8ab89474bd0e787d98206",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "a477e7531bcc8ca72df7ee169b5d689df53750f961b0069deffbe36228f698b4",
+      "panels_sha256": {
+        "district": "7469e3097da2fecfe3437304ff5f759349c0e90d65ebb52c9985fb88a7f2e8a8",
+        "ac": "9815546cc8f2f6addb66ac945f5a019ba20b769d06ae40cd9b6b756b2ab88523",
+        "pc": "3ceb7b11de609bfad529a79dbe611d11783ec0f0ca77eaf480d09365ae175fa1"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 227,
+        "ac": 135,
+        "pc": 229
+      }
+    },
+    "2020": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2020.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "f07bfdc867275b97ffae85351b2a093a9c1b8007e1c0cb1fa94866a36268ef10",
+      "panels_sha256": {
+        "district": "0b333fda8b3232ef4cae7eca7c26acce18199c77260c97485ef8df9462e05d96",
+        "ac": "e0a073c61445b7a5881a6489fa7023180b82e7d451a56925dada6ccf15a4c665",
+        "pc": "85eb5865688a613c87019b0c39a086c2bbdb4ffce2d45d4b0854433c351ed215"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2021": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2021.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "8af0bae7a356a344c4a78d2a13ba7e4b7d8b75a079c727690526ae7587b47c7c",
+      "panels_sha256": {
+        "district": "dbc7d1b5b292ec69f095b57817608867290b7cdfb3eef21892cef607a98526be",
+        "ac": "15c4bc943c0fa8f614af63535b498c8f0436eb4f7de23580bed7739d7ec70646",
+        "pc": "f54cbd09bfaf0bd071b8b39b5e38645da75019784b018632ca63148209ef16b2"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2022": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2022.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "4cafb5635bef35cef731a6ffc3f5820fd21ee68b6abe1c38a48ff5dcd34c2cd6",
+      "panels_sha256": {
+        "district": "7b82216fd23d89b4f3413cbcb98903b6560fdaf813305972ceaceca10ad74290",
+        "ac": "743c20464b8a98a09d67c361903bcddc32e6416a1151012db1349a720c6eb9bb",
+        "pc": "3d1fb85b97224b53cf4ae1889e0b850c8cd6911520d477143f1e8d7b3f085d51"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2023": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2023.tif",
+      "mask_sha256": "c3976a7c55f8a36e27ec542093a4fe94dd682fa3badfe7b6dce0f8eaa8046b4b",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "d347e77825aec4f422fbd591c5709a5dfd8caf8b1d7fe7386ac564874bafc1f4",
+      "panels_sha256": {
+        "district": "b749654a3a05a38d5c167f775b2ec0ee518c7ddc092fae225f86a35b7ba30e8e",
+        "ac": "8f8322729da07f22f3f08c64aee6f853adebf68cb41e7fa79083077211c21075",
+        "pc": "c8b30588dba03956abe37740950075adf0f30d2ac95a5e7dd9df9395880442d3"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2024": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2024.tif",
+      "mask_sha256": "36f940a70ffe4eded3009de2d735cc5ce5a923fc3687c5b00cc27b954d409e78",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "4bc2e0760dd103490e9ba0f084b84d6abe2beae8b63ddcf8005033d594566056",
+      "panels_sha256": {
+        "district": "1f5ccc284e4090aa6120e5f0ab79ede9b5839868cc5712d997634bcee0efc035",
+        "ac": "88d1ea8c8c97582bef97d45bdd98f4272a9c4354b0e46e3a707e224b32247d21",
+        "pc": "741befb12f4485aff4f75122b2278887ea5f92ad6a77214f0219b14e651bd8c7"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 8,
+        "ac": 8,
+        "pc": 8
+      }
+    },
+    "2025": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2025.tif",
+      "mask_sha256": "2546011f48cb5e281ff9099d5910710c3e61aafb8e782773f422c52fe3eb9da7",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "68b562b32c5a2a5a40c30fb1f6ece4d524e8a1e2746e3bf4671b1bd6fbe37942",
+      "panels_sha256": {
+        "district": "3b3cc09006c75968664947068be41504fad04007e6c8a0c3f638493efa4cebe6",
+        "ac": "f357da5ca8c5b39c6ecfd338001f5c65263a1596596d50832b296fb1274b31aa",
+        "pc": "cc2d6ccbb457c92e333bfc6b620f514a64a024d211b4f07c3539d21e3ad6b228"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 16,
+        "ac": 16,
+        "pc": 16
+      }
+    }
+  },
+  "monthly_checks": [
+    {
+      "period": "2026-01",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 81098.12997032888,
+          "production_sum": 81098.12997032888
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79407,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 64317.50993822515,
+          "production_sum": 64317.50993822515
+        }
+      ]
+    },
+    {
+      "period": "2026-02",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 79436.42995240167,
+          "production_sum": 79436.42995240167
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79407,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 62498.189926952124,
+          "production_sum": 62498.189926952124
+        }
+      ]
+    },
+    {
+      "period": "2026-03",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 96008.96994817257,
+          "production_sum": 96008.96994817257
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79407,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 76199.649900008,
+          "production_sum": 76199.649900008
+        }
+      ]
+    },
+    {
+      "period": "2026-04",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 92038.08989559859,
+          "production_sum": 92038.08989559859
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79407,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 74417.0598828122,
+          "production_sum": 74417.0598828122
+        }
+      ]
+    },
+    {
+      "period": "2026-05",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 91470.5398452282,
+          "production_sum": 91470.5398452282
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79407,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 83372.53982302174,
+          "production_sum": 83372.53982302174
+        }
+      ]
+    },
+    {
+      "period": "2026-06",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 83304.17986560985,
+          "production_sum": 83304.17986560985
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79407,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 66233.50985992886,
+          "production_sum": 66233.50985992886
+        }
+      ]
+    },
+    {
+      "period": "2026-07",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 35959.669981388375,
+          "production_sum": 35959.669981388375
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79407,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 29877.829964814708,
+          "production_sum": 29877.829964814708
+        }
+      ]
+    },
+    {
+      "period": "2026-08",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 62489.08995101228,
+          "production_sum": 62489.08995101228
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79407,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 47196.17994373292,
+          "production_sum": 47196.17994373292
+        }
+      ]
+    },
+    {
+      "period": "2026-09",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 69725.37993458658,
+          "production_sum": 69725.37993458658
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79407,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56883.849913701415,
+          "production_sum": 56883.849913701415
+        }
+      ]
+    },
+    {
+      "period": "2026-10",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 79040.08989072964,
+          "production_sum": 79040.08989072964
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79407,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 61885.26990508288,
+          "production_sum": 61885.26990508288
+        }
+      ]
+    },
+    {
+      "period": "partial-year",
+      "checks": [
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:1",
+          "checked_pixels": 83822,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 83361.08976394839,
+          "production_sum": 83361.08976394839
+        },
+        {
+          "region_id": "historical-pc-tehri-garhwal-approximated:S28:2",
+          "checked_pixels": 79407,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 67945.14138841804,
+          "production_sum": 67945.14138841804
+        }
+      ]
+    }
+  ],
+  "monthly_audit_sha256": "3340b9d63de2d8012d4851630c961dccb9e4bda05e4347bb2f67f0612275e4c3",
+  "csv_parquet_all_columns_roundtrip": "passed",
+  "geometry_metadata_and_source_flags": "preserved",
+  "geojson_coordinate_tolerance_degrees": 1e-12,
+  "geojson_symmetric_difference_m2": [
+    0.0,
+    0.0
+  ],
+  "projected_roundtrip_diagnostics": [
+    {
+      "comparison_basis": "identical_valid_geographic_coordinates",
+      "original": {
+        "valid_before": false,
+        "validity_reason": "Self-intersection[7629165.27260641 3746333.93721123]",
+        "diagnostic_cleanup_applied": false,
+        "diagnostic_cleanup_area_delta_m2": 0.0
+      },
+      "readback": {
+        "valid_before": false,
+        "validity_reason": "Self-intersection[7629165.27260641 3746333.93721123]",
+        "diagnostic_cleanup_applied": false,
+        "diagnostic_cleanup_area_delta_m2": 0.0
+      }
+    },
+    {
+      "comparison_basis": "identical_valid_geographic_coordinates",
+      "original": {
+        "valid_before": false,
+        "validity_reason": "Self-intersection[7629165.27260641 3746333.93721123]",
+        "diagnostic_cleanup_applied": false,
+        "diagnostic_cleanup_area_delta_m2": 0.0
+      },
+      "readback": {
+        "valid_before": false,
+        "validity_reason": "Self-intersection[7629165.27260641 3746333.93721123]",
+        "diagnostic_cleanup_applied": false,
+        "diagnostic_cleanup_area_delta_m2": 0.0
+      }
+    }
+  ],
+  "license_scope": {
+    "boundary": "SHRUG components: CC BY-NC-SA 4.0, Development Data Lab. Original ECI archive reuse terms undocumented; retained without a new licence grant.",
+    "nightlights": "Original EOG DMSP/VIIRS, Li and Chen source-specific terms and attribution remain separate.",
+    "reference_maps": "Official and published map references only; no original map images or new traces in this package.",
+    "publication_basis": "User explicitly authorised a separately labelled approximate boundary. Numeric checks cover the declared fixed-source partition; exact historical extents remain unverified.",
+    "grants_new_license": false,
+    "source_terms_resolved": false
+  },
+  "unchanged_editions_rebuilt": 0,
+  "files": [
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-tehri-garhwal-approximated",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-tehri-garhwal-approximated_dmsp.csv",
+      "bytes": 39646,
+      "sha256": "32022d635dd72f285502cd6173021ac673fbce907f0c994e71c4594eb614e10f",
+      "rows": 68,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/nightlights_historical-pc-tehri-garhwal-approximated_dmsp.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-tehri-garhwal-approximated",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-tehri-garhwal-approximated_dmsp.parquet",
+      "bytes": 25075,
+      "sha256": "ed938a875ef15bc044f5a8707404bfa34f8ca23dd3cfe83f4ac200c872ea1a04",
+      "rows": 68,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/nightlights_historical-pc-tehri-garhwal-approximated_dmsp.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-tehri-garhwal-approximated",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-tehri-garhwal-approximated_viirs.csv",
+      "bytes": 15494,
+      "sha256": "fcd318b14fcca834abe51e70ccfb0e6321c4205054f054cfd3677661b34e6ca2",
+      "rows": 28,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/nightlights_historical-pc-tehri-garhwal-approximated_viirs.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-tehri-garhwal-approximated",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-tehri-garhwal-approximated_viirs.parquet",
+      "bytes": 22570,
+      "sha256": "d8bd206b97a2719ad375770ac3add637c270514d708fe96e509717cfd48bee75",
+      "rows": 28,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/nightlights_historical-pc-tehri-garhwal-approximated_viirs.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-tehri-garhwal-approximated",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-tehri-garhwal-approximated_harmonized.csv",
+      "bytes": 45557,
+      "sha256": "6d1573bb5b33bfac8d34039f129857778b29acc232eba1fc9d8064955c85959b",
+      "rows": 68,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/nightlights_historical-pc-tehri-garhwal-approximated_harmonized.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-tehri-garhwal-approximated",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-tehri-garhwal-approximated_harmonized.parquet",
+      "bytes": 31640,
+      "sha256": "25f657ba9faca0b939aa1a226fd054071347f339f02768a49c96f4b60794e78d",
+      "rows": 68,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/nightlights_historical-pc-tehri-garhwal-approximated_harmonized.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-tehri-garhwal-approximated",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-tehri-garhwal-approximated_viirs-monthly-2026.csv",
+      "bytes": 14375,
+      "sha256": "0c0c464982400d8e7e2b1765945fc43f1158febb1c6c39e03aac8960bc4cc595",
+      "rows": 20,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/nightlights_historical-pc-tehri-garhwal-approximated_viirs-monthly-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-tehri-garhwal-approximated",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-tehri-garhwal-approximated_viirs-monthly-2026.parquet",
+      "bytes": 26732,
+      "sha256": "204b623efd55bd896fa901fe75a368e1504153de0e4a2e551eed32272889ed4e",
+      "rows": 20,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/nightlights_historical-pc-tehri-garhwal-approximated_viirs-monthly-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-tehri-garhwal-approximated",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-tehri-garhwal-approximated_viirs-partial-2026.csv",
+      "bytes": 2056,
+      "sha256": "8d023c02cb704bad75b9634338f4f103871ffb9d806d0587fb1ac4f8edae2ae8",
+      "rows": 2,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/nightlights_historical-pc-tehri-garhwal-approximated_viirs-partial-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-tehri-garhwal-approximated",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-tehri-garhwal-approximated_viirs-partial-2026.parquet",
+      "bytes": 25507,
+      "sha256": "a67e039d553a989ec42d7eeb456b562ceb5c708ced7815ba2af3d2aa9a7bdb76",
+      "rows": 2,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/nightlights_historical-pc-tehri-garhwal-approximated_viirs-partial-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    }
+  ],
+  "boundaries": [
+    {
+      "file": "historical-pc-tehri-garhwal-approximated.parquet",
+      "sha256": "53b4ab9a8a6f6a8e23b92372f5a3db55ab5e63a13136469c2e38c0510f8f2fc4",
+      "rows": 2,
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/historical-pc-tehri-garhwal-approximated.parquet"
+    },
+    {
+      "file": "historical-pc-tehri-garhwal-approximated.geojson",
+      "sha256": "06075479157e122cb527e24b1d846d8777ff1a944595c627b5c0ffa08bf901d4",
+      "rows": 2,
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-western-approximated-2026-11/historical-pc-tehri-garhwal-approximated.geojson"
+    }
+  ]
+}
