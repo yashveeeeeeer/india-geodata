@@ -1,7 +1,7 @@
 {
   "name": "census-historical",
-  "title": "Historical State and District Snapshots",
-  "description": "Seven census-year district maps, 1941-2001, with state labels and selected change dates. Exact-day boundaries are not verified.",
+  "title": "Historical State Boundaries and Snapshots",
+  "description": "2001 state and UT polygons (approximated), plus original 1941-2001 district editions. Choose a version.",
   "category": "census",
   "level": "historical",
   "coverage": {
@@ -29,33 +29,224 @@
       "name": "Census of India",
       "url": "https://censusindia.gov.in/",
       "authority": "Registrar General and Census Commissioner; Administrative Atlas underlying the digitized maps"
+    },
+    {
+      "name": "DataMeet Census 2001 districts",
+      "url": "https://github.com/datameet/maps/tree/master/Districts/Census_2001",
+      "authority": "DataMeet community"
+    },
+    {
+      "name": "USGS/NASA SWBD and SRTMGL3S island reference",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/historical-pc-islands-srtm-2026-11",
+      "authority": "NASA, NGA, USGS; existing independently reviewed research derivative"
     }
   ],
   "license": {
-    "id": "Source terms unverified",
-    "name": "Historical map reuse terms require source-specific verification",
-    "url": "https://www.indiastatestory.in/datadownloads"
+    "id": "CC-BY-2.5-IN / Public domain / Source terms unverified",
+    "name": "2001 derivative: DataMeet CC BY 2.5 India and USGS/NASA public-domain island data. Original snapshots: terms unverified.",
+    "url": "https://github.com/datameet/maps/blob/master/Districts/README.md"
   },
   "formats": [
     "csv",
     "json",
     "parquet",
     "geojsonl.7z",
-    "pmtiles"
+    "pmtiles",
+    "geojson",
+    "gpkg"
   ],
   "coordinate_system": "EPSG:4326",
   "storage": {
     "repo_files": true,
     "release_tag": "census/historical"
   },
-  "last_updated": "2024-08-15",
+  "last_updated": "2026-11-29",
   "checked_on": "2026-11-29",
   "guide_url": "/historical-states/",
   "guide_label": "Choose year or check date",
-  "terms_summary": "Source-specific redistribution terms not verified. Existing files retain their URLs; new geometry derivatives are not published. The separate ISDED tables use CC BY 4.0; that license does not establish terms for these maps.",
+  "terms_summary": "2001 state GIS: DataMeet CC BY 2.5 India; USGS/NASA public-domain island geometry. Original snapshots retain their source-specific terms, which remain unverified. No exact-day or complete-islet claim.",
   "legacy_repository_license": {
     "id": "CC0-1.0",
     "name": "Creative Commons Zero",
     "url": "https://creativecommons.org/publicdomain/zero/1.0/"
-  }
+  },
+  "files": [
+    {
+      "filename": "india-states-2001-approximated.geojson",
+      "format": "geojson",
+      "storage": "release",
+      "release_tag": "historical-states-2001-2026-11-29",
+      "size_bytes": 14392562,
+      "sha256": "0e918c9734cf662086a3ad89ea6e2487ba13ff96d9b8f13effb4701fbc2e426f",
+      "description": "2001 state framework (approximated); 35 state/UT polygons",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.geojson"
+    },
+    {
+      "filename": "india-states-2001-approximated.gpkg",
+      "format": "gpkg",
+      "storage": "release",
+      "release_tag": "historical-states-2001-2026-11-29",
+      "size_bytes": 5836800,
+      "sha256": "53db3560a4055c2b905feded0bfa82226f9912dd2092b0e7db66bbbe750db883",
+      "description": "2001 state framework (approximated); 35 state/UT polygons",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.gpkg"
+    },
+    {
+      "filename": "india-states-2001-approximated.parquet",
+      "format": "parquet",
+      "storage": "release",
+      "release_tag": "historical-states-2001-2026-11-29",
+      "size_bytes": 5146102,
+      "sha256": "a02d9ff68214a7d85469592cea5ee6ca74d01f82b577911de78443380305b893",
+      "description": "2001 state framework (approximated); 35 state/UT polygons",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.parquet"
+    },
+    {
+      "filename": "India-State-Districts-1941.parquet",
+      "format": "parquet",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1941 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1941.geojsonl.7z",
+      "format": "geojsonl.7z",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1941 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1941.pmtiles",
+      "format": "pmtiles",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1941 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1951.parquet",
+      "format": "parquet",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1951 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1951.geojsonl.7z",
+      "format": "geojsonl.7z",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1951 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1951.pmtiles",
+      "format": "pmtiles",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1951 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1961.parquet",
+      "format": "parquet",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1961 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1961.geojsonl.7z",
+      "format": "geojsonl.7z",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1961 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1961.pmtiles",
+      "format": "pmtiles",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1961 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1971.parquet",
+      "format": "parquet",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1971 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1971.geojsonl.7z",
+      "format": "geojsonl.7z",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1971 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1971.pmtiles",
+      "format": "pmtiles",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1971 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1981.parquet",
+      "format": "parquet",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1981 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1981.geojsonl.7z",
+      "format": "geojsonl.7z",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1981 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1981.pmtiles",
+      "format": "pmtiles",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1981 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1991.parquet",
+      "format": "parquet",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1991 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1991.geojsonl.7z",
+      "format": "geojsonl.7z",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1991 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-1991.pmtiles",
+      "format": "pmtiles",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 1991 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-2001.parquet",
+      "format": "parquet",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 2001 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-2001.geojsonl.7z",
+      "format": "geojsonl.7z",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 2001 district snapshot"
+    },
+    {
+      "filename": "India-State-Districts-2001.pmtiles",
+      "format": "pmtiles",
+      "storage": "release",
+      "release_tag": "census/historical",
+      "description": "Original 2001 district snapshot"
+    }
+  ]
 }

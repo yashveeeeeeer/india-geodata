@@ -1,0 +1,82 @@
+{
+  "checked_on": "2026-11-29",
+  "scope": "Visual official-map review and independent coordinate reference; not a survey certification",
+  "sources": [
+    {
+      "filename": "AA_2011_NCT_Delhi.pdf",
+      "url": "https://censusindia.mha.gov.in/nada/index.php/catalog/40/download/38/AA_2011_NCT_Delhi.pdf",
+      "sha256": "dd36362b2361ec655a59447d50e6d1446c9a4f27a48010b527348371835777f8",
+      "pdf_pages_one_based": [
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "review": "Delhi historical state outlines and the 2001 nine-district map; outer shape checked visually. These page numbers are PDF pages, one-based."
+    },
+    {
+      "filename": "west-bengal-1971.pdf",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27991/download/31173/39749_1971_ADM.pdf",
+      "sha256": "5dcdfe95698b60c3b0cb73d34e7dac122334941059a4206a7b4476c5c1ce661a",
+      "pdf_pages_one_based": [
+        7
+      ],
+      "review": "Sundarbans state identity and the border with Bangladesh checked visually. Does not verify the historical coastlines of the supplied polygons."
+    },
+    {
+      "filename": "rajasthan-1981.pdf",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/28457/download/31639/28940_1981_CEN.pdf",
+      "sha256": "35746a41fbe0fbbd264e1898db1c7e8c8102c21b3a8aeda6fddcc93365e7aa91",
+      "pdf_pages_one_based": [
+        17,
+        18
+      ],
+      "review": "Unassigned interior lies in Rajasthan; the official text reports no interstate transfer in 1971-81."
+    },
+    {
+      "filename": "gujarat-1961.pdf",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/28164/download/31346/22533_1961_CEN.pdf",
+      "sha256": "498d2b8bf26d758f47d0e14cb0f52fce4321d9ae3eb57a2e502a9d926d4ff948",
+      "pdf_pages_one_based": [
+        17
+      ],
+      "review": "1961 administrative map places the two unassigned Kutch-area polygons within Gujarat; separate Rann source label is not a legal state."
+    },
+    {
+      "filename": "orissa-1961.pdf",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/27985/download/31167/24244_1961_ADM.pdf",
+      "sha256": "9e3a6f1b0c4b85f66679d6825b7865ca2eaed2142ff2d10bb2d1d7a36f388f26",
+      "pdf_pages_one_based": [
+        33
+      ],
+      "review": "Cuttack district map confirms the Orissa coastal context; does not certify the small source polygon outline."
+    },
+    {
+      "filename": "ramanathapuram-1991.pdf",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/45432/download/49642/1991_DCHB_Ramanathapuram_Part_A_B.pdf",
+      "sha256": "9ed112fbc2f589d4c51388a46be8cf86407275e2a17e551795d39ec908814ee5",
+      "pdf_pages_one_based": [
+        13
+      ],
+      "review": "Official map shows Rameswaram in Tamil Nadu. Two 1961 source rows incorrectly labelled Andaman and Nicobar occupy the Rameswaram area."
+    },
+    {
+      "filename": "andaman-atlas-2011.pdf",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/11/download/9/AA_2011_Andaman_Nicobar.pdf",
+      "sha256": "6023ecc8eae28906d6bfa943b7ef81283aeba9cc6885fc4b24be6095aa989d10",
+      "pdf_pages_one_based": [
+        19
+      ],
+      "review": "Confirms named island configuration and demonstrates incomplete original island coverage. Not used as a 1951 coastline."
+    },
+    {
+      "url": "https://metnet.imd.gov.in/imddir/obs_result_details.php?field1=42182",
+      "review": "Independent IMD New Delhi coordinate 28 degrees 35 minutes N, 77 degrees 12 minutes E falls in the new Delhi state polygon."
+    },
+    {
+      "url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1534?view_type=browse",
+      "review": "1972-01-21 UT event does not establish exact geographic validity for the source labelled 1971."
+    }
+  ]
+}

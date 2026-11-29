@@ -18,7 +18,7 @@ description: Choose a historical census snapshot or check selected state change 
 <article class="history-page">
   <p><a href="{{ site.baseurl }}/#census-historical">All datasets</a></p>
   <h1>Historical state boundaries</h1>
-  <p>Seven district-map snapshots, 1941-2001, with state labels. Choose a source year below. <strong>Exact-day state boundaries and historical national outlines are not yet verified.</strong></p>
+  <p>2001 state polygons (approximated), plus original district snapshots from 1941-2001. Choose a year and version.</p>
 
   <section aria-labelledby="snapshot-heading">
     <h2 id="snapshot-heading">Choose a snapshot</h2>
@@ -26,10 +26,12 @@ description: Choose a historical census snapshot or check selected state change 
     <select id="history-year">
       {% for snapshot in site.data.historical_state_versions.snapshots %}<option value="{{ snapshot.year }}"{% if snapshot.year == 2001 %} selected{% endif %}>{{ snapshot.year }}</option>{% endfor %}
     </select>
+    <label for="history-edition">Version</label>
+    <select id="history-edition"><option value="states">State polygons (approximated)</option><option value="original">Original district snapshot</option></select>
     <div id="history-snapshot" class="history-panel" aria-live="polite"></div>
-    <p><small>These are district polygons grouped by source labels, not separate verified state files. A census label does not establish a day when every boundary was in effect. Early editions also include special areas and foreign territories.</small></p>
+    <p><small>2001 includes GeoJSON, GeoPackage and GeoParquet. Exact-day boundaries are unavailable. Earlier source editions include special areas and foreign territories.</small></p>
     <details>
-      <summary>All existing downloads</summary>
+      <summary>Original district downloads</summary>
       <div class="history-table"><table>
         <thead><tr><th>Source year</th><th>Rows / named groups</th><th>Downloads</th></tr></thead>
         <tbody>{% for snapshot in site.data.historical_state_versions.snapshots %}<tr>
@@ -63,8 +65,9 @@ description: Choose a historical census snapshot or check selected state change 
 
   <section aria-labelledby="limits-heading">
     <h2 id="limits-heading">Coverage and reuse</h2>
-    <p>The 1941-1971 maps are clipped to modern India. Null labels, overlaps, displaced Delhi shapes in 2001 and generalized islands prevent treating a national dissolve as a verified historical outline.</p>
-    <p>The original map reuse terms remain unverified. The separate ISDED spreadsheets use CC BY 4.0; they contain no boundary files. Existing download URLs are preserved. New polygon derivatives are available only through the local research script.</p>
+    <p>The new 2001 edition uses existing district geometry and the reviewed SRTM island footprints. Delhi is correctly placed. Island land is approximate; some small islets are absent.</p>
+    <p>2001 GIS: DataMeet, CC BY 2.5 India; USGS/NASA island data, public domain. Original snapshots: source terms unverified. Their files and links are unchanged.</p>
+    <p><small>The 1941-1971 originals are clipped to modern India. The 1971 source includes later UT labels. Earlier coordinates, unassigned areas and exact historical coastlines remain unresolved.</small></p>
     <div class="history-links">
       <a href="{{ site.baseurl }}/historical-states/registry.json">Download event and version registry (JSON)</a>
       <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/data/census/historical">Methods, checks and provenance</a>
@@ -72,5 +75,5 @@ description: Choose a historical census snapshot or check selected state change 
     </div>
   </section>
   <script id="historical-state-registry" type="application/json">{{ site.data.historical_state_versions | jsonify }}</script>
-  <script src="{{ site.baseurl }}/assets/js/historical-states.js?v=1"></script>
+  <script src="{{ site.baseurl }}/assets/js/historical-states.js?v=2"></script>
 </article>

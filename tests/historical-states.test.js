@@ -46,3 +46,24 @@ test('inspection keeps unassigned territory and exposes the displaced Delhi reco
   const probe = s.placement_probes.find(item => item.place === 'New Delhi IMD station');
   assert.deepEqual(probe.matched_labels, [null]);
 });
+
+test('the approximate state edition is separate and never replaces original archives', () => {
+  const snapshots = registry.snapshots;
+  assert.equal(snapshots.filter(item => item.state_gis).length, 1);
+  const edition = snapshots.find(item => item.year === 2001).state_gis;
+  assert.equal(edition.valid_from, null);
+  assert.equal(edition.valid_to, null);
+  assert.match(edition.summary, /28 states and 7 union territories/);
+  assert.match(edition.label, /approximated/);
+  assert.deepEqual(Object.keys(edition.downloads).sort(), ['geojson', 'gpkg', 'parquet']);
+  for (const item of snapshots) {
+    for (const [format, url] of Object.entries(item.downloads)) {
+      assert.equal(url, `https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-${item.year}.${format}`);
+    }
+  }
+  for (const file of edition.files) {
+    assert.match(file.sha256, /^[a-f0-9]{64}$/);
+    assert.ok(file.size_bytes > 1000000);
+    assert.equal(edition.downloads[file.format], file.url);
+  }
+});

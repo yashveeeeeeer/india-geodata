@@ -22,13 +22,36 @@
   if (!data) return;
   const registry = JSON.parse(data.textContent);
   const year = document.getElementById('history-year');
+  const edition = document.getElementById('history-edition');
   const panel = document.getElementById('history-snapshot');
   function paragraph(parent, text) {
     const element = document.createElement('p'); element.textContent = text; parent.appendChild(element);
   }
+  function updateEditions() {
+    const snapshot = registry.snapshots.find(item => String(item.year) === year.value);
+    edition.replaceChildren();
+    if (snapshot.state_gis) {
+      const option = document.createElement('option'); option.value = 'states';
+      option.textContent = 'State polygons (approximated)'; edition.appendChild(option);
+    }
+    const option = document.createElement('option'); option.value = 'original';
+    option.textContent = 'Original district snapshot'; edition.appendChild(option);
+    showSnapshot();
+  }
   function showSnapshot() {
     const snapshot = registry.snapshots.find(item => String(item.year) === year.value);
     panel.replaceChildren();
+    if (edition.value === 'states' && snapshot.state_gis) {
+      paragraph(panel, snapshot.state_gis.summary);
+      const links = document.createElement('div'); links.className = 'history-links';
+      Object.entries(snapshot.state_gis.downloads).forEach(([format, url]) => {
+        const link = document.createElement('a'); link.href = url;
+        link.textContent = 'Download ' + format; links.appendChild(link);
+      });
+      panel.appendChild(links);
+      paragraph(panel, snapshot.state_gis.notes);
+      return;
+    }
     paragraph(panel, snapshot.year + ': ' + snapshot.rows + ' source rows, ' + snapshot.named_groups + ' named groups, ' + snapshot.null_group_rows + ' unassigned rows.');
     paragraph(panel, snapshot.notes);
     const links = document.createElement('div'); links.className = 'history-links';
@@ -47,7 +70,8 @@
     if (result.lastEvent) paragraph(output, 'Latest listed event on or before this date: ' + result.lastEvent.effective_date + ', ' + result.lastEvent.title + '. Other changes may be absent.');
     else paragraph(output, 'This registry has no listed event on or before this date.');
   }
-  year.addEventListener('change', showSnapshot);
+  year.addEventListener('change', updateEditions);
+  edition.addEventListener('change', showSnapshot);
   document.getElementById('history-date-form').addEventListener('submit', showDate);
-  showSnapshot(); showDate();
+  updateEditions(); showDate();
 })(typeof window !== 'undefined' ? window : globalThis);

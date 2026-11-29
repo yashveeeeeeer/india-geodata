@@ -48,4 +48,4 @@ WGS 84 (EPSG:4326)
 ## License
 
 - **Release files**: CC0 (Public Domain)
-- **DataMeet files**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **DataMeet district files**: [CC BY 2.5 India](https://creativecommons.org/licenses/by/2.5/in/), as declared in the [dataset-specific README](https://github.com/datameet/maps/blob/master/Districts/README.md).

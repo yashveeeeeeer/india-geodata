@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "edition": "2001 state framework, approximated",
+  "framework_year": 2001,
+  "valid_from": null,
+  "valid_to": null,
+  "state_count": 28,
+  "union_territory_count": 7,
+  "geometry_method": "Dissolve existing DataMeet Census 2001 district polygons by state code; retain source code 99 within Jammu and Kashmir; reuse the two existing SRTM island footprints. No fitted coordinates or newly drawn boundaries.",
+  "source_files": [
+    {
+      "filename": "2001_Dist.dbf",
+      "sha256": "ffd532be92e38ef9d8b75630be650baadf4586d1889e965e83108b1643c68ee1"
+    },
+    {
+      "filename": "2001_Dist.prj",
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    {
+      "filename": "2001_Dist.sbn",
+      "sha256": "0e170f94406123a9b34a681cb10c690b3676c0cde1beac472bbd23b5f008f149"
+    },
+    {
+      "filename": "2001_Dist.sbx",
+      "sha256": "b0483d35db4e71330c9b3be617c94ab60ce2f70985e7397018ba418024aaa57d"
+    },
+    {
+      "filename": "2001_Dist.shp",
+      "sha256": "2de4a9e21553c193ff2936f7a8412402e74dcc5d45d8100cd556b356d8aee623"
+    },
+    {
+      "filename": "2001_Dist.shp.xml",
+      "sha256": "b0aaea8de5cbaebc3ae934f086668cfbc183e117b7c9675c2ef5ab791549e63b"
+    },
+    {
+      "filename": "2001_Dist.shx",
+      "sha256": "21fde25d8874aaece7a158449a70f50789e308fe56e5a128871b9d0d45acb0a6"
+    }
+  ],
+  "district_source": "https://github.com/datameet/maps/tree/master/Districts/Census_2001",
+  "district_terms": "https://github.com/datameet/maps/blob/master/Districts/README.md",
+  "district_license": "CC-BY-2.5-IN",
+  "island_source": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/historical-pc-islands-srtm-reference.parquet",
+  "island_sha256": "4ed6c5af48ffc237e85e418fb67c4ce137ed1eb66a384569f15d77068c00ce0f",
+  "island_review": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/electoral/historical-review/final-14-review/islands-README.md",
+  "source_snapshot_relation": "Alternative to the displaced 2001 historical snapshot, not a correction or endorsement of the original district polygons. Original archives remain unchanged.",
+  "limits": [
+    "State framework and names are 2001; exact-day validity remains unknown.",
+    "This is approximate research geometry, not a certified historical survey.",
+    "The 594 source rows include an extra claimed-territory feature. They are not 594 Census districts.",
+    "District identifiers and boundaries are not validated or published as corrected districts here.",
+    "Island footprints reuse their published omissions, uncertain shorelines and source-date limitations.",
+    "Small inherited gaps and overlaps are measured, not silently trimmed."
+  ]
+}
