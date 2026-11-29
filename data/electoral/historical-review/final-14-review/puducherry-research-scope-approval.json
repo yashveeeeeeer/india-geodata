@@ -1,0 +1,75 @@
+{
+  "approval_status": "approved_for_public_research_packaging",
+  "approved_scope": "later_map_fixed_research_proxy_with_historical_Yanam_exclusion",
+  "edition_id": "historical-pc-puducherry-later-map-research",
+  "prepared_geometry_sha256": "2b9e0a0f90a761bee0d4a24bfc264449e1eff6a00654a8606f0d9be1d76b560a",
+  "geometry_review_sha256": "4a8c421d1b4ed6886b9686481a87f168860a3eb3783746f06abe0441a76379ca",
+  "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+  "evidence": [
+    {
+      "path": "independent-geometry-verification.json",
+      "sha256": "4f690d03ee909a3ef7f3a9fc69f1ae2c6ac26ee7d93e608b256a9d104aa79eee",
+      "role": "independent_geometry"
+    },
+    {
+      "path": "independent-lineage-verification.json",
+      "sha256": "cbeb45806a986435c7a89e9f71da5f3b2d599b49a0f7c035deca9e5c167221f2",
+      "role": "independent_lineage"
+    },
+    {
+      "path": "map-source-term-review.json",
+      "sha256": "8bdf958d2ce1a60cff6eaa7ab956a4ea972811cfce56f177a84eb2521c314147",
+      "role": "administrative_map_source_terms"
+    },
+    {
+      "path": "raster-verification.json",
+      "sha256": "870e8fa3c497e73fc58e357eb40d5c16fa1c71c1e4eb00a78d4d9ed6591d0df3",
+      "role": "independent_numerical_checks"
+    }
+  ],
+  "license_scope": {
+    "boundary": "DataMeet CC BY-SA 2.5 India for retained geometry. Government of Puducherry administrative-line interpretation under DSTE attribution and accurate-reproduction policy. Selected SOI enclave retains its distributor declaration and attribution. No blanket licence for other map layers.",
+    "nightlights": "Original EOG DMSP/VIIRS, Li and Chen product-specific terms and attribution remain separate.",
+    "reference_maps": "Approved 2017-18 DSTE administrative boundaries only; active DSTE policy independently checked. Original map PDFs and other thematic layers not redistributed.",
+    "publication_basis": "Authorised separate fixed research edition after independent geographic and numerical checks, with historical exclusions preserved.",
+    "grants_new_license": false,
+    "source_terms_resolved": true
+  },
+  "original_build_receipts": {
+    "approval_sha256": "b770dd9d62c2077f822adeb86948b973509bb29cb386706732f42f1c44def3ee",
+    "geometry_review_sha256": "27666d3228b7191028eb1a8950af704d482a87cd9faa762f5e0cfa61fd765a82",
+    "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+    "evidence": [
+      {
+        "role": "independent_geometry",
+        "sha256": "9264fd67ffd86bfb249efca2d72e2e07cbb00357678878b1f68538f8dc0bb1d5",
+        "public_report_path": "independent-geometry-verification.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "independent_lineage",
+        "sha256": "a283e39b52ee35dcb910edaed9ee07d681f101b770a4b46635c3f0090b1e454a",
+        "public_report_path": "independent-lineage-verification.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "administrative_map_source_terms",
+        "sha256": "99a7bd1b1358e060ee5fde6ca6b7324de0359d729c2d867afe338d5733ac9446",
+        "public_report_path": "map-source-term-review.json",
+        "public_report_preserves_original_bytes": false
+      },
+      {
+        "role": "independent_numerical_checks",
+        "sha256": "870e8fa3c497e73fc58e357eb40d5c16fa1c71c1e4eb00a78d4d9ed6591d0df3",
+        "public_report_path": "raster-verification.json",
+        "public_report_preserves_original_bytes": true
+      }
+    ]
+  },
+  "geometry_review_path": "geometry-verification.json",
+  "source_manifest_path": "sources.json",
+  "evidence_index": {
+    "path": "evidence-index.json",
+    "sha256": "adc2c528043b90308500fdb3ca533e59eccc99374d89cbf59293002d3c840201"
+  }
+}

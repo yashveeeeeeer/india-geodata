@@ -1,0 +1,68 @@
+{
+  "edition_id": "historical-pc-eastern-uttaranchal-2004-research",
+  "release_tag": "historical-pc-eastern-panels-2026-11",
+  "scope": "Numerical nightlights panels only",
+  "identity_reference": 2004,
+  "state_code": "S28",
+  "seats": [
+    {
+      "pc_no": 3,
+      "pc_name": "Almora"
+    },
+    {
+      "pc_no": 4,
+      "pc_name": "Nainital"
+    }
+  ],
+  "fixed_boundary_series": true,
+  "geometry_distributed": false,
+  "boundary_download_available": false,
+  "boundary_source_terms_resolved": false,
+  "boundary_method": "Six Census 2011 district shells split by a registered interpretation of the 1981 Khatima edge; whole Bastiya retained. Approximate research geography.",
+  "prepared_geometry_sha256": "d26b5dede296ceadf1e8f7eed31a778a8887d42b7bed878ef10c4f5dfc5d850d",
+  "exported_geometry_sha256": "bf6b480062e89c2c25e2599c0e3f65442576bf078cdb2c273fad59d2571fbd60",
+  "prepared_and_exported_geometry_wkb_identical": true,
+  "export_metadata_change": "Review status updated after checks; geometry and numerical values unchanged.",
+  "geometry_wkb_sha256": {
+    "historical-pc-eastern-uttaranchal-2004-research:S28:3": "d11b37a832a6dbe9376ac2946925fb3aa47c0d91a8932574d8a681917a90f436",
+    "historical-pc-eastern-uttaranchal-2004-research:S28:4": "856848d3d2d62289352de48645f21337e04f5878bf1efee2c6ff165d2970d610"
+  },
+  "source_geometry": {
+    "SHRUG": "https://docs.devdatalab.org/SHRUG-Construction-Details/shrug-open-source-polygons/",
+    "historical_map_archive": "https://census.devdatalab.org/district-handbooks-archive/1981/?state=uttar-pradesh"
+  },
+  "source_map_note": "The archive supplies a map, not this prepared GIS geometry. Exact reconstruction requires locally acquired trace inputs; these are not distributed here.",
+  "source_terms": {
+    "SHRUG": "CC BY-NC-SA 4.0",
+    "EOG": "CC BY 4.0",
+    "Li": "CC BY 4.0",
+    "Chen_V2": "CC0 1.0",
+    "Census_trace": "Redistribution basis unresolved; trace and maps excluded. No new licence is granted."
+  },
+  "method_code_sha256": {
+    "package-local-research-nightlights.py": "c9fa7864c723c8550b212f5bdd6ae02d2358cbfd42672381a5e6f1bd890ced53",
+    "verify-research-nightlights.py": "3b5e130cc807f04899a0d3f2614b45a27ff01ccc89dc6f94cc3baa554bbddd90",
+    "verify-research-panel-inputs.py": "51c52414c875b40a0780aa93139d3bfb2d2caf85e37287cb5f8abd7b1cebe267"
+  },
+  "packaging_script_sha256": "28c478854bed0b696fb6f95c2df206bb95eb953b8b969c783b492792d2dd201b",
+  "annual_source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+  "monthly_source_sha256": {
+    "2026-01": "c8a2bcbda720bd19bfc991f2c03776debe2b4a2850d7281e7dd10ad658862c6f",
+    "2026-02": "6bdeaa568998248cce1bdeb2627e550391aeb89cee0ec2fdf3da4a78b188b69d",
+    "2026-03": "69ac9c2e590a7ff0e2b775c57dcb60344fe99f5a54a348eb1f06253654d9d182",
+    "2026-04": "dcc682d072acf239bdcf425158117a637028da85ab308b2def70efa02811f28d",
+    "2026-05": "6ce2221500b654971f38966a7f49bdec0076b799c8175b77b4bb587bd0027678",
+    "2026-06": "67bc30c7c315e17de1ebfe99b5a864b9542927d5643c0c5f6baf323285638881",
+    "2026-07": "2b0a7933c12512200f6bbfe6fcf397b77ccae54c342e61c9aebd1d45ca825f8f",
+    "2026-08": "6944ca7a0cc10f54533fa656bf38ba90baa2088d1c4bcd8be053a7bbc96384c8",
+    "2026-09": "0de4e5f500fc945e20a1193ba2675e700243e29319e34093e175ba6a4072bc85",
+    "2026-10": "a4cdc87d3a783abd443877611954e9be4a9627b2d9f62f446bb88c3c5a2f8a2d"
+  },
+  "limitations": [
+    "Not certified, surveyed or annually changing electoral boundaries.",
+    "Registration held-out RMSE 1.269 km and maximum 2.935 km measure point localization, not boundary accuracy.",
+    "Original DMSP satellite-year composites are separate; native and harmonized scales are not interchangeable.",
+    "Native VIIRS 2012 covers April through December. VIIRS 2026 covers January through October and is partial-year.",
+    "Harmonized DMSP-like data end in 2024; VIIRS-like data end in 2025. Missing 2025 DMSP-like values are intentional."
+  ]
+}

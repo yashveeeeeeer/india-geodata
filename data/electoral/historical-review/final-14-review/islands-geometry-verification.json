@@ -1,0 +1,183 @@
+{
+  "checked_on": "2026-11-29",
+  "checks_passed": true,
+  "decision": "ACCEPT AS DATED SRTM SOURCE-REFERENCE RESEARCH FOOTPRINT ONLY",
+  "accepted_scope": "dated_srtm_source_reference_research_footprint_only",
+  "candidate_sha256": "f71e00000333485225eb97bfe63738105ff4873e2df8938fb8bc4a92d15e8d36",
+  "historical_shoreline_certified": false,
+  "exact_2004_boundary_verified": false,
+  "current_shoreline_verified": false,
+  "all_islets_complete": false,
+  "seats": 2,
+  "component_counts": {
+    "U06": 24,
+    "U01": 201
+  },
+  "raw_ring_verification": {
+    "tiles": 19,
+    "records": 40,
+    "rings": 261,
+    "all_ring_boundaries_preserved": true,
+    "all_independent_tile_geometries_equal": true,
+    "records_with_nested_depth2_or_more": 0
+  },
+  "barren_verification": {
+    "source_hgt_member": "N12E093.hgt",
+    "hgt_sha256": "7494da660734a4d03d774dea07f8c0345c9802cb9915ed32fabf297df196f5f6",
+    "positive_component_cells": 942,
+    "filled_exterior_cells": 988,
+    "enclosed_nonpositive_cells": 46,
+    "four_eight_connectivity_same_filled_mask": true,
+    "independent_exterior_difference_m2": 0.0,
+    "old_swbd_area_km2": 41.07967822485141,
+    "positive_component_area_km2": 7.868145313804809,
+    "exterior_area_km2": 8.252358219624698,
+    "enclosed_nonpositive_area_km2": 0.38421290581988915,
+    "unchanged_all_other_swbd_components": true,
+    "comparison": {
+      "reference_area_km2": 8.24786447354461,
+      "candidate_area_km2": 8.252358219624698,
+      "iou": 0.9079244445463582,
+      "centroid_distance_m": 57.20526477471698,
+      "reference_to_candidate": {
+        "samples": 562,
+        "median_m": 40.623926420088765,
+        "p95_m": 129.21066710786332,
+        "maximum_m": 183.61812368901786
+      },
+      "candidate_to_reference": {
+        "samples": 702,
+        "median_m": 51.08256737857732,
+        "p95_m": 378.1249737118239,
+        "maximum_m": 584.7321221573088
+      },
+      "modern_reference_is_historical_truth": false
+    }
+  },
+  "source_dates_and_identity": {
+    "acquisition": {
+      "BeginningDateTime": "2000-02-11T00:00:00.000Z",
+      "EndingDateTime": "2000-02-21T23:59:59.000Z"
+    },
+    "production_date": "2012-12-06T17:32:20.000Z",
+    "version": {
+      "ShortName": "SRTMGL3S",
+      "Version": "003"
+    },
+    "mirror_zip_bytes": 26420,
+    "cmr_archive_size_mb": 0.0251961,
+    "authoritative_source_checksum_present": true,
+    "official_archive_sha256": "5f099d1bcf0e4c6726e04d929835e007b95c95e2957c5da4a011da1b42301890",
+    "mirror_archive_matches_official_checksum": true,
+    "checksum_source": "https://cmr.earthdata.nasa.gov/search/concepts/G2826340153-LPCLOUD.echo10",
+    "original_versus_fill_cells_identified": false
+  },
+  "geographic_scope": {
+    "named_andaman_modern_references_intersected": 81,
+    "lakshadweep_official_inhabited_point_controls_passed": 13,
+    "modern_andaman_small_features_under_1pct_coverage": 32,
+    "largest_such_modern_feature_km2": 0.32157003352371005,
+    "named_lakshadweep_modern_omissions": [
+      "Koomel Islet",
+      "Pitti Island",
+      "Peremul Par"
+    ],
+    "reverse_components_under_half_osm_coverage": [
+      {
+        "component": 150,
+        "area_km2": 0.13995085573142918,
+        "inside_geodoi_fraction": 0.0,
+        "inside_osm_fraction": 0.38984846777650217,
+        "distance_to_osm_m": 0.0,
+        "centroid_x": 506446.6053705831,
+        "centroid_y": 1461884.797557565
+      },
+      {
+        "component": 158,
+        "area_km2": 0.47787260645313057,
+        "inside_geodoi_fraction": 0.0,
+        "inside_osm_fraction": 0.0,
+        "distance_to_osm_m": 191.47886738234848,
+        "centroid_x": 491051.0442526365,
+        "centroid_y": 1493693.3298198294
+      },
+      {
+        "component": 164,
+        "area_km2": 0.20023229820394525,
+        "inside_geodoi_fraction": 0.0,
+        "inside_osm_fraction": 0.0,
+        "distance_to_osm_m": 524.4928727818203,
+        "centroid_x": 587031.6233658578,
+        "centroid_y": 757260.3392649903
+      },
+      {
+        "component": 173,
+        "area_km2": 0.15845909427347787,
+        "inside_geodoi_fraction": 0.19446942026991937,
+        "inside_osm_fraction": 0.11527801135910597,
+        "distance_to_osm_m": 0.0,
+        "centroid_x": 569782.8918120617,
+        "centroid_y": 826635.3358480693
+      }
+    ],
+    "reverse_weak_components_total_km2": 0.9765148546619828
+  },
+  "conditions": [
+    "Use a separate dated-source reference edition. Preserve the existing 2026 OSM boundary and nightlights URLs.",
+    "Keep exact 2004 shoreline, complete-islet inventory and territorial-water claims false. These are whole-UT seat identities using a mapped coastal reference footprint, with inland water retained.",
+    "SWBD targets February 2000 but permits older ancillary sources. The Barren V003 tile was produced in December 2012 and may contain later void fills; no per-cell original/fill source grid has been checked.",
+    "The Barren archive from Fasma matches the official NASA CMR ECHO10 SHA256 exactly. Retain mirror acquisition URL, official metadata URL, hash and product DOI.",
+    "Retain the northwest inlet discrepancy: reverse modern-boundary p95 about378m and maximum585m. Both official comparison atlases depict a2004-06 line yet disagree on that inlet, so they do not independently prove the inlet was the true2000coast.",
+    "Keep all forward omissions and reverse weak components in the limitations. Modern inventories are incomplete and shoreline definitions differ; their agreement does not certify every component.",
+    "No reference shoreline was fitted or copied. Keep source images and GeoDOI/NCSCM/OSM comparison coordinates outside the publication package unless separately cleared under their own terms.",
+    "Retain NASA/NGA/USGS attribution and product identifiers. USGS public-domain treatment does not grant rights to independent comparison maps.",
+    "Additional nightlights must use these exact reviewed geometries and pass independent numerical verification. This gate approves geometry scope, not uncomputed panel values."
+  ],
+  "primary_source_links": {
+    "official_barren_checksum": "https://cmr.earthdata.nasa.gov/search/concepts/G2826340153-LPCLOUD.echo10",
+    "barren_product": "https://doi.org/10.5067/MEaSUREs/SRTM/SRTMGL3S.003",
+    "swbd_description": "https://catalog.data.gov/dataset/srtm-water-body-data",
+    "usgs_reuse_policy": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+    "srtm_user_guide": "https://lpdaac.usgs.gov/documents/179/SRTM_User_Guide_V3.pdf"
+  },
+  "independent_evidence": [
+    {
+      "path": "peer-review.json",
+      "sha256": "52f66738bb1d15b91b3083f052337290fb62985f6988b3a709c4dde8eb636cc4"
+    },
+    {
+      "path": "independent-geometry-review.json",
+      "sha256": "00d01279a24e3f0d176d95c94949947e57d87f299227f00d3fa201dd5743fac4"
+    },
+    {
+      "path": "independent-geographic-review.json",
+      "sha256": "294adc08a8bfa1b6cdd9a905dda55daa5a2cd78a9080a6d59e60c9e7d8785067"
+    },
+    {
+      "path": "n12e093-official-cmr.xml",
+      "sha256": "948af6110256378a0c2f73af588c65f95a94d45b002bb90f8d8f475c64a705e4"
+    },
+    {
+      "path": "source-topology-and-selection-verification.json",
+      "sha256": "7a16073025aa5f200fd6c5c5055b97d8824f684db955a834ab4d33c7bfaaeeb5"
+    },
+    {
+      "path": "build-verification.json",
+      "sha256": "eec2635a3ded11f60dbcea399b69f0d85d1fcff0477734cbb0480109f1f3d160"
+    },
+    {
+      "path": "cached-extent-verification.json",
+      "sha256": "9a0735ba16ea95267dab1a195981cb8486190f0564e93b1f99a236f3479bf0fc"
+    },
+    {
+      "path": "build_island_cached_annual.py",
+      "sha256": "18a0b0c8334306d67f4e207de320bfa842a8a2c878c17aa5ded97956643e3248"
+    }
+  ],
+  "builds_or_publication_performed_by_reviewer": false,
+  "prepared_geometry_sha256": "4ed6c5af48ffc237e85e418fb67c4ce137ed1eb66a384569f15d77068c00ce0f",
+  "source_terms_resolved": true,
+  "annual_monthly_geometry_unchanged_from_candidate": true,
+  "territory_names_preserved": true,
+  "private_original_review_sha256": "5cc84408eccbe23fec2ee20b29ad049a580dd0e37fc1c17fd45d66180fa3674f"
+}

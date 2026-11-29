@@ -4710,5 +4710,765 @@
     "partial_year": true,
     "period_start": "2026-01-01",
     "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-delhi-whole-ac-proxy",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-delhi-whole-ac-proxy_dmsp.csv",
+    "bytes": 271826,
+    "sha256": "7ea61b88749d928b65b0373410302239d6ab1005d661ffc3c6c19bcaa9cc33c0",
+    "rows": 238,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_dmsp.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-delhi-whole-ac-proxy",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-delhi-whole-ac-proxy_dmsp.parquet",
+    "bytes": 35469,
+    "sha256": "d453a661e9c73e0fef31f8683c74a577253295e8bb1c1884ae1364b5e91864a6",
+    "rows": 238,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_dmsp.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-delhi-whole-ac-proxy",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs.csv",
+    "bytes": 110109,
+    "sha256": "7acb40419e2da9b972dc4319b7009175cbab2bb5e75911ca05faabba925515b1",
+    "rows": 98,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-delhi-whole-ac-proxy",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs.parquet",
+    "bytes": 33801,
+    "sha256": "69f14105380e53cd254b77879017fdbba29dc203c8ed81c6af9dcf4abd6b13f8",
+    "rows": 98,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-delhi-whole-ac-proxy",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-delhi-whole-ac-proxy_harmonized.csv",
+    "bytes": 290434,
+    "sha256": "b5b5d172db015196351670aa14aad60a8ba9ab65d60f1fad6a083aee70526c90",
+    "rows": 238,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_harmonized.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-delhi-whole-ac-proxy",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-delhi-whole-ac-proxy_harmonized.parquet",
+    "bytes": 46510,
+    "sha256": "5a79bfcfb2df881259fc98db2a3ab5dbab6dd9f1b76568452ab2a3748dfa2d24",
+    "rows": 238,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_harmonized.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-delhi-whole-ac-proxy",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs-monthly-2026.csv",
+    "bytes": 88875,
+    "sha256": "be68a75dd6b435245289a5caf2242b72a49d27b8e3721ad5a2ce2e736177db41",
+    "rows": 70,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs-monthly-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-delhi-whole-ac-proxy",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs-monthly-2026.parquet",
+    "bytes": 38073,
+    "sha256": "6083e04e3bfcbb61d7ba72d5aef6b9b915ab61692df4058e6c78148e4b5ec415",
+    "rows": 70,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs-monthly-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-delhi-whole-ac-proxy",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs-partial-2026.csv",
+    "bytes": 10139,
+    "sha256": "261f3640bd869bd9b5adad6839eec923d0cf4d7ded6cb0460228829702c536e1",
+    "rows": 7,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs-partial-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-delhi-whole-ac-proxy",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs-partial-2026.parquet",
+    "bytes": 35023,
+    "sha256": "16ee59bc7d3a79fa41b55248e2dcfda0b3786ff1823175b49abbe69aa858f31b",
+    "rows": 7,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs-partial-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-srtm-reference",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-islands-srtm-reference_dmsp.csv",
+    "bytes": 58048,
+    "sha256": "6c3f57676650fbf1a5a719762b42f1f76b316e853c4f7a100a305809bad2fd2c",
+    "rows": 68,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_dmsp.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-srtm-reference",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-islands-srtm-reference_dmsp.parquet",
+    "bytes": 25461,
+    "sha256": "223b23aa22d1c64c5a9b184ceac6e2acdee7b637d0da7d028363b5d42d59e2c0",
+    "rows": 68,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_dmsp.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-srtm-reference",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-islands-srtm-reference_viirs.csv",
+    "bytes": 23284,
+    "sha256": "7b448067e610f743eda6e6ba849e8b612adb476d3ed71738a0db2c2776842a2b",
+    "rows": 28,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-srtm-reference",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-islands-srtm-reference_viirs.parquet",
+    "bytes": 23415,
+    "sha256": "af091dd212028ea61a0e0082407b7180c7ac532e1d99c2876bf9876e67baf27c",
+    "rows": 28,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-srtm-reference",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-islands-srtm-reference_harmonized.csv",
+    "bytes": 63738,
+    "sha256": "abcfdf30262b9567947b8dea5cb7569b0c07e84c8c39f479b59adb7f93d30fe2",
+    "rows": 68,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_harmonized.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-srtm-reference",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-islands-srtm-reference_harmonized.parquet",
+    "bytes": 32006,
+    "sha256": "121d0c920db6f620176b08aae9d85f31d6cb7673be7e5f3b95338b7622025f91",
+    "rows": 68,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_harmonized.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-srtm-reference",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-islands-srtm-reference_viirs-monthly-2026.csv",
+    "bytes": 19813,
+    "sha256": "56217534fa54fcc14416a40321af55e6be526b5e27427222e9130dd6aefd16d6",
+    "rows": 20,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs-monthly-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-srtm-reference",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-islands-srtm-reference_viirs-monthly-2026.parquet",
+    "bytes": 27533,
+    "sha256": "5495416ca5b68e786dffd6eb7054fb02ace6f8bc946ed9771979fa7a7e1cf17a",
+    "rows": 20,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs-monthly-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-srtm-reference",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-islands-srtm-reference_viirs-partial-2026.csv",
+    "bytes": 2614,
+    "sha256": "2c3a5e5703165722f371507010ed4db7203a4179631a5f25a849a84c56d252fe",
+    "rows": 2,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs-partial-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-islands-srtm-reference",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-islands-srtm-reference_viirs-partial-2026.parquet",
+    "bytes": 26494,
+    "sha256": "8d9ad60246afedbfb5e2e0f72b270f4b1aec5324009c94f150f638504b4e55ff",
+    "rows": 2,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs-partial-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-puducherry-later-map-research",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-puducherry-later-map-research_dmsp.csv",
+    "bytes": 28507,
+    "sha256": "1df1d6c50dfeafb596f4e4e7874b53b2777be1ac27d366d1b8f17de344f9d7ef",
+    "rows": 34,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_dmsp.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-puducherry-later-map-research",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-puducherry-later-map-research_dmsp.parquet",
+    "bytes": 24017,
+    "sha256": "84669ded6be64961dbc93d3291fd9153eef8cbed0c54e64f906839dfe0a0b54f",
+    "rows": 34,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_dmsp.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-puducherry-later-map-research",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-puducherry-later-map-research_viirs.csv",
+    "bytes": 11430,
+    "sha256": "be33e3a6e1ed27c21226ba62f0dc31b2ecf6d7ced28b2ff5335bab88f98e3b93",
+    "rows": 14,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-puducherry-later-map-research",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-puducherry-later-map-research_viirs.parquet",
+    "bytes": 22458,
+    "sha256": "b614346ac061ba67b0eb786840f0eb4411578d7eace7b238b7c7fabd4be92b8d",
+    "rows": 14,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-puducherry-later-map-research",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-puducherry-later-map-research_harmonized.csv",
+    "bytes": 31362,
+    "sha256": "ae1b2eb6d037f38a1d2da5e41c55ad7793311bbb480e1c52fd16a30851e7a6e4",
+    "rows": 34,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_harmonized.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-puducherry-later-map-research",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-puducherry-later-map-research_harmonized.parquet",
+    "bytes": 29596,
+    "sha256": "8928d2f5e1b9102ce8851ef6f8f8c5839f2bb2482010dfc880f4ff9bdcad112b",
+    "rows": 34,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_harmonized.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-puducherry-later-map-research",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.csv",
+    "bytes": 9880,
+    "sha256": "26a174c10a8c58118e9d156516e91da0e9e35a854807aa7acf62a744cd2a4650",
+    "rows": 10,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-puducherry-later-map-research",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.parquet",
+    "bytes": 26429,
+    "sha256": "80f7c62b5e31eef559d64356cd056058f3f8ec69e1884b3fa42b09685758a526",
+    "rows": 10,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-puducherry-later-map-research",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.csv",
+    "bytes": 1512,
+    "sha256": "c879dc72ecae047377ab0c078cad5f0293e22742bd636f698417eb83155887ba",
+    "rows": 1,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-puducherry-later-map-research",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.parquet",
+    "bytes": 25930,
+    "sha256": "6a6e48a4818d39c775c38d7eec10332734434f6d6c774267fdfe90328693e937",
+    "rows": 1,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-jk-source-footprints",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-jk-source-footprints_dmsp.csv",
+    "bytes": 50595,
+    "sha256": "41e94219d7dbf5397386a818179959a541f36d40d62a6bfa3a7ebd89b39c979c",
+    "rows": 68,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/nightlights_historical-pc-jk-source-footprints_dmsp.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-jk-source-footprints",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-jk-source-footprints_dmsp.parquet",
+    "bytes": 26086,
+    "sha256": "d0e3d74430ff2f7ebfc30bd23422a4c1a2a34a72592bd0452f39fd565d1c42dd",
+    "rows": 68,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/nightlights_historical-pc-jk-source-footprints_dmsp.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-jk-source-footprints",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-jk-source-footprints_viirs.csv",
+    "bytes": 19991,
+    "sha256": "f9ee3c606a332f8c7a4e3976e0ad93dd5133f0f2ddcdcd75d2e47e61a80a3b7b",
+    "rows": 28,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/nightlights_historical-pc-jk-source-footprints_viirs.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-jk-source-footprints",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-jk-source-footprints_viirs.parquet",
+    "bytes": 23681,
+    "sha256": "4998bd3e76b59c6408cf3ab25a12b56dc5c5dec738074ab11ea1ae42e7538242",
+    "rows": 28,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/nightlights_historical-pc-jk-source-footprints_viirs.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-jk-source-footprints",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-jk-source-footprints_harmonized.csv",
+    "bytes": 56694,
+    "sha256": "f235ab9a2db87444e8763a369c1a6f725ac5952163093319e883c0b6c001ff7f",
+    "rows": 68,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/nightlights_historical-pc-jk-source-footprints_harmonized.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-jk-source-footprints",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-jk-source-footprints_harmonized.parquet",
+    "bytes": 32910,
+    "sha256": "8723a44f3f8fa1516dd4f2d3ec11a2fe2b14fba1197c2a638dbf9e8b918db7dc",
+    "rows": 68,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/nightlights_historical-pc-jk-source-footprints_harmonized.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-jk-source-footprints",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-jk-source-footprints_viirs-monthly-2026.csv",
+    "bytes": 17708,
+    "sha256": "042b0ed5d03a9135a4a068133e246a5cccaa8f9f6052445ada2909577917db34",
+    "rows": 20,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/nightlights_historical-pc-jk-source-footprints_viirs-monthly-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-jk-source-footprints",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-jk-source-footprints_viirs-monthly-2026.parquet",
+    "bytes": 28038,
+    "sha256": "212b78124047f85c2aa631729e2bf785da0613d8e90b0f4100612a9176b77b3a",
+    "rows": 20,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/nightlights_historical-pc-jk-source-footprints_viirs-monthly-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-jk-source-footprints",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-jk-source-footprints_viirs-partial-2026.csv",
+    "bytes": 2443,
+    "sha256": "9fa6272c739fd4d57d6543f4472a1eed24772a1545448bf2c6563cbf339ff586",
+    "rows": 2,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/nightlights_historical-pc-jk-source-footprints_viirs-partial-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-jk-source-footprints",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-jk-source-footprints_viirs-partial-2026.parquet",
+    "bytes": 26801,
+    "sha256": "8c8668d68da13330112273576373cebdc6bc12f4fb07133845223ebb2b374168",
+    "rows": 2,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jk-source-footprints-2026-11/nightlights_historical-pc-jk-source-footprints_viirs-partial-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-eastern-uttaranchal-2004-research",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_dmsp.csv",
+    "bytes": 41822,
+    "sha256": "3964c24f3d9369a75025a415db04dc6b0c24e80840fb477d5be5973cc73763d1",
+    "rows": 68,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-eastern-panels-2026-11/nightlights_historical-pc-eastern-uttaranchal-2004-research_dmsp.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-eastern-uttaranchal-2004-research",
+    "product": "dmsp",
+    "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_dmsp.parquet",
+    "bytes": 23588,
+    "sha256": "6f0606fc40e6bf2c6af4ac78f237b32b7f1353c3fa281da9cde30da203fae46c",
+    "rows": 68,
+    "years": [
+      1992,
+      2013
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-eastern-panels-2026-11/nightlights_historical-pc-eastern-uttaranchal-2004-research_dmsp.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-eastern-uttaranchal-2004-research",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs.csv",
+    "bytes": 16265,
+    "sha256": "58086847967aebb9b235b3fa07e8b809b655df1d8d83fb272bc48fa59bae5ef5",
+    "rows": 28,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-eastern-panels-2026-11/nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-eastern-uttaranchal-2004-research",
+    "product": "viirs",
+    "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs.parquet",
+    "bytes": 20959,
+    "sha256": "313508d35d0e8a2e8c4fd9e0d2dbc7814a978224ea414483de273fa7cbc567e2",
+    "rows": 28,
+    "years": [
+      2012,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-eastern-panels-2026-11/nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-eastern-uttaranchal-2004-research",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_harmonized.csv",
+    "bytes": 47782,
+    "sha256": "3fb28673be534add32be8e4de7b38d7590a15b59ce4d8371f97cdbc986f247c7",
+    "rows": 68,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-eastern-panels-2026-11/nightlights_historical-pc-eastern-uttaranchal-2004-research_harmonized.csv"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-eastern-uttaranchal-2004-research",
+    "product": "harmonized",
+    "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_harmonized.parquet",
+    "bytes": 30232,
+    "sha256": "f416fb62d8fa1d1ea0b3611961a12fcee8362caed57678c560d2dd197752e5f7",
+    "rows": 68,
+    "years": [
+      1992,
+      2025
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-eastern-panels-2026-11/nightlights_historical-pc-eastern-uttaranchal-2004-research_harmonized.parquet"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-eastern-uttaranchal-2004-research",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-monthly-2026.csv",
+    "bytes": 14892,
+    "sha256": "ef7bf741e2baa7b3049f92ef0e532871940b83172167914478d7465d3eac8a19",
+    "rows": 20,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-eastern-panels-2026-11/nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-monthly-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-eastern-uttaranchal-2004-research",
+    "product": "viirs-monthly-2026",
+    "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-monthly-2026.parquet",
+    "bytes": 25128,
+    "sha256": "f44afe0d4ff09523a6f541965310a5acf72a6869f46da46510907210d61c3346",
+    "rows": 20,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-eastern-panels-2026-11/nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-monthly-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-eastern-uttaranchal-2004-research",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-partial-2026.csv",
+    "bytes": 2066,
+    "sha256": "709d7ec0b0c51a240970c7101cbf087231304572a0256c7bd4cdc8586d6303eb",
+    "rows": 2,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-eastern-panels-2026-11/nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-partial-2026.csv",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
+  },
+  {
+    "geography": "pc",
+    "boundary_edition": "historical-pc-eastern-uttaranchal-2004-research",
+    "product": "viirs-partial-2026",
+    "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-partial-2026.parquet",
+    "bytes": 24049,
+    "sha256": "fe1cd7e44916ae8da01842297d9ed006b31bc86e7ddaa8a5b98e3337e13b954d",
+    "rows": 2,
+    "years": [
+      2026,
+      2026
+    ],
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-eastern-panels-2026-11/nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-partial-2026.parquet",
+    "partial_year": true,
+    "period_start": "2026-01-01",
+    "period_end": "2026-10-31"
   }
 ]

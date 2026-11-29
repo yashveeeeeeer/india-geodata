@@ -1,0 +1,53 @@
+{
+  "approval_status": "approved_for_public_research_packaging",
+  "approved_scope": "whole_AC_cartographic_sensitivity_proxy_with_statutory_splits_within_13_ACs_unresolved_and_three_failed_place_controls",
+  "edition_id": "historical-pc-delhi-whole-ac-proxy",
+  "prepared_geometry_sha256": "a6240922073945e8af10ea48b8dbbd7ace869f5637b88659c533b071353d2f59",
+  "geometry_review_sha256": "7b8c1ec658f7739eb249c6a16681aa87da547191bc9a2ba1d5943a9c47cc8409",
+  "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+  "evidence": [
+    {
+      "path": "boundary-independent-review.json",
+      "sha256": "8cb33ea646943e5f3eeffd6b414846ceb6fed2d3b451d98dc60cb04732ce70b3"
+    },
+    {
+      "path": "boundary-reproduction-verification.json",
+      "sha256": "3564a7111eeec556e296639995f1e02eae060ca3c3449b0edb1f7f257b92b6c3"
+    },
+    {
+      "path": "raster-verification.json",
+      "sha256": "1cefd148d04a3b9a6dad5a4c2599877120bd36064b134847c094ffa06dfecf59"
+    },
+    {
+      "path": "raster-verification-before-check-extension.json",
+      "sha256": "01fe0603ddaaed6b39e7f02a0fcde4106dcdeeec66837dd2bf4c4167a309cd77"
+    },
+    {
+      "path": "full-check-extension.json",
+      "sha256": "fdf1ef5b45d7534c2ba20157a14910375eccdba3a9f6409f2664651db4731f55"
+    },
+    {
+      "path": "source-terms-review.json",
+      "sha256": "b7f012900e6cc4d01e59136604953204df350835d7d54960592210dff307c3da"
+    }
+  ],
+  "license_scope": {
+    "boundary": "Corrected AC source: research use with credit to Sandip Sukhtankar and Manasa Patnam, with improvements shared. Empirical registration and whole-AC grouping are disclosed derivatives. No exact historical boundary claim.",
+    "nightlights": "Original EOG DMSP and VIIRS, Li DMSP-like and Chen VIIRS-like source-specific terms and attribution retained. These scales are not interchangeable.",
+    "reference_maps": "CSDS, ORGI Census, ECI and SOI retain their source-specific terms. Original map PDFs, images and map-trace vertices are not reproduced.",
+    "publication_basis": "Authorized research derivative under the corrected-AC author permission, after independent scope and numerical checks. Statutory splits within 13 ACs unresolved; all 70 AC polygons retained. Three failed place controls remain explicit; historical completion counts are unchanged.",
+    "grants_new_license": false,
+    "source_terms_resolved": true,
+    "source_terms_resolved_for_this_research_use": true,
+    "blanket_redistribution_license": false,
+    "original_maps_reproduced": false
+  },
+  "original_private_provenance": {
+    "geometry_review_sha256": "4f168abd0510fed30dac06b807cf1bd8522dd3e62cef38f2f6ad690d469d49ab",
+    "build_approval_sha256": "cf26ae9bbab05d59cbbc8fa03a17ed46d65948ba234100a12a4474464b69edfc",
+    "packaging_verification_sha256": "fd4c9263c9cc75ca5c21d28bf4be2c27c68c76adfa9939c1fdcd3c17ddc34dca",
+    "producer_verification_sha256": "14d85b6643352d9295877c9b7e08a7c3c90c8139ce391868bf6970914ac8b78f",
+    "original_ndmc_assessment_sha256": "a278ac2ddb9d55316b92a74ec6c852263b5b7892f7fb132a837455d5e686f415",
+    "role": "Historical private report hashes retained as original provenance. These do not assert that files with the same basename are included in this public package."
+  }
+}

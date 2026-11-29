@@ -1,0 +1,78 @@
+{
+  "status": "passed_for_panel_only_packaging",
+  "checked_on": "2026-11-29",
+  "edition_id": "historical-pc-eastern-uttaranchal-2004-research",
+  "geometry_distributed": false,
+  "rasters_recomputed": false,
+  "prepared_geometry_sha256": "d26b5dede296ceadf1e8f7eed31a778a8887d42b7bed878ef10c4f5dfc5d850d",
+  "exported_geometry_sha256": "bf6b480062e89c2c25e2599c0e3f65442576bf078cdb2c273fad59d2571fbd60",
+  "geometry_wkb_unchanged": true,
+  "geometry_review_sha256": "4e5c39a5fec398bbf801e8847fe9585f121176ce3795274b4c883586f906aec4",
+  "earlier_verification_sha256": "ec74c37502d2de2be66d0debeacf70e2fda19850c6d9c60ac51d1ecf4e8f7b0a",
+  "fresh_independent_raster_verification_sha256": "4cc847d1e2ac6536a1598ed126158c7de9902520460e4b2a7b054f40b16bc6fa",
+  "independent_method": "Separate raster windows, direct Shapely pixel-centre containment, full metric recomputation and stacked monthly temporal reduction; no production mask or aggregation functions imported.",
+  "annual_source_count": 115,
+  "independent_annual_polygon_checks": 230,
+  "independent_monthly_partial_checks": 22,
+  "all_252_audit_records_matched_to_exported_statistics": true,
+  "source_files_checked": 10,
+  "copied_files_checked": 10,
+  "csv_parquet_pairs_checked_before_and_after_copy": 5,
+  "all_columns_roundtrip_passed": true,
+  "public_geometry_columns_or_metadata": false,
+  "package_script_sha256": "28c478854bed0b696fb6f95c2df206bb95eb953b8b969c783b492792d2dd201b",
+  "scope": "Approximate fixed research geometry; kilometre-scale historical split uncertainty. Not certified, surveyed or annual geography.",
+  "source_terms_clearance_inferred_from_checks": false,
+  "files": [
+    {
+      "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_dmsp.csv",
+      "sha256": "3964c24f3d9369a75025a415db04dc6b0c24e80840fb477d5be5973cc73763d1",
+      "rows": 68
+    },
+    {
+      "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_dmsp.parquet",
+      "sha256": "6f0606fc40e6bf2c6af4ac78f237b32b7f1353c3fa281da9cde30da203fae46c",
+      "rows": 68
+    },
+    {
+      "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs.csv",
+      "sha256": "58086847967aebb9b235b3fa07e8b809b655df1d8d83fb272bc48fa59bae5ef5",
+      "rows": 28
+    },
+    {
+      "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs.parquet",
+      "sha256": "313508d35d0e8a2e8c4fd9e0d2dbc7814a978224ea414483de273fa7cbc567e2",
+      "rows": 28
+    },
+    {
+      "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_harmonized.csv",
+      "sha256": "3fb28673be534add32be8e4de7b38d7590a15b59ce4d8371f97cdbc986f247c7",
+      "rows": 68
+    },
+    {
+      "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_harmonized.parquet",
+      "sha256": "f416fb62d8fa1d1ea0b3611961a12fcee8362caed57678c560d2dd197752e5f7",
+      "rows": 68
+    },
+    {
+      "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-monthly-2026.csv",
+      "sha256": "ef7bf741e2baa7b3049f92ef0e532871940b83172167914478d7465d3eac8a19",
+      "rows": 20
+    },
+    {
+      "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-monthly-2026.parquet",
+      "sha256": "f44afe0d4ff09523a6f541965310a5acf72a6869f46da46510907210d61c3346",
+      "rows": 20
+    },
+    {
+      "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-partial-2026.csv",
+      "sha256": "709d7ec0b0c51a240970c7101cbf087231304572a0256c7bd4cdc8586d6303eb",
+      "rows": 2
+    },
+    {
+      "file": "nightlights_historical-pc-eastern-uttaranchal-2004-research_viirs-partial-2026.parquet",
+      "sha256": "fe1cd7e44916ae8da01842297d9ed006b31bc86e7ddaa8a5b98e3337e13b954d",
+      "rows": 2
+    }
+  ]
+}

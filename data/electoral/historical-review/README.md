@@ -2,7 +2,7 @@
 
 Checked 29 November 2026. Original archives and previously shared download URLs are unchanged.
 
-**Latest status:** [529 research seat identities and 14 historical gaps](source-verification-2026-11-29/README.md). The latest review adds coarse Outer/East Delhi and Jammu footprints with checked nightlights. Earlier snapshots remain for reproducibility; identity coverage is not boundary accuracy.
+**Latest status:** [Review of the remaining 14 identities](final-14-review/README.md). Ten now have separate research footprint downloads; Almora and Nainital have statistics only. Tehri Garhwal and Garhwal remain incomplete. The earlier 529-identity series and all existing URLs are unchanged. New alternatives retain unresolved historical limits; identity coverage is not boundary accuracy.
 
 | Archive | Existing geographic alternative | Finding |
 |---|---|---|
@@ -18,7 +18,7 @@ The corrected AC alternative also has positional limitations: state-union inters
 
 ## Remaining work
 
-The [baseline gap list](pc-reconstruction-gaps.csv) contains 31 seats. It is a historical audit snapshot. Use the [latest seat-level status](source-verification-2026-11-29/status.csv) for subsequent additions, local-only files and unresolved coverage.
+The [baseline gap list](pc-reconstruction-gaps.csv) contains 31 seats. It is a historical audit snapshot. Use the [latest seat-level status](final-14-review/seat-assessment.csv) for subsequent additions, statistics-only files and unresolved coverage.
 
 - For states with compatible corrected ACs, establish the period-specific AC-to-PC composition in the applicable order, check every numbered member and name, then dissolve those existing polygons. Do not trust the source parent-PC field. Validate unique seat counts, the complete AC partition, geometry validity, union equality, overlap and independent placement before adding a new edition.
 - J&K's corrected source has 76 of the 87 numbered seats; 74 and 78-87 are absent. Earlier hill geometry is also missing: pre-2000 Uttar Pradesh PCs 1-4 and 85 cannot be reconstructed from Uttarakhand's later 70-seat map. Resolve those source/framework gaps before claiming complete coverage.
@@ -27,7 +27,7 @@ The [baseline gap list](pc-reconstruction-gaps.csv) contains 31 seats. It is a h
 
 ## Nightlights and reproducibility
 
-[Choose a boundary and product](https://yashveeeeeeer.github.io/india-geodata/nightlights/). All 210 earlier data files retain their URLs and checksums. The two additional PC editions have native DMSP, native annual VIIRS, both harmonization methods in separate columns, monthly VIIRS 2026 and January-October 2026 partial-year VIIRS, in CSV and Parquet. The historical boundary stays fixed across the raster years; this is not an election-year boundary panel.
+[Choose a boundary and product](https://yashveeeeeeer.github.io/india-geodata/nightlights/). Earlier data files retain their URLs and checksums. Each usable PC edition has native DMSP, native annual VIIRS, both harmonization methods in separate columns, monthly VIIRS 2026 and January-October 2026 partial-year VIIRS, in CSV and Parquet. The historical boundary stays fixed across the raster years; this is not an election-year boundary panel.
 
 The additional 348 boundary records contain 189 distinct geometries. Every polygon was checked against the union of its recorded AC members. Statistics are computed once per distinct geometry and reused for the 159 identical geometries shared between editions. The build reuses all 115 verified annual India crops and the ten existing monthly inputs. See [the incremental method and commands](../../remote-sensing/nightlights-boundaries/HISTORICAL.md).
 

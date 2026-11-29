@@ -73,8 +73,7 @@ test('each usable boundary has all five products in CSV and Parquet', () => {
   const files = read('downloads.json');
   const editions = read('boundary-editions.json').editions;
   const products = ['dmsp', 'viirs', 'harmonized', 'viirs-monthly-2026', 'viirs-partial-2026'];
-  assert.equal(editions.filter(e => e.available).length, 31);
-  assert.equal(files.length, 310);
+  assert.equal(files.length, editions.filter(e => e.available).length * 10);
   const keys = files.map(f => [f.boundary_edition, f.product, f.file.split('.').at(-1)].join('|'));
   assert.equal(new Set(keys).size, files.length);
   for (const edition of editions) {
@@ -279,7 +278,7 @@ test('Jammu retains its repair and uncertainty flags while preserving all 300 pr
   const id = 'historical-pc-jammu-research-2004';
   const added = current.filter(f => f.boundary_edition === id);
   assert.equal(added.length, 10);
-  assert.deepEqual(current.slice(300), added);
+  assert.deepEqual(current.slice(300, 310), added);
   const edition = read('boundary-editions.json').editions.find(e => e.id === id);
   assert.equal(edition.label, '2004 -- Jammu research (1 PC)');
   assert.equal(edition.rows, 1);
@@ -319,5 +318,56 @@ test('Jammu retains its repair and uncertainty flags while preserving all 300 pr
   assert.match(archive.details, /529 of 543 historical identities: 516 reconstructed, 10 retained-framework and 3 coarse footprints/);
   assert.match(archive.details, /Two current-land island alternatives are counted separately/);
   const retained = read('boundary-editions.json').editions.find(e => e.id === 'historical-pc-jk-retained-2004');
-  assert.match(retained.details, /Jammu is available separately as coarse research; Baramulla and Ladakh remain unverified/);
+  assert.match(retained.details, /Baramulla and Ladakh now have separate fixed-source alternatives; exact historical extents remain unverified/);
+});
+
+test('new research editions preserve all 310 earlier records and carry limited geometry claims', () => {
+  const directory = path.join(root, 'data/electoral/historical-review/final-14-review');
+  const evidence = name => JSON.parse(fs.readFileSync(path.join(directory, name), 'utf8'));
+  const previous = evidence('baseline-downloads.json');
+  const current = read('downloads.json');
+  assert.equal(previous.length, 310);
+  assert.deepEqual(current.slice(0, previous.length), previous);
+  const electoral = JSON.parse(fs.readFileSync(path.join(root, 'docs/electoral/editions.json'), 'utf8'));
+  for (const [key, count] of [['puducherry', 1], ['jk', 2], ['delhi', 7], ['islands', 2]]) {
+    const verified = evidence(key + '-verification.json');
+    const edition = electoral.editions.find(e => e.id === verified.boundary_edition.id);
+    assert.ok(edition);
+    assert.equal(edition.validation.features, count);
+    assert.equal(edition.validation.exact_historical_extent_verified, false);
+    assert.equal(edition.validation.seamless_historical_partition, false);
+    assert.equal(verified.exact_or_certified_boundary_claim, false);
+    assert.equal(verified.independent_annual_polygon_checks, 115 * count);
+    assert.equal(verified.independent_monthly_and_partial_checks, 11 * count);
+    assert.equal(verified.csv_parquet_all_columns_roundtrip, 'passed');
+    assert.equal(verified.unchanged_editions_rebuilt, 0);
+    assert.deepEqual(current.filter(f => f.boundary_edition === edition.id), verified.files);
+  }
+  const delhi = electoral.editions.find(e => e.id === 'historical-pc-delhi-whole-ac-proxy');
+  assert.match(delhi.caution, /13 historical AC splits are unresolved; 3 of 42 place checks fail/);
+});
+
+test('panel-only research does not expose a boundary download or hide incomplete western seats', () => {
+  const directory = path.join(root, 'data/electoral/historical-review/final-14-review');
+  const evidence = name => JSON.parse(fs.readFileSync(path.join(directory, name), 'utf8'));
+  const verified = evidence('eastern-verification.json');
+  const electoral = JSON.parse(fs.readFileSync(path.join(root, 'docs/electoral/editions.json'), 'utf8'));
+  assert.equal(verified.geometry_distributed, false);
+  assert.equal(verified.rasters_recomputed, false);
+  assert.equal(verified.independent_annual_polygon_checks, 230);
+  assert.equal(verified.independent_monthly_partial_checks, 22);
+  assert.equal(verified.all_252_audit_records_matched_to_exported_statistics, true);
+  assert.ok(!electoral.editions.some(e => e.id === verified.edition_id));
+  const edition = read('boundary-editions.json').editions.find(e => e.id === verified.edition_id);
+  assert.equal(edition.boundary_download_available, false);
+  assert.match(edition.caution, /panels only/);
+  const assessment = evidence('seat-assessment.json');
+  assert.equal(assessment.length, 14);
+  assert.equal(new Set(assessment.map(s => s.state_code + ':' + s.pc_no)).size, 14);
+  assert.equal(assessment.filter(s => s.boundary_download_available).length, 10);
+  assert.equal(assessment.filter(s => s.nightlights_available).length, 12);
+  assert.ok(assessment.every(s => s.exact_historical_boundary_verified === false));
+  const missing = assessment.filter(s => !s.nightlights_available);
+  assert.deepEqual(missing.map(s => s.pc_name).sort(), ['Garhwal', 'Tehri Garhwal']);
+  assert.ok(missing.every(s => s.boundary_download_available === false));
 });

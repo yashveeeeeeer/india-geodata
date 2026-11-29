@@ -1,0 +1,387 @@
+{
+  "code_sha256": "ea5993fda7d901395a079d05b95ca3f874e65b6cdd9457e377660f0ea0c7a692",
+  "index_sha256": "04037ca8925184c7153025cf54d343259e164214bc327de9948025fd8c19c4bf",
+  "checked_at_utc": "2026-11-29T06:19:11.761375+00:00",
+  "files": 42,
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "file": "N12E093-fasma.SRTMGL3S.hgt.zip.receipt.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/N12E093-fasma.SRTMGL3S.hgt.zip.receipt.json",
+      "bytes": 863,
+      "sha256": "a6aeefe6fddf7ddd93f02c556861befbbe064a1a9efacd7343c3ec67138b8f1a",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:08.404682+00:00"
+    },
+    {
+      "file": "README.md",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/README.md",
+      "bytes": 3500,
+      "sha256": "d23c74bee3b6feee2e4ba72e35e73261750f9eac53b3988adf6c22fd944a54f8",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:10.663578+00:00"
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/SHA256SUMS.txt",
+      "bytes": 4269,
+      "sha256": "8766dee636a7807efb5837a1a905a285a30ee4d552a781a816e247ed093da146",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:11.130741+00:00"
+    },
+    {
+      "file": "SOURCE_TERMS.md",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/SOURCE_TERMS.md",
+      "bytes": 1452,
+      "sha256": "589c4c69ffaa4a53febd3f1a649e23d08f3c7329f2979beaaf3c9c608f179cb6",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:11.262585+00:00"
+    },
+    {
+      "file": "barren-geographic-comparison.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/barren-geographic-comparison.json",
+      "bytes": 816,
+      "sha256": "b4ac6cc7b14a801b541ddf66e116b029fe113a2ed45dbd58d461999ade3170ff",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:06.749072+00:00"
+    },
+    {
+      "file": "boundary-downloads.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/boundary-downloads.json",
+      "bytes": 665,
+      "sha256": "c02c12e02dbd2f59008ef03e737704ec8a59fe9c6f9aab7819ba2376e80c4da9",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:06.750086+00:00"
+    },
+    {
+      "file": "build-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/build-verification.json",
+      "bytes": 5374,
+      "sha256": "eec2635a3ded11f60dbcea399b69f0d85d1fcff0477734cbb0480109f1f3d160",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:06.727820+00:00"
+    },
+    {
+      "file": "build_island_cached_annual.py",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/build_island_cached_annual.py",
+      "bytes": 3458,
+      "sha256": "18a0b0c8334306d67f4e207de320bfa842a8a2c878c17aa5ded97956643e3248",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:06.725821+00:00"
+    },
+    {
+      "file": "cached-extent-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/cached-extent-verification.json",
+      "bytes": 76680,
+      "sha256": "9a0735ba16ea95267dab1a195981cb8486190f0564e93b1f99a236f3479bf0fc",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:07.252625+00:00"
+    },
+    {
+      "file": "downloads.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/downloads.json",
+      "bytes": 6032,
+      "sha256": "731d4e97c102506f93633446d3d87c10975af7a5e669fe0a45d60f3f29d6128c",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:07.187211+00:00"
+    },
+    {
+      "file": "finalize_release_evidence.py",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/finalize_release_evidence.py",
+      "bytes": 6981,
+      "sha256": "807b539d2b038df88cacf825877935682f6e26fb07b3f28d2f6b91d66a9aa546",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:07.227648+00:00"
+    },
+    {
+      "file": "geographic-review.md",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/geographic-review.md",
+      "bytes": 8554,
+      "sha256": "2d656752bf5abc8c47d04821f51e80f002b03563d0bdcae71b8fa88559c6b185",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:07.255862+00:00"
+    },
+    {
+      "file": "geographic_recheck.py",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/geographic_recheck.py",
+      "bytes": 4029,
+      "sha256": "25cc5e28ea02213eca58af8160b9d6bec3894e2a313ebd709ff0a8c680babd7f",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:07.665423+00:00"
+    },
+    {
+      "file": "geometry-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/geometry-verification.json",
+      "bytes": 8331,
+      "sha256": "d7fedef3a008d2c8e8f0b002dfd9098e2367d29772d739d75a6ef2b13bf3b443",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:07.687463+00:00"
+    },
+    {
+      "file": "historical-pc-islands-srtm-reference.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/historical-pc-islands-srtm-reference.geojson",
+      "bytes": 2624988,
+      "sha256": "aef69d766742f27eced6251629e91a82ceccd800d0103b146a287912c4fdda27",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:07.897414+00:00"
+    },
+    {
+      "file": "historical-pc-islands-srtm-reference.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/historical-pc-islands-srtm-reference.parquet",
+      "bytes": 800697,
+      "sha256": "4ed6c5af48ffc237e85e418fb67c4ce137ed1eb66a384569f15d77068c00ce0f",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:07.962876+00:00"
+    },
+    {
+      "file": "independent-geographic-review.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/independent-geographic-review.json",
+      "bytes": 16299,
+      "sha256": "294adc08a8bfa1b6cdd9a905dda55daa5a2cd78a9080a6d59e60c9e7d8785067",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:08.152914+00:00"
+    },
+    {
+      "file": "independent-geometry-review.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/independent-geometry-review.json",
+      "bytes": 15844,
+      "sha256": "00d01279a24e3f0d176d95c94949947e57d87f299227f00d3fa201dd5743fac4",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:08.176796+00:00"
+    },
+    {
+      "file": "islands-srtm-reproduction-inputs.zip",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/islands-srtm-reproduction-inputs.zip",
+      "bytes": 591616,
+      "sha256": "0599c46d3f4f5d2f764a1e07bd95d029582ed244f761516ad5c3d8ef90ad9139",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:08.469173+00:00"
+    },
+    {
+      "file": "n12e093-official-cmr.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/n12e093-official-cmr.json",
+      "bytes": 2713,
+      "sha256": "88968707ed804d5ba5a1e2ad324371963fa56ce89e81c4195128e919d7e7d658",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:08.671505+00:00"
+    },
+    {
+      "file": "n12e093-official-cmr.xml",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/n12e093-official-cmr.xml",
+      "bytes": 4368,
+      "sha256": "948af6110256378a0c2f73af588c65f95a94d45b002bb90f8d8f475c64a705e4",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:08.679544+00:00"
+    },
+    {
+      "file": "nightlights-build-metadata.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights-build-metadata.json",
+      "bytes": 986,
+      "sha256": "0d1d937f0f362174a8d2e6dc4962ca533072b3eeabaae6a46960fd645f0932df",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:08.910890+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-islands-srtm-reference_dmsp.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_dmsp.csv",
+      "bytes": 58048,
+      "sha256": "6c3f57676650fbf1a5a719762b42f1f76b316e853c4f7a100a305809bad2fd2c",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:08.984792+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-islands-srtm-reference_dmsp.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_dmsp.parquet",
+      "bytes": 25461,
+      "sha256": "223b23aa22d1c64c5a9b184ceac6e2acdee7b637d0da7d028363b5d42d59e2c0",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:09.148553+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-islands-srtm-reference_harmonized.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_harmonized.csv",
+      "bytes": 63738,
+      "sha256": "abcfdf30262b9567947b8dea5cb7569b0c07e84c8c39f479b59adb7f93d30fe2",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:09.247353+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-islands-srtm-reference_harmonized.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_harmonized.parquet",
+      "bytes": 32006,
+      "sha256": "121d0c920db6f620176b08aae9d85f31d6cb7673be7e5f3b95338b7622025f91",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:09.408804+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-islands-srtm-reference_viirs-monthly-2026.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs-monthly-2026.csv",
+      "bytes": 19813,
+      "sha256": "56217534fa54fcc14416a40321af55e6be526b5e27427222e9130dd6aefd16d6",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:09.509825+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-islands-srtm-reference_viirs-monthly-2026.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs-monthly-2026.parquet",
+      "bytes": 27533,
+      "sha256": "5495416ca5b68e786dffd6eb7054fb02ace6f8bc946ed9771979fa7a7e1cf17a",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:09.641491+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-islands-srtm-reference_viirs-partial-2026.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs-partial-2026.csv",
+      "bytes": 2614,
+      "sha256": "2c3a5e5703165722f371507010ed4db7203a4179631a5f25a849a84c56d252fe",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:09.728387+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-islands-srtm-reference_viirs-partial-2026.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs-partial-2026.parquet",
+      "bytes": 26494,
+      "sha256": "8d9ad60246afedbfb5e2e0f72b270f4b1aec5324009c94f150f638504b4e55ff",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:09.886544+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-islands-srtm-reference_viirs.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs.csv",
+      "bytes": 23284,
+      "sha256": "7b448067e610f743eda6e6ba849e8b612adb476d3ed71738a0db2c2776842a2b",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:09.986703+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-islands-srtm-reference_viirs.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/nightlights_historical-pc-islands-srtm-reference_viirs.parquet",
+      "bytes": 23415,
+      "sha256": "af091dd212028ea61a0e0082407b7180c7ac532e1d99c2876bf9876e67baf27c",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:10.126952+00:00"
+    },
+    {
+      "file": "official-cmr-checksum-search.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/official-cmr-checksum-search.json",
+      "bytes": 1241,
+      "sha256": "214b5cc24394b6cbba8d2a122d96c3c8d501c62d97c65a3b4fcc5fe431998d84",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:10.195555+00:00"
+    },
+    {
+      "file": "peer-review.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/peer-review.json",
+      "bytes": 7675,
+      "sha256": "52f66738bb1d15b91b3083f052337290fb62985f6988b3a709c4dde8eb636cc4",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:10.350156+00:00"
+    },
+    {
+      "file": "public-code-reproduction.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/public-code-reproduction.json",
+      "bytes": 1171,
+      "sha256": "8c831afcd0d373ff8272edd15b5e09e4cdd2459ae0970ce8787b358fbf008a05",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:10.437358+00:00"
+    },
+    {
+      "file": "raster-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/raster-verification.json",
+      "bytes": 86703,
+      "sha256": "fe277c8bae87fbd2cdc144cf7efa1d0ff477fb34697e973cc57bf868840c6a9b",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:10.662581+00:00"
+    },
+    {
+      "file": "research-scope-approval.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/research-scope-approval.json",
+      "bytes": 2321,
+      "sha256": "55bdae47b7bf5a57bdfb6a328a61f5dafc853ed803edf2b3efde90cb3b06fad1",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:10.806263+00:00"
+    },
+    {
+      "file": "review.py",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/review.py",
+      "bytes": 9765,
+      "sha256": "a50ad801f2fde2f325261cbae76313ccc11e1b5b701d4116bbbaed2fe5c9facd",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:10.908807+00:00"
+    },
+    {
+      "file": "source-topology-and-selection-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/source-topology-and-selection-verification.json",
+      "bytes": 100161,
+      "sha256": "7a16073025aa5f200fd6c5c5055b97d8824f684db955a834ab4d33c7bfaaeeb5",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:11.225305+00:00"
+    },
+    {
+      "file": "sources.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/sources.json",
+      "bytes": 54024,
+      "sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:11.381506+00:00"
+    },
+    {
+      "file": "swbd-acquisition.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/swbd-acquisition.json",
+      "bytes": 3987,
+      "sha256": "4de43d3f01f1505814aae2dd444ef3e67a3715a2eb1d44aeda948aa875579c1f",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:11.582922+00:00"
+    },
+    {
+      "file": "verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-islands-srtm-2026-11/verification.json",
+      "bytes": 129827,
+      "sha256": "0f39f2ce7aac59f2a3c819b8008ce9b1dfebc711c1040e9f5d67c0a7db1e7bc6",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:11.751377+00:00"
+    }
+  ]
+}

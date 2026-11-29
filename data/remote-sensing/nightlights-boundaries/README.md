@@ -4,7 +4,9 @@ Panel data are aggregated from source raster pixels inside fixed boundary editio
 
 The [edition and 2026 extension](EXTENDED.md) covers 20 electoral editions plus Census 2011 districts. It documents the monthly calculation, source differences and reproducible commands. The original annual files below remain unchanged.
 
-The [historical PC addition](HISTORICAL.md) brings this to 22 electoral editions plus districts. It reuses two existing reorganisation boundary files and preserves all earlier downloads.
+The [historical PC additions](HISTORICAL.md) reuse existing reorganisation boundaries and separately reviewed research versions. The version selector lists current coverage; earlier download URLs are preserved.
+
+The [remaining-14 review](../../electoral/historical-review/final-14-review/) adds separate source-footprint, cartographic and island-reference editions, plus Almora/Nainital statistics without a hosted boundary. Tehri Garhwal and Garhwal remain incomplete. These additions do not establish exact historical boundaries.
 
 ## Products
 
