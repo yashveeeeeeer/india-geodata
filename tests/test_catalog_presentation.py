@@ -1,8 +1,10 @@
 import hashlib
+import importlib.util
 import json
 from pathlib import Path
 import subprocess
 import unittest
+from unittest.mock import patch
 import zipfile
 
 import yaml
@@ -11,6 +13,18 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class CatalogueTests(unittest.TestCase):
+    def test_pmgsy_downloads_survive_without_release_api_access(self):
+        spec = importlib.util.spec_from_file_location('catalog', ROOT/'scripts/generate-catalog.py')
+        catalog_module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(catalog_module)
+        metadata = ROOT/'data/infrastructure/pmgsy-roads/metadata.json'
+        with patch.object(catalog_module, 'fetch_release_assets', side_effect=AssertionError('Release API unavailable')):
+            generated = catalog_module.process_metadata_file(str(metadata), str(ROOT))
+        catalog = yaml.safe_load((ROOT/'docs/_data/catalog.yml').read_text(encoding='utf-8'))
+        expected = next(item for item in catalog if item['name'] == 'infra-pmgsy-roads')
+        self.assertEqual(len(generated['files']), 24)
+        self.assertEqual(generated['files'], expected['files'])
+
     def test_subjects_and_metadata_stay_consistent(self):
         catalog = yaml.safe_load((ROOT/'docs/_data/catalog.yml').read_text(encoding='utf-8'))
         subjects = json.loads((ROOT/'docs/_data/subjects.json').read_text())
