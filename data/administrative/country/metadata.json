@@ -1,7 +1,7 @@
 {
   "name": "admin-country",
   "title": "India Country Boundary",
-  "description": "National boundary polygon of India including composite, SOI, and OSM variants plus disputed territory boundaries. From DataMeet.",
+  "description": "Country outline variants from DataMeet. The SOI variant includes the mainland and island groups. A separate partial northern file is retained as an archive.",
   "category": "administrative",
   "level": "country",
   "coverage": {
@@ -29,5 +29,78 @@
     "repo_files": true,
     "release_tag": null
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2024-08-15",
+  "guide_url": "/country-boundaries/",
+  "guide_label": "Choose country outline",
+  "checked_on": "2026-11-29",
+  "files": [
+    {
+      "filename": "india-soi.geojson",
+      "format": "geojson",
+      "storage": "repo",
+      "size": "11.76 MB",
+      "label": "SOI variant -- full national outline",
+      "description": "Includes mainland, Lakshadweep and Andaman and Nicobar.",
+      "sha256": "51ae628d2253b9977d4d9dc1123254721074201e64485972dd4beb5621d01182"
+    },
+    {
+      "filename": "india-composite.geojson",
+      "format": "geojson",
+      "storage": "repo",
+      "size": "10.26 MB",
+      "label": "Composite variant",
+      "description": "Mainland and Andaman and Nicobar; the Kavaratti reference point is absent.",
+      "sha256": "af3ef680ec9194c1c0b1ff166280d7c4ecd2a1305f9e6e770ef615eb2d218488"
+    },
+    {
+      "filename": "india-osm.geojson",
+      "format": "geojson",
+      "storage": "repo",
+      "size": "6.34 MB",
+      "label": "OSM variant",
+      "description": "Includes mainland, Lakshadweep and Andaman and Nicobar; source variant, not an official boundary.",
+      "sha256": "a33f5965fe26063a94e9bc710c2b3c043d7daf1d40767837e4e4d55170a2beeb"
+    },
+    {
+      "filename": "india-land-simplified.geojson",
+      "format": "geojson",
+      "storage": "repo",
+      "size": "0.04 MB",
+      "label": "Partial northern geometry -- archive",
+      "description": "Covers only part of northern India. Not a national outline or a whole-India clipping mask.",
+      "sha256": "ac80163c3616b9056b8012747802aed9fd88cfe7ed3755b8a83855c5cc8ed14f"
+    },
+    {
+      "filename": "disputed/india-disputed-lsib.geojson",
+      "format": "geojson",
+      "storage": "repo",
+      "size": "647.5 KB",
+      "description": "Disputed/claimed territory source geometry; not a complete India boundary."
+    },
+    {
+      "filename": "disputed/pok-alhasan.geojson",
+      "format": "geojson",
+      "storage": "repo",
+      "size": "72.5 KB",
+      "description": "Disputed/claimed territory source geometry; not a complete India boundary."
+    },
+    {
+      "filename": "disputed/pok-districts-alhasan.geojson",
+      "format": "geojson",
+      "storage": "repo",
+      "size": "141.6 KB",
+      "description": "Disputed/claimed territory source geometry; not a complete India boundary."
+    },
+    {
+      "filename": "disputed/shaksgam-ne.geojson",
+      "format": "geojson",
+      "storage": "repo",
+      "size": "6.5 KB",
+      "description": "Disputed/claimed territory source geometry; not a complete India boundary."
+    }
+  ],
+  "coverage_notes": {
+    "india-land-simplified.geojson": "Covers only part of northern India. Not a national outline or a whole-India clipping mask.",
+    "india-composite.geojson": "Mainland and Andaman and Nicobar; the Kavaratti reference point is absent."
+  }
 }

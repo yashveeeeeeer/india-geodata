@@ -77,8 +77,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/blocks
 - name: admin-country
   title: India Country Boundary
-  description: National boundary polygon of India including composite, SOI, and OSM
-    variants plus disputed territory boundaries. From DataMeet.
+  description: Country outline variants from DataMeet. The SOI variant includes the
+    mainland and island groups. A separate partial northern file is retained as an
+    archive.
   category: administrative
   level: country
   formats:
@@ -87,56 +88,82 @@
   storage: repo
   release_tag: null
   url: data/administrative/country
-  last_updated: "2024-08-15"
+  guide_url: /country-boundaries/
+  guide_label: Choose country outline
   sources:
   - name: DataMeet
     url: https://github.com/datameet/maps
     authority: DataMeet Community
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: 0
+  last_updated: '2024-08-15'
+  checked_on: '2026-11-29'
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
-  - name: india-composite.geojson
-    format: geojson
-    size: 10.3 MB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/india-composite.geojson
-  - name: india-land-simplified.geojson
-    format: geojson
-    size: 44 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/india-land-simplified.geojson
-  - name: india-osm.geojson
-    format: geojson
-    size: 6.3 MB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/india-osm.geojson
   - name: india-soi.geojson
     format: geojson
-    size: 11.8 MB
+    size: 11.76 MB
     storage: repo
+    description: Includes mainland, Lakshadweep and Andaman and Nicobar.
+    label: SOI variant -- full national outline
+    sha256: 51ae628d2253b9977d4d9dc1123254721074201e64485972dd4beb5621d01182
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/india-soi.geojson
+  - name: india-composite.geojson
+    format: geojson
+    size: 10.26 MB
+    storage: repo
+    description: Mainland and Andaman and Nicobar; the Kavaratti reference point is
+      absent.
+    label: Composite variant
+    sha256: af3ef680ec9194c1c0b1ff166280d7c4ecd2a1305f9e6e770ef615eb2d218488
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/india-composite.geojson
+  - name: india-osm.geojson
+    format: geojson
+    size: 6.34 MB
+    storage: repo
+    description: Includes mainland, Lakshadweep and Andaman and Nicobar; source variant,
+      not an official boundary.
+    label: OSM variant
+    sha256: a33f5965fe26063a94e9bc710c2b3c043d7daf1d40767837e4e4d55170a2beeb
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/india-osm.geojson
+  - name: india-land-simplified.geojson
+    format: geojson
+    size: 0.04 MB
+    storage: repo
+    description: Covers only part of northern India. Not a national outline or a whole-India
+      clipping mask.
+    label: Partial northern geometry -- archive
+    sha256: ac80163c3616b9056b8012747802aed9fd88cfe7ed3755b8a83855c5cc8ed14f
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/india-land-simplified.geojson
   - name: disputed/india-disputed-lsib.geojson
     format: geojson
-    size: 648 KB
+    size: 647.5 KB
     storage: repo
+    description: Disputed/claimed territory source geometry; not a complete India
+      boundary.
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/disputed/india-disputed-lsib.geojson
   - name: disputed/pok-alhasan.geojson
     format: geojson
-    size: 73 KB
+    size: 72.5 KB
     storage: repo
+    description: Disputed/claimed territory source geometry; not a complete India
+      boundary.
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/disputed/pok-alhasan.geojson
   - name: disputed/pok-districts-alhasan.geojson
     format: geojson
-    size: 142 KB
+    size: 141.6 KB
     storage: repo
+    description: Disputed/claimed territory source geometry; not a complete India
+      boundary.
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/disputed/pok-districts-alhasan.geojson
   - name: disputed/shaksgam-ne.geojson
     format: geojson
-    size: 6 KB
+    size: 6.5 KB
     storage: repo
+    description: Disputed/claimed territory source geometry; not a complete India
+      boundary.
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/disputed/shaksgam-ne.geojson
 - name: admin-districts
   title: Districts

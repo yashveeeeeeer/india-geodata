@@ -1,29 +1,18 @@
-# India Country Boundary
+# India country outlines
 
-National boundary of India at the country level.
+[Choose and download a country outline](https://yashveeeeeeer.github.io/india-geodata/country-boundaries/).
 
-## Files
+For a full mainland-and-islands clip, use [india-soi.geojson](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/india-soi.geojson), the existing SOI variant distributed by DataMeet.
 
-| File | Description |
-|------|-------------|
-| `india-composite.geojson` | Composite boundary of India |
-| `india-soi.geojson` | Boundary as per Survey of India |
-| `india-osm.geojson` | Boundary sourced from OpenStreetMap |
+| File | Coverage |
+| --- | --- |
+| `india-soi.geojson` | Mainland, Lakshadweep and Andaman and Nicobar |
+| `india-osm.geojson` | OSM variant, including the island groups |
+| `india-composite.geojson` | Composite variant; the Kavaratti reference point is absent |
+| `india-land-simplified.geojson` | Partial northern geometry only, south limit 21.936 N. Not a whole-India boundary |
 
-### Disputed Territories
+The partial file and all existing download URLs are retained unchanged. It must not be used as a national clipping mask. The `disputed/` files describe individual claimed/disputed areas, not complete national outlines.
 
-The `disputed/` subfolder contains boundary files for disputed and
-claimed territories.
+`coverage-audit.json` records source SHA-256, geometry validity, extents and reference points. SOI and OSM contain the checked mainland and island points. This is a coverage check, not certification of every boundary segment. Historical applicability and source reference dates remain unverified.
 
-## Source
-
-All files are sourced from the
-[DataMeet Maps repository](https://github.com/datameet/maps).
-
-## Coordinate Reference System
-
-WGS 84 (EPSG:4326)
-
-## License
-
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) -- DataMeet Community.
+Source: [DataMeet Maps](https://github.com/datameet/maps). CRS: EPSG:4326. Existing collection attribution: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) -- DataMeet Community; retain upstream attribution for each source variant.

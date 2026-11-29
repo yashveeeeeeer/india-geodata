@@ -1,0 +1,91 @@
+{
+  "checked_on": "2026-11-29",
+  "method": "Inspect every geometry, CRS, coordinate extent and five named land reference points. Compare SOI and OSM variants at the same points. No source coordinates edited.",
+  "scope": "Coverage audit, not certification of every boundary segment or historical applicability.",
+  "files": [
+    {
+      "file": "india-soi.geojson",
+      "sha256": "51ae628d2253b9977d4d9dc1123254721074201e64485972dd4beb5621d01182",
+      "bytes": 12330598,
+      "crs": "EPSG:4326",
+      "bounds": [
+        68.18624899229724,
+        6.755952899606655,
+        97.41529266802229,
+        37.078268059623326
+      ],
+      "valid": true,
+      "landmark_checks": {
+        "Delhi": true,
+        "Chennai": true,
+        "Bengaluru": true,
+        "Kavaratti": true,
+        "GreatNicobar": true
+      },
+      "coverage_note": "Includes mainland, Lakshadweep and Andaman and Nicobar."
+    },
+    {
+      "file": "india-composite.geojson",
+      "sha256": "af3ef680ec9194c1c0b1ff166280d7c4ecd2a1305f9e6e770ef615eb2d218488",
+      "bytes": 10761301,
+      "crs": "EPSG:4326",
+      "bounds": [
+        68.16238599000008,
+        6.752916814000059,
+        97.39535870500004,
+        37.09759
+      ],
+      "valid": true,
+      "landmark_checks": {
+        "Delhi": true,
+        "Chennai": true,
+        "Bengaluru": true,
+        "Kavaratti": false,
+        "GreatNicobar": true
+      },
+      "coverage_note": "Mainland and Andaman and Nicobar; the Kavaratti reference point is absent."
+    },
+    {
+      "file": "india-osm.geojson",
+      "sha256": "a33f5965fe26063a94e9bc710c2b3c043d7daf1d40767837e4e4d55170a2beeb",
+      "bytes": 6651155,
+      "crs": "EPSG:4326",
+      "bounds": [
+        68.2056009,
+        6.7559971,
+        97.395561,
+        37.084107
+      ],
+      "valid": true,
+      "landmark_checks": {
+        "Delhi": true,
+        "Chennai": true,
+        "Bengaluru": true,
+        "Kavaratti": true,
+        "GreatNicobar": true
+      },
+      "coverage_note": "Includes mainland, Lakshadweep and Andaman and Nicobar; source variant, not an official boundary."
+    },
+    {
+      "file": "india-land-simplified.geojson",
+      "sha256": "ac80163c3616b9056b8012747802aed9fd88cfe7ed3755b8a83855c5cc8ed14f",
+      "bytes": 44627,
+      "crs": "EPSG:4326",
+      "bounds": [
+        68.199,
+        21.936,
+        97.407,
+        37.087
+      ],
+      "valid": true,
+      "landmark_checks": {
+        "Delhi": false,
+        "Chennai": false,
+        "Bengaluru": false,
+        "Kavaratti": false,
+        "GreatNicobar": false
+      },
+      "coverage_note": "Covers only part of northern India. Not a national outline or a whole-India clipping mask."
+    }
+  ]
+}
