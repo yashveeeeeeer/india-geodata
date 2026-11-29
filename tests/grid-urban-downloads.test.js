@@ -102,6 +102,19 @@ test('smaller towns are a separate layer, retain dates and reset to CSV', () => 
   assert.equal(nodes.gridFormat.value, '0');
 });
 
+test('revised power scope sorts first for the same source date and keeps the original', () => {
+  const original = data.editions.find(e => e.collection === 'energy-power-grid' && e.snapshot_date === '2026-11-27' && !e.edition_revision);
+  const revised = { ...original, id: 'revised-power-test', edition_revision: 2, version: '2026-11-27 · v2 (minor lines included)' };
+  const input = { editions: [original, revised] };
+  const { nodes } = picker('#energy-power-grid', input);
+  assert.equal(nodes.gridVersion.value, revised.id);
+  assert.equal(nodes.gridVersion.children.length, 2);
+  nodes.gridFormat.change('2');
+  nodes.gridVersion.change(original.id);
+  assert.equal(nodes.gridFormat.value, '0');
+  assert.equal(nodes.gridDownload.href, original.downloads[0].url);
+});
+
 
 test('both HTML dataset options match the edition registry', () => {
   const html = fs.readFileSync(path.join(root, 'docs/grid-urban/index.html'), 'utf8');

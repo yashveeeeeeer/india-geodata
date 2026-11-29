@@ -20,7 +20,8 @@ def sha(path):
         return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
-def extract(source, output, date):
+def extract(source, output, date, include_minor_lines=False):
+    selected_power = POWER + (('minor_line',) if include_minor_lines else ())
     output.mkdir(parents=True, exist_ok=True)
     reduced = output / ('power-' + date + '.osm.pbf')
     source_hash = sha(source)
@@ -28,18 +29,19 @@ def extract(source, output, date):
     if reduced.exists():
         cached = json.loads(receipt.read_text())
         assert cached['source_sha256'] == source_hash and cached['subset_sha256'] == sha(reduced)
+        assert cached.get('selected_power_tags', list(POWER)) == list(selected_power), 'Cached extract has different power tags; use a separate output folder'
     else:
         print('Selecting power objects: ' + date, flush=True)
         with osmium.BackReferenceWriter(reduced, source, relation_depth=3) as writer:
-            for obj in osmium.FileProcessor(source).with_filter(osmium.filter.TagFilter(*[('power', p) for p in POWER])):
+            for obj in osmium.FileProcessor(source).with_filter(osmium.filter.TagFilter(*[('power', p) for p in selected_power])):
                 writer.add(obj)
-        receipt.write_text(json.dumps({'source_sha256': source_hash, 'subset_sha256': sha(reduced)}))
+        receipt.write_text(json.dumps({'source_sha256': source_hash, 'subset_sha256': sha(reduced), 'selected_power_tags': list(selected_power)}))
     factory = osmium.geom.WKBFactory()
     rows, candidates, errors, relations = {}, {}, {}, {}
 
     def record(obj, identifier, geometry):
         tags = dict(obj.tags)
-        if tags.get('power') not in POWER:
+        if tags.get('power') not in selected_power:
             return
         row = {'feature_id': identifier, 'osm_type': identifier.split('/')[0],
                'osm_id': identifier.split('/')[1], 'power': tags['power'],
@@ -52,7 +54,7 @@ def extract(source, output, date):
         rows[identifier] = row
 
     print('Building geometry: ' + date, flush=True)
-    for obj in osmium.FileProcessor(reduced).with_areas().with_filter(osmium.filter.TagFilter(*[('power', p) for p in POWER])):
+    for obj in osmium.FileProcessor(reduced).with_areas().with_filter(osmium.filter.TagFilter(*[('power', p) for p in selected_power])):
         tags = dict(obj.tags)
         if obj.is_area():
             identifier = ('way/' if obj.from_way() else 'relation/') + str(obj.orig_id())
@@ -69,7 +71,7 @@ def extract(source, output, date):
             try:
                 if obj.is_node() and tags['power'] == 'substation':
                     record(obj, identifier, shapely.from_wkb(factory.create_point(obj)))
-                elif obj.is_way() and tags['power'] in ('line', 'cable'):
+                elif obj.is_way() and tags['power'] in ('line', 'cable', 'minor_line'):
                     record(obj, identifier, shapely.from_wkb(factory.create_linestring(obj)))
                 elif obj.is_way() and tags['power'] == 'substation' and not obj.is_closed():
                     errors[identifier] = 'Open substation way; no closed polygon in the source'
@@ -95,6 +97,8 @@ def extract(source, output, date):
               'unassembled_count': len(excluded), 'excluded_records': excluded,
               'geometry_counts': dict(Counter(frame.geom_type)), 'power_counts': dict(Counter(frame.power)),
               'invalid_geometry_count': int((~frame.is_valid).sum()), 'subset_sha256': sha(reduced)}
+    if include_minor_lines:
+        report['selected_power_tags'] = list(selected_power)
     (output / ('power-' + date + '-extraction.json')).write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
     print(json.dumps({k: v for k, v in report.items() if k != 'excluded_records'}), flush=True)
     return frame, report
@@ -105,5 +109,6 @@ if __name__ == '__main__':
     parser.add_argument('--source', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--date', required=True)
+    parser.add_argument('--include-minor-lines', action='store_true')
     args = parser.parse_args()
-    extract(args.source, args.output, args.date)
+    extract(args.source, args.output, args.date, args.include_minor_lines)

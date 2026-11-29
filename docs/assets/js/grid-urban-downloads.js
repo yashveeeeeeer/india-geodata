@@ -33,7 +33,7 @@
   }
   function versions(requested) {
     var rows = data.filter(function (e) { return e.collection === collection.value && layerId(e) === layer.value; });
-    rows.sort(function (a, b) { return b.snapshot_date.localeCompare(a.snapshot_date); });
+    rows.sort(function (a, b) { return b.snapshot_date.localeCompare(a.snapshot_date) || (b.edition_revision || 1) - (a.edition_revision || 1); });
     options(version, rows.map(function (e, i) { return [e.id, e.version + (i === 0 ? ' (latest available)' : '')]; }));
     if (rows.some(function (e) { return e.id === requested; })) version.value = requested;
     select();

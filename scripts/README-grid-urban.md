@@ -23,6 +23,21 @@ node --test tests/grid-urban-downloads.test.js
 
 The power extractor completes node and way references before assembling shapes. It selects `power=line`, `power=cable` and `power=substation`. A closed power line remains a line. Substation nodes remain points; closed ways and valid multipolygon relations yield polygons. Open ways or site/group relations are never turned into invented polygons. Unassembled and invalid objects are accounted for in provenance. Geometry is clipped to the pinned repository India composite outline. Separate source objects can describe coincident circuits, so distinct OSM IDs are retained with their original tags.
 
+### Power v2: minor distribution lines
+
+The 2026-11-27 v2 edition adds `power=minor_line` from the same source PBF, within the existing power-grid collection. Original January and November editions remain immutable and selectable. Version ordering uses source date first, then edition revision, so v2 is the default for November without presenting the publication date as a new observation date.
+
+```sh
+python scripts/extract-power-grid.py --source .cache/grid-urban/sources/india-261127.osm.pbf --date 2026-11-27 --output .cache/power-minor/extracted --include-minor-lines
+python scripts/build-grid-urban.py --sources .cache/grid-urban/sources --extracted .cache/power-minor/extracted --output .cache/power-minor/release --snapshot-date 2026-11-29 --release-tag power-grid-2026-11-27-v2 --power-date 2026-11-27 --include-minor-lines --register
+```
+
+The separate extraction directory prevents reuse of a cached subset that excluded minor lines. Receipts also check the selected tags. [OSM defines minor lines](https://wiki.openstreetmap.org/wiki/Tag:power%3Dminor_line) as distribution lines, usually carried on poles. No voltage threshold, operating status or national completeness is inferred. ODbL and contributor attribution are retained.
+
+Every source way appears at most once. New minor-line candidates sharing a nonzero line segment with the existing network or another minor line are withheld for review. Point crossings and shared endpoints are retained. This conservative filter avoids treating ambiguous coincident circuits as verified additions or modifying their geometry. Excluded IDs, original tags, overlap fractions and counterpart IDs are recorded in provenance. Previously published non-minor records are preserved.
+
+CSV and GeoJSON include the new records with `power=minor_line` and `layer=minor_distribution_lines`. GeoPackage has a corresponding layer alongside the original three layers. CSV remains the first option for every edition.
+
 GHSL centres are selected with the publisher's India country label, checked against its second country field, and retained whole so the statistics still describe the published boundaries. Native metric-coordinate repairs are accepted only within 0.01 metres boundary displacement and 0.01 square metres area change. Repaired records are flagged. All additional thematic tables must have exactly the same unique centre IDs and source geometry as the primary layer. They are exported as linked non-spatial tables, avoiding repeated polygons and conflicting flattened column names. The source global centroid layer is not needed for the polygon product.
 
 CSV ZIP is first, followed by GeoPackage ZIP and GeoJSON ZIP. All formats contain equivalent primary features and linked statistics. Exports are read back to check IDs, geometry, attributes, nulls and thematic-table joins. Detailed validation is in provenance, outside the page's short coverage note.
