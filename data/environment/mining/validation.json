@@ -1,0 +1,83 @@
+{
+  "checked_on": "2026-11-29",
+  "source_doi": "https://doi.org/10.1594/PANGAEA.942325",
+  "imagery_year": 2019,
+  "source_published": "2022-03-14",
+  "selection": "ISO3_CODE = 'IND'",
+  "source_assets": {
+    "global_mining_polygons_v2.gpkg": {
+      "url": "https://download.pangaea.de/dataset/942325/files/global_mining_polygons_v2.gpkg",
+      "bytes": 24657920,
+      "sha256": "6936e2743a21ba952b4de3e4b6f77099a0aa4479f7e2639d9d1b0787876a3ea1"
+    },
+    "global_mining_area_per_country_v2.csv": {
+      "url": "https://download.pangaea.de/dataset/942325/files/global_mining_area_per_country_v2.csv",
+      "bytes": 4934,
+      "sha256": "aab938005e61f62c9d182a8e5a69813530d405b134a808f92f5c1b626a912bbd"
+    }
+  },
+  "source_sqlite_integrity": "ok",
+  "global_feature_count": 44929,
+  "global_country_count": 145,
+  "global_source_area_km2": 101583.39154488491,
+  "all_country_counts_and_area_sums_match_source_csv": true,
+  "global_invalid_geometry_ids": [
+    44005,
+    44649
+  ],
+  "global_invalid_geometries_note": "Unselected source features; source not repaired or republished.",
+  "india_feature_count": 1204,
+  "india_source_country_summary": {
+    "COUNTRY_NAME": "India",
+    "ISO3_CODE": "IND",
+    "AREA": "2293.40848123516",
+    "N_FEATURES": "1204"
+  },
+  "india_source_area_km2": 2293.4084812351643,
+  "india_bounds_west_south_east_north": [
+    68.55810000000001,
+    8.1391,
+    96.05981799999999,
+    28.920429
+  ],
+  "crs": "EPSG:4326",
+  "geometry_types": {
+    "Polygon": 1204
+  },
+  "invalid_geometry_count": 0,
+  "empty_geometry_count": 0,
+  "null_geometry_count": 0,
+  "duplicate_fid_count": 0,
+  "duplicate_geometry_count": 0,
+  "source_ids_attributes_and_geometry_wkb_preserved": true,
+  "geometry_processing": "Country selection only; no clipping, repair, simplification or reprojection.",
+  "position_check": {
+    "reference": "data/administrative/country/india-soi.geojson",
+    "reference_sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+    "reference_bytes": "Committed Git blob; no checkout newline conversion",
+    "features_not_intersecting_outline": 0,
+    "representative_points_outside_outline": 0,
+    "note": "Sanity check only; does not change the source country assignment or geometries."
+  },
+  "area_check": {
+    "method": "pyproj.Geod WGS84 ellipsoidal polygon area",
+    "independent_total_km2": 2287.244263693689,
+    "maximum_relative_difference": 0.004203444940624492,
+    "note": "AREA retains the publisher's km2 values; the independent ellipsoidal calculation is not substituted."
+  },
+  "output_sqlite_integrity": "ok",
+  "assets": {
+    "india_mining_polygons_maus_v2_2019.gpkg": {
+      "bytes": 647168,
+      "sha256": "d42f5d13ba7c5d79295169d21bde0628e4d4825d7a30ed46d0074b1f0f1e5bf0"
+    },
+    "india_mining_polygons_maus_v2_2019.geojson": {
+      "bytes": 803875,
+      "sha256": "6000598b63070de9820fdbb7c0d0628623c8438c9861b94d8f153d73f0bce202"
+    },
+    "source/global_mining_area_per_country_v2.csv": {
+      "bytes": 4934,
+      "sha256": "aab938005e61f62c9d182a8e5a69813530d405b134a808f92f5c1b626a912bbd"
+    }
+  }
+}
