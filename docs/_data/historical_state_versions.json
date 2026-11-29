@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-11-29",
+  "scope": "Seven source-year district snapshots and eight selected state/UT events. Not a complete change history. No exact-date national or state geometry is approved.",
+  "interval_convention": "valid_from inclusive; valid_to exclusive. Entity/name dates are separate from geometry validity. Null means unknown, not unlimited validity.",
+  "exact_date_geometry_available": false,
+  "snapshots": [
+    {
+      "year": 1941,
+      "filename": "India-State-Districts-1941.parquet",
+      "sha256": "024f7c8044f6085860b0f21e5fa1abd45724ca2296260efa89be02401ccabb1e",
+      "bytes": 398753,
+      "rows": 431,
+      "named_groups": 29,
+      "null_group_rows": 0,
+      "valid_from": null,
+      "valid_to": null,
+      "notes": "Administrative divisions, not modern states/UTs. Modern-India clipping; two invalid source rows. Not a pre-partition national outline.",
+      "geographic_status": "not_verified_for_exact_date",
+      "downloads": {
+        "parquet": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1941.parquet",
+        "geojsonl.7z": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1941.geojsonl.7z",
+        "pmtiles": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1941.pmtiles"
+      },
+      "integrity_check": "Parquet downloaded from existing project release; SHA-256 matches inspected local file."
+    },
+    {
+      "year": 1951,
+      "filename": "India-State-Districts-1951.parquet",
+      "sha256": "07f230ca6c3b320e4c831287e7ec264e105f7ca3cd57a370fc400fd3a776dbf5",
+      "bytes": 300538,
+      "rows": 348,
+      "named_groups": 37,
+      "null_group_rows": 14,
+      "valid_from": null,
+      "valid_to": null,
+      "notes": "Includes foreign territories, special areas and Sikkim. Fourteen unassigned records. Modern-India clipping.",
+      "geographic_status": "not_verified_for_exact_date",
+      "downloads": {
+        "parquet": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1951.parquet",
+        "geojsonl.7z": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1951.geojsonl.7z",
+        "pmtiles": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1951.pmtiles"
+      },
+      "integrity_check": "Parquet downloaded from existing project release; SHA-256 matches inspected local file."
+    },
+    {
+      "year": 1961,
+      "filename": "India-State-Districts-1961.parquet",
+      "sha256": "2c3532c4e5a7f4a50fc693e18c2b57baf3ab2b2ee339585bb7e29fbf992b1f84",
+      "bytes": 331794,
+      "rows": 382,
+      "named_groups": 28,
+      "null_group_rows": 18,
+      "valid_from": null,
+      "valid_to": null,
+      "notes": "Includes special areas and Sikkim. Eighteen unassigned records. Modern-India clipping.",
+      "geographic_status": "not_verified_for_exact_date",
+      "downloads": {
+        "parquet": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1961.parquet",
+        "geojsonl.7z": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1961.geojsonl.7z",
+        "pmtiles": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1961.pmtiles"
+      },
+      "integrity_check": "Parquet downloaded from existing project release; SHA-256 matches inspected local file."
+    },
+    {
+      "year": 1971,
+      "filename": "India-State-Districts-1971.parquet",
+      "sha256": "0c228e47395cbabd1d1ca531213bbacc96d83f6d029bffa8887fd0d461e323f7",
+      "bytes": 290860,
+      "rows": 357,
+      "named_groups": 31,
+      "null_group_rows": 0,
+      "valid_from": null,
+      "valid_to": null,
+      "notes": "Contains Arunachal Pradesh and Mizoram labels although their UT formation took effect in 1972. Modern-India clipping; not an exact 1971 date.",
+      "geographic_status": "not_verified_for_exact_date",
+      "downloads": {
+        "parquet": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1971.parquet",
+        "geojsonl.7z": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1971.geojsonl.7z",
+        "pmtiles": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1971.pmtiles"
+      },
+      "integrity_check": "Parquet downloaded from existing project release; SHA-256 matches inspected local file."
+    },
+    {
+      "year": 1981,
+      "filename": "India-State-Districts-1981.parquet",
+      "sha256": "24e19f2aafa569d2a8ad072739e4752666ae3a0a5e8fdafc9815fbcde3744a48",
+      "bytes": 286913,
+      "rows": 413,
+      "named_groups": 31,
+      "null_group_rows": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "notes": "One unassigned record. Generalized islands and enclaves need review.",
+      "geographic_status": "not_verified_for_exact_date",
+      "downloads": {
+        "parquet": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1981.parquet",
+        "geojsonl.7z": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1981.geojsonl.7z",
+        "pmtiles": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1981.pmtiles"
+      },
+      "integrity_check": "Parquet downloaded from existing project release; SHA-256 matches inspected local file."
+    },
+    {
+      "year": 1991,
+      "filename": "India-State-Districts-1991.parquet",
+      "sha256": "61c7cb97f1b736ff240da231849023f4ab371f9edf832daebacf5bb6e4d173ef",
+      "bytes": 390920,
+      "rows": 478,
+      "named_groups": 32,
+      "null_group_rows": 12,
+      "valid_from": null,
+      "valid_to": null,
+      "notes": "Thirty-two named state/UT groups; twelve unassigned records. No Uttaranchal, Chhattisgarh or Jharkhand.",
+      "geographic_status": "not_verified_for_exact_date",
+      "downloads": {
+        "parquet": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1991.parquet",
+        "geojsonl.7z": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1991.geojsonl.7z",
+        "pmtiles": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1991.pmtiles"
+      },
+      "integrity_check": "Parquet downloaded from existing project release; SHA-256 matches inspected local file."
+    },
+    {
+      "year": 2001,
+      "filename": "India-State-Districts-2001.parquet",
+      "sha256": "243f1a222c54eabafb1b972ffe4396553cb2c465252039588271ae9a3d07f547",
+      "bytes": 381397,
+      "rows": 594,
+      "named_groups": 35,
+      "null_group_rows": 1,
+      "valid_from": null,
+      "valid_to": null,
+      "notes": "Thirty-five named state/UT groups, including Uttaranchal, Chhattisgarh and Jharkhand. Delhi district shapes are displaced; the polygon at Delhi is unassigned.",
+      "geographic_status": "not_verified_for_exact_date",
+      "downloads": {
+        "parquet": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-2001.parquet",
+        "geojsonl.7z": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-2001.geojsonl.7z",
+        "pmtiles": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-2001.pmtiles"
+      },
+      "integrity_check": "Parquet downloaded from existing project release; SHA-256 matches inspected local file."
+    }
+  ],
+  "events": [
+    {
+      "id": "northeast-1972",
+      "effective_date": "1972-01-21",
+      "change_type": "reorganisation",
+      "title": "North-eastern reorganisation",
+      "before": [
+        "Assam",
+        "Manipur",
+        "Tripura",
+        "North-East Frontier Agency"
+      ],
+      "after": [
+        "Assam",
+        "Manipur",
+        "Tripura",
+        "Meghalaya",
+        "Mizoram",
+        "Arunachal Pradesh"
+      ],
+      "source_url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1534?view_type=browse",
+      "enactment_date": "1971-12-30",
+      "notification": "G.S.R. 18(E)",
+      "notification_date": "1972-01-06",
+      "geometry_id": null,
+      "geometry_status": "not_verified_for_effective_date",
+      "note": "Selected event to explain why labels in the 1971 snapshot cannot establish an exact date; entity statuses also changed."
+    },
+    {
+      "id": "chhattisgarh-2000",
+      "effective_date": "2000-11-01",
+      "change_type": "state_creation",
+      "title": "Chhattisgarh created",
+      "before": [
+        "Madhya Pradesh"
+      ],
+      "after": [
+        "Madhya Pradesh",
+        "Chhattisgarh"
+      ],
+      "source_url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1992?view_type=browse",
+      "enactment_date": "2000-08-25",
+      "notification": "S.O. 827(E)",
+      "notification_date": "2000-09-14",
+      "geometry_id": null,
+      "geometry_status": "not_verified_for_effective_date",
+      "note": ""
+    },
+    {
+      "id": "uttaranchal-2000",
+      "effective_date": "2000-11-09",
+      "change_type": "state_creation",
+      "title": "Uttaranchal created",
+      "before": [
+        "Uttar Pradesh"
+      ],
+      "after": [
+        "Uttar Pradesh",
+        "Uttaranchal"
+      ],
+      "source_url": "https://www.indiacode.nic.in/indiacode/handle/123456789/2000?view_type=browse",
+      "enactment_date": "2000-08-25",
+      "notification": "S.O. 950(E)",
+      "notification_date": "2000-10-20",
+      "geometry_id": null,
+      "geometry_status": "not_verified_for_effective_date",
+      "note": "India Code gives 9 November. The earlier S.O. 828(E) dated 14 September named 1 November and must not be used as the final effective date."
+    },
+    {
+      "id": "jharkhand-2000",
+      "effective_date": "2000-11-15",
+      "change_type": "state_creation",
+      "title": "Jharkhand created",
+      "before": [
+        "Bihar"
+      ],
+      "after": [
+        "Bihar",
+        "Jharkhand"
+      ],
+      "source_url": "https://www.indiacode.nic.in/indiacode/handle/123456789/2001?view_type=browse",
+      "enactment_date": "2000-08-25",
+      "notification": "S.O. 829(E)",
+      "notification_date": "2000-09-14",
+      "geometry_id": null,
+      "geometry_status": "not_verified_for_effective_date",
+      "note": ""
+    },
+    {
+      "id": "uttarakhand-name-2007",
+      "effective_date": "2007-01-01",
+      "change_type": "name_only",
+      "title": "Uttaranchal renamed Uttarakhand",
+      "before": [
+        "Uttaranchal"
+      ],
+      "after": [
+        "Uttarakhand"
+      ],
+      "source_url": "https://www.indiacode.nic.in/indiacode/handle/123456789/2047?view_type=browse",
+      "enactment_date": "2006-12-21",
+      "notification": "G.S.R. 779(E)",
+      "notification_date": "2006-12-29",
+      "geometry_id": null,
+      "geometry_status": "not_verified_for_effective_date",
+      "note": "The name change alone does not create a different geometry."
+    },
+    {
+      "id": "telangana-2014",
+      "effective_date": "2014-06-02",
+      "change_type": "state_creation",
+      "title": "Telangana created",
+      "before": [
+        "Andhra Pradesh"
+      ],
+      "after": [
+        "Andhra Pradesh",
+        "Telangana"
+      ],
+      "source_url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_5_5_00058_201406_1517807327989&filename=a2014-6.pdf&type=actfile",
+      "enactment_date": null,
+      "notification": "S.O. 655(E)",
+      "notification_date": "2014-03-04",
+      "geometry_id": null,
+      "geometry_status": "not_verified_for_effective_date",
+      "note": "No geometry supplied for this event; the 2001 snapshot predates the division."
+    },
+    {
+      "id": "jk-ladakh-2019",
+      "effective_date": "2019-10-31",
+      "change_type": "reorganisation",
+      "title": "Jammu and Kashmir reorganised into two UTs",
+      "before": [
+        "Jammu and Kashmir"
+      ],
+      "after": [
+        "Jammu and Kashmir (UT)",
+        "Ladakh (UT)"
+      ],
+      "source_url": "https://www.mha.gov.in/sites/default/files/PressRelease_YearEnder2019_26122019.pdf",
+      "enactment_date": null,
+      "notification": null,
+      "notification_date": null,
+      "geometry_id": null,
+      "geometry_status": "not_verified_for_effective_date",
+      "note": "No territorial-display or administered-territory geometry supplied for this event."
+    },
+    {
+      "id": "dnh-dd-2020",
+      "effective_date": "2020-01-26",
+      "change_type": "ut_merger",
+      "title": "Dadra and Nagar Haveli and Daman and Diu merged",
+      "before": [
+        "Dadra and Nagar Haveli",
+        "Daman and Diu"
+      ],
+      "after": [
+        "Dadra and Nagar Haveli and Daman and Diu"
+      ],
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/13079/1/a2019-44.pdf",
+      "enactment_date": "2019-12-09",
+      "notification": "S.O. 4542(E); S.O. 4543(E)",
+      "notification_date": "2019-12-19",
+      "geometry_id": null,
+      "geometry_status": "not_verified_for_effective_date",
+      "note": "No island/enclave geometry inferred from the merger date."
+    }
+  ],
+  "entity_intervals": [
+    {
+      "id": "uttar-pradesh-before-2000",
+      "name": "Uttar Pradesh (before division)",
+      "valid_from": null,
+      "valid_to": "2000-11-09",
+      "start_event_id": null,
+      "end_event_id": "uttaranchal-2000",
+      "interval_kind": "selected_entity_or_name_interval_not_geometry_validity",
+      "geometry_id": null,
+      "null_endpoint_meaning": "not established by this registry; do not extrapolate"
+    },
+    {
+      "id": "uttar-pradesh-after-2000",
+      "name": "Uttar Pradesh (after division)",
+      "valid_from": "2000-11-09",
+      "valid_to": null,
+      "start_event_id": "uttaranchal-2000",
+      "end_event_id": null,
+      "interval_kind": "selected_entity_or_name_interval_not_geometry_validity",
+      "geometry_id": null,
+      "null_endpoint_meaning": "not established by this registry; do not extrapolate"
+    },
+    {
+      "id": "uttaranchal",
+      "name": "Uttaranchal",
+      "valid_from": "2000-11-09",
+      "valid_to": "2007-01-01",
+      "start_event_id": "uttaranchal-2000",
+      "end_event_id": "uttarakhand-name-2007",
+      "interval_kind": "selected_entity_or_name_interval_not_geometry_validity",
+      "geometry_id": null,
+      "null_endpoint_meaning": "not established by this registry; do not extrapolate"
+    },
+    {
+      "id": "uttarakhand",
+      "name": "Uttarakhand",
+      "valid_from": "2007-01-01",
+      "valid_to": null,
+      "start_event_id": "uttarakhand-name-2007",
+      "end_event_id": null,
+      "interval_kind": "selected_entity_or_name_interval_not_geometry_validity",
+      "geometry_id": null,
+      "null_endpoint_meaning": "not established by this registry; do not extrapolate"
+    }
+  ],
+  "unsupported": [
+    "Every exact-day nationwide geometry request, including dates inside census years.",
+    "Pre-1947 national outlines: 1941-1971 source maps are clipped to modern India.",
+    "Changes outside the eight listed events; unrecorded interstate and international boundary changes.",
+    "Post-2001 geometry transitions, national coastline history, and complete historical islands/enclaves."
+  ],
+  "source_terms": {
+    "historical_maps": "Source-specific redistribution terms not verified. Existing files retain their URLs; new geometry derivatives are not published.",
+    "source_url": "https://www.indiastatestory.in/datadownloads",
+    "isded": {
+      "doi": "https://doi.org/10.7910/DVN/D1AGUR",
+      "version": "1.1",
+      "published_at": "2026-09-30T12:52:10Z",
+      "license": "CC-BY-4.0",
+      "actual_files": "Four XLSX files and four PDF codebooks; no spatial files. This license does not establish terms for the older boundary mirrors."
+    }
+  }
+}

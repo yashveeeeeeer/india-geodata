@@ -954,29 +954,48 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/2011/SubDistricts_2011.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/census/2011
 - name: census-historical
-  title: Historical Census Data
-  description: Historical district boundary series spanning 1951–2001 census rounds,
-    enabling long-run spatial analysis of demographic change across India.
+  title: Historical State and District Snapshots
+  description: Seven census-year district maps, 1941-2001, with state labels and selected
+    change dates. Exact-day boundaries are not verified.
   category: census
   level: historical
   formats:
   - csv
+  - json
   - parquet
   - geojsonl.7z
-  license_id: CC0-1.0
+  - pmtiles
+  license_id: Source terms unverified
   storage: both
   release_tag: census/historical
   url: data/census/historical
-  last_updated: "2024-08-15"
+  guide_url: /historical-states/
+  guide_label: Choose year or check date
   sources:
+  - name: India State Stories / FLAME University
+    url: https://www.indiastatestory.in/datadownloads
+    authority: India State Stories team; digitised Administrative Atlas of India
+  - name: ramSeraph historical release
+    url: https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/historical
+    authority: Upstream distributor of historical snapshot files
+  - name: India Code
+    url: https://www.indiacode.nic.in/
+    authority: Government of India; effective dates and laws
   - name: Census of India
     url: https://censusindia.gov.in/
-    authority: Registrar General and Census Commissioner
+    authority: Registrar General and Census Commissioner; Administrative Atlas underlying
+      the digitized maps
+  terms_summary: Source-specific redistribution terms not verified. Existing files
+    retain their URLs; new geometry derivatives are not published. The separate ISDED
+    tables use CC BY 4.0; that license does not establish terms for these maps.
   coverage:
-    spatial: India (national)
-    temporal: 1951-2001
+    spatial: Source coverage clipped to modern India in 1941-1971; completeness and
+      placement limitations apply.
+    temporal: 1941-2001 snapshots; selected events 1972-2020
     admin_level: null
-  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  last_updated: '2024-08-15'
+  checked_on: '2026-11-29'
+  license_url: https://www.indiastatestory.in/datadownloads
   files:
   - name: District_Timeseries_1951-2024.csv
     format: csv
@@ -998,6 +1017,16 @@
     size: 26 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/census/historical/New_districts_created_1951_to_2024.csv
+  - name: reference-inventory.json
+    format: json
+    size: 8 KB
+    storage: repo
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/census/historical/reference-inventory.json
+  - name: snapshot-inspection.json
+    format: json
+    size: 195 KB
+    storage: repo
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/census/historical/snapshot-inspection.json
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/census/historical
 - name: education-facilities
   title: Education Facilities

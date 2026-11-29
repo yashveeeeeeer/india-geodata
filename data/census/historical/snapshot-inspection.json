@@ -1,0 +1,8164 @@
+{
+  "schema_version": 1,
+  "area_crs": "EPSG:6933",
+  "area_units": "km2",
+  "status": "source inspection; no exact-date geometry approved",
+  "geographic_completeness": "unverified; union tests do not establish real-world completeness",
+  "snapshots": [
+    {
+      "year": 1941,
+      "filename": "India-State-Districts-1941.parquet",
+      "sha256": "024f7c8044f6085860b0f21e5fa1abd45724ca2296260efa89be02401ccabb1e",
+      "bytes": 398753,
+      "source_crs": "OGC:CRS84",
+      "fields": [
+        "Id",
+        "Admin Divi",
+        "Sub-divisi",
+        "Type",
+        "Districts",
+        "geometry"
+      ],
+      "group_field": "Admin Divi",
+      "rows": 431,
+      "named_groups": 29,
+      "null_group_rows": 0,
+      "invalid_source_rows": [
+        67,
+        111
+      ],
+      "coverage_components": 2,
+      "coverage_area_km2": 3234629.65401,
+      "named_groups_uncovered_source_area_km2": 0.0,
+      "dissolve_source_symmetric_difference_km2": 0.0,
+      "inter_group_overlaps": [
+        {
+          "a": "Almer Marwara",
+          "b": "Rajputana Agency",
+          "area_km2": 0.011766
+        },
+        {
+          "a": "Assam",
+          "b": "Naga tribes",
+          "area_km2": 0.004065
+        },
+        {
+          "a": "Baroda",
+          "b": "Bombay",
+          "area_km2": 0.000423
+        },
+        {
+          "a": "Baroda",
+          "b": "Western India State Agency",
+          "area_km2": 2.4e-05
+        },
+        {
+          "a": "Bengal",
+          "b": "Orissa",
+          "area_km2": 0.000268
+        },
+        {
+          "a": "Bihar",
+          "b": "Central Province and Berar",
+          "area_km2": 6.4e-05
+        },
+        {
+          "a": "Bihar",
+          "b": "Orissa",
+          "area_km2": 0.002991
+        },
+        {
+          "a": "Bihar",
+          "b": "United Province",
+          "area_km2": 6.3e-05
+        },
+        {
+          "a": "Bombay",
+          "b": "Central India Agency",
+          "area_km2": 0.000911
+        },
+        {
+          "a": "Bombay",
+          "b": "Central Province and Berar",
+          "area_km2": 0.000415
+        },
+        {
+          "a": "Bombay",
+          "b": "Hyderabad",
+          "area_km2": 0.000362
+        },
+        {
+          "a": "Bombay",
+          "b": "Madras",
+          "area_km2": 3.6e-05
+        },
+        {
+          "a": "Bombay",
+          "b": "Mysore",
+          "area_km2": 0.000137
+        },
+        {
+          "a": "Central India Agency",
+          "b": "Central Province and Berar",
+          "area_km2": 0.007798
+        },
+        {
+          "a": "Central India Agency",
+          "b": "Gwalior",
+          "area_km2": 0.001815
+        },
+        {
+          "a": "Central India Agency",
+          "b": "Rajputana Agency",
+          "area_km2": 0.00026
+        },
+        {
+          "a": "Central India Agency",
+          "b": "United Province",
+          "area_km2": 0.003952
+        },
+        {
+          "a": "Central Province and Berar",
+          "b": "Gwalior",
+          "area_km2": 0.000488
+        },
+        {
+          "a": "Central Province and Berar",
+          "b": "Hyderabad",
+          "area_km2": 0.00065
+        },
+        {
+          "a": "Central Province and Berar",
+          "b": "Orissa",
+          "area_km2": 0.000393
+        },
+        {
+          "a": "Delhi",
+          "b": "United Province",
+          "area_km2": 0.000138
+        },
+        {
+          "a": "Gwalior",
+          "b": "Rajputana Agency",
+          "area_km2": 0.004186
+        },
+        {
+          "a": "Gwalior",
+          "b": "United Province",
+          "area_km2": 0.003679
+        },
+        {
+          "a": "Himachal",
+          "b": "Punjab",
+          "area_km2": 0.004635
+        },
+        {
+          "a": "Hyderabad",
+          "b": "Madras",
+          "area_km2": 0.016717
+        },
+        {
+          "a": "Jammu and kashmir",
+          "b": "Punjab",
+          "area_km2": 0.65243
+        },
+        {
+          "a": "Madras",
+          "b": "Mysore",
+          "area_km2": 0.000692
+        },
+        {
+          "a": "Madras",
+          "b": "Orissa",
+          "area_km2": 0.000247
+        },
+        {
+          "a": "Punjab",
+          "b": "Rajputana Agency",
+          "area_km2": 0.007556
+        },
+        {
+          "a": "Punjab",
+          "b": "United Province",
+          "area_km2": 0.001997
+        },
+        {
+          "a": "Rajputana Agency",
+          "b": "United Province",
+          "area_km2": 1.8e-05
+        },
+        {
+          "a": "Rajputana Agency",
+          "b": "Western India State Agency",
+          "area_km2": 0.000962
+        },
+        {
+          "a": "Rann of Kutch",
+          "b": "Western India State Agency",
+          "area_km2": 0.000738
+        }
+      ],
+      "unassigned_rows": [],
+      "groups": [
+        {
+          "source_label": "Almer Marwara",
+          "source_rows": 1,
+          "components": 2,
+          "area_km2": 7582.713622,
+          "bounds": [
+            73.7590406,
+            25.2511303,
+            75.4001644,
+            26.5256353
+          ],
+          "districts": [
+            "Ajmer Merwara"
+          ]
+        },
+        {
+          "source_label": "Assam",
+          "source_rows": 16,
+          "components": 1,
+          "area_km2": 227682.689222,
+          "bounds": [
+            89.534731,
+            22.0679677,
+            97.3581088,
+            29.4695855
+          ],
+          "districts": [
+            "Balipara Frontier Tract(N.E.F.A.)",
+            "Cachar",
+            "Darrang",
+            "Garo Hills",
+            "Goalpara",
+            "Kamrup",
+            "Khasi States",
+            "Khasi and Jaintia Hills",
+            "Lakhimpur",
+            "Lushai Hills",
+            "Manipur",
+            "Naga Hills",
+            "Nowgong",
+            "Sadiya Frontier Tract(N.E.F.A.)",
+            "Sibsagar",
+            "Sylhet"
+          ]
+        },
+        {
+          "source_label": "Baroda",
+          "source_rows": 5,
+          "components": 7,
+          "area_km2": 20648.53469,
+          "bounds": [
+            68.9776817,
+            20.7750795,
+            73.8752992,
+            24.0160108
+          ],
+          "districts": [
+            "Amreli",
+            "Baroda",
+            "Mehsana",
+            "Navsari",
+            "Okhamandal"
+          ]
+        },
+        {
+          "source_label": "Bengal",
+          "source_rows": 16,
+          "components": 4,
+          "area_km2": 82338.423026,
+          "bounds": [
+            86.5098805,
+            21.5555337,
+            92.2176743,
+            27.2893057
+          ],
+          "districts": [
+            "24 - Parganas",
+            "Bankura",
+            "Birbhum",
+            "Burdwan",
+            "Calcutta",
+            "Cooch Behar",
+            "Darjeeling",
+            "Dinajpur",
+            "Hooghly",
+            "Howrah",
+            "Jalpaiguri",
+            "Malda",
+            "Midnapore",
+            "Murshidabad",
+            "Nadia",
+            "Tripura"
+          ]
+        },
+        {
+          "source_label": "Bihar",
+          "source_rows": 16,
+          "components": 1,
+          "area_km2": 188336.352093,
+          "bounds": [
+            83.1453039,
+            21.8914861,
+            88.4746018,
+            27.4696561
+          ],
+          "districts": [
+            "Bhagalpur",
+            "Champaran",
+            "Darbhanga",
+            "Gaya",
+            "Hazaribagh",
+            "Manbhum",
+            "Monghyr",
+            "Muzaffarpur",
+            "Palamau",
+            "Patna",
+            "Purnea",
+            "Ranchi",
+            "Santhal Parganas",
+            "Saran",
+            "Shahabad",
+            "Singhbhum"
+          ]
+        },
+        {
+          "source_label": "Bombay",
+          "source_rows": 49,
+          "components": 6,
+          "area_km2": 228151.307703,
+          "bounds": [
+            71.6328407,
+            14.268871,
+            76.4045204,
+            23.5161697
+          ],
+          "districts": [
+            "Ahmedabad",
+            "Ahmednagar",
+            "Akalkot",
+            "Aundh",
+            "Balasinor",
+            "Bansda",
+            "Baria",
+            "Belgaum",
+            "Bhor",
+            "Bijapur",
+            "Bombay Suburban",
+            "Broach and Panch Mahals",
+            "Cambay",
+            "Chota Udepur",
+            "Dangs",
+            "Dharampur",
+            "Dharwar",
+            "East Khandesh",
+            "Jamkhandi",
+            "Janjira",
+            "Jath",
+            "Jawhar",
+            "Kadana",
+            "Kaira",
+            "Kanara",
+            "Kolaba",
+            "Kolhapur",
+            "Lunawada",
+            "Miraj",
+            "Mudhol",
+            "Nasik",
+            "Pandu Mehwas",
+            "Phaltan",
+            "Poona",
+            "Rajpipla",
+            "Ramdurg",
+            "Ratnagiri",
+            "Sangli",
+            "Sanjeli",
+            "Sankheda Mewas",
+            "Satara",
+            "Savanur",
+            "Sawantwadi",
+            "Sholapur",
+            "Sunth",
+            "Surat",
+            "Surgana",
+            "Thana",
+            "West Khandesh"
+          ]
+        },
+        {
+          "source_label": "Central India Agency",
+          "source_rows": 41,
+          "components": 9,
+          "area_km2": 129425.111851,
+          "bounds": [
+            74.0183281,
+            21.3079817,
+            82.6575969,
+            26.2665583
+          ],
+          "districts": [
+            "Ajaigarh",
+            "Ali Rajpur",
+            "Baoni",
+            "Baraundha",
+            "Barbani",
+            "Beri",
+            "Bhopal",
+            "Bijawar",
+            "Bori",
+            "Charkhari",
+            "Chhatarpur",
+            "Datia",
+            "Dewas",
+            "Dhar",
+            "Indore",
+            "Jaora",
+            "Jaso",
+            "Jhabua",
+            "Jigni",
+            "Jobat",
+            "Kaniadhana",
+            "Khilchipur",
+            "Kothi",
+            "Kukshi (Indore)",
+            "Maihar",
+            "Mathwar",
+            "Mehidpur (Indore)",
+            "Nagode",
+            "Narsinghgarh",
+            "Nemawar (Indore)",
+            "Orchha",
+            "Panna",
+            "Rajgarh",
+            "Rampura (Indore)",
+            "Ratlam",
+            "Rewah",
+            "Sailana",
+            "Samthar",
+            "Sarila",
+            "Sitamau",
+            "Sohawal"
+          ]
+        },
+        {
+          "source_label": "Central Province and Berar",
+          "source_rows": 34,
+          "components": 2,
+          "area_km2": 338927.700473,
+          "bounds": [
+            75.7278076,
+            17.7511479,
+            84.2301462,
+            24.4483581
+          ],
+          "districts": [
+            "Akola",
+            "Amraoti",
+            "Balaghat",
+            "Bastar",
+            "Betul",
+            "Bhandara",
+            "Bilaspur",
+            "Buldana",
+            "Central Province and Berar",
+            "Chanda",
+            "Chang Bhakar",
+            "Chhindwara",
+            "Chhuikhadan",
+            "Drug",
+            "Hoshangabad",
+            "Jashpur",
+            "Jubbulpore",
+            "Kanker",
+            "Kawardha",
+            "Khairagarh",
+            "Korea",
+            "Makrai",
+            "Mandla",
+            "Nagpur",
+            "Nandgaon",
+            "Nimar",
+            "Raigarh",
+            "Raipur",
+            "Sakti",
+            "Sarangarh",
+            "Saugor",
+            "Surguja",
+            "Wardha",
+            "Yeotmal"
+          ]
+        },
+        {
+          "source_label": "Coorg",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 5109.162517,
+          "bounds": [
+            75.2439645,
+            12.2269066,
+            76.1286393,
+            13.1142781
+          ],
+          "districts": [
+            "Coorg"
+          ]
+        },
+        {
+          "source_label": "Daman",
+          "source_rows": 2,
+          "components": 2,
+          "area_km2": 685.247751,
+          "bounds": [
+            72.8670923,
+            20.1143965,
+            73.2090571,
+            20.669513
+          ],
+          "districts": [
+            "Daman"
+          ]
+        },
+        {
+          "source_label": "Delhi",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 1464.377342,
+          "bounds": [
+            76.8012123,
+            28.3111399,
+            77.3372323,
+            28.7077643
+          ],
+          "districts": [
+            "Delhi"
+          ]
+        },
+        {
+          "source_label": "Goa",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 4738.909388,
+          "bounds": [
+            73.6822695,
+            14.966672,
+            74.3660723,
+            15.9631119
+          ],
+          "districts": [
+            "Goa"
+          ]
+        },
+        {
+          "source_label": "Gwalior",
+          "source_rows": 11,
+          "components": 7,
+          "area_km2": 67051.401464,
+          "bounds": [
+            74.5849637,
+            22.0140293,
+            78.98986,
+            26.7789523
+          ],
+          "districts": [
+            "Bhilsa",
+            "Bhind",
+            "Gird",
+            "Goona",
+            "Mandsaur",
+            "Morena",
+            "Sardarpur",
+            "Shajapur",
+            "Sheopur",
+            "Shivpuri",
+            "Ujjain"
+          ]
+        },
+        {
+          "source_label": "Himachal",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 3723.181955,
+          "bounds": [
+            76.6904596,
+            30.5205192,
+            77.7406509,
+            31.1717326
+          ],
+          "districts": [
+            "Shimla"
+          ]
+        },
+        {
+          "source_label": "Hyderabad",
+          "source_rows": 17,
+          "components": 1,
+          "area_km2": 216802.676544,
+          "bounds": [
+            74.6210594,
+            15.2785548,
+            81.4167986,
+            20.6673911
+          ],
+          "districts": [
+            "Adilabad",
+            "Atraf-i-Balda",
+            "Aurangabad",
+            "Baghat",
+            "Bidar",
+            "Bir",
+            "Gulbarga",
+            "Karimnagar",
+            "Mahbubnagar",
+            "Medak",
+            "Nalgonda",
+            "Nander",
+            "Nizamabad",
+            "Osmanabad",
+            "Parbhani",
+            "Raichur",
+            "Warangal"
+          ]
+        },
+        {
+          "source_label": "Jammu and kashmir",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 229295.911588,
+          "bounds": [
+            72.2530394,
+            32.1381575,
+            80.3505988,
+            37.0058693
+          ],
+          "districts": [
+            "Jammu and kashmir"
+          ]
+        },
+        {
+          "source_label": "Karikal",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 221.802065,
+          "bounds": [
+            79.6997737,
+            10.7158242,
+            79.8011782,
+            10.9693142
+          ],
+          "districts": [
+            "Karikal"
+          ]
+        },
+        {
+          "source_label": "Madras",
+          "source_rows": 30,
+          "components": 2,
+          "area_km2": 361375.23522,
+          "bounds": [
+            74.3791321,
+            8.0669945,
+            84.6689394,
+            19.1463534
+          ],
+          "districts": [
+            "Anantapur",
+            "Banganapalle",
+            "Bellary",
+            "Chingleput",
+            "Chittoor",
+            "Cochin",
+            "Coimbatore",
+            "Cuddapah",
+            "Godavari East",
+            "Godavari West",
+            "Guntur",
+            "Kistna",
+            "Kurnool",
+            "Madras",
+            "Madura",
+            "Malabar",
+            "Nellore",
+            "Nilgiris",
+            "North Arcot",
+            "Pudukkottai",
+            "Ramnad",
+            "Salem",
+            "Sandur",
+            "South Arcot",
+            "South Kanara",
+            "Tanjore",
+            "Tinnevelly",
+            "Travancore",
+            "Trichinopoly",
+            "Vizagapatam"
+          ]
+        },
+        {
+          "source_label": "Mahe",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 200.908231,
+          "bounds": [
+            75.3578898,
+            11.7015274,
+            75.5307784,
+            11.8590762
+          ],
+          "districts": [
+            "Mahe"
+          ]
+        },
+        {
+          "source_label": "Mysore",
+          "source_rows": 9,
+          "components": 1,
+          "area_km2": 73266.068396,
+          "bounds": [
+            74.5723584,
+            11.7977535,
+            78.5024889,
+            15.1805195
+          ],
+          "districts": [
+            "Bangalore",
+            "Chitaldrug",
+            "Hassan",
+            "Kadur",
+            "Kolar",
+            "Mandya",
+            "Mysore",
+            "Shimoga",
+            "Tumkur"
+          ]
+        },
+        {
+          "source_label": "Naga tribes",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 11442.683828,
+          "bounds": [
+            94.1505873,
+            25.6152148,
+            95.6234807,
+            27.3268758
+          ],
+          "districts": [
+            "Naga tribes"
+          ]
+        },
+        {
+          "source_label": "Orissa",
+          "source_rows": 32,
+          "components": 1,
+          "area_km2": 149372.492232,
+          "bounds": [
+            81.5552772,
+            17.7773906,
+            87.4439825,
+            22.8067853
+          ],
+          "districts": [
+            "Athgarh",
+            "Athmallik",
+            "Balasore",
+            "Bamra",
+            "Baramba",
+            "Baud",
+            "Bonai",
+            "Cuttack",
+            "Daspalla",
+            "Dhenkanal",
+            "Gangpur",
+            "Ganjam",
+            "Hindol",
+            "Kalahandi",
+            "Keonjhar",
+            "Khandpara",
+            "Kharsawan",
+            "Koraput",
+            "Mayurbhanj",
+            "Narsinghpur",
+            "Nayagarh",
+            "Nilgiri",
+            "Pal Lahara",
+            "Patna",
+            "Puri",
+            "Rairakhol",
+            "Ranpur",
+            "Sambalpur",
+            "Seraikela",
+            "Sonepur",
+            "Talcher",
+            "Tigiria"
+          ]
+        },
+        {
+          "source_label": "Pondicherry",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 353.288091,
+          "bounds": [
+            79.6439502,
+            11.8176792,
+            79.8420538,
+            12.0385275
+          ],
+          "districts": [
+            "Pondicherry"
+          ]
+        },
+        {
+          "source_label": "Punjab",
+          "source_rows": 31,
+          "components": 4,
+          "area_km2": 151160.477493,
+          "bounds": [
+            73.7858816,
+            27.5248188,
+            78.9498833,
+            33.1173574
+          ],
+          "districts": [
+            "Ambala",
+            "Amritsar",
+            "Bashahr",
+            "Bilaspur",
+            "Chamba",
+            "Dujana",
+            "Faridkot",
+            "Ferozepur",
+            "Gurdaspur",
+            "Gurgaon",
+            "Hissar",
+            "Hoshiarpur",
+            "Jind",
+            "Jubbal",
+            "Jullundur",
+            "Kalsia",
+            "Kangra",
+            "Kapurthala",
+            "Karnal",
+            "Loharu",
+            "Ludhiana",
+            "Malerkotla",
+            "Mandi",
+            "Nabha",
+            "Nalagarh",
+            "Pataudi",
+            "Patiala",
+            "Rohtak",
+            "Simla",
+            "Sirmoor",
+            "Suket"
+          ]
+        },
+        {
+          "source_label": "Rajputana Agency",
+          "source_rows": 24,
+          "components": 2,
+          "area_km2": 329354.697833,
+          "bounds": [
+            69.5034029,
+            22.9579325,
+            78.2851769,
+            30.0032324
+          ],
+          "districts": [
+            "Abu",
+            "Alwar",
+            "Banswara",
+            "Bharatpur",
+            "Bikaner",
+            "Bundi",
+            "Danta",
+            "Dholpur",
+            "Dungarpur",
+            "Jaipur",
+            "Jaisalmer",
+            "Jhalawar",
+            "Karauli",
+            "Kishangarh",
+            "Kotah",
+            "Kushalgarh (chiefship)",
+            "Lawa (estate)",
+            "Marwar",
+            "Mewar",
+            "Palanpur",
+            "Partabgarh",
+            "Shahpura",
+            "Sirohi",
+            "Tonk"
+          ]
+        },
+        {
+          "source_label": "Rann of Kutch",
+          "source_rows": 2,
+          "components": 2,
+          "area_km2": 21396.5641,
+          "bounds": [
+            68.2119018,
+            23.1069642,
+            71.7440653,
+            24.686189
+          ],
+          "districts": [
+            "Rann of Kutch"
+          ]
+        },
+        {
+          "source_label": "Sikkim",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 6195.930213,
+          "bounds": [
+            87.9485759,
+            27.2146159,
+            88.8589712,
+            28.1058222
+          ],
+          "districts": [
+            "Sikkim"
+          ]
+        },
+        {
+          "source_label": "United Province",
+          "source_rows": 51,
+          "components": 1,
+          "area_km2": 291838.730187,
+          "bounds": [
+            77.0310791,
+            23.9079225,
+            84.4538806,
+            31.4003853
+          ],
+          "districts": [
+            "Agra",
+            "Aligarh",
+            "Allahabad",
+            "Almora",
+            "Azamgarh",
+            "Bahraich",
+            "Ballia",
+            "Banda",
+            "Bara Banki",
+            "Bareilly",
+            "Basti",
+            "Benares",
+            "Bijnor",
+            "Budaun",
+            "Bulandshahr",
+            "Cawnpore",
+            "Dehra Dun",
+            "Etah",
+            "Etawah",
+            "Farrukhabad",
+            "Fatehpur",
+            "Fyzabad",
+            "Garhwal",
+            "Ghazipur",
+            "Gonda",
+            "Gorakhpur",
+            "Hamirpur",
+            "Hardoi",
+            "Jalaun",
+            "Jaunpur",
+            "Jhansi",
+            "Kheri",
+            "Lucknow",
+            "Mainpuri",
+            "Meerut",
+            "Mirzapur",
+            "Moradabad",
+            "Muttra",
+            "Muzaffarnagar",
+            "Nainital",
+            "Partabgarh",
+            "Pilibhit",
+            "Rae Bareli",
+            "Saharanpur",
+            "Shahjahanpur",
+            "Sitapur",
+            "Sultanpur",
+            "Unao",
+            "United Province"
+          ]
+        },
+        {
+          "source_label": "Western India State Agency",
+          "source_rows": 34,
+          "components": 3,
+          "area_km2": 86487.807386,
+          "bounds": [
+            68.4307383,
+            20.8082117,
+            73.7934646,
+            24.5855397
+          ],
+          "districts": [
+            "Bagsra",
+            "Bantwa",
+            "Bhavnagar",
+            "Cutch",
+            "Deodar",
+            "Dharangadhra",
+            "Dhrol",
+            "Eastern Kathiawar Agency",
+            "Gondal",
+            "Idar",
+            "Jafrabad",
+            "Jasdan",
+            "Jetpur",
+            "Junagadh",
+            "Khairasara",
+            "Kotda Sanghani",
+            "Lathi",
+            "Malia",
+            "Morvi",
+            "Navanagar",
+            "Palitana",
+            "Porbandar",
+            "Radhanpur",
+            "Rajkot",
+            "Sabarkantha Agency",
+            "Santalpur",
+            "Suigam",
+            "Thara",
+            "Tharad",
+            "Vijayanagar",
+            "Virpur",
+            "Wankaner",
+            "Wao",
+            "Wardhi"
+          ]
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "placement_probes": [
+        {
+          "place": "Dehradun",
+          "longitude": 78.04277777777777,
+          "latitude": 30.32,
+          "source_url": "https://nndehradun.uk.gov.in/nagar-nigam-dehradun/",
+          "matched_labels": [
+            "United Province"
+          ],
+          "matched_row_indices": [
+            225
+          ]
+        },
+        {
+          "place": "New Delhi IMD station",
+          "longitude": 77.2,
+          "latitude": 28.583333333333332,
+          "source_url": "https://metnet.imd.gov.in/imddir/obs_result_details.php?field1=42182",
+          "matched_labels": [
+            "Delhi"
+          ],
+          "matched_row_indices": [
+            266
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1951,
+      "filename": "India-State-Districts-1951.parquet",
+      "sha256": "07f230ca6c3b320e4c831287e7ec264e105f7ca3cd57a370fc400fd3a776dbf5",
+      "bytes": 300538,
+      "source_crs": "OGC:CRS84",
+      "fields": [
+        "Id",
+        "State",
+        "Special Ty",
+        "District",
+        "geometry"
+      ],
+      "group_field": "State",
+      "rows": 348,
+      "named_groups": 37,
+      "null_group_rows": 14,
+      "invalid_source_rows": [],
+      "coverage_components": 30,
+      "coverage_area_km2": 3237673.862347,
+      "named_groups_uncovered_source_area_km2": 3339.532994,
+      "dissolve_source_symmetric_difference_km2": 0.0,
+      "inter_group_overlaps": [
+        {
+          "a": "Ajmer",
+          "b": "Rajasthan",
+          "area_km2": 0.000133
+        },
+        {
+          "a": "Bihar",
+          "b": "Madhya Pradesh",
+          "area_km2": 0.002344
+        },
+        {
+          "a": "Bihar",
+          "b": "Orissa",
+          "area_km2": 0.027653
+        },
+        {
+          "a": "Bihar",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.002684
+        },
+        {
+          "a": "Bihar",
+          "b": "West Bengal",
+          "area_km2": 0.056527
+        },
+        {
+          "a": "Bombay",
+          "b": "Hyderabad",
+          "area_km2": 0.018854
+        },
+        {
+          "a": "Bombay",
+          "b": "Madhya Bharat",
+          "area_km2": 0.042779
+        },
+        {
+          "a": "Bombay",
+          "b": "Madhya Pradesh",
+          "area_km2": 2.8e-05
+        },
+        {
+          "a": "Bombay",
+          "b": "Madras",
+          "area_km2": 0.00011
+        },
+        {
+          "a": "Bombay",
+          "b": "Mysore",
+          "area_km2": 0.000711
+        },
+        {
+          "a": "Bombay",
+          "b": "Rajasthan",
+          "area_km2": 0.003001
+        },
+        {
+          "a": "Bombay",
+          "b": "Saurashtra",
+          "area_km2": 0.000531
+        },
+        {
+          "a": "Delhi",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.000111
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Jammu and Kashmir",
+          "area_km2": 6.3e-05
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Patial and East Punjab States Union",
+          "area_km2": 5.3e-05
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Punjab",
+          "area_km2": 0.001177
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.007701
+        },
+        {
+          "a": "Hyderabad",
+          "b": "Madhya Pradesh",
+          "area_km2": 0.037113
+        },
+        {
+          "a": "Hyderabad",
+          "b": "Madras",
+          "area_km2": 0.068989
+        },
+        {
+          "a": "Jammu and Kashmir",
+          "b": "Punjab",
+          "area_km2": 0.000228
+        },
+        {
+          "a": "Madhya Bharat",
+          "b": "Madhya Pradesh",
+          "area_km2": 0.012159
+        },
+        {
+          "a": "Madhya Bharat",
+          "b": "Rajasthan",
+          "area_km2": 0.070374
+        },
+        {
+          "a": "Madhya Bharat",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.022042
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Madras",
+          "area_km2": 6e-06
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Orissa",
+          "area_km2": 0.000391
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.000401
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Vindhya Pradesh",
+          "area_km2": 0.005919
+        },
+        {
+          "a": "Madras",
+          "b": "Mysore",
+          "area_km2": 0.004991
+        },
+        {
+          "a": "Madras",
+          "b": "Orissa",
+          "area_km2": 0.041655
+        },
+        {
+          "a": "Madras",
+          "b": "Travancore-Cochin",
+          "area_km2": 0.000754
+        },
+        {
+          "a": "Orissa",
+          "b": "West Bengal",
+          "area_km2": 0.001547
+        },
+        {
+          "a": "Patial and East Punjab States Union",
+          "b": "Punjab",
+          "area_km2": 0.001633
+        },
+        {
+          "a": "Patial and East Punjab States Union",
+          "b": "Rajasthan",
+          "area_km2": 0.00228
+        },
+        {
+          "a": "Punjab",
+          "b": "Rajasthan",
+          "area_km2": 0.003397
+        },
+        {
+          "a": "Punjab",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.088929
+        },
+        {
+          "a": "Rajasthan",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.00024
+        },
+        {
+          "a": "Uttar Pradesh",
+          "b": "Vindhya Pradesh",
+          "area_km2": 0.019837
+        }
+      ],
+      "unassigned_rows": [
+        {
+          "row_index": 308,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.7313508,
+            21.4935648,
+            88.8024991,
+            21.5618685
+          ],
+          "area_km2": 40.614909
+        },
+        {
+          "row_index": 309,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.7480776,
+            21.5896968,
+            88.9444423,
+            21.8877009
+          ],
+          "area_km2": 460.021239
+        },
+        {
+          "row_index": 310,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.5843939,
+            21.5136754,
+            88.7513618,
+            21.8741014
+          ],
+          "area_km2": 433.452156
+        },
+        {
+          "row_index": 311,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.488764,
+            21.7766874,
+            88.5758915,
+            21.8778268
+          ],
+          "area_km2": 73.794608
+        },
+        {
+          "row_index": 312,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.2429477,
+            21.6184571,
+            88.2987513,
+            21.730084
+          ],
+          "area_km2": 44.874899
+        },
+        {
+          "row_index": 313,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.3989656,
+            21.4474609,
+            88.5421604,
+            21.7898355
+          ],
+          "area_km2": 342.911965
+        },
+        {
+          "row_index": 314,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.3210886,
+            21.5371438,
+            88.3984567,
+            21.7605046
+          ],
+          "area_km2": 131.856526
+        },
+        {
+          "row_index": 315,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.2585483,
+            21.545594,
+            88.301102,
+            21.598673
+          ],
+          "area_km2": 15.770488
+        },
+        {
+          "row_index": 316,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            87.7611005,
+            21.4893256,
+            87.8473853,
+            21.5837974
+          ],
+          "area_km2": 32.717556
+        },
+        {
+          "row_index": 317,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.1174176,
+            21.485448,
+            88.2398444,
+            21.7203226
+          ],
+          "area_km2": 202.641506
+        },
+        {
+          "row_index": 318,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            87.9484405,
+            21.7881166,
+            88.0156252,
+            21.8937594
+          ],
+          "area_km2": 51.121206
+        },
+        {
+          "row_index": 319,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            87.936758,
+            21.5488945,
+            88.1019996,
+            21.7811596
+          ],
+          "area_km2": 265.648833
+        },
+        {
+          "row_index": 346,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            93.6892989,
+            7.309076,
+            93.8254103,
+            7.4977909
+          ],
+          "area_km2": 156.958871
+        },
+        {
+          "row_index": 347,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            93.6843634,
+            6.7899573,
+            93.9744959,
+            7.268747
+          ],
+          "area_km2": 1087.148233
+        }
+      ],
+      "groups": [
+        {
+          "source_label": "Ajmer",
+          "source_rows": 1,
+          "components": 2,
+          "area_km2": 7875.430038,
+          "bounds": [
+            73.859743,
+            25.6220706,
+            75.306596,
+            26.9092895
+          ],
+          "districts": [
+            "Ajmer"
+          ]
+        },
+        {
+          "source_label": "Andaman and Nicobar Islands",
+          "source_rows": 15,
+          "components": 15,
+          "area_km2": 5545.389773,
+          "bounds": [
+            92.1322971,
+            7.9017875,
+            93.6280169,
+            13.6648283
+          ],
+          "districts": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "source_label": "Assam",
+          "source_rows": 17,
+          "components": 1,
+          "area_km2": 215981.474652,
+          "bounds": [
+            89.6460703,
+            22.0679677,
+            97.3581088,
+            29.4690154
+          ],
+          "districts": [
+            "Abor Hills",
+            "Balipara Frontier Tract",
+            "Cachar",
+            "Darrang\r\n",
+            "Garo Hills",
+            "Goalpara",
+            "Kamrup\r\n",
+            "Lakhimpur\r\n",
+            "Lushai Hills",
+            "Mishmi Hills",
+            "Naga Hills",
+            "Nowgong\r\n",
+            "Sibsagar\r\n",
+            "Tirap Frontier Tract",
+            "Tuensang",
+            "United Khasi and Jaintia Hills",
+            "United Mikir and North Cachar Hills\r\n"
+          ]
+        },
+        {
+          "source_label": "Bhopal",
+          "source_rows": 2,
+          "components": 1,
+          "area_km2": 18148.390254,
+          "bounds": [
+            76.4329053,
+            22.5315352,
+            78.8501589,
+            23.8574642
+          ],
+          "districts": [
+            "Raisen",
+            "Sehore"
+          ]
+        },
+        {
+          "source_label": "Bihar",
+          "source_rows": 18,
+          "components": 1,
+          "area_km2": 180498.809337,
+          "bounds": [
+            83.2940365,
+            21.9938748,
+            88.4746018,
+            27.4758196
+          ],
+          "districts": [
+            "Bhagalpur",
+            "Champaran",
+            "Darbhanga",
+            "Dhanbad",
+            "Gaya",
+            "Hazaribagh",
+            "Monghyr",
+            "Muzaffarpur",
+            "Palamau",
+            "Patna",
+            "Purnea",
+            "Purulia",
+            "Ranchi",
+            "Saharsa",
+            "Santal Parganas",
+            "Saran",
+            "Shahabad",
+            "Singhbhum"
+          ]
+        },
+        {
+          "source_label": "Bilaspur",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 1135.535991,
+          "bounds": [
+            76.3793592,
+            31.1489634,
+            76.8343877,
+            31.5651231
+          ],
+          "districts": [
+            "Bilaspur"
+          ]
+        },
+        {
+          "source_label": "Bombay",
+          "source_rows": 28,
+          "components": 4,
+          "area_km2": 281342.117039,
+          "bounds": [
+            68.9776817,
+            14.0191808,
+            76.4766317,
+            24.6307691
+          ],
+          "districts": [
+            "Ahmedabad",
+            "Ahmednagar",
+            "Amreli",
+            "Banaskantha",
+            "Baroda",
+            "Belgaum",
+            "Bijapur",
+            "Broach",
+            "Dangs",
+            "Dharwar",
+            "East Khandesh",
+            "Greater Bombay",
+            "Kaira",
+            "Kanara",
+            "Kolaba",
+            "Kolhapur",
+            "Mehsana",
+            "Nasik",
+            "Panch Mahals",
+            "Poona",
+            "Ratnagiri",
+            "Sabarkantha",
+            "Satara North",
+            "Satara South",
+            "Sholapur",
+            "Surat",
+            "Thana",
+            "West Khandesh"
+          ]
+        },
+        {
+          "source_label": "Chandernagore",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 191.437309,
+          "bounds": [
+            88.1563887,
+            22.8147957,
+            88.3278778,
+            22.9989777
+          ],
+          "districts": [
+            "Chandernagore"
+          ]
+        },
+        {
+          "source_label": "Coorg",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 4294.598008,
+          "bounds": [
+            75.4090217,
+            12.0257751,
+            76.1600844,
+            12.9165682
+          ],
+          "districts": [
+            "Coorg"
+          ]
+        },
+        {
+          "source_label": "Daman",
+          "source_rows": 2,
+          "components": 2,
+          "area_km2": 776.701794,
+          "bounds": [
+            72.7716764,
+            20.0824534,
+            73.2428518,
+            20.5418162
+          ],
+          "districts": [
+            "Daman"
+          ]
+        },
+        {
+          "source_label": "Delhi",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 1542.242558,
+          "bounds": [
+            76.8391215,
+            28.3516147,
+            77.3749124,
+            28.8091802
+          ],
+          "districts": [
+            "Delhi"
+          ]
+        },
+        {
+          "source_label": "Goa",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 3759.150361,
+          "bounds": [
+            73.6830629,
+            14.9852887,
+            74.3185541,
+            15.8879313
+          ],
+          "districts": [
+            "Goa"
+          ]
+        },
+        {
+          "source_label": "Himachal Pradesh",
+          "source_rows": 4,
+          "components": 2,
+          "area_km2": 25717.428788,
+          "bounds": [
+            75.7675389,
+            30.3007457,
+            78.9837064,
+            33.1002172
+          ],
+          "districts": [
+            "Chamba",
+            "Mahasu",
+            "Mandi",
+            "Sirmoor"
+          ]
+        },
+        {
+          "source_label": "Hyderabad",
+          "source_rows": 16,
+          "components": 1,
+          "area_km2": 209368.497941,
+          "bounds": [
+            74.6599786,
+            15.1914089,
+            81.5683754,
+            20.6685329
+          ],
+          "districts": [
+            "Adilabad",
+            "Aurangabad",
+            "Bhir",
+            "Bidar",
+            "Gulbarga",
+            "Hyderabad",
+            "Karimnagar",
+            "Mahbubnagar",
+            "Medak",
+            "Nalgonda",
+            "Nanded",
+            "Nizamabad",
+            "Osmanabad",
+            "Parbhani",
+            "Raichur",
+            "Warangal"
+          ]
+        },
+        {
+          "source_label": "Jammu and Kashmir",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 228725.619071,
+          "bounds": [
+            72.2530394,
+            32.1826862,
+            80.3505988,
+            37.0058693
+          ],
+          "districts": [
+            "Jammu and Kashmir"
+          ]
+        },
+        {
+          "source_label": "Karaikal (P)",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 72.674142,
+          "bounds": [
+            79.7300342,
+            10.8972546,
+            79.800173,
+            10.9999882
+          ],
+          "districts": []
+        },
+        {
+          "source_label": "Kutch",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 19360.273165,
+          "bounds": [
+            68.4307383,
+            22.8346564,
+            71.1024805,
+            23.9375578
+          ],
+          "districts": [
+            "Kutch"
+          ]
+        },
+        {
+          "source_label": "Madhya Bharat",
+          "source_rows": 16,
+          "components": 1,
+          "area_km2": 118405.861357,
+          "bounds": [
+            74.0722547,
+            21.3384127,
+            79.1157847,
+            26.8013621
+          ],
+          "districts": [
+            "Bhilsa",
+            "Bhind",
+            "Dewas",
+            "Dhar",
+            "Gird",
+            "Goona",
+            "Indore",
+            "Jhabua",
+            "Mandsaur",
+            "Morena",
+            "Nimar",
+            "Rajgarh",
+            "Ratlam",
+            "Shajapur",
+            "Shivpuri",
+            "Ujjain"
+          ]
+        },
+        {
+          "source_label": "Madhya Pradesh",
+          "source_rows": 22,
+          "components": 1,
+          "area_km2": 336592.280979,
+          "bounds": [
+            75.9634386,
+            17.7679457,
+            84.3549399,
+            24.4336276
+          ],
+          "districts": [
+            "Akola",
+            "Amravati",
+            "Balaghat",
+            "Bastar",
+            "Betul",
+            "Bhandara",
+            "Bilaspur",
+            "Buldana",
+            "Chanda",
+            "Chhindwara",
+            "Durg",
+            "Hoshangabad",
+            "Jabalpur",
+            "Mandla",
+            "Nagpur",
+            "Nimar",
+            "Raigarh",
+            "Raipur",
+            "Sagar",
+            "Surguja",
+            "Wardha",
+            "Yeotmal"
+          ]
+        },
+        {
+          "source_label": "Madras",
+          "source_rows": 26,
+          "components": 2,
+          "area_km2": 327376.512034,
+          "bounds": [
+            74.4778755,
+            8.138482,
+            84.6675028,
+            19.1122934
+          ],
+          "districts": [
+            "Anantapur",
+            "Bellary",
+            "Chingleput",
+            "Chittoor",
+            "Coimbatore",
+            "Cuddapah",
+            "East Godavari",
+            "Guntur",
+            "Krishna",
+            "Kurnool",
+            "Madras",
+            "Madurai",
+            "Malabar",
+            "Nellore",
+            "Nilgiris",
+            "North Arcot",
+            "Ramanathapuram",
+            "Salem",
+            "South Arcot",
+            "South Kanara",
+            "Srikakulam",
+            "Tanjore",
+            "Tiruchirapalli",
+            "Tirunelveli",
+            "Vizagapatnam",
+            "West Godavari"
+          ]
+        },
+        {
+          "source_label": "Mahe (P)",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 238.624565,
+          "bounds": [
+            75.3620366,
+            11.7253762,
+            75.5768193,
+            11.8888437
+          ],
+          "districts": [
+            "Mahe (P)"
+          ]
+        },
+        {
+          "source_label": "Manipur",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 22017.738566,
+          "bounds": [
+            92.8636308,
+            23.9512217,
+            94.659686,
+            25.7179879
+          ],
+          "districts": [
+            "Manipur"
+          ]
+        },
+        {
+          "source_label": "Mysore",
+          "source_rows": 9,
+          "components": 1,
+          "area_km2": 77371.605976,
+          "bounds": [
+            74.666708,
+            11.6485073,
+            78.5935922,
+            15.0854176
+          ],
+          "districts": [
+            "Bangalore",
+            "Chikmagalur",
+            "Chitaldrug",
+            "Hassan",
+            "Kolar",
+            "Mandya",
+            "Mysore",
+            "Shimoga",
+            "Tumkur"
+          ]
+        },
+        {
+          "source_label": "Orissa",
+          "source_rows": 13,
+          "components": 1,
+          "area_km2": 152633.772545,
+          "bounds": [
+            81.4406958,
+            17.7883459,
+            87.403136,
+            22.5654437
+          ],
+          "districts": [
+            "Balasore",
+            "Bolangir",
+            "Cuttack",
+            "Dhenkanal",
+            "Ganjam",
+            "Kalahandi",
+            "Keonjhar",
+            "Koraput",
+            "Mayurbhanj",
+            "Phulbani",
+            "Puri",
+            "Sambalpur",
+            "Sundargarh"
+          ]
+        },
+        {
+          "source_label": "Patial and East Punjab States Union",
+          "source_rows": 8,
+          "components": 5,
+          "area_km2": 24756.086835,
+          "bounds": [
+            74.3113426,
+            27.72995,
+            76.9620186,
+            31.5726374
+          ],
+          "districts": [
+            "Barnala",
+            "Bhatinda",
+            "Fatehgarh Sahib",
+            "Kapurthala",
+            "Kohistan",
+            "Mohindergarh",
+            "Patiala",
+            "Sangrur"
+          ]
+        },
+        {
+          "source_label": "Pondicherry",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 298.899789,
+          "bounds": [
+            79.6240506,
+            11.872562,
+            79.8616018,
+            12.058452
+          ],
+          "districts": [
+            "Pondicherry"
+          ]
+        },
+        {
+          "source_label": "Punjab",
+          "source_rows": 13,
+          "components": 2,
+          "area_km2": 100459.784607,
+          "bounds": [
+            73.841857,
+            27.6369193,
+            78.6024669,
+            33.1454522
+          ],
+          "districts": [
+            "Ambala",
+            "Amritsar",
+            "Ferozepur",
+            "Gurdaspur",
+            "Gurgaon",
+            "Hissar",
+            "Hoshiarpur",
+            "Jullundur",
+            "Kangra",
+            "Karnal",
+            "Ludhiana",
+            "Rohtak",
+            "Simla"
+          ]
+        },
+        {
+          "source_label": "Rajasthan",
+          "source_rows": 25,
+          "components": 2,
+          "area_km2": 329381.049377,
+          "bounds": [
+            69.5034029,
+            23.0103473,
+            78.2607539,
+            30.0307153
+          ],
+          "districts": [
+            "Alwar",
+            "Banswara",
+            "Barmer",
+            "Bharatpur",
+            "Bhilwara",
+            "Bikaner",
+            "Bundi",
+            "Chittorgarh",
+            "Churu",
+            "Dungarpur",
+            "Ganganagar",
+            "Jaipur",
+            "Jaisalmer",
+            "Jalore",
+            "Jhalawar",
+            "Jhunjhunu",
+            "Jodhpur",
+            "Kotah",
+            "Nagaur",
+            "Pali",
+            "Sikar",
+            "Sirohi",
+            "Swai Madhopur",
+            "Tonk",
+            "Udaipur"
+          ]
+        },
+        {
+          "source_label": "Rann of Kutch",
+          "source_rows": 2,
+          "components": 2,
+          "area_km2": 15915.217434,
+          "bounds": [
+            68.2119018,
+            23.3598901,
+            71.4556673,
+            24.7187154
+          ],
+          "districts": [
+            "Kutch"
+          ]
+        },
+        {
+          "source_label": "Saurashtra",
+          "source_rows": 5,
+          "components": 1,
+          "area_km2": 51189.886716,
+          "bounds": [
+            69.1216626,
+            20.8238997,
+            72.2333413,
+            23.4856678
+          ],
+          "districts": [
+            "Central Saurashtra",
+            "Gohilwad",
+            "Halar",
+            "Sorath",
+            "Zalawad"
+          ]
+        },
+        {
+          "source_label": "Sikkim",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 6975.841746,
+          "bounds": [
+            87.9565783,
+            27.0921952,
+            88.8592616,
+            28.1058222
+          ],
+          "districts": [
+            "Sikkim"
+          ]
+        },
+        {
+          "source_label": "Travancore-Cochin",
+          "source_rows": 4,
+          "components": 2,
+          "area_km2": 25679.298232,
+          "bounds": [
+            76.01392,
+            8.0669945,
+            77.5899075,
+            10.876656
+          ],
+          "districts": [
+            "Kottayam",
+            "Quilon",
+            "Trichur",
+            "Trivandrum"
+          ]
+        },
+        {
+          "source_label": "Tripura",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 10264.353334,
+          "bounds": [
+            91.0208191,
+            23.0370455,
+            92.1846895,
+            24.6115791
+          ],
+          "districts": [
+            "Tripura"
+          ]
+        },
+        {
+          "source_label": "Uttar Pradesh",
+          "source_rows": 51,
+          "components": 1,
+          "area_km2": 295503.423432,
+          "bounds": [
+            77.0467975,
+            23.8325257,
+            84.5506871,
+            31.4003853
+          ],
+          "districts": [
+            "Agra",
+            "Aligarh",
+            "Allahabad",
+            "Almora",
+            "Azamgarh",
+            "Bahraich",
+            "Ballia",
+            "Banares",
+            "Banda",
+            "Bara Banki",
+            "Bareilly",
+            "Basti",
+            "Bijnor",
+            "Budaun",
+            "Bulandshahr",
+            "Dehra Dun",
+            "Deoria",
+            "Etah",
+            "Etawah",
+            "Faizabad",
+            "Farrukhabad",
+            "Fatehpur",
+            "Garhwal",
+            "Ghazipur",
+            "Gonda",
+            "Gorakhpur",
+            "Hamirpur",
+            "Hardoi",
+            "Jalaun",
+            "Jaunpur",
+            "Jhansi",
+            "Kanpur",
+            "Kheri",
+            "Lucknow",
+            "Mainpuri",
+            "Mathura",
+            "Meerut",
+            "Mirzapur",
+            "Moradabad",
+            "Muzaffarnagar",
+            "Naini Tal",
+            "Pilibhit",
+            "Pratapgarh",
+            "Rae Bareli",
+            "Rampur",
+            "Saharanpur",
+            "Shahjahanpur",
+            "Sitapur",
+            "Sultanpur",
+            "Tehri Garhwal",
+            "Unnao"
+          ]
+        },
+        {
+          "source_label": "Vindhya Pradesh",
+          "source_rows": 8,
+          "components": 2,
+          "area_km2": 60929.171375,
+          "bounds": [
+            78.2183316,
+            22.7391933,
+            82.8060665,
+            26.2515568
+          ],
+          "districts": [
+            "Chhatarpur",
+            "Datia",
+            "Panna",
+            "Rewa",
+            "Satna",
+            "Shahdol",
+            "Sidhi",
+            "Tikamgarh"
+          ]
+        },
+        {
+          "source_label": "West Bengal",
+          "source_rows": 15,
+          "components": 2,
+          "area_km2": 73915.430481,
+          "bounds": [
+            86.4510625,
+            21.548224,
+            89.8644156,
+            27.2664291
+          ],
+          "districts": [
+            "24 - Parganas",
+            "Bankura",
+            "Birbhum",
+            "Burdwan",
+            "Calcutta",
+            "Cooch Behar",
+            "Darjeeling",
+            "Hooghly",
+            "Howrah",
+            "Jalpaiguri",
+            "Malda",
+            "Midnapur",
+            "Murshidabad",
+            "Nadia",
+            "West Dinajpur"
+          ]
+        },
+        {
+          "source_label": "Yanam",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 94.263316,
+          "bounds": [
+            82.157535,
+            16.6790678,
+            82.2783153,
+            16.7702678
+          ],
+          "districts": [
+            "Yanam"
+          ]
+        },
+        {
+          "source_label": null,
+          "source_rows": 14,
+          "components": 14,
+          "area_km2": 3339.532994,
+          "bounds": [
+            87.7611005,
+            6.7899573,
+            93.9744959,
+            21.8937594
+          ],
+          "districts": []
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "placement_probes": [
+        {
+          "place": "Dehradun",
+          "longitude": 78.04277777777777,
+          "latitude": 30.32,
+          "source_url": "https://nndehradun.uk.gov.in/nagar-nigam-dehradun/",
+          "matched_labels": [
+            "Uttar Pradesh"
+          ],
+          "matched_row_indices": [
+            154
+          ]
+        },
+        {
+          "place": "New Delhi IMD station",
+          "longitude": 77.2,
+          "latitude": 28.583333333333332,
+          "source_url": "https://metnet.imd.gov.in/imddir/obs_result_details.php?field1=42182",
+          "matched_labels": [
+            "Delhi"
+          ],
+          "matched_row_indices": [
+            197
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1961,
+      "filename": "India-State-Districts-1961.parquet",
+      "sha256": "2c3532c4e5a7f4a50fc693e18c2b57baf3ab2b2ee339585bb7e29fbf992b1f84",
+      "bytes": 331794,
+      "source_crs": "OGC:CRS84",
+      "fields": [
+        "Id",
+        "State",
+        "District",
+        "geometry"
+      ],
+      "group_field": "State",
+      "rows": 382,
+      "named_groups": 28,
+      "null_group_rows": 18,
+      "invalid_source_rows": [],
+      "coverage_components": 43,
+      "coverage_area_km2": 3244715.389048,
+      "named_groups_uncovered_source_area_km2": 2919.770681,
+      "dissolve_source_symmetric_difference_km2": 0.0,
+      "inter_group_overlaps": [
+        {
+          "a": "Andhra Pradesh",
+          "b": "Madhya Pradesh",
+          "area_km2": 0.000239
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Maharashtra",
+          "area_km2": 9.8e-05
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Mysore",
+          "area_km2": 0.000135
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Orissa",
+          "area_km2": 0.012
+        },
+        {
+          "a": "Assam",
+          "b": "North-East Frontier Agency",
+          "area_km2": 0.000635
+        },
+        {
+          "a": "Bihar",
+          "b": "Madhya Pradesh",
+          "area_km2": 0.000126
+        },
+        {
+          "a": "Bihar",
+          "b": "Orissa",
+          "area_km2": 0.005044
+        },
+        {
+          "a": "Bihar",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.002872
+        },
+        {
+          "a": "Bihar",
+          "b": "West Bengal",
+          "area_km2": 0.001043
+        },
+        {
+          "a": "Delhi",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.000649
+        },
+        {
+          "a": "Gujarat",
+          "b": "Madhya Pradesh",
+          "area_km2": 6.2e-05
+        },
+        {
+          "a": "Gujarat",
+          "b": "Maharashtra",
+          "area_km2": 0.000881
+        },
+        {
+          "a": "Gujarat",
+          "b": "Rajasthan",
+          "area_km2": 0.000152
+        },
+        {
+          "a": "Gujarat",
+          "b": "Rann Of Kutch",
+          "area_km2": 0.003335
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Jammu and Kashmir",
+          "area_km2": 0.001311
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Punjab",
+          "area_km2": 0.001783
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.005981
+        },
+        {
+          "a": "Jammu and Kashmir",
+          "b": "Punjab",
+          "area_km2": 0.000932
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Maharashtra",
+          "area_km2": 0.007644
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Rajasthan",
+          "area_km2": 0.004895
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.049035
+        },
+        {
+          "a": "Maharashtra",
+          "b": "Mysore",
+          "area_km2": 0.001918
+        },
+        {
+          "a": "Orissa",
+          "b": "West Bengal",
+          "area_km2": 0.00011
+        },
+        {
+          "a": "Punjab",
+          "b": "Rajasthan",
+          "area_km2": 0.00104
+        },
+        {
+          "a": "Punjab",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.010002
+        }
+      ],
+      "unassigned_rows": [
+        {
+          "row_index": 113,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            69.2637472,
+            23.4412239,
+            69.7628345,
+            23.619421
+          ],
+          "area_km2": 430.616701
+        },
+        {
+          "row_index": 114,
+          "source_id": 7.0,
+          "district": null,
+          "bounds": [
+            70.2277784,
+            23.7876545,
+            70.5046654,
+            23.8803244
+          ],
+          "area_km2": 185.406931
+        },
+        {
+          "row_index": 333,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            89.0035995,
+            21.507925,
+            89.0419131,
+            21.5571718
+          ],
+          "area_km2": 16.210808
+        },
+        {
+          "row_index": 334,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.755826,
+            21.4763281,
+            88.8377179,
+            21.5503584
+          ],
+          "area_km2": 50.701478
+        },
+        {
+          "row_index": 335,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.7675841,
+            21.5600061,
+            88.975435,
+            21.8727637
+          ],
+          "area_km2": 477.472236
+        },
+        {
+          "row_index": 336,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.6000387,
+            21.8776819,
+            88.6585004,
+            21.9342837
+          ],
+          "area_km2": 23.886409
+        },
+        {
+          "row_index": 337,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.6152405,
+            21.5019727,
+            88.7914659,
+            21.857782
+          ],
+          "area_km2": 448.508847
+        },
+        {
+          "row_index": 338,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.5188671,
+            21.7507533,
+            88.606689,
+            21.861231
+          ],
+          "area_km2": 89.988906
+        },
+        {
+          "row_index": 339,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.3507576,
+            21.5232111,
+            88.4270785,
+            21.7468525
+          ],
+          "area_km2": 147.783439
+        },
+        {
+          "row_index": 340,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.2731024,
+            21.6025826,
+            88.3318402,
+            21.7143174
+          ],
+          "area_km2": 51.567187
+        },
+        {
+          "row_index": 341,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.2811574,
+            21.5326389,
+            88.3255202,
+            21.5811816
+          ],
+          "area_km2": 18.847572
+        },
+        {
+          "row_index": 342,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.4214823,
+            21.4325973,
+            88.5765679,
+            21.7688492
+          ],
+          "area_km2": 344.216407
+        },
+        {
+          "row_index": 343,
+          "source_id": 4.0,
+          "district": null,
+          "bounds": [
+            86.6543097,
+            20.3817461,
+            86.6847037,
+            20.4187121
+          ],
+          "area_km2": 6.653474
+        },
+        {
+          "row_index": 344,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            87.7810415,
+            21.4740799,
+            87.8637608,
+            21.5618586
+          ],
+          "area_km2": 34.659888
+        },
+        {
+          "row_index": 345,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.140824,
+            21.4723309,
+            88.2653023,
+            21.705884
+          ],
+          "area_km2": 226.174128
+        },
+        {
+          "row_index": 346,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            87.9686493,
+            21.5372392,
+            88.1330232,
+            21.7701546
+          ],
+          "area_km2": 281.880542
+        },
+        {
+          "row_index": 347,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            87.9721022,
+            21.768207,
+            88.0449568,
+            21.8845341
+          ],
+          "area_km2": 70.505473
+        },
+        {
+          "row_index": 348,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            87.7632288,
+            21.6073326,
+            87.8100827,
+            21.648027
+          ],
+          "area_km2": 14.690256
+        }
+      ],
+      "groups": [
+        {
+          "source_label": "Andaman and Nicobar Islands",
+          "source_rows": 24,
+          "components": 24,
+          "area_km2": 7024.257871,
+          "bounds": [
+            79.1764845,
+            6.8120205,
+            93.9664425,
+            13.6645314
+          ],
+          "districts": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "source_label": "Andhra Pradesh",
+          "source_rows": 20,
+          "components": 1,
+          "area_km2": 272020.798016,
+          "bounds": [
+            76.8125584,
+            12.6583413,
+            84.6860349,
+            19.9028615
+          ],
+          "districts": [
+            "Adilabad",
+            "Anantapur",
+            "Chittoor",
+            "Cuddapah",
+            "East Godavari",
+            "Guntur",
+            "Hyderabad",
+            "Karimnagar",
+            "Khammam",
+            "Krishna",
+            "Kurnool",
+            "Mahbubnagar",
+            "Medak",
+            "Nalgonda",
+            "Nellore",
+            "Nizamabad",
+            "Srikakulam",
+            "Visakhapatnam",
+            "Warangal",
+            "West Godavari"
+          ]
+        },
+        {
+          "source_label": "Assam",
+          "source_rows": 11,
+          "components": 1,
+          "area_km2": 119860.803429,
+          "bounds": [
+            89.6568738,
+            22.0679677,
+            95.992586,
+            28.0314457
+          ],
+          "districts": [
+            "Cachar",
+            "Darrang",
+            "Garo Hills",
+            "Goalpara",
+            "Kamrup",
+            "Lakhimpur",
+            "Mizo Hills",
+            "Nowgong",
+            "Sibsagar",
+            "United Khasi and Jaintia Hills",
+            "United Mikir and North Cachar Hills"
+          ]
+        },
+        {
+          "source_label": "Bihar",
+          "source_rows": 17,
+          "components": 1,
+          "area_km2": 173274.536707,
+          "bounds": [
+            83.2984672,
+            21.9964698,
+            88.1980801,
+            27.4484869
+          ],
+          "districts": [
+            "Bhagalpur",
+            "Champaran",
+            "Darbhanga",
+            "Dhanbad",
+            "Gaya",
+            "Hazaribagh",
+            "Monghyr",
+            "Muzaffarpur",
+            "Palamau",
+            "Patna",
+            "Purnea",
+            "Ranchi",
+            "Saharsa",
+            "Santal Parganas",
+            "Saran",
+            "Shahabad",
+            "Singhbhum"
+          ]
+        },
+        {
+          "source_label": "Dadra and Nagar Haveli",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 580.584637,
+          "bounds": [
+            72.9579106,
+            20.0896966,
+            73.2636043,
+            20.359378
+          ],
+          "districts": [
+            "Dadra and Nagar Haveli"
+          ]
+        },
+        {
+          "source_label": "Delhi",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 1575.641157,
+          "bounds": [
+            76.8442064,
+            28.336579,
+            77.380753,
+            28.7835135
+          ],
+          "districts": [
+            "Delhi"
+          ]
+        },
+        {
+          "source_label": "Goa, Daman and Diu",
+          "source_rows": 3,
+          "components": 3,
+          "area_km2": 3941.120605,
+          "bounds": [
+            70.9040343,
+            14.9813897,
+            74.3206567,
+            20.8114856
+          ],
+          "districts": [
+            "Daman",
+            "Diu",
+            "Goa"
+          ]
+        },
+        {
+          "source_label": "Gujarat",
+          "source_rows": 17,
+          "components": 1,
+          "area_km2": 156984.742489,
+          "bounds": [
+            68.4307383,
+            20.0905662,
+            74.451626,
+            24.6141397
+          ],
+          "districts": [
+            "Ahmedabad",
+            "Amreli",
+            "Banaskantha",
+            "Baroda",
+            "Bhavnagar",
+            "Broach",
+            "Dangs",
+            "Jamnagar",
+            "Junagadh",
+            "Kaira",
+            "Kutch",
+            "Mehsana",
+            "Panchmahals",
+            "Rajkot",
+            "Sabarkantha",
+            "Surat",
+            "Surendranagar"
+          ]
+        },
+        {
+          "source_label": "Himachal Pradesh",
+          "source_rows": 6,
+          "components": 2,
+          "area_km2": 27732.947535,
+          "bounds": [
+            75.7628512,
+            30.2905093,
+            78.9715218,
+            33.0868462
+          ],
+          "districts": [
+            "Bilaspur",
+            "Chamba",
+            "Kinnaur",
+            "Mahasu",
+            "Mandi",
+            "Sirmur"
+          ]
+        },
+        {
+          "source_label": "Jammu and Kashmir",
+          "source_rows": 9,
+          "components": 1,
+          "area_km2": 229211.51349,
+          "bounds": [
+            72.2530394,
+            32.1589767,
+            80.3505988,
+            37.0058693
+          ],
+          "districts": [
+            "Anantnag",
+            "Baramulla",
+            "Doda\r\n Doda\r\n",
+            "Jammu\r\n",
+            "Kathua",
+            "Ladakh",
+            "Poonch",
+            "Srinagar",
+            "Udhampur"
+          ]
+        },
+        {
+          "source_label": "Kerala",
+          "source_rows": 9,
+          "components": 1,
+          "area_km2": 43945.244436,
+          "bounds": [
+            74.7580163,
+            8.2739665,
+            77.4014983,
+            12.9042271
+          ],
+          "districts": [
+            "Alleppey",
+            "Cannanore",
+            "Ernakulam",
+            "Kottayam",
+            "Kozhikode",
+            "Palghat",
+            "Quilon",
+            "Trichur",
+            "Trivandrum"
+          ]
+        },
+        {
+          "source_label": "Laccadive, Minicoy and Amindivi Islands",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 37.559012,
+          "bounds": [
+            72.1268486,
+            11.0760045,
+            72.1822073,
+            11.1673901
+          ],
+          "districts": [
+            "Laccadive, Minicoy and Amindivi Islands"
+          ]
+        },
+        {
+          "source_label": "Madhya Pradesh",
+          "source_rows": 43,
+          "components": 1,
+          "area_km2": 437528.217466,
+          "bounds": [
+            74.0685429,
+            17.7972734,
+            84.3602593,
+            26.7922541
+          ],
+          "districts": [
+            "Balaghat",
+            "Bastar",
+            "Betul",
+            "Bhind",
+            "Bilaspur",
+            "Chhatarpur",
+            "Chhindwara",
+            "Damoh",
+            "Datia",
+            "Dewas",
+            "Dhar",
+            "Durg",
+            "East Nimar",
+            "Guna",
+            "Gwalior",
+            "Hoshangabad",
+            "Indore",
+            "Jabalpur",
+            "Jhabua",
+            "Mandla",
+            "Mandsaur",
+            "Morena",
+            "Narsimhapur",
+            "Panna",
+            "Raigarh",
+            "Raipur",
+            "Raisen",
+            "Rajgarh",
+            "Ratlam",
+            "Rewa",
+            "Sagar",
+            "Satna",
+            "Sehore",
+            "Seoni",
+            "Shahdol",
+            "Shajapur",
+            "Shivpuri",
+            "Sidhi",
+            "Surguja",
+            "Tikamgarh",
+            "Ujjain",
+            "Vidisha",
+            "West Nimar"
+          ]
+        },
+        {
+          "source_label": "Madras",
+          "source_rows": 13,
+          "components": 1,
+          "area_km2": 128778.112772,
+          "bounds": [
+            76.2656816,
+            8.0669945,
+            80.33047,
+            13.5157687
+          ],
+          "districts": [
+            "Chingleput",
+            "Coimbatore",
+            "Kanyakumari",
+            "Madras",
+            "Madurai",
+            "Nilgiri",
+            "North Arcot",
+            "Ramanathapuram",
+            "Salem",
+            "South Arcot",
+            "Thanjavur",
+            "Tiruchirapalli",
+            "Tirunelveli"
+          ]
+        },
+        {
+          "source_label": "Maharashtra",
+          "source_rows": 26,
+          "components": 1,
+          "area_km2": 302074.446192,
+          "bounds": [
+            72.6453592,
+            15.7012271,
+            80.910443,
+            22.0010761
+          ],
+          "districts": [
+            "Ahmadnagar",
+            "Akola",
+            "Amravati",
+            "Aurangabad",
+            "Bhandara",
+            "Bhir",
+            "Buldhana",
+            "Chanda",
+            "Dhulia",
+            "Greater Bombay",
+            "Jalgaon",
+            "Kolaba",
+            "Kolhapur",
+            "Nagpur",
+            "Nanded",
+            "Nasik",
+            "Osmanabad",
+            "Parbhani",
+            "Poona",
+            "Ratnagiri",
+            "Sangli",
+            "Satara",
+            "Sholapur",
+            "Thana",
+            "Wardha",
+            "Yeotmal"
+          ]
+        },
+        {
+          "source_label": "Manipur",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 22091.523742,
+          "bounds": [
+            92.8807755,
+            23.9512217,
+            94.659686,
+            25.7259016
+          ],
+          "districts": [
+            "Manipur"
+          ]
+        },
+        {
+          "source_label": "Mysore",
+          "source_rows": 19,
+          "components": 1,
+          "area_km2": 191786.991313,
+          "bounds": [
+            74.0786112,
+            11.6409979,
+            78.5941457,
+            18.4443441
+          ],
+          "districts": [
+            "Bangalore",
+            "Belgaum",
+            "Bellary",
+            "Bidar",
+            "Bijapur",
+            "Chikmagalur",
+            "Chitradurga",
+            "Coorg",
+            "Dharwar",
+            "Gulbarga",
+            "Hassan",
+            "Kolar",
+            "Mandya",
+            "Mysore",
+            "North Kanara",
+            "Raichur",
+            "Shimoga",
+            "South Kanara",
+            "Tumkur"
+          ]
+        },
+        {
+          "source_label": "Naga Hills-Tuensang Area",
+          "source_rows": 3,
+          "components": 1,
+          "area_km2": 16061.484836,
+          "bounds": [
+            93.2757612,
+            25.2575063,
+            95.2037912,
+            27.0516727
+          ],
+          "districts": [
+            "Kohima",
+            "Mokokchung",
+            "Tuensang"
+          ]
+        },
+        {
+          "source_label": "North-East Frontier Agency",
+          "source_rows": 5,
+          "components": 1,
+          "area_km2": 79983.659037,
+          "bounds": [
+            91.5008418,
+            26.7013805,
+            97.3581088,
+            29.4695855
+          ],
+          "districts": [
+            "Kameng Frontier Division",
+            "Lohit Frontier Division",
+            "Siang Frontier Division",
+            "Subansiri Frontier Division",
+            "Tirap Frontier Division"
+          ]
+        },
+        {
+          "source_label": "Orissa",
+          "source_rows": 13,
+          "components": 1,
+          "area_km2": 152288.5669,
+          "bounds": [
+            81.4193244,
+            17.8190912,
+            87.4194641,
+            22.5689177
+          ],
+          "districts": [
+            "Balasore",
+            "Baudh Khondmals",
+            "Bolangir",
+            "Cuttack",
+            "Dhenkanal",
+            "Ganjam",
+            "Kalahandi",
+            "Keonjhar",
+            "Koraput",
+            "Mayurbhanj",
+            "Puri",
+            "Sambalpur",
+            "Sundargarh"
+          ]
+        },
+        {
+          "source_label": "Pondicherry",
+          "source_rows": 4,
+          "components": 4,
+          "area_km2": 618.720137,
+          "bounds": [
+            75.3666619,
+            10.8922884,
+            82.2461575,
+            16.8033015
+          ],
+          "districts": [
+            "Karaikal",
+            "Mahe",
+            "Pondicherry",
+            "Yanam"
+          ]
+        },
+        {
+          "source_label": "Punjab",
+          "source_rows": 19,
+          "components": 1,
+          "area_km2": 124488.284442,
+          "bounds": [
+            73.850072,
+            27.6178385,
+            78.6029398,
+            33.1435362
+          ],
+          "districts": [
+            "Ambala",
+            "Amritsar",
+            "Bhatinda",
+            "Ferozepur",
+            "Gurdaspur",
+            "Gurgaon",
+            "Hissar",
+            "Hoshiarpur",
+            "Jullundur",
+            "Kangra",
+            "Kapurthala",
+            "Karnal",
+            "Lahaul and Spiti",
+            "Ludhiana",
+            "Mahendragarh",
+            "Patiala",
+            "Rohtak",
+            "Sangrur",
+            "Simla"
+          ]
+        },
+        {
+          "source_label": "Rajasthan",
+          "source_rows": 26,
+          "components": 1,
+          "area_km2": 335773.280637,
+          "bounds": [
+            69.5034029,
+            23.0048504,
+            78.2380514,
+            30.0343222
+          ],
+          "districts": [
+            "Ajmer",
+            "Alwar",
+            "Banswara",
+            "Barmer",
+            "Bharatpur",
+            "Bhilwara",
+            "Bikaner",
+            "Bundi",
+            "Chitorgarh",
+            "Churu",
+            "Dungarpur",
+            "Ganganagar",
+            "Jaipur",
+            "Jaisalmer",
+            "Jalor",
+            "Jhalawar",
+            "Jhunjhunu",
+            "Jodhpur",
+            "Kota",
+            "Nagaur",
+            "Pali",
+            "Sawai Madhopur",
+            "Sikar",
+            "Sirohi",
+            "Tonk",
+            "Udaipur"
+          ]
+        },
+        {
+          "source_label": "Rann Of Kutch",
+          "source_rows": 1,
+          "components": 2,
+          "area_km2": 20774.192147,
+          "bounds": [
+            68.2119018,
+            22.5636947,
+            71.7287335,
+            24.6500119
+          ],
+          "districts": []
+        },
+        {
+          "source_label": "Sikkim",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 7069.982246,
+          "bounds": [
+            87.9425537,
+            27.0854766,
+            88.8605982,
+            28.1058222
+          ],
+          "districts": [
+            "Sikkim"
+          ]
+        },
+        {
+          "source_label": "Tripura",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 10423.627275,
+          "bounds": [
+            91.0208191,
+            23.0370455,
+            92.2070595,
+            24.6242683
+          ],
+          "districts": [
+            "Tripura"
+          ]
+        },
+        {
+          "source_label": "Uttar Pradesh",
+          "source_rows": 54,
+          "components": 1,
+          "area_km2": 295243.120424,
+          "bounds": [
+            77.0394688,
+            23.8220068,
+            84.5611931,
+            31.4003853
+          ],
+          "districts": [
+            "Agra",
+            "Aligarh",
+            "Allahabad",
+            "Almora",
+            "Azamgarh",
+            "Bahraich",
+            "Ballia",
+            "Banda",
+            "Bara Banki",
+            "Bareilly",
+            "Basti",
+            "Bijnor",
+            "Budaun",
+            "Bulandshahr",
+            "Chamoli",
+            "Dehra Dun",
+            "Deoria",
+            "Etah",
+            "Etawah",
+            "Faizabad",
+            "Farrukhabad",
+            "Fatehpur",
+            "Garhwal",
+            "Ghazipur",
+            "Gonda",
+            "Gorakhpur",
+            "Hamirpur",
+            "Hardoi",
+            "Jalaun",
+            "Jaunpur",
+            "Jhansi",
+            "Kanpur",
+            "Kheri",
+            "Lucknow",
+            "Mainpuri",
+            "Mathura",
+            "Meerut",
+            "Mirzapur",
+            "Moradabad",
+            "Muzaffarnagar",
+            "Naini Tal",
+            "Pilibhit",
+            "Pithoragarh",
+            "Pratapgarh",
+            "Rae Bareli",
+            "Rampur",
+            "Saharanpur",
+            "Shahjahanpur",
+            "Sitapur",
+            "Sultanpur",
+            "Tehri Garhwal",
+            "Unnao",
+            "Uttar Kashi",
+            "Varanasi"
+          ]
+        },
+        {
+          "source_label": "West Bengal",
+          "source_rows": 16,
+          "components": 1,
+          "area_km2": 80621.773455,
+          "bounds": [
+            85.7800645,
+            21.5529834,
+            89.8894393,
+            27.2728735
+          ],
+          "districts": [
+            "24 - Parganas",
+            "Bankura",
+            "Birbhum",
+            "Burdwan",
+            "Calcutta",
+            "Cooch Behar",
+            "Darjeeling",
+            "Hooghly",
+            "Howrah",
+            "Jalpaiguri",
+            "Malda",
+            "Midnapore",
+            "Murshidabad",
+            "Nadia",
+            "Purulia",
+            "West Dinajpur"
+          ]
+        },
+        {
+          "source_label": null,
+          "source_rows": 18,
+          "components": 18,
+          "area_km2": 2919.770681,
+          "bounds": [
+            69.2637472,
+            20.3817461,
+            89.0419131,
+            23.8803244
+          ],
+          "districts": []
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "placement_probes": [
+        {
+          "place": "Dehradun",
+          "longitude": 78.04277777777777,
+          "latitude": 30.32,
+          "source_url": "https://nndehradun.uk.gov.in/nagar-nigam-dehradun/",
+          "matched_labels": [
+            "Uttar Pradesh"
+          ],
+          "matched_row_indices": [
+            171
+          ]
+        },
+        {
+          "place": "New Delhi IMD station",
+          "longitude": 77.2,
+          "latitude": 28.583333333333332,
+          "source_url": "https://metnet.imd.gov.in/imddir/obs_result_details.php?field1=42182",
+          "matched_labels": [
+            "Delhi"
+          ],
+          "matched_row_indices": [
+            217
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1971,
+      "filename": "India-State-Districts-1971.parquet",
+      "sha256": "0c228e47395cbabd1d1ca531213bbacc96d83f6d029bffa8887fd0d461e323f7",
+      "bytes": 290860,
+      "source_crs": "OGC:CRS84",
+      "fields": [
+        "Id",
+        "State",
+        "District",
+        "geometry"
+      ],
+      "group_field": "State",
+      "rows": 357,
+      "named_groups": 31,
+      "null_group_rows": 0,
+      "invalid_source_rows": [],
+      "coverage_components": 5,
+      "coverage_area_km2": 3214912.899035,
+      "named_groups_uncovered_source_area_km2": 0.0,
+      "dissolve_source_symmetric_difference_km2": 0.0,
+      "inter_group_overlaps": [
+        {
+          "a": "Andhra Pradesh",
+          "b": "Madhya Pradesh",
+          "area_km2": 0.004636
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Maharashtra",
+          "area_km2": 0.026564
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Mysore",
+          "area_km2": 0.015002
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Orissa",
+          "area_km2": 0.024511
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Tamil Nadu",
+          "area_km2": 0.001004
+        },
+        {
+          "a": "Bihar",
+          "b": "Madhya Pradesh",
+          "area_km2": 0.003208
+        },
+        {
+          "a": "Bihar",
+          "b": "Orissa",
+          "area_km2": 0.014376
+        },
+        {
+          "a": "Bihar",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.005177
+        },
+        {
+          "a": "Bihar",
+          "b": "West Bengal",
+          "area_km2": 0.00519
+        },
+        {
+          "a": "Chandigarh",
+          "b": "Punjab",
+          "area_km2": 0.019247
+        },
+        {
+          "a": "Delhi",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.007828
+        },
+        {
+          "a": "Gujarat",
+          "b": "Maharashtra",
+          "area_km2": 0.004656
+        },
+        {
+          "a": "Gujarat",
+          "b": "Rajasthan",
+          "area_km2": 0.000111
+        },
+        {
+          "a": "Haryana",
+          "b": "Punjab",
+          "area_km2": 0.013774
+        },
+        {
+          "a": "Haryana",
+          "b": "Rajasthan",
+          "area_km2": 0.214233
+        },
+        {
+          "a": "Haryana",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.028543
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Jammu and Kashmir",
+          "area_km2": 0.016522
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Punjab",
+          "area_km2": 0.005361
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.003704
+        },
+        {
+          "a": "Jammu and Kashmir",
+          "b": "Punjab",
+          "area_km2": 1e-05
+        },
+        {
+          "a": "Kerala",
+          "b": "Mysore",
+          "area_km2": 0.003247
+        },
+        {
+          "a": "Kerala",
+          "b": "Tamil Nadu",
+          "area_km2": 0.002346
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Maharashtra",
+          "area_km2": 0.017633
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Orissa",
+          "area_km2": 0.00664
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Rajasthan",
+          "area_km2": 0.009436
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.17285
+        },
+        {
+          "a": "Maharashtra",
+          "b": "Mysore",
+          "area_km2": 0.015943
+        },
+        {
+          "a": "Mysore",
+          "b": "Tamil Nadu",
+          "area_km2": 0.008042
+        },
+        {
+          "a": "Orissa",
+          "b": "West Bengal",
+          "area_km2": 0.001995
+        },
+        {
+          "a": "Punjab",
+          "b": "Rajasthan",
+          "area_km2": 0.008409
+        },
+        {
+          "a": "Rajasthan",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.002121
+        }
+      ],
+      "unassigned_rows": [],
+      "groups": [
+        {
+          "source_label": "Andaman and Nicobar Islands",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 1363.599076,
+          "bounds": [
+            92.5936634,
+            12.4062938,
+            92.8870961,
+            12.9414463
+          ],
+          "districts": [
+            "Andaman and  Nicobar Islands"
+          ]
+        },
+        {
+          "source_label": "Andhra Pradesh",
+          "source_rows": 21,
+          "components": 1,
+          "area_km2": 268870.219555,
+          "bounds": [
+            76.8228611,
+            12.641308,
+            84.6598041,
+            19.8660558
+          ],
+          "districts": [
+            "Adilabad",
+            "Anantapur",
+            "Chittoor",
+            "Cuddapah",
+            "East Godavari",
+            "Guntur",
+            "Hyderabad",
+            "Karimnagar",
+            "Khammam",
+            "Krishna",
+            "Kurnool",
+            "Mahbubnagar",
+            "Medak",
+            "Nalgonda",
+            "Nellore",
+            "Nizamabad",
+            "Ongole",
+            "Srikakulam",
+            "Visakhapatnam",
+            "Warangal",
+            "West Godavari"
+          ]
+        },
+        {
+          "source_label": "Arunachal Pradesh",
+          "source_rows": 5,
+          "components": 1,
+          "area_km2": 80042.533493,
+          "bounds": [
+            91.4988647,
+            26.6990382,
+            97.3581088,
+            29.4695855
+          ],
+          "districts": [
+            "Kameng",
+            "Lohit",
+            "Siang",
+            "Subansiri",
+            "Tirap"
+          ]
+        },
+        {
+          "source_label": "Assam",
+          "source_rows": 9,
+          "components": 1,
+          "area_km2": 78201.960209,
+          "bounds": [
+            89.6436332,
+            24.2147494,
+            95.9853289,
+            28.035704
+          ],
+          "districts": [
+            "Cachar",
+            "Darrang",
+            "Goalpara",
+            "Kamrup",
+            "Lakhimpur",
+            "Mikir Hills",
+            "North Cachar Hills",
+            "Nowgong",
+            "Sibsagar"
+          ]
+        },
+        {
+          "source_label": "Bihar",
+          "source_rows": 17,
+          "components": 1,
+          "area_km2": 173200.160369,
+          "bounds": [
+            83.2824893,
+            21.9862737,
+            88.1764231,
+            27.4643141
+          ],
+          "districts": [
+            "Bhagalpur",
+            "Champaran",
+            "Darbhanga",
+            "Dhanbad",
+            "Gaya",
+            "Hazaribagh",
+            "Monghyr",
+            "Muzaffarpur",
+            "Palamau",
+            "Patna",
+            "Purnea",
+            "Ranchi",
+            "Saharsa",
+            "Santal Parganas",
+            "Saran",
+            "Shahabad",
+            "Singhbhum"
+          ]
+        },
+        {
+          "source_label": "Chandigarh",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 223.155943,
+          "bounds": [
+            76.645633,
+            30.5081337,
+            76.8309528,
+            30.7214394
+          ],
+          "districts": [
+            "Chandigarh"
+          ]
+        },
+        {
+          "source_label": "Dadra and Nagar Haveli",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 606.362874,
+          "bounds": [
+            72.9647404,
+            20.0798596,
+            73.2423216,
+            20.3710689
+          ],
+          "districts": [
+            "Dadra and Nagar Haveli"
+          ]
+        },
+        {
+          "source_label": "Delhi",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 1583.839462,
+          "bounds": [
+            76.8426841,
+            28.3338141,
+            77.3723418,
+            28.792459
+          ],
+          "districts": [
+            "Delhi"
+          ]
+        },
+        {
+          "source_label": "Goa, Daman and Diu",
+          "source_rows": 3,
+          "components": 3,
+          "area_km2": 4029.549726,
+          "bounds": [
+            70.8993096,
+            14.994301,
+            74.3196667,
+            20.8105594
+          ],
+          "districts": [
+            "Daman",
+            "Diu",
+            "Goa"
+          ]
+        },
+        {
+          "source_label": "Gujarat",
+          "source_rows": 19,
+          "components": 1,
+          "area_km2": 156879.382802,
+          "bounds": [
+            68.4307383,
+            20.0956999,
+            74.4670067,
+            24.6217633
+          ],
+          "districts": [
+            "Ahmadabad",
+            "Amreli",
+            "Banas Kantha",
+            "Bharuch",
+            "Bhavnagar",
+            "Gandhinagar",
+            "Jamnagar",
+            "Junagadh",
+            "Kheda",
+            "Kutch",
+            "Mahesana",
+            "Panch Mahals",
+            "Rajkot",
+            "Sabar Kantha",
+            "Surat",
+            "Surendranagar",
+            "The Dangs",
+            "Vadodara",
+            "Valsad"
+          ]
+        },
+        {
+          "source_label": "Haryana",
+          "source_rows": 7,
+          "components": 1,
+          "area_km2": 44615.909374,
+          "bounds": [
+            74.4295842,
+            27.6310239,
+            77.5461333,
+            30.828487
+          ],
+          "districts": [
+            "Ambala",
+            "Gurgaon",
+            "Hisar",
+            "Jind",
+            "Karnal",
+            "Mahendragarh",
+            "Rohtak"
+          ]
+        },
+        {
+          "source_label": "Himachal Pradesh",
+          "source_rows": 10,
+          "components": 1,
+          "area_km2": 56712.87187,
+          "bounds": [
+            75.57016,
+            30.28418,
+            78.9784348,
+            33.1410086
+          ],
+          "districts": [
+            "Bilaspur",
+            "Chamba",
+            "Kangra",
+            "Kinnaur",
+            "Kulu",
+            "Lahul and Spiti",
+            "Mahasu",
+            "Mandi",
+            "Simla",
+            "Sirmaur"
+          ]
+        },
+        {
+          "source_label": "Jammu and Kashmir",
+          "source_rows": 10,
+          "components": 2,
+          "area_km2": 229097.377909,
+          "bounds": [
+            72.2530394,
+            20.3817461,
+            86.6847037,
+            37.0058693
+          ],
+          "districts": [
+            "Anantnag",
+            "Baramula",
+            "Doda",
+            "Jammu",
+            "Kathua",
+            "Ladakh",
+            "Punch",
+            "Rajauri",
+            "Srinagar",
+            "Udhampur"
+          ]
+        },
+        {
+          "source_label": "Kerala",
+          "source_rows": 10,
+          "components": 1,
+          "area_km2": 43788.35904,
+          "bounds": [
+            74.7588024,
+            8.2760739,
+            77.3925845,
+            12.9047023
+          ],
+          "districts": [
+            "Alleppey",
+            "Cannanore",
+            "Ernakulam",
+            "Kottayam",
+            "Kozhikode",
+            "Malappuram",
+            "Palghat",
+            "Quilon",
+            "Trichur",
+            "Trivandrum"
+          ]
+        },
+        {
+          "source_label": "Laccadive, Minicoy and Amindivi Islands",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 39.924892,
+          "bounds": [
+            72.1278208,
+            11.0867071,
+            72.1929867,
+            11.1728988
+          ],
+          "districts": [
+            "Laccadive, Minicoy and  Amindivi Islands"
+          ]
+        },
+        {
+          "source_label": "Madhya Pradesh",
+          "source_rows": 43,
+          "components": 1,
+          "area_km2": 438016.704712,
+          "bounds": [
+            74.0778,
+            17.7642501,
+            84.3528827,
+            26.792446
+          ],
+          "districts": [
+            "Balaghat",
+            "Bastar",
+            "Betul",
+            "Bhind",
+            "Bilaspur",
+            "Chhatarpur",
+            "Chhindwara",
+            "Damoh",
+            "Datia",
+            "Dewas",
+            "Dhar",
+            "Durg",
+            "Guna",
+            "Gwalior",
+            "Hoshangabad",
+            "Indore",
+            "Jabalpur",
+            "Jhabua",
+            "Khandwa",
+            "Khargone",
+            "Mandla",
+            "Mandsaur",
+            "Morena",
+            "Narsimhapur",
+            "Panna",
+            "Raigarh",
+            "Raipur",
+            "Raisen",
+            "Rajgarh",
+            "Ratlam",
+            "Rewa",
+            "Sagar",
+            "Satna",
+            "Sehore",
+            "Seoni",
+            "Shahdol",
+            "Shajapur",
+            "Shivpuri",
+            "Sidhi",
+            "Surguja",
+            "Tikamgarh",
+            "Ujjain",
+            "Vidisha"
+          ]
+        },
+        {
+          "source_label": "Maharashtra",
+          "source_rows": 26,
+          "components": 1,
+          "area_km2": 303008.399443,
+          "bounds": [
+            72.6453592,
+            15.7211008,
+            80.9225671,
+            21.9852711
+          ],
+          "districts": [
+            "Ahmednagar",
+            "Akola",
+            "Amravati",
+            "Aurangabad",
+            "Bhandara",
+            "Bhir",
+            "Buldhana",
+            "Chandrapur",
+            "Dhulia",
+            "Greater Bombay",
+            "Jalgaon",
+            "Kolaba",
+            "Kolhapur",
+            "Nagpur",
+            "Nanded",
+            "Nasik",
+            "Osmanabad",
+            "Parbhani",
+            "Poona",
+            "Ratnagiri",
+            "Sangli",
+            "Satara",
+            "Sholapur",
+            "Thana",
+            "Wardha",
+            "Yeotmal"
+          ]
+        },
+        {
+          "source_label": "Manipur",
+          "source_rows": 5,
+          "components": 1,
+          "area_km2": 22519.570669,
+          "bounds": [
+            92.8476468,
+            23.9512217,
+            94.659686,
+            25.7407545
+          ],
+          "districts": [
+            "Manipur Central",
+            "Manipur East",
+            "Manipur North",
+            "Manipur South",
+            "Manipur West"
+          ]
+        },
+        {
+          "source_label": "Meghalaya",
+          "source_rows": 2,
+          "components": 1,
+          "area_km2": 21586.655662,
+          "bounds": [
+            89.7293664,
+            25.0907457,
+            92.7364485,
+            26.1201886
+          ],
+          "districts": [
+            "Garo Hills",
+            "United Khasi and Jaintia Hills"
+          ]
+        },
+        {
+          "source_label": "Mizoram",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 19843.173044,
+          "bounds": [
+            92.123837,
+            22.0679677,
+            93.2715828,
+            24.5583032
+          ],
+          "districts": [
+            "Mizoram"
+          ]
+        },
+        {
+          "source_label": "Mysore",
+          "source_rows": 19,
+          "components": 1,
+          "area_km2": 191992.466932,
+          "bounds": [
+            74.0669931,
+            11.6481907,
+            78.6004846,
+            18.4071801
+          ],
+          "districts": [
+            "Bangalore",
+            "Belgaum",
+            "Bellary",
+            "Bidar",
+            "Bijapur",
+            "Chikmagalur",
+            "Chitradurga",
+            "Coorg",
+            "Dharwar",
+            "Gulbarga",
+            "Hassan",
+            "Kolar",
+            "Mandya",
+            "Mysore",
+            "North Kanara",
+            "Raichur",
+            "Shimoga",
+            "South Kanara",
+            "Tumkur"
+          ]
+        },
+        {
+          "source_label": "Nagaland",
+          "source_rows": 3,
+          "components": 1,
+          "area_km2": 16301.466044,
+          "bounds": [
+            93.2562744,
+            25.2646914,
+            95.1953525,
+            27.068084
+          ],
+          "districts": [
+            "Kohima",
+            "Mokokchung",
+            "Tuensang"
+          ]
+        },
+        {
+          "source_label": "Orissa",
+          "source_rows": 13,
+          "components": 1,
+          "area_km2": 152244.465702,
+          "bounds": [
+            81.4429551,
+            17.7729988,
+            87.3930127,
+            22.547615
+          ],
+          "districts": [
+            "Balasore",
+            "Baudh Khondmals",
+            "Bolangir",
+            "Cuttack",
+            "Dhenkanal",
+            "Ganjam",
+            "Kalahandi",
+            "Keonjhar",
+            "Koraput",
+            "Mayurbhanj",
+            "Puri",
+            "Sambalpur",
+            "Sundargarh"
+          ]
+        },
+        {
+          "source_label": "Pondicherry",
+          "source_rows": 4,
+          "components": 4,
+          "area_km2": 654.239074,
+          "bounds": [
+            75.3652736,
+            10.8907844,
+            82.285777,
+            16.7689183
+          ],
+          "districts": [
+            "Karaikal",
+            "Mahe",
+            "Pondicherry",
+            "Yanam"
+          ]
+        },
+        {
+          "source_label": "Punjab",
+          "source_rows": 11,
+          "components": 1,
+          "area_km2": 50641.895248,
+          "bounds": [
+            73.8384477,
+            29.3921076,
+            76.8543535,
+            32.4187262
+          ],
+          "districts": [
+            "Amritsar",
+            "Bhatinda",
+            "Firozpur",
+            "Gurdaspur",
+            "Hoshiarpur",
+            "Jullundur",
+            "Kapurthala",
+            "Ludhiana",
+            "Patiala",
+            "Ropar",
+            "Sangrur"
+          ]
+        },
+        {
+          "source_label": "Rajasthan",
+          "source_rows": 26,
+          "components": 1,
+          "area_km2": 336447.615321,
+          "bounds": [
+            69.5034029,
+            22.9992138,
+            78.2801468,
+            30.0266139
+          ],
+          "districts": [
+            "Ajmer",
+            "Alwar",
+            "Banswara",
+            "Barmer",
+            "Bharatpur",
+            "Bhilwara",
+            "Bikaner",
+            "Bundi",
+            "Chittaurgarh",
+            "Churu",
+            "Dungarpur",
+            "Ganganagar",
+            "Jaipur",
+            "Jaisalmer",
+            "Jalor",
+            "Jhalawar",
+            "Jhunjhunun",
+            "Jodhpur",
+            "Kota",
+            "Nagaur",
+            "Pali",
+            "Sawai Madhopur",
+            "Sikar",
+            "Sirohi",
+            "Tonk",
+            "Udaipur"
+          ]
+        },
+        {
+          "source_label": "Sikkim",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 7129.624739,
+          "bounds": [
+            87.9353255,
+            27.0792558,
+            88.8605982,
+            28.1058222
+          ],
+          "districts": [
+            "Sikkim"
+          ]
+        },
+        {
+          "source_label": "Tamil Nadu",
+          "source_rows": 14,
+          "components": 1,
+          "area_km2": 128198.292531,
+          "bounds": [
+            76.2592574,
+            8.0669945,
+            80.33047,
+            13.5064697
+          ],
+          "districts": [
+            "Chengalpattu",
+            "Coimbatore",
+            "Dharmapuri",
+            "Kanniyakumari",
+            "Madras",
+            "Madurai",
+            "Nilgiris",
+            "North Arcot",
+            "Ramanathapuram",
+            "Salem",
+            "South Arcot",
+            "Thanjavur",
+            "Tiruchirapalli",
+            "Tirunelveli"
+          ]
+        },
+        {
+          "source_label": "Tripura",
+          "source_rows": 3,
+          "components": 1,
+          "area_km2": 10188.299699,
+          "bounds": [
+            91.0208191,
+            23.0370455,
+            92.1811162,
+            24.6109609
+          ],
+          "districts": [
+            "North Tripura",
+            "South Tripura",
+            "West Tripura"
+          ]
+        },
+        {
+          "source_label": "Uttar Pradesh",
+          "source_rows": 54,
+          "components": 1,
+          "area_km2": 295455.746211,
+          "bounds": [
+            77.0423699,
+            23.8238706,
+            84.5475315,
+            31.4003853
+          ],
+          "districts": [
+            "Agra",
+            "Aligarh",
+            "Allahabad",
+            "Almora",
+            "Azamgarh",
+            "Bahraich",
+            "Ballia",
+            "Banda",
+            "Bara Banki",
+            "Bareilly",
+            "Basti",
+            "Bijnor",
+            "Budaun",
+            "Bulandshahr",
+            "Chamoli",
+            "Dehra Dun",
+            "Deoria",
+            "Etah",
+            "Etawah",
+            "Faizabad",
+            "Farrukhabad",
+            "Fatehpur",
+            "Garhwal",
+            "Ghazipur",
+            "Gonda",
+            "Gorakhpur",
+            "Hamirpur",
+            "Hardoi",
+            "Jalaun",
+            "Jaunpur",
+            "Jhansi",
+            "Kanpur",
+            "Kheri",
+            "Lucknow",
+            "Mainpuri",
+            "Mathura",
+            "Meerut",
+            "Mirzapur",
+            "Moradabad",
+            "Muzaffarnagar",
+            "Naini Tal",
+            "Pilibhit",
+            "Pithoragarh",
+            "Pratapgarh",
+            "Rae Bareli",
+            "Rampur",
+            "Saharanpur",
+            "Shahjahanpur",
+            "Sitapur",
+            "Sultanpur",
+            "Tehri Garhwal",
+            "Unnao",
+            "Uttar Kashi",
+            "Varanasi"
+          ]
+        },
+        {
+          "source_label": "West Bengal",
+          "source_rows": 16,
+          "components": 1,
+          "area_km2": 81429.756357,
+          "bounds": [
+            85.7649405,
+            21.5477489,
+            89.8797695,
+            27.2756531
+          ],
+          "districts": [
+            "Bankura",
+            "Birbhum",
+            "Burdwan",
+            "Calcutta",
+            "Cooch Behar",
+            "Darjeeling",
+            "Hooghly",
+            "Howrah",
+            "Jalpaiguri",
+            "Malda",
+            "Midnapore",
+            "Murshidabad",
+            "Nadia",
+            "Purulia",
+            "Twenty Four Parganas",
+            "West Dinajpur"
+          ]
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "placement_probes": [
+        {
+          "place": "Dehradun",
+          "longitude": 78.04277777777777,
+          "latitude": 30.32,
+          "source_url": "https://nndehradun.uk.gov.in/nagar-nigam-dehradun/",
+          "matched_labels": [
+            "Uttar Pradesh"
+          ],
+          "matched_row_indices": [
+            177
+          ]
+        },
+        {
+          "place": "New Delhi IMD station",
+          "longitude": 77.2,
+          "latitude": 28.583333333333332,
+          "source_url": "https://metnet.imd.gov.in/imddir/obs_result_details.php?field1=42182",
+          "matched_labels": [
+            "Delhi"
+          ],
+          "matched_row_indices": [
+            223
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1981,
+      "filename": "India-State-Districts-1981.parquet",
+      "sha256": "24e19f2aafa569d2a8ad072739e4752666ae3a0a5e8fdafc9815fbcde3744a48",
+      "bytes": 286913,
+      "source_crs": "OGC:CRS84",
+      "fields": [
+        "Id",
+        "State",
+        "District",
+        "geometry"
+      ],
+      "group_field": "State",
+      "rows": 413,
+      "named_groups": 31,
+      "null_group_rows": 1,
+      "invalid_source_rows": [],
+      "coverage_components": 5,
+      "coverage_area_km2": 3215913.983563,
+      "named_groups_uncovered_source_area_km2": 231.934742,
+      "dissolve_source_symmetric_difference_km2": 0.0,
+      "inter_group_overlaps": [
+        {
+          "a": "Andhra Pradesh",
+          "b": "Orissa",
+          "area_km2": 0.000951
+        },
+        {
+          "a": "Assam",
+          "b": "Manipur",
+          "area_km2": 0.001721
+        },
+        {
+          "a": "Assam",
+          "b": "Meghalaya",
+          "area_km2": 0.00456
+        },
+        {
+          "a": "Bihar",
+          "b": "Orissa",
+          "area_km2": 0.001376
+        },
+        {
+          "a": "Bihar",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.067123
+        },
+        {
+          "a": "Bihar",
+          "b": "West Bengal",
+          "area_km2": 0.022001
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.000209
+        }
+      ],
+      "unassigned_rows": [
+        {
+          "row_index": 145,
+          "source_id": 10.0,
+          "district": null,
+          "bounds": [
+            73.8659367,
+            25.5978603,
+            74.0461021,
+            25.777602
+          ],
+          "area_km2": 231.934742
+        }
+      ],
+      "groups": [
+        {
+          "source_label": "Andaman and Nicobar Islands",
+          "source_rows": 2,
+          "components": 2,
+          "area_km2": 2402.771866,
+          "bounds": [
+            92.6019273,
+            6.7999976,
+            93.9683323,
+            12.9610685
+          ],
+          "districts": [
+            "Andaman",
+            "Nicobar"
+          ]
+        },
+        {
+          "source_label": "Andhra Pradesh",
+          "source_rows": 23,
+          "components": 1,
+          "area_km2": 268883.677589,
+          "bounds": [
+            76.8228611,
+            12.641308,
+            84.6598041,
+            19.8660558
+          ],
+          "districts": [
+            "Adilabad",
+            "Anantapur",
+            "Chittoor",
+            "Cuddapah",
+            "East Godavari",
+            "Guntur",
+            "Hyderabad",
+            "Karimnagar",
+            "Khammam",
+            "Krishna",
+            "Kurnool",
+            "Mahbubnagar",
+            "Medak",
+            "Nalgonda",
+            "Nellore",
+            "Nizamabad",
+            "Prakasam",
+            "Rangareddi",
+            "Srikakulam",
+            "Vishakhapatnam",
+            "Vizianagaram",
+            "Warangal",
+            "West Godavari"
+          ]
+        },
+        {
+          "source_label": "Arunachal Pradesh",
+          "source_rows": 9,
+          "components": 1,
+          "area_km2": 80042.257538,
+          "bounds": [
+            91.4988647,
+            26.6990382,
+            97.3581088,
+            29.4695855
+          ],
+          "districts": [
+            "Dibang Valley",
+            "East Kameng",
+            "East Siang",
+            "Lohit",
+            "Lower Subansiri",
+            "Tirap",
+            "Upper Subansiri",
+            "West Kameng",
+            "West Siang"
+          ]
+        },
+        {
+          "source_label": "Assam",
+          "source_rows": 10,
+          "components": 1,
+          "area_km2": 78285.945791,
+          "bounds": [
+            89.6436332,
+            24.2147494,
+            95.9853289,
+            28.035704
+          ],
+          "districts": [
+            "Cachar",
+            "Darrang",
+            "Dibrugarh",
+            "Goalpara",
+            "Kamrup",
+            "Karbi Anglong",
+            "Lakhimpur",
+            "Nagaon",
+            "North Cachar Hills",
+            "Sibsagar"
+          ]
+        },
+        {
+          "source_label": "Bihar",
+          "source_rows": 31,
+          "components": 1,
+          "area_km2": 173171.12733,
+          "bounds": [
+            83.2824893,
+            21.9709847,
+            88.1764231,
+            27.4643141
+          ],
+          "districts": [
+            "Aurangabad",
+            "Begusarai",
+            "Bhagalpur",
+            "Bhojpur",
+            "Darbhanga",
+            "Dhanbad",
+            "Gaya",
+            "Giridih",
+            "Gopalganj",
+            "Hazaribag",
+            "Katihar",
+            "Madhubani",
+            "Munger",
+            "Muzaffarpur",
+            "Nalanda",
+            "Nawada",
+            "Palamu",
+            "Pashchim Champaran",
+            "Patna",
+            "Purba Champaran",
+            "Purnia",
+            "Ranchi",
+            "Rohtas",
+            "Saharsa",
+            "Samastipur",
+            "Santhal Pargana",
+            "Saran",
+            "Singhbhum",
+            "Sitamarhi",
+            "Siwan",
+            "Vaishali"
+          ]
+        },
+        {
+          "source_label": "Chandigarh",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 223.134015,
+          "bounds": [
+            76.645633,
+            30.5081337,
+            76.8309528,
+            30.7214394
+          ],
+          "districts": [
+            "Chandigarh"
+          ]
+        },
+        {
+          "source_label": "Dadra and nagar Haveli",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 606.362874,
+          "bounds": [
+            72.9647404,
+            20.0798596,
+            73.2423216,
+            20.3710689
+          ],
+          "districts": [
+            "Dadra and Nagar Haveli"
+          ]
+        },
+        {
+          "source_label": "Delhi",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 1544.064337,
+          "bounds": [
+            76.8460134,
+            28.3446432,
+            77.3983397,
+            28.7909273
+          ],
+          "districts": [
+            "Delhi"
+          ]
+        },
+        {
+          "source_label": "Goa, Daman and Diu",
+          "source_rows": 3,
+          "components": 3,
+          "area_km2": 4029.550311,
+          "bounds": [
+            70.8993096,
+            14.994301,
+            74.3196667,
+            20.8105594
+          ],
+          "districts": [
+            "Daman",
+            "Diu",
+            "Goa"
+          ]
+        },
+        {
+          "source_label": "Gujarat",
+          "source_rows": 19,
+          "components": 1,
+          "area_km2": 156879.385846,
+          "bounds": [
+            68.4307383,
+            20.0956999,
+            74.4670067,
+            24.6217633
+          ],
+          "districts": [
+            "Ahmadabad",
+            "Amreli",
+            "Banas Kantha",
+            "Bharuch",
+            "Bhavnagar",
+            "Gandhinagar",
+            "Jamnagar",
+            "Junagadh",
+            "Kachchh",
+            "Kheda",
+            "Mahesana",
+            "Panch Mahals",
+            "Rajkot",
+            "Sabar Kantha",
+            "Surat",
+            "Surendranagar",
+            "The Dangs",
+            "Vadodara",
+            "Valsad"
+          ]
+        },
+        {
+          "source_label": "Haryana",
+          "source_rows": 12,
+          "components": 1,
+          "area_km2": 44767.962472,
+          "bounds": [
+            74.4295842,
+            27.6310239,
+            77.5461333,
+            30.828487
+          ],
+          "districts": [
+            "Ambala",
+            "Bhiwani",
+            "Faridabad",
+            "Gurgaon",
+            "Hisar",
+            "Jind",
+            "Karnal",
+            "Kurukshetra",
+            "Mahendragarh",
+            "Rohtak",
+            "Sirsa",
+            "Sonipat"
+          ]
+        },
+        {
+          "source_label": "Himachal Pradesh",
+          "source_rows": 12,
+          "components": 1,
+          "area_km2": 56794.268313,
+          "bounds": [
+            75.57016,
+            30.28418,
+            78.9784348,
+            33.1453768
+          ],
+          "districts": [
+            "Bilaspur",
+            "Chamba",
+            "Hamirpur",
+            "Kangra",
+            "Kinnaur",
+            "Kullu",
+            "Lahul and Spiti",
+            "Mandi",
+            "Shimla",
+            "Sirmaur",
+            "Solan",
+            "Una"
+          ]
+        },
+        {
+          "source_label": "Jammu and Kashmir",
+          "source_rows": 14,
+          "components": 1,
+          "area_km2": 229046.957672,
+          "bounds": [
+            72.2530394,
+            32.1698777,
+            80.3505988,
+            37.0058693
+          ],
+          "districts": [
+            "Anantnag",
+            "Badgam",
+            "Baramula",
+            "Doda",
+            "Jammu",
+            "Kargil",
+            "Kathua",
+            "Kupwara",
+            "Ladakh",
+            "Pulwama",
+            "Punch",
+            "Rajauri",
+            "Srinagar",
+            "Udhampur"
+          ]
+        },
+        {
+          "source_label": "Karnataka",
+          "source_rows": 19,
+          "components": 1,
+          "area_km2": 192019.981188,
+          "bounds": [
+            74.0669931,
+            11.6481907,
+            78.6004846,
+            18.4071801
+          ],
+          "districts": [
+            "Bangalore",
+            "Belgaum",
+            "Bellary",
+            "Bidar",
+            "Bijapur",
+            "Chikmagalur",
+            "Chitradurga",
+            "Dakshin Kannad",
+            "Dharwad",
+            "Gulbarga",
+            "Hassan",
+            "Kodagu",
+            "Kolar",
+            "Mandya",
+            "Mysore",
+            "Raichur",
+            "Shimoga",
+            "Tumkur",
+            "Uttar Kannad"
+          ]
+        },
+        {
+          "source_label": "Kerala",
+          "source_rows": 12,
+          "components": 1,
+          "area_km2": 43788.359505,
+          "bounds": [
+            74.7588024,
+            8.2760739,
+            77.3925845,
+            12.9047023
+          ],
+          "districts": [
+            "Alleppey",
+            "Cannanore",
+            "Ernakulam",
+            "Idukki",
+            "Kottayam",
+            "Kozhikode",
+            "Malappuram",
+            "Palghat",
+            "Quilon",
+            "Trichur",
+            "Trivandrum",
+            "Wayanad"
+          ]
+        },
+        {
+          "source_label": "Lakshadweep",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 35.270552,
+          "bounds": [
+            72.123733,
+            11.0809646,
+            72.1814402,
+            11.1707011
+          ],
+          "districts": [
+            "Lakshadweep"
+          ]
+        },
+        {
+          "source_label": "Madhya Pradesh",
+          "source_rows": 45,
+          "components": 1,
+          "area_km2": 438025.797944,
+          "bounds": [
+            74.0778,
+            17.7642501,
+            84.3528827,
+            26.792446
+          ],
+          "districts": [
+            "Balaghat",
+            "Bastar",
+            "Betul",
+            "Bhind",
+            "Bhopal",
+            "Bilaspur",
+            "Chhatarpur",
+            "Chhindwara",
+            "Damoh",
+            "Datia",
+            "Dewas",
+            "Dhar",
+            "Durg",
+            "East Nimar",
+            "Guna",
+            "Gwalior",
+            "Hoshangabad",
+            "Indore",
+            "Jabalpur",
+            "Jhabua",
+            "Mandla",
+            "Mandsaur",
+            "Morena",
+            "Narsimhapur",
+            "Panna",
+            "Raigarh",
+            "Raipur",
+            "Raisen",
+            "Raj Nandgaon",
+            "Rajgarh",
+            "Ratlam",
+            "Rewa",
+            "Sagar",
+            "Satna",
+            "Sehore",
+            "Seoni",
+            "Shahdol",
+            "Shajapur",
+            "Shivpuri",
+            "Sidhi",
+            "Surguja",
+            "Tikamgarh",
+            "Ujjain",
+            "Vidisha",
+            "West Nimar"
+          ]
+        },
+        {
+          "source_label": "Maharashtra",
+          "source_rows": 26,
+          "components": 1,
+          "area_km2": 303008.476761,
+          "bounds": [
+            72.6453592,
+            15.7211008,
+            80.9225671,
+            21.9852711
+          ],
+          "districts": [
+            "Ahmadnagar",
+            "Akola",
+            "Amravati",
+            "Aurangabad",
+            "Bhandara",
+            "Bid",
+            "Buldana",
+            "Chandrapur",
+            "Dhule",
+            "Greater Bombay",
+            "Jalgaon",
+            "Kolhapur",
+            "Nagpur",
+            "Nanded",
+            "Nashik",
+            "Osmanabad",
+            "Parbhani",
+            "Pune",
+            "Raigarh",
+            "Ratnagiri",
+            "Sangli",
+            "Satara",
+            "Solapur",
+            "Thane",
+            "Wardha",
+            "Yavatmal"
+          ]
+        },
+        {
+          "source_label": "Manipur",
+          "source_rows": 6,
+          "components": 1,
+          "area_km2": 22509.883246,
+          "bounds": [
+            92.8476468,
+            23.9512217,
+            94.659686,
+            25.7407545
+          ],
+          "districts": [
+            "Manipur Central",
+            "Manipur East",
+            "Manipur North",
+            "Manipur South",
+            "Manipur West",
+            "Tengnoupal"
+          ]
+        },
+        {
+          "source_label": "Meghalaya",
+          "source_rows": 5,
+          "components": 1,
+          "area_km2": 21586.663189,
+          "bounds": [
+            89.7293664,
+            25.0907457,
+            92.7364485,
+            26.1201886
+          ],
+          "districts": [
+            "East Garo Hills",
+            "East Khasi Hills",
+            "Jaintia Hills",
+            "West Garo Hills",
+            "West Khasi Hills"
+          ]
+        },
+        {
+          "source_label": "Mizoram",
+          "source_rows": 3,
+          "components": 1,
+          "area_km2": 19843.155169,
+          "bounds": [
+            92.123837,
+            22.0679677,
+            93.2715828,
+            24.5583032
+          ],
+          "districts": [
+            "Aizawl",
+            "Chhimtuipui",
+            "Lunglei"
+          ]
+        },
+        {
+          "source_label": "Nagaland",
+          "source_rows": 7,
+          "components": 1,
+          "area_km2": 16227.453658,
+          "bounds": [
+            93.2562744,
+            25.2646914,
+            95.1953525,
+            27.068084
+          ],
+          "districts": [
+            "Kohima",
+            "Mokokchung",
+            "Mon",
+            "Phek",
+            "Tuensang",
+            "Wokha",
+            "Zunheboto"
+          ]
+        },
+        {
+          "source_label": "Orissa",
+          "source_rows": 13,
+          "components": 1,
+          "area_km2": 152183.551746,
+          "bounds": [
+            81.4429551,
+            17.7729988,
+            87.3930127,
+            22.576222
+          ],
+          "districts": [
+            "Balangir",
+            "Baleshwar",
+            "Cuttack",
+            "Dhenkanal",
+            "Ganjam",
+            "Kalahandi",
+            "Kendujhar",
+            "Koraput",
+            "Mayurbhanj",
+            "Phulabani",
+            "Puri",
+            "Sambalpur",
+            "Sundargarh"
+          ]
+        },
+        {
+          "source_label": "Pondicherry",
+          "source_rows": 4,
+          "components": 4,
+          "area_km2": 640.760778,
+          "bounds": [
+            75.3652736,
+            10.8907844,
+            82.2847498,
+            16.777074
+          ],
+          "districts": [
+            "Karaikal",
+            "Mahe",
+            "Pondicherry",
+            "Yanam"
+          ]
+        },
+        {
+          "source_label": "Punjab",
+          "source_rows": 12,
+          "components": 1,
+          "area_km2": 50655.995513,
+          "bounds": [
+            73.8384477,
+            29.3921076,
+            76.8543535,
+            32.4187262
+          ],
+          "districts": [
+            "Amritsar",
+            "Bathinda",
+            "Faridkot",
+            "Firozpur",
+            "Gurdaspur",
+            "Hoshiarpur",
+            "Jalandhar",
+            "Kapurthala",
+            "Ludhiana",
+            "Patiala",
+            "Rupnagar",
+            "Sangrur"
+          ]
+        },
+        {
+          "source_label": "Rajasthan",
+          "source_rows": 26,
+          "components": 1,
+          "area_km2": 336219.046614,
+          "bounds": [
+            69.5034029,
+            22.9992138,
+            78.2801468,
+            30.0266139
+          ],
+          "districts": [
+            "Ajmer",
+            "Alwar",
+            "Banswara",
+            "Barmer",
+            "Bharatpur",
+            "Bhilwara",
+            "Bikaner",
+            "Bundi",
+            "Chittaurgarh",
+            "Churu",
+            "Dungarpur",
+            "Ganganagar",
+            "Jaipur",
+            "Jaisalmer",
+            "Jalor",
+            "Jhalawar",
+            "Jhunjhunun",
+            "Jodhpur",
+            "Kota",
+            "Nagaur",
+            "Pali",
+            "Sawai Madhopur",
+            "Sikar",
+            "Sirohi",
+            "Tonk",
+            "Udaipur"
+          ]
+        },
+        {
+          "source_label": "Sikkim",
+          "source_rows": 4,
+          "components": 1,
+          "area_km2": 7092.311615,
+          "bounds": [
+            87.9353255,
+            27.0792558,
+            88.8605982,
+            28.1058222
+          ],
+          "districts": [
+            "East District",
+            "North District",
+            "South District",
+            "West District"
+          ]
+        },
+        {
+          "source_label": "Tamil Nadu",
+          "source_rows": 16,
+          "components": 1,
+          "area_km2": 128170.811548,
+          "bounds": [
+            76.2592574,
+            8.0669945,
+            80.33047,
+            13.5064697
+          ],
+          "districts": [
+            "Chengalpattu",
+            "Coimbatore",
+            "Dharmapuri",
+            "Kanniyakumari",
+            "Madras",
+            "Madurai",
+            "Nilgiri",
+            "North Arcot",
+            "Periyar",
+            "Pudukkottai",
+            "Ramanathapuram",
+            "Salem",
+            "South Arcot",
+            "Thanjavur",
+            "Tiruchchirappalli",
+            "Tirunelveli"
+          ]
+        },
+        {
+          "source_label": "Tripura",
+          "source_rows": 3,
+          "components": 1,
+          "area_km2": 10188.299699,
+          "bounds": [
+            91.0208191,
+            23.0370455,
+            92.1811162,
+            24.6109609
+          ],
+          "districts": [
+            "North Tripura",
+            "South Tripura",
+            "West Tripura"
+          ]
+        },
+        {
+          "source_label": "Uttar Pradesh",
+          "source_rows": 56,
+          "components": 1,
+          "area_km2": 295681.5177,
+          "bounds": [
+            77.0423699,
+            23.8238706,
+            84.5564281,
+            31.4003853
+          ],
+          "districts": [
+            "Agra",
+            "Aligarh",
+            "Allahabad",
+            "Almora",
+            "Azamgarh",
+            "Bahraich",
+            "Ballia",
+            "Banda",
+            "Bara Banki",
+            "Bareilly",
+            "Basti",
+            "Bijnor",
+            "Budaun",
+            "Bulandshahr",
+            "Chamoli",
+            "Dehra Dun",
+            "Deoria",
+            "Etah",
+            "Etawah",
+            "Faizabad",
+            "Farrukhabad",
+            "Fatehpur",
+            "Garhwal",
+            "Ghaziabad",
+            "Ghazipur",
+            "Gonda",
+            "Gorakhpur",
+            "Hamirpur",
+            "Hardoi",
+            "Jalaun",
+            "Jaunpur",
+            "Jhansi",
+            "Kanpur",
+            "Kheri",
+            "Lalitpur",
+            "Lucknow",
+            "Mainpuri",
+            "Mathura",
+            "Meerut",
+            "Mirzapur",
+            "Moradabad",
+            "Muzaffarnagar",
+            "Nainital",
+            "Pilibhit",
+            "Pithoragarh",
+            "Pratapgarh",
+            "Rae Bareli",
+            "Rampur",
+            "Saharanpur",
+            "Shahjahanpur",
+            "Sitapur",
+            "Sultanpur",
+            "Tehri Garhwal",
+            "Unnao",
+            "Uttarkashi",
+            "Varanasi"
+          ]
+        },
+        {
+          "source_label": "West Bengal",
+          "source_rows": 16,
+          "components": 1,
+          "area_km2": 81127.344354,
+          "bounds": [
+            85.7713228,
+            21.5477489,
+            89.8797695,
+            27.2756531
+          ],
+          "districts": [
+            "Bankura",
+            "Barddhaman",
+            "Birbhum",
+            "Calcutta",
+            "Darjiling",
+            "Haora",
+            "Hugli",
+            "Jalpaiguri",
+            "Koch Bihar",
+            "Maldah",
+            "Medinipur",
+            "Murshidabad",
+            "Nadia",
+            "Puruliya",
+            "Twenty Four Parganas",
+            "West Dinajpur"
+          ]
+        },
+        {
+          "source_label": null,
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 231.934742,
+          "bounds": [
+            73.8659367,
+            25.5978603,
+            74.0461021,
+            25.777602
+          ],
+          "districts": []
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "placement_probes": [
+        {
+          "place": "Dehradun",
+          "longitude": 78.04277777777777,
+          "latitude": 30.32,
+          "source_url": "https://nndehradun.uk.gov.in/nagar-nigam-dehradun/",
+          "matched_labels": [
+            "Uttar Pradesh"
+          ],
+          "matched_row_indices": [
+            188
+          ]
+        },
+        {
+          "place": "New Delhi IMD station",
+          "longitude": 77.2,
+          "latitude": 28.583333333333332,
+          "source_url": "https://metnet.imd.gov.in/imddir/obs_result_details.php?field1=42182",
+          "matched_labels": [
+            "Delhi"
+          ],
+          "matched_row_indices": [
+            237
+          ]
+        }
+      ]
+    },
+    {
+      "year": 1991,
+      "filename": "India-State-Districts-1991.parquet",
+      "sha256": "61c7cb97f1b736ff240da231849023f4ab371f9edf832daebacf5bb6e4d173ef",
+      "bytes": 390920,
+      "source_crs": "OGC:CRS84",
+      "fields": [
+        "Id",
+        "State",
+        "District",
+        "geometry"
+      ],
+      "group_field": "State",
+      "rows": 478,
+      "named_groups": 32,
+      "null_group_rows": 12,
+      "invalid_source_rows": [],
+      "coverage_components": 18,
+      "coverage_area_km2": 3220162.959368,
+      "named_groups_uncovered_source_area_km2": 2189.528248,
+      "dissolve_source_symmetric_difference_km2": 0.0,
+      "inter_group_overlaps": [
+        {
+          "a": "Andhra Pradesh",
+          "b": "Karnataka",
+          "area_km2": 0.000528
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Madhya Pradesh",
+          "area_km2": 0.001396
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Orissa",
+          "area_km2": 0.009314
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Tamil Nadu",
+          "area_km2": 0.000612
+        },
+        {
+          "a": "Arunachal Pradesh",
+          "b": "Assam",
+          "area_km2": 0.00216
+        },
+        {
+          "a": "Assam",
+          "b": "Manipur",
+          "area_km2": 0.024384
+        },
+        {
+          "a": "Assam",
+          "b": "Meghalaya",
+          "area_km2": 0.001181
+        },
+        {
+          "a": "Assam",
+          "b": "Nagaland",
+          "area_km2": 0.085072
+        },
+        {
+          "a": "Bihar",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.000774
+        },
+        {
+          "a": "Bihar",
+          "b": "West Bengal",
+          "area_km2": 0.01094
+        },
+        {
+          "a": "Chandigarh",
+          "b": "Punjab",
+          "area_km2": 0.00016
+        },
+        {
+          "a": "Delhi",
+          "b": "Haryana",
+          "area_km2": 0.000869
+        },
+        {
+          "a": "Delhi",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.000673
+        },
+        {
+          "a": "Gujarat",
+          "b": "Maharashtra",
+          "area_km2": 0.00285
+        },
+        {
+          "a": "Gujarat",
+          "b": "Rajasthan",
+          "area_km2": 0.00034
+        },
+        {
+          "a": "Haryana",
+          "b": "Himachal Pradesh",
+          "area_km2": 8.9e-05
+        },
+        {
+          "a": "Haryana",
+          "b": "Punjab",
+          "area_km2": 0.004681
+        },
+        {
+          "a": "Haryana",
+          "b": "Rajasthan",
+          "area_km2": 0.084812
+        },
+        {
+          "a": "Haryana",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.024678
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Jammu and Kashmir",
+          "area_km2": 0.007777
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Punjab",
+          "area_km2": 0.00326
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.018648
+        },
+        {
+          "a": "Karnataka",
+          "b": "Kerala",
+          "area_km2": 0.00078
+        },
+        {
+          "a": "Karnataka",
+          "b": "Maharashtra",
+          "area_km2": 0.001581
+        },
+        {
+          "a": "Karnataka",
+          "b": "Tamil Nadu",
+          "area_km2": 0.001411
+        },
+        {
+          "a": "Kerala",
+          "b": "Tamil Nadu",
+          "area_km2": 8.8e-05
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Maharashtra",
+          "area_km2": 0.003432
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Rajasthan",
+          "area_km2": 0.012476
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.026536
+        },
+        {
+          "a": "Manipur",
+          "b": "Nagaland",
+          "area_km2": 0.010914
+        },
+        {
+          "a": "Rajasthan",
+          "b": "Uttar Pradesh",
+          "area_km2": 1.1e-05
+        }
+      ],
+      "unassigned_rows": [
+        {
+          "row_index": 22,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            79.1538172,
+            9.1397838,
+            79.3359349,
+            9.2684018
+          ],
+          "area_km2": 107.849909
+        },
+        {
+          "row_index": 350,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.571871,
+            21.8739542,
+            88.639061,
+            21.932704
+          ],
+          "area_km2": 22.173579
+        },
+        {
+          "row_index": 454,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.7506156,
+            21.5761495,
+            88.9537987,
+            21.8823986
+          ],
+          "area_km2": 459.351614
+        },
+        {
+          "row_index": 455,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.5885546,
+            21.5005665,
+            88.7606551,
+            21.8638659
+          ],
+          "area_km2": 449.668419
+        },
+        {
+          "row_index": 456,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.486461,
+            21.7576865,
+            88.5781095,
+            21.8622344
+          ],
+          "area_km2": 79.162997
+        },
+        {
+          "row_index": 457,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.40308,
+            21.4412013,
+            88.5395739,
+            21.7792332
+          ],
+          "area_km2": 342.37509
+        },
+        {
+          "row_index": 458,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.3336167,
+            21.5281755,
+            88.3984067,
+            21.7417311
+          ],
+          "area_km2": 118.381417
+        },
+        {
+          "row_index": 459,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            87.950365,
+            21.541863,
+            88.1063898,
+            21.7638106
+          ],
+          "area_km2": 265.257686
+        },
+        {
+          "row_index": 460,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.1231757,
+            21.4751395,
+            88.2438758,
+            21.7060364
+          ],
+          "area_km2": 210.53534
+        },
+        {
+          "row_index": 461,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            88.2591501,
+            21.6072128,
+            88.3082707,
+            21.7185129
+          ],
+          "area_km2": 42.407788
+        },
+        {
+          "row_index": 462,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            87.9524918,
+            21.7746359,
+            88.0248394,
+            21.884426
+          ],
+          "area_km2": 57.639871
+        },
+        {
+          "row_index": 463,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            87.7628302,
+            21.4752746,
+            87.8488001,
+            21.5646612
+          ],
+          "area_km2": 34.724539
+        }
+      ],
+      "groups": [
+        {
+          "source_label": "Andaman and Nicobar Islands",
+          "source_rows": 2,
+          "components": 2,
+          "area_km2": 2429.596824,
+          "bounds": [
+            92.5975753,
+            6.7902932,
+            93.9832731,
+            12.9530647
+          ],
+          "districts": [
+            "Andaman and Nicobar Islands"
+          ]
+        },
+        {
+          "source_label": "Andhra Pradesh",
+          "source_rows": 23,
+          "components": 1,
+          "area_km2": 268833.140614,
+          "bounds": [
+            76.8214106,
+            12.6516858,
+            84.6659549,
+            19.869288
+          ],
+          "districts": [
+            "Adilabad",
+            "Anantapur",
+            "Chittoor",
+            "Cuddapah",
+            "East Godavari",
+            "Guntur",
+            "Hyderabad",
+            "Karimnagar",
+            "Khammam",
+            "Krishna",
+            "Kurnool",
+            "Mahbubnagar",
+            "Medak",
+            "Nalgonda",
+            "Nellore",
+            "Nizamabad",
+            "Prakasam",
+            "Rangareddi",
+            "Srikakulam",
+            "Visakhapatnam",
+            "Vizianagaram",
+            "Warangal",
+            "West Godavari"
+          ]
+        },
+        {
+          "source_label": "Arunachal Pradesh",
+          "source_rows": 11,
+          "components": 1,
+          "area_km2": 79621.345755,
+          "bounds": [
+            91.5022213,
+            26.6988897,
+            97.3581088,
+            29.4695855
+          ],
+          "districts": [
+            "Changlang",
+            "Dibang Valley",
+            "East Kameng",
+            "East Siang",
+            "Lohit",
+            "Lower Subansiri",
+            "Tawang",
+            "Tirap",
+            "Upper Subansiri",
+            "West Kameng",
+            "West Siang"
+          ]
+        },
+        {
+          "source_label": "Assam",
+          "source_rows": 23,
+          "components": 1,
+          "area_km2": 78322.039014,
+          "bounds": [
+            89.6239983,
+            24.2354235,
+            95.9792897,
+            28.0316007
+          ],
+          "districts": [
+            "Barpeta",
+            "Bongaigaon",
+            "Cachar",
+            "Darrang",
+            "Dhemaji",
+            "Dhuburi",
+            "Dibrugarh",
+            "Goalpara",
+            "Golaghat",
+            "Hailakandi",
+            "Jorhat",
+            "Kamrup",
+            "Karbi Anglong",
+            "Karimganj",
+            "Kokrajhar",
+            "Lakhimpur",
+            "Marigaon",
+            "Nagaon",
+            "Nalbari",
+            "North Cachar Hills",
+            "Sibsagar",
+            "Sonitpur",
+            "Tinsukia"
+          ]
+        },
+        {
+          "source_label": "Bihar",
+          "source_rows": 42,
+          "components": 1,
+          "area_km2": 173684.606841,
+          "bounds": [
+            83.2924418,
+            21.9898503,
+            88.1966082,
+            27.4681605
+          ],
+          "districts": [
+            "Araria",
+            "Aurangabad",
+            "Begusarai",
+            "Bhagalpur",
+            "Bhojpur",
+            "Darbhanga",
+            "Deoghar",
+            "Dhanbad",
+            "Dumka",
+            "Gaya",
+            "Giridih",
+            "Godda",
+            "Gopalganj",
+            "Gumla",
+            "Hazaribag",
+            "Jehanabad",
+            "Katihar",
+            "Khagaria",
+            "Kishanganj",
+            "Lohardaga",
+            "Madhepura",
+            "Madhubani",
+            "Munger",
+            "Muzaffarpur",
+            "Nalanda",
+            "Nawadah",
+            "Palamu",
+            "Pashchim Champaran",
+            "Pashchimi Singhbhum",
+            "Patna",
+            "Purba Champaran",
+            "Purbi Singhbhum",
+            "Purnia",
+            "Ranchi",
+            "Rohtas",
+            "Saharsa",
+            "Sahibganj",
+            "Samastipur",
+            "Saran",
+            "Sitamarhi",
+            "Siwan",
+            "Vaishali"
+          ]
+        },
+        {
+          "source_label": "Chandigarh",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 183.135465,
+          "bounds": [
+            76.6730192,
+            30.5302998,
+            76.8274885,
+            30.7203838
+          ],
+          "districts": [
+            "Chandigarh"
+          ]
+        },
+        {
+          "source_label": "Dadra and Nagar Haveli",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 591.962867,
+          "bounds": [
+            72.9771057,
+            20.0768802,
+            73.2482464,
+            20.3592204
+          ],
+          "districts": [
+            "Dadra and Nagar Haveli"
+          ]
+        },
+        {
+          "source_label": "Daman and Diu",
+          "source_rows": 2,
+          "components": 2,
+          "area_km2": 252.836201,
+          "bounds": [
+            70.8905747,
+            20.3275489,
+            72.9439418,
+            20.8115104
+          ],
+          "districts": [
+            "Daman",
+            "Diu"
+          ]
+        },
+        {
+          "source_label": "Delhi",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 1559.196786,
+          "bounds": [
+            76.8326513,
+            28.3431436,
+            77.3756134,
+            28.7916893
+          ],
+          "districts": [
+            "Delhi"
+          ]
+        },
+        {
+          "source_label": "Goa",
+          "source_rows": 2,
+          "components": 1,
+          "area_km2": 3781.88977,
+          "bounds": [
+            73.6830629,
+            14.9926548,
+            74.319308,
+            15.9008722
+          ],
+          "districts": [
+            "North Goa",
+            "South Goa"
+          ]
+        },
+        {
+          "source_label": "Gujarat",
+          "source_rows": 19,
+          "components": 2,
+          "area_km2": 157341.42206,
+          "bounds": [
+            68.4307383,
+            20.0903444,
+            74.4626971,
+            24.6187492
+          ],
+          "districts": [
+            "Ahmadabad",
+            "Amreli",
+            "Banas Kantha",
+            "Bharuch",
+            "Bhavnagar",
+            "Gandhinagar",
+            "Jamnagar",
+            "Junagadh",
+            "Kachchh",
+            "Kheda",
+            "Mahesana",
+            "Panch Mahals",
+            "Rajkot",
+            "Sabar Kantha",
+            "Surat",
+            "Surendranagar",
+            "The Dangs",
+            "Vadodara",
+            "Valsad"
+          ]
+        },
+        {
+          "source_label": "Haryana",
+          "source_rows": 16,
+          "components": 1,
+          "area_km2": 44760.720044,
+          "bounds": [
+            74.4308818,
+            27.6344791,
+            77.5663561,
+            30.8216333
+          ],
+          "districts": [
+            "Ambala",
+            "Bhiwani",
+            "Faridabad",
+            "Gurgaon",
+            "Hisar",
+            "Jind",
+            "Kaithal",
+            "Karnal",
+            "Kurukshetra",
+            "Mahendragarh",
+            "Panipat",
+            "Rewari",
+            "Rohtak",
+            "Sirsa",
+            "Sonipat",
+            "Yamunanagar"
+          ]
+        },
+        {
+          "source_label": "Himachal Pradesh",
+          "source_rows": 12,
+          "components": 1,
+          "area_km2": 56798.163487,
+          "bounds": [
+            75.5709153,
+            30.2689419,
+            78.9765357,
+            33.1416958
+          ],
+          "districts": [
+            "Bilaspur",
+            "Chamba",
+            "Hamirpur",
+            "Kangra",
+            "Kinnaur",
+            "Kullu",
+            "Lahul and Spiti",
+            "Mandi",
+            "Shimla",
+            "Sirmaur",
+            "Solan",
+            "Una"
+          ]
+        },
+        {
+          "source_label": "Jammu and Kashmir",
+          "source_rows": 14,
+          "components": 1,
+          "area_km2": 229030.279113,
+          "bounds": [
+            72.2530394,
+            32.182625,
+            80.3505988,
+            37.0058693
+          ],
+          "districts": [
+            "Anantnag",
+            "Badgam",
+            "Baramula",
+            "Doda",
+            "Jammu",
+            "Kargil",
+            "Kathua",
+            "Kupwara",
+            "Ladakh",
+            "Pulwama",
+            "Punch",
+            "Rajauri",
+            "Srinagar",
+            "Udhampur"
+          ]
+        },
+        {
+          "source_label": "Karnataka",
+          "source_rows": 20,
+          "components": 1,
+          "area_km2": 191949.558417,
+          "bounds": [
+            74.0680063,
+            11.6471151,
+            78.6042616,
+            18.4115534
+          ],
+          "districts": [
+            "Bangalore",
+            "Bangalore Rural",
+            "Belgaum",
+            "Bellary",
+            "Bidar",
+            "Bijapur",
+            "Chikmagalur",
+            "Chitradurga",
+            "Dakshina Kannada",
+            "Dharwad",
+            "Gulbarga",
+            "Hassan",
+            "Kodagu",
+            "Kolar",
+            "Mandya",
+            "Mysore",
+            "Raichur",
+            "Shimoga",
+            "Tumkur",
+            "Uttara Kannada"
+          ]
+        },
+        {
+          "source_label": "Kerala",
+          "source_rows": 14,
+          "components": 1,
+          "area_km2": 44111.361769,
+          "bounds": [
+            74.7574764,
+            8.2791923,
+            77.3930215,
+            12.8975129
+          ],
+          "districts": [
+            "Alappuzha",
+            "Ernakulam",
+            "Idukki",
+            "Kannur",
+            "Kasaragod",
+            "Kollam",
+            "Kottayam",
+            "Kozhikode",
+            "Malappuram",
+            "Palakkad",
+            "Pathanamthitta",
+            "Thiruvananthapuram",
+            "Thrissur",
+            "Wayanad"
+          ]
+        },
+        {
+          "source_label": "Lakshadweep",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 33.060128,
+          "bounds": [
+            72.1159087,
+            11.1012251,
+            72.173674,
+            11.1939906
+          ],
+          "districts": [
+            "Lakshadweep"
+          ]
+        },
+        {
+          "source_label": "Madhya Pradesh",
+          "source_rows": 45,
+          "components": 1,
+          "area_km2": 438391.959565,
+          "bounds": [
+            74.0888184,
+            17.760476,
+            84.3574309,
+            26.7975663
+          ],
+          "districts": [
+            "Balaghat",
+            "Bastar",
+            "Betul",
+            "Bhind",
+            "Bhopal",
+            "Bilaspur",
+            "Chhatarpur",
+            "Chhindwara",
+            "Damoh",
+            "Datia",
+            "Dewas",
+            "Dhar",
+            "Durg",
+            "East Nimar",
+            "Guna",
+            "Gwalior",
+            "Hoshangabad",
+            "Indore",
+            "Jabalpur",
+            "Jhabua",
+            "Mandla",
+            "Mandsaur",
+            "Morena",
+            "Narsimhapur",
+            "Panna",
+            "Raigarh",
+            "Raipur",
+            "Raisen",
+            "Raj Nandgaon",
+            "Rajgarh",
+            "Ratlam",
+            "Rewa",
+            "Sagar",
+            "Satna",
+            "Sehore",
+            "Seoni",
+            "Shahdol",
+            "Shajapur",
+            "Shivpuri",
+            "Sidhi",
+            "Surguja",
+            "Tikamgarh",
+            "Ujjain",
+            "Vidisha",
+            "West Nimar"
+          ]
+        },
+        {
+          "source_label": "Maharashtra",
+          "source_rows": 30,
+          "components": 1,
+          "area_km2": 302897.072887,
+          "bounds": [
+            72.6453592,
+            15.7128415,
+            80.9379875,
+            21.9715734
+          ],
+          "districts": [
+            "Ahmadnagar",
+            "Akola",
+            "Amravati",
+            "Aurangabad",
+            "Bhandara",
+            "Bid",
+            "Buldana",
+            "Chandrapur",
+            "Dhule",
+            "Gadchiroli",
+            "Greater Bombay",
+            "Jalgaon",
+            "Jalna",
+            "Kolhapur",
+            "Latur",
+            "Nagpur",
+            "Nanded",
+            "Nashik",
+            "Osmanabad",
+            "Parbhani",
+            "Pune",
+            "Raigarh",
+            "Ratnagiri",
+            "Sangli",
+            "Satara",
+            "Sindhudurg",
+            "Solapur",
+            "Thane",
+            "Wardha",
+            "Yavatmal"
+          ]
+        },
+        {
+          "source_label": "Manipur",
+          "source_rows": 8,
+          "components": 1,
+          "area_km2": 22704.715044,
+          "bounds": [
+            92.8687472,
+            23.9512217,
+            94.659686,
+            25.7534666
+          ],
+          "districts": [
+            "Bishnupur",
+            "Chandel",
+            "Churachandpur",
+            "Imphal",
+            "Senapati",
+            "Tamenglong",
+            "Thoubal",
+            "Ukhrul"
+          ]
+        },
+        {
+          "source_label": "Meghalaya",
+          "source_rows": 5,
+          "components": 1,
+          "area_km2": 21984.309226,
+          "bounds": [
+            89.7293664,
+            25.0864374,
+            92.7323561,
+            26.1353371
+          ],
+          "districts": [
+            "East Garo Hills",
+            "East Khasi Hills",
+            "Jaintia Hills",
+            "West Garo Hills",
+            "West Khasi Hills"
+          ]
+        },
+        {
+          "source_label": "Mizoram",
+          "source_rows": 3,
+          "components": 1,
+          "area_km2": 19989.997146,
+          "bounds": [
+            92.0929248,
+            22.0679677,
+            93.2715828,
+            24.5801013
+          ],
+          "districts": [
+            "Aizawl",
+            "Chhimtuipui",
+            "Lunglei"
+          ]
+        },
+        {
+          "source_label": "Nagaland",
+          "source_rows": 7,
+          "components": 1,
+          "area_km2": 16274.330043,
+          "bounds": [
+            93.258195,
+            25.2833064,
+            95.1845785,
+            27.0791784
+          ],
+          "districts": [
+            "Kohima",
+            "Mokokchung",
+            "Mon",
+            "Phek",
+            "Tuensang",
+            "Wokha",
+            "Zunheboto"
+          ]
+        },
+        {
+          "source_label": "Orissa",
+          "source_rows": 13,
+          "components": 1,
+          "area_km2": 152173.255473,
+          "bounds": [
+            81.4232568,
+            17.7818287,
+            87.4015066,
+            22.5505039
+          ],
+          "districts": [
+            "Balangir",
+            "Baleshwar",
+            "Cuttack",
+            "Dhenkanal",
+            "Ganjam",
+            "Kalahandi",
+            "Kendujhar",
+            "Koraput",
+            "Mayurbhanj",
+            "Phulabani",
+            "Puri",
+            "Sambalpur",
+            "Sundargarh"
+          ]
+        },
+        {
+          "source_label": "Pondicherry",
+          "source_rows": 4,
+          "components": 4,
+          "area_km2": 656.000825,
+          "bounds": [
+            75.3668682,
+            10.8936567,
+            82.2870699,
+            16.7754109
+          ],
+          "districts": [
+            "Mahe",
+            "Pondicherry",
+            "Yanam"
+          ]
+        },
+        {
+          "source_label": "Punjab",
+          "source_rows": 12,
+          "components": 1,
+          "area_km2": 50623.887501,
+          "bounds": [
+            73.8492001,
+            29.3998599,
+            76.848997,
+            32.4123797
+          ],
+          "districts": [
+            "Amritsar",
+            "Bathinda",
+            "Faridkot",
+            "Firozpur",
+            "Gurdaspur",
+            "Hoshiarpur",
+            "Jalandhar",
+            "Kapurthala",
+            "Ludhiana",
+            "Patiala",
+            "Rupnagar",
+            "Sangrur"
+          ]
+        },
+        {
+          "source_label": "Rajasthan",
+          "source_rows": 27,
+          "components": 1,
+          "area_km2": 336375.625249,
+          "bounds": [
+            69.5034029,
+            22.9825606,
+            78.2266553,
+            30.024321
+          ],
+          "districts": [
+            "Ajmer",
+            "Alwar",
+            "Banswara",
+            "Barmer",
+            "Bharatpur",
+            "Bhilwara",
+            "Bikaner",
+            "Bundi",
+            "Chittaurgarh",
+            "Churu",
+            "Dhaulpur",
+            "Dungarpur",
+            "Ganganagar",
+            "Jaipur",
+            "Jaisalmer",
+            "Jalor",
+            "Jhalawar",
+            "Jhunjhunun",
+            "Jodhpur",
+            "Kota",
+            "Nagaur",
+            "Pali",
+            "Sawai Madhopur",
+            "Sikar",
+            "Sirohi",
+            "Tonk",
+            "Udaipur"
+          ]
+        },
+        {
+          "source_label": "Sikkim",
+          "source_rows": 4,
+          "components": 1,
+          "area_km2": 6843.325812,
+          "bounds": [
+            87.9476685,
+            27.1091661,
+            88.859718,
+            28.1058222
+          ],
+          "districts": [
+            "East District",
+            "North District",
+            "South District",
+            "West District"
+          ]
+        },
+        {
+          "source_label": "Tamil Nadu",
+          "source_rows": 21,
+          "components": 1,
+          "area_km2": 128555.462878,
+          "bounds": [
+            76.265876,
+            8.0669945,
+            80.33047,
+            13.5135144
+          ],
+          "districts": [
+            "Chengalpattu MGR",
+            "Chidambaranar",
+            "Coimbatore",
+            "Dharmapuri",
+            "Dindigul Anna",
+            "Kamarajar",
+            "Kanniyakumari",
+            "Madras",
+            "Madurai",
+            "Nilgiri",
+            "North Arcot Ambedkar",
+            "Pasumpon Muthuramalinga Thevar",
+            "Periyar",
+            "Pudukkottai",
+            "Ramanathapuram",
+            "Salem",
+            "South Arcot",
+            "Thanjavur",
+            "Tiruchchirappalli",
+            "Tirunelveli Kattabomman",
+            "Tiruvannamalai Sambuvarayar"
+          ]
+        },
+        {
+          "source_label": "Tripura",
+          "source_rows": 3,
+          "components": 1,
+          "area_km2": 10185.476782,
+          "bounds": [
+            91.0208191,
+            23.0370455,
+            92.178494,
+            24.6084971
+          ],
+          "districts": [
+            "North Tripura",
+            "South Tripura",
+            "West Tripura"
+          ]
+        },
+        {
+          "source_label": "Uttar Pradesh",
+          "source_rows": 63,
+          "components": 1,
+          "area_km2": 295578.572571,
+          "bounds": [
+            77.030614,
+            23.8269845,
+            84.5606267,
+            31.4003853
+          ],
+          "districts": [
+            "Agra",
+            "Aligarh",
+            "Allahabad",
+            "Almora",
+            "Azamgarh",
+            "Bahraich",
+            "Ballia",
+            "Banda",
+            "Bara Banki",
+            "Bareilly",
+            "Basti",
+            "Bijnor",
+            "Budaun",
+            "Bulandshahr",
+            "Chamoli",
+            "Dehra Dun",
+            "Deoria",
+            "Etawah",
+            "Faizabad",
+            "Farrukhabad",
+            "Fatehpur",
+            "Firozabad",
+            "Garhwal",
+            "Ghaziabad",
+            "Ghazipur",
+            "Gonda",
+            "Gorakhpur",
+            "Hamirpur",
+            "Hardoi",
+            "Hardwar",
+            "Jalaun",
+            "Jaunpur",
+            "Jhansi",
+            "Kanpur Dehat",
+            "Kanpur Nagar",
+            "Kheri",
+            "Lalitpur",
+            "Lucknow",
+            "Maharajganj",
+            "Mainpuri",
+            "Mathura",
+            "Mau",
+            "Meerut",
+            "Mirzapur",
+            "Moradabad",
+            "Muzaffarnagar",
+            "Nainital",
+            "Pilibhit",
+            "Pithoragarh",
+            "Pratapgarh",
+            "Rae Bareli",
+            "Rampur",
+            "Saharanpur",
+            "Shahjahanpur",
+            "Siddharthnagar",
+            "Sitapur",
+            "Sonbhadra",
+            "Sultanpur",
+            "Tehri Garhwal",
+            "Unnao",
+            "Uttar Kashi",
+            "Varanasi"
+          ]
+        },
+        {
+          "source_label": "West Bengal",
+          "source_rows": 17,
+          "components": 1,
+          "area_km2": 81455.473205,
+          "bounds": [
+            85.7718619,
+            21.5477489,
+            89.8805033,
+            27.2836541
+          ],
+          "districts": [
+            "Bankura",
+            "Barddhaman",
+            "Birbhum",
+            "Calcutta",
+            "Darjiling",
+            "Haora",
+            "Hugli",
+            "Jalpaiguri",
+            "Koch Bihar",
+            "Maldah",
+            "Medinipur",
+            "Murshidabad",
+            "Nadia",
+            "North Twenty Four Parganas",
+            "Puruliya",
+            "South Twenty Four Parganas",
+            "West Dinajpur"
+          ]
+        },
+        {
+          "source_label": null,
+          "source_rows": 12,
+          "components": 12,
+          "area_km2": 2189.528248,
+          "bounds": [
+            79.1538172,
+            9.1397838,
+            88.9537987,
+            21.932704
+          ],
+          "districts": []
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "placement_probes": [
+        {
+          "place": "Dehradun",
+          "longitude": 78.04277777777777,
+          "latitude": 30.32,
+          "source_url": "https://nndehradun.uk.gov.in/nagar-nigam-dehradun/",
+          "matched_labels": [
+            "Uttar Pradesh"
+          ],
+          "matched_row_indices": [
+            204
+          ]
+        },
+        {
+          "place": "New Delhi IMD station",
+          "longitude": 77.2,
+          "latitude": 28.583333333333332,
+          "source_url": "https://metnet.imd.gov.in/imddir/obs_result_details.php?field1=42182",
+          "matched_labels": [
+            "Delhi"
+          ],
+          "matched_row_indices": [
+            255
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2001,
+      "filename": "India-State-Districts-2001.parquet",
+      "sha256": "243f1a222c54eabafb1b972ffe4396553cb2c465252039588271ae9a3d07f547",
+      "bytes": 381397,
+      "source_crs": "OGC:CRS84",
+      "fields": [
+        "Id",
+        "State",
+        "District",
+        "geometry"
+      ],
+      "group_field": "State",
+      "rows": 594,
+      "named_groups": 35,
+      "null_group_rows": 1,
+      "invalid_source_rows": [],
+      "coverage_components": 8,
+      "coverage_area_km2": 3300716.933784,
+      "named_groups_uncovered_source_area_km2": 1520.909288,
+      "dissolve_source_symmetric_difference_km2": 0.0,
+      "inter_group_overlaps": [
+        {
+          "a": "Andhra Pradesh",
+          "b": "Chhattisgarh",
+          "area_km2": 0.000417
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Karnataka",
+          "area_km2": 0.001952
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Maharashtra",
+          "area_km2": 0.001094
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Orissa",
+          "area_km2": 0.00721
+        },
+        {
+          "a": "Andhra Pradesh",
+          "b": "Tamil Nadu",
+          "area_km2": 0.000865
+        },
+        {
+          "a": "Arunachal Pradesh",
+          "b": "Assam",
+          "area_km2": 0.023833
+        },
+        {
+          "a": "Assam",
+          "b": "Manipur",
+          "area_km2": 0.06967
+        },
+        {
+          "a": "Assam",
+          "b": "Meghalaya",
+          "area_km2": 0.006389
+        },
+        {
+          "a": "Assam",
+          "b": "Mizoram",
+          "area_km2": 0.014028
+        },
+        {
+          "a": "Assam",
+          "b": "Nagaland",
+          "area_km2": 0.013898
+        },
+        {
+          "a": "Assam",
+          "b": "Tripura",
+          "area_km2": 2.1e-05
+        },
+        {
+          "a": "Assam",
+          "b": "West Bengal",
+          "area_km2": 0.018827
+        },
+        {
+          "a": "Bihar",
+          "b": "Jharkhand",
+          "area_km2": 0.012316
+        },
+        {
+          "a": "Bihar",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.176081
+        },
+        {
+          "a": "Bihar",
+          "b": "West Bengal",
+          "area_km2": 0.005668
+        },
+        {
+          "a": "Chandigarh",
+          "b": "Haryana",
+          "area_km2": 0.00043
+        },
+        {
+          "a": "Chhattisgarh",
+          "b": "Jharkhand",
+          "area_km2": 3.5e-05
+        },
+        {
+          "a": "Chhattisgarh",
+          "b": "Madhya Pradesh",
+          "area_km2": 0.043288
+        },
+        {
+          "a": "Chhattisgarh",
+          "b": "Maharashtra",
+          "area_km2": 0.000913
+        },
+        {
+          "a": "Chhattisgarh",
+          "b": "Orissa",
+          "area_km2": 0.001938
+        },
+        {
+          "a": "Chhattisgarh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.001233
+        },
+        {
+          "a": "Goa",
+          "b": "Karnataka",
+          "area_km2": 0.002529
+        },
+        {
+          "a": "Gujarat",
+          "b": "Maharashtra",
+          "area_km2": 0.013228
+        },
+        {
+          "a": "Gujarat",
+          "b": "Rajasthan",
+          "area_km2": 0.002829
+        },
+        {
+          "a": "Haryana",
+          "b": "Himachal Pradesh",
+          "area_km2": 0.000955
+        },
+        {
+          "a": "Haryana",
+          "b": "Punjab",
+          "area_km2": 0.005887
+        },
+        {
+          "a": "Haryana",
+          "b": "Rajasthan",
+          "area_km2": 0.05531
+        },
+        {
+          "a": "Haryana",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.00574
+        },
+        {
+          "a": "Haryana",
+          "b": "__unassigned__",
+          "area_km2": 0.000422
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Jammu and Kashmir",
+          "area_km2": 0.001158
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Punjab",
+          "area_km2": 0.008739
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.000627
+        },
+        {
+          "a": "Himachal Pradesh",
+          "b": "Uttaranchal",
+          "area_km2": 0.022808
+        },
+        {
+          "a": "Jammu and Kashmir",
+          "b": "Punjab",
+          "area_km2": 2e-06
+        },
+        {
+          "a": "Jharkhand",
+          "b": "Orissa",
+          "area_km2": 0.01243
+        },
+        {
+          "a": "Jharkhand",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.000581
+        },
+        {
+          "a": "Jharkhand",
+          "b": "West Bengal",
+          "area_km2": 0.026944
+        },
+        {
+          "a": "Karnataka",
+          "b": "Kerala",
+          "area_km2": 0.000404
+        },
+        {
+          "a": "Karnataka",
+          "b": "Maharashtra",
+          "area_km2": 0.017662
+        },
+        {
+          "a": "Karnataka",
+          "b": "Tamil Nadu",
+          "area_km2": 0.001568
+        },
+        {
+          "a": "Kerala",
+          "b": "Pondicherry",
+          "area_km2": 0.000613
+        },
+        {
+          "a": "Kerala",
+          "b": "Tamil Nadu",
+          "area_km2": 0.001221
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Maharashtra",
+          "area_km2": 0.021917
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Rajasthan",
+          "area_km2": 0.084323
+        },
+        {
+          "a": "Madhya Pradesh",
+          "b": "Uttar Pradesh",
+          "area_km2": 0.061548
+        },
+        {
+          "a": "Manipur",
+          "b": "Mizoram",
+          "area_km2": 0.000205
+        },
+        {
+          "a": "Manipur",
+          "b": "Nagaland",
+          "area_km2": 0.000484
+        },
+        {
+          "a": "Orissa",
+          "b": "West Bengal",
+          "area_km2": 0.002343
+        },
+        {
+          "a": "Pondicherry",
+          "b": "Tamil Nadu",
+          "area_km2": 7.2e-05
+        },
+        {
+          "a": "Punjab",
+          "b": "Rajasthan",
+          "area_km2": 0.021411
+        },
+        {
+          "a": "Rajasthan",
+          "b": "Uttar Pradesh",
+          "area_km2": 9.9e-05
+        },
+        {
+          "a": "Sikkim",
+          "b": "West Bengal",
+          "area_km2": 7e-06
+        },
+        {
+          "a": "Uttar Pradesh",
+          "b": "Uttaranchal",
+          "area_km2": 0.007718
+        },
+        {
+          "a": "Uttar Pradesh",
+          "b": "__unassigned__",
+          "area_km2": 1.6e-05
+        }
+      ],
+      "unassigned_rows": [
+        {
+          "row_index": 322,
+          "source_id": 0.0,
+          "district": null,
+          "bounds": [
+            76.8480024,
+            28.3419318,
+            77.3687589,
+            28.786082
+          ],
+          "area_km2": 1520.909727
+        }
+      ],
+      "groups": [
+        {
+          "source_label": "Andaman and Nicobar Islands",
+          "source_rows": 2,
+          "components": 2,
+          "area_km2": 2462.009361,
+          "bounds": [
+            92.6031551,
+            6.7932204,
+            93.9794793,
+            12.9583312
+          ],
+          "districts": [
+            "Andamans",
+            "Nicobars"
+          ]
+        },
+        {
+          "source_label": "Andhra Pradesh",
+          "source_rows": 23,
+          "components": 1,
+          "area_km2": 268652.685919,
+          "bounds": [
+            76.8189531,
+            12.6595996,
+            84.6775424,
+            19.8776507
+          ],
+          "districts": [
+            "Adilabad",
+            "Anantapur",
+            "Chittoor",
+            "Cuddapah",
+            "East Godavari",
+            "Guntur",
+            "Hyderabad",
+            "Karimnagar",
+            "Khammam",
+            "Krishna",
+            "Kurnool",
+            "Mahbubnagar",
+            "Medak",
+            "Nalgonda",
+            "Nellore",
+            "Nizamabad",
+            "Prakasam",
+            "Rangareddi",
+            "Srikakulam",
+            "Visakhapatnam",
+            "Vizianagaram",
+            "Warangal",
+            "West Godavari"
+          ]
+        },
+        {
+          "source_label": "Arunachal Pradesh",
+          "source_rows": 13,
+          "components": 1,
+          "area_km2": 80096.820161,
+          "bounds": [
+            91.4995636,
+            26.700299,
+            97.3581088,
+            29.4695855
+          ],
+          "districts": [
+            "Changlang",
+            "Dibang Valley",
+            "East Kameng",
+            "East Siang",
+            "Lohit",
+            "Lower Subansiri",
+            "Papum Pare",
+            "Tawang",
+            "Tirap",
+            "Upper Siang",
+            "Upper Subansiri",
+            "West Kameng",
+            "West Siang"
+          ]
+        },
+        {
+          "source_label": "Assam",
+          "source_rows": 23,
+          "components": 1,
+          "area_km2": 78334.503436,
+          "bounds": [
+            89.652859,
+            24.2182204,
+            95.9881408,
+            28.0259723
+          ],
+          "districts": [
+            "Barpeta",
+            "Bongaigaon",
+            "Cachar",
+            "Darrang",
+            "Dhemaji",
+            "Dhubri",
+            "Dibrugarh",
+            "Goalpara",
+            "Golaghat",
+            "Hailakandi",
+            "Jorhat",
+            "Kamrup",
+            "Karbi Anglong",
+            "Karimganj",
+            "Kokrajhar",
+            "Lakhimpur",
+            "Marigaon",
+            "Nagaon",
+            "Nalbari",
+            "North Cachar Hills",
+            "Sibsagar",
+            "Sonitpur",
+            "Tinsukia"
+          ]
+        },
+        {
+          "source_label": "Bihar",
+          "source_rows": 37,
+          "components": 1,
+          "area_km2": 93613.411033,
+          "bounds": [
+            83.2970355,
+            24.3315526,
+            88.184147,
+            27.4538131
+          ],
+          "districts": [
+            "Araria",
+            "Aurangabad",
+            "Banka",
+            "Begusarai",
+            "Bhagalpur",
+            "Bhojpur",
+            "Buxar",
+            "Darbhanga",
+            "Gaya",
+            "Gopalganj",
+            "Jamui",
+            "Jehanabad",
+            "Kaimur (Bhabua)",
+            "Katihar",
+            "Khagaria",
+            "Kishanganj",
+            "Lakhisarai",
+            "Madhepura",
+            "Madhubani",
+            "Munger",
+            "Muzaffarpur",
+            "Nalanda",
+            "Nawada",
+            "Pashchim Champaran",
+            "Patna",
+            "Purba Champaran",
+            "Purnia",
+            "Rohtas",
+            "Saharsa",
+            "Samastipur",
+            "Saran",
+            "Sheikhpura",
+            "Sheohar",
+            "Sitamarhi",
+            "Siwan",
+            "Supaul",
+            "Vaishali"
+          ]
+        },
+        {
+          "source_label": "Chandigarh",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 219.68518,
+          "bounds": [
+            76.6518668,
+            30.51564,
+            76.8260977,
+            30.7136083
+          ],
+          "districts": [
+            "Chandigarh"
+          ]
+        },
+        {
+          "source_label": "Chhattisgarh",
+          "source_rows": 16,
+          "components": 1,
+          "area_km2": 133125.572351,
+          "bounds": [
+            80.2330544,
+            17.7657247,
+            84.3529528,
+            24.0937304
+          ],
+          "districts": [
+            "Bastar",
+            "Bilaspur",
+            "Dantewada",
+            "Dhamtari",
+            "Durg",
+            "Janjgir-Champa",
+            "Jashpur",
+            "Kanker",
+            "Kawardha",
+            "Korba",
+            "Koriya",
+            "Mahasamund",
+            "Raigarh",
+            "Raipur",
+            "Rajnandgaon",
+            "Surguja"
+          ]
+        },
+        {
+          "source_label": "Dadra and Nagar Haveli",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 607.992373,
+          "bounds": [
+            72.9574522,
+            20.0785521,
+            73.2584988,
+            20.3550529
+          ],
+          "districts": [
+            "Dadra and Nagar  Haveli"
+          ]
+        },
+        {
+          "source_label": "Daman and Diu",
+          "source_rows": 2,
+          "components": 2,
+          "area_km2": 295.145879,
+          "bounds": [
+            70.8879136,
+            20.3179958,
+            72.9404401,
+            20.811447
+          ],
+          "districts": [
+            "Daman",
+            "Diu"
+          ]
+        },
+        {
+          "source_label": "Delhi",
+          "source_rows": 9,
+          "components": 1,
+          "area_km2": 83644.60095,
+          "bounds": [
+            69.3167484,
+            12.8309436,
+            72.8467499,
+            16.3483989
+          ],
+          "districts": [
+            "Central",
+            "East",
+            "New Delhi",
+            "North",
+            "North East",
+            "North West",
+            "South",
+            "South West",
+            "West"
+          ]
+        },
+        {
+          "source_label": "Goa",
+          "source_rows": 2,
+          "components": 1,
+          "area_km2": 3790.5772,
+          "bounds": [
+            73.6830629,
+            14.9854637,
+            74.3160344,
+            15.8965759
+          ],
+          "districts": [
+            "North Goa",
+            "South Goa"
+          ]
+        },
+        {
+          "source_label": "Gujarat",
+          "source_rows": 25,
+          "components": 2,
+          "area_km2": 157191.25358,
+          "bounds": [
+            68.4307383,
+            20.0899593,
+            74.4510802,
+            24.6127992
+          ],
+          "districts": [
+            "Ahmadabad",
+            "Amreli",
+            "Anand",
+            "Banas Kantha",
+            "Bharuch",
+            "Bhavnagar",
+            "Dohad",
+            "Gandhinagar",
+            "Jamnagar",
+            "Junagadh",
+            "Kachchh",
+            "Kheda",
+            "Mahesana",
+            "Narmada",
+            "Navsari",
+            "Panch Mahals",
+            "Patan",
+            "Porbandar",
+            "Sabar Kantha",
+            "Surat",
+            "Surendranagar",
+            "The Dangs",
+            "Vadodara",
+            "Valsad"
+          ]
+        },
+        {
+          "source_label": "Haryana",
+          "source_rows": 19,
+          "components": 1,
+          "area_km2": 44642.891124,
+          "bounds": [
+            74.4033673,
+            27.6277168,
+            77.5540745,
+            30.8264927
+          ],
+          "districts": [
+            "Ambala",
+            "Bhiwani",
+            "Faridabad",
+            "Fatehabad",
+            "Gurgaon",
+            "Hisar",
+            "Jhajjar",
+            "Jind",
+            "Kaithal",
+            "Karnal",
+            "Kurukshetra",
+            "Mahendragarh",
+            "Panchkula",
+            "Panipat",
+            "Rewari",
+            "Rohtak",
+            "Sirsa",
+            "Sonipat",
+            "Yamunanagar"
+          ]
+        },
+        {
+          "source_label": "Himachal Pradesh",
+          "source_rows": 12,
+          "components": 1,
+          "area_km2": 56752.359201,
+          "bounds": [
+            75.5715024,
+            30.2851004,
+            78.9832762,
+            33.1398871
+          ],
+          "districts": [
+            "Bilaspur",
+            "Chamba",
+            "Hamirpur",
+            "Kangra",
+            "Kinnaur",
+            "Kullu",
+            "Lahul and Spiti",
+            "Mandi",
+            "Shimla",
+            "Sirmaur",
+            "Solan",
+            "Una"
+          ]
+        },
+        {
+          "source_label": "Jammu and Kashmir",
+          "source_rows": 14,
+          "components": 2,
+          "area_km2": 229004.568914,
+          "bounds": [
+            72.2530394,
+            20.3817461,
+            86.6847037,
+            37.0058693
+          ],
+          "districts": [
+            "Anantnag",
+            "Badgam",
+            "Baramula",
+            "Doda",
+            "Jammu",
+            "Kargil",
+            "Kathua",
+            "Kupwara",
+            "Leh (Ladakh)",
+            "Pulwama",
+            "Punch",
+            "Rajauri",
+            "Srinagar",
+            "Udhampur"
+          ]
+        },
+        {
+          "source_label": "Jharkhand",
+          "source_rows": 18,
+          "components": 1,
+          "area_km2": 79854.402573,
+          "bounds": [
+            83.2831202,
+            21.9850073,
+            87.8469688,
+            25.3885785
+          ],
+          "districts": [
+            "Bokaro",
+            "Chatra",
+            "Deoghar",
+            "Dhanbad",
+            "Dumka",
+            "Garhwa",
+            "Giridih",
+            "Godda",
+            "Gumla",
+            "Hazaribag",
+            "Kodarma",
+            "Lohardaga",
+            "Pakaur",
+            "Palamu",
+            "Pashchimi Singhbhum",
+            "Purbi Singhbhum",
+            "Ranchi",
+            "Sahibganj"
+          ]
+        },
+        {
+          "source_label": "Karnataka",
+          "source_rows": 27,
+          "components": 1,
+          "area_km2": 191829.187505,
+          "bounds": [
+            74.0724323,
+            11.6478653,
+            78.5996658,
+            18.4272627
+          ],
+          "districts": [
+            "Bagalkot",
+            "Bangalore",
+            "Bangalore Rural",
+            "Belgaum",
+            "Bellary",
+            "Bidar",
+            "Bijapur",
+            "Chamarajanagar",
+            "Chikmagalur",
+            "Chitradurga",
+            "Dakshina Kannada",
+            "Davanagere",
+            "Dharwad",
+            "Gadag",
+            "Gulbarga",
+            "Hassan",
+            "Haveri",
+            "Kodagu",
+            "Kolar",
+            "Koppal",
+            "Mandya",
+            "Mysore",
+            "Raichur",
+            "Shimoga",
+            "Tumkur",
+            "Udupi",
+            "Uttara Kannada"
+          ]
+        },
+        {
+          "source_label": "Kerala",
+          "source_rows": 14,
+          "components": 1,
+          "area_km2": 44143.618425,
+          "bounds": [
+            74.7581195,
+            8.2761924,
+            77.3928314,
+            12.9116419
+          ],
+          "districts": [
+            "Alappuzha",
+            "Ernakulam",
+            "Idukki",
+            "Kannur",
+            "Kasaragod",
+            "Kollam",
+            "Kottayam",
+            "Kozhikode",
+            "Malappuram",
+            "Palakkad",
+            "Pathanamthitta",
+            "Thiruvananthapuram",
+            "Thrissur",
+            "Wayanad"
+          ]
+        },
+        {
+          "source_label": "Lakshadweep",
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 43.214201,
+          "bounds": [
+            73.5442849,
+            10.3657818,
+            73.6316901,
+            10.428673
+          ],
+          "districts": [
+            "Lakshadweep"
+          ]
+        },
+        {
+          "source_label": "Madhya Pradesh",
+          "source_rows": 45,
+          "components": 1,
+          "area_km2": 305273.612974,
+          "bounds": [
+            74.0777143,
+            21.0509396,
+            82.820412,
+            26.7991928
+          ],
+          "districts": [
+            "Balaghat",
+            "Barwani",
+            "Betul",
+            "Bhind",
+            "Bhopal",
+            "Chhatarpur",
+            "Chhindwara",
+            "Damoh",
+            "Datia",
+            "Dewas",
+            "Dhar",
+            "Dindori",
+            "East Nimar",
+            "Guna",
+            "Gwalior",
+            "Harda",
+            "Hoshangabad",
+            "Indore",
+            "Jabalpur",
+            "Jhabua",
+            "Katni",
+            "Mandla",
+            "Mandsaur",
+            "Morena",
+            "Narsimhapur",
+            "Neemuch",
+            "Panna",
+            "Raisen",
+            "Rajgarh",
+            "Ratlam",
+            "Rewa",
+            "Sagar",
+            "Satna",
+            "Sehore",
+            "Seoni",
+            "Shahdol",
+            "Shajapur",
+            "Sheopur",
+            "Shivpuri",
+            "Sidhi",
+            "Tikamgarh",
+            "Ujjain",
+            "Umaria",
+            "Vidisha",
+            "West Nimar"
+          ]
+        },
+        {
+          "source_label": "Maharashtra",
+          "source_rows": 35,
+          "components": 1,
+          "area_km2": 302786.261868,
+          "bounds": [
+            72.6453592,
+            15.7195536,
+            80.9284516,
+            21.9776816
+          ],
+          "districts": [
+            "Ahmadnagar",
+            "Akola",
+            "Amravati",
+            "Aurangabad",
+            "Bhandara",
+            "Bid",
+            "Buldana",
+            "Chandrapur",
+            "Dhule",
+            "Gadchiroli",
+            "Gondiya",
+            "Hingoli",
+            "Jalgaon",
+            "Jalna",
+            "Kolhapur",
+            "Latur",
+            "Mumbai",
+            "Mumbai (Suburban)",
+            "Nagpur",
+            "Nanded",
+            "Nandurbar",
+            "Nashik",
+            "Osmanabad",
+            "Parbhani",
+            "Pune",
+            "Raigarh",
+            "Ratnagiri",
+            "Sangli",
+            "Satara",
+            "Sindhudurg",
+            "Solapur",
+            "Thane",
+            "Wardha",
+            "Washim",
+            "Yavatmal"
+          ]
+        },
+        {
+          "source_label": "Manipur",
+          "source_rows": 9,
+          "components": 1,
+          "area_km2": 22420.685925,
+          "bounds": [
+            92.85309,
+            23.9512217,
+            94.659686,
+            25.7280419
+          ],
+          "districts": [
+            "Bishnupur",
+            "Chandel",
+            "Churachandpur",
+            "Imphal West",
+            "Senapati",
+            "Tamenglong",
+            "Thoubal",
+            "Ukhrul"
+          ]
+        },
+        {
+          "source_label": "Meghalaya",
+          "source_rows": 7,
+          "components": 1,
+          "area_km2": 21679.283784,
+          "bounds": [
+            89.7293664,
+            25.0752841,
+            92.7452871,
+            26.1307514
+          ],
+          "districts": [
+            "East Garo Hills",
+            "East Khasi Hills",
+            "Jaintia Hills",
+            "Ri Bhoi",
+            "South Garo Hills",
+            "West Garo Hills",
+            "West Khasi Hills"
+          ]
+        },
+        {
+          "source_label": "Mizoram",
+          "source_rows": 8,
+          "components": 1,
+          "area_km2": 19808.460796,
+          "bounds": [
+            92.1051683,
+            22.0679677,
+            93.2715828,
+            24.5577943
+          ],
+          "districts": [
+            "Aizawl",
+            "Champhai",
+            "Kolasib",
+            "Lawngtlai",
+            "Lunglei",
+            "Mamit",
+            "Saiha",
+            "Serchhip"
+          ]
+        },
+        {
+          "source_label": "Nagaland",
+          "source_rows": 8,
+          "components": 1,
+          "area_km2": 16081.472997,
+          "bounds": [
+            93.2515696,
+            25.2687078,
+            95.1998944,
+            27.0739072
+          ],
+          "districts": [
+            "Dimapur",
+            "Kohima",
+            "Mokokchung",
+            "Mon",
+            "Phek",
+            "Tuensang",
+            "Wokha",
+            "Zunheboto"
+          ]
+        },
+        {
+          "source_label": "Orissa",
+          "source_rows": 30,
+          "components": 1,
+          "area_km2": 152328.05033,
+          "bounds": [
+            81.4286809,
+            17.7891992,
+            87.3981981,
+            22.5490541
+          ],
+          "districts": [
+            "Anugul",
+            "Balangir",
+            "Baleshwar",
+            "Bargarh",
+            "Baudh",
+            "Bhadrak",
+            "Cuttack",
+            "Debagarh",
+            "Dhenkanal",
+            "Gajapati",
+            "Ganjam",
+            "Jagatsinghapur",
+            "Jajapur",
+            "Jharsuguda",
+            "Kalahandi",
+            "Kandhamal",
+            "Kendrapara",
+            "Kendujhar",
+            "Khordha",
+            "Koraput",
+            "Malkangiri",
+            "Mayurbhanj",
+            "Nabarangapur",
+            "Nayagarh",
+            "Nuapada",
+            "Puri",
+            "Rayagada",
+            "Sambalpur",
+            "Sonapur",
+            "Sundargarh"
+          ]
+        },
+        {
+          "source_label": "Pondicherry",
+          "source_rows": 4,
+          "components": 4,
+          "area_km2": 701.199703,
+          "bounds": [
+            75.3663573,
+            10.8734475,
+            82.2847908,
+            16.7627543
+          ],
+          "districts": [
+            "Karaikal",
+            "Mahe",
+            "Pondicherry",
+            "Yanam"
+          ]
+        },
+        {
+          "source_label": "Punjab",
+          "source_rows": 17,
+          "components": 1,
+          "area_km2": 50627.617966,
+          "bounds": [
+            73.8440222,
+            29.408708,
+            76.8535996,
+            32.414803
+          ],
+          "districts": [
+            "Amritsar",
+            "Bathinda",
+            "Faridkot",
+            "Fatehgarh Sahib",
+            "Firozpur",
+            "Gurdaspur",
+            "Hoshiarpur",
+            "Jalandhar",
+            "Kapurthala",
+            "Ludhiana",
+            "Mansa",
+            "Moga",
+            "Muktsar",
+            "Nawanshahr",
+            "Patiala",
+            "Rupnagar",
+            "Sangrur"
+          ]
+        },
+        {
+          "source_label": "Rajasthan",
+          "source_rows": 32,
+          "components": 1,
+          "area_km2": 336371.800564,
+          "bounds": [
+            69.5034029,
+            22.9888107,
+            78.2461404,
+            30.028847
+          ],
+          "districts": [
+            "Ajmer",
+            "Alwar",
+            "Banswara",
+            "Baran",
+            "Barmer",
+            "Bharatpur",
+            "Bhilwara",
+            "Bikaner",
+            "Bundi",
+            "Chittaurgarh",
+            "Churu",
+            "Dausa",
+            "Dhaulpur",
+            "Dungarpur",
+            "Ganganagar",
+            "Hanumangarh",
+            "Jaipur",
+            "Jaisalmer",
+            "Jalor",
+            "Jhalawar",
+            "Jhunjhunun",
+            "Jodhpur",
+            "Karauli",
+            "Kota",
+            "Nagaur",
+            "Pali",
+            "Rajsamand",
+            "Sawai Madhopur",
+            "Sikar",
+            "Sirohi",
+            "Tonk",
+            "Udaipur"
+          ]
+        },
+        {
+          "source_label": "Sikkim",
+          "source_rows": 4,
+          "components": 1,
+          "area_km2": 7130.844298,
+          "bounds": [
+            87.9304109,
+            27.0931004,
+            88.8578673,
+            28.1058222
+          ],
+          "districts": [
+            "East",
+            "North",
+            "South",
+            "West"
+          ]
+        },
+        {
+          "source_label": "Tamil Nadu",
+          "source_rows": 30,
+          "components": 1,
+          "area_km2": 128988.879697,
+          "bounds": [
+            76.256493,
+            8.0669945,
+            80.33047,
+            13.51567
+          ],
+          "districts": [
+            "Ariyalur",
+            "Chennai",
+            "Coimbatore",
+            "Cuddalore",
+            "Dharmapuri",
+            "Dindigul",
+            "Erode",
+            "Kancheepuram",
+            "Kanniyakumari",
+            "Karur",
+            "Madurai",
+            "Nagapattinam",
+            "Namakkal",
+            "Perambalur",
+            "Pudukkottai",
+            "Ramanathapuram",
+            "Salem",
+            "Sivaganga",
+            "Thanjavur",
+            "The Nilgiris",
+            "Theni",
+            "Thiruvallur",
+            "Thiruvarur",
+            "Tiruchirappalli",
+            "Tirunelveli",
+            "Tiruvanamalai",
+            "Toothukudi",
+            "Vellore",
+            "Viluppuram",
+            "Virudhunagar"
+          ]
+        },
+        {
+          "source_label": "Tripura",
+          "source_rows": 4,
+          "components": 1,
+          "area_km2": 10234.161925,
+          "bounds": [
+            91.0208191,
+            23.0370455,
+            92.1902629,
+            24.6037582
+          ],
+          "districts": [
+            "Dhalai",
+            "North Tripura",
+            "South Tripura",
+            "West Tripura"
+          ]
+        },
+        {
+          "source_label": "Uttar Pradesh",
+          "source_rows": 70,
+          "components": 1,
+          "area_km2": 241573.183307,
+          "bounds": [
+            77.0411409,
+            23.825508,
+            84.5523742,
+            30.3223882
+          ],
+          "districts": [
+            "Agra",
+            "Aligarh",
+            "Allahabad",
+            "Ambedkar Nagar",
+            "Auraiya",
+            "Azamgarh",
+            "Baghpat",
+            "Bahraich",
+            "Ballia",
+            "Balrampur",
+            "Banda",
+            "Barabanki",
+            "Bareilly",
+            "Basti",
+            "Bijnor",
+            "Budaun",
+            "Bulandshahr",
+            "Chandauli",
+            "Chitrakoot",
+            "Deoria",
+            "Etah",
+            "Etawah",
+            "Faizabad",
+            "Farrukhabad",
+            "Fatehpur",
+            "Firozabad",
+            "Gautam Buddha Nagar",
+            "Ghaziabad",
+            "Ghazipur",
+            "Gonda",
+            "Gorakhpur",
+            "Hamirpur",
+            "Hardoi",
+            "Hathras",
+            "Jalaun",
+            "Jaunpur",
+            "Jhansi",
+            "Jyotiba Phule Nagar",
+            "Kannauj",
+            "Kanpur Dehat",
+            "Kanpur Nagar",
+            "Kaushambi",
+            "Kheri",
+            "Kushinagar",
+            "Lalitpur",
+            "Lucknow",
+            "Maharajganj",
+            "Mahoba",
+            "Mainpuri",
+            "Mathura",
+            "Mau",
+            "Meerut",
+            "Mirzapur",
+            "Moradabad",
+            "Muzaffarnagar",
+            "Pilibhit",
+            "Pratapgarh",
+            "Rae Bareli",
+            "Rampur",
+            "Saharanpur",
+            "Sant Kabir Nagar",
+            "Sant Ravidas Nagar",
+            "Shahjahanpur",
+            "Shrawasti",
+            "Siddharthnagar",
+            "Sitapur",
+            "Sonbhadra",
+            "Sultanpur",
+            "Unnao",
+            "Varanasi"
+          ]
+        },
+        {
+          "source_label": "Uttaranchal",
+          "source_rows": 13,
+          "components": 1,
+          "area_km2": 53460.666353,
+          "bounds": [
+            77.6736064,
+            28.7029453,
+            81.0469719,
+            31.4003853
+          ],
+          "districts": [
+            "Almora",
+            "Bageshwar",
+            "Chamoli",
+            "Champawat",
+            "Dehradun",
+            "Garhwal",
+            "Hardwar",
+            "Nainital",
+            "Pithoragarh",
+            "Rudraprayag",
+            "Tehri Garhwal",
+            "Udham Singh Nagar",
+            "Uttarkashi"
+          ]
+        },
+        {
+          "source_label": "West Bengal",
+          "source_rows": 18,
+          "components": 1,
+          "area_km2": 81426.127122,
+          "bounds": [
+            85.7656817,
+            21.5477489,
+            89.8604982,
+            27.2742402
+          ],
+          "districts": [
+            "Bankura",
+            "Barddhaman",
+            "Birbhum",
+            "Dakshin Dinajpur",
+            "Darjiling",
+            "Haora",
+            "Hugli",
+            "Jalpaiguri",
+            "Koch Bihar",
+            "Kolkata",
+            "Maldah",
+            "Medinipur",
+            "Murshidabad",
+            "Nadia",
+            "North Twenty Four Parganas",
+            "Puruliya",
+            "South Twenty Four  Parganas",
+            "Uttar Dinajpur"
+          ]
+        },
+        {
+          "source_label": null,
+          "source_rows": 1,
+          "components": 1,
+          "area_km2": 1520.909727,
+          "bounds": [
+            76.8480024,
+            28.3419318,
+            77.3687589,
+            28.786082
+          ],
+          "districts": []
+        }
+      ],
+      "valid_from": null,
+      "valid_to": null,
+      "placement_probes": [
+        {
+          "place": "Dehradun",
+          "longitude": 78.04277777777777,
+          "latitude": 30.32,
+          "source_url": "https://nndehradun.uk.gov.in/nagar-nigam-dehradun/",
+          "matched_labels": [
+            "Uttaranchal"
+          ],
+          "matched_row_indices": [
+            259
+          ]
+        },
+        {
+          "place": "New Delhi IMD station",
+          "longitude": 77.2,
+          "latitude": 28.583333333333332,
+          "source_url": "https://metnet.imd.gov.in/imddir/obs_result_details.php?field1=42182",
+          "matched_labels": [
+            null
+          ],
+          "matched_row_indices": [
+            322
+          ]
+        }
+      ]
+    }
+  ],
+  "between_census_test": {
+    "event_id": "uttaranchal-2000",
+    "effective_date": "2000-11-09",
+    "legal_source": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2000/1/A2000-29.pdf",
+    "source_1991_has_uttaranchal": false,
+    "source_2001_uttaranchal_rows": 13,
+    "source_2001_district_labels": [
+      "Almora",
+      "Bageshwar",
+      "Chamoli",
+      "Champawat",
+      "Dehradun",
+      "Garhwal",
+      "Hardwar",
+      "Nainital",
+      "Pithoragarh",
+      "Rudraprayag",
+      "Tehri Garhwal",
+      "Udham Singh Nagar",
+      "Uttarkashi"
+    ],
+    "legal_district_label_notes": "Section 3 lists 13 districts. Source labels Garhwal and Uttarkashi differ from Pauri Garhwal and Uttar Kashi in the Act; labels alone do not verify the lines.",
+    "old_up_vs_new_up_plus_uttaranchal_symmetric_difference_km2": 2636.245406,
+    "conclusion": "The creation is visible between snapshots. Neither edition establishes exact geometry on 2000-11-09; the editions are not a shared-edge before/after partition."
+  }
+}

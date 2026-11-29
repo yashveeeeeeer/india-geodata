@@ -1,0 +1,21 @@
+name: Test historical state selector
+on:
+  pull_request:
+    paths:
+      - 'docs/historical-states/**'
+      - 'docs/_data/historical_state_versions.json'
+      - 'docs/assets/js/historical-states.js'
+      - 'data/census/historical/**'
+      - 'scripts/inspect-historical-states.py'
+      - 'tests/historical-states.test.js'
+      - '.github/workflows/test-historical-states.yml'
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node --test tests/historical-states.test.js

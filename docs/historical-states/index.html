@@ -1,0 +1,76 @@
+---
+layout: default
+title: Historical state boundaries
+description: Choose a historical census snapshot or check selected state change dates, with coverage and source limits.
+---
+<style>
+  .history-page{max-width:960px;margin:auto;padding:2.5rem 1.25rem 4rem;color:#172033}
+  .history-page h1{font-size:2rem;line-height:1.2}.history-page h2{margin-top:2rem;font-size:1.3rem}
+  .history-page p{max-width:76ch;line-height:1.65}.history-page label{display:block;font-weight:600;margin:1rem 0 .4rem}
+  .history-page select,.history-page input,.history-page button{font:inherit;padding:.7rem;border:1px solid #687586;border-radius:6px;background:#fff;color:#172033}
+  .history-page button{cursor:pointer;background:#193b65;color:white}.history-page a{color:#1656a0;text-decoration:underline}
+  .history-page :focus-visible{outline:3px solid #206bc4;outline-offset:3px}
+  .history-panel{background:#f3f6fa;border:1px solid #d3dce8;border-radius:10px;padding:1.2rem;margin:1rem 0}
+  .history-links{display:flex;gap:1rem;flex-wrap:wrap}.history-table{overflow-x:auto}
+  .history-page table{width:100%;border-collapse:collapse;margin:1rem 0}.history-page th,.history-page td{text-align:left;padding:.65rem;border-bottom:1px solid #d3dce8;vertical-align:top}
+  .history-page summary{cursor:pointer;font-weight:600}.history-page small{font-size:.9rem}.history-page [hidden]{display:none!important}
+</style>
+<article class="history-page">
+  <p><a href="{{ site.baseurl }}/#census-historical">All datasets</a></p>
+  <h1>Historical state boundaries</h1>
+  <p>Seven district-map snapshots, 1941-2001, with state labels. Choose a source year below. <strong>Exact-day state boundaries and historical national outlines are not yet verified.</strong></p>
+
+  <section aria-labelledby="snapshot-heading">
+    <h2 id="snapshot-heading">Choose a snapshot</h2>
+    <label for="history-year">Source year</label>
+    <select id="history-year">
+      {% for snapshot in site.data.historical_state_versions.snapshots %}<option value="{{ snapshot.year }}"{% if snapshot.year == 2001 %} selected{% endif %}>{{ snapshot.year }}</option>{% endfor %}
+    </select>
+    <div id="history-snapshot" class="history-panel" aria-live="polite"></div>
+    <p><small>These are district polygons grouped by source labels, not separate verified state files. A census label does not establish a day when every boundary was in effect. Early editions also include special areas and foreign territories.</small></p>
+    <details>
+      <summary>All existing downloads</summary>
+      <div class="history-table"><table>
+        <thead><tr><th>Source year</th><th>Rows / named groups</th><th>Downloads</th></tr></thead>
+        <tbody>{% for snapshot in site.data.historical_state_versions.snapshots %}<tr>
+          <td>{{ snapshot.year }}</td><td>{{ snapshot.rows }} / {{ snapshot.named_groups }}</td>
+          <td><a href="{{ snapshot.downloads.parquet }}">Parquet</a> · <a href="{{ snapshot.downloads['geojsonl.7z'] }}">GeoJSONL.7z</a> · <a href="{{ snapshot.downloads.pmtiles }}">PMTiles</a></td>
+        </tr>{% endfor %}</tbody>
+      </table></div>
+    </details>
+    <p><small>Extract .7z files with 7-Zip before opening the GeoJSONL. Parquet needs a GIS reader with Parquet support.</small></p>
+  </section>
+
+  <section aria-labelledby="date-heading">
+    <h2 id="date-heading">Check a date</h2>
+    <p>Eight selected legal changes are recorded. This is a partial event registry, not a complete history or a date-to-map service.</p>
+    <form id="history-date-form">
+      <label for="history-date">Date</label>
+      <input id="history-date" type="date" value="2000-11-09" required>
+      <button type="submit">Check date</button>
+    </form>
+    <div id="history-date-result" class="history-panel" role="status"></div>
+    <details>
+      <summary>Verified event dates and sources</summary>
+      <div class="history-table"><table>
+        <thead><tr><th>Effective date</th><th>Change</th><th>Type</th></tr></thead>
+        <tbody>{% for event in site.data.historical_state_versions.events %}<tr>
+          <td>{{ event.effective_date }}</td><td><a href="{{ event.source_url }}">{{ event.title }}</a></td><td>{{ event.change_type | replace: '_', ' ' }}</td>
+        </tr>{% endfor %}</tbody>
+      </table></div>
+    </details>
+  </section>
+
+  <section aria-labelledby="limits-heading">
+    <h2 id="limits-heading">Coverage and reuse</h2>
+    <p>The 1941-1971 maps are clipped to modern India. Null labels, overlaps, displaced Delhi shapes in 2001 and generalized islands prevent treating a national dissolve as a verified historical outline.</p>
+    <p>The original map reuse terms remain unverified. The separate ISDED spreadsheets use CC BY 4.0; they contain no boundary files. Existing download URLs are preserved. New polygon derivatives are available only through the local research script.</p>
+    <div class="history-links">
+      <a href="{{ site.baseurl }}/historical-states/registry.json">Download event and version registry (JSON)</a>
+      <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/data/census/historical">Methods, checks and provenance</a>
+      <a href="https://www.indiastatestory.in/datadownloads">Original source</a>
+    </div>
+  </section>
+  <script id="historical-state-registry" type="application/json">{{ site.data.historical_state_versions | jsonify }}</script>
+  <script src="{{ site.baseurl }}/assets/js/historical-states.js?v=1"></script>
+</article>
