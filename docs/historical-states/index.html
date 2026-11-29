@@ -29,6 +29,7 @@ description: Choose a historical census snapshot or check selected state change 
     <label for="history-edition">Version</label>
     <select id="history-edition"><option value="states">State polygons (approximated)</option><option value="original">Original district snapshot</option></select>
     <div id="history-snapshot" class="history-panel" aria-live="polite"></div>
+    <noscript>{% assign state2001 = site.data.historical_state_versions.snapshots | where: 'year', 2001 | first %}<p>2001 state polygons (approximated): <a href="{{ state2001.state_gis.downloads.geojson }}">GeoJSON</a> · <a href="{{ state2001.state_gis.downloads.gpkg }}">GeoPackage</a> · <a href="{{ state2001.state_gis.downloads.parquet }}">GeoParquet</a>. Original editions are listed below.</p></noscript>
     <p><small>2001 includes GeoJSON, GeoPackage and GeoParquet. Exact-day boundaries are unavailable. Earlier source editions include special areas and foreign territories.</small></p>
     <details>
       <summary>Original district downloads</summary>
