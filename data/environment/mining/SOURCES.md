@@ -1,6 +1,6 @@
 # Official mining layers: source assessment
 
-Checked on 29 November 2026. The [PM GatiShakti Public / UGI portal](https://ugi.pmgatishakti.gov.in/) works in a normal browser with authorized sign-in. The earlier HTTP 403 came from automated public-page requests and did not establish that the portal was unavailable. The live mining catalogue and a major-lease feature have now been inspected.
+Checked on 29 November 2026. The [PM GatiShakti Public / UGI portal](https://ugi.pmgatishakti.gov.in/) works in a normal browser with authorized sign-in. The earlier HTTP 403 came from automated public-page requests and did not establish that the portal was unavailable. All 2,575 major-lease records have now been captured and validated privately from live query responses. Public redistribution terms remain unverified.
 
 ## Verified live layers
 
@@ -12,13 +12,25 @@ Open **Visualization Map**, then **Layers > Add Dataset**. Search **lease** in t
 | Existing minor lease concession | 36,864 |
 | Auctioned /Reserved mineral blocks | 236 |
 
-These are catalogue counts observed on the check date, not an independently downloaded national inventory. For the major-lease layer, **Details** shows EPSG:4326, quarterly update frequency and security classification **Public**. Created-on and temporal-extent fields are blank. The displayed bounds are west 68.5789, south 8.1799, east 93.5932 and north 34.088 degrees. Usage License, Data Sharing Policy, data source, lineage, accuracy and completeness fields are blank. A quarterly frequency does not establish the last actual update.
+These are catalogue counts observed on the check date. The major-lease count was independently matched by the downloaded records; the other two layers were not downloaded. For the major-lease layer, **Details** shows EPSG:4326, quarterly update frequency and security classification **Public**. Created-on and temporal-extent fields are blank. The displayed bounds are west 68.5789, south 8.1799, east 93.5932 and north 34.088 degrees. Usage License, Data Sharing Policy, data source, lineage, accuracy and completeness fields are blank. A quarterly frequency does not establish the last actual update.
 
 The major-lease **Query Builder** exposes `mine_code`, `mineral_na`, `end_use`, `mode_of_gr`, `mine_name`, `state`, `district`, `ibm_regist`, `method_of_`, `region`, `psu_privat`, `name_of_as` and `ministry_o`. A live feature popup also exposes lease area, concession type, location and other attributes, including fields labelled `D1920 2223` and `CS 2223`. No unit or authoritative definition for those two fields was shown. A period in a field label is not a dataset update date. No current operating-status field was verified.
 
 To inspect an individual lease, use **Toolbox > Query Builder**, select the major-lease layer, choose a field, operator and an offered value, then Submit. Collapse the toolbox to see the selected geometry and click it for attributes. **Toolbox > Extraction** also accepts a state, district and selected layer; an Odisha / Kendujhar query completed and rendered features. No national vector-download control was found in the inspected catalogue, feature popup, Query Builder or Extraction interfaces. This is a result of this inspection, not a claim about every account or portal function.
 
 The [23 October 2025 CHEMEXCIL circular](https://chemexcil.in/circulars/launch-of-pm-gatishakti-public-through-unified-geospatial-interface--ugi-:-regarding/6523/5b99d71451487b68f29c983a18df0503.html) describes self-registration, two-factor authentication and an NDA. Its [attached concept note](https://chemexcil.in/uploads/files/Concept_Note_on_mechanism_of_sharing_data_analytics_reports_with_private_entities_%282%29.docx) was downloaded and read: it describes PDF analytical reports and KML of the planned project. That does not establish export of all underlying lease polygons or permission to mirror them publicly. Public security classification is not, by itself, a redistribution license.
+
+## Verified national major-lease capture
+
+Normal signed-in Query Builder responses contain original EWKB geometry in `geom.value`, with SRID 4326, even though the report's CSV export omits that field. Response bodies were saved through the browser Network panel and decoded locally using the format implemented by the portal's downloaded client. Embedded integrity digests were verified. No authentication was bypassed or request modified outside the portal UI.
+
+Three queries covered the layer: `district = 'Kendujhar'` returned 18 records, `district != 'Kendujhar'` returned 2,554, and `state = 'GUJARAT'` returned 442. The last query recovered three records with null district names; its other 439 complete records matched the earlier responses exactly. Combined coverage is every source `gid` from 1 through 2575 in `india_major_lease_2022`.
+
+Validation found 2,575 nonempty MultiPolygons, 211,806 vertices including ring closures, 2,547 valid geometries and 28 invalid source geometries. There were no exact duplicate geometries. GeoPackage and GeoJSON round trips retained every coordinate unchanged. Private district files cover 185 state/district label groups, including an unassigned group for the three null district records. Original spellings and source fields were preserved. See the [validation summary](ugi-validation-summary.json).
+
+Mine-click WMS responses also contain geometry, but its detail changes with map scale. A wider view returned up to 50 features with substantially simplified outlines. Those responses were excluded from the full-detail dataset. The query geometry is not evidence of cadastral accuracy, a recent survey, current lease validity or operating status. Source `lease_area` units and the actual update date remain unverified.
+
+The complete files remain private because redistribution terms have not been established and the full source schema includes contact fields. This is a verified account-level capture, not a provider-supported public GIS download.
 
 ## Downloadable community archives checked
 
@@ -61,4 +73,4 @@ Mineral resources, deposits and occurrences are separate evidence of geology. Th
 
 The [India Maus v2 selection](README.md) is an openly licensed, imagery-based 2019 mining land footprint product. It is a separate product from the government concessions and auction-block layers. The full upstream file and actual India records were downloaded and validated; the public data license is CC BY-SA 4.0.
 
-The live layer identification and access path are now verified. The remaining exact-layer gap is tracked in [issue #85](https://github.com/yashveeeeeeer/india-geodata/issues/85): a provider-supported national vector export, its actual update date and complete schema/units, feature-level validation, and source-specific terms allowing public hosting. No sign-in was bypassed, authenticated endpoint guessed, or provider contacted. No exact-layer geometry is published without that evidence.
+The national major-lease download and geometry validation are complete for the observed 2,575-record layer. [Issue #85](https://github.com/yashveeeeeeer/india-geodata/issues/85) remains open for source-specific redistribution terms, a provider-supported public export, actual update date and authoritative field units. Minor concessions and auction/reserved blocks are separate scope. No provider was contacted, and no exact-layer geometry or contact fields are published here.
