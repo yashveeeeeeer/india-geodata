@@ -1,0 +1,84 @@
+{
+  "review_date": "2026-11-29",
+  "scope": "Existing-source checks for the two unpublished historical western PCs",
+  "measurement_crs": "EPSG:32644",
+  "inputs": {
+    "soi_candidates": {
+      "file": "old-three-candidates-alternative-SOI_villages.parquet",
+      "sha256": "8553ba43c470ead34fa9e500163ed82bccd053348500d7ff34101f78a5850cd7"
+    },
+    "partial_pair": {
+      "file": "western-pc-partial-research-candidate.parquet",
+      "sha256": "a27dd0cbd7388f7c2ac6b0783846b04713fd6653821d8f1d9b5a185f98e05756"
+    },
+    "forest": {
+      "file": "unknown-eight-source-polygons.parquet",
+      "sha256": "258457673336a108e8ff976562a68abc20d8f123f8205faf4a5e6b0b6c7dd1af"
+    },
+    "wards": {
+      "file": "LivingAtlas_Wards-dehradun-source.parquet",
+      "sha256": "4468f043c0137702ca091d02225a6e812ce8403335105a7df012a9ae86f2a528"
+    },
+    "crosswalk": {
+      "file": "rudraprayag-all-origin-crosswalk.csv",
+      "sha256": "da0c19ea3fcbb7061e7f2e573652dbe3e3cc51cc770eeb1198ad4f27fc26070a"
+    }
+  },
+  "village_candidates": [
+    {
+      "name": "Bela",
+      "soi_objectid": 4690,
+      "code2001": "00244500",
+      "code1991": "020030003000040069",
+      "source_name": "BELA",
+      "area_km2": 0.8073849598936432,
+      "outside_existing_garhwal_m2": 0.0,
+      "overlap_existing_tehri_m2": 0.0,
+      "outside_existing_garhwal_square_degrees": 0.0,
+      "historical_perimeter_verified": false,
+      "action": "retain as a candidate identity match; no geometry change"
+    },
+    {
+      "name": "Khurur / Khurar",
+      "soi_objectid": 4688,
+      "code2001": "00245000",
+      "code1991": "020030003000040074",
+      "source_name": "KHURAR",
+      "area_km2": 0.5651717056314045,
+      "outside_existing_garhwal_m2": 0.0,
+      "overlap_existing_tehri_m2": 0.0,
+      "outside_existing_garhwal_square_degrees": 0.0,
+      "historical_perimeter_verified": false,
+      "action": "retain as a candidate identity match; no geometry change"
+    },
+    {
+      "name": "Saur Urmola / Umraula Saur",
+      "soi_objectid": 4940,
+      "code2001": "00245100",
+      "code1991": "020030003000040075",
+      "source_name": "UMRAULA SAUR",
+      "area_km2": 0.7465705722718532,
+      "outside_existing_garhwal_m2": 0.0,
+      "overlap_existing_tehri_m2": 0.0,
+      "outside_existing_garhwal_square_degrees": 0.0,
+      "historical_perimeter_verified": false,
+      "action": "retain as a candidate identity match; no geometry change"
+    }
+  ],
+  "village_candidate_total_km2": 2.119127237796901,
+  "unknown_forest_source_polygon_count": 8,
+  "unknown_forest_source_union_km2": 5.764636192607395,
+  "agastyamuni_p1_source_polygon_km2": 2.0481755423105317,
+  "forest_scope": "Source polygon areas are not bounds on historical uncertainty; compare the complete forest on the official Jakholi map.",
+  "dehradun_source_ward_count": 60,
+  "dehradun_source_ward_union_km2": 71.59873033873848,
+  "dehradun_1971_reported_municipal_area_km2": 31.08,
+  "dehradun_historical_perimeter_verified": false,
+  "complete_pc_publication_gate": {
+    "Tehri Garhwal": false,
+    "Garhwal": false
+  },
+  "boundary_files_modified": false,
+  "nightlights_calculated": false,
+  "decision": "No complete historical boundary or matching panel approved by these checks."
+}
