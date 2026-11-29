@@ -4,6 +4,14 @@ on:
   pull_request:
     paths:
       - 'scripts/soil_bulk_density.py'
+      - 'scripts/build_soil_national.py'
+      - 'scripts/verify_soil_national.py'
+      - 'scripts/package_soil_national.py'
+      - 'tests/test_soil_national.py'
+      - 'tests/soil-downloads.test.js'
+      - 'docs/soil-bulk-density.md'
+      - 'docs/assets/js/soil-downloads.js'
+      - 'docs/_data/soil_national.json'
       - 'tests/test_soil_bulk_density.py'
       - 'requirements-soil-bulk-density.txt'
       - 'data/environment/soil-bulk-density/**'
@@ -12,6 +20,14 @@ on:
     branches: [main]
     paths:
       - 'scripts/soil_bulk_density.py'
+      - 'scripts/build_soil_national.py'
+      - 'scripts/verify_soil_national.py'
+      - 'scripts/package_soil_national.py'
+      - 'tests/test_soil_national.py'
+      - 'tests/soil-downloads.test.js'
+      - 'docs/soil-bulk-density.md'
+      - 'docs/assets/js/soil-downloads.js'
+      - 'docs/_data/soil_national.json'
       - 'tests/test_soil_bulk_density.py'
       - 'requirements-soil-bulk-density.txt'
       - 'data/environment/soil-bulk-density/**'
@@ -26,4 +42,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements-soil-bulk-density.txt
-      - run: python -m unittest discover -s tests -p test_soil_bulk_density.py
+      - run: python -m unittest discover -s tests -p 'test_soil*.py'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test tests/soil-downloads.test.js tests/publishing.test.js

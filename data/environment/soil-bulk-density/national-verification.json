@@ -1,0 +1,1583 @@
+{
+  "passed": true,
+  "checked_on": "2026-11-29",
+  "source_tiles_hash_checked": 5232,
+  "boundary_sha256": "51ae628d2253b9977d4d9dc1123254721074201e64485972dd4beb5621d01182",
+  "mask_point_checks": 50000,
+  "checks": [
+    "Every output cell equals original VRT value or outside-outline nodata",
+    "All original source tiles intersecting land are present",
+    "Source and output SHA-256, native grid, CRS, band order, COG layout",
+    "Source nodata preserved, quantile order, density ranges",
+    "Independent point-in-polygon mask checks and island samples"
+  ],
+  "limitation": "Verifies extraction fidelity, not the predictive accuracy of the underlying soil model.",
+  "files": [
+    {
+      "file": "india-bulk-density-0-5cm.tif",
+      "sha256": "4fd9f73328f3ba6387312ce64feda43188e06986198a61cb3e37e4295e691f24",
+      "bytes": 141007769,
+      "shape": [
+        13503,
+        12975
+      ],
+      "bands": [
+        "mean",
+        "median",
+        "q05",
+        "q95"
+      ],
+      "valid_pixels": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ],
+      "value_ranges_cg_cm3": [
+        [
+          59,
+          180
+        ],
+        [
+          52,
+          190
+        ],
+        [
+          9,
+          143
+        ],
+        [
+          94,
+          196
+        ]
+      ],
+      "compared_pixel_values": 700805700,
+      "quantile_violations": 0,
+      "samples": [
+        {
+          "place": "north",
+          "longitude": 77,
+          "latitude": 28,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            142,
+            146,
+            98,
+            187
+          ],
+          "original_values_cg_cm3": [
+            142,
+            146,
+            98,
+            187
+          ]
+        },
+        {
+          "place": "south",
+          "longitude": 78,
+          "latitude": 10,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            145,
+            152,
+            65,
+            187
+          ],
+          "original_values_cg_cm3": [
+            145,
+            152,
+            65,
+            187
+          ]
+        },
+        {
+          "place": "west",
+          "longitude": 70.5,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "central",
+          "longitude": 80,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            165,
+            181,
+            98,
+            194
+          ],
+          "original_values_cg_cm3": [
+            165,
+            181,
+            98,
+            194
+          ]
+        },
+        {
+          "place": "east",
+          "longitude": 86,
+          "latitude": 21,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            133,
+            135,
+            77,
+            183
+          ],
+          "original_values_cg_cm3": [
+            133,
+            135,
+            77,
+            183
+          ]
+        },
+        {
+          "place": "northeast",
+          "longitude": 93,
+          "latitude": 26,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            127,
+            128,
+            81,
+            173
+          ],
+          "original_values_cg_cm3": [
+            127,
+            128,
+            81,
+            173
+          ]
+        },
+        {
+          "place": "kashmir",
+          "longitude": 74.85,
+          "latitude": 34.1,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "kavaratti",
+          "longitude": 72.64,
+          "latitude": 10.56,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "andaman",
+          "longitude": 92.75,
+          "latitude": 12,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "great-nicobar",
+          "longitude": 93.85,
+          "latitude": 6.9,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            109,
+            109,
+            66,
+            150
+          ],
+          "original_values_cg_cm3": [
+            109,
+            109,
+            66,
+            150
+          ]
+        },
+        {
+          "place": "source-masked-land",
+          "longitude": 78,
+          "latitude": 34,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            111,
+            117,
+            23,
+            165
+          ],
+          "original_values_cg_cm3": [
+            111,
+            117,
+            23,
+            165
+          ]
+        },
+        {
+          "place": "ocean",
+          "longitude": 75,
+          "latitude": 10,
+          "inside_outline": false,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        }
+      ],
+      "earlier_wcs_benchmark_checks": 8,
+      "passed": true
+    },
+    {
+      "file": "india-bulk-density-5-15cm.tif",
+      "sha256": "91f2819fb31f77ebdd09beb5b0230063ff737553255d5ea9c87a913ba1b9c4f8",
+      "bytes": 137013895,
+      "shape": [
+        13503,
+        12975
+      ],
+      "bands": [
+        "mean",
+        "median",
+        "q05",
+        "q95"
+      ],
+      "valid_pixels": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ],
+      "value_ranges_cg_cm3": [
+        [
+          59,
+          182
+        ],
+        [
+          53,
+          190
+        ],
+        [
+          13,
+          151
+        ],
+        [
+          89,
+          196
+        ]
+      ],
+      "compared_pixel_values": 700805700,
+      "quantile_violations": 0,
+      "samples": [
+        {
+          "place": "north",
+          "longitude": 77,
+          "latitude": 28,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            143,
+            148,
+            90,
+            186
+          ],
+          "original_values_cg_cm3": [
+            143,
+            148,
+            90,
+            186
+          ]
+        },
+        {
+          "place": "south",
+          "longitude": 78,
+          "latitude": 10,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            145,
+            150,
+            73,
+            186
+          ],
+          "original_values_cg_cm3": [
+            145,
+            150,
+            73,
+            186
+          ]
+        },
+        {
+          "place": "west",
+          "longitude": 70.5,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "central",
+          "longitude": 80,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            167,
+            184,
+            103,
+            194
+          ],
+          "original_values_cg_cm3": [
+            167,
+            184,
+            103,
+            194
+          ]
+        },
+        {
+          "place": "east",
+          "longitude": 86,
+          "latitude": 21,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            137,
+            138,
+            82,
+            185
+          ],
+          "original_values_cg_cm3": [
+            137,
+            138,
+            82,
+            185
+          ]
+        },
+        {
+          "place": "northeast",
+          "longitude": 93,
+          "latitude": 26,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            130,
+            132,
+            83,
+            177
+          ],
+          "original_values_cg_cm3": [
+            130,
+            132,
+            83,
+            177
+          ]
+        },
+        {
+          "place": "kashmir",
+          "longitude": 74.85,
+          "latitude": 34.1,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "kavaratti",
+          "longitude": 72.64,
+          "latitude": 10.56,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "andaman",
+          "longitude": 92.75,
+          "latitude": 12,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "great-nicobar",
+          "longitude": 93.85,
+          "latitude": 6.9,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            112,
+            114,
+            66,
+            153
+          ],
+          "original_values_cg_cm3": [
+            112,
+            114,
+            66,
+            153
+          ]
+        },
+        {
+          "place": "source-masked-land",
+          "longitude": 78,
+          "latitude": 34,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            120,
+            120,
+            65,
+            166
+          ],
+          "original_values_cg_cm3": [
+            120,
+            120,
+            65,
+            166
+          ]
+        },
+        {
+          "place": "ocean",
+          "longitude": 75,
+          "latitude": 10,
+          "inside_outline": false,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        }
+      ],
+      "earlier_wcs_benchmark_checks": 8,
+      "passed": true
+    },
+    {
+      "file": "india-bulk-density-15-30cm.tif",
+      "sha256": "95b1db6e36a78733598ada82c3d972aeb5cf7dbd4047544616afc6c7a92183dd",
+      "bytes": 138594786,
+      "shape": [
+        13503,
+        12975
+      ],
+      "bands": [
+        "mean",
+        "median",
+        "q05",
+        "q95"
+      ],
+      "valid_pixels": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ],
+      "value_ranges_cg_cm3": [
+        [
+          62,
+          183
+        ],
+        [
+          56,
+          190
+        ],
+        [
+          13,
+          157
+        ],
+        [
+          89,
+          197
+        ]
+      ],
+      "compared_pixel_values": 700805700,
+      "quantile_violations": 0,
+      "samples": [
+        {
+          "place": "north",
+          "longitude": 77,
+          "latitude": 28,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            145,
+            149,
+            102,
+            186
+          ],
+          "original_values_cg_cm3": [
+            145,
+            149,
+            102,
+            186
+          ]
+        },
+        {
+          "place": "south",
+          "longitude": 78,
+          "latitude": 10,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            152,
+            160,
+            87,
+            186
+          ],
+          "original_values_cg_cm3": [
+            152,
+            160,
+            87,
+            186
+          ]
+        },
+        {
+          "place": "west",
+          "longitude": 70.5,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "central",
+          "longitude": 80,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            167,
+            184,
+            109,
+            194
+          ],
+          "original_values_cg_cm3": [
+            167,
+            184,
+            109,
+            194
+          ]
+        },
+        {
+          "place": "east",
+          "longitude": 86,
+          "latitude": 21,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            140,
+            141,
+            83,
+            185
+          ],
+          "original_values_cg_cm3": [
+            140,
+            141,
+            83,
+            185
+          ]
+        },
+        {
+          "place": "northeast",
+          "longitude": 93,
+          "latitude": 26,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            131,
+            132,
+            67,
+            178
+          ],
+          "original_values_cg_cm3": [
+            131,
+            132,
+            67,
+            178
+          ]
+        },
+        {
+          "place": "kashmir",
+          "longitude": 74.85,
+          "latitude": 34.1,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "kavaratti",
+          "longitude": 72.64,
+          "latitude": 10.56,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "andaman",
+          "longitude": 92.75,
+          "latitude": 12,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "great-nicobar",
+          "longitude": 93.85,
+          "latitude": 6.9,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            117,
+            120,
+            67,
+            163
+          ],
+          "original_values_cg_cm3": [
+            117,
+            120,
+            67,
+            163
+          ]
+        },
+        {
+          "place": "source-masked-land",
+          "longitude": 78,
+          "latitude": 34,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            125,
+            127,
+            66,
+            173
+          ],
+          "original_values_cg_cm3": [
+            125,
+            127,
+            66,
+            173
+          ]
+        },
+        {
+          "place": "ocean",
+          "longitude": 75,
+          "latitude": 10,
+          "inside_outline": false,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        }
+      ],
+      "earlier_wcs_benchmark_checks": 8,
+      "passed": true
+    },
+    {
+      "file": "india-bulk-density-30-60cm.tif",
+      "sha256": "75b8ea8e2995fd22bfd827cee16d839ab301eb0c76dcb404ab27ded4ae3b6092",
+      "bytes": 136422600,
+      "shape": [
+        13503,
+        12975
+      ],
+      "bands": [
+        "mean",
+        "median",
+        "q05",
+        "q95"
+      ],
+      "valid_pixels": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ],
+      "value_ranges_cg_cm3": [
+        [
+          64,
+          190
+        ],
+        [
+          60,
+          190
+        ],
+        [
+          13,
+          183
+        ],
+        [
+          92,
+          199
+        ]
+      ],
+      "compared_pixel_values": 700805700,
+      "quantile_violations": 0,
+      "samples": [
+        {
+          "place": "north",
+          "longitude": 77,
+          "latitude": 28,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            146,
+            150,
+            97,
+            191
+          ],
+          "original_values_cg_cm3": [
+            146,
+            150,
+            97,
+            191
+          ]
+        },
+        {
+          "place": "south",
+          "longitude": 78,
+          "latitude": 10,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            150,
+            154,
+            104,
+            186
+          ],
+          "original_values_cg_cm3": [
+            150,
+            154,
+            104,
+            186
+          ]
+        },
+        {
+          "place": "west",
+          "longitude": 70.5,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "central",
+          "longitude": 80,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            176,
+            189,
+            124,
+            194
+          ],
+          "original_values_cg_cm3": [
+            176,
+            189,
+            124,
+            194
+          ]
+        },
+        {
+          "place": "east",
+          "longitude": 86,
+          "latitude": 21,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            143,
+            148,
+            82,
+            188
+          ],
+          "original_values_cg_cm3": [
+            143,
+            148,
+            82,
+            188
+          ]
+        },
+        {
+          "place": "northeast",
+          "longitude": 93,
+          "latitude": 26,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            133,
+            138,
+            76,
+            182
+          ],
+          "original_values_cg_cm3": [
+            133,
+            138,
+            76,
+            182
+          ]
+        },
+        {
+          "place": "kashmir",
+          "longitude": 74.85,
+          "latitude": 34.1,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "kavaratti",
+          "longitude": 72.64,
+          "latitude": 10.56,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "andaman",
+          "longitude": 92.75,
+          "latitude": 12,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "great-nicobar",
+          "longitude": 93.85,
+          "latitude": 6.9,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            120,
+            123,
+            67,
+            169
+          ],
+          "original_values_cg_cm3": [
+            120,
+            123,
+            67,
+            169
+          ]
+        },
+        {
+          "place": "source-masked-land",
+          "longitude": 78,
+          "latitude": 34,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            137,
+            143,
+            78,
+            180
+          ],
+          "original_values_cg_cm3": [
+            137,
+            143,
+            78,
+            180
+          ]
+        },
+        {
+          "place": "ocean",
+          "longitude": 75,
+          "latitude": 10,
+          "inside_outline": false,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        }
+      ],
+      "earlier_wcs_benchmark_checks": 8,
+      "passed": true
+    },
+    {
+      "file": "india-bulk-density-60-100cm.tif",
+      "sha256": "dea58d351274d633524ca2acad1fb2c543ec54c8527b4ecb1b914a623ac75a79",
+      "bytes": 136555464,
+      "shape": [
+        13503,
+        12975
+      ],
+      "bands": [
+        "mean",
+        "median",
+        "q05",
+        "q95"
+      ],
+      "valid_pixels": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ],
+      "value_ranges_cg_cm3": [
+        [
+          66,
+          190
+        ],
+        [
+          62,
+          192
+        ],
+        [
+          13,
+          188
+        ],
+        [
+          90,
+          199
+        ]
+      ],
+      "compared_pixel_values": 700805700,
+      "quantile_violations": 0,
+      "samples": [
+        {
+          "place": "north",
+          "longitude": 77,
+          "latitude": 28,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            147,
+            150,
+            100,
+            192
+          ],
+          "original_values_cg_cm3": [
+            147,
+            150,
+            100,
+            192
+          ]
+        },
+        {
+          "place": "south",
+          "longitude": 78,
+          "latitude": 10,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            150,
+            154,
+            100,
+            190
+          ],
+          "original_values_cg_cm3": [
+            150,
+            154,
+            100,
+            190
+          ]
+        },
+        {
+          "place": "west",
+          "longitude": 70.5,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "central",
+          "longitude": 80,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            177,
+            189,
+            124,
+            194
+          ],
+          "original_values_cg_cm3": [
+            177,
+            189,
+            124,
+            194
+          ]
+        },
+        {
+          "place": "east",
+          "longitude": 86,
+          "latitude": 21,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            146,
+            150,
+            88,
+            190
+          ],
+          "original_values_cg_cm3": [
+            146,
+            150,
+            88,
+            190
+          ]
+        },
+        {
+          "place": "northeast",
+          "longitude": 93,
+          "latitude": 26,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            136,
+            140,
+            78,
+            181
+          ],
+          "original_values_cg_cm3": [
+            136,
+            140,
+            78,
+            181
+          ]
+        },
+        {
+          "place": "kashmir",
+          "longitude": 74.85,
+          "latitude": 34.1,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "kavaratti",
+          "longitude": 72.64,
+          "latitude": 10.56,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "andaman",
+          "longitude": 92.75,
+          "latitude": 12,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "great-nicobar",
+          "longitude": 93.85,
+          "latitude": 6.9,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            123,
+            125,
+            67,
+            174
+          ],
+          "original_values_cg_cm3": [
+            123,
+            125,
+            67,
+            174
+          ]
+        },
+        {
+          "place": "source-masked-land",
+          "longitude": 78,
+          "latitude": 34,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            145,
+            150,
+            88,
+            183
+          ],
+          "original_values_cg_cm3": [
+            145,
+            150,
+            88,
+            183
+          ]
+        },
+        {
+          "place": "ocean",
+          "longitude": 75,
+          "latitude": 10,
+          "inside_outline": false,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        }
+      ],
+      "earlier_wcs_benchmark_checks": 8,
+      "passed": true
+    },
+    {
+      "file": "india-bulk-density-100-200cm.tif",
+      "sha256": "c67d0bc8708450b18d73238b37ad4a9a0c8a88dad72b27b903bb0ac78157c99c",
+      "bytes": 135440707,
+      "shape": [
+        13503,
+        12975
+      ],
+      "bands": [
+        "mean",
+        "median",
+        "q05",
+        "q95"
+      ],
+      "valid_pixels": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ],
+      "value_ranges_cg_cm3": [
+        [
+          67,
+          191
+        ],
+        [
+          62,
+          192
+        ],
+        [
+          13,
+          188
+        ],
+        [
+          90,
+          200
+        ]
+      ],
+      "compared_pixel_values": 700805700,
+      "quantile_violations": 0,
+      "samples": [
+        {
+          "place": "north",
+          "longitude": 77,
+          "latitude": 28,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            146,
+            150,
+            97,
+            192
+          ],
+          "original_values_cg_cm3": [
+            146,
+            150,
+            97,
+            192
+          ]
+        },
+        {
+          "place": "south",
+          "longitude": 78,
+          "latitude": 10,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            149,
+            150,
+            99,
+            188
+          ],
+          "original_values_cg_cm3": [
+            149,
+            150,
+            99,
+            188
+          ]
+        },
+        {
+          "place": "west",
+          "longitude": 70.5,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "central",
+          "longitude": 80,
+          "latitude": 23,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            177,
+            189,
+            124,
+            194
+          ],
+          "original_values_cg_cm3": [
+            177,
+            189,
+            124,
+            194
+          ]
+        },
+        {
+          "place": "east",
+          "longitude": 86,
+          "latitude": 21,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            147,
+            152,
+            88,
+            192
+          ],
+          "original_values_cg_cm3": [
+            147,
+            152,
+            88,
+            192
+          ]
+        },
+        {
+          "place": "northeast",
+          "longitude": 93,
+          "latitude": 26,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            136,
+            140,
+            78,
+            181
+          ],
+          "original_values_cg_cm3": [
+            136,
+            140,
+            78,
+            181
+          ]
+        },
+        {
+          "place": "kashmir",
+          "longitude": 74.85,
+          "latitude": 34.1,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "kavaratti",
+          "longitude": 72.64,
+          "latitude": 10.56,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "andaman",
+          "longitude": 92.75,
+          "latitude": 12,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        },
+        {
+          "place": "great-nicobar",
+          "longitude": 93.85,
+          "latitude": 6.9,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            122,
+            125,
+            67,
+            174
+          ],
+          "original_values_cg_cm3": [
+            122,
+            125,
+            67,
+            174
+          ]
+        },
+        {
+          "place": "source-masked-land",
+          "longitude": 78,
+          "latitude": 34,
+          "inside_outline": true,
+          "raster_values_cg_cm3": [
+            145,
+            150,
+            88,
+            184
+          ],
+          "original_values_cg_cm3": [
+            145,
+            150,
+            88,
+            184
+          ]
+        },
+        {
+          "place": "ocean",
+          "longitude": 75,
+          "latitude": 10,
+          "inside_outline": false,
+          "raster_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ],
+          "original_values_cg_cm3": [
+            -32768,
+            -32768,
+            -32768,
+            -32768
+          ]
+        }
+      ],
+      "earlier_wcs_benchmark_checks": 8,
+      "passed": true
+    }
+  ]
+}
