@@ -1,0 +1,34 @@
+{
+  "approval_status": "approved_for_public_research_packaging",
+  "approved_scope": "fixed_later_source_partition",
+  "edition_id": "historical-pc-tehri-garhwal-approximated",
+  "prepared_geometry_sha256": "53b4ab9a8a6f6a8e23b92372f5a3db55ab5e63a13136469c2e38c0510f8f2fc4",
+  "geometry_review_sha256": "b48b90c062f87e64739a0c5d89b6532d63ba04200e117568460d03f5321a51c3",
+  "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+  "evidence": [
+    {
+      "path": "independent-geometry-checks.json",
+      "sha256": "eccd18adb810cb3c348f7dcb3a8d576c19516ae0ca9f2a0fcef604703c979c6b"
+    },
+    {
+      "path": "build-report.json",
+      "sha256": "b775987cccb2715dc031704120ecd9868fcfbc8626651c14b9b56b8cf294bb96"
+    },
+    {
+      "path": "historical-source-review.json",
+      "sha256": "c8c0f39568df2c0adf703f7bc08edfd161d21d60cda497024e9c5f69ee179a34"
+    },
+    {
+      "path": "raster-verification.json",
+      "sha256": "2d7a198bf3d4dea397dcf5ae4815a15664d905b0f8009c2e6132e980c2f34d1f"
+    }
+  ],
+  "license_scope": {
+    "boundary": "SHRUG components: CC BY-NC-SA 4.0, Development Data Lab. Original ECI archive reuse terms undocumented; retained without a new licence grant.",
+    "nightlights": "Original EOG DMSP/VIIRS, Li and Chen source-specific terms and attribution remain separate.",
+    "reference_maps": "Official and published map references only; no original map images or new traces in this package.",
+    "publication_basis": "User explicitly authorised a separately labelled approximate boundary. Numeric checks cover the declared fixed-source partition; exact historical extents remain unverified.",
+    "grants_new_license": false,
+    "source_terms_resolved": false
+  }
+}

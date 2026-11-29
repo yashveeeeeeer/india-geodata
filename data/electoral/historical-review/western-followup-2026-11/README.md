@@ -1,6 +1,6 @@
-# Tehri Garhwal and Garhwal: verification pending
+# Tehri Garhwal and Garhwal: historical source checks
 
-Checked on 29 November 2026. Neither complete historical boundary nor matching whole-seat nightlights is approved. Existing downloads and the previous partial candidate are unchanged.
+Checked on 29 November 2026. A separate [approximated edition and matching nightlights](../western-approximation/) is now available. It uses later source polygons and retains the historical limitations below. This earlier review and its partial candidate do not certify the exact historical boundary.
 
 | Check | Finding | Required evidence |
 | --- | --- | --- |

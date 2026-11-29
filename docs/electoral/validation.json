@@ -3357,6 +3357,19 @@
       "geometry_review": "passed_for_declared_research_scope_only",
       "exact_historical_extent_verified": false,
       "seamless_historical_partition": false
+    },
+    "historical-pc-tehri-garhwal-approximated": {
+      "features": 2,
+      "unique_keys": 2,
+      "invalid_geometries": 0,
+      "crs": "EPSG:4326",
+      "duplicate_extra_rows": 0,
+      "display_only_features": 0,
+      "verified_identity_reference_year": 2004,
+      "approximated": true,
+      "geometry_review": "passed_for_declared_approximation",
+      "exact_historical_extent_verified": false,
+      "source_shell_partition_verified": true
     }
   },
   "eci_state_files": [

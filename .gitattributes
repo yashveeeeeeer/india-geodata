@@ -129,3 +129,6 @@ scripts/build-island-swbd-reference.py text eol=lf
 scripts/replace-barren-srtm-reference.py text eol=lf
 scripts/build-cached-research-nightlights.py text eol=lf
 scripts/prepare-island-research-nightlights.py text eol=lf
+scripts/build-western-pc-approximation.py text eol=lf
+scripts/verify-western-pc-approximation.py text eol=lf
+data/electoral/historical-review/western-approximation/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

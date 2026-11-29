@@ -1,0 +1,44 @@
+{
+  "inputs": {
+    "districts": {
+      "file": "shrug-district-pc11.parquet",
+      "sha256": "9abd80ce2722cf2714c14b15c2dc2f5a70a72e4c6cc946cc09606a99f6df064a"
+    },
+    "original_pc": {
+      "file": "original-pc.parquet",
+      "sha256": "97b84e863bbe8b493c112dc6de01e11f3202025876d2575849366b084e9d8e8a"
+    },
+    "villages": {
+      "file": "shrug-rudraprayag-villages.parquet",
+      "sha256": "22e272cb9bd483e38363aa6c04fd850fe2a614664c105c59b0e69b7a9885dfa7"
+    },
+    "crosswalk": {
+      "file": "rudraprayag-all-origin-crosswalk.csv",
+      "sha256": "da0c19ea3fcbb7061e7f2e573652dbe3e3cc51cc770eeb1198ad4f27fc26070a"
+    },
+    "urban": {
+      "file": "shrug-dehradun-villages.parquet",
+      "sha256": "c1de2730a3a63e75048bc757685cc18374f8e69413dc8cbfe080c56720012c11"
+    },
+    "bah_bazar": {
+      "file": "bahbazar-2011-source-footprint.parquet",
+      "sha256": "d5750c2c0354dbf8454e066e2c996619e88416dc99ac277902d0b2667a1c71cb"
+    }
+  },
+  "builder_sha256": "ce058851f5f1791ce367f223ba8eb7c34e6b25ef42c39c24e2d5ffcbda2fa197",
+  "output_sha256": "ee62adeeb5d7731d5805833aa63e9dff5d9a4a10a1a3840630c6f70b3c785d8d",
+  "selected_villages": 168,
+  "foreign_villages": 503,
+  "approximation_scope": "fixed_later_source_partition",
+  "exact_historical_extent_verified": false,
+  "source_shell_area_km2": 30171.04158884602,
+  "urban_reference_area_km2": 92.65437454792297,
+  "pc_area_km2": [
+    15465.693009297722,
+    14705.348579548303
+  ],
+  "numerical_cleanup_area_delta_m2": [
+    0.0,
+    0.0
+  ]
+}
