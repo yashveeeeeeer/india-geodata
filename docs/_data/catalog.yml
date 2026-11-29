@@ -266,7 +266,7 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/districts/census-2011/2011_Dist.shx
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/districts
-  guide_url: "/downloads/#admin-districts"
+  guide_url: "/downloads/districts/"
   guide_label: "Choose boundary year & download"
 - name: admin-divisions
   title: Revenue Divisions
@@ -4140,7 +4140,7 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_rcplwea.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/pmgsy-roads
-  guide_url: "/downloads/#infra-pmgsy-roads"
+  guide_url: "/downloads/pmgsy-roads/"
   guide_label: "Choose road layer & format"
 - name: infra-railways
   title: Indian Railways
@@ -5109,7 +5109,7 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/WestBengal.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/rural-roads-large
-  guide_url: "/downloads/#infra-rural-roads"
+  guide_url: "/downloads/rural-roads/"
   guide_label: "Choose layer & state"
 - name: infra-soi-roads
   title: SOI Roads and Transport Structures

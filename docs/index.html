@@ -97,7 +97,6 @@ description: "Browse and download geospatial datasets and election results for I
               {% endif %}
             </div>
             {% elsif item.files.size > 0 %}
-            {% if item.guide_url %}<details class="source-file-list"><summary>Individual source files</summary>{% endif %}
             {% if item.formats contains "shapefile" %}<p class="file-help">Shapefiles need matching .shp, .shx and .dbf files, plus .prj for the coordinate system. Keep all components together; use a complete ZIP when available.</p>{% endif %}
             <div class="file-table-wrap">
             <table class="file-table">
@@ -116,7 +115,6 @@ description: "Browse and download geospatial datasets and election results for I
               </tbody>
             </table>
             </div>
-            {% if item.guide_url %}</details>{% endif %}
             {% if item.release_url and item.dataset_kind != "versioned-polygons" and item.dataset_kind != "versioned-geodata" %}
             <p class="release-link"><a href="{{ item.release_url }}" target="_blank" rel="noopener">View all files on GitHub Releases &rarr;</a></p>
             {% endif %}

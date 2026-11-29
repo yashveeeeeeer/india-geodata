@@ -15,6 +15,7 @@
   }
   Promise.all([read('downloads.json'), read('boundary-editions.json')]).then(([files, registry]) => {
     function update(writeHash = true) {
+      get('earlier-district-harmonized').hidden = geography.value !== 'district' || product.value !== 'harmonized';
       const boundary = registry.editions.find(e => e.id === edition.value);
       if (!boundary) return;
       if (writeHash) {

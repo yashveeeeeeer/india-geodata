@@ -1,0 +1,29 @@
+{% assign collections = site.data.grouped_downloads | where: "name", page.dataset_id %}
+{% assign item = collections | first %}
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/electoral.css">
+<section class="electoral-page container" id="groupedDownloads" data-baseurl="{{ site.baseurl }}">
+  <a href="{{ site.baseurl }}/#{{ page.category }}">&larr; {{ page.category_label }}</a>
+  <h1>{{ item.title | escape }}</h1>
+  <p>{{ page.intro }}</p>
+  <div id="groupedPicker" hidden>
+    <div class="boundary-filters">
+      <label id="groupedLayerLabel">Layer<select id="groupedLayer"></select></label>
+      <label id="groupedRegionLabel">Region<select id="groupedRegion"></select></label>
+      <label id="groupedEditionLabel">Year or version<select id="groupedEdition"></select></label>
+      <label id="groupedFormatLabel">Format<select id="groupedFormat"></select></label>
+    </div>
+    <div class="boundary-selection" aria-live="polite">
+      <h2 id="groupedTitle"></h2>
+      <p id="groupedCoverage"></p>
+      <p id="groupedTerms"></p>
+      <div class="boundary-download"><a class="btn btn-download" id="groupedDownload">Download</a><span id="groupedSize"></span></div>
+      <p><a id="groupedMetadata">Sources and terms</a> · <a id="groupedOriginals">Individual source files</a></p>
+    </div>
+  </div>
+  <noscript>
+    <p>{{ item.description | escape }} Terms: {{ item.license_id | escape }}. <a href="{{ item.metadata_url | escape }}">Sources and terms</a>.</p>
+    <ul>{% for file in item.files %}<li><a href="{% if file.url contains 'https://' %}{{ file.url | escape }}{% else %}{{ file.url | relative_url }}{% endif %}">{{ file.layer | escape }} · {{ file.region | escape }} · {{ file.edition | escape }} · {{ file.format | escape }}</a></li>{% endfor %}</ul>
+  </noscript>
+</section>
+<script id="groupedData" type="application/json">{{ collections | jsonify }}</script>
+<script src="{{ site.baseurl }}/assets/js/grouped-downloads.js?v=2"></script>
