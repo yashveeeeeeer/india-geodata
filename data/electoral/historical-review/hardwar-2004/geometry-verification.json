@@ -1,0 +1,148 @@
+{
+  "checked_on": "2026-11-29",
+  "geometry_review": "passed_research_screening",
+  "code_sha256": "403737ca405f7551314a1810c1cdb7c4c5bc8b551281b488664bcc841c2c5f02",
+  "build_code_sha256": "cb173a9e1eaab9d1f7f2e23a2a99c336a02a21967a1fed101015d4c1b4788984",
+  "provenance_sha256": "fb7409a01b0a0073190025c897acfc66a1765592557db2cca15e5e816c98036c",
+  "boundary_sha256": "25ff9f4772ed97a327fe738340c0a1da45f13186ec2f9bdba34cc89489245041",
+  "seat_count": 1,
+  "verified_election_year": 2004,
+  "original_source_coordinates_unchanged": true,
+  "geojson_parquet_geometry_equality": true,
+  "official_district_ac_members": 9,
+  "district_jurisdiction_unchanged_2001_2011": true,
+  "source_identifiers": {
+    "pc11_state_id": "05",
+    "pc11_district_id": "068"
+  },
+  "invalid_geometries": 0,
+  "area_km2_equal_area": 2276.9424397992257,
+  "official_tabulated_district_area_km2": 2360.2,
+  "soi_iou": 0.9395514189574596,
+  "soi_centroid_distance_m": 870.9207485298729,
+  "map_registration_candidate_not_used": true,
+  "map_registration_heldout_count": 11,
+  "map_registration_heldout_rmse_m": 1824.4232620867947,
+  "map_registration_heldout_max_m": 3746.4480470368735,
+  "habitation_checks": [
+    {
+      "hab_id": 553923,
+      "name": "Khedi Shikohpur",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 990928,
+      "name": "Sikraudha",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 430039,
+      "name": "Ibrahimpur Masahi",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 38527,
+      "name": "Aneki Hetmapur",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 347629,
+      "name": "Garh",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 447720,
+      "name": "Jamalpur Kalan",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 954392,
+      "name": "Sarai",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 69438,
+      "name": "Bahadarpur Jat",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 617760,
+      "name": "Laldhang",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 764558,
+      "name": "Nasir Pur Kalan",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 152758,
+      "name": "Bhogpur",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 701641,
+      "name": "Bhikkampur Jeetpur",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 547645,
+      "name": "Kharanja Kutubpur",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 545905,
+      "name": "Khanpur",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 724833,
+      "name": "Mundalana",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 763468,
+      "name": "Narsan Kalan",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    },
+    {
+      "hab_id": 588347,
+      "name": "Kotwal Alampur",
+      "inside": true,
+      "distance_to_polygon_m": 0.0
+    }
+  ],
+  "map_comparison": {
+    "area_km2": 2279.8662986246723,
+    "valid": true,
+    "map_to_candidate_median_m": 982.1880236562021,
+    "map_to_candidate_p95_m": 2658.485483555205,
+    "candidate_to_map_median_m": 998.1957069038839,
+    "candidate_to_map_p95_m": 2721.6157155829096
+  },
+  "manual_review": "Census map symbols, outline and district identity reviewed separately from the candidate build.",
+  "limitations": [
+    "Registration held-out RMSE is 1.824 km, maximum 3.746 km. This measures combined map generalization, feature matching and coordinate uncertainty, not certified boundary accuracy.",
+    "Independent map and vectors can share historical base-map lineage; these are not independent surveys.",
+    "Research polygon area is about 2277 sq km in EPSG6933, whereas official district tabulation is 2360.20 sq km. Administrative area, river coverage and research geometry are not identical.",
+    "Verified identity is the 2004 roster only; do not infer all historical election years from nightlights dates.",
+    "No global topology adjustment against neighbouring historical PCs has been made."
+  ],
+  "scope": "2004 identity on a fixed later district research footprint. Not exact historical surveying or a seamless national partition."
+}

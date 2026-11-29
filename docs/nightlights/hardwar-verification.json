@@ -1,0 +1,2325 @@
+{
+  "checked_on": "2026-11-29",
+  "publication_gate": "passed_for_approximate_research_use",
+  "packaging_code_sha256": "5b7abefef9270aa286042b9b605f583a02992b8332fd29a6b15106056e8596ef",
+  "geometry_review": {
+    "checked_on": "2026-11-29",
+    "geometry_review": "passed_research_screening",
+    "code_sha256": "403737ca405f7551314a1810c1cdb7c4c5bc8b551281b488664bcc841c2c5f02",
+    "build_code_sha256": "cb173a9e1eaab9d1f7f2e23a2a99c336a02a21967a1fed101015d4c1b4788984",
+    "provenance_sha256": "fb7409a01b0a0073190025c897acfc66a1765592557db2cca15e5e816c98036c",
+    "boundary_sha256": "25ff9f4772ed97a327fe738340c0a1da45f13186ec2f9bdba34cc89489245041",
+    "seat_count": 1,
+    "verified_election_year": 2004,
+    "original_source_coordinates_unchanged": true,
+    "geojson_parquet_geometry_equality": true,
+    "official_district_ac_members": 9,
+    "district_jurisdiction_unchanged_2001_2011": true,
+    "source_identifiers": {
+      "pc11_state_id": "05",
+      "pc11_district_id": "068"
+    },
+    "invalid_geometries": 0,
+    "area_km2_equal_area": 2276.9424397992257,
+    "official_tabulated_district_area_km2": 2360.2,
+    "soi_iou": 0.9395514189574596,
+    "soi_centroid_distance_m": 870.9207485298729,
+    "map_registration_candidate_not_used": true,
+    "map_registration_heldout_count": 11,
+    "map_registration_heldout_rmse_m": 1824.4232620867947,
+    "map_registration_heldout_max_m": 3746.4480470368735,
+    "habitation_checks": [
+      {
+        "hab_id": 553923,
+        "name": "Khedi Shikohpur",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 990928,
+        "name": "Sikraudha",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 430039,
+        "name": "Ibrahimpur Masahi",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 38527,
+        "name": "Aneki Hetmapur",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 347629,
+        "name": "Garh",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 447720,
+        "name": "Jamalpur Kalan",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 954392,
+        "name": "Sarai",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 69438,
+        "name": "Bahadarpur Jat",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 617760,
+        "name": "Laldhang",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 764558,
+        "name": "Nasir Pur Kalan",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 152758,
+        "name": "Bhogpur",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 701641,
+        "name": "Bhikkampur Jeetpur",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 547645,
+        "name": "Kharanja Kutubpur",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 545905,
+        "name": "Khanpur",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 724833,
+        "name": "Mundalana",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 763468,
+        "name": "Narsan Kalan",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      },
+      {
+        "hab_id": 588347,
+        "name": "Kotwal Alampur",
+        "inside": true,
+        "distance_to_polygon_m": 0.0
+      }
+    ],
+    "map_comparison": {
+      "area_km2": 2279.8662986246723,
+      "valid": true,
+      "map_to_candidate_median_m": 982.1880236562021,
+      "map_to_candidate_p95_m": 2658.485483555205,
+      "candidate_to_map_median_m": 998.1957069038839,
+      "candidate_to_map_p95_m": 2721.6157155829096
+    },
+    "manual_review": "Census map symbols, outline and district identity reviewed separately from the candidate build.",
+    "limitations": [
+      "Registration held-out RMSE is 1.824 km, maximum 3.746 km. This measures combined map generalization, feature matching and coordinate uncertainty, not certified boundary accuracy.",
+      "Independent map and vectors can share historical base-map lineage; these are not independent surveys.",
+      "Research polygon area is about 2277 sq km in EPSG6933, whereas official district tabulation is 2360.20 sq km. Administrative area, river coverage and research geometry are not identical.",
+      "Verified identity is the 2004 roster only; do not infer all historical election years from nightlights dates.",
+      "No global topology adjustment against neighbouring historical PCs has been made."
+    ],
+    "scope": "2004 identity on a fixed later district research footprint. Not exact historical surveying or a seamless national partition."
+  },
+  "prepared_geometry_sha256": "cf0d9dae1f22ac296e2f7d2de7699bc76a6c033579c9cc53800e5e477790df80",
+  "annual_source_rasters": 115,
+  "independent_annual_polygon_checks": 115,
+  "independent_monthly_and_partial_checks": 11,
+  "annual_audits_sha256": {
+    "dmsp_like_1992_": "c64f8c54e90781789888903d31c98517db760074b5f810b936c41754620f3ade",
+    "dmsp_like_1993_": "92317b7f55774ae614c863479911ed5f3751b4ea20a43a2e613abec7fe00df54",
+    "dmsp_like_1994_": "812ee5e243fad58bad4968f7e975fc964868b991ffe9fb464f15bca8ef64708f",
+    "dmsp_like_1995_": "42b5afb971c3e41b3e3a169cbba53aa1a3719fd0698e6337374cfe34c9a1f01e",
+    "dmsp_like_1996_": "7ee13c29bff9cd9359fd84f572d8551a654c57bcddaeff54d3e8f1c5bd733a96",
+    "dmsp_like_1997_": "316da4552985c11361230be19d41bc0667159805b21966ad52c3d69209f46b1c",
+    "dmsp_like_1998_": "f9e87347c8f2f03c4836a910cb3245537163547954c4b9032db5c620905fb910",
+    "dmsp_like_1999_": "cae5f1d192a0d64195fc82e36696212e3052bcd8e8ba178cabca8bd8d6207014",
+    "dmsp_like_2000_": "604c534c4b241cec20c853f4b797eabd11eeb0962c856cb2d82c123433b3a894",
+    "dmsp_like_2001_": "8a0000769546fe8b979d77193c62e60264b371d5f4adaccf6dfa4d8c8be01277",
+    "dmsp_like_2002_": "270bdb5c4ff0875060dec00c106f4f730a6fd1ccf93723f5dc4536f90871f7d1",
+    "dmsp_like_2003_": "2e3ffad06b9f47abe6b248e682206d903bd732685612d9cd841825c2a7086792",
+    "dmsp_like_2004_": "a6c44046cfe841e8c8b19bfea48e4dd834c3050cc22aa96a5362e78006b69a16",
+    "dmsp_like_2005_": "3b942b0c950081ed72a4782765451690b232aa9c00068092c5a8b9678fbcf8db",
+    "dmsp_like_2006_": "79d6efbb65a3d2ef9b824007d1bec9db776c393c1d4fa32bbfddf1b300f3d2cc",
+    "dmsp_like_2007_": "f9822d8822407a010ed539eccc9ae8b77622481d59c12696174ebc2c01386369",
+    "dmsp_like_2008_": "71a87157178bddfabae60295f7de5ef1a73b16089b9db2dd98cc8ec74b4c59cf",
+    "dmsp_like_2009_": "16b3087f5a9f6df54d2fb433b7a90cca3ea01d1af3572f86be75bb1fa78c9d30",
+    "dmsp_like_2010_": "9f76742ad129917bc51b3dce31df791f67674fc239f5301c0e5d51099061b9ea",
+    "dmsp_like_2011_": "4b557ed6036b13a7cd88078248168f32439a5e7b5aafd3b53dfc138568943299",
+    "dmsp_like_2012_": "10f2d313fbfe7a424ca73fa2d8b87baf1eb49c2b0f9a568f3e0159488730f45f",
+    "dmsp_like_2013_": "31e85af2f90464f0f6648a4ac075d053331191bb133d7f178a02ec2f2c6f4fd0",
+    "dmsp_like_2014_": "e58ae84e86a27e83669b25f82ae8bee6aea2ba5e58bab3570b6e9a550e8540fa",
+    "dmsp_like_2015_": "8ff622b619ca2fec8f320792aba64148430f5e9621ecad2254019fa6fbe359ff",
+    "dmsp_like_2016_": "05820af83e595588eebdc49dba6c7769856e955d603d2cdbaa37e1d38f9e701e",
+    "dmsp_like_2017_": "6b5acdeb302042e4909ec8b46df4c7214c75e832ca70e1121986cf38aad8ff64",
+    "dmsp_like_2018_": "2decacac2081b801968da0c0249f3104557b234eca83bd370af5b442f0771887",
+    "dmsp_like_2019_": "92a5e4dab713c43068698c5703eb16a428f9cd9f153653a70ac88acf83f216a1",
+    "dmsp_like_2020_": "b298d69fa51118fd5f9bf9cf50abc85c8c838b4463eb93e731c4a4a5577ff744",
+    "dmsp_like_2021_": "1033e2fdd70fc05446ab8b19a996d0566f1e9594177ced10606d1fa432c3a358",
+    "dmsp_like_2022_": "f53458ba3f6c37c93bbb2fff3b9c21f029845b29bad0d243968a302f23530d5d",
+    "dmsp_like_2023_": "ebcb777f309b26f41d5fd5ebbbe3a94520bd6d29abe4d5feec23ff7815649ffd",
+    "dmsp_like_2024_": "4d369fe3f668e2dc066e00176e21e092da40453fadf4101bf904bc5daff66953",
+    "viirs_like_1992_": "a790ebf40cc413c18eb486a7014757189631bf7319feff698e8d6436aa56c1e4",
+    "viirs_like_1993_": "f649a163059b53f84d3caab02d6698d5f5d53e5a496db373af7839ac83e0a8e9",
+    "viirs_like_1994_": "707941cf03dc7e2730087a2d02a6ae541fd82f0f16730d50801f1ddc21780fc0",
+    "viirs_like_1995_": "0a9adead2bceeccba65ed17b23a3f3d56a6df02d405e8204fce95cda8e4a4229",
+    "viirs_like_1996_": "d0d965198e9c26bf9f1e6f6734e6fbd51e3e0fa8d690412f5a29f58f3fbec070",
+    "viirs_like_1997_": "e902b42432b79eb1aefbcfbee5b18af09a6ea851c9f54b66b84ddea057856cbf",
+    "viirs_like_1998_": "9b0c0aef0f17657a6fad709870c1f55cc73d04ab5cf700186c026651392a8bf6",
+    "viirs_like_1999_": "5a648420cff33a842d870bd62133b92bc05e52d5a502e3cf8c9708c6915deb3b",
+    "viirs_like_2000_": "2760cba3838e4abcf7fcd19a7065dece84d0f6a800d0c34bf7cd37daeb642871",
+    "viirs_like_2001_": "935b81372903c05014874a53ef35d07245d43ca812988973bc0c92a9391de806",
+    "viirs_like_2002_": "a322c24224a75c8efabfe6cce1798b92d7a9e8ed6440830fb02b3f1df5bd503a",
+    "viirs_like_2003_": "2d5aca6e066e2ca3582bbe7628d7d7791f9d9892f5e1ddbffa0125f8a21506db",
+    "viirs_like_2004_": "8647ebd34c038185cb7c0d16de882e4d7478b94fefdce18036353580d2abbb1f",
+    "viirs_like_2005_": "0fece009b38376d92d344972c1c9d3ecac0099d50769bae81efac601476d4c5f",
+    "viirs_like_2006_": "bb6066ca89b5eae4f68a40998616e708f1763b329b3854b9e845595c75c7679d",
+    "viirs_like_2007_": "3ceb4671e19cf1d80277f0bdddac2ed0a4be0de479e4ae808a08864f2d4691d1",
+    "viirs_like_2008_": "a063dad2714ed06b7b381c0906952f41bc743871c4b2d19e5c27e3b3c7ba64c5",
+    "viirs_like_2009_": "20739f902b574da17afe4ea146fa6d41688aa79749bf62e6fb5f59ae5b932750",
+    "viirs_like_2010_": "3150fcc11658f2bf11ba48462f050fb579a9f69cd9d3f3e4d9da11733f90129e",
+    "viirs_like_2011_": "5477bc33191a7d3f0ffb4df5e8e2236886e357265b4307d00e80ba988b6d8301",
+    "viirs_like_2012_": "4ebc2c6e5f4924aecf0db4f852d9576259635632e1cc6daeafc212035a8d2705",
+    "viirs_like_2013_": "b02ad56ba646e69f8f76dc9631343078013d3cdf3ed3427ba1f90884b3175f3f",
+    "viirs_like_2014_": "6c0d0b03c41038f8c3532c7ab7ceddce9a1b2396141a05ac4828b3d59be44454",
+    "viirs_like_2015_": "ba03c769ac3298bc9b4083754457a5e4238182cc3343e8dc6882a55976399c96",
+    "viirs_like_2016_": "08a2cd7ef30659b24decc4e38a6754ff7b440bbf580fa64367c4af512be1d1fe",
+    "viirs_like_2017_": "dcc921d93e83188f5c0638f18b7fef32941eb026d163d03d331ffdcd92237c6b",
+    "viirs_like_2018_": "4a8b2b2f9ee566224d9b84e5d2b4732e11cc526e4426ba2277769985991a26e8",
+    "viirs_like_2019_": "ba2d0df8cd71bb8dec0fb4134e077043c9c47168d267c54e3c4a0cef10683a0b",
+    "viirs_like_2020_": "5fce978854067319daa7160119d95c4a721daa722ac6007caab87e45608544e2",
+    "viirs_like_2021_": "07459b3af1008468d5057642a31d55c412818e5d60360665ec5cf19d0c94919b",
+    "viirs_like_2022_": "f6d753d87a0580ad7d4b659e8f45702190540b929183ccba96f8d0bdfc5f7c4e",
+    "viirs_like_2023_": "5cfe1d1c6859408fcbb8aef4b158036430fb9d959d9e9a42b94cf830c1dd7084",
+    "viirs_like_2024_": "1f2ed4981cdaa4b78890aa68380b53b771e1bf77bbe91ba59943b4e06ce325cb",
+    "viirs_like_2025_": "edb094776fc33be5c1c84c818cc03ffe0adbc4057696dc247768f5cf37463aa3",
+    "viirs_2012_": "0e701ae60ae3806edf7f226defd1d5d0aa6300dbdd11dc91705d786f519fa43a",
+    "viirs_2013_": "1f5a9ececc115aa159fa6e8e5ccc88197bc1129a6bf24045def807099cca9622",
+    "viirs_2014_": "fb0644582de074b58679140fc5411ca24dc387355022fdf851da5257baf22118",
+    "viirs_2015_": "aef9e7a5d897ae169bfd2cafcaebad8315f4007a0a6e22cefacc97412a3ea0f9",
+    "viirs_2016_": "ea64d3deeb53dd66991f9a8e26036270dede3ee947b9c7297f2e44c24c531eb5",
+    "viirs_2017_": "380a47c4b38c08fd1dd092178f65cc76d7493d8ed6383d1590b64b303fff448f",
+    "viirs_2018_": "fe20e113ed9fbf64789b47cff218b28e25aaa3bb93f5d63d604ab01108b07d38",
+    "viirs_2019_": "e5bb23b1b14ca8035d6b0cdb28fc748d2ab8e83ef3a704e8204f7091bf52a1e0",
+    "viirs_2020_": "c1f8b0d98f960cdd74ba310e7eb09eaf50d3940cb4604c80808471e206d81ad6",
+    "viirs_2021_": "7b3805e22e41d3d9525af6db366660ffb0bb82105eb531951fbc4e73bfc5eb31",
+    "viirs_2022_": "c11d0ae0348c35a44d1fe601525cedc14327e7d8ea0a33f86156dd24ffb10c58",
+    "viirs_2023_": "dc96a074d5ea0893042929dcf8bb4a1be645786d72d1ecf135da4fecabdafa08",
+    "viirs_2024_": "bd25d5a29c40ea1fd5a8a8dfd234fd588b68887459b10dc303e3c56f726782df",
+    "viirs_2025_": "bc97c67d78767a7bba90e13244e2a19f8104bd8cc636caa4676f6ead7aa7275a",
+    "dmsp_1992_F10": "ade2db6c6bd585dd9e24bfc0349544b2989527561a0a6f22d6edb98eb4ba3b7a",
+    "dmsp_1993_F10": "25f6b89a41fa333c44e00ebba68cbd2ba16341018b3adba8a4e25f0f6b2cf238",
+    "dmsp_1994_F10": "926dbb30b527a21e3d8dd0eaf48bb9db9d481ab3f37e59afa76b1817a84e12fe",
+    "dmsp_1994_F12": "7b0531333bf46258b5b779490761556187cd80e9ece40f672d0d4268950c113e",
+    "dmsp_1995_F12": "6fa5a0e18845301dfc1319f67d0d11281f051bb7253cf81ca1fcc8550f84c18b",
+    "dmsp_1996_F12": "fab594087d1509ac31c7dd150d17ea1c3845b0daa7ab21d156a201f6f908dfd6",
+    "dmsp_1997_F12": "4b6d377b4eb43e85173553878360242afb85d7942eacbae145e8d4027bd3237a",
+    "dmsp_1998_F12": "59f4c8bda51cef1dc2e47787326c784b08d8b3264b49e8d1d29188546896d51d",
+    "dmsp_1999_F12": "74034b5aede3006078e8e3691b2cddcfdd63ab9616136f09769e06661ab3bcf8",
+    "dmsp_1997_F14": "cfbfac1630fe7f83d0dd1a2fa482a798e449525b2896c240cc40186eb9271a6b",
+    "dmsp_1998_F14": "0834cfa554fef2ee65bd6839f6dd28d984c09efc340e499498a40a310a2768f8",
+    "dmsp_1999_F14": "e8da4cd2c222e41c8578958bb66aaf17f53d7b801c9f839f52926eff44188a16",
+    "dmsp_2000_F14": "1ebe6c6a60001e287552cc93d3fd77e3db7cde9330a953fa458a7427cd17a412",
+    "dmsp_2001_F14": "12b086e035cd50cb4f4625ed515037ed0a40dd17fa2f725e314ace987ffa16ab",
+    "dmsp_2002_F14": "367b75576c7dad5237dd7293b3d4ffa8924dd80af5147ca54fd52eb463bc7f3f",
+    "dmsp_2003_F14": "d4dbff5f431b81d6755e7557c2a3ca476afd8828f551485045f9612dc279077e",
+    "dmsp_2000_F15": "99b95959e079af250f9949e1755bc3895fbb90d9d6a2e8df82ed9e68cb8869e1",
+    "dmsp_2001_F15": "976c37f7ceaae6def7b7149d16ea596589dafa79fec72a08ab47cefc15a9c7d5",
+    "dmsp_2002_F15": "4c3b809df8163ee144841b028db1ce6d406e28afedca0542559d3b708804363c",
+    "dmsp_2003_F15": "670ad6eb337ce42e0b6eda246c3fa61008a85be00b8d8bf2fd73647998d3926b",
+    "dmsp_2004_F15": "3d9cac5d332e50d031a50e01f15e54ed17408de3db98b03bc3a754dd33b27e10",
+    "dmsp_2005_F15": "2e46e3a7d15451e11c5f238c6e11fcfad31594d2deb468d0dd2215b4465a8af9",
+    "dmsp_2006_F15": "7c9b45f4022e6b3b5399a3e4f89bc762f23e00a8f8c9431934be6211493df074",
+    "dmsp_2007_F15": "6fe44fd1ffe681d2c112fbc9593c30bb9306723b3038e2731c78eeeca6f6dbf0",
+    "dmsp_2004_F16": "fc8e583537dbaeb482f78aab40e2d961420199f08aa629f690b1bf1a9290e220",
+    "dmsp_2005_F16": "39dc44d11410a2127cf5ec1ca53f54ec80591da1de98585b9464711fe6f65e35",
+    "dmsp_2006_F16": "bc18314de4dcf57b0acf34b7763a6f092a454db2ec64bb6c4ef66b0115ca2ee6",
+    "dmsp_2007_F16": "497321a785a9940c33bbed5d1e8b543da49eec3a1e70ba0073e507093d9dc029",
+    "dmsp_2008_F16": "d857f48b0fcff5816c8ffb93bae00b5509b166ca9d8ba3e254acc4d8b715ad5a",
+    "dmsp_2009_F16": "af983ed9d817cd5eddf7f1d23b9b8464e501b8c408bfb3392f0b57161c240ef3",
+    "dmsp_2010_F18": "240123945a86517e0dbaed4a737625ffd43ef64204d577016523639df1b9ce68",
+    "dmsp_2011_F18": "4201760f81e1f2d0d58efb2fb5aa29573df0f5bbfae6df3a11fb0377596fb775",
+    "dmsp_2012_F18": "7765bbe18c9cb0a5b1b9229f3d82a9209b510bac6a907a9fc1d5dcf207969f95",
+    "dmsp_2013_F18": "da23888ca54fb0ac8ab09b8ab73b02a0885e3aaa407d91050093cb8e6cfec40a"
+  },
+  "monthly_audit_sha256": "2b4592790af0e0d3d648665d76105f1e7727e23780280cb97e082ca7c1ae67c0",
+  "annual_checks": [
+    {
+      "series": "dmsp_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11619.0,
+          "production_sum": 11619.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10854.0,
+          "production_sum": 10854.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10163.0,
+          "production_sum": 10163.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13331.0,
+          "production_sum": 13331.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13075.0,
+          "production_sum": 13075.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10757.0,
+          "production_sum": 10757.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14373.0,
+          "production_sum": 14373.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13882.0,
+          "production_sum": 13882.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15012.0,
+          "production_sum": 15012.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18174.0,
+          "production_sum": 18174.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20683.0,
+          "production_sum": 20683.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20307.0,
+          "production_sum": 20307.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24460.0,
+          "production_sum": 24460.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25667.0,
+          "production_sum": 25667.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27463.0,
+          "production_sum": 27463.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 36695.0,
+          "production_sum": 36695.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 36412.0,
+          "production_sum": 36412.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3057,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 41518.0,
+          "production_sum": 41518.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3057,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 38932.0,
+          "production_sum": 38932.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3057,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 42434.0,
+          "production_sum": 42434.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 46374.0,
+          "production_sum": 46374.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 45058.0,
+          "production_sum": 45058.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 52841.0,
+          "production_sum": 52841.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 53032.0,
+          "production_sum": 53032.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 52542.0,
+          "production_sum": 52542.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 62599.0,
+          "production_sum": 62599.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 57445.0,
+          "production_sum": 57445.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 62990.0,
+          "production_sum": 62990.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 60584.0,
+          "production_sum": 60584.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 71228.0,
+          "production_sum": 71228.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 74540.0,
+          "production_sum": 74540.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 75978.0,
+          "production_sum": 75978.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 76916.0,
+          "production_sum": 76916.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2301.941063794773,
+          "production_sum": 2301.941063794773
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2424.951560642803,
+          "production_sum": 2424.951560642803
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2223.2229558466934,
+          "production_sum": 2223.2229558466934
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2684.257267372508,
+          "production_sum": 2684.257267372508
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2881.015905387583,
+          "production_sum": 2881.015905387583
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 2192.133380111307,
+          "production_sum": 2192.133380111307
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3109.6188303554663,
+          "production_sum": 3109.6188303554663
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3122.2774127883167,
+          "production_sum": 3122.2774127883167
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 3598.5181856139607,
+          "production_sum": 3598.5181856139607
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4449.605475756594,
+          "production_sum": 4449.605475756594
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4234.602816113161,
+          "production_sum": 4234.602816113161
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 4474.100680773389,
+          "production_sum": 4474.100680773389
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 5261.965633003921,
+          "production_sum": 5261.965633003921
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7002.4278838527425,
+          "production_sum": 7002.4278838527425
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 7517.4916189364085,
+          "production_sum": 7517.4916189364085
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10806.513373070027,
+          "production_sum": 10806.513373070027
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11454.517737027474,
+          "production_sum": 11454.517737027474
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10962.635863145273,
+          "production_sum": 10962.635863145273
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10716.403304451245,
+          "production_sum": 10716.403304451245
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12969.640332527288,
+          "production_sum": 12969.640332527288
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12946.764108464646,
+          "production_sum": 12946.764108464646
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18000.84314930439,
+          "production_sum": 18000.84314930439
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18550.33622610569,
+          "production_sum": 18550.33622610569
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17781.394667863846,
+          "production_sum": 17781.394667863846
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18812.399745225906,
+          "production_sum": 18812.399745225906
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21244.427332162857,
+          "production_sum": 21244.427332162857
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19770.809993505478,
+          "production_sum": 19770.809993505478
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20299.77999126911,
+          "production_sum": 20299.77999126911
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18649.070008397102,
+          "production_sum": 18649.070008397102
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23958.499992728233,
+          "production_sum": 23958.499992728233
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10533,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25770.184994101524,
+          "production_sum": 25770.184994101524
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27774.289967536926,
+          "production_sum": 27774.289967536926
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 29493.805016994476,
+          "production_sum": 29493.805016994476
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 10547,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 31066.99999189377,
+          "production_sum": 31066.99999189377
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27525.279104456306,
+          "production_sum": 27525.279104456306
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28103.353933125734,
+          "production_sum": 28103.353933125734
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26130.8371245265,
+          "production_sum": 26130.8371245265
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25986.840332597494,
+          "production_sum": 25986.840332597494
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25892.17440713942,
+          "production_sum": 25892.17440713942
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28858.065140217543,
+          "production_sum": 28858.065140217543
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26597.904015034437,
+          "production_sum": 26597.904015034437
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26802.068998515606,
+          "production_sum": 26802.068998515606
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24725.086223959923,
+          "production_sum": 24725.086223959923
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 32607.360929250717,
+          "production_sum": 32607.360929250717
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 32200.876338899136,
+          "production_sum": 32200.876338899136
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 35130.395549952984,
+          "production_sum": 35130.395549952984
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 37037.31911945343,
+          "production_sum": 37037.31911945343
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39277.89903229475,
+          "production_sum": 39277.89903229475
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1992,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11619.0,
+          "production_sum": 11619.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1993,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10854.0,
+          "production_sum": 10854.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10163.0,
+          "production_sum": 10163.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 10186.0,
+          "production_sum": 10186.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1995,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13331.0,
+          "production_sum": 13331.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1996,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 13075.0,
+          "production_sum": 13075.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11124.0,
+          "production_sum": 11124.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14702.0,
+          "production_sum": 14702.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12124.0,
+          "production_sum": 12124.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 8716.0,
+          "production_sum": 8716.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11587.0,
+          "production_sum": 11587.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 11305.0,
+          "production_sum": 11305.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 12131.0,
+          "production_sum": 12131.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14738.0,
+          "production_sum": 14738.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16607.0,
+          "production_sum": 16607.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16301.0,
+          "production_sum": 16301.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 14324.0,
+          "production_sum": 14324.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 16787.0,
+          "production_sum": 16787.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21037.0,
+          "production_sum": 21037.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 15792.0,
+          "production_sum": 15792.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18073.0,
+          "production_sum": 18073.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19898.0,
+          "production_sum": 19898.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22305.0,
+          "production_sum": 22305.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23017.0,
+          "production_sum": 23017.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20508.0,
+          "production_sum": 20508.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19302.0,
+          "production_sum": 19302.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23725.0,
+          "production_sum": 23725.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 33425.0,
+          "production_sum": 33425.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2008,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 33188.0,
+          "production_sum": 33188.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2009,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 34586.0,
+          "production_sum": 34586.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2010,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 45495.0,
+          "production_sum": 45495.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2011,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 41977.0,
+          "production_sum": 41977.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2012,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 46374.0,
+          "production_sum": 46374.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2013,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 3061,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 45058.0,
+          "production_sum": 45058.0
+        }
+      ]
+    }
+  ],
+  "monthly_checks": [
+    {
+      "period": "2026-01",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39840.54000505805,
+          "production_sum": 39840.54000505805
+        }
+      ]
+    },
+    {
+      "period": "2026-02",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 46750.21000343561,
+          "production_sum": 46750.21000343561
+        }
+      ]
+    },
+    {
+      "period": "2026-03",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 51144.65001863241,
+          "production_sum": 51144.65001863241
+        }
+      ]
+    },
+    {
+      "period": "2026-04",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 49759.960017859936,
+          "production_sum": 49759.960017859936
+        }
+      ]
+    },
+    {
+      "period": "2026-05",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44582.51996254921,
+          "production_sum": 44582.51996254921
+        }
+      ]
+    },
+    {
+      "period": "2026-06",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 43241.18000859022,
+          "production_sum": 43241.18000859022
+        }
+      ]
+    },
+    {
+      "period": "2026-07",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44939.900030463934,
+          "production_sum": 44939.900030463934
+        }
+      ]
+    },
+    {
+      "period": "2026-08",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39340.599979266524,
+          "production_sum": 39340.599979266524
+        }
+      ]
+    },
+    {
+      "period": "2026-09",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 37798.17996957898,
+          "production_sum": 37798.17996957898
+        }
+      ]
+    },
+    {
+      "period": "2026-10",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 40225.34998446703,
+          "production_sum": 40225.34998446703
+        }
+      ]
+    },
+    {
+      "period": "partial-year",
+      "checks": [
+        {
+          "region_id": "historical-pc-hardwar-2004:S28:5",
+          "checked_pixels": 12239,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 43855.257412258696,
+          "production_sum": 43855.257412258696
+        }
+      ]
+    }
+  ],
+  "monthly_temporal_check": {
+    "sampled_pixels": 4096,
+    "differing_values": 0,
+    "reference": "Separate stacked month-by-pixel weighted reduction"
+  },
+  "csv_parquet_roundtrip": "passed",
+  "new_geometry_regions": 1,
+  "unchanged_editions_rebuilt": 0,
+  "boundaries": [
+    {
+      "file": "india-pc-hardwar-2004-research.geojson",
+      "sha256": "80b869100b372c8d0928102c74b250941163dcbfc164472d11bd3b7287d1d31a",
+      "bytes": 55735,
+      "format": "GeoJSON",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/india-pc-hardwar-2004-research.geojson"
+    },
+    {
+      "file": "india-pc-hardwar-2004-research.parquet",
+      "sha256": "25ff9f4772ed97a327fe738340c0a1da45f13186ec2f9bdba34cc89489245041",
+      "bytes": 45732,
+      "format": "GeoParquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/india-pc-hardwar-2004-research.parquet"
+    }
+  ],
+  "files": [
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-hardwar-2004",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-hardwar-2004_dmsp.csv",
+      "bytes": 12656,
+      "sha256": "2636f7e49fe9d4b869271c3914b0a78a0a90b96b5a736727fb8e55911e7ad02c",
+      "rows": 34,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_dmsp.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-hardwar-2004",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-hardwar-2004_dmsp.parquet",
+      "bytes": 18485,
+      "sha256": "02479df4e3c07857f13ffc7d74dfd4ee4dd30228b03c3510f6bbd661e7d45c93",
+      "rows": 34,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_dmsp.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-hardwar-2004",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-hardwar-2004_viirs.csv",
+      "bytes": 4822,
+      "sha256": "a225506891c6ce1766c2dab9541b2b79f4a4be7261071927db61a35e355105af",
+      "rows": 14,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-hardwar-2004",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-hardwar-2004_viirs.parquet",
+      "bytes": 16784,
+      "sha256": "25feddf72b51554f5deb542fd758f39c1aaa86e84c0ef6efe7e8b9fa64f2b4a7",
+      "rows": 14,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-hardwar-2004",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-hardwar-2004_harmonized.csv",
+      "bytes": 15691,
+      "sha256": "f43502dda01159d54c2e15ff520038ae0c12d9862fd02c1ac2238529c4043f33",
+      "rows": 34,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_harmonized.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-hardwar-2004",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-hardwar-2004_harmonized.parquet",
+      "bytes": 24065,
+      "sha256": "025cf33bed692486467b4b83eec0f65a82c80e71f1ac5b9e16fdad26c7f9fc6a",
+      "rows": 34,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_harmonized.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-hardwar-2004",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.csv",
+      "bytes": 5077,
+      "sha256": "e95362155b747709bdbaba2abc605a0bc4fde90b5022c685a4722961e454ea95",
+      "rows": 10,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-hardwar-2004",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.parquet",
+      "bytes": 20702,
+      "sha256": "b92937ac6577cf89f017d16d521f50a0c06a3020f6f653ca30e87970c52f92f7",
+      "rows": 10,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-monthly-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-hardwar-2004",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-hardwar-2004_viirs-partial-2026.csv",
+      "bytes": 989,
+      "sha256": "4818a24ca1649e26683661ebc7a492093b734d9a28c55060d80c56bacd5129b1",
+      "rows": 1,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-partial-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-hardwar-2004",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-hardwar-2004_viirs-partial-2026.parquet",
+      "bytes": 20258,
+      "sha256": "81aeac404caa7adf4b328019ba8c98dbb61ca5ac32eb059a8aa948082cd19647",
+      "rows": 1,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-hardwar-2026-11/nightlights_historical-pc-hardwar-2004_viirs-partial-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    }
+  ]
+}
