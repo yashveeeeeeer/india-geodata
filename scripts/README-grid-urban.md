@@ -28,3 +28,17 @@ GHSL centres are selected with the publisher's India country label, checked agai
 CSV ZIP is first, followed by GeoPackage ZIP and GeoJSON ZIP. All formats contain equivalent primary features and linked statistics. Exports are read back to check IDs, geometry, attributes, nulls and thematic-table joins. Detailed validation is in provenance, outside the page's short coverage note.
 
 Publish the compressed user downloads, per-edition provenance and edition registry as release assets. Source URLs, versions, hashes and original manuals permit source tracing. Retain downloaded source files locally. Never overwrite an existing dated asset. The registry keeps old versions selectable, rejects changed content under an existing edition ID and skips unchanged content.
+
+## Smaller town clusters
+
+The existing Urban Settlement Extents card also offers a separate **Smaller town clusters** layer. It is not a new version of UCDB and does not add another catalog card. Version selection is scoped to the selected layer; each layer defaults to CSV.
+
+```sh
+python scripts/build-small-settlements.py --cache .cache/grid-gaps --output .cache/grid-gaps/release --snapshot-date 2026-11-29 --release-tag settlement-gaps-2026-11-29 --register
+python -m unittest discover -s tests -p 'test_grid*.py'
+python scripts/generate-catalog.py
+```
+
+The script checks the source archive and copyright notice against reviewed SHA-256 hashes. It uses **GHS-SMOD R2023A V2.0**, since V1.0 is marked obsolete by the publisher. It polygonises classes 22 and 23 using four-neighbour connectivity, without resampling the 2025 modelled 1 km grid. The source manual's printed page 51 defines dense clusters as 5,000 to below 50,000 people and semi-dense clusters as at least 2,500 people within urban clusters. Rural and peri-urban classes are not included.
+
+Checks cover raster round trips, country clipping, valid unique geometry, no area overlap with existing UCDB centres, and CSV/GPKG/GeoJSON read-back equivalence. Tiny reprojection wedges may be removed against the exact published centre polygons and are recorded per row. No settlement names or population totals are invented. The original manual and copyright notice accompany every download. Definitions and source selection are in `data/urban/settlement-extents/README-town-clusters.md`; the power-source comparison is in `data/energy/power-grid/source-review-2026-11-29.md`.

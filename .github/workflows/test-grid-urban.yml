@@ -4,6 +4,7 @@ on:
     paths:
       - 'scripts/*grid-urban.py'
       - 'scripts/extract-power-grid.py'
+      - 'scripts/build-small-settlements.py'
       - 'requirements-grid-urban.txt'
       - 'data/energy/power-grid/**'
       - 'data/urban/settlement-extents/**'
@@ -17,6 +18,7 @@ on:
     paths:
       - 'scripts/*grid-urban.py'
       - 'scripts/extract-power-grid.py'
+      - 'scripts/build-small-settlements.py'
       - 'requirements-grid-urban.txt'
       - 'data/energy/power-grid/**'
       - 'data/urban/settlement-extents/**'
@@ -37,5 +39,5 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements-grid-urban.txt
-      - run: python -m unittest discover -s tests -p test_grid_urban.py
+      - run: python -m unittest discover -s tests -p 'test_grid*.py'
       - run: python scripts/validate-metadata.py

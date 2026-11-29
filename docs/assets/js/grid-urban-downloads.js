@@ -2,8 +2,9 @@
   'use strict';
   var data = JSON.parse(document.getElementById('gridData').textContent).editions;
   var get = function (id) { return document.getElementById('grid' + id); };
-  var collection = get('Collection'), version = get('Version'), format = get('Format');
+  var collection = get('Collection'), layer = get('Layer'), version = get('Version'), format = get('Format');
   var current = null;
+  function layerId(entry) { return entry.layer || (entry.collection === 'urban-settlement-extents' ? 'urban-centres' : 'power-grid'); }
   function options(select, rows) {
     select.replaceChildren();
     rows.forEach(function (row) {
@@ -31,20 +32,35 @@
     history.replaceState(null, '', '#' + current.id);
   }
   function versions(requested) {
-    var rows = data.filter(function (e) { return e.collection === collection.value; });
+    var rows = data.filter(function (e) { return e.collection === collection.value && layerId(e) === layer.value; });
     rows.sort(function (a, b) { return b.snapshot_date.localeCompare(a.snapshot_date); });
     options(version, rows.map(function (e, i) { return [e.id, e.version + (i === 0 ? ' (latest available)' : '')]; }));
     if (rows.some(function (e) { return e.id === requested; })) version.value = requested;
     select();
+  }
+  function layers(requested) {
+    var entries = data.filter(function (e) { return e.collection === collection.value; });
+    var seen = new Set(), rows = [];
+    entries.forEach(function (e) {
+      var id = layerId(e);
+      if (!seen.has(id)) { seen.add(id); rows.push([id, e.layer_label || (id === 'urban-centres' ? 'Urban centres (50,000+ people)' : 'Power lines and substations')]); }
+    });
+    rows.sort(function (a, b) { return Number(b[0] === 'urban-centres') - Number(a[0] === 'urban-centres'); });
+    options(layer, rows);
+    get('LayerLabel').hidden = rows.length < 2;
+    var entry = entries.find(function (e) { return e.id === requested; });
+    if (entry) layer.value = layerId(entry);
+    versions(requested);
   }
   function fromHash() {
     var requested = location.hash.slice(1);
     var entry = data.find(function (e) { return e.id === requested; });
     if (entry) collection.value = entry.collection;
     else if (data.some(function (e) { return e.collection === requested; })) collection.value = requested;
-    versions(entry ? entry.id : null);
+    layers(entry ? entry.id : null);
   }
-  collection.addEventListener('change', function () { versions(); });
+  collection.addEventListener('change', function () { layers(); });
+  layer.addEventListener('change', function () { versions(); });
   version.addEventListener('change', select);
   format.addEventListener('change', download);
   window.addEventListener('hashchange', fromHash);

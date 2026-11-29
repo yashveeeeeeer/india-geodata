@@ -1,5 +1,7 @@
 # Urban Settlement Extents
 
+Choose **Urban centres** for the UCDB layer described below, or **Smaller town clusters** for the additional dense/semi-dense clusters documented in [README-town-clusters.md](README-town-clusters.md). Both use the 2025 reference epoch and offer CSV first, with GIS downloads. They occupy distinct areas; municipal boundaries remain a separate dataset.
+
 2025 urban centres of 50,000+ people; 1 km grid-derived extents. Statistics span different years.
 
 Version: R2024A v1.2. Snapshot: 2026-11-29. CRS: EPSG:4326.

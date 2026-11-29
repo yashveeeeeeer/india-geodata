@@ -366,9 +366,26 @@ def register(index, output, origin):
                                     'GC_UCN_MAI_2025':'Source main name', 'GC_UCA_KM2_2025':'Source urban-centre area in square kilometres',
                                     'GC_POP_TOT_2025':'Source population estimate for 2025', 'geometry_repaired':'True for a verified negligible native-coordinate topology repair',
                                     'geometry_wkt':'EPSG:4326 polygon in CSV; other fields documented in the bundled original source manual'})}
+        towns = next((e for e in entries if e.get('layer') == 'town-clusters'), None)
+        if towns:
+            metadata['description'] = ('GHSL urban-centre polygons with linked statistics and a separate smaller-town layer. '
+                                       '2025 modelled extents at 1 km resolution, with dated CSV and GIS downloads.')
+            metadata['coverage']['spatial'] = 'India: urban centres and dense/semi-dense town clusters. 1 km modelled extents; choose a layer.'
+            metadata['guide_label'] = 'Choose layer, version & download'
+            metadata['sources'].append({'name': 'GHSL GHS-SMOD R2023A V2.0', 'url': towns['source_url'],
+                                        'authority': 'European Commission, Joint Research Centre'})
+            metadata['sources'].append({'name': 'DataMeet India selection outline',
+                                        'url': origin+'/tree/main/data/administrative/country', 'authority': 'DataMeet Community'})
+            metadata['citation'] += ' Smaller-town layer: '+towns['citation']
+            metadata['attributes'].update({'feature_id': 'Derived smaller-town patch ID; distinct from UCDB centre IDs',
+                                          'class_code': 'Town layer: 22 semi-dense urban cluster, 23 dense urban cluster',
+                                          'area_km2': 'Town layer: exported footprint area in World Mollweide',
+                                          'source_cells': 'Town layer: cells in the original patch before country clipping',
+                                          'clipped_to_india': 'Town layer: original class patch clipped to India',
+                                          'urban_overlap_trimmed_m2': 'Town layer: reprojection overlap removed against existing urban centres'})
         write_json(folder/'metadata.json', metadata)
         provenance = output/(latest['id']+'-provenance.json')
-        if provenance.exists():
+        if provenance.exists() and latest.get('layer') != 'town-clusters':
             write_json(folder/'provenance.json', read_json(provenance))
             with zipfile.ZipFile(output/(latest['id']+'.csv.zip')) as z:
                 readme = z.read('README.md').decode()
