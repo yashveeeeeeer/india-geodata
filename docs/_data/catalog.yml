@@ -11379,3 +11379,62 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/water/wetlands/NCOG_SOI_Swamps.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/water/wetlands
+- name: delhi-transit-source-guide
+  title: Delhi transit sources
+  description: Source guide for bus and metro GTFS, historical travel surveys and
+    observed ridership. Includes access steps and coverage limits; source data stay
+    with their publishers.
+  category: infrastructure
+  level: city
+  formats:
+  - csv
+  - json
+  license_id: CC-BY-4.0 (guide only)
+  storage: repo
+  release_tag: null
+  url: data/transport/delhi-source-guide
+  guide_url: /projects/delhi-transit/
+  guide_label: Read source guide
+  dataset_kind: source-guide
+  sources:
+  - name: Delhi OTD bus static GTFS
+    url: https://otd.delhi.gov.in/data/static/
+    authority: Government of NCT of Delhi
+  - name: Delhi OTD DMRC static GTFS
+    url: https://otd.delhi.gov.in/data/staticDMRC/
+    authority: Government of NCT of Delhi
+  - name: NCRPB Functional Plan on Transport for NCR-2032
+    url: https://ncrpb.nic.in/pdf_files/FunctionalPlanonTransportforNCR.pdf
+    authority: National Capital Region Planning Board
+  - name: Delhi Economic Survey 2025-26, Transport
+    url: https://delhiplanning.delhi.gov.in/sites/default/files/Planning/12_chapter_12_transport.pdf
+    authority: Government of NCT of Delhi
+  - name: Delhi SDG State Indicator Framework Status Report 2025, Data Snapshot
+    url: https://des.delhi.gov.in/sites/default/files/DES/universal-tab/datasnapshotsdg2025.pdf
+    authority: Government of NCT of Delhi
+  terms_summary: This download contains source descriptions, not transit observations.
+    GTFS feeds and report tables retain publisher-specific terms; no general redistribution
+    permission is asserted.
+  coverage:
+    spatial: Delhi; NCR for the historical survey report
+    temporal: Dated source records; see guide
+  last_updated: '2026-11-29'
+  checked_on: '2026-11-29'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  files:
+  - name: sources.csv
+    format: csv
+    size: ''
+    storage: repo
+    description: Source register and access notes; not a GTFS feed or ridership panel
+    size_bytes: 3481
+    sha256: 633259cc078d93daf726dd4fb31e89073b3818421f5729ae5d7b1957390d6138
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/transport/delhi-source-guide/sources.csv
+  - name: sources.json
+    format: json
+    size: ''
+    storage: repo
+    description: Source inspection record with report hashes and unverified feed checks
+    size_bytes: 6851
+    sha256: 11a08fac38afe3f35ed17d6fb8ab99724843755f25e5254c3c7ebc003864311e
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/transport/delhi-source-guide/sources.json

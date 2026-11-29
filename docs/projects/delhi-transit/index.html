@@ -1,0 +1,34 @@
+---
+layout: default
+title: "Delhi transit sources"
+description: "Access routes for GTFS, historical travel surveys and observed ridership."
+permalink: /projects/delhi-transit/
+---
+
+<article class="methods-note container">
+  <p class="methods-kicker"><a href="{{ site.baseurl }}/projects/">Projects</a> / Source guide</p>
+  <h1>Delhi transit sources</h1>
+  <p class="methods-lead">Find schedules, travel-survey reports and observed usage separately.</p>
+  <p>Checked 29 November 2026. Delhi is one example, not a national transit panel.</p>
+  <div class="methods-downloads"><a href="sources.csv">Source register CSV</a><a href="sources.json">Inspection record JSON</a></div>
+  <p>These downloads describe sources and access limits. They contain no GTFS feed, respondent records or ridership observations.</p>
+
+  <h2>Routes and schedules</h2>
+  <p><a href="https://otd.delhi.gov.in/data/static/">Delhi bus GTFS</a> and <a href="https://otd.delhi.gov.in/data/staticDMRC/">DMRC metro GTFS</a> have separate download forms. Each asks for name, email, purpose and agreement to <a href="https://otd.delhi.gov.in/static/assets/terms-and-conditions.pdf">OTD terms</a>.</p>
+  <ul>
+    <li>Bus portal: updated 20 June 2024; advertises 3,464 stops, 543 routes, 16,562 trips and 378,324 stop times.</li>
+    <li>Metro portal: updated 10 August 2023; advertises 262 stops, 36 routes, 17,997 trips and 411,686 stop times.</li>
+  </ul>
+  <p>These are page claims, not inspected feed counts. Operator coverage, service dates, keys and coordinates remain unverified. Neither update date establishes current service. <a href="https://otd.delhi.gov.in/documentation/">OTD warns that bus times are rough estimates</a>. Schedules and vehicle locations do not measure passenger use.</p>
+
+  <h2>Travel behaviour</h2>
+  <p><a href="https://ncrpb.nic.in/pdf_files/FunctionalPlanonTransportforNCR.pdf#page=82">NCRPB's transport plan</a> contains historical commuter and stated-preference findings (printed pages 67-70). Its <a href="https://ncrpb.nic.in/pdf_files/FunctionalPlanonTransportforNCR.pdf#page=189">survey summary</a> records 5,156 commuter and 748 stated-preference samples. The study cites 2007 primary surveys; 2032 is its planning horizon. The PDF downloaded successfully, but respondent microdata, weights and household travel diaries remain unverified.</p>
+
+  <h2>Observed ridership</h2>
+  <p>The <a href="https://delhiplanning.delhi.gov.in/sites/default/files/Planning/12_chapter_12_transport.pdf#page=15">Delhi Economic Survey 2025-26</a> reports DMRC, DTC and Cluster separately in statements 12.6, 12.7 and 12.9 (printed pages 242-244 and 248). These are daily averages, not annual totals or unique people. DMRC changes to corridor-based passenger journeys in 2019-20; its 2020-21 period starts on 7 September. The latest metro and DTC rows end on 19 and 20 March 2026; Cluster ends in 2024-25.</p>
+  <p>The <a href="https://des.delhi.gov.in/sites/default/files/DES/universal-tab/datasnapshotsdg2025.pdf#page=61">2025 SDG snapshot</a> supplies Metro and combined DTC/Cluster daily averages in millions for 2015-16 to 2024-25 (indicators 11.2.6 and 11.2.8, printed pages 99-100). Keep the sources' precision and definitions separate.</p>
+
+  <h2>Access and next steps</h2>
+  <p>Reports were downloaded and the cited tables checked. <a href="https://delhiplanning.delhi.gov.in/planning/copyright-policy">Planning Department</a> and <a href="https://des.delhi.gov.in/des/copyright-policy">DES</a> policies require permission to reproduce content, so this guide links to the originals. OTD access terms and survey microdata reuse need separate checks. The guide's CC BY 4.0 license does not cover those products.</p>
+  <p>For a larger collection, specify the city, operator, period and whether schedules, travel behaviour or observed usage comes first. <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/data/transport/delhi-source-guide">Full source notes and feed-check requirements</a>.</p>
+</article>

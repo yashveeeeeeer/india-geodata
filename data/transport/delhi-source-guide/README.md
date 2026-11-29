@@ -1,0 +1,20 @@
+# Delhi transit source guide
+
+[Read the guide](https://yashveeeeeeer.github.io/india-geodata/projects/delhi-transit/). Checked 2026-11-29.
+
+`sources.csv` is a five-record source register covering schedules, travel behaviour and observed usage. `sources.json` adds portal-advertised counts, explicit unperformed feed checks, and hashes of privately inspected official reports. Neither file contains a transit feed, survey microdata or a ridership panel. The original guide and register use CC BY 4.0; this does not relicense any linked source.
+
+## Access and coverage
+
+- [Bus GTFS](https://otd.delhi.gov.in/data/static/) and [DMRC GTFS](https://otd.delhi.gov.in/data/staticDMRC/) are separate OTD downloads. The portal requires name, email, usage type, purpose and acceptance of [its terms](https://otd.delhi.gov.in/static/assets/terms-and-conditions.pdf). No form was submitted. Feed contents, actual operator coverage and service validity remain unverified. The page dates and counts are not a 2026 service guarantee. [OTD documentation](https://otd.delhi.gov.in/documentation/) describes estimated bus times and an authorized real-time vehicle-position API; neither is passenger ridership.
+- [NCRPB transport plan](https://ncrpb.nic.in/pdf_files/FunctionalPlanonTransportforNCR.pdf) downloaded successfully (288 pages). Printed pages 67-70 describe commuter and stated-preference studies; printed xiv (PDF 189) records 5,156 commuter and 748 stated-preference samples. CES primary-survey references are dated 2007; the plan was approved in 2009. The 2032 title is a planning horizon, not a survey year. No downloadable respondent records, survey weights, household travel diary or current household sampling frame was verified.
+- [Economic Survey Transport chapter](https://delhiplanning.delhi.gov.in/sites/default/files/Planning/12_chapter_12_transport.pdf) downloaded successfully (30 pages). Statements 12.6, 12.7 and 12.9 report daily averages separately for DMRC, DTC and Cluster. Metro counts become corridor-based passenger journeys in 2019-20. The 2020-21 metro row covers 7 September 2020 to 31 March 2021. The 2025-26 metro and DTC rows end on 19 and 20 March 2026 respectively; Cluster ends in 2024-25. Preserve the table's DTC value rather than silently adopting the different adjacent prose. Airport Line and Rapid Metro appear in the metro table heading, and network extent changes.
+- [SDG Data Snapshot](https://des.delhi.gov.in/sites/default/files/DES/universal-tab/datasnapshotsdg2025.pdf) downloaded successfully (84 pages). Printed pages 99-100 report annual series of daily averages in millions for Metro and DTC/Cluster combined, 2015-16 to 2024-25. Preserve published precision and series definitions rather than forcing exact agreement with the Economic Survey.
+
+## Terms and validation
+
+The [Planning Department policy](https://delhiplanning.delhi.gov.in/planning/copyright-policy) and [DES policy](https://des.delhi.gov.in/des/copyright-policy) require permission for reproduction. Source access and permission to publish copies are separate. Official reports are linked, not mirrored or labelled open data. NCRPB microdata access and reuse terms remain unverified.
+
+The inspection record retains report byte counts, SHA-256 digests and PDF page numbers. Report values and notes were visually checked against the downloaded pages. It is not a GTFS validity certificate. After authorized feed acquisition, check ZIP integrity; actual `agency.txt` operators; required files and fields; unique IDs; route/trip/stop/service foreign keys; `calendar.txt` and `calendar_dates.txt`; chronological stop sequences and GTFS times (including hours above 24); WGS84 stop coordinates; and any shapes. Record the actual service dates separately from portal update dates, and retain original bytes and source terms.
+
+Expansion requires a named city/operator, time period and priority among schedules, travel behaviour and observed usage. Route-level boardings, ticket transactions and national coverage are not supplied by this guide.

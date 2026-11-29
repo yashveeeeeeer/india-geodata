@@ -1,0 +1,143 @@
+{
+  "checked_on": "2026-11-29",
+  "scope": "Delhi example; NCR travel-survey report; not a national panel",
+  "sources": [
+    {
+      "id": "delhi-bus-gtfs",
+      "kind": "routes_and_schedules",
+      "title": "Delhi OTD bus static GTFS",
+      "url": "https://otd.delhi.gov.in/data/static/",
+      "access": "Name, email, purpose and terms form; feed ZIP not acquired",
+      "period": "Portal update 2024-06-20; service dates unverified",
+      "geometry": "GTFS stop coordinates advertised; actual coordinates and shapes unverified",
+      "terms_url": "https://otd.delhi.gov.in/static/assets/terms-and-conditions.pdf",
+      "reuse": "Source-specific terms; no open redistribution permission established",
+      "verification": "Portal and GTFS documentation inspected; advertised counts only",
+      "limitations": "Operator coverage, agency keys, calendar dates, trip keys, times and coordinate validity unverified; bus times are rough estimates"
+    },
+    {
+      "id": "delhi-metro-gtfs",
+      "kind": "routes_and_schedules",
+      "title": "Delhi OTD DMRC static GTFS",
+      "url": "https://otd.delhi.gov.in/data/staticDMRC/",
+      "access": "Name, email, purpose and terms form; feed ZIP not acquired",
+      "period": "Portal update 2023-08-10; service dates unverified",
+      "geometry": "GTFS station coordinates advertised; actual coordinates and shapes unverified",
+      "terms_url": "https://otd.delhi.gov.in/static/assets/terms-and-conditions.pdf",
+      "reuse": "Source-specific terms; no open redistribution permission established",
+      "verification": "Separate DMRC portal inspected; advertised counts only",
+      "limitations": "Agency coverage, calendar dates, keys, times and coordinate validity unverified; no claim of current network coverage"
+    },
+    {
+      "id": "ncr-travel-surveys",
+      "kind": "travel_behaviour",
+      "title": "NCRPB Functional Plan on Transport for NCR-2032",
+      "url": "https://ncrpb.nic.in/pdf_files/FunctionalPlanonTransportforNCR.pdf",
+      "access": "Public PDF downloaded and inspected; survey microdata not located",
+      "period": "Historical study; CES primary-survey references 2007; plan approved 2009; 2032 is a planning horizon",
+      "geometry": "Report tables and maps; no respondent coordinates or GIS dataset verified",
+      "terms_url": "https://ncrpb.nic.in/functionalplans.html",
+      "reuse": "Report remains at publisher; microdata access and redistribution terms unverified",
+      "verification": "PDF pages 82-85 (printed 67-70), page 189 (printed xiv); 5156 commuter samples and 748 stated-preference samples",
+      "limitations": "Commuter and stated-preference reports, not verified household travel diaries or downloadable respondent records"
+    },
+    {
+      "id": "delhi-economic-survey-ridership",
+      "kind": "observed_usage",
+      "title": "Delhi Economic Survey 2025-26, Transport",
+      "url": "https://delhiplanning.delhi.gov.in/sites/default/files/Planning/12_chapter_12_transport.pdf",
+      "access": "Public PDF downloaded and tables visually checked",
+      "period": "DMRC 2007-08 to partial 2025-26; DTC 2013-14 to partial 2025-26; Cluster 2013-14 to 2024-25",
+      "geometry": "Operator/system aggregate table; no geometry",
+      "terms_url": "https://delhiplanning.delhi.gov.in/planning/copyright-policy",
+      "reuse": "Publisher requires permission for reproduction; official source linked without mirroring",
+      "verification": "Statements 12.6, 12.7 and 12.9; printed pages 242-244 and 248; PDF pages 15-17 and 21",
+      "limitations": "Daily averages, not annual totals or unique users; DMRC corridor-based passenger journeys from 2019-20; partial periods differ"
+    },
+    {
+      "id": "delhi-sdg-ridership",
+      "kind": "observed_usage",
+      "title": "Delhi SDG State Indicator Framework Status Report 2025, Data Snapshot",
+      "url": "https://des.delhi.gov.in/sites/default/files/DES/universal-tab/datasnapshotsdg2025.pdf",
+      "access": "Public PDF downloaded and tables visually checked",
+      "period": "2015-16 to 2024-25",
+      "geometry": "Metro and combined bus aggregate table; no geometry",
+      "terms_url": "https://des.delhi.gov.in/des/copyright-policy",
+      "reuse": "Publisher requires permission for reproduction; official source linked without mirroring",
+      "verification": "Indicators 11.2.6 and 11.2.8; printed pages 99-100; PDF pages 61-62; million per day",
+      "limitations": "Metro and combined DTC/Cluster daily averages; rounded published values; do not treat as independent users or join blindly across metro definition change"
+    }
+  ],
+  "gtfs_portal_counts": {
+    "delhi-bus-gtfs": {
+      "stops": 3464,
+      "routes": 543,
+      "trips": 16562,
+      "stop_times": 378324,
+      "portal_updated": "2024-06-20"
+    },
+    "delhi-metro-gtfs": {
+      "stops": 262,
+      "routes": 36,
+      "trips": 17997,
+      "stop_times": 411686,
+      "portal_updated": "2023-08-10"
+    }
+  },
+  "gtfs_feed_inspection": {
+    "acquired": false,
+    "agency_ids": null,
+    "service_date_range": null,
+    "keys_validated": false,
+    "calendar_validated": false,
+    "times_validated": false,
+    "coordinates_validated": false,
+    "note": "Counts are portal claims, not counts from inspected ZIP files. No form submitted and no feed mirrored."
+  },
+  "downloaded_report_evidence": [
+    {
+      "url": "https://delhiplanning.delhi.gov.in/sites/default/files/Planning/12_chapter_12_transport.pdf",
+      "bytes": 8359888,
+      "sha256": "55963e485f366220bd67e1a98649e88f1c78f142821f011c8bb1f30078c86ab6",
+      "inspected_pdf_pages": [
+        15,
+        16,
+        17,
+        21
+      ]
+    },
+    {
+      "url": "https://des.delhi.gov.in/sites/default/files/DES/universal-tab/datasnapshotsdg2025.pdf",
+      "bytes": 8204894,
+      "sha256": "c1cb72021966215ef9029204591106e1459166ca86b03230dcddb942d5fa4834",
+      "inspected_pdf_pages": [
+        61,
+        62
+      ]
+    },
+    {
+      "url": "https://ncrpb.nic.in/pdf_files/FunctionalPlanonTransportforNCR.pdf",
+      "bytes": 14987283,
+      "sha256": "9c59b62b5e9e1f0bb17a3e2468d93fb49bf8c780855b08951bcbf8f460439009",
+      "inspected_pdf_pages": [
+        82,
+        83,
+        84,
+        85,
+        189
+      ]
+    },
+    {
+      "url": "https://otd.delhi.gov.in/static/assets/terms-and-conditions.pdf",
+      "bytes": 48292,
+      "sha256": "095a3a13b4a8caa6f74fc1b179aeced1248e4ada727135bdecb00844a61ad50b",
+      "inspected_pdf_pages": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "source_register_license": "CC-BY-4.0 applies only to this original source register and guide. Linked source products retain their own terms."
+}
