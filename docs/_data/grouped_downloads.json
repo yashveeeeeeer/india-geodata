@@ -1,0 +1,1737 @@
+[
+  {
+    "name": "admin-districts",
+    "title": "Districts",
+    "description": "Polygon boundaries for all districts of India with Census 2001 and 2011 delineations. Sourced from LGD, Survey of India, Bhuvan, and DataMeet.",
+    "license_id": "CC0-1.0 / CC-BY-4.0",
+    "sources": [
+      {
+        "name": "Local Government Directory",
+        "url": "https://lgdirectory.gov.in/",
+        "authority": "Ministry of Panchayati Raj"
+      },
+      {
+        "name": "Survey of India",
+        "url": "https://onlinemaps.surveyofindia.gov.in/",
+        "authority": "Survey of India"
+      },
+      {
+        "name": "Bhuvan",
+        "url": "https://bhuvan.nrsc.gov.in/",
+        "authority": "ISRO/NRSC"
+      },
+      {
+        "name": "DataMeet",
+        "url": "https://github.com/datameet/maps",
+        "authority": "DataMeet Community"
+      }
+    ],
+    "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/administrative/districts/metadata.json",
+    "files": [
+      {
+        "id": "census-2001",
+        "layer": "District boundaries",
+        "region": "India",
+        "edition": "Census 2001",
+        "format": "Shapefile ZIP",
+        "url": "/downloads/files/districts-census-2001.zip",
+        "bytes": 7709510,
+        "sha256": "ece8a7243f79699202cff1487a3af61ec8e4031d0a1271df2f720d876d63efc0",
+        "note": "Complete Shapefile with all original components and source README. Other source editions remain in the original file list."
+      },
+      {
+        "id": "census-2011",
+        "layer": "District boundaries",
+        "region": "India",
+        "edition": "Census 2011",
+        "format": "Shapefile ZIP",
+        "url": "/downloads/files/districts-census-2011.zip",
+        "bytes": 7850051,
+        "sha256": "ce91cff5839c497ebd0c024457c23ac37d99e791056acfa69feeab5bf8bfca05",
+        "note": "Complete Shapefile with all original components and source README. Other source editions remain in the original file list."
+      }
+    ]
+  },
+  {
+    "name": "infra-rural-roads",
+    "title": "Rural Roads (PMGSY)",
+    "description": "PMGSY road networks for 24 states and union territories. Separate block boundaries, facilities, habitations and road proposals cover 29 states and union territories. Choose a layer to see its coverage.",
+    "license_id": "OGL-India-2.0",
+    "sources": [
+      {
+        "name": "Ministry of Rural Development (OMMAS/PMGSY)",
+        "url": "https://omms.nic.in/",
+        "authority": "Ministry of Rural Development"
+      }
+    ],
+    "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/infrastructure/rural-roads/metadata.json",
+    "files": [
+      {
+        "id": "0",
+        "layer": "Block boundaries",
+        "region": "Andhra Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/AndhraPradesh.zip",
+        "size": "6.7 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "1",
+        "layer": "Block boundaries",
+        "region": "Arunachal Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/ArunachalPradesh.zip",
+        "size": "830 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "2",
+        "layer": "Block boundaries",
+        "region": "Assam",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Assam.zip",
+        "size": "2.7 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "3",
+        "layer": "Block boundaries",
+        "region": "Bihar",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Bihar.zip",
+        "size": "3.9 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "4",
+        "layer": "Block boundaries",
+        "region": "Chhattisgarh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Chhattisgarh.zip",
+        "size": "13.7 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "5",
+        "layer": "Block boundaries",
+        "region": "Gujarat",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Gujarat.zip",
+        "size": "5.0 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "6",
+        "layer": "Block boundaries",
+        "region": "Haryana",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Haryana.zip",
+        "size": "946 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "7",
+        "layer": "Block boundaries",
+        "region": "Himachal Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/HimachalPradesh.zip",
+        "size": "1.4 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "8",
+        "layer": "Block boundaries",
+        "region": "Jammu & Kashmir",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/JammuAndKashmir.zip",
+        "size": "435 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "9",
+        "layer": "Block boundaries",
+        "region": "Jharkhand",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Jharkhand.zip",
+        "size": "4.6 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "10",
+        "layer": "Block boundaries",
+        "region": "Karnataka",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Karnataka.zip",
+        "size": "2.5 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "11",
+        "layer": "Block boundaries",
+        "region": "Kerala",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Kerala.zip",
+        "size": "1.5 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "12",
+        "layer": "Block boundaries",
+        "region": "Ladakh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Ladakh.zip",
+        "size": "169 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "13",
+        "layer": "Block boundaries",
+        "region": "Madhya Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/MadhyaPradesh.zip",
+        "size": "21.0 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "14",
+        "layer": "Block boundaries",
+        "region": "Maharashtra",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Maharashtra.zip",
+        "size": "14.5 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "15",
+        "layer": "Block boundaries",
+        "region": "Manipur",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Manipur.zip",
+        "size": "551 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "16",
+        "layer": "Block boundaries",
+        "region": "Meghalaya",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Meghalaya.zip",
+        "size": "744 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "17",
+        "layer": "Block boundaries",
+        "region": "Mizoram",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Mizoram.zip",
+        "size": "1.1 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "18",
+        "layer": "Block boundaries",
+        "region": "Nagaland",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Nagaland.zip",
+        "size": "3.1 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "19",
+        "layer": "Block boundaries",
+        "region": "Odisha",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Odisha.zip",
+        "size": "31.2 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "20",
+        "layer": "Block boundaries",
+        "region": "Punjab",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Punjab.zip",
+        "size": "954 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "21",
+        "layer": "Block boundaries",
+        "region": "Rajasthan",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Rajasthan.zip",
+        "size": "3.7 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "22",
+        "layer": "Block boundaries",
+        "region": "Sikkim",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Sikkim.zip",
+        "size": "295 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "23",
+        "layer": "Block boundaries",
+        "region": "Tamil Nadu",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Tamilnadu.zip",
+        "size": "6.8 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "24",
+        "layer": "Block boundaries",
+        "region": "Telangana",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Telangana.zip",
+        "size": "6.3 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "25",
+        "layer": "Block boundaries",
+        "region": "Tripura",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Tripura.zip",
+        "size": "758 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "26",
+        "layer": "Block boundaries",
+        "region": "Uttar Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/UttarPradesh.zip",
+        "size": "7.3 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "27",
+        "layer": "Block boundaries",
+        "region": "Uttarakhand",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/Uttarakhand.zip",
+        "size": "2.2 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "28",
+        "layer": "Block boundaries",
+        "region": "West Bengal",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/block-boundaries/WestBengal.zip",
+        "size": "3.6 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "29",
+        "layer": "Facilities",
+        "region": "Andhra Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/AndhraPradesh.zip",
+        "size": "1.6 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "30",
+        "layer": "Facilities",
+        "region": "Arunachal Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/ArunachalPradesh.zip",
+        "size": "133 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "31",
+        "layer": "Facilities",
+        "region": "Assam",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Assam.zip",
+        "size": "1.4 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "32",
+        "layer": "Facilities",
+        "region": "Bihar",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Bihar.zip",
+        "size": "1.3 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "33",
+        "layer": "Facilities",
+        "region": "Chhattisgarh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Chhattisgarh.zip",
+        "size": "918 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "34",
+        "layer": "Facilities",
+        "region": "Gujarat",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Gujarat.zip",
+        "size": "1.6 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "35",
+        "layer": "Facilities",
+        "region": "Haryana",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Haryana.zip",
+        "size": "695 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "36",
+        "layer": "Facilities",
+        "region": "Himachal Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/HimachalPradesh.zip",
+        "size": "452 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "37",
+        "layer": "Facilities",
+        "region": "Jammu & Kashmir",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/JammuAndKashmir.zip",
+        "size": "513 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "38",
+        "layer": "Facilities",
+        "region": "Jharkhand",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Jharkhand.zip",
+        "size": "635 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "39",
+        "layer": "Facilities",
+        "region": "Karnataka",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Karnataka.zip",
+        "size": "2.4 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "40",
+        "layer": "Facilities",
+        "region": "Kerala",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Kerala.zip",
+        "size": "1.3 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "41",
+        "layer": "Facilities",
+        "region": "Ladakh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Ladakh.zip",
+        "size": "34 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "42",
+        "layer": "Facilities",
+        "region": "Madhya Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/MadhyaPradesh.zip",
+        "size": "2.2 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "43",
+        "layer": "Facilities",
+        "region": "Maharashtra",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Maharashtra.zip",
+        "size": "2.8 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "44",
+        "layer": "Facilities",
+        "region": "Manipur",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Manipur.zip",
+        "size": "187 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "45",
+        "layer": "Facilities",
+        "region": "Meghalaya",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Meghalaya.zip",
+        "size": "118 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "46",
+        "layer": "Facilities",
+        "region": "Mizoram",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Mizoram.zip",
+        "size": "56 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "47",
+        "layer": "Facilities",
+        "region": "Nagaland",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Nagaland.zip",
+        "size": "84 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "48",
+        "layer": "Facilities",
+        "region": "Odisha",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Odisha.zip",
+        "size": "1.4 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "49",
+        "layer": "Facilities",
+        "region": "Punjab",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Punjab.zip",
+        "size": "1.1 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "50",
+        "layer": "Facilities",
+        "region": "Rajasthan",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Rajasthan.zip",
+        "size": "1.6 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "51",
+        "layer": "Facilities",
+        "region": "Sikkim",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Sikkim.zip",
+        "size": "40 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "52",
+        "layer": "Facilities",
+        "region": "Tamil Nadu",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Tamilnadu.zip",
+        "size": "1.1 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "53",
+        "layer": "Facilities",
+        "region": "Telangana",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Telangana.zip",
+        "size": "1.5 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "54",
+        "layer": "Facilities",
+        "region": "Tripura",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Tripura.zip",
+        "size": "183 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "55",
+        "layer": "Facilities",
+        "region": "Uttar Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/UttarPradesh.zip",
+        "size": "4.5 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "56",
+        "layer": "Facilities",
+        "region": "Uttarakhand",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/Uttarakhand.zip",
+        "size": "910 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "57",
+        "layer": "Facilities",
+        "region": "West Bengal",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/facilities/WestBengal.zip",
+        "size": "1.9 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "58",
+        "layer": "Habitations",
+        "region": "Andhra Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/AndhraPradesh.zip",
+        "size": "1.8 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "59",
+        "layer": "Habitations",
+        "region": "Arunachal Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/ArunachalPradesh.zip",
+        "size": "184 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "60",
+        "layer": "Habitations",
+        "region": "Assam",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Assam.zip",
+        "size": "1.4 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "61",
+        "layer": "Habitations",
+        "region": "Bihar",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Bihar.zip",
+        "size": "3.4 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "62",
+        "layer": "Habitations",
+        "region": "Chhattisgarh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Chhattisgarh.zip",
+        "size": "952 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "63",
+        "layer": "Habitations",
+        "region": "Gujarat",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Gujarat.zip",
+        "size": "1.1 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "64",
+        "layer": "Habitations",
+        "region": "Haryana",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Haryana.zip",
+        "size": "252 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "65",
+        "layer": "Habitations",
+        "region": "Himachal Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/HimachalPradesh.zip",
+        "size": "630 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "66",
+        "layer": "Habitations",
+        "region": "Jammu & Kashmir",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/JammuAndKashmir.zip",
+        "size": "420 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "67",
+        "layer": "Habitations",
+        "region": "Jharkhand",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Jharkhand.zip",
+        "size": "1.4 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "68",
+        "layer": "Habitations",
+        "region": "Karnataka",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Karnataka.zip",
+        "size": "2.3 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "69",
+        "layer": "Habitations",
+        "region": "Kerala",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Kerala.zip",
+        "size": "1.1 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "70",
+        "layer": "Habitations",
+        "region": "Ladakh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Ladakh.zip",
+        "size": "25 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "71",
+        "layer": "Habitations",
+        "region": "Madhya Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/MadhyaPradesh.zip",
+        "size": "2.0 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "72",
+        "layer": "Habitations",
+        "region": "Maharashtra",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Maharashtra.zip",
+        "size": "2.9 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "73",
+        "layer": "Habitations",
+        "region": "Manipur",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Manipur.zip",
+        "size": "101 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "74",
+        "layer": "Habitations",
+        "region": "Meghalaya",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Meghalaya.zip",
+        "size": "214 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "75",
+        "layer": "Habitations",
+        "region": "Mizoram",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Mizoram.zip",
+        "size": "21 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "76",
+        "layer": "Habitations",
+        "region": "Nagaland",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Nagaland.zip",
+        "size": "52 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "77",
+        "layer": "Habitations",
+        "region": "Odisha",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Odisha.zip",
+        "size": "2.1 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "78",
+        "layer": "Habitations",
+        "region": "Punjab",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Punjab.zip",
+        "size": "430 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "79",
+        "layer": "Habitations",
+        "region": "Rajasthan",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Rajasthan.zip",
+        "size": "1.5 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "80",
+        "layer": "Habitations",
+        "region": "Sikkim",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Sikkim.zip",
+        "size": "36 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "81",
+        "layer": "Habitations",
+        "region": "Tamil Nadu",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Tamilnadu.zip",
+        "size": "2.3 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "82",
+        "layer": "Habitations",
+        "region": "Telangana",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Telangana.zip",
+        "size": "734 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "83",
+        "layer": "Habitations",
+        "region": "Tripura",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Tripura.zip",
+        "size": "298 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "84",
+        "layer": "Habitations",
+        "region": "Uttar Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/UttarPradesh.zip",
+        "size": "7.7 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "85",
+        "layer": "Habitations",
+        "region": "Uttarakhand",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/Uttarakhand.zip",
+        "size": "541 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "86",
+        "layer": "Habitations",
+        "region": "West Bengal",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/habitations/WestBengal.zip",
+        "size": "2.1 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "87",
+        "layer": "Existing road network",
+        "region": "Andhra Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/AndhraPradesh.zip",
+        "size": "39.8 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "88",
+        "layer": "Existing road network",
+        "region": "Arunachal Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/ArunachalPradesh.zip",
+        "size": "22.4 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "89",
+        "layer": "Existing road network",
+        "region": "Assam",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Assam.zip",
+        "size": "38.9 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "90",
+        "layer": "Existing road network",
+        "region": "Chhattisgarh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Chhattisgarh.zip",
+        "size": "14.5 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "91",
+        "layer": "Existing road network",
+        "region": "Gujarat",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Gujarat.zip",
+        "size": "40.4 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "92",
+        "layer": "Existing road network",
+        "region": "Haryana",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Haryana.zip",
+        "size": "5.4 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "93",
+        "layer": "Existing road network",
+        "region": "Himachal Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/HimachalPradesh.zip",
+        "size": "37.0 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "94",
+        "layer": "Existing road network",
+        "region": "Jammu & Kashmir",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/JammuAndKashmir.zip",
+        "size": "16.4 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "95",
+        "layer": "Existing road network",
+        "region": "Jharkhand",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Jharkhand.zip",
+        "size": "35.7 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "96",
+        "layer": "Existing road network",
+        "region": "Karnataka",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Karnataka-split.zip",
+        "size": "29.0 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "97",
+        "layer": "Existing road network",
+        "region": "Kerala",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Kerala.zip",
+        "size": "37.6 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "98",
+        "layer": "Existing road network",
+        "region": "Ladakh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Ladakh.zip",
+        "size": "3.7 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "99",
+        "layer": "Existing road network",
+        "region": "Madhya Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/MadhyaPradesh.zip",
+        "size": "32.0 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "100",
+        "layer": "Existing road network",
+        "region": "Manipur",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Manipur.zip",
+        "size": "11.2 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "101",
+        "layer": "Existing road network",
+        "region": "Meghalaya",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Meghalaya.zip",
+        "size": "10.6 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "102",
+        "layer": "Existing road network",
+        "region": "Mizoram",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Mizoram.zip",
+        "size": "4.4 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "103",
+        "layer": "Existing road network",
+        "region": "Nagaland",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Nagaland.zip",
+        "size": "22.5 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "104",
+        "layer": "Existing road network",
+        "region": "Odisha",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Odisha.zip",
+        "size": "36.4 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "105",
+        "layer": "Existing road network",
+        "region": "Punjab",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Punjab.zip",
+        "size": "8.0 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "106",
+        "layer": "Existing road network",
+        "region": "Sikkim",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Sikkim.zip",
+        "size": "14.0 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "107",
+        "layer": "Existing road network",
+        "region": "Tamil Nadu",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Tamilnadu.zip",
+        "size": "43.6 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "108",
+        "layer": "Existing road network",
+        "region": "Telangana",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Telangana.zip",
+        "size": "25.1 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "109",
+        "layer": "Existing road network",
+        "region": "Tripura",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Tripura.zip",
+        "size": "16.0 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "110",
+        "layer": "Existing road network",
+        "region": "Uttar Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/UttarPradesh.zip",
+        "size": "47.4 MB",
+        "note": "This layer covers 24 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "111",
+        "layer": "Proposed roads",
+        "region": "Andhra Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/AndhraPradesh.zip",
+        "size": "13 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "112",
+        "layer": "Proposed roads",
+        "region": "Arunachal Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/ArunachalPradesh.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "113",
+        "layer": "Proposed roads",
+        "region": "Assam",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Assam.zip",
+        "size": "585 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "114",
+        "layer": "Proposed roads",
+        "region": "Bihar",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Bihar.zip",
+        "size": "533 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "115",
+        "layer": "Proposed roads",
+        "region": "Chhattisgarh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Chhattisgarh.zip",
+        "size": "3 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "116",
+        "layer": "Proposed roads",
+        "region": "Gujarat",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Gujarat.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "117",
+        "layer": "Proposed roads",
+        "region": "Haryana",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Haryana.zip",
+        "size": "379 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "118",
+        "layer": "Proposed roads",
+        "region": "Himachal Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/HimachalPradesh.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "119",
+        "layer": "Proposed roads",
+        "region": "Jammu & Kashmir",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/JammuAndKashmir.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "120",
+        "layer": "Proposed roads",
+        "region": "Jharkhand",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Jharkhand.zip",
+        "size": "438 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "121",
+        "layer": "Proposed roads",
+        "region": "Karnataka",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Karnataka.zip",
+        "size": "1.8 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "122",
+        "layer": "Proposed roads",
+        "region": "Kerala",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Kerala.zip",
+        "size": "306 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "123",
+        "layer": "Proposed roads",
+        "region": "Ladakh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Ladakh.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "124",
+        "layer": "Proposed roads",
+        "region": "Madhya Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/MadhyaPradesh.zip",
+        "size": "2.7 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "125",
+        "layer": "Proposed roads",
+        "region": "Maharashtra",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Maharashtra.zip",
+        "size": "1.1 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "126",
+        "layer": "Proposed roads",
+        "region": "Manipur",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Manipur.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "127",
+        "layer": "Proposed roads",
+        "region": "Meghalaya",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Meghalaya.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "128",
+        "layer": "Proposed roads",
+        "region": "Mizoram",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Mizoram.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "129",
+        "layer": "Proposed roads",
+        "region": "Nagaland",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Nagaland.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "130",
+        "layer": "Proposed roads",
+        "region": "Odisha",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Odisha.zip",
+        "size": "1.5 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "131",
+        "layer": "Proposed roads",
+        "region": "Punjab",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Punjab.zip",
+        "size": "198 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "132",
+        "layer": "Proposed roads",
+        "region": "Rajasthan",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Rajasthan.zip",
+        "size": "657 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "133",
+        "layer": "Proposed roads",
+        "region": "Sikkim",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Sikkim.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "134",
+        "layer": "Proposed roads",
+        "region": "Tamil Nadu",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Tamilnadu.zip",
+        "size": "8 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "135",
+        "layer": "Proposed roads",
+        "region": "Telangana",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Telangana.zip",
+        "size": "557 KB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "136",
+        "layer": "Proposed roads",
+        "region": "Tripura",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Tripura.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "137",
+        "layer": "Proposed roads",
+        "region": "Uttar Pradesh",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/UttarPradesh.zip",
+        "size": "5.2 MB",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "138",
+        "layer": "Proposed roads",
+        "region": "Uttarakhand",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/Uttarakhand.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      },
+      {
+        "id": "139",
+        "layer": "Proposed roads",
+        "region": "West Bengal",
+        "edition": "Source date unverified",
+        "format": "zip",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/WestBengal.zip",
+        "size": "772 B",
+        "note": "This layer covers 29 states and union territories. Source reference date is unverified."
+      }
+    ]
+  },
+  {
+    "name": "infra-pmgsy-roads",
+    "title": "PMGSY Roads (Enhanced Formats)",
+    "description": "PMGSY/GeoSadak rural road network in modern geospatial formats (Parquet, PMTiles, GeoJSONL) with road proposals by phase and bridge datasets from GatiShakti. Complements the existing shapefile-based rural-roads dataset.",
+    "license_id": "GODL",
+    "sources": [
+      {
+        "name": "PMGSY GeoSadak Open Data",
+        "url": "https://geosadak-pmgsy.nic.in/OpenData",
+        "authority": "Ministry of Rural Development"
+      },
+      {
+        "name": "GatiShakti",
+        "url": "https://bharatmaps.gov.in/",
+        "authority": "DPIIT"
+      },
+      {
+        "name": "ramSeraph/indian_transport",
+        "url": "https://github.com/ramSeraph/indian_transport",
+        "authority": "ramSeraph (aggregated from government sources)"
+      }
+    ],
+    "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/infrastructure/pmgsy-roads/metadata.json",
+    "files": [
+      {
+        "id": "0",
+        "layer": "Bridges -- MoRD",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "geojsonl.7z",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/GatiShakti_MORD_Bridges.geojsonl.7z",
+        "size": "43 KB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "1",
+        "layer": "Bridges -- MoRD",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "parquet",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/GatiShakti_MORD_Bridges.parquet",
+        "size": "65 KB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "2",
+        "layer": "Bridges -- MoRD",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "pmtiles",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/GatiShakti_MORD_Bridges.pmtiles",
+        "size": "378 KB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "3",
+        "layer": "Bridges -- PMGSY",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "geojsonl.7z",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/GatiShakti_PMGSY_Bridges.geojsonl.7z",
+        "size": "78 KB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "4",
+        "layer": "Bridges -- PMGSY",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "parquet",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/GatiShakti_PMGSY_Bridges.parquet",
+        "size": "128 KB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "5",
+        "layer": "Bridges -- PMGSY",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "pmtiles",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/GatiShakti_PMGSY_Bridges.pmtiles",
+        "size": "231 KB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "6",
+        "layer": "Existing road network",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "geojsonl.7z",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads.geojsonl.7z",
+        "size": "549.1 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "7",
+        "layer": "Existing road network",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "parquet",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads.parquet",
+        "size": "1.2 GB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "8",
+        "layer": "Existing road network",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "pmtiles",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads.pmtiles",
+        "size": "393.5 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "9",
+        "layer": "Candidate roads",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "geojsonl.7z",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_candidates.geojsonl.7z",
+        "size": "177.2 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "10",
+        "layer": "Candidate roads",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "parquet",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_candidates.parquet",
+        "size": "349.1 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "11",
+        "layer": "Candidate roads",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "pmtiles",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_candidates.pmtiles",
+        "size": "115.3 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "12",
+        "layer": "Proposed roads -- Phase I",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "geojsonl.7z",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_i.geojsonl.7z",
+        "size": "146.2 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "13",
+        "layer": "Proposed roads -- Phase I",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "parquet",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_i.parquet",
+        "size": "321.7 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "14",
+        "layer": "Proposed roads -- Phase I",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "pmtiles",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_i.pmtiles",
+        "size": "111.6 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "15",
+        "layer": "Proposed roads -- Phase II",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "geojsonl.7z",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_ii.geojsonl.7z",
+        "size": "8.2 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "16",
+        "layer": "Proposed roads -- Phase II",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "parquet",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_ii.parquet",
+        "size": "17.6 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "17",
+        "layer": "Proposed roads -- Phase II",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "pmtiles",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_ii.pmtiles",
+        "size": "9.1 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "18",
+        "layer": "Proposed roads -- Phase III",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "geojsonl.7z",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_iii.geojsonl.7z",
+        "size": "19.9 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "19",
+        "layer": "Proposed roads -- Phase III",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "parquet",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_iii.parquet",
+        "size": "42.9 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "20",
+        "layer": "Proposed roads -- Phase III",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "pmtiles",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_iii.pmtiles",
+        "size": "26.3 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "21",
+        "layer": "Proposed roads -- RCPLWEA",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "geojsonl.7z",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_rcplwea.geojsonl.7z",
+        "size": "1.2 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "22",
+        "layer": "Proposed roads -- RCPLWEA",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "parquet",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_rcplwea.parquet",
+        "size": "2.6 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      },
+      {
+        "id": "23",
+        "layer": "Proposed roads -- RCPLWEA",
+        "region": "India",
+        "edition": "Source date unverified",
+        "format": "pmtiles",
+        "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_rcplwea.pmtiles",
+        "size": "1.3 MB",
+        "note": "Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers."
+      }
+    ]
+  }
+]

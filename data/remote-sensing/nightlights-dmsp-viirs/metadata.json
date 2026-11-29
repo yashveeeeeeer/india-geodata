@@ -2,7 +2,7 @@
   "name": "nightlights-dmsp-viirs",
   "title": "District harmonized nightlights, earlier release (1992–2025)",
   "description": "Earlier district panel with Li DMSP-like and Chen VIIRS-like series. The current audited panels add AC and parliamentary geographies.",
-  "category": "remote-sensing",
+  "category": "nightlights",
   "level": "district",
   "coverage": {
     "spatial": "India: 640 Census district codes plus unassigned code 0",
@@ -137,5 +137,6 @@
   ],
   "last_updated": "2026-10-20",
   "build_script": "scripts/build-nightlights-dmsp-viirs.py",
-  "guide_url": "/nightlights/"
+  "guide_url": "/nightlights/#earlier-district-harmonized",
+  "guide_label": "Earlier release & download"
 }

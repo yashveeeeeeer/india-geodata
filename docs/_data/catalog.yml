@@ -25,7 +25,7 @@
     authority: ISRO/NRSC
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: 4
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -94,7 +94,7 @@
     authority: DataMeet Community
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: 0
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
@@ -169,7 +169,7 @@
     authority: DataMeet Community
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Census 2001 and 2011; other source editions vary"
     admin_level: 2
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -239,6 +239,8 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/districts/census-2011/2011_Dist.shx
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/districts
+  guide_url: "/downloads/#admin-districts"
+  guide_label: "Choose boundary year & download"
 - name: admin-divisions
   title: Revenue Divisions
   description: Revenue division boundaries used in some states as an intermediate
@@ -258,7 +260,7 @@
     authority: DataMeet Community
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: 2
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
@@ -369,7 +371,7 @@
     authority: Ministry of Drinking Water and Sanitation
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: 7
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -546,7 +548,7 @@
     authority: Ministry of Panchayati Raj
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: 5
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -627,7 +629,7 @@
     authority: DataMeet Community
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: 1
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -681,7 +683,7 @@
     authority: Survey of India
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: 3
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -743,7 +745,7 @@
     authority: ISRO/NRSC
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: 6
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -1992,7 +1994,7 @@
   storage: repo
   release_tag: null
   url: data/air-quality
-  last_updated: "2026-09-21"
+  last_updated: "2026-11-29"
   sources:
   - name: Continuous Ambient Air Quality Monitoring network
     url: https://airquality.cpcb.gov.in/
@@ -2038,7 +2040,7 @@
     authority: National Informatics Centre
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -2813,8 +2815,8 @@
   storage: repo
   release_tag: null
   url: data/environment/mining
-  guide_url: /mining/
-  guide_label: Download mining footprints
+  guide_url: "/mining/#imagery-footprints"
+  guide_label: "Imagery footprints & downloads"
   dataset_kind: imagery-based-mining-land-footprints
   geographic_status: Original source country selection; no boundary clipping
   sources:
@@ -3092,7 +3094,7 @@
     data for 500,000+ Indian villages and 8,000+ towns, spanning 25 years. Includes
     census demographics, economic census, nighttime lights, forest cover, elections,
     and open boundary polygons.
-  category: external
+  category: "census"
   level: village
   formats:
   - csv
@@ -4014,6 +4016,8 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_rcplwea.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/pmgsy-roads
+  guide_url: "/downloads/#infra-pmgsy-roads"
+  guide_label: "Choose road layer & format"
 - name: infra-railways
   title: Indian Railways
   description: Comprehensive Indian railway data -- track lines, stations, level crossings,
@@ -4259,8 +4263,7 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/railways
 - name: infra-rural-roads
   title: Rural Roads (PMGSY)
-  description: Rural road network lines and habitation point data from the PMGSY/GeoSadak
-    program covering 29 states with road type, surface, and connectivity attributes.
+  description: "PMGSY road networks for 24 states and union territories. Separate block boundaries, facilities, habitations and road proposals cover 29 states and union territories. Choose a layer to see its coverage."
   category: infrastructure
   level: rural-roads
   formats:
@@ -4277,7 +4280,7 @@
     authority: Ministry of Rural Development
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: null
   license_url: https://data.gov.in/government-open-data-license-india
   files:
@@ -4982,6 +4985,8 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/WestBengal.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/rural-roads-large
+  guide_url: "/downloads/#infra-rural-roads"
+  guide_label: "Choose layer & state"
 - name: infra-soi-roads
   title: SOI Roads and Transport Structures
   description: Road network and transport infrastructure from Survey of India topographic
@@ -5312,7 +5317,7 @@
     authority: Various State Police Departments
   coverage:
     spatial: India (select states)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -5383,7 +5388,7 @@
     authority: Department of Posts
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -5457,7 +5462,7 @@
   title: Nightlights by district, AC and PC
   description: Original and harmonized nightlights by boundary version, plus monthly
     and partial-year VIIRS for January-October 2026.
-  category: remote-sensing
+  category: "nightlights"
   level: district, AC, PC
   formats:
   - csv
@@ -7803,7 +7808,7 @@
   title: District harmonized nightlights, earlier release (1992–2025)
   description: Earlier district panel with Li DMSP-like and Chen VIIRS-like series.
     The current audited panels add AC and parliamentary geographies.
-  category: remote-sensing
+  category: "nightlights"
   level: district
   formats:
   - csv
@@ -7812,7 +7817,7 @@
   release_tag: null
   url: data/remote-sensing/nightlights-dmsp-viirs
   last_updated: "2026-10-20"
-  guide_url: /nightlights/
+  guide_url: "/nightlights/#earlier-district-harmonized"
   sources:
   - name: Harmonization of DMSP and VIIRS nighttime light data, 1992-2024 (Li, Zhou,
       Zhao & Zhao 2020, v10)
@@ -7839,12 +7844,13 @@
     description: 'Earlier panel: 21,794 rows, including unassigned code 0; two harmonized
       series'
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/remote-sensing/nightlights-dmsp-viirs/nightlights_dmsp_viirs_district_panel.csv
+  guide_label: "Earlier release & download"
 - name: nightlights-viirs
-  title: District-Level Nighttime Lights (VIIRS)
+  title: "District VIIRS nightlights, earlier release (2012–2024)"
   description: Annual district-level nighttime light statistics for 641 Indian districts
     (2012-2024), derived from NOAA VIIRS DNB satellite imagery. Includes mean, median,
     sum, min, max, standard deviation, and log-transformed radiance values.
-  category: remote-sensing
+  category: "nightlights"
   level: district
   formats:
   - csv
@@ -7968,7 +7974,7 @@
   description: 1 km resolution gridded population density for India (2020) from WorldPop
     -- modeled from Census 2011 data and remotely-sensed landcover using random forest-based
     dasymetric redistribution. Values represent people per square kilometre.
-  category: remote-sensing
+  category: "census"
   level: population-density
   formats:
   - geotiff
@@ -8000,7 +8006,7 @@
     from ISRO's Oceansat-2 OCM sensor at 1 km resolution (fortnightly, 2011-2021).
     Useful for vegetation health monitoring, agricultural drought assessment, and
     land cover change analysis.
-  category: remote-sensing
+  category: "environment"
   level: ndvi
   formats:
   - GeoTIFF
@@ -8023,7 +8029,7 @@
   title: Survey of India Reference Data
   description: Survey of India topographic index maps, outline maps, and administrative
     reference boundaries -- the authoritative cartographic source for India.
-  category: survey-of-india
+  category: "reference"
   level: reference
   formats:
   - shapefile
@@ -8042,7 +8048,7 @@
     authority: DataMeet Community
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: null
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
@@ -9323,7 +9329,7 @@
     authority: Ministry of Housing and Urban Affairs
   coverage:
     spatial: India (select cities)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -9589,7 +9595,7 @@
     authority: DataMeet Community
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: null
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
@@ -10442,7 +10448,7 @@
     authority: Ministry of Housing and Urban Affairs
   coverage:
     spatial: India (select cities)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -10714,7 +10720,7 @@
     authority: Esri
   coverage:
     spatial: India (national)
-    temporal: '2024'
+    temporal: "Source reference dates unverified; see individual files"
     admin_level: null
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
@@ -12081,3 +12087,86 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/water/wetlands/NCOG_SOI_Swamps.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/water/wetlands
+- name: env-ugi-mining-leases-blocks
+  title: PM GatiShakti mining leases and blocks
+  description: "39,675 source polygons: 2,575 major leases, 36,864 minor leases
+    and 236 auctioned/reserved blocks. Source IDs and coordinates retained;
+    contact fields omitted. Source reuse terms unverified."
+  category: environment
+  level: mining
+  coverage:
+    spatial: Complete against the three observed portal inventories, not every
+      real-world Indian lease.
+    temporal: Retrieved 29 November 2026; source update and validity dates unknown
+  sources:
+    - name: PM GatiShakti Public / UGI, Ministry of Mines layers
+      url: https://ugi.pmgatishakti.gov.in/
+      authority: Ministry of Mines / PM GatiShakti Public / UGI
+  terms_summary: Source redistribution terms unverified; no open license is
+    claimed. UGI data is not covered by the website CC BY 4.0 license or the
+    separate Maus CC BY-SA 4.0 license.
+  formats:
+    - gpkg
+    - geojson
+    - zip
+  coordinate_system: EPSG:4326 for major/minor. Auction EPSG:4326 is a working
+    assignment only; separate undefined-CRS copy included.
+  storage: repo
+  guide_url: /mining/
+  guide_label: Mining map and downloads
+  dataset_kind: source-concessions-and-auction-blocks
+  checked_on: 2026-11-29
+  metadata_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/environment/mining/ugi/metadata.json
+  limitations:
+    - Not current operating mine footprints or evidence of present legal
+      validity.
+    - 46 invalid source geometries retained. Positional review flags unresolved.
+    - Auction source datum unknown. Area units not universally verified.
+    - Source redistribution terms unverified; no open license is claimed. UGI
+      data is not covered by the website CC BY 4.0 license or the separate Maus
+      CC BY-SA 4.0 license.
+  files:
+    - name: auctioned_reserved_mineral_blocks.geojson
+      format: geojson
+      size: 0.4 MB
+      storage: repo
+      download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/auctioned_reserved_mineral_blocks.geojson
+    - name: auctioned_reserved_mineral_blocks_by_district.zip
+      format: zip
+      size: 0.2 MB
+      storage: repo
+      download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/auctioned_reserved_mineral_blocks_by_district.zip
+    - name: auctioned_reserved_mineral_blocks_native_crs.gpkg
+      format: gpkg
+      size: 0.3 MB
+      storage: repo
+      download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/auctioned_reserved_mineral_blocks_native_crs.gpkg
+    - name: india_ugi_mining_layers_2026-11-29.gpkg
+      format: gpkg
+      size: 17.0 MB
+      storage: repo
+      download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/india_ugi_mining_layers_2026-11-29.gpkg
+    - name: major_lease_concessions.geojson
+      format: geojson
+      size: 8.5 MB
+      storage: repo
+      download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/major_lease_concessions.geojson
+    - name: major_lease_concessions_by_district.zip
+      format: zip
+      size: 3.1 MB
+      storage: repo
+      download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/major_lease_concessions_by_district.zip
+    - name: minor_lease_concessions.geojson
+      format: geojson
+      size: 22.0 MB
+      storage: repo
+      download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/minor_lease_concessions.geojson
+    - name: minor_lease_concessions_by_district.zip
+      format: zip
+      size: 5.3 MB
+      storage: repo
+      download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/ugi/minor_lease_concessions_by_district.zip
+  url: data/environment/mining/ugi
+  license_id: Terms unverified
+  license_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/environment/mining/ugi/README.md#terms
+  release_tag: null

@@ -9,59 +9,19 @@ permalink: /projects/
   <h1>Tools and downloads</h1>
   <p class="projects-intro">Make a map, explore the data, or choose a version to download.</p>
 
-  <a class="project-card" href="{{ site.baseurl }}/maps/">
-    <h2>India Map Maker</h2>
-    <p>Paste or upload values, colour a map, and export it.</p>
-  </a>
-
-  <a class="project-card" href="{{ site.baseurl }}/projects/air-quality/">
-    <h2>India Air Quality</h2>
-    <p>Hourly readings from every station in CPCB's monitoring network, mapped and charted by state, district and city.</p>
-    {%- assign aq = site.data.air_quality -%}
-    {%- if aq -%}
+  {% for tool in site.data.tools %}
+  <a class="project-card" href="{{ tool.url | relative_url }}">
+    <h2>{{ tool.title | escape }}</h2>
+    <p>{{ tool.description | escape }}</p>
+    {% if tool.id == "air" %}{% assign aq = site.data.air_quality %}{% if aq %}
     <div class="project-stats">
       <div class="project-stat"><b>{{ aq.pollutants }}</b><i>Pollutants</i></div>
       <div class="project-stat"><b>{{ aq.stations }}</b><i>Stations</i></div>
       <div class="project-stat"><b>{{ aq.cities }}</b><i>Cities</i></div>
       <div class="project-stat"><b>{{ aq.from | slice: 0, 4 }}&ndash;{{ aq.to | slice: 0, 4 }}</b><i>Record</i></div>
-      <div class="project-stat" title="Days with a full network of 25 or more stations reporting. The rest are the thin early years and a 2025 source gap."><b>{{ aq.covered }}%</b><i>Well covered</i></div>
+      <div class="project-stat" title="Days with at least 25 stations reporting. Coverage varies by pollutant and period."><b>{{ aq.covered }}%</b><i>Well covered</i></div>
     </div>
-    {%- endif -%}
+    {% endif %}{% endif %}
   </a>
-
-  <a class="project-card" href="{{ site.baseurl }}/nightlights/">
-    <h2>Nightlights by boundary</h2>
-    <p>Choose a district or constituency edition, satellite product, and file format.</p>
-  </a>
-
-  <a class="project-card" href="{{ site.baseurl }}/projects/district-to-ac/">
-    <h2>District totals to Assembly Constituencies</h2>
-    <p>An area crosswalk, code and a short methods note for estimating AC totals from district data.</p>
-  </a>
-
-  <a class="project-card" href="{{ site.baseurl }}/electoral/">
-    <h2>Electoral boundaries</h2>
-    <p>Choose an Assembly or Parliamentary boundary version, with its source and coverage limits.</p>
-  </a>
-
-  <a class="project-card" href="{{ site.baseurl }}/electoral/results/">
-    <h2>Election results and votes</h2>
-    <p>Download recent and historical results, polling-station votes, and available GIS files.</p>
-  </a>
-
-  <a class="project-card" href="{{ site.baseurl }}/polygons/">
-    <h2>Land use and healthcare</h2>
-    <p>Choose dated land-use, park and healthcare files in CSV or GIS formats.</p>
-  </a>
-
-  <a class="project-card" href="{{ site.baseurl }}/earth-science/">
-    <h2>Glaciers and earthquakes</h2>
-    <p>Choose dated glacier boundaries or earthquake locations, with source notes.</p>
-  </a>
-
-  <a class="project-card" href="{{ site.baseurl }}/projects/delhi-transit/">
-    <h2>Delhi bus and metro GIS</h2>
-    <p>Download stops, stations and supplied route lines in GeoPackage or GeoJSON, plus the original GTFS feeds.</p>
-  </a>
-
+  {% endfor %}
 </div>

@@ -1,16 +1,9 @@
 (function () {
   'use strict';
 
-  var searchBox     = document.getElementById('searchBox');
-  var resultCount   = document.getElementById('resultCount');
-  var noResults     = document.getElementById('noResults');
   var categorySelect = document.getElementById('categorySelect');
-  var pills         = document.querySelectorAll('.pill[data-category]');
-  var groups        = document.querySelectorAll('.category-group');
-  var cards         = document.querySelectorAll('.dataset-card');
-  var totalDatasets = cards.length;
-  var activeCategory = 'all';
-  var debounceTimer  = null;
+  var cards = document.querySelectorAll('.dataset-card');
+  var reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // =========================================================================
   //  Resumable Download Manager
@@ -177,85 +170,60 @@
     }
   });
 
-  // --- Category pill click ---
-  function selectCategory(category) {
-    activeCategory = category;
-    updateCategoryButtons();
-    applyFilters();
-    history.replaceState(null, '', activeCategory === 'all' ? window.location.pathname : '#' + activeCategory);
-  }
-
-  pills.forEach(function (pill) {
-    pill.addEventListener('click', function () {
-      selectCategory(pill.dataset.category);
+  // --- Category navigation ---
+  document.querySelectorAll('.category-group').forEach(function (group) {
+    var heading = group.querySelector('.category-heading');
+    var content = group.querySelector('.category-content');
+    content.inert = !group.open;
+    heading.addEventListener('click', function () {
+      // Closed content must leave the tab order while its animation finishes.
+      content.inert = group.open;
+    });
+    group.addEventListener('toggle', function () {
+      content.inert = !group.open;
+      if (!group.open && categorySelect && categorySelect.value === group.id) categorySelect.value = '';
     });
   });
+
+  function revealCategory(group) {
+    // A jump reveals the whole section before measuring the scroll destination.
+    // Ordinary summary clicks use the native details transition.
+    group.classList.add('category-jump');
+    group.open = true;
+    group.querySelector('.category-content').inert = false;
+    if (categorySelect) categorySelect.value = group.id;
+    group.getBoundingClientRect();
+    requestAnimationFrame(function () { group.classList.remove('category-jump'); });
+  }
+
+  function jumpToCategory(category) {
+    var group = document.getElementById(category);
+    if (!group || !group.classList.contains('category-group')) return;
+    revealCategory(group);
+    var heading = group.querySelector('.category-heading');
+    heading.focus({ preventScroll: true });
+    group.scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth', block: 'start' });
+    history.replaceState(null, '', '#' + group.id);
+  }
+
   if (categorySelect) {
-    categorySelect.addEventListener('change', function () { selectCategory(categorySelect.value); });
-  }
-
-  // --- Search ---
-  if (searchBox) {
-    searchBox.addEventListener('input', function () {
-      clearTimeout(debounceTimer);
-      debounceTimer = setTimeout(applyFilters, 200);
-    });
-  }
-
-  // --- Combined filter ---
-  function updateCategoryButtons() {
-    if (categorySelect) categorySelect.value = activeCategory;
-    pills.forEach(function (pill) {
-      var selected = pill.dataset.category === activeCategory;
-      pill.classList.toggle('active', selected);
-      pill.setAttribute('aria-pressed', String(selected));
-    });
-  }
-
-  function applyFilters() {
-    var query = searchBox ? searchBox.value.trim().toLowerCase() : '';
-    var visible = 0;
-    var visibleGroupCats = {};
-
-    cards.forEach(function (card) {
-      var cat = card.dataset.category;
-      var matchesCat = activeCategory === 'all' || cat === activeCategory;
-      var name = (card.dataset.name || '');
-      var desc = (card.dataset.description || '');
-      var matchesSearch = !query || name.indexOf(query) !== -1 || desc.indexOf(query) !== -1;
-
-      if (matchesCat && matchesSearch) {
-        card.style.display = '';
-        visible++;
-        visibleGroupCats[cat] = true;
-      } else {
-        card.style.display = 'none';
-      }
-    });
-
-    groups.forEach(function (group) {
-      var cat = group.dataset.group;
-      group.style.display = visibleGroupCats[cat] ? '' : 'none';
-    });
-
-    if (resultCount) {
-      resultCount.textContent = 'Showing ' + visible + ' of ' + totalDatasets + ' datasets';
-    }
-    if (noResults) noResults.hidden = visible !== 0;
+    categorySelect.addEventListener('change', function () { jumpToCategory(categorySelect.value); });
   }
 
   function setExpanded(card, expanded) {
     var files = card.querySelector('.dataset-files');
     if (!expanded && files.contains(document.activeElement)) {
-      card.querySelector('.expand-toggle').focus();
+      card.querySelector('.expand-card-btn').focus();
     }
     files.hidden = !expanded;
     card.classList.toggle('expanded', expanded);
-    card.querySelectorAll('.expand-toggle, .expand-card-btn').forEach(function (control) {
+    card.querySelectorAll('.expand-card-btn').forEach(function (control) {
       control.setAttribute('aria-expanded', String(expanded));
     });
     var btn = card.querySelector('.expand-card-btn');
-    if (btn) btn.textContent = expanded ? 'Download ▴' : 'Download ▾';
+    if (btn) {
+      btn.setAttribute('aria-label', (expanded ? 'Close downloads for ' : 'Downloads for ') + card.querySelector('.dataset-title').textContent);
+    }
   }
 
   function collapseAllExcept(keepCard) {
@@ -275,54 +243,27 @@
         var opening = !card.classList.contains('expanded');
         collapseAllExcept(card);
         setExpanded(card, opening);
-        if (opening) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        if (opening) card.scrollIntoView({ behavior: reducedMotion.matches ? 'instant' : 'smooth', block: 'nearest' });
       }
-      return;
-    }
-
-    var header = e.target.closest('.dataset-header');
-    var toggle = e.target.closest('.expand-toggle');
-    if (!header && !toggle) return;
-
-    if (e.target.closest('.dataset-actions') || e.target.closest('a')) return;
-
-    var card = (header || toggle).closest('.dataset-card');
-    if (card) {
-      var opening = !card.classList.contains('expanded');
-      collapseAllExcept(card);
-      setExpanded(card, opening);
-      if (opening) card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
   });
 
   // --- Hash routing ---
-  // #<category> filters the list; #<dataset name> opens that one card, so a
-  // single dataset can be shared as a link.
+  // Category links open that section. Dataset links also reveal its downloads.
   function handleHash() {
-    var hash = window.location.hash.replace('#', '').trim();
-    if (hash) {
-      var matchingPill = document.querySelector('.pill[data-category="' + hash + '"]');
-      if (matchingPill) {
-        activeCategory = hash;
-        updateCategoryButtons();
-        applyFilters();
-        return;
-      }
-      var card = document.getElementById(hash);
-      if (card && card.classList.contains('dataset-card')) {
-        activeCategory = card.dataset.category;
-        if (searchBox) searchBox.value = '';
-        updateCategoryButtons();
-        applyFilters();
-        collapseAllExcept(card);
-        setExpanded(card, true);
-        card.scrollIntoView({ block: 'start' });
-        return;
-      }
+    var target = document.getElementById(window.location.hash.slice(1));
+    if (target && target.dataset.categoryTarget) target = document.getElementById(target.dataset.categoryTarget);
+    if (target && target.classList.contains('category-group')) {
+      revealCategory(target);
+      target.scrollIntoView({ behavior: 'instant', block: 'start' });
+    } else if (target && target.classList.contains('dataset-card')) {
+      revealCategory(target.closest('.category-group'));
+      collapseAllExcept(target);
+      setExpanded(target, true);
+      target.scrollIntoView({ behavior: 'instant', block: 'start' });
+    } else if (categorySelect) {
+      categorySelect.value = '';
     }
-    activeCategory = 'all';
-    updateCategoryButtons();
-    applyFilters();
   }
 
   handleHash();

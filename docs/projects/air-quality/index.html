@@ -60,7 +60,7 @@ permalink: /projects/air-quality/
       </div>
       <nav class="aq-crumb" id="aqCrumb" aria-label="Breadcrumb"></nav>
       <div class="aq-map" id="aqMap"></div>
-      <p class="aq-hint" id="aqHint">Click to zoom &middot; space + scroll</p>
+      <p class="aq-hint" id="aqHint">Select a place to zoom</p>
       <div class="aq-scale" id="aqScale"></div>
     </div>
 
@@ -105,6 +105,13 @@ permalink: /projects/air-quality/
     <span class="aq-when" id="aqWhen"></span>
     <span class="aq-stamp" id="aqStamp"></span>
   </div>
+
+  <details class="aq-note">
+    <summary>How values are grouped</summary>
+    <p>Monitors are averaged within each city. State and district averages give each reporting city equal weight; they do not measure population-weighted exposure. Missing readings are excluded.</p>
+    <p>Maps and downloads use the same reviewed station assignments. Aya Nagar uses its publisher's Delhi label because the simplified border places it in Haryana. Its district stays unassigned until verified; coordinates and readings are unchanged.</p>
+    <p>Downloads include a separate monitor count for every pollutant, and city counts for state averages. Concentrations are in µg/m³, except CO in mg/m³.</p>
+  </details>
 
   <div class="aq-actions">
     <button class="aq-btn" id="aqChartBtn" type="button" aria-expanded="false">Period Line Chart</button>
@@ -160,6 +167,7 @@ permalink: /projects/air-quality/
       </div>
     </div>
 
+    <p class="aq-note">Each pollutant has its own contributing monitor count. State averages also include the number of reporting cities.</p>
     <div class="aq-dl-actions">
       <button class="aq-btn" id="aqDlCancel" type="button">Cancel</button>
       <button class="aq-btn aq-btn-primary" id="aqDlGo" type="button">
@@ -173,4 +181,5 @@ permalink: /projects/air-quality/
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" integrity="sha384-9dCJK6nh7skY14HrcvlLYlFga9/MehJjL9ONWRflmiXNRuf8p2jiF4Y5PR881PTq" crossorigin="anonymous"></script>
+<script src="{{ site.baseurl }}/assets/js/aq-data.js?v=1"></script>
 <script src="{{ site.baseurl }}/assets/js/aq.js?v={{ site.time | date: '%s' }}"></script>

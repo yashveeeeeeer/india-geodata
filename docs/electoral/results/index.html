@@ -50,7 +50,7 @@ description: "Download Indian election results from ECI, in-rolls, TCPD, SAGE an
           {% assign other_files = collection.files | where_exp: "file", "file.format != 'csv'" | where_exp: "file", "file.format != 'csv.gz'" | where_exp: "file", "file.download_kind != 'GIS data'" %}
           {% assign download_files = csv_files | concat: gis_files | concat: other_files %}
           <tbody>{% for file in download_files %}
-            <tr><td>{{ file.label | escape }}<small>{{ file.coverage_note | split: "." | first | escape }}</small></td><td>{{ file.row_count | default: "n/a" }}</td><td><a href="{{ file.download_url | escape }}">Download {{ file.format | upcase | escape }}</a><small>{{ file.size | escape }}</small></td></tr>
+            <tr><td>{{ file.label | escape }}<small>{{ file.coverage_note | escape }}</small></td><td>{{ file.row_count | default: "n/a" }}</td><td><a href="{{ file.download_url | escape }}">Download {{ file.format | upcase | escape }}</a><small>{{ file.size | escape }}</small></td></tr>
           {% endfor %}</tbody>
         </table>
       </div>

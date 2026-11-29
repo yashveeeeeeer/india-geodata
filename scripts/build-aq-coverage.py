@@ -156,6 +156,24 @@ def report(kind, pts, placed, states, slack_km):
     return real
 
 
+def reconcile_borders(pts, units, states, slack_km):
+    """Use the publisher's state for accepted border cases; do not guess a district.
+
+    Coordinates and geometric coverage stay unchanged. Large disagreements still
+    fail the validation above. Store the spatial assignment for review.
+    """
+    _, borderline, _ = disagreements(pts, {k: v['state'] for k, v in units.items()}, states, slack_km)
+    fid_of = {fold(n): str(f) for f, n in zip(states['fid'], states['name'])}
+    for sid, label, said, found, km in borderline:
+        key = fold(said)
+        u = units[sid]
+        u['spatial_state'] = u['state']
+        u['spatial_district'] = u['district']
+        u['state'] = fid_of[STATE_ALIAS.get(key, key)]
+        u['district'] = None
+        u['assignment_note'] = 'Publisher state used within border tolerance; district unassigned pending verification.'
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--radius", type=float, default=50.0, help="km a monitor is taken to inform")
@@ -227,8 +245,6 @@ def main():
             "district": None if pd.isna(div) else str(div),
             "city": city_id_by_key.get(city_of.get(sid, ""), None),
         }
-    dplaced = sum(1 for v in station_unit.values() if v["district"])
-    print(f"  {dplaced} of {len(stations)} monitors placed in a district")
 
     # Nothing downstream can tell that a city's readings are being added to the
     # wrong state, so this is the last place to catch it.
@@ -241,22 +257,30 @@ def main():
                  "correct the coordinates in build-aq-stations.py, or raise "
                  "--border-slack if the border really did move")
 
-    # city counts per unit, so the page can say how many cities back a number
+    reconcile_borders(cpts, city_unit, states, args.border_slack)
+    reconcile_borders(spts, station_unit, states, args.border_slack)
+    dplaced = sum(1 for v in station_unit.values() if v['district'])
+    print(f"  {dplaced} of {len(stations)} monitors assigned to a district")
+
+    # Counts follow the reviewed assignments used by the maps and downloads.
     for unit_key, table in (("state", st_cov), ("district", di_cov)):
         seen = {}
         for v in table.values():
             v["cities"] = 0
+            v["stations"] = 0
         for sid, u in station_unit.items():
             k, c = u[unit_key], u["city"]
             if k and c and k in table:
                 seen.setdefault(k, set()).add(c)
+            if k and k in table:
+                table[k]['stations'] += 1
         for k, cs in seen.items():
             table[k]["cities"] = len(cs)
 
     payload = {
         "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "radius_km": args.radius,
-        "note": "cover = share of the unit's area within radius_km of any monitor",
+        "note": "cover = share of the unit's area within radius_km of any monitor; station counts follow reviewed assignments. Near-border conflicts use the publisher state and leave the district unassigned.",
         "states": st_cov,
         "districts": di_cov,
         "cityUnit": city_unit,
