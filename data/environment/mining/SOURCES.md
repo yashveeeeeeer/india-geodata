@@ -1,6 +1,44 @@
 # Official mining layers: source assessment
 
-Checked on 29 November 2026. The [public PM GatiShakti portal](https://ugi.pmgatishakti.gov.in/) returned HTTP 403 in this review. Its live mining layer, schema, current geometry coverage, update date, download facility and redistribution terms could not be inspected. This is an access limitation of this review, not a claim that authorized users cannot use the portal.
+Checked on 29 November 2026. The [PM GatiShakti Public / UGI portal](https://ugi.pmgatishakti.gov.in/) works in a normal browser with authorized sign-in. The earlier HTTP 403 came from automated public-page requests and did not establish that the portal was unavailable. The live mining catalogue and a major-lease feature have now been inspected.
+
+## Verified live layers
+
+Open **Visualization Map**, then **Layers > Add Dataset**. Search **lease** in the catalogue. The Ministry Of Mines supplies these three records:
+
+| Exact catalogue label | Displayed total records |
+| --- | ---: |
+| Existing major lease concession | 2,575 |
+| Existing minor lease concession | 36,864 |
+| Auctioned /Reserved mineral blocks | 236 |
+
+These are catalogue counts observed on the check date, not an independently downloaded national inventory. For the major-lease layer, **Details** shows EPSG:4326, quarterly update frequency and security classification **Public**. Created-on and temporal-extent fields are blank. The displayed bounds are west 68.5789, south 8.1799, east 93.5932 and north 34.088 degrees. Usage License, Data Sharing Policy, data source, lineage, accuracy and completeness fields are blank. A quarterly frequency does not establish the last actual update.
+
+The major-lease **Query Builder** exposes `mine_code`, `mineral_na`, `end_use`, `mode_of_gr`, `mine_name`, `state`, `district`, `ibm_regist`, `method_of_`, `region`, `psu_privat`, `name_of_as` and `ministry_o`. A live feature popup also exposes lease area, concession type, location and other attributes, including fields labelled `D1920 2223` and `CS 2223`. No unit or authoritative definition for those two fields was shown. A period in a field label is not a dataset update date. No current operating-status field was verified.
+
+To inspect an individual lease, use **Toolbox > Query Builder**, select the major-lease layer, choose a field, operator and an offered value, then Submit. Collapse the toolbox to see the selected geometry and click it for attributes. **Toolbox > Extraction** also accepts a state, district and selected layer; an Odisha / Kendujhar query completed and rendered features. No national vector-download control was found in the inspected catalogue, feature popup, Query Builder or Extraction interfaces. This is a result of this inspection, not a claim about every account or portal function.
+
+The [23 October 2025 CHEMEXCIL circular](https://chemexcil.in/circulars/launch-of-pm-gatishakti-public-through-unified-geospatial-interface--ugi-:-regarding/6523/5b99d71451487b68f29c983a18df0503.html) describes self-registration, two-factor authentication and an NDA. Its [attached concept note](https://chemexcil.in/uploads/files/Concept_Note_on_mechanism_of_sharing_data_analytics_reports_with_private_entities_%282%29.docx) was downloaded and read: it describes PDF analytical reports and KML of the planned project. That does not establish export of all underlying lease polygons or permission to mirror them publicly. Public security classification is not, by itself, a redistribution license.
+
+## Downloadable community archives checked
+
+Actual GeoParquet assets from the [Indian Land Features mining release](https://github.com/ramSeraph/indian_land_features/releases/tag/mining) were downloaded and opened. The release assets were uploaded on 10 March 2026; that is an archive upload date, not the original data date.
+
+| Asset | Features and geometry | Integrity and limitations |
+| --- | --- | --- |
+| [NGDR_Major_Mining_Leases_2022.parquet](https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Major_Mining_Leases_2022.parquet) | 2,578; 2,346 Polygon and 232 MultiPolygon; OGC:CRS84 | 3,132,568 bytes; 26 invalid geometries; 5 duplicate geometries; unique `gid`; no null or empty geometry |
+| [NCOG_Major_Mining_Leases.parquet](https://github.com/ramSeraph/indian_land_features/releases/download/mining/NCOG_Major_Mining_Leases.parquet) | 3,346 MultiPolygon; OGC:CRS84 | 3,722,385 bytes; 22 invalid geometries; 1 duplicate geometry; unique `gid`; no null or empty geometry |
+
+SHA-256, matching the release asset digests:
+
+```text
+25f9f8926af2814edda91787088b8a0ee3ac55967a21623bab68c39add12656d  NGDR_Major_Mining_Leases_2022.parquet
+180c7623430ba7080970035358d3110348364c133d44c9b9faa559cb846835ac  NCOG_Major_Mining_Leases.parquet
+```
+
+The NGDR archive bounds match the displayed UGI bounds after rounding. A named-mine check matched its mine code, name and lease-area value to the live UGI popup. However, its 2,578 features differ from the live catalogue's 2,575, and the live popup has additional period-specific fields. These checks support related provenance, **not exact equivalence**. Neither archive is presented here as a current UGI export. Original geometry was not repaired or replaced. Source area fields are retained as supplied; their units were not established from the inspected archive metadata.
+
+The [community license note](https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md) dedicates the compiler's rights under CC0 and requests attribution to DataMeet and original government sources. It does not independently establish all underlying government rights or UGI redistribution permission. These archives are linked for source evaluation, not mirrored or relicensed by this repository. They also contain contact fields that are unnecessary for route screening.
 
 ## What official publications establish
 
@@ -23,4 +61,4 @@ Mineral resources, deposits and occurrences are separate evidence of geology. Th
 
 The [India Maus v2 selection](README.md) is an openly licensed, imagery-based 2019 mining land footprint product. It is a separate product from the government concessions and auction-block layers. The full upstream file and actual India records were downloaded and validated; the public data license is CC BY-SA 4.0.
 
-The exact GatiShakti request remains unresolved and is tracked in [issue #85](https://github.com/yashveeeeeeer/india-geodata/issues/85). Completing it needs the specific layer label/publisher and its dated schema/coverage from authorized access, an actual permitted export, and source-specific terms allowing public hosting. No sign-in was bypassed, authenticated endpoint guessed, or provider contacted. No exact-layer geometry is published without that evidence.
+The live layer identification and access path are now verified. The remaining exact-layer gap is tracked in [issue #85](https://github.com/yashveeeeeeer/india-geodata/issues/85): a provider-supported national vector export, its actual update date and complete schema/units, feature-level validation, and source-specific terms allowing public hosting. No sign-in was bypassed, authenticated endpoint guessed, or provider contacted. No exact-layer geometry is published without that evidence.
