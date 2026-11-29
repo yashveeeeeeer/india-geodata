@@ -1,0 +1,252 @@
+{
+  "code_sha256": "ea5993fda7d901395a079d05b95ca3f874e65b6cdd9457e377660f0ea0c7a692",
+  "index_sha256": "4e776392b9ca7d5e52d7f9e7974c1f548a8759cb59c9473ffecf2eb4d30109b0",
+  "checked_at_utc": "2026-11-29T06:18:47.143679+00:00",
+  "files": 27,
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "file": "EVIDENCE.md",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/EVIDENCE.md",
+      "bytes": 785,
+      "sha256": "0ebb7d630f133d5aa06696e32bfdc6dce052a7398b01bbdede72812f710305a7",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:44.061142+00:00"
+    },
+    {
+      "file": "README.md",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/README.md",
+      "bytes": 1980,
+      "sha256": "da0b77f2d687e7a6b909bee440920fd828810237cca27b4793ad6c3f954c6e25",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:46.466864+00:00"
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/SHA256SUMS.txt",
+      "bytes": 2900,
+      "sha256": "f91b21dd16f234db475d610b387826d3d34c62d9a5aa48e075c7e3e58817ea5c",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:46.656909+00:00"
+    },
+    {
+      "file": "SOURCE_TERMS.md",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/SOURCE_TERMS.md",
+      "bytes": 972,
+      "sha256": "a8010ef5263fa21907e2c8530722d21f1031b3ecbb882978e80c5a3e7ca2bde5",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:46.966846+00:00"
+    },
+    {
+      "file": "boundary-downloads.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/boundary-downloads.json",
+      "bytes": 689,
+      "sha256": "979626c29b8415ff99e6e4da43936ad18d0b6a4e8f6a53eb5751cd9b81237538",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:44.051622+00:00"
+    },
+    {
+      "file": "downloads.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/downloads.json",
+      "bytes": 6221,
+      "sha256": "e5014914ef2ac5574f6d325a6d3ec9123cdcd498a05f918ccfa61cc81761fd7d",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:44.059856+00:00"
+    },
+    {
+      "file": "evidence-index.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/evidence-index.json",
+      "bytes": 2266,
+      "sha256": "adc2c528043b90308500fdb3ca533e59eccc99374d89cbf59293002d3c840201",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:44.053010+00:00"
+    },
+    {
+      "file": "geometry-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/geometry-verification.json",
+      "bytes": 3763,
+      "sha256": "4a8c421d1b4ed6886b9686481a87f168860a3eb3783746f06abe0441a76379ca",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:44.573105+00:00"
+    },
+    {
+      "file": "historical-pc-puducherry-later-map-research.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/historical-pc-puducherry-later-map-research.geojson",
+      "bytes": 212592,
+      "sha256": "845394b7680a65a0e35da58345cc448cf3f6e11be6ae885c5fe6d1bca08a3741",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:44.625583+00:00"
+    },
+    {
+      "file": "historical-pc-puducherry-later-map-research.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/historical-pc-puducherry-later-map-research.parquet",
+      "bytes": 94640,
+      "sha256": "2b9e0a0f90a761bee0d4a24bfc264449e1eff6a00654a8606f0d9be1d76b560a",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:44.544864+00:00"
+    },
+    {
+      "file": "independent-geometry-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/independent-geometry-verification.json",
+      "bytes": 56799,
+      "sha256": "4f690d03ee909a3ef7f3a9fc69f1ae2c6ac26ee7d93e608b256a9d104aa79eee",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:44.611245+00:00"
+    },
+    {
+      "file": "independent-lineage-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/independent-lineage-verification.json",
+      "bytes": 31578,
+      "sha256": "cbeb45806a986435c7a89e9f71da5f3b2d599b49a0f7c035deca9e5c167221f2",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:45.026871+00:00"
+    },
+    {
+      "file": "map-source-term-review.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/map-source-term-review.json",
+      "bytes": 2809,
+      "sha256": "8bdf958d2ce1a60cff6eaa7ab956a4ea972811cfce56f177a84eb2521c314147",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:45.005881+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-puducherry-later-map-research_dmsp.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_dmsp.csv",
+      "bytes": 28507,
+      "sha256": "1df1d6c50dfeafb596f4e4e7874b53b2777be1ac27d366d1b8f17de344f9d7ef",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:45.086834+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-puducherry-later-map-research_dmsp.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_dmsp.parquet",
+      "bytes": 24017,
+      "sha256": "84669ded6be64961dbc93d3291fd9153eef8cbed0c54e64f906839dfe0a0b54f",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:45.100140+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-puducherry-later-map-research_harmonized.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_harmonized.csv",
+      "bytes": 31362,
+      "sha256": "ae1b2eb6d037f38a1d2da5e41c55ad7793311bbb480e1c52fd16a30851e7a6e4",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:45.531695+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-puducherry-later-map-research_harmonized.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_harmonized.parquet",
+      "bytes": 29596,
+      "sha256": "8928d2f5e1b9102ce8851ef6f8f8c5839f2bb2482010dfc880f4ff9bdcad112b",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:45.515489+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.csv",
+      "bytes": 9880,
+      "sha256": "26a174c10a8c58118e9d156516e91da0e9e35a854807aa7acf62a744cd2a4650",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:45.606168+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-monthly-2026.parquet",
+      "bytes": 26429,
+      "sha256": "80f7c62b5e31eef559d64356cd056058f3f8ec69e1884b3fa42b09685758a526",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:45.581332+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.csv",
+      "bytes": 1512,
+      "sha256": "c879dc72ecae047377ab0c078cad5f0293e22742bd636f698417eb83155887ba",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:45.990966+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs-partial-2026.parquet",
+      "bytes": 25930,
+      "sha256": "6a6e48a4818d39c775c38d7eec10332734434f6d6c774267fdfe90328693e937",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:46.016374+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs.csv",
+      "bytes": 11430,
+      "sha256": "be33e3a6e1ed27c21226ba62f0dc31b2ecf6d7ced28b2ff5335bab88f98e3b93",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:46.094110+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-puducherry-later-map-research_viirs.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/nightlights_historical-pc-puducherry-later-map-research_viirs.parquet",
+      "bytes": 22458,
+      "sha256": "b614346ac061ba67b0eb786840f0eb4411578d7eace7b238b7c7fabd4be92b8d",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:46.117428+00:00"
+    },
+    {
+      "file": "raster-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/raster-verification.json",
+      "bytes": 50764,
+      "sha256": "870e8fa3c497e73fc58e357eb40d5c16fa1c71c1e4eb00a78d4d9ed6591d0df3",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:46.526614+00:00"
+    },
+    {
+      "file": "research-scope-approval.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/research-scope-approval.json",
+      "bytes": 3868,
+      "sha256": "6d5f8e553be7941ecde116ee3e340aa58357240d5322d4faf864e17586945ac7",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:46.584831+00:00"
+    },
+    {
+      "file": "sources.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/sources.json",
+      "bytes": 54024,
+      "sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:47.117759+00:00"
+    },
+    {
+      "file": "verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-puducherry-2026-11/verification.json",
+      "bytes": 90596,
+      "sha256": "0e427a1c0c4a8475e635af14d2f427d634ec5b676ad87a79159e53be6f21b80a",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:47.138713+00:00"
+    }
+  ]
+}

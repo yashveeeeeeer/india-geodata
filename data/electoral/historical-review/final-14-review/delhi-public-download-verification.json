@@ -1,0 +1,423 @@
+{
+  "code_sha256": "ea5993fda7d901395a079d05b95ca3f874e65b6cdd9457e377660f0ea0c7a692",
+  "index_sha256": "0a2691b3a0201142cd37614710950988dd5ac63113a845e4f80ee6f17da5ed0d",
+  "checked_at_utc": "2026-11-29T06:19:04.592790+00:00",
+  "files": 46,
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "file": "BUILD_COMMANDS.md",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/BUILD_COMMANDS.md",
+      "bytes": 4992,
+      "sha256": "e64368981e6b3d6a6ce7d712f02f6e7b4e930113530c66535118fd42a7634773",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:59.365860+00:00"
+    },
+    {
+      "file": "README.md",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/README.md",
+      "bytes": 3217,
+      "sha256": "69e94fb06df873f9bdc060e9289fcbd4a06f4771a4aa9aab5a728f06f14e1885",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:02.981352+00:00"
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/SHA256SUMS.txt",
+      "bytes": 4703,
+      "sha256": "cc39e0a4336db4f576d406e9eda582de729c957b7834e8412f3f9139077b8254",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:03.467782+00:00"
+    },
+    {
+      "file": "SOURCE_TERMS.md",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/SOURCE_TERMS.md",
+      "bytes": 1337,
+      "sha256": "c061b32db0c03fcedb27445a58101744535e6e5a96d56da5b45868bf931b00f6",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:03.888067+00:00"
+    },
+    {
+      "file": "annual-geometry-registry.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/annual-geometry-registry.json",
+      "bytes": 58299,
+      "sha256": "1db8a75ad67e1da1bdb695fe8a8ad3cc4dedb73b75bab405442903eb9bc1a008",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:58.937722+00:00"
+    },
+    {
+      "file": "boundary-downloads.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/boundary-downloads.json",
+      "bytes": 655,
+      "sha256": "506d5ed77582b028db93b68d3cd1c8523a1b37e7abe846035125a7d1637f7b9d",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:58.870463+00:00"
+    },
+    {
+      "file": "boundary-independent-review.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/boundary-independent-review.json",
+      "bytes": 15192,
+      "sha256": "8cb33ea646943e5f3eeffd6b414846ceb6fed2d3b451d98dc60cb04732ce70b3",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:58.869463+00:00"
+    },
+    {
+      "file": "boundary-producer-verification-history.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/boundary-producer-verification-history.json",
+      "bytes": 14652,
+      "sha256": "09d1709fc60ccbfff52cbd9986a14c88c67661ae3bfc152ce306d6c7d185475d",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:58.897864+00:00"
+    },
+    {
+      "file": "boundary-reproduction-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/boundary-reproduction-verification.json",
+      "bytes": 8929,
+      "sha256": "3564a7111eeec556e296639995f1e02eae060ca3c3449b0edb1f7f257b92b6c3",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:59.354163+00:00"
+    },
+    {
+      "file": "boundary-sources.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/boundary-sources.json",
+      "bytes": 5756,
+      "sha256": "c524dce5bac28d3c49869e26f993185094ca6e3132965b232e5ea9435cb2108c",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:59.365860+00:00"
+    },
+    {
+      "file": "delhi-standard-input.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/delhi-standard-input.parquet",
+      "bytes": 42827,
+      "sha256": "31e4a8d69aedf3c48786b79eb86ca4ca3aa93c9b5f81245349bec0eec1d642ab",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:59.431007+00:00"
+    },
+    {
+      "file": "delhi-whole-ac-proxy-reproduction-inputs.zip",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/delhi-whole-ac-proxy-reproduction-inputs.zip",
+      "bytes": 60058,
+      "sha256": "c3257099c1c479090cc58b1bdc849f47b18e6ea1bceb2cc30e0de3019add3b1c",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:59.856563+00:00"
+    },
+    {
+      "file": "downloads.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/downloads.json",
+      "bytes": 5970,
+      "sha256": "96ad43553b578fe75d07b2552f5ecb04dc33c49c87302742ae25a264656ae9fe",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:59.889383+00:00"
+    },
+    {
+      "file": "full-check-extension.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/full-check-extension.json",
+      "bytes": 56356,
+      "sha256": "fdf1ef5b45d7534c2ba20157a14910375eccdba3a9f6409f2664651db4731f55",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:59.860457+00:00"
+    },
+    {
+      "file": "geometry-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/geometry-verification.json",
+      "bytes": 3628,
+      "sha256": "7b8c1ec658f7739eb249c6a16681aa87da547191bc9a2ba1d5943a9c47cc8409",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:18:59.889383+00:00"
+    },
+    {
+      "file": "historical-pc-delhi-whole-ac-proxy.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/historical-pc-delhi-whole-ac-proxy.geojson",
+      "bytes": 63809,
+      "sha256": "72d68f4b41ee3dda1d58698da004d8e3397d329d84c00749b11488e190ce2f73",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:00.395117+00:00"
+    },
+    {
+      "file": "historical-pc-delhi-whole-ac-proxy.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/historical-pc-delhi-whole-ac-proxy.parquet",
+      "bytes": 50205,
+      "sha256": "a6240922073945e8af10ea48b8dbbd7ace869f5637b88659c533b071353d2f59",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:00.410176+00:00"
+    },
+    {
+      "file": "independent-place-controls.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/independent-place-controls.csv",
+      "bytes": 14971,
+      "sha256": "b550522e19747656544bf098412180e5c5e9a32646513ffb593d4bbcf6914488",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:00.375384+00:00"
+    },
+    {
+      "file": "metadata-evidence-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/metadata-evidence-verification.json",
+      "bytes": 1102,
+      "sha256": "b45846bff1aa1393681cec347d48c231aa51a99dde27a9ebe6f6a58b719fda81",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:00.394119+00:00"
+    },
+    {
+      "file": "monthly-geometry-registry.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/monthly-geometry-registry.json",
+      "bytes": 1306,
+      "sha256": "49cd653079a140e095b56f896a78454cd85e4fe62336296d4d1fc885eb452cbe",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:00.897507+00:00"
+    },
+    {
+      "file": "ndmc-block-perimeter-assessment.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/ndmc-block-perimeter-assessment.json",
+      "bytes": 6027,
+      "sha256": "516eeb79d0438c4d12e7b4baa66d9e0b983d50b421431085b9e4971deae84cff",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:00.914609+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-delhi-whole-ac-proxy_dmsp.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_dmsp.csv",
+      "bytes": 271826,
+      "sha256": "7ea61b88749d928b65b0373410302239d6ab1005d661ffc3c6c19bcaa9cc33c0",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:00.954320+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-delhi-whole-ac-proxy_dmsp.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_dmsp.parquet",
+      "bytes": 35469,
+      "sha256": "d453a661e9c73e0fef31f8683c74a577253295e8bb1c1884ae1364b5e91864a6",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:00.903280+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-delhi-whole-ac-proxy_harmonized.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_harmonized.csv",
+      "bytes": 290434,
+      "sha256": "b5b5d172db015196351670aa14aad60a8ba9ab65d60f1fad6a083aee70526c90",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:01.477305+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-delhi-whole-ac-proxy_harmonized.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_harmonized.parquet",
+      "bytes": 46510,
+      "sha256": "5a79bfcfb2df881259fc98db2a3ab5dbab6dd9f1b76568452ab2a3748dfa2d24",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:01.394227+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs-monthly-2026.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs-monthly-2026.csv",
+      "bytes": 88875,
+      "sha256": "be68a75dd6b435245289a5caf2242b72a49d27b8e3721ad5a2ce2e736177db41",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:01.479578+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs-monthly-2026.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs-monthly-2026.parquet",
+      "bytes": 38073,
+      "sha256": "6083e04e3bfcbb61d7ba72d5aef6b9b915ab61692df4058e6c78148e4b5ec415",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:01.487751+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs-partial-2026.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs-partial-2026.csv",
+      "bytes": 10139,
+      "sha256": "261f3640bd869bd9b5adad6839eec923d0cf4d7ded6cb0460228829702c536e1",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:01.908867+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs-partial-2026.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs-partial-2026.parquet",
+      "bytes": 35023,
+      "sha256": "16ee59bc7d3a79fa41b55248e2dcfda0b3786ff1823175b49abbe69aa858f31b",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:02.032966+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs.csv",
+      "bytes": 110109,
+      "sha256": "7acb40419e2da9b972dc4319b7009175cbab2bb5e75911ca05faabba925515b1",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:01.986686+00:00"
+    },
+    {
+      "file": "nightlights_historical-pc-delhi-whole-ac-proxy_viirs.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/nightlights_historical-pc-delhi-whole-ac-proxy_viirs.parquet",
+      "bytes": 33801,
+      "sha256": "69f14105380e53cd254b77879017fdbba29dc203c8ed81c6af9dcf4abd6b13f8",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:01.964754+00:00"
+    },
+    {
+      "file": "package-evidence.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/package-evidence.json",
+      "bytes": 2250,
+      "sha256": "ff12daffa32b13f773bac4420e17968d5616d6db40723bb48404a37f8eb7ccb7",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:02.412984+00:00"
+    },
+    {
+      "file": "preparation-metadata-reproduction.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/preparation-metadata-reproduction.json",
+      "bytes": 834,
+      "sha256": "90e0a2f9bdd70259c79e0117e712c59c0efc5483c973b8208396794b59a7a129",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:02.425523+00:00"
+    },
+    {
+      "file": "preparation-metadata.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/preparation-metadata.json",
+      "bytes": 1039,
+      "sha256": "68b8dc5dba59361bd1899c4488fd17ea194a9f38420630490e5e17b9e6b67dde",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:02.464503+00:00"
+    },
+    {
+      "file": "production-validation-snapshots.zip",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/production-validation-snapshots.zip",
+      "bytes": 148914,
+      "sha256": "e5714e3e815d77ca933d5e25720e5821bd9b2f7cd4f367228dc54db87b3983a9",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:02.546361+00:00"
+    },
+    {
+      "file": "raster-verification-before-check-extension.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/raster-verification-before-check-extension.json",
+      "bytes": 261279,
+      "sha256": "01fe0603ddaaed6b39e7f02a0fcde4106dcdeeec66837dd2bf4c4167a309cd77",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:02.994269+00:00"
+    },
+    {
+      "file": "raster-verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/raster-verification.json",
+      "bytes": 261279,
+      "sha256": "1cefd148d04a3b9a6dad5a4c2599877120bd36064b134847c094ffa06dfecf59",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:02.946152+00:00"
+    },
+    {
+      "file": "research-scope-approval.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/research-scope-approval.json",
+      "bytes": 3334,
+      "sha256": "6ec3711d7cf2cd4927e7b0a93d997f9a4122759097cd502c1796aa47e4c909bb",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:03.024865+00:00"
+    },
+    {
+      "file": "scope-clarification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/scope-clarification.json",
+      "bytes": 6521,
+      "sha256": "4d459b7614cccdca995cc5323132672c4f1df274f234ae2a440b7c94954aead1",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:03.436215+00:00"
+    },
+    {
+      "file": "source-ac-assignment.csv",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/source-ac-assignment.csv",
+      "bytes": 14298,
+      "sha256": "980b004678cc31279402f697ab63ea08821c838914499dbcecff453a3248d6ed",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:03.537286+00:00"
+    },
+    {
+      "file": "source-terms-review.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/source-terms-review.json",
+      "bytes": 1259,
+      "sha256": "b7f012900e6cc4d01e59136604953204df350835d7d54960592210dff307c3da",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:03.512053+00:00"
+    },
+    {
+      "file": "sources.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/sources.json",
+      "bytes": 54024,
+      "sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:03.987452+00:00"
+    },
+    {
+      "file": "strict-json-normalization.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/strict-json-normalization.json",
+      "bytes": 1790,
+      "sha256": "cff0d2c8baa0ce0a7945ce5165e4307cd9d7cb527ca3d04cdcbbed27ed463720",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:03.996409+00:00"
+    },
+    {
+      "file": "unresolved-split-ac-envelopes.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/unresolved-split-ac-envelopes.geojson",
+      "bytes": 35997,
+      "sha256": "3d67b99c7a2161b4cb6bbc6dd48642a59111f31313fc0bee1f344b3f8bd9f698",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:04.089178+00:00"
+    },
+    {
+      "file": "unresolved-split-ac-envelopes.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/unresolved-split-ac-envelopes.parquet",
+      "bytes": 33590,
+      "sha256": "197c8ad1ba17a59069f801027247aaafe85f3cc9d68894ad0c9bfcd2d77f4853",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:04.372174+00:00"
+    },
+    {
+      "file": "verification.json",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-proxy-2026-11/verification.json",
+      "bytes": 391790,
+      "sha256": "ee2daad6d0978d0a175e649078036c9376132a20c53a7e1dc3ac728670a8b844",
+      "http_status": 200,
+      "credentials_used": false,
+      "downloaded_at_utc": "2026-11-29T06:19:04.581928+00:00"
+    }
+  ]
+}
