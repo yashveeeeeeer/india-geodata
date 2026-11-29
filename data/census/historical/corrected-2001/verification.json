@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-11-29",
+  "status": "pass_approximate_state_framework",
+  "scope": "Independent output/source equality, geometry validity, 35 identities, 28 states/7 UTs, overlaps, geographic placement and comparison against SOI. Official historical atlas pages separately reviewed. Does not certify exact dates, shorelines or every boundary segment.",
+  "format_checks": [
+    {
+      "format": "parquet",
+      "features": 35,
+      "valid": true,
+      "geometry_and_attributes_match": true
+    },
+    {
+      "format": "geojson",
+      "features": 35,
+      "valid": true,
+      "geometry_and_attributes_match": true
+    },
+    {
+      "format": "gpkg",
+      "features": 35,
+      "valid": true,
+      "geometry_and_attributes_match": true
+    }
+  ],
+  "source_equality_checks": [
+    {
+      "state_code": "01",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "02",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "03",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "04",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "05",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "06",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "07",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "08",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "09",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "10",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "11",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "12",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "13",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "14",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "15",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "16",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "17",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "18",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "19",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "20",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "21",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "22",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "23",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "24",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "25",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "26",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "27",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "28",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "29",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "30",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "31",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "32",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "33",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "34",
+      "equals_expected_source_union": true
+    },
+    {
+      "state_code": "35",
+      "equals_expected_source_union": true
+    }
+  ],
+  "independent_reference": {
+    "name": "SOI_States.parquet",
+    "sha256": "8815874ccc446d32adb95d061fd7678a0f363cac79cf5afd9d3b539d8ca72dee",
+    "role": "Independent current-coordinate comparison; current boundaries are regrouped for the 2001 state framework, not used to invent historic survey dates"
+  },
+  "reference_comparisons": [
+    {
+      "state_code": "01",
+      "state_name": "Jammu and Kashmir",
+      "iou_with_current_soi": 0.990101,
+      "output_area_km2": 222299.127906,
+      "reference_area_km2": 222873.64861
+    },
+    {
+      "state_code": "02",
+      "state_name": "Himachal Pradesh",
+      "iou_with_current_soi": 0.990721,
+      "output_area_km2": 55701.20979,
+      "reference_area_km2": 55862.809229
+    },
+    {
+      "state_code": "03",
+      "state_name": "Punjab",
+      "iou_with_current_soi": 0.990376,
+      "output_area_km2": 50426.666038,
+      "reference_area_km2": 50371.367007
+    },
+    {
+      "state_code": "04",
+      "state_name": "Chandigarh",
+      "iou_with_current_soi": 0.922513,
+      "output_area_km2": 118.313602,
+      "reference_area_km2": 114.732539
+    },
+    {
+      "state_code": "05",
+      "state_name": "Uttaranchal",
+      "iou_with_current_soi": 0.987055,
+      "output_area_km2": 53694.661899,
+      "reference_area_km2": 53413.280761
+    },
+    {
+      "state_code": "06",
+      "state_name": "Haryana",
+      "iou_with_current_soi": 0.985204,
+      "output_area_km2": 44119.423877,
+      "reference_area_km2": 44189.348273
+    },
+    {
+      "state_code": "07",
+      "state_name": "Delhi",
+      "iou_with_current_soi": 0.961545,
+      "output_area_km2": 1503.965832,
+      "reference_area_km2": 1485.444993
+    },
+    {
+      "state_code": "08",
+      "state_name": "Rajasthan",
+      "iou_with_current_soi": 0.995064,
+      "output_area_km2": 342463.008689,
+      "reference_area_km2": 342200.490653
+    },
+    {
+      "state_code": "09",
+      "state_name": "Uttar Pradesh",
+      "iou_with_current_soi": 0.993803,
+      "output_area_km2": 240809.259273,
+      "reference_area_km2": 241009.45497
+    },
+    {
+      "state_code": "10",
+      "state_name": "Bihar",
+      "iou_with_current_soi": 0.992621,
+      "output_area_km2": 94107.839795,
+      "reference_area_km2": 94155.22463
+    },
+    {
+      "state_code": "11",
+      "state_name": "Sikkim",
+      "iou_with_current_soi": 0.980335,
+      "output_area_km2": 7134.816582,
+      "reference_area_km2": 7100.261295
+    },
+    {
+      "state_code": "12",
+      "state_name": "Arunachal Pradesh",
+      "iou_with_current_soi": 0.986962,
+      "output_area_km2": 82115.267064,
+      "reference_area_km2": 82100.166808
+    },
+    {
+      "state_code": "13",
+      "state_name": "Nagaland",
+      "iou_with_current_soi": 0.986403,
+      "output_area_km2": 16598.846763,
+      "reference_area_km2": 16589.493519
+    },
+    {
+      "state_code": "14",
+      "state_name": "Manipur",
+      "iou_with_current_soi": 0.989575,
+      "output_area_km2": 22308.781047,
+      "reference_area_km2": 22344.133015
+    },
+    {
+      "state_code": "15",
+      "state_name": "Mizoram",
+      "iou_with_current_soi": 0.984747,
+      "output_area_km2": 21101.524101,
+      "reference_area_km2": 21083.077831
+    },
+    {
+      "state_code": "16",
+      "state_name": "Tripura",
+      "iou_with_current_soi": 0.976637,
+      "output_area_km2": 10440.552696,
+      "reference_area_km2": 10448.111435
+    },
+    {
+      "state_code": "17",
+      "state_name": "Meghalaya",
+      "iou_with_current_soi": 0.987928,
+      "output_area_km2": 22448.166934,
+      "reference_area_km2": 22416.059163
+    },
+    {
+      "state_code": "18",
+      "state_name": "Assam",
+      "iou_with_current_soi": 0.990417,
+      "output_area_km2": 78475.901434,
+      "reference_area_km2": 78431.826365
+    },
+    {
+      "state_code": "19",
+      "state_name": "West Bengal",
+      "iou_with_current_soi": 0.974779,
+      "output_area_km2": 85312.935677,
+      "reference_area_km2": 85470.824809
+    },
+    {
+      "state_code": "20",
+      "state_name": "Jharkhand",
+      "iou_with_current_soi": 0.98942,
+      "output_area_km2": 79882.642599,
+      "reference_area_km2": 79855.44869
+    },
+    {
+      "state_code": "21",
+      "state_name": "Orissa",
+      "iou_with_current_soi": 0.992549,
+      "output_area_km2": 155873.561493,
+      "reference_area_km2": 155548.688372
+    },
+    {
+      "state_code": "22",
+      "state_name": "Chhattisgarh",
+      "iou_with_current_soi": 0.995087,
+      "output_area_km2": 135225.824564,
+      "reference_area_km2": 135174.119199
+    },
+    {
+      "state_code": "23",
+      "state_name": "Madhya Pradesh",
+      "iou_with_current_soi": 0.994289,
+      "output_area_km2": 308078.639603,
+      "reference_area_km2": 308216.924492
+    },
+    {
+      "state_code": "24",
+      "state_name": "Gujarat",
+      "iou_with_current_soi": 0.975103,
+      "output_area_km2": 185784.621616,
+      "reference_area_km2": 183734.941544
+    },
+    {
+      "state_code": "27",
+      "state_name": "Maharashtra",
+      "iou_with_current_soi": 0.995243,
+      "output_area_km2": 307661.758366,
+      "reference_area_km2": 307475.461465
+    },
+    {
+      "state_code": "28",
+      "state_name": "Andhra Pradesh",
+      "iou_with_current_soi": 0.993157,
+      "output_area_km2": 274853.865094,
+      "reference_area_km2": 275064.273138
+    },
+    {
+      "state_code": "29",
+      "state_name": "Karnataka",
+      "iou_with_current_soi": 0.995578,
+      "output_area_km2": 191736.767374,
+      "reference_area_km2": 191797.117077
+    },
+    {
+      "state_code": "30",
+      "state_name": "Goa",
+      "iou_with_current_soi": 0.963924,
+      "output_area_km2": 3629.359663,
+      "reference_area_km2": 3696.801074
+    },
+    {
+      "state_code": "31",
+      "state_name": "Lakshadweep",
+      "iou_with_current_soi": 0.569964,
+      "output_area_km2": 34.854366,
+      "reference_area_km2": 29.887801
+    },
+    {
+      "state_code": "32",
+      "state_name": "Kerala",
+      "iou_with_current_soi": 0.990565,
+      "output_area_km2": 38813.297711,
+      "reference_area_km2": 38879.037393
+    },
+    {
+      "state_code": "33",
+      "state_name": "Tamil Nadu",
+      "iou_with_current_soi": 0.994242,
+      "output_area_km2": 129867.544749,
+      "reference_area_km2": 130011.154857
+    },
+    {
+      "state_code": "34",
+      "state_name": "Pondicherry",
+      "iou_with_current_soi": 0.87853,
+      "output_area_km2": 500.961448,
+      "reference_area_km2": 504.091443
+    },
+    {
+      "state_code": "35",
+      "state_name": "Andaman and Nicobar Islands",
+      "iou_with_current_soi": 0.891393,
+      "output_area_km2": 7547.871695,
+      "reference_area_km2": 7754.196188
+    },
+    {
+      "state_code": "25+26",
+      "iou_with_current_soi": 0.898292,
+      "note": "Compared jointly because the current reference merges the two former UTs"
+    }
+  ],
+  "interstate_overlaps": [],
+  "temporary_comparison_repairs": {
+    "reference": [
+      {
+        "index": "1",
+        "absolute_area_change_km2": 1.6021728515625e-10
+      },
+      {
+        "index": "2",
+        "absolute_area_change_km2": 2.0384788513183595e-11
+      },
+      {
+        "index": "3",
+        "absolute_area_change_km2": 1.52587890625e-11
+      },
+      {
+        "index": "4",
+        "absolute_area_change_km2": 6.103515625e-10
+      },
+      {
+        "index": "6",
+        "absolute_area_change_km2": 9.918212890625e-10
+      },
+      {
+        "index": "8",
+        "absolute_area_change_km2": 3.60107421875e-09
+      },
+      {
+        "index": "11",
+        "absolute_area_change_km2": 3.84521484375e-09
+      },
+      {
+        "index": "14",
+        "absolute_area_change_km2": 3.38775634765625e-06
+      },
+      {
+        "index": "24",
+        "absolute_area_change_km2": 4.33349609375e-09
+      },
+      {
+        "index": "28",
+        "absolute_area_change_km2": 7.0648193359375e-08
+      },
+      {
+        "index": "33",
+        "absolute_area_change_km2": 1.52587890625e-11
+      }
+    ],
+    "projected_output": [
+      {
+        "index": "10",
+        "absolute_area_change_km2": 2.74658203125e-10
+      },
+      {
+        "index": "23",
+        "absolute_area_change_km2": 3.662109375e-10
+      },
+      {
+        "index": "28",
+        "absolute_area_change_km2": 1.220703125e-10
+      },
+      {
+        "index": "35",
+        "absolute_area_change_km2": 1.33514404296875e-11
+      }
+    ],
+    "note": "Only temporary EPSG:6933 comparison copies repaired. Published EPSG:4326 GIS remains valid and unchanged."
+  },
+  "placement_controls": [
+    {
+      "place": "IMD New Delhi",
+      "lon": 77.2,
+      "lat": 28.583333333333332,
+      "expected_state": "07",
+      "matched_states": [
+        "07"
+      ]
+    },
+    {
+      "place": "Agatti Island",
+      "lon": 72.193,
+      "lat": 10.856,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Amini Island",
+      "lon": 72.72511388888888,
+      "lat": 11.12216388888889,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Andrott Island / Androth Island",
+      "lon": 73.67736944444445,
+      "lat": 10.811530555555557,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Bangaram Island",
+      "lon": 72.28775555555555,
+      "lat": 10.938319444444444,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Bitra Island",
+      "lon": 72.18663333333333,
+      "lat": 11.598641666666667,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Cheriyam Island",
+      "lon": 73.66285,
+      "lat": 10.14583611111111,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Chetlat Island",
+      "lon": 72.71289444444444,
+      "lat": 11.692294444444444,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Kadmat Island",
+      "lon": 72.7779,
+      "lat": 11.229000000000001,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Kalpeni Island",
+      "lon": 73.64576111111111,
+      "lat": 10.075294444444443,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Kavaratti Island",
+      "lon": 72.63549722222223,
+      "lat": 10.56056388888889,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Kiltan Island",
+      "lon": 73.00557777777777,
+      "lat": 11.482947222222222,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Minicoy Island",
+      "lon": 73.05744166666666,
+      "lat": 8.281358333333333,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    },
+    {
+      "place": "Tinnakara Island",
+      "lon": 72.31757222222222,
+      "lat": 10.947133333333333,
+      "expected_state": "31",
+      "matched_states": [
+        "31"
+      ]
+    }
+  ],
+  "control_sources": [
+    "https://metnet.imd.gov.in/imddir/obs_result_details.php?field1=42182",
+    "https://dwiep.ncscm.res.in/Island/IslandDirectory"
+  ],
+  "control_selection_note": "Use the 13 previously acquired NCSCM inhabited-island coordinates, not rounded town coordinates. An initial rounded Minicoy probe (73.049, 8.284) fell outside the narrow land footprint; no geometry was moved to include it.",
+  "delhi_comparison": {
+    "old_unassigned_iou": 0.534288,
+    "replacement_iou": 0.961545,
+    "old_unassigned_max_boundary_difference_m": 11128.03,
+    "replacement_max_boundary_difference_m": 1074.21
+  },
+  "remaining_limits": [
+    "Only the 2001 framework is published as a new GIS edition.",
+    "1941-1991 originals are not re-georeferenced or silently relabelled.",
+    "Island minor-feature omissions and source dates remain as documented in the existing SRTM release.",
+    "Current SOI agreement is a placement check, not historical line certification.",
+    "Original district identifiers are not validated by this state dissolve."
+  ]
+}

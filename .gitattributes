@@ -142,3 +142,7 @@ scripts/verify_soil_national.py text eol=lf
 tests/test_soil_national.py text eol=lf
 docs/_data/soil_national.json text eol=lf
 scripts/package_soil_national.py text eol=lf
+scripts/build-historical-state-gis.py text eol=lf
+scripts/verify-historical-state-gis.py text eol=lf
+data/census/historical/corrected-2001/*.json text eol=lf
+data/census/historical/corrected-2001/*.csv text eol=lf

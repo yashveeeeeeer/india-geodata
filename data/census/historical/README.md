@@ -1,6 +1,6 @@
-# Historical state and district snapshots
+# Historical state boundaries and district snapshots
 
-[Choose a source year or check a date](https://yashveeeeeeer.github.io/india-geodata/historical-states/). Seven existing district-map editions cover 1941, 1951, 1961, 1971, 1981, 1991 and 2001, with state or administrative-division labels. **None is verified as a nationwide map for an exact day. No exact historical national outline is supplied.**
+[Choose a year and version](https://yashveeeeeeer.github.io/india-geodata/historical-states/). A new [2001 state GIS edition](corrected-2001/README.md) supplies 35 state/UT polygons in GeoJSON, GeoPackage and GeoParquet, labelled **approximated**. It reuses existing DataMeet district geometry and reviewed SRTM island land. Seven original district-map editions cover 1941-2001 and remain unchanged. Exact-day national geometry is not supplied.
 
 The [registry](../../../docs/historical-states/registry.json) separates source years, eight selected legal events, enactment dates, notification dates and entity/name validity intervals. It is not every boundary change. `valid_from` is inclusive and `valid_to` exclusive; null means not established, not unlimited validity. Entity/name intervals do not establish geometry validity. All geometry validity dates remain null.
 
@@ -54,8 +54,12 @@ The four existing district CSVs remain unchanged: `District_Timeseries_1951-2024
 
 The maps were digitized by [India State Stories, FLAME University](https://www.indiastatestory.in/datadownloads), using the Administrative Atlas of India, and distributed through [ramSeraph's historical release](https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/historical). Retain attribution and source terms. The publisher currently requests verified-email access to its map folder; no access was requested or sign-in bypassed.
 
-The repository previously labelled this collection CC0. That declaration remains in `metadata.json` as `legacy_repository_license`, but source-specific evidence establishing public redistribution rights for these maps was not found. New map derivatives are not hosted; existing URLs and original bytes remain intact.
+The repository previously labelled this collection CC0. That declaration remains in `metadata.json` as `legacy_repository_license`, but source-specific evidence establishing public redistribution rights for these maps was not found. No new derivatives of those FLAME map files are hosted. The separate 2001 state edition uses DataMeet and USGS/NASA inputs with documented terms. Existing URLs and original bytes remain intact.
 
 The separate [India State and District Evolution Database](https://doi.org/10.7910/DVN/D1AGUR), by Shivakumar Jolad, Madhav Singh and Mehr Kalra, carries CC BY 4.0. Its public API at version 1.1, published 30 September 2026, contains four XLSX data files and four PDF codebooks, **no geometry files**. This license does not establish terms for the older map mirrors. Research access and redistribution are separate questions.
 
 Remaining scope: exact-date geometry; unlisted reorganisations and boundary adjustments; post-2001 transitions; independent component validation; historical coastlines; and source-specific redistribution evidence. Nationwide daily coverage remains unsupported.
+
+## Correction status
+
+The new 2001 edition avoids the displaced Delhi inset and the unassigned, also-displaced Delhi outline. It retains the original archive as a separate version. The older sources still require independent placement and source-term checks; see [the remaining record-level findings](corrected-2001/remaining-source-findings.json). The 1971 label is a source edition, not a verified effective date for the later UT names.

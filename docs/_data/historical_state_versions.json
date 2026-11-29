@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "checked_on": "2026-11-29",
-  "scope": "Seven source-year district snapshots and eight selected state/UT events. Not a complete change history. No exact-date national or state geometry is approved.",
+  "scope": "Seven original source-year snapshots, one approximate 2001 state GIS edition and eight selected legal events. Exact-date geometry is not established.",
   "interval_convention": "valid_from inclusive; valid_to exclusive. Entity/name dates are separate from geometry validity. Null means unknown, not unlimited validity.",
   "exact_date_geometry_available": false,
   "snapshots": [
@@ -136,7 +136,52 @@
         "geojsonl.7z": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-2001.geojsonl.7z",
         "pmtiles": "https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-2001.pmtiles"
       },
-      "integrity_check": "Parquet downloaded from existing project release; SHA-256 matches inspected local file."
+      "integrity_check": "Parquet downloaded from existing project release; SHA-256 matches inspected local file.",
+      "state_gis": {
+        "id": "states-2001-approximated",
+        "label": "2001 states (approximated)",
+        "summary": "2001: 28 states and 7 union territories. Approximated.",
+        "notes": "Existing Census 2001 district geometry with reviewed SRTM island land. Minor islets may be absent; no exact-day or certified shoreline claim.",
+        "valid_from": null,
+        "valid_to": null,
+        "downloads": {
+          "geojson": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.geojson",
+          "gpkg": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.gpkg",
+          "parquet": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.parquet"
+        },
+        "files": [
+          {
+            "filename": "india-states-2001-approximated.geojson",
+            "format": "geojson",
+            "storage": "release",
+            "release_tag": "historical-states-2001-2026-11-29",
+            "size_bytes": 14392562,
+            "sha256": "0e918c9734cf662086a3ad89ea6e2487ba13ff96d9b8f13effb4701fbc2e426f",
+            "description": "2001 state framework (approximated); 35 state/UT polygons",
+            "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.geojson"
+          },
+          {
+            "filename": "india-states-2001-approximated.gpkg",
+            "format": "gpkg",
+            "storage": "release",
+            "release_tag": "historical-states-2001-2026-11-29",
+            "size_bytes": 5836800,
+            "sha256": "53db3560a4055c2b905feded0bfa82226f9912dd2092b0e7db66bbbe750db883",
+            "description": "2001 state framework (approximated); 35 state/UT polygons",
+            "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.gpkg"
+          },
+          {
+            "filename": "india-states-2001-approximated.parquet",
+            "format": "parquet",
+            "storage": "release",
+            "release_tag": "historical-states-2001-2026-11-29",
+            "size_bytes": 5146102,
+            "sha256": "a02d9ff68214a7d85469592cea5ee6ca74d01f82b577911de78443380305b893",
+            "description": "2001 state framework (approximated); 35 state/UT polygons",
+            "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.parquet"
+          }
+        ]
+      }
     }
   ],
   "events": [
