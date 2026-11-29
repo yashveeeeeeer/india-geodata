@@ -1,0 +1,119 @@
+{
+  "name": "env-ugi-mining-leases-blocks",
+  "title": "PM GatiShakti mining leases and blocks",
+  "description": "39,675 source polygons: 2,575 major leases, 36,864 minor leases and 236 auctioned/reserved blocks. Source IDs and coordinates retained; contact fields omitted. Source reuse terms unverified.",
+  "category": "environment",
+  "level": "mining",
+  "coverage": {
+    "spatial": "Complete against the three observed portal inventories, not every real-world Indian lease.",
+    "temporal": "Retrieved 29 November 2026; source update and validity dates unknown"
+  },
+  "sources": [
+    {
+      "name": "PM GatiShakti Public / UGI, Ministry of Mines layers",
+      "url": "https://ugi.pmgatishakti.gov.in/",
+      "authority": "Ministry of Mines / PM GatiShakti Public / UGI"
+    }
+  ],
+  "license": {
+    "id": "Terms unverified",
+    "name": "Source reuse terms unverified; no open license claimed",
+    "url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/environment/mining/ugi/README.md#terms"
+  },
+  "terms_summary": "Source redistribution terms unverified; no open license is claimed. UGI data is not covered by the website CC BY 4.0 license or the separate Maus CC BY-SA 4.0 license.",
+  "formats": [
+    "gpkg",
+    "geojson",
+    "zip"
+  ],
+  "coordinate_system": "EPSG:4326 for major/minor. Auction EPSG:4326 is a working assignment only; separate undefined-CRS copy included.",
+  "storage": {
+    "repo_files": true,
+    "release_tag": null
+  },
+  "guide_url": "/mining/",
+  "guide_label": "Mining map and downloads",
+  "dataset_kind": "source-concessions-and-auction-blocks",
+  "checked_on": "2026-11-29",
+  "metadata_url": "https://github.com/yashveeeeeeer/india-geodata/blob/main/data/environment/mining/ugi/metadata.json",
+  "limitations": [
+    "Not current operating mine footprints or evidence of present legal validity.",
+    "46 invalid source geometries retained. Positional review flags unresolved.",
+    "Auction source datum unknown. Area units not universally verified.",
+    "Source redistribution terms unverified; no open license is claimed. UGI data is not covered by the website CC BY 4.0 license or the separate Maus CC BY-SA 4.0 license."
+  ],
+  "files": [
+    {
+      "filename": "auctioned_reserved_mineral_blocks.geojson",
+      "bytes": 431040,
+      "sha256": "d6efb94e302675acf721c9a043925fc7a7a66b789c45377701ea96cb870ff803",
+      "size_bytes": 431040,
+      "size": "0.4 MB",
+      "format": "geojson",
+      "storage": "repo"
+    },
+    {
+      "filename": "auctioned_reserved_mineral_blocks_by_district.zip",
+      "bytes": 162870,
+      "sha256": "12fed313c01f2db07f901c989cec5fb87e722ff08d5bedff096c0929ecc1f9b2",
+      "size_bytes": 162870,
+      "size": "0.2 MB",
+      "format": "zip",
+      "storage": "repo"
+    },
+    {
+      "filename": "auctioned_reserved_mineral_blocks_native_crs.gpkg",
+      "bytes": 335872,
+      "sha256": "5d8fadaa1903d7260a756ce204d770d5631d8553b3edd9b965d98580e95dee5a",
+      "size_bytes": 335872,
+      "size": "0.3 MB",
+      "format": "gpkg",
+      "storage": "repo"
+    },
+    {
+      "filename": "india_ugi_mining_layers_2026-11-29.gpkg",
+      "bytes": 17788928,
+      "sha256": "73d8609829b8dde2f74dc2cbed9c49bb7e3320877ec20e46e67be5801a52a514",
+      "size_bytes": 17788928,
+      "size": "17.0 MB",
+      "format": "gpkg",
+      "storage": "repo"
+    },
+    {
+      "filename": "major_lease_concessions.geojson",
+      "bytes": 8949806,
+      "sha256": "9a3affc0c21fffda062088a41726add90e62a96fe4b5a8fe9624cacf14cc24a0",
+      "size_bytes": 8949806,
+      "size": "8.5 MB",
+      "format": "geojson",
+      "storage": "repo"
+    },
+    {
+      "filename": "major_lease_concessions_by_district.zip",
+      "bytes": 3215983,
+      "sha256": "1e1ea88cb5e14ef4552e9af80028d434673461028b9b60757d7f64e88a96f48a",
+      "size_bytes": 3215983,
+      "size": "3.1 MB",
+      "format": "zip",
+      "storage": "repo"
+    },
+    {
+      "filename": "minor_lease_concessions.geojson",
+      "bytes": 23073416,
+      "sha256": "1fe07f280978d81c1f40cf0e75580dd8ba431ae0cf98d3bafd52948a2c30912f",
+      "size_bytes": 23073416,
+      "size": "22.0 MB",
+      "format": "geojson",
+      "storage": "repo"
+    },
+    {
+      "filename": "minor_lease_concessions_by_district.zip",
+      "bytes": 5562974,
+      "sha256": "9fc2d3e842dd7f630410787dbf3ed1da70733340010abf5ba822d3200d35c6b9",
+      "size_bytes": 5562974,
+      "size": "5.3 MB",
+      "format": "zip",
+      "storage": "repo"
+    }
+  ]
+}

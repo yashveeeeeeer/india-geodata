@@ -1,0 +1,22 @@
+name: Mining downloads and preview
+on:
+  push:
+    branches: [main]
+    paths: ['data/environment/mining/**', 'docs/mining/**', 'docs/assets/js/mining*.js', 'docs/assets/css/mining.css', 'tests/mining.test.js', 'scripts/package-ugi-mining.py', '.github/workflows/test-mining.yml']
+  pull_request:
+    paths: ['data/environment/mining/**', 'docs/mining/**', 'docs/assets/js/mining*.js', 'docs/assets/css/mining.css', 'tests/mining.test.js', 'scripts/package-ugi-mining.py', '.github/workflows/test-mining.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node --test tests/mining.test.js tests/publishing.test.js
+      - run: python scripts/validate-metadata.py --data-dir data/environment/mining

@@ -1,0 +1,246 @@
+{
+  "retrieved_on": "2026-11-29",
+  "source": "https://ugi.pmgatishakti.gov.in/",
+  "terms": "Source redistribution terms unverified; no open license is claimed. UGI data is not covered by the website CC BY 4.0 license or the separate Maus CC BY-SA 4.0 license.",
+  "geometry_changes": "None; original coordinates, ring order, source-invalid and duplicate geometries retained.",
+  "coverage": "Complete against the three observed portal inventories, not every real-world Indian lease.",
+  "layers": [
+    {
+      "key": "major_lease_concessions",
+      "label": "Major lease concessions",
+      "records": 2575,
+      "input": {
+        "filename": "major_lease_concessions.geojson",
+        "bytes": 10314725,
+        "sha256": "ae2cdb71c1094a0c9f192d1fee7802937ce291cba248c33106844a20c6a1f57d"
+      },
+      "retained_source_fields": [
+        "gid",
+        "mine_code",
+        "state",
+        "district",
+        "taluka",
+        "village_na",
+        "mineral_na",
+        "mineral_ca",
+        "lease_area",
+        "mode_of_gr"
+      ],
+      "omitted_source_fields": [
+        "address",
+        "class",
+        "colour_str",
+        "cs_2223",
+        "d1920_2223",
+        "email_id",
+        "end_use",
+        "ibm_regist",
+        "method_of_",
+        "mine_name",
+        "ministry_o",
+        "mobile",
+        "name_of_as",
+        "name_of_le",
+        "net_result",
+        "pin_code",
+        "psu_privat",
+        "reg_id",
+        "region",
+        "survey_num",
+        "temp",
+        "type_miner"
+      ],
+      "added_fields": {
+        "source_geometry_valid": "Shapely validity check; false means the source geometry was retained with a known issue."
+      },
+      "source_invalid_gids": [
+        88,
+        342,
+        1121,
+        1203,
+        1204,
+        1327,
+        1491,
+        1658,
+        1701,
+        1799,
+        1807,
+        1917,
+        1926,
+        1933,
+        1936,
+        1980,
+        1981,
+        2003,
+        2004,
+        2027,
+        2089,
+        2121,
+        2164,
+        2282,
+        2421,
+        2449,
+        2450,
+        2538
+      ],
+      "district_groups": 185,
+      "geojson_geometry_and_selected_properties_exact": true,
+      "gpkg_geometry_exact": true,
+      "district_files_exact_and_complete": true,
+      "output_crs": "EPSG:4326",
+      "source_crs_verified": true,
+      "crs_note": "Source EWKB embeds EPSG:4326."
+    },
+    {
+      "key": "minor_lease_concessions",
+      "label": "Minor lease concessions",
+      "records": 36864,
+      "input": {
+        "filename": "minor_lease_concessions.geojson",
+        "bytes": 26145292,
+        "sha256": "be9eaae4da3965cbc5bfc869173f3bd28988e42cef456fcb7788989c8103f1c7"
+      },
+      "retained_source_fields": [
+        "gid",
+        "objectid_1",
+        "mine_code",
+        "state",
+        "district",
+        "taluka",
+        "village",
+        "vil_name11"
+      ],
+      "omitted_source_fields": [
+        "mine_name",
+        "shape_area",
+        "shape_leng",
+        "survey_no"
+      ],
+      "added_fields": {
+        "source_geometry_valid": "Shapely validity check; false means the source geometry was retained with a known issue."
+      },
+      "source_invalid_gids": [
+        9186,
+        15850,
+        23552,
+        23567,
+        24579,
+        25702,
+        25916,
+        31310,
+        31314,
+        31315,
+        32319,
+        33193,
+        34204,
+        35372,
+        35452
+      ],
+      "district_groups": 204,
+      "geojson_geometry_and_selected_properties_exact": true,
+      "gpkg_geometry_exact": true,
+      "district_files_exact_and_complete": true,
+      "output_crs": "EPSG:4326",
+      "source_crs_verified": true,
+      "crs_note": "Source EWKB embeds EPSG:4326."
+    },
+    {
+      "key": "auctioned_reserved_mineral_blocks",
+      "label": "Auctioned / reserved mineral blocks",
+      "records": 236,
+      "input": {
+        "filename": "auctioned_reserved_mineral_blocks.geojson",
+        "bytes": 512495,
+        "sha256": "1854a9386f4624bd77e652f466d6327ba11f3d015b183ae19954a4d2d3143f0c"
+      },
+      "retained_source_fields": [
+        "gid",
+        "mine_code",
+        "block_name",
+        "state",
+        "district",
+        "taluka_teh",
+        "village",
+        "mineral_na",
+        "mineral_ca",
+        "block_area",
+        "mode_of_gr"
+      ],
+      "omitted_source_fields": [
+        "address_pr",
+        "associated",
+        "colour_str",
+        "email_id",
+        "end_use_ca",
+        "method_min",
+        "mobile_num",
+        "name_prefe",
+        "ownership_",
+        "pin_code",
+        "reg_no_ibm",
+        "region_ibm",
+        "survey_num",
+        "temp_minec"
+      ],
+      "added_fields": {
+        "source_geometry_valid": "Shapely validity check; false means the source geometry was retained with a known issue."
+      },
+      "source_invalid_gids": [
+        67,
+        71,
+        205
+      ],
+      "district_groups": 83,
+      "geojson_geometry_and_selected_properties_exact": true,
+      "gpkg_geometry_exact": true,
+      "district_files_exact_and_complete": true,
+      "output_crs": "EPSG:4326",
+      "source_crs_verified": false,
+      "crs_note": "Source WKB has no SRID and catalogue CRS is blank. EPSG:4326 is a working assignment only; coordinates not transformed. Native GeoPackage retains undefined CRS."
+    }
+  ],
+  "total_records": 39675,
+  "sqlite_integrity": "ok",
+  "files": [
+    {
+      "filename": "auctioned_reserved_mineral_blocks.geojson",
+      "bytes": 431040,
+      "sha256": "d6efb94e302675acf721c9a043925fc7a7a66b789c45377701ea96cb870ff803"
+    },
+    {
+      "filename": "auctioned_reserved_mineral_blocks_by_district.zip",
+      "bytes": 162870,
+      "sha256": "12fed313c01f2db07f901c989cec5fb87e722ff08d5bedff096c0929ecc1f9b2"
+    },
+    {
+      "filename": "auctioned_reserved_mineral_blocks_native_crs.gpkg",
+      "bytes": 335872,
+      "sha256": "5d8fadaa1903d7260a756ce204d770d5631d8553b3edd9b965d98580e95dee5a"
+    },
+    {
+      "filename": "india_ugi_mining_layers_2026-11-29.gpkg",
+      "bytes": 17788928,
+      "sha256": "73d8609829b8dde2f74dc2cbed9c49bb7e3320877ec20e46e67be5801a52a514"
+    },
+    {
+      "filename": "major_lease_concessions.geojson",
+      "bytes": 8949806,
+      "sha256": "9a3affc0c21fffda062088a41726add90e62a96fe4b5a8fe9624cacf14cc24a0"
+    },
+    {
+      "filename": "major_lease_concessions_by_district.zip",
+      "bytes": 3215983,
+      "sha256": "1e1ea88cb5e14ef4552e9af80028d434673461028b9b60757d7f64e88a96f48a"
+    },
+    {
+      "filename": "minor_lease_concessions.geojson",
+      "bytes": 23073416,
+      "sha256": "1fe07f280978d81c1f40cf0e75580dd8ba431ae0cf98d3bafd52948a2c30912f"
+    },
+    {
+      "filename": "minor_lease_concessions_by_district.zip",
+      "bytes": 5562974,
+      "sha256": "9fc2d3e842dd7f630410787dbf3ed1da70733340010abf5ba822d3200d35c6b9"
+    }
+  ]
+}
