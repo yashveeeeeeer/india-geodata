@@ -1,19 +1,24 @@
 ---
 layout: default
-title: "Tools and downloads"
-description: "Make maps, explore air quality, and choose dated geospatial downloads for India."
+title: "Projects"
+description: "Projects built on India Geodata -- interactive tools and analyses using India's open geospatial data."
 permalink: /projects/
 ---
 
 <div class="projects-page">
-  <h1>Tools and downloads</h1>
-  <p class="projects-intro">Make a map, explore the data, or choose a version to download.</p>
+  <h1>Projects</h1>
+  <p class="projects-intro">Things built on top of the data in this collection.</p>
 
-  {% for tool in site.data.tools %}
-  <a class="project-card" href="{{ tool.url | relative_url }}">
-    <h2>{{ tool.title | escape }}</h2>
-    <p>{{ tool.description | escape }}</p>
-    {% if tool.id == "air" %}{% assign aq = site.data.air_quality %}{% if aq %}
+  <a class="project-card" href="{{ site.baseurl }}/projects/district-to-ac/">
+    <h2>District totals to Assembly Constituencies</h2>
+    <p>An area crosswalk, code and a short methods note for estimating AC totals from district data.</p>
+  </a>
+
+  <a class="project-card" href="{{ site.baseurl }}/projects/air-quality/">
+    <h2>India Air Quality</h2>
+    <p>Hourly readings from every station in CPCB's monitoring network, mapped and charted by state, district and city.</p>
+    {%- assign aq = site.data.air_quality -%}
+    {%- if aq -%}
     <div class="project-stats">
       <div class="project-stat"><b>{{ aq.pollutants }}</b><i>Pollutants</i></div>
       <div class="project-stat"><b>{{ aq.stations }}</b><i>Stations</i></div>
@@ -21,7 +26,6 @@ permalink: /projects/
       <div class="project-stat"><b>{{ aq.from | slice: 0, 4 }}&ndash;{{ aq.to | slice: 0, 4 }}</b><i>Record</i></div>
       <div class="project-stat" title="Days with at least 25 stations reporting. Coverage varies by pollutant and period."><b>{{ aq.covered }}%</b><i>Well covered</i></div>
     </div>
-    {% endif %}{% endif %}
+    {%- endif -%}
   </a>
-  {% endfor %}
 </div>

@@ -63,14 +63,5 @@ class CatalogueTests(unittest.TestCase):
         for group in groups[1:]:
             self.assertEqual(sorted(f['url'] for f in group['files']), sorted(f['download_url'] for f in catalog[group['name']]['files']))
 
-    def test_all_public_tools_have_one_registry_entry(self):
-        tools = json.loads((ROOT/'docs/_data/tools.json').read_text())
-        self.assertEqual(len(tools),len({t['url'] for t in tools}))
-        for route in ['/mining/','/historical-states/','/soil-bulk-density/','/grid-urban/#energy-power-grid','/grid-urban/#urban-settlement-extents']:
-            self.assertIn(route,[t['url'] for t in tools])
-        for file in ['docs/projects/index.html','docs/_layouts/default.html']:
-            self.assertIn('site.data.tools',(ROOT/file).read_text())
-
-
 if __name__ == '__main__':
     unittest.main()

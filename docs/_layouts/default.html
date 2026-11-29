@@ -25,11 +25,10 @@
         <a href="{{ site.baseurl }}/">Home</a>
         <a href="{{ site.baseurl }}/maps/">Map Maker</a>
         <span class="nav-drop">
-          <a href="{{ site.baseurl }}/projects/">Tools<svg class="nav-caret" width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
+          <a href="{{ site.baseurl }}/projects/">Projects<svg class="nav-caret" width="9" height="9" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 4l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></a>
           <span class="nav-drop-menu">
-            {% for tool in site.data.tools %}{% unless tool.id == "maps" %}
-            <a href="{{ tool.url | relative_url }}">{{ tool.nav_label | escape }}</a>
-            {% endunless %}{% endfor %}
+            <a href="{{ site.baseurl }}/projects/air-quality/">Air Quality</a>
+            <a href="{{ site.baseurl }}/projects/district-to-ac/">District to AC</a>
           </span>
         </span>
         <a href="{{ site.baseurl }}/about">About</a>
