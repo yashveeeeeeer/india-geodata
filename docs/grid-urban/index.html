@@ -1,16 +1,17 @@
 ---
 layout: default
-title: Power-grid and urban-centre downloads
-description: "Dated power lines, substations and urban-centre polygons for India. CSV first, with GeoPackage and GeoJSON options."
+title: Power-grid and settlement downloads
+description: "Dated power lines, substations, urban centres and smaller town clusters for India. CSV first, with GeoPackage and GeoJSON options."
 ---
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/electoral.css">
 <section class="electoral-page container">
   <a href="{{ site.baseurl }}/">&larr; All datasets</a>
-  <h1>Power grid and urban centres</h1>
+  <h1>Power grid and settlements</h1>
   <p>Choose a dataset and dated version.</p>
   <div id="gridPicker" hidden>
     <div class="boundary-filters">
       <label>Dataset<select id="gridCollection"><option value="energy-power-grid">Power lines and substations</option><option value="urban-settlement-extents">Urban settlement extents</option></select></label>
+      <label id="gridLayerLabel" hidden>Layer<select id="gridLayer"></select></label>
       <label>Version<select id="gridVersion"></select></label>
     </div>
     <div id="gridSelection" class="boundary-selection" hidden aria-live="polite">

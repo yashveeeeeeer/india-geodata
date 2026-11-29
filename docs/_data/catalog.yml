@@ -10108,8 +10108,8 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/vijayawada/Vijayawada_Wards.geojson
 - name: urban-settlement-extents
   title: Urban Settlement Extents
-  description: GHSL urban-centre polygons for India with population, area and linked
-    thematic statistics. Reference year 2025, with dated CSV and GIS downloads.
+  description: GHSL urban-centre polygons with linked statistics and a separate smaller-town
+    layer. 2025 modelled extents at 1 km resolution, with dated CSV and GIS downloads.
   category: urban
   level: settlement-extents
   formats:
@@ -10121,18 +10121,29 @@
   release_tag: grid-urban-2026-11-29
   url: data/urban/settlement-extents
   guide_url: /grid-urban/#urban-settlement-extents
-  guide_label: Choose version & download
+  guide_label: Choose layer, version & download
   dataset_kind: versioned-geodata
   sources:
   - name: European Commission, Joint Research Centre / GHSL
     url: https://human-settlement.emergency.copernicus.eu/download.php?ds=ucdb
     authority: European Commission, Joint Research Centre / GHSL
-  citation: Mari Rivero, I. et al. (2024). GHS-UCDB R2024A - GHS Urban Centre Database
+  - name: GHSL GHS-SMOD R2023A V2.0
+    url: https://human-settlement.emergency.copernicus.eu/ghs_smod2023.php
+    authority: European Commission, Joint Research Centre
+  - name: DataMeet India selection outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: DataMeet Community
+  citation: 'Mari Rivero, I. et al. (2024). GHS-UCDB R2024A - GHS Urban Centre Database
     2025. European Commission, Joint Research Centre. https://doi.org/10.2905/1a338be6-7eaf-480c-9664-3a8ade88cbcd.
-    Version 1.2, India subset; reprojected and topology checked.
+    Version 1.2, India subset; reprojected and topology checked. Smaller-town layer:
+    Schiavina, M., Melchiorri, M. and Pesaresi, M. GHS-SMOD R2023A, European Commission,
+    Joint Research Centre. https://doi.org/10.2905/A0DF7A6F-49DE-46EA-9BDE-563437A6E2BA.
+    2025 epoch, V2.0; India classes 22 and 23 polygonised, clipped and reprojected.
+    Methodology: Pesaresi et al. (2024), Advances on the Global Human Settlement Layer
+    by joint assessment of Earth Observation and population survey data. https://doi.org/10.1080/17538947.2024.2390454.'
   coverage:
-    spatial: 2025 urban centres of 50,000+ people; 1 km grid-derived extents. Statistics
-      span different years.
+    spatial: 'India: urban centres and dense/semi-dense town clusters. 1 km modelled
+      extents; choose a layer.'
     temporal: See version and attribute dates
     admin_level: null
   last_updated: '2026-11-29'
@@ -10172,6 +10183,39 @@
     coordinate_system: EPSG:4326
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.geojson.zip
+  - name: ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.csv.zip
+    format: CSV (WKT) · ZIP
+    size: 16.1 MB
+    storage: release
+    size_bytes: 16876665
+    sha256: fea033c9cb16038f98db5b1a6724a9b28b57de38a16b9362409abbb5d6b7a58d
+    row_count: 31497
+    edition: R2023A v2.0 · 2026-11-29
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/settlement-gaps-2026-11-29/ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.csv.zip
+  - name: ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 16.8 MB
+    storage: release
+    size_bytes: 17627470
+    sha256: 99442c9cf6d3cf65279e1acca46aede645c083a3d58903d0497b10982fb68abf
+    row_count: 31497
+    edition: R2023A v2.0 · 2026-11-29
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/settlement-gaps-2026-11-29/ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.gpkg.zip
+  - name: ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.geojson.zip
+    format: GeoJSON · ZIP
+    size: 16.5 MB
+    storage: release
+    size_bytes: 17253997
+    sha256: 4e97c1352252cd4d73d34a56732401d285db0b5281f0387ae8795baec4dcaf49
+    row_count: 31497
+    edition: R2023A v2.0 · 2026-11-29
+    coordinate_system: EPSG:4326
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/settlement-gaps-2026-11-29/ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.geojson.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/grid-urban-2026-11-29
 - name: urban-slums
   title: Slum Boundaries

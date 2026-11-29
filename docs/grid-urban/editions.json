@@ -286,6 +286,81 @@
           "sha256": "a6927bd1d6a1d9697ef9cf0994cf19291745d70e617b321fc7c5bd1fa4b0fa8d"
         }
       ]
+    },
+    {
+      "id": "ghsl-india-town-clusters-R2023A-v2_0-2026-11-29",
+      "collection": "urban-settlement-extents",
+      "layer": "town-clusters",
+      "layer_label": "Smaller town clusters",
+      "title": "Smaller Town Clusters",
+      "version": "R2023A v2.0 · 2026-11-29",
+      "snapshot_date": "2026-11-29",
+      "coverage_note": "2025 dense and semi-dense town clusters; 1 km modelled extents. Excludes existing urban centres.",
+      "source_url": "https://human-settlement.emergency.copernicus.eu/ghs_smod2023.php",
+      "credit": "European Commission, Joint Research Centre / GHSL; DataMeet outline",
+      "license": "CC-BY-4.0",
+      "license_url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_SMOD_GLOBE_R2023A/copyright.txt",
+      "citation": "Schiavina, M., Melchiorri, M. and Pesaresi, M. GHS-SMOD R2023A, European Commission, Joint Research Centre. https://doi.org/10.2905/A0DF7A6F-49DE-46EA-9BDE-563437A6E2BA. 2025 epoch, V2.0; India classes 22 and 23 polygonised, clipped and reprojected. Methodology: Pesaresi et al. (2024), Advances on the Global Human Settlement Layer by joint assessment of Earth Observation and population survey data. https://doi.org/10.1080/17538947.2024.2390454.",
+      "feature_count": 31497,
+      "content_sha256": "2be94a281f0afc5988f94b1a1e249906a202f3a70bbc94acc409beb848417c18",
+      "validation": {
+        "input_features": 31497,
+        "reference_epoch": 2025,
+        "grid_resolution_m": 1000,
+        "source_class_codes": [
+          22,
+          23
+        ],
+        "raster_roundtrip_mismatched_cells": 0,
+        "source_cells_touching_india": {
+          "22": 45847,
+          "23": 53458
+        },
+        "boundary_raster_false_positives": [
+          {
+            "x": 8062000.0,
+            "y": 3244000.0,
+            "class_code": 23
+          }
+        ],
+        "native_overlap_with_existing_centres_m2": 0.0,
+        "published_features": 31497,
+        "excluded_count": 0,
+        "published_invalid_geometries": 0,
+        "published_duplicate_ids": 0,
+        "published_duplicate_geometries": 0,
+        "published_overlap_with_existing_centres_degrees2": 0.0,
+        "published_internal_overlap_degrees2": 0.0,
+        "urban_overlap_trimmed_m2": 6656.177769416768,
+        "class_counts": {
+          "22": 15966,
+          "23": 15531
+        },
+        "clipped_features": 510
+      },
+      "downloads": [
+        {
+          "format": "CSV (WKT) · ZIP",
+          "filename": "ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.csv.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/settlement-gaps-2026-11-29/ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.csv.zip",
+          "bytes": 16876665,
+          "sha256": "fea033c9cb16038f98db5b1a6724a9b28b57de38a16b9362409abbb5d6b7a58d"
+        },
+        {
+          "format": "GeoPackage · ZIP",
+          "filename": "ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.gpkg.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/settlement-gaps-2026-11-29/ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.gpkg.zip",
+          "bytes": 17627470,
+          "sha256": "99442c9cf6d3cf65279e1acca46aede645c083a3d58903d0497b10982fb68abf"
+        },
+        {
+          "format": "GeoJSON · ZIP",
+          "filename": "ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.geojson.zip",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/settlement-gaps-2026-11-29/ghsl-india-town-clusters-R2023A-v2_0-2026-11-29.geojson.zip",
+          "bytes": 17253997,
+          "sha256": "4e97c1352252cd4d73d34a56732401d285db0b5281f0387ae8795baec4dcaf49"
+        }
+      ]
     }
   ]
 }

@@ -73,7 +73,7 @@ test('public metadata agrees, editions are unique, and row accounting reconciles
     assert.equal(report.published_duplicate_ids, 0);
     assert.equal(report.published_features, edition.feature_count);
     assert.equal(report.input_features, report.published_features + (report.excluded_count || report.other_countries_excluded || 0));
-    if (edition.collection === 'urban-settlement-extents') {
+    if (edition.collection === 'urban-settlement-extents' && edition.layer !== 'town-clusters') {
       assert.equal(report.reference_epoch, 2025);
       assert.equal(report.themes.length, 14);
       for (const theme of report.themes) assert.equal(theme.rows, edition.feature_count);
@@ -84,6 +84,22 @@ test('public metadata agrees, editions are unique, and row accounting reconciles
       assert.ok(file.bytes > 0 && !file.url.includes('/latest/'));
     }
   }
+});
+
+test('smaller towns are a separate layer, retain dates and reset to CSV', () => {
+  const town = data.editions.find(e => e.layer === 'town-clusters');
+  assert.ok(town);
+  const { nodes } = picker('#' + town.id);
+  assert.equal(nodes.gridLayer.value, 'town-clusters');
+  assert.equal(nodes.gridLayerLabel.hidden, false);
+  assert.ok(nodes.gridVersion.children.every(o => data.editions.find(e => e.id === o.value).layer === 'town-clusters'));
+  nodes.gridFormat.change('2');
+  nodes.gridLayer.change('urban-centres');
+  assert.equal(nodes.gridFormat.value, '0');
+  assert.equal(nodes.gridVersion.children.length, data.editions.filter(e => e.collection === town.collection && !e.layer).length);
+  nodes.gridCollection.change('energy-power-grid');
+  assert.equal(nodes.gridLayerLabel.hidden, true);
+  assert.equal(nodes.gridFormat.value, '0');
 });
 
 

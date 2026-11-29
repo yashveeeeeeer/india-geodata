@@ -1,0 +1,66 @@
+{
+  "source": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_SMOD_GLOBE_R2023A/GHS_SMOD_E2025_GLOBE_R2023A_54009_1000/V2-0/GHS_SMOD_E2025_GLOBE_R2023A_54009_1000_V2_0.zip",
+    "file": "smod-v2.zip",
+    "sha256": "095879a689b3055461c1cca8d7aae18b95dc497d122754abd1e09e28c4ba49d6",
+    "bytes": 29624748
+  },
+  "source_license": {
+    "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_SMOD_GLOBE_R2023A/copyright.txt",
+    "file": "smod-copyright.txt",
+    "sha256": "f20723519a580fb35b3499870f0b1baea54f483195105416e547f0014f1610d2",
+    "bytes": 540
+  },
+  "citation": "Schiavina, M., Melchiorri, M. and Pesaresi, M. GHS-SMOD R2023A, European Commission, Joint Research Centre. https://doi.org/10.2905/A0DF7A6F-49DE-46EA-9BDE-563437A6E2BA. 2025 epoch, V2.0; India classes 22 and 23 polygonised, clipped and reprojected. Methodology: Pesaresi et al. (2024), Advances on the Global Human Settlement Layer by joint assessment of Earth Observation and population survey data. https://doi.org/10.1080/17538947.2024.2390454.",
+  "snapshot_date": "2026-11-29",
+  "validation": {
+    "input_features": 31497,
+    "reference_epoch": 2025,
+    "grid_resolution_m": 1000,
+    "source_class_codes": [
+      22,
+      23
+    ],
+    "raster_roundtrip_mismatched_cells": 0,
+    "source_cells_touching_india": {
+      "22": 45847,
+      "23": 53458
+    },
+    "boundary_raster_false_positives": [
+      {
+        "x": 8062000.0,
+        "y": 3244000.0,
+        "class_code": 23
+      }
+    ],
+    "native_overlap_with_existing_centres_m2": 0.0,
+    "published_features": 31497,
+    "excluded_count": 0,
+    "published_invalid_geometries": 0,
+    "published_duplicate_ids": 0,
+    "published_duplicate_geometries": 0,
+    "published_overlap_with_existing_centres_degrees2": 0.0,
+    "published_internal_overlap_degrees2": 0.0,
+    "urban_overlap_trimmed_m2": 6656.177769416768,
+    "class_counts": {
+      "22": 15966,
+      "23": 15531
+    },
+    "clipped_features": 510
+  },
+  "excluded_records": [],
+  "existing_centres": {
+    "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/grid-urban-2026-11-29/ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.gpkg.zip",
+    "file": "ghsl-india-urban-centres-R2024A-v1_2-2026-11-29.gpkg.zip",
+    "sha256": "68df3b5a45c52a0f121186ad098408a608d3193849871563e89fd7d1dc069a85",
+    "bytes": 20711802
+  },
+  "country_outline": {
+    "path": "data/administrative/country/india-composite.geojson",
+    "revision": "f92dcd3569d0f6ad3687458ca36fbd32405a7c98",
+    "sha256": "5e44c39b18aa8fe57267d8018fa4ad4a10eaa3aa4cb7cb7382a1813ef8eb8c53",
+    "source_url": "https://github.com/yashveeeeeeer/india-geodata/blob/f92dcd3569d0f6ad3687458ca36fbd32405a7c98/data/administrative/country/india-composite.geojson",
+    "license": "CC-BY-4.0"
+  },
+  "method": "Four-connected class 22/23 patches, no grid resampling; India clipping; exact published urban-centre overlap removal."
+}
