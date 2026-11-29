@@ -1,0 +1,26 @@
+name: Check Delhi transit downloads
+on:
+  pull_request:
+    paths:
+      - 'scripts/*delhi-transit*'
+      - 'tests/*delhi_transit*'
+      - 'tests/delhi-transit.test.js'
+      - 'data/transport/delhi-source-guide/**'
+      - 'docs/projects/delhi-transit/**'
+      - 'docs/_data/delhi_transit.json'
+      - 'docs/assets/js/delhi-transit.js'
+      - '.github/workflows/test-delhi-transit.yml'
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install geopandas pandas pyogrio shapely pyproj
+      - run: python -m unittest discover -s tests -p test_delhi_transit.py
+      - run: node --test tests/delhi-transit.test.js tests/publishing.test.js

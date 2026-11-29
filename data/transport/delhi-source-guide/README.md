@@ -1,20 +1,49 @@
-# Delhi transit source guide
+# Delhi bus and metro GIS
 
-[Read the guide](https://yashveeeeeeer.github.io/india-geodata/projects/delhi-transit/). Checked 2026-11-29.
+[Choose and download GIS files](https://yashveeeeeeer.github.io/india-geodata/projects/delhi-transit/). Acquired 29 November 2026 from Delhi Transport Stack's public OTD endpoints. The old directory and source-register URLs are retained.
 
-`sources.csv` is a five-record source register covering schedules, travel behaviour and observed usage. `sources.json` adds portal-advertised counts, explicit unperformed feed checks, and hashes of privately inspected official reports. Neither file contains a transit feed, survey microdata or a ridership panel. The original guide and register use CC BY 4.0; this does not relicense any linked source.
+| Feed | Stops | Route IDs | Supplied shapes | Trips | Calendar in source |
+| --- | ---: | ---: | ---: | ---: | --- |
+| DTC / DIMTS bus, v32 | 6,862 | 2,574 | 3,498 | 80,357 | 2025-01-01 to 2040-01-01 |
+| DMRC metro | 262 | 36 | 36 | 5,438 | 2019-01-01 to 2025-12-31 |
 
-## Access and coverage
+These are downloaded snapshots. A calendar is not a historical panel, proof of operating frequency, or a guarantee of service through its end date. The metro feed does not establish the complete 2026 network. Bus coverage includes services outside Delhi, including Karnal and Rewari. Both original OTD form endpoints returned HTTP 504; these are the Transport Stack editions, not copies of an unreceived older download.
 
-- [Bus GTFS](https://otd.delhi.gov.in/data/static/) and [DMRC GTFS](https://otd.delhi.gov.in/data/staticDMRC/) are separate OTD downloads. The portal requires name, email, usage type, purpose and acceptance of [its terms](https://otd.delhi.gov.in/static/assets/terms-and-conditions.pdf). No form was submitted. Feed contents, actual operator coverage and service validity remain unverified. The page dates and counts are not a 2026 service guarantee. [OTD documentation](https://otd.delhi.gov.in/documentation/) describes estimated bus times and an authorized real-time vehicle-position API; neither is passenger ridership.
-- [NCRPB transport plan](https://ncrpb.nic.in/pdf_files/FunctionalPlanonTransportforNCR.pdf) downloaded successfully (288 pages). Printed pages 67-70 describe commuter and stated-preference studies; printed xiv (PDF 189) records 5,156 commuter and 748 stated-preference samples. CES primary-survey references are dated 2007; the plan was approved in 2009. The 2032 title is a planning horizon, not a survey year. No downloadable respondent records, survey weights, household travel diary or current household sampling frame was verified.
-- [Economic Survey Transport chapter](https://delhiplanning.delhi.gov.in/sites/default/files/Planning/12_chapter_12_transport.pdf) downloaded successfully (30 pages). Statements 12.6, 12.7 and 12.9 report daily averages separately for DMRC, DTC and Cluster. Metro counts become corridor-based passenger journeys in 2019-20. The 2020-21 metro row covers 7 September 2020 to 31 March 2021. The 2025-26 metro and DTC rows end on 19 and 20 March 2026 respectively; Cluster ends in 2024-25. Preserve the table's DTC value rather than silently adopting the different adjacent prose. Airport Line and Rapid Metro appear in the metro table heading, and network extent changes.
-- [SDG Data Snapshot](https://des.delhi.gov.in/sites/default/files/DES/universal-tab/datasnapshotsdg2025.pdf) downloaded successfully (84 pages). Printed pages 99-100 report annual series of daily averages in millions for Metro and DTC/Cluster combined, 2015-16 to 2024-25. Preserve published precision and series definitions rather than forcing exact agreement with the Economic Survey.
+## Files
 
-## Terms and validation
+Each network has a GeoPackage with `stops`, `shapes` and `routes`, separate GeoJSON files for each layer, a route table and a route-to-shape CSV. Every original GTFS ZIP is mirrored byte-for-byte, preserving all schedules and other source tables. IDs remain strings. Coordinates are WGS84, EPSG:4326.
 
-The [Planning Department policy](https://delhiplanning.delhi.gov.in/planning/copyright-policy) and [DES policy](https://des.delhi.gov.in/des/copyright-policy) require permission for reproduction. Source access and permission to publish copies are separate. Official reports are linked, not mirrored or labelled open data. NCRPB microdata access and reuse terms remain unverified.
+- `stops`: source stop coordinates and attributes.
+- `shapes`: one row per source shape, ordered by numeric `shape_pt_sequence` without snapping, simplification or interpolation.
+- `routes`: one row per route/shape pair, joined to source route attributes; `trip_count` is the number of scheduled trips referencing that pair across all service IDs, not daily service or passenger counts.
+- `geometry_status=single_point_source_shape`: two bus shapes, `shp_3_2561` and `shp_3_2626`, have one distinct coordinate and cannot form a line. The records retain null geometry. Their route IDs, `3565` and `3738`, also have usable shapes; no route identity is dropped.
 
-The inspection record retains report byte counts, SHA-256 digests and PDF page numbers. Report values and notes were visually checked against the downloaded pages. It is not a GTFS validity certificate. After authorized feed acquisition, check ZIP integrity; actual `agency.txt` operators; required files and fields; unique IDs; route/trip/stop/service foreign keys; `calendar.txt` and `calendar_dates.txt`; chronological stop sequences and GTFS times (including hours above 24); WGS84 stop coordinates; and any shapes. Record the actual service dates separately from portal update dates, and retain original bytes and source terms.
+These files contain points and lines, not polygon boundaries or service-area estimates. Supplied route shapes are not certified road or track surveys.
 
-Expansion requires a named city/operator, time period and priority among schedules, travel behaviour and observed usage. Route-level boardings, ticket transactions and national coverage are not supplied by this guide.
+## Verification
+
+The independent verifier rereads GTFS with Python's CSV reader. It checks every stop and shape vertex against GeoJSON and reopened GeoPackage layers; complete ID sets and joins; original ZIP hashes; geometry validity; SQLite integrity; service references; stop sequences; and times including hours above 24. It also measures unique stop/shape pair distances in EPSG:32643. No missing foreign keys, duplicate primary IDs, invalid time strings, or backwards times were found.
+
+81 bus and 26 metro stop/shape pairs exceed 100 m; none exceed 500 m (maximum 131.78 m and 188.69 m respectively). Coordinates are retained, not silently corrected. Bus `feed_info.txt` contains two publisher rows; a full GTFS validator certification is not claimed. Four named-place comparisons against OpenStreetMap are 28.87-96.76 m from the source stop locations; those are spot checks, not a survey of every feature. See [verification.json](verification.json) and [source-receipts.json](source-receipts.json).
+
+## Reproduce
+
+Install Python 3.12 with `geopandas`, `pandas`, `pyogrio`, `shapely` and `pyproj`. Download `delhi_buses_static_gtfs_v1.zip` and `dmrc_static_gtfs_v1.zip` from the release or the exact source URLs in `source-receipts.json` into `input/`.
+
+```sh
+python scripts/build-delhi-transit-gis.py --source-dir input --output-dir output
+python scripts/verify-delhi-transit-gis.py --source-dir input --output-dir output --report output/verification.json
+python -m unittest discover -s tests -p test_delhi_transit.py
+```
+
+The verifier regenerates exhaustive source-to-export and timetable checks. The published report additionally records the four dated independent reference checks and source limitations. Binary GeoPackage hashes may change on rebuild because of container timestamps; IDs, coordinates and attributes must match.
+
+## Attribution and terms
+
+Source: **Delhi Transport Stack**, Delhi Transport Corporation, Delhi Integrated Multi-Modal Transit System Ltd., and Delhi Metro Rail Corporation. GIS editions are format conversions with route/shape joins and diagnostic flags; original archives are unchanged. Data are provided as-is without a guarantee of accuracy or fitness.
+
+The [Transport Stack license](https://dts-backend.transportstack.in/api/document/download/5/02fde801-a396-4463-a7ba-3dab62638f68), Schedule 1, permits derivatives, use of parts and redistribution within collections, and requires attribution and identification of changes. It restricts redistribution of the licensed work on its own. These downloads are part of India Geodata's collection of works from multiple sources. Retain the source terms and notices when reusing them. The license PDF is included in the release. This is not CC BY licensing of the feeds.
+
+## Surveys and ridership
+
+The existing `sources.csv` and `sources.json` still document five sources. Their authored register is CC BY 4.0; linked report content retains its publisher's terms. NCRPB's historical survey report is not respondent microdata. Economic Survey and SDG tables report system-level daily average ridership, with different definitions and partial periods. These GIS files do not add ridership, ticket transactions or household travel diaries.
