@@ -1,0 +1,327 @@
+{
+  "retrieved_on": "2026-11-29",
+  "source": "https://ugi.pmgatishakti.gov.in/",
+  "scope": "All records in the three observed UGI Ministry of Mines layers. Completeness against the portal inventory does not establish every real-world Indian lease.",
+  "total_records": 39675,
+  "total_source_invalid_geometries": 46,
+  "access": "Normal signed-in Query Builder actions; response-only snapshots saved from Edge Network. Client-format decoding performed locally.",
+  "geometry_policy": "Original query response WKB/EWKB preserved. No clipping, simplification, repair or constructed polygons.",
+  "layers": [
+    {
+      "key": "major_lease_concessions",
+      "portal_label": "Existing major lease concession",
+      "catalogue_count": 2575,
+      "unique_records": 2575,
+      "gid_min": 1,
+      "gid_max": 2575,
+      "gid_range_contiguous": true,
+      "repeated_records_identical": 439,
+      "source_embedded_srids": {
+        "4326": 2575
+      },
+      "output_crs": "EPSG:4326",
+      "crs_evidence": "EPSG:4326 is embedded in every original EWKB geometry.",
+      "geometry_types": {
+        "MultiPolygon": 2575
+      },
+      "valid_geometries": 2547,
+      "invalid_source_geometries": 28,
+      "empty_geometries": 0,
+      "bounds": [
+        68.5788829189246,
+        8.179934520469688,
+        93.59318247798905,
+        34.08796616256228
+      ],
+      "vertices_including_ring_closures": 211806,
+      "state_counts": {
+        "ANDHRA PRADESH": 251,
+        "ASSAM": 3,
+        "BIHAR": 6,
+        "CHHATTISGARH": 158,
+        "GOA": 7,
+        "GUJARAT": 442,
+        "HIMACHAL PRADESH": 33,
+        "JAMMU & KASHMIR (UT)": 24,
+        "JHARKHAND": 133,
+        "KARNATAKA": 237,
+        "KERALA": 4,
+        "MADHYA PRADESH": 383,
+        "MAHARASHTRA": 100,
+        "MEGHALAYA": 18,
+        "ODISHA": 121,
+        "RAJASTHAN": 165,
+        "TAMIL NADU": 422,
+        "TELANGANA": 61,
+        "UTTAR PRADESH": 2,
+        "UTTARAKHAND": 4,
+        "WEST BENGAL": 1
+      },
+      "district_groups": 185,
+      "exact_geometry_roundtrip_gpkg": true,
+      "exact_geometry_roundtrip_geojson": true,
+      "exact_geojson_properties_roundtrip": true,
+      "district_zip_integrity": "ok",
+      "exact_duplicate_geometry_groups": 0,
+      "exact_duplicate_geometry_records": 0,
+      "null_district_records": 3,
+      "source_capture_evidence": [
+        {
+          "query": "district = 'Kendujhar'",
+          "records": 18,
+          "source": {
+            "file": "query-district-kendujhar-original.json",
+            "bytes": 63658,
+            "sha256": "78edf741c757f6c4862d1814bc7fab7e1ca4764f956147ea33d50980c11f96ce"
+          },
+          "decoded": {
+            "file": "query-district-kendujhar-original-decoded.json",
+            "bytes": 47107,
+            "sha256": "f549ac100680281a884433eb9feade3fb2abbd183de30a8717bf9191a29056be"
+          },
+          "response_integrity_verified": true
+        },
+        {
+          "query": "district != 'Kendujhar'",
+          "records": 2554,
+          "source": {
+            "file": "query-district-other-original.json",
+            "bytes": 12065382,
+            "sha256": "d5622c8826a2ad69777cc371dd87662018d3a1027aa223be1defa7dbe3a293f0"
+          },
+          "decoded": {
+            "file": "query-district-other-original-decoded.json",
+            "bytes": 9048399,
+            "sha256": "9764601b056aee1ddc2fd974d20ae5f4d9616e5d29d62d09907178ee538501aa"
+          },
+          "response_integrity_verified": true
+        },
+        {
+          "query": "state = 'GUJARAT'",
+          "records": 442,
+          "source": {
+            "file": "query-state-gujarat-original.json",
+            "bytes": 1561122,
+            "sha256": "59d6b01ed9652ba81dc155923661644288f4b361543437c472c937c62f8ff687"
+          },
+          "decoded": {
+            "file": "query-state-gujarat-original-decoded.json",
+            "bytes": 1170205,
+            "sha256": "47c879a303fdb3fd8820cf783e701ee6d0f633231067c5d4c0de716ba461f824"
+          },
+          "response_integrity_verified": true
+        }
+      ],
+      "position_review": {
+        "representative_points_in_named_reference_state": 2562,
+        "outside_named_reference_state": 13,
+        "unmatched_state_labels": []
+      }
+    },
+    {
+      "key": "minor_lease_concessions",
+      "portal_label": "Existing minor lease concession",
+      "catalogue_count": 36864,
+      "unique_records": 36864,
+      "gid_min": 1,
+      "gid_max": 36864,
+      "gid_range_contiguous": true,
+      "repeated_records_identical": 0,
+      "source_embedded_srids": {
+        "4326": 36864
+      },
+      "output_crs": "EPSG:4326",
+      "crs_evidence": "EPSG:4326 is embedded in every original EWKB geometry.",
+      "geometry_types": {
+        "MultiPolygon": 36864
+      },
+      "valid_geometries": 36849,
+      "invalid_source_geometries": 15,
+      "empty_geometries": 0,
+      "bounds": [
+        68.65602848532637,
+        8.212503027892467,
+        95.63922222202797,
+        33.791144176162845
+      ],
+      "vertices_including_ring_closures": 314261,
+      "state_counts": {
+        "ANDHRA PRADESH": 2434,
+        "ASSAM": 17,
+        "BIHAR": 401,
+        "CHHATTISGARH": 22,
+        "GOA": 28,
+        "GUJARAT": 7647,
+        "HARYANA": 80,
+        "HIMACHAL PRADESH": 2,
+        "JAMMU & KASHMIR": 134,
+        "JHARKHAND": 52,
+        "KARNATAKA": 99,
+        "KERALA": 16,
+        "MADHYA PRADESH": 37,
+        "MAHARASHTRA": 6,
+        "ODISHA": 1,
+        "PUNJAB": 115,
+        "RAJASTHAN": 22855,
+        "TAMIL NADU": 1574,
+        "TELANGANA": 1269,
+        "UTTAR PRADESH": 75
+      },
+      "district_groups": 204,
+      "exact_geometry_roundtrip_gpkg": true,
+      "exact_geometry_roundtrip_geojson": true,
+      "exact_geojson_properties_roundtrip": true,
+      "district_zip_integrity": "ok",
+      "exact_duplicate_geometry_groups": 84,
+      "exact_duplicate_geometry_records": 168,
+      "null_district_records": 0,
+      "source_capture_evidence": [
+        {
+          "query": "state = 'RAJASTHAN'",
+          "records": 22855,
+          "source": {
+            "file": "minor-state-rajasthan-original.json",
+            "bytes": 18466782,
+            "sha256": "40504f3e03b1221b7c6ea118c0a89187d1277e8e71a7841cc66f09b603c44ef5"
+          },
+          "decoded": {
+            "file": "minor-state-rajasthan-original-decoded.json",
+            "bytes": 13849451,
+            "sha256": "f323e60316ea712bf4e914dbb59fc6848d729057571f494345113cafc81b190c"
+          },
+          "response_integrity_verified": true
+        },
+        {
+          "query": "state != 'RAJASTHAN'",
+          "records": 14009,
+          "source": {
+            "file": "minor-state-other-original.json",
+            "bytes": 13994646,
+            "sha256": "abe3c35f5f36c57c91d25913441315c0663deab4dd04a2a2ce9f97c1a5b5ba8e"
+          },
+          "decoded": {
+            "file": "minor-state-other-original-decoded.json",
+            "bytes": 10495349,
+            "sha256": "8cd6f0060f5ef130f02c1acf0f866b84474dd0cc92763599951999b7b9df8515"
+          },
+          "response_integrity_verified": true
+        }
+      ],
+      "position_review": {
+        "representative_points_in_named_reference_state": 36736,
+        "outside_named_reference_state": 128,
+        "unmatched_state_labels": []
+      }
+    },
+    {
+      "key": "auctioned_reserved_mineral_blocks",
+      "portal_label": "Auctioned /Reserved mineral blocks",
+      "catalogue_count": 236,
+      "unique_records": 236,
+      "gid_min": 1,
+      "gid_max": 236,
+      "gid_range_contiguous": true,
+      "repeated_records_identical": 210,
+      "source_embedded_srids": {
+        "0": 236
+      },
+      "output_crs": "EPSG:4326",
+      "crs_evidence": "Original WKB has no embedded SRID. Catalogue CRS, projection, datum and extent fields were blank. Coordinates are longitude/latitude consistent with named Indian locations; EPSG:4326 is an explicit working assignment for output compatibility, not a verified source datum. An additional native GeoPackage retains undefined CRS.",
+      "geometry_types": {
+        "MultiPolygon": 236
+      },
+      "valid_geometries": 233,
+      "invalid_source_geometries": 3,
+      "empty_geometries": 0,
+      "bounds": [
+        68.67535997208512,
+        13.3381172463,
+        92.80331222222222,
+        27.799810805555598
+      ],
+      "vertices_including_ring_closures": 9690,
+      "state_counts": {
+        "ANDHRA PRADESH": 5,
+        "ASSAM": 5,
+        "BIHAR": 1,
+        "CHHATTISGARH": 29,
+        "GOA": 12,
+        "GUJARAT": 30,
+        "JHARKHAND": 2,
+        "KARNATAKA": 19,
+        "MADHYA PRADESH": 28,
+        "MAHARASHTRA": 14,
+        "MEGHALAYA": 9,
+        "ODISHA": 20,
+        "RAJASTHAN": 54,
+        "TELANGANA": 3,
+        "UTTAR PRADESH": 5
+      },
+      "district_groups": 83,
+      "exact_geometry_roundtrip_gpkg": true,
+      "exact_geometry_roundtrip_geojson": true,
+      "exact_geojson_properties_roundtrip": true,
+      "district_zip_integrity": "ok",
+      "exact_duplicate_geometry_groups": 0,
+      "exact_duplicate_geometry_records": 0,
+      "null_district_records": 4,
+      "source_capture_evidence": [
+        {
+          "query": "mineral_ca = 'CL'",
+          "records": 1,
+          "source": {
+            "file": "auction-category-cl-original.json",
+            "bytes": 2018,
+            "sha256": "f9ee30e24142c5429cecfc7df32f82a10bc6935748350ffc11dfa76750f78454"
+          },
+          "decoded": {
+            "file": "auction-category-cl-original-decoded.json",
+            "bytes": 877,
+            "sha256": "2dd884480d87bab0acfc8a52d3a14e4a228b1fe50503831ea1e9b1c0e7ec3e3d"
+          },
+          "response_integrity_verified": true
+        },
+        {
+          "query": "mineral_ca != 'CL'",
+          "records": 228,
+          "source": {
+            "file": "auction-category-other-original.json",
+            "bytes": 627366,
+            "sha256": "c9e7ff8db5b40e86f5f45210bfa358aa6d386069fa64231a9e09e6969acb6423"
+          },
+          "decoded": {
+            "file": "auction-category-other-original-decoded.json",
+            "bytes": 469888,
+            "sha256": "cfd83d355b892920235b602af64ccce55cd9f680dc566c7a9acafc8111061e19"
+          },
+          "response_integrity_verified": true
+        },
+        {
+          "query": "state != 'KARNATAKA'",
+          "records": 217,
+          "source": {
+            "file": "auction-state-other-original.json",
+            "bytes": 609702,
+            "sha256": "6774c7aedaca86ae5fc6bfcce1e029069acd2e03c3dc98ce7d747e895ee925d0"
+          },
+          "decoded": {
+            "file": "auction-state-other-original-decoded.json",
+            "bytes": 456641,
+            "sha256": "5082c4e1970e9410c880d2ae63da9669c095dab86c12261b269627f976036806"
+          },
+          "response_integrity_verified": true
+        }
+      ],
+      "position_review": {
+        "representative_points_in_named_reference_state": 235,
+        "outside_named_reference_state": 1,
+        "unmatched_state_labels": []
+      }
+    }
+  ],
+  "sqlite_integrity": "ok",
+  "source_dates": "Actual source update, survey, lease-validity and operating-status dates unverified. Retrieval date is not a source date.",
+  "units": "Major lease_area and auction block_area do not have a verified universal unit. Minor shape_leng matches planar longitude/latitude degree length; shape_area is not a validated physical area measure. Original values unchanged.",
+  "position_review_limit": "Representative points compared with an existing local 36-state reference. Reference provenance, date and accuracy not independently established for this check. Mismatches are review flags, not confirmed source errors. No source geometry or label corrected.",
+  "public_artifacts": "Validation metadata only. Exact geometry, source attributes containing contact fields, response bodies and client source remain private pending redistribution terms."
+}

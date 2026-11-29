@@ -1,6 +1,6 @@
 # Official mining layers: source assessment
 
-Checked on 29 November 2026. The [PM GatiShakti Public / UGI portal](https://ugi.pmgatishakti.gov.in/) works in a normal browser with authorized sign-in. The earlier HTTP 403 came from automated public-page requests and did not establish that the portal was unavailable. All 2,575 major-lease records have now been captured and validated privately from live query responses. Public redistribution terms remain unverified.
+Checked on 29 November 2026. The [PM GatiShakti Public / UGI portal](https://ugi.pmgatishakti.gov.in/) works in a normal browser with authorized sign-in. The earlier HTTP 403 came from automated public-page requests and did not establish that the portal was unavailable. All three mining layers, totalling 39,675 records, have now been captured and validated privately from live query responses. Public redistribution terms remain unverified.
 
 ## Verified live layers
 
@@ -12,7 +12,7 @@ Open **Visualization Map**, then **Layers > Add Dataset**. Search **lease** in t
 | Existing minor lease concession | 36,864 |
 | Auctioned /Reserved mineral blocks | 236 |
 
-These are catalogue counts observed on the check date. The major-lease count was independently matched by the downloaded records; the other two layers were not downloaded. For the major-lease layer, **Details** shows EPSG:4326, quarterly update frequency and security classification **Public**. Created-on and temporal-extent fields are blank. The displayed bounds are west 68.5789, south 8.1799, east 93.5932 and north 34.088 degrees. Usage License, Data Sharing Policy, data source, lineage, accuracy and completeness fields are blank. A quarterly frequency does not establish the last actual update.
+These are catalogue counts observed on the check date, independently matched by downloaded records in all three layers. This verifies completeness against the observed portal inventory, not every real-world lease in India. For the major-lease layer, **Details** shows EPSG:4326, quarterly update frequency and security classification **Public**. Created-on and temporal-extent fields are blank. The displayed bounds are west 68.5789, south 8.1799, east 93.5932 and north 34.088 degrees. Usage License, Data Sharing Policy, data source, lineage, accuracy and completeness fields are blank. A quarterly frequency does not establish the last actual update.
 
 The major-lease **Query Builder** exposes `mine_code`, `mineral_na`, `end_use`, `mode_of_gr`, `mine_name`, `state`, `district`, `ibm_regist`, `method_of_`, `region`, `psu_privat`, `name_of_as` and `ministry_o`. A live feature popup also exposes lease area, concession type, location and other attributes, including fields labelled `D1920 2223` and `CS 2223`. No unit or authoritative definition for those two fields was shown. A period in a field label is not a dataset update date. No current operating-status field was verified.
 
@@ -31,6 +31,19 @@ Validation found 2,575 nonempty MultiPolygons, 211,806 vertices including ring c
 Mine-click WMS responses also contain geometry, but its detail changes with map scale. A wider view returned up to 50 features with substantially simplified outlines. Those responses were excluded from the full-detail dataset. The query geometry is not evidence of cadastral accuracy, a recent survey, current lease validity or operating status. Source `lease_area` units and the actual update date remain unverified.
 
 The complete files remain private because redistribution terms have not been established and the full source schema includes contact fields. This is a verified account-level capture, not a provider-supported public GIS download.
+
+## Verified minor-lease and auction-block captures
+
+The same normal Query Builder workflow captured 36,864 minor concessions and 236 auctioned/reserved blocks. The minor state queries returned 22,855 records for `state = 'RAJASTHAN'` and 14,009 for its complement. Every source `gid` from 1 through 36864 is present. Auction category queries returned 1 record for `mineral_ca = 'CL'` and 228 for its complement. A state query recovered seven null-category records in Goa and Uttar Pradesh; 210 repeated complete records matched exactly. Every auction `gid` from 1 through 236 is present.
+
+| Layer | Nonempty MultiPolygons | Source-invalid geometry | Exact duplicate geometry groups | District groups |
+| --- | ---: | ---: | ---: | ---: |
+| Minor concessions | 36,864 | 15 | 84 pairs, retained under distinct IDs | 204 |
+| Auctioned/reserved blocks | 236 | 3 | 0 | 83 |
+
+The minor EWKB embeds EPSG:4326. Auction WKB has no embedded SRID, and its catalogue CRS, projection, datum and extent fields are blank. Private combined-file and GeoJSON outputs use an explicitly documented WGS84 working assignment for the longitude/latitude coordinates; an additional native GeoPackage retains undefined CRS. The auction datum remains unverified. All original coordinates and GeoJSON properties round-trip exactly, with SQLite and ZIP integrity checks passing. Source-invalid and duplicate geometries were preserved, not repaired or removed. Four auction records have null district values and remain in unassigned groups.
+
+Minor `shape_leng` agrees with planar length in geographic degrees, not metres. Source area fields are retained without claiming a universal unit. A positional check against an existing local state reference flags 128 minor and one auction representative points outside their named states, mostly near boundaries. The reference's date and accuracy were not independently established, so these flags do not prove source errors. No features were moved or relabelled. See the [all-layer validation summary](ugi-all-layers-validation-summary.json).
 
 ## Downloadable community archives checked
 
@@ -73,4 +86,4 @@ Mineral resources, deposits and occurrences are separate evidence of geology. Th
 
 The [India Maus v2 selection](README.md) is an openly licensed, imagery-based 2019 mining land footprint product. It is a separate product from the government concessions and auction-block layers. The full upstream file and actual India records were downloaded and validated; the public data license is CC BY-SA 4.0.
 
-The national major-lease download and geometry validation are complete for the observed 2,575-record layer. [Issue #85](https://github.com/yashveeeeeeer/india-geodata/issues/85) remains open for source-specific redistribution terms, a provider-supported public export, actual update date and authoritative field units. Minor concessions and auction/reserved blocks are separate scope. No provider was contacted, and no exact-layer geometry or contact fields are published here.
+National capture and geometry validation are complete for all three observed layers: 2,575 major leases, 36,864 minor leases and 236 auctioned/reserved blocks. [Issue #85](https://github.com/yashveeeeeeer/india-geodata/issues/85) remains open for source-specific redistribution terms, a provider-supported public export, actual update dates, authoritative field units and the auction datum. Positional review flags remain unresolved. No provider was contacted, and no exact-layer geometry or contact fields are published here.
