@@ -1,12 +1,12 @@
 {
   "name": "env-soil-bulk-density",
-  "title": "Soil Bulk Density by Coordinate (SoilGrids 2.0)",
-  "description": "Modelled fine-earth bulk density at 250 m. Choose among six depths; CSV and small raster examples include prediction uncertainty. Python tools extract your coordinates or region.",
+  "title": "India Soil Bulk Density (SoilGrids 2.0)",
+  "description": "India-wide 250 m GeoTIFFs at six depths. Each file contains mean, median and prediction bounds. Original model values and nodata are preserved.",
   "category": "environment",
   "level": "soil-bulk-density",
   "coverage": {
-    "spatial": "Extraction route for India; downloadable examples cover three land coordinates, two nodata checks, and a small northern India raster window",
-    "temporal": "SoilGrids 2.0, RUN03; rolling source files retrieved 2026-11-29. Not an annual series",
+    "spatial": "India clipped to the DataMeet SOI outline, including island groups; source nodata retained",
+    "temporal": "SoilGrids 2.0 / RUN03 static model; March 2020 input snapshot. Retrieved 2026-11-29; not an annual series",
     "depths_cm": [
       "0-5",
       "5-15",
@@ -14,7 +14,46 @@
       "30-60",
       "60-100",
       "100-200"
-    ]
+    ],
+    "inside_outline_pixels": 52588333,
+    "valid_pixels_by_depth_and_band": {
+      "0-5cm": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ],
+      "5-15cm": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ],
+      "15-30cm": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ],
+      "30-60cm": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ],
+      "60-100cm": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ],
+      "100-200cm": [
+        50245777,
+        50245777,
+        50245777,
+        50245777
+      ]
+    }
   },
   "sources": [
     {
@@ -26,6 +65,11 @@
       "name": "Original bdod VRT indexes and GeoTIFF tiles",
       "url": "https://files.isric.org/soilgrids/latest/data/bdod/",
       "authority": "ISRIC - World Soil Information"
+    },
+    {
+      "name": "Country clipping outline: DataMeet SOI variant",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet Community"
     }
   ],
   "license": {
@@ -41,13 +85,13 @@
   "coordinate_system": "CSV: EPSG:4326, named longitude and latitude; rasters: native Interrupted Goode Homolosine on WGS84, 250 m",
   "storage": {
     "repo_files": true,
-    "release_tag": null
+    "release_tag": "soil-bulk-density-india-2026-11-29"
   },
   "guide_url": "/soil-bulk-density/",
-  "guide_label": "Choose depth & extract",
+  "guide_label": "Choose depth & download GIS",
   "last_updated": "2026-11-29",
   "checked_on": "2026-11-29",
-  "citation": "ISRIC - World Soil Information, SoilGrids 2.0; Poggio et al. (2021), https://doi.org/10.5194/soil-7-217-2021. Coordinate extraction and regional subsets by India Geodata.",
+  "citation": "ISRIC - World Soil Information, SoilGrids 2.0; Poggio et al. (2021), https://doi.org/10.5194/soil-7-217-2021. Country outline: DataMeet SOI variant. Country clipping and GeoTIFF packaging by India Geodata.",
   "terms_summary": "CC BY 4.0. Attribute ISRIC and the source publication; identify extraction and unit conversion. Retain source uncertainty.",
   "property": "Bulk density of fine earth (bdod), modelled; soil density definition must be chosen for the application",
   "units": {
@@ -67,9 +111,87 @@
     "product": "SoilGrids 2.0",
     "vrt_code_version": "v2.0.0",
     "vrt_outputs_version": "RUN03",
-    "snapshot_manifest": "india-example-bulk-density.manifest.json"
+    "snapshot_manifest": "build-manifest.json (release asset)"
   },
   "files": [
+    {
+      "filename": "india-bulk-density-0-5cm.tif",
+      "depth": "0-5cm",
+      "label": "0-5 cm",
+      "format": "geotiff",
+      "storage": "release",
+      "size_bytes": 141007769,
+      "size": "134.5 MB",
+      "sha256": "4fd9f73328f3ba6387312ce64feda43188e06986198a61cb3e37e4295e691f24",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-0-5cm.tif",
+      "description": "India 0-5 cm; four bands: mean, median, q05, q95"
+    },
+    {
+      "filename": "india-bulk-density-5-15cm.tif",
+      "depth": "5-15cm",
+      "label": "5-15 cm",
+      "format": "geotiff",
+      "storage": "release",
+      "size_bytes": 137013895,
+      "size": "130.7 MB",
+      "sha256": "91f2819fb31f77ebdd09beb5b0230063ff737553255d5ea9c87a913ba1b9c4f8",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-5-15cm.tif",
+      "description": "India 5-15 cm; four bands: mean, median, q05, q95"
+    },
+    {
+      "filename": "india-bulk-density-15-30cm.tif",
+      "depth": "15-30cm",
+      "label": "15-30 cm",
+      "format": "geotiff",
+      "storage": "release",
+      "size_bytes": 138594786,
+      "size": "132.2 MB",
+      "sha256": "95b1db6e36a78733598ada82c3d972aeb5cf7dbd4047544616afc6c7a92183dd",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-15-30cm.tif",
+      "description": "India 15-30 cm; four bands: mean, median, q05, q95"
+    },
+    {
+      "filename": "india-bulk-density-30-60cm.tif",
+      "depth": "30-60cm",
+      "label": "30-60 cm",
+      "format": "geotiff",
+      "storage": "release",
+      "size_bytes": 136422600,
+      "size": "130.1 MB",
+      "sha256": "75b8ea8e2995fd22bfd827cee16d839ab301eb0c76dcb404ab27ded4ae3b6092",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-30-60cm.tif",
+      "description": "India 30-60 cm; four bands: mean, median, q05, q95"
+    },
+    {
+      "filename": "india-bulk-density-60-100cm.tif",
+      "depth": "60-100cm",
+      "label": "60-100 cm",
+      "format": "geotiff",
+      "storage": "release",
+      "size_bytes": 136555464,
+      "size": "130.2 MB",
+      "sha256": "dea58d351274d633524ca2acad1fb2c543ec54c8527b4ecb1b914a623ac75a79",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-60-100cm.tif",
+      "description": "India 60-100 cm; four bands: mean, median, q05, q95"
+    },
+    {
+      "filename": "india-bulk-density-100-200cm.tif",
+      "depth": "100-200cm",
+      "label": "100-200 cm",
+      "format": "geotiff",
+      "storage": "release",
+      "size_bytes": 135440707,
+      "size": "129.2 MB",
+      "sha256": "c67d0bc8708450b18d73238b37ad4a9a0c8a88dad72b27b903bb0ac78157c99c",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-100-200cm.tif",
+      "description": "India 100-200 cm; four bands: mean, median, q05, q95"
+    },
+    {
+      "filename": "national-verification.json",
+      "format": "json",
+      "storage": "repo",
+      "description": "Full national raster verification report"
+    },
     {
       "filename": "india-example-bulk-density.csv",
       "format": "csv",
@@ -101,7 +223,7 @@
     {
       "filename": "integrity.json",
       "format": "json",
-      "description": "Published download checksums and data checks",
+      "description": "Checksums and data checks for the earlier coordinate and small raster examples",
       "storage": "repo",
       "size": "13.3 KB"
     },
@@ -196,5 +318,18 @@
       "storage": "repo",
       "size": "14.3 KB"
     }
+  ],
+  "raster_bands": {
+    "1": "mean",
+    "2": "median",
+    "3": "q05",
+    "4": "q95"
+  },
+  "method": "Native-grid crop and pixel-centre country mask, no base-resolution resampling; lossless Cloud Optimized GeoTIFF with nearest-neighbour overviews",
+  "validation": "Every output pixel compared to original tile values, source and output hashes, masks, quantile order and independent coordinate checks; see national-verification.json",
+  "limitations": [
+    "Model predictions, not observations or an annual series.",
+    "Source nodata remains missing, including model gaps and cells without a soil prediction.",
+    "The clipping outline is the repository DataMeet SOI variant, not a newly certified national boundary."
   ]
 }

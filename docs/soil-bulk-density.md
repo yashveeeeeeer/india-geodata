@@ -1,31 +1,42 @@
 ---
 layout: default
-title: Soil bulk density by coordinate
-description: Extract ISRIC SoilGrids bulk density at Indian coordinates, choose a depth, and keep prediction uncertainty.
+title: India soil bulk density GIS
+description: Download India-wide 250 m SoilGrids bulk density GeoTIFFs at six depths, with prediction uncertainty.
 permalink: /soil-bulk-density/
 ---
 
-# Soil bulk density by coordinate
+<article class="methods-note container soil-page" markdown="1">
 
-Modelled **fine-earth bulk density** from ISRIC SoilGrids 2.0, at 250 m. This is one interpretation of soil density. Choose the depth you need; these are predictions, not field measurements.
+# India soil bulk density
 
-| Depth | Example coordinate CSV | Example GeoTIFFs |
+India-wide **250 m GeoTIFFs** from ISRIC SoilGrids 2.0. Six depths, with mean, median and the 5th/95th percentiles in each file. These are modelled fine-earth bulk density, not field measurements.
+
+<div id="soilPicker" class="transit-picker" hidden>
+  <label for="soilDepth">Depth below the surface</label>
+  <select id="soilDepth"><option value="">Choose a depth</option>{% for file in site.data.soil_national.files %}<option value="{{ file.depth }}">{{ file.label }}</option>{% endfor %}</select>
+  <p id="soilDetails" aria-live="polite"></p>
+  <a id="soilDownload" class="btn btn-download" hidden>Download GeoTIFF</a>
+</div>
+
+| Depth | India GeoTIFF | Size |
 | --- | --- | --- |
-| 0-5 cm | [CSV](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/examples-0-5cm.csv) | [ZIP](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/rasters-0-5cm.zip) |
-| 5-15 cm | [CSV](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/examples-5-15cm.csv) | [ZIP](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/rasters-5-15cm.zip) |
-| 15-30 cm | [CSV](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/examples-15-30cm.csv) | [ZIP](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/rasters-15-30cm.zip) |
-| 30-60 cm | [CSV](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/examples-30-60cm.csv) | [ZIP](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/rasters-30-60cm.zip) |
-| 60-100 cm | [CSV](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/examples-60-100cm.csv) | [ZIP](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/rasters-60-100cm.zip) |
-| 100-200 cm | [CSV](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/examples-100-200cm.csv) | [ZIP](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/rasters-100-200cm.zip) |
+{% for file in site.data.soil_national.files %}| {{ file.label }} | [Download]({{ file.url }}) | {{ file.size }} |
+{% endfor %}
 
-Each download includes mean, median and the 5th/95th percentiles. CSVs cover five demonstration coordinates, including two nodata checks. Raster examples cover a small area around 77 E, 28 N. **These are examples, not a complete India download.**
+Open in QGIS, ArcGIS, R or Python. **Band 1: mean; 2: median; 3: q05; 4: q95.** Raster integers are cg/cm³: divide by **100** for g/cm³. The q05-q95 interval describes prediction uncertainty. `-32768` means no prediction.
 
-CSV density is **g/cm³**. Raster integers are **cg/cm³: divide by 100**. Blank CSV values and raster `-32768` mean no prediction. Keep the uncertainty interval. Raster coordinates use the native Homolosine grid.
+Files retain the native Homolosine WGS84 grid. They are clipped to the existing DataMeet SOI outline, including island groups; source gaps remain. SoilGrids 2.0 / RUN03 is a static model, not a 2026 measurement. Download snapshot: 29 November 2026.
 
-## Use your own locations
+[Checksums]({{ site.data.soil_national.checksums_url }}) · [Verification report]({{ site.data.soil_national.verification_url }}) · [Source records and code](https://github.com/yashveeeeeeer/india-geodata/tree/main/data/environment/soil-bulk-density)
 
-Use the [Python extractor and instructions](https://github.com/yashveeeeeeer/india-geodata/tree/main/data/environment/soil-bulk-density#extract-your-coordinates) with a `longitude,latitude` CSV. Choose one or several depths, or explicitly select all six. A regional downloader and India download size check are included.
+## Extract coordinates
 
-[All-depth example CSV](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/india-example-bulk-density.csv) · [Example input](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/example-points.csv) · [Source hashes and checks](https://github.com/yashveeeeeeer/india-geodata/tree/main/data/environment/soil-bulk-density)
+The [Python extractor](https://github.com/yashveeeeeeer/india-geodata/tree/main/data/environment/soil-bulk-density#extract-your-coordinates) accepts a `longitude,latitude` CSV. The earlier [example CSV](https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/india-example-bulk-density.csv) and small raster examples remain available.
 
-Source: [ISRIC SoilGrids 2.0](https://maps.isric.org/generated/soilgrids/bdod.html), checked 29 November 2026; source files identify output RUN03. This is not an annual series. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original values are extracted and unit-converted; source attribution and uncertainty are retained. The separate [FAO soil map]({{ '/' | relative_url }}#env-soil) describes soil classes.
+Source: [ISRIC SoilGrids 2.0](https://maps.isric.org/generated/soilgrids/bdod.html), [Poggio et al. (2021)](https://doi.org/10.5194/soil-7-217-2021). Country outline: [DataMeet](https://github.com/datameet/maps). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: country clipping and lossless GeoTIFF packaging; base-grid values are unchanged.
+
+</article>
+<style>.soil-page [hidden]{display:none!important}.soil-page table{width:100%;border-collapse:collapse;margin:1rem 0}.soil-page td,.soil-page th{text-align:left;padding:.5rem;border-bottom:1px solid #ddd}</style>
+
+<script id="soilData" type="application/json">{{ site.data.soil_national | jsonify }}</script>
+<script src="{{ site.baseurl }}/assets/js/soil-downloads.js?v=1" defer></script>

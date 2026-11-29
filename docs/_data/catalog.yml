@@ -2938,10 +2938,9 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil/INDIA_SOIL_MAP_FAO.geojson
 - name: env-soil-bulk-density
-  title: Soil Bulk Density by Coordinate (SoilGrids 2.0)
-  description: Modelled fine-earth bulk density at 250 m. Choose among six depths;
-    CSV and small raster examples include prediction uncertainty. Python tools extract
-    your coordinates or region.
+  title: India Soil Bulk Density (SoilGrids 2.0)
+  description: India-wide 250 m GeoTIFFs at six depths. Each file contains mean, median
+    and prediction bounds. Original model values and nodata are preserved.
   category: environment
   level: soil-bulk-density
   formats:
@@ -2949,11 +2948,11 @@
   - geotiff
   - zip
   license_id: CC-BY-4.0
-  storage: repo
-  release_tag: null
+  storage: both
+  release_tag: soil-bulk-density-india-2026-11-29
   url: data/environment/soil-bulk-density
   guide_url: /soil-bulk-density/
-  guide_label: Choose depth & extract
+  guide_label: Choose depth & download GIS
   sources:
   - name: ISRIC SoilGrids 2.0 bulk density
     url: https://maps.isric.org/generated/soilgrids/bdod.html
@@ -2961,15 +2960,19 @@
   - name: Original bdod VRT indexes and GeoTIFF tiles
     url: https://files.isric.org/soilgrids/latest/data/bdod/
     authority: ISRIC - World Soil Information
-  citation: ISRIC - World Soil Information, SoilGrids 2.0; Poggio et al. (2021), https://doi.org/10.5194/soil-7-217-2021.
-    Coordinate extraction and regional subsets by India Geodata.
+  - name: 'Country clipping outline: DataMeet SOI variant'
+    url: https://github.com/datameet/maps
+    authority: DataMeet Community
+  citation: 'ISRIC - World Soil Information, SoilGrids 2.0; Poggio et al. (2021),
+    https://doi.org/10.5194/soil-7-217-2021. Country outline: DataMeet SOI variant.
+    Country clipping and GeoTIFF packaging by India Geodata.'
   terms_summary: CC BY 4.0. Attribute ISRIC and the source publication; identify extraction
     and unit conversion. Retain source uncertainty.
   coverage:
-    spatial: Extraction route for India; downloadable examples cover three land coordinates,
-      two nodata checks, and a small northern India raster window
-    temporal: SoilGrids 2.0, RUN03; rolling source files retrieved 2026-11-29. Not
-      an annual series
+    spatial: India clipped to the DataMeet SOI outline, including island groups; source
+      nodata retained
+    temporal: SoilGrids 2.0 / RUN03 static model; March 2020 input snapshot. Retrieved
+      2026-11-29; not an annual series
     depths_cm:
     - 0-5
     - 5-15
@@ -2977,10 +2980,102 @@
     - 30-60
     - 60-100
     - 100-200
+    inside_outline_pixels: 52588333
+    valid_pixels_by_depth_and_band:
+      0-5cm:
+      - 50245777
+      - 50245777
+      - 50245777
+      - 50245777
+      5-15cm:
+      - 50245777
+      - 50245777
+      - 50245777
+      - 50245777
+      15-30cm:
+      - 50245777
+      - 50245777
+      - 50245777
+      - 50245777
+      30-60cm:
+      - 50245777
+      - 50245777
+      - 50245777
+      - 50245777
+      60-100cm:
+      - 50245777
+      - 50245777
+      - 50245777
+      - 50245777
+      100-200cm:
+      - 50245777
+      - 50245777
+      - 50245777
+      - 50245777
   last_updated: '2026-11-29'
   checked_on: '2026-11-29'
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
+  - name: india-bulk-density-0-5cm.tif
+    format: geotiff
+    size: 134.5 MB
+    storage: release
+    description: 'India 0-5 cm; four bands: mean, median, q05, q95'
+    label: 0-5 cm
+    size_bytes: 141007769
+    sha256: 4fd9f73328f3ba6387312ce64feda43188e06986198a61cb3e37e4295e691f24
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-0-5cm.tif
+  - name: india-bulk-density-5-15cm.tif
+    format: geotiff
+    size: 130.7 MB
+    storage: release
+    description: 'India 5-15 cm; four bands: mean, median, q05, q95'
+    label: 5-15 cm
+    size_bytes: 137013895
+    sha256: 91f2819fb31f77ebdd09beb5b0230063ff737553255d5ea9c87a913ba1b9c4f8
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-5-15cm.tif
+  - name: india-bulk-density-15-30cm.tif
+    format: geotiff
+    size: 132.2 MB
+    storage: release
+    description: 'India 15-30 cm; four bands: mean, median, q05, q95'
+    label: 15-30 cm
+    size_bytes: 138594786
+    sha256: 95b1db6e36a78733598ada82c3d972aeb5cf7dbd4047544616afc6c7a92183dd
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-15-30cm.tif
+  - name: india-bulk-density-30-60cm.tif
+    format: geotiff
+    size: 130.1 MB
+    storage: release
+    description: 'India 30-60 cm; four bands: mean, median, q05, q95'
+    label: 30-60 cm
+    size_bytes: 136422600
+    sha256: 75b8ea8e2995fd22bfd827cee16d839ab301eb0c76dcb404ab27ded4ae3b6092
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-30-60cm.tif
+  - name: india-bulk-density-60-100cm.tif
+    format: geotiff
+    size: 130.2 MB
+    storage: release
+    description: 'India 60-100 cm; four bands: mean, median, q05, q95'
+    label: 60-100 cm
+    size_bytes: 136555464
+    sha256: dea58d351274d633524ca2acad1fb2c543ec54c8527b4ecb1b914a623ac75a79
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-60-100cm.tif
+  - name: india-bulk-density-100-200cm.tif
+    format: geotiff
+    size: 129.2 MB
+    storage: release
+    description: 'India 100-200 cm; four bands: mean, median, q05, q95'
+    label: 100-200 cm
+    size_bytes: 135440707
+    sha256: c67d0bc8708450b18d73238b37ad4a9a0c8a88dad72b27b903bb0ac78157c99c
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-100-200cm.tif
+  - name: national-verification.json
+    format: json
+    size: ''
+    storage: repo
+    description: Full national raster verification report
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/national-verification.json
   - name: india-example-bulk-density.csv
     format: csv
     size: 12.7 KB
@@ -3009,7 +3104,8 @@
     format: json
     size: 13.3 KB
     storage: repo
-    description: Published download checksums and data checks
+    description: Checksums and data checks for the earlier coordinate and small raster
+      examples
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/integrity.json
   - name: examples-0-5cm.csv
     format: csv
@@ -3090,6 +3186,7 @@
     description: 'Dry-run plan: 490 source tiles per layer for the broad India envelope;
       no national data archive'
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/india-envelope-download-plan.json
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/soil-bulk-density-india-2026-11-29
 - name: env-worldcover
   title: ESA WorldCover Land Cover (10m)
   description: 10-meter resolution global land cover map from ESA WorldCover v200

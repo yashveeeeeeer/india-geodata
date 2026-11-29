@@ -136,3 +136,9 @@ scripts/prepare-island-research-nightlights.py text eol=lf
 scripts/build-western-pc-approximation.py text eol=lf
 scripts/verify-western-pc-approximation.py text eol=lf
 data/electoral/historical-review/western-approximation/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+
+scripts/build_soil_national.py text eol=lf
+scripts/verify_soil_national.py text eol=lf
+tests/test_soil_national.py text eol=lf
+docs/_data/soil_national.json text eol=lf
+scripts/package_soil_national.py text eol=lf
