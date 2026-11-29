@@ -6,6 +6,7 @@ on:
     paths:
       - 'docs/**'
       - 'data/**/metadata.json'
+      - '.github/workflows/build-site.yml'
   workflow_dispatch:
   # GITHUB_TOKEN commits do not trigger push workflows. Deploy refreshed data
   # after the trusted main-branch ingestion workflows finish successfully.
@@ -15,6 +16,7 @@ on:
     branches: [main]
 
 permissions:
+  contents: read
   pages: write
   id-token: write
 
@@ -45,6 +47,8 @@ jobs:
       - run: python -m unittest discover -s tests -p test_electoral_results.py
       - run: python scripts/validate-metadata.py
       - run: python scripts/generate-catalog.py
+        env:
+          GH_TOKEN: ${{ github.token }}
       # Counted at build time as well as committed, so the card cannot be
       # wrong even if something forgets to commit it.
       - run: python scripts/aq_national.py
