@@ -45,6 +45,7 @@ test('district links and every product and format survive sharing', async () => 
     const nodes = await picker('#geography=district&edition=district-census2011&product=' + product + '&format=parquet');
     assert.equal(nodes.nightlightsGeography.value, 'district');
     assert.equal(nodes.nightlightsProduct.value, product);
+    assert.equal(nodes['earlier-district-harmonized'].hidden, product !== 'harmonized');
     assert.equal(nodes.nightlightsFormat.value, 'parquet');
     assert.ok(nodes.nightlightsDownload.href.includes('district'));
     nodes.nightlightsFormat.change('csv');
@@ -52,8 +53,10 @@ test('district links and every product and format survive sharing', async () => 
     assert.equal(restored.nightlightsDownload.href, nodes.nightlightsDownload.href);
     nodes.navigate('#earlier-district-harmonized');
     assert.equal(nodes.nightlightsGeography.value, 'district');
+    assert.equal(nodes['earlier-district-harmonized'].hidden, false);
     nodes.navigate('#geography=bad&edition=bad&product=bad&format=bad');
     assert.equal(nodes.nightlightsGeography.value, 'ac');
+    assert.equal(nodes['earlier-district-harmonized'].hidden, true);
     assert.equal(nodes.nightlightsFormat.value, 'csv');
   }
 });
@@ -68,6 +71,7 @@ test('picker selects every indexed file with its edition, period and checksum', 
     nodes.nightlightsProduct.change(file.product);
     nodes.nightlightsFormat.change(file.file.split('.').at(-1));
     assert.equal(nodes.nightlightsDownload.href, file.url);
+    assert.equal(nodes['earlier-district-harmonized'].hidden, file.geography !== 'district' || file.product !== 'harmonized');
     assert.equal(nodes.nightlightsChecksum.textContent, file.sha256);
     const boundary = read('boundary-editions.json').editions.find(e => e.id === file.boundary_edition);
     if (boundary.region !== 'India') {
