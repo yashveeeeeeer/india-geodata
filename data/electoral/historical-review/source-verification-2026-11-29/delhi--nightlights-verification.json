@@ -1,0 +1,3583 @@
+{
+  "checked_on": "2026-11-29",
+  "publication_status": "verified_research_package_not_uploaded",
+  "research_scope": "coarse_2004_reference_research_only",
+  "exact_or_certified_boundary_claim": false,
+  "code_sha256": "8b14ae61d04cd4ba9d2f0c1465a4a893271b4ad2df5643c623773936863b2aff",
+  "approval_sha256": "8de8a3bba3300775c4d71c521f682679bc689af897bb8163d124dfef81564322",
+  "geometry_review_sha256": "b9d1a36c53eabe48eb442b82cecbc08a3886f2562c1cbc9512939ed6ed4b5e82",
+  "geometry_review": {
+    "checked_on": "2026-11-29",
+    "checks_passed": true,
+    "accepted_scope": "coarse_2004_reference_research_only",
+    "input_geometry_sha256": "512c2e5dfd5140d39cdee35676798b9b70d55b59d46cf14e859f3a9b2f26529d",
+    "pc_numbers": [
+      3,
+      4
+    ],
+    "source_coordinates_unchanged": true,
+    "source_datum_verified": false,
+    "exact_polling_area_extent_verified": false,
+    "fine_polling_area_splits_verified": false,
+    "scope": "Coarse fixed research footprints only. Original datum unknown; EPSG:4326 working interpretation. Fine polling-area splits unverified; internal map separations reach 2.37 km. Outer diagnostic map disagreement is 99.04 km2. Not exact, certified or annual geography.",
+    "independent_evidence": [
+      {
+        "path": "root-geometry-check.json",
+        "sha256": "ac3dc044bdc05f2f180a249d1ac5ef8eddd5abb00d344ed718ca6178e7365068"
+      },
+      {
+        "path": "REVIEW.md",
+        "sha256": "93736accd6645783e4faebf58bee31832032f05a9c3db3af7c15694dbfc1b288"
+      },
+      {
+        "path": "region-comparison.json",
+        "sha256": "eddf8e012954fc0cf5fd45e744d0e1a7ff2c51d6140cae46eb05d73ed90f04f3"
+      },
+      {
+        "path": "additional-independent-checks.json",
+        "sha256": "315e1698ce459ee7f884194e26c697b15f06dc71557c92d105a676a63c1b8967"
+      },
+      {
+        "path": "candidate-verification.json",
+        "sha256": "f13a674bbfaff9a977771e900e1b288af6829f7800e0b6616201f523ee1b862f"
+      },
+      {
+        "path": "east-2005-verification.json",
+        "sha256": "5ebd83b66e5953173249e99bea54e0a4203c3274f50ab0ab5c24137c350af42c"
+      },
+      {
+        "path": "all-independent-locality-controls.csv",
+        "sha256": "f6df0d2eca0def81bdbe48a30ee1e6d44e9e4c2ab5c20ed11cd88d2743f2ba46"
+      },
+      {
+        "path": "historical-pc-identity-proof.csv",
+        "sha256": "ccdc6152783f78c621de81cdb6544ebc7b70c3f003c3f5877e71f12c8dc5fb20"
+      },
+      {
+        "path": "input-hashes.json",
+        "sha256": "1435ab020c0faf95f82dd304e7d75d3e42aab7a324513f119460ade8cf065771"
+      }
+    ],
+    "source_terms_resolved": false,
+    "outer_diagnostic_iou": 0.8913800301305915,
+    "outer_diagnostic_symmetric_difference_km2": 99.03645937378289,
+    "diagnostic_is_accuracy_estimate": false,
+    "root_scope_review": {
+      "checked_on": "2026-11-29",
+      "accepted_scope": "coarse_2004_reference_research_only",
+      "source_selection_original_wkb_unchanged": true,
+      "features": 2,
+      "pc_numbers": [
+        3,
+        4
+      ],
+      "invalid_geometries": 0,
+      "mutual_overlap_m2": 0,
+      "source_datum_verified": false,
+      "exact_polling_area_extent_verified": false,
+      "gridded_east_2005_overlay_visually_inspected": true,
+      "source_shp_sha256": "97e49d15ca7cc90ff24963fa84f3f98da0710b0dff7fcb1f96dcbcc866199f5e",
+      "candidate_subset_wkb_sha256": {
+        "3": "87b44b6cc7a03fcd1e9ced49115ad0a069a322c01e236b32386812e2a34499dd",
+        "4": "c49a03f5325bd587586bc8486e53701eadb7ba23aaed62835cbdbdbcd86d0d3d"
+      },
+      "peer_review_sha256": "93736accd6645783e4faebf58bee31832032f05a9c3db3af7c15694dbfc1b288",
+      "limitations": [
+        "Outer diagnostic IoU 0.891 and about 99.04 sq km symmetric disagreement.",
+        "East partial interior checks do not establish whole-PC completeness or false inclusion.",
+        "Map separations reach 2.37 km; urban nightlights can be sensitive to uncertain edges."
+      ]
+    },
+    "publication_status": "geometry_only_raster_checks_pending",
+    "prepared_geometry_sha256": "7064c9ec8bd085b92429396bd1ab90bcb9712d3000adc8165a2ea3b9a2d16d23",
+    "monthly_prepared_geometry_sha256": "7064c9ec8bd085b92429396bd1ab90bcb9712d3000adc8165a2ea3b9a2d16d23"
+  },
+  "boundary_edition": {
+    "id": "historical-pc-delhi-2004-coarse-research",
+    "level": "PC",
+    "region": "Delhi",
+    "label": "Delhi 2004 -- coarse research (2 PCs)",
+    "rows": 2,
+    "vintage": "1976 framework; 2004 identities; original archive geometry date undocumented",
+    "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/parliamentary-constituencies/eci-statewise",
+    "license": "Original ECI/DataMeet source terms; archive license undocumented. Research review grants no new license.",
+    "caution": "Coarse fixed research footprints only. Original datum unknown; EPSG:4326 working interpretation. Fine polling-area splits unverified; internal map separations reach 2.37 km. Outer diagnostic map disagreement is 99.04 km2. Not exact, certified or annual geography.",
+    "available": true,
+    "computed_regions": 2,
+    "prepared_file": "historical-pc-delhi-2004-coarse-research.parquet",
+    "prepared_sha256": "7064c9ec8bd085b92429396bd1ab90bcb9712d3000adc8165a2ea3b9a2d16d23",
+    "bounds": [
+      76.839733,
+      28.402693,
+      77.345114,
+      28.882327
+    ]
+  },
+  "source_manifest_sha256": "244ebb00369e73d7a10a3a92788aeae2589aef95f88edce7cb285b1cd09ce09b",
+  "independent_annual_polygon_checks": 230,
+  "independent_monthly_and_partial_checks": 22,
+  "annual_checks": [
+    {
+      "series": "dmsp_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44580.0,
+          "production_sum": 44580.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20634.0,
+          "production_sum": 20634.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 43102.0,
+          "production_sum": 43102.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20013.0,
+          "production_sum": 20013.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44474.0,
+          "production_sum": 44474.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19494.0,
+          "production_sum": 19494.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 48773.0,
+          "production_sum": 48773.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21093.0,
+          "production_sum": 21093.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 50546.0,
+          "production_sum": 50546.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21275.0,
+          "production_sum": 21275.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 50887.0,
+          "production_sum": 50887.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21358.0,
+          "production_sum": 21358.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 49567.0,
+          "production_sum": 49567.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22612.0,
+          "production_sum": 22612.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 52186.0,
+          "production_sum": 52186.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23155.0,
+          "production_sum": 23155.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 54209.0,
+          "production_sum": 54209.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23340.0,
+          "production_sum": 23340.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56134.0,
+          "production_sum": 56134.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24288.0,
+          "production_sum": 24288.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56028.0,
+          "production_sum": 56028.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24230.0,
+          "production_sum": 24230.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 54889.0,
+          "production_sum": 54889.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24665.0,
+          "production_sum": 24665.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 55481.0,
+          "production_sum": 55481.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24057.0,
+          "production_sum": 24057.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56073.0,
+          "production_sum": 56073.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24644.0,
+          "production_sum": 24644.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 58152.0,
+          "production_sum": 58152.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24865.0,
+          "production_sum": 24865.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 57835.0,
+          "production_sum": 57835.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25191.0,
+          "production_sum": 25191.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56718.0,
+          "production_sum": 56718.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24399.0,
+          "production_sum": 24399.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1151,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 58515.0,
+          "production_sum": 58515.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24544.0,
+          "production_sum": 24544.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1151,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 59599.0,
+          "production_sum": 59599.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24468.0,
+          "production_sum": 24468.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1151,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 61931.0,
+          "production_sum": 61931.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26753.0,
+          "production_sum": 26753.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 65725.0,
+          "production_sum": 65725.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27392.0,
+          "production_sum": 27392.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 65720.0,
+          "production_sum": 65720.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27168.0,
+          "production_sum": 27168.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 65668.0,
+          "production_sum": 65668.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26966.0,
+          "production_sum": 26966.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 66244.0,
+          "production_sum": 66244.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27111.0,
+          "production_sum": 27111.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 65562.0,
+          "production_sum": 65562.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26954.0,
+          "production_sum": 26954.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 65922.0,
+          "production_sum": 65922.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27049.0,
+          "production_sum": 27049.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 65804.0,
+          "production_sum": 65804.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27013.0,
+          "production_sum": 27013.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 67379.0,
+          "production_sum": 67379.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27267.0,
+          "production_sum": 27267.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 67211.0,
+          "production_sum": 67211.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27224.0,
+          "production_sum": 27224.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 67242.0,
+          "production_sum": 67242.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27256.0,
+          "production_sum": 27256.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 67663.0,
+          "production_sum": 67663.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27403.0,
+          "production_sum": 27403.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 68258.0,
+          "production_sum": 68258.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27572.0,
+          "production_sum": 27572.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 68201.0,
+          "production_sum": 68201.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27575.0,
+          "production_sum": 27575.0
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1992,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 32409.969195811544,
+          "production_sum": 32409.969195811544
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18098.738070543855,
+          "production_sum": 18098.738070543855
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1993,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 30843.582526831422,
+          "production_sum": 30843.582526831422
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18153.14710453339,
+          "production_sum": 18153.14710453339
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1994,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 31465.563097196784,
+          "production_sum": 31465.563097196784
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17085.50679732766,
+          "production_sum": 17085.50679732766
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1995,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 37249.34370078426,
+          "production_sum": 37249.34370078426
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24189.95114215091,
+          "production_sum": 24189.95114215091
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1996,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39940.6167558576,
+          "production_sum": 39940.6167558576
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 18751.59506184794,
+          "production_sum": 18751.59506184794
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1997,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 38497.36871043523,
+          "production_sum": 38497.36871043523
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 17379.87539617112,
+          "production_sum": 17379.87539617112
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1998,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 40903.067734520475,
+          "production_sum": 40903.067734520475
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21252.032966552302,
+          "production_sum": 21252.032966552302
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 1999,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 45755.453175665345,
+          "production_sum": 45755.453175665345
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23510.268292548135,
+          "production_sum": 23510.268292548135
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2000,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 49464.16141636297,
+          "production_sum": 49464.16141636297
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25481.954768502386,
+          "production_sum": 25481.954768502386
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2001,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 50843.43949335521,
+          "production_sum": 50843.43949335521
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25075.033528307453,
+          "production_sum": 25075.033528307453
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2002,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 48585.75160490046,
+          "production_sum": 48585.75160490046
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27074.973393931985,
+          "production_sum": 27074.973393931985
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2003,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 50982.52365191281,
+          "production_sum": 50982.52365191281
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26967.301209513098,
+          "production_sum": 26967.301209513098
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2004,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 46675.51327616908,
+          "production_sum": 46675.51327616908
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22511.955370958894,
+          "production_sum": 22511.955370958894
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2005,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 51042.39736783365,
+          "production_sum": 51042.39736783365
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27155.795693695545,
+          "production_sum": 27155.795693695545
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2006,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56076.491232936445,
+          "production_sum": 56076.491232936445
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26530.144381152466,
+          "production_sum": 26530.144381152466
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2007,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 57682.48615903873,
+          "production_sum": 57682.48615903873
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28835.314096830785,
+          "production_sum": 28835.314096830785
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2008,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 55637.314507835545,
+          "production_sum": 55637.314507835545
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 28055.01759532094,
+          "production_sum": 28055.01759532094
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2009,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 57227.51572542917,
+          "production_sum": 57227.51572542917
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26571.158096686006,
+          "production_sum": 26571.158096686006
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2010,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 64528.09848892689,
+          "production_sum": 64528.09848892689
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27824.9163025734,
+          "production_sum": 27824.9163025734
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2011,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 71052.3767543792,
+          "production_sum": 71052.3767543792
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 36474.68461257743,
+          "production_sum": 36474.68461257743
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 82762.31419648789,
+          "production_sum": 82762.31419648789
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 41844.20909842616,
+          "production_sum": 41844.20909842616
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 79939.34741008282,
+          "production_sum": 79939.34741008282
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 40529.40263557434,
+          "production_sum": 40529.40263557434
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 86588.53792452812,
+          "production_sum": 86588.53792452812
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 42150.10020649433,
+          "production_sum": 42150.10020649433
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 88733.25473463535,
+          "production_sum": 88733.25473463535
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 41943.689537882805,
+          "production_sum": 41943.689537882805
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 85058.91380560398,
+          "production_sum": 85058.91380560398
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 40121.56150972843,
+          "production_sum": 40121.56150972843
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 81991.57771718502,
+          "production_sum": 81991.57771718502
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39506.85641503334,
+          "production_sum": 39506.85641503334
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 84461.42002356052,
+          "production_sum": 84461.42002356052
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39405.74003624916,
+          "production_sum": 39405.74003624916
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 81885.84002387524,
+          "production_sum": 81885.84002387524
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 36789.77501249313,
+          "production_sum": 36789.77501249313
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 78928.03011155128,
+          "production_sum": 78928.03011155128
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 35567.200055241585,
+          "production_sum": 35567.200055241585
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3959,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 79835.73505783081,
+          "production_sum": 79835.73505783081
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1581,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 35509.655054569244,
+          "production_sum": 35509.655054569244
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3958,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 83687.06505227089,
+          "production_sum": 83687.06505227089
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1578,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 37629.73501443863,
+          "production_sum": 37629.73501443863
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3962,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 88807.0750272274,
+          "production_sum": 88807.0750272274
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1574,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39002.425033569336,
+          "production_sum": 39002.425033569336
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3962,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 89002.39509105682,
+          "production_sum": 89002.39509105682
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1574,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39444.82997870445,
+          "production_sum": 39444.82997870445
+        }
+      ]
+    },
+    {
+      "series": "viirs_like",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 3962,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 87355.25006389618,
+          "production_sum": 87355.25006389618
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1574,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 37515.33501815796,
+          "production_sum": 37515.33501815796
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2012,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 102530.09385466576,
+          "production_sum": 102530.09385466576
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 52393.57049036026,
+          "production_sum": 52393.57049036026
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2013,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 105800.47184920311,
+          "production_sum": 105800.47184920311
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 53830.68875491619,
+          "production_sum": 53830.68875491619
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2014,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 109226.72080695629,
+          "production_sum": 109226.72080695629
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 54091.98226749897,
+          "production_sum": 54091.98226749897
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2015,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 111966.1617307663,
+          "production_sum": 111966.1617307663
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 54608.07173407078,
+          "production_sum": 54608.07173407078
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2016,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 101316.29527711868,
+          "production_sum": 101316.29527711868
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 48501.61302149296,
+          "production_sum": 48501.61302149296
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2017,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 101586.29314470291,
+          "production_sum": 101586.29314470291
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 49401.307160139084,
+          "production_sum": 49401.307160139084
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2018,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 100426.02765226364,
+          "production_sum": 100426.02765226364
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 46776.71410560608,
+          "production_sum": 46776.71410560608
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2019,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 96910.38616228104,
+          "production_sum": 96910.38616228104
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 43929.55372464657,
+          "production_sum": 43929.55372464657
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2020,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 95447.358273983,
+          "production_sum": 95447.358273983
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 43126.24456036091,
+          "production_sum": 43126.24456036091
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2021,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 95557.77739262581,
+          "production_sum": 95557.77739262581
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 42899.61013793945,
+          "production_sum": 42899.61013793945
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2022,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 99979.54134833813,
+          "production_sum": 99979.54134833813
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44770.20614504814,
+          "production_sum": 44770.20614504814
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2023,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 106303.8913424015,
+          "production_sum": 106303.8913424015
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 47775.254645586014,
+          "production_sum": 47775.254645586014
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2024,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 108529.7724468708,
+          "production_sum": 108529.7724468708
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 48900.651374578476,
+          "production_sum": 48900.651374578476
+        }
+      ]
+    },
+    {
+      "series": "viirs",
+      "year": 2025,
+      "satellite": "",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 110649.66052985191,
+          "production_sum": 110649.66052985191
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 48655.86677312851,
+          "production_sum": 48655.86677312851
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1992,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44580.0,
+          "production_sum": 44580.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20634.0,
+          "production_sum": 20634.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1993,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 43102.0,
+          "production_sum": 43102.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 20013.0,
+          "production_sum": 20013.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F10",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44474.0,
+          "production_sum": 44474.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19494.0,
+          "production_sum": 19494.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1994,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 51244.0,
+          "production_sum": 51244.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22049.0,
+          "production_sum": 22049.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1995,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 48773.0,
+          "production_sum": 48773.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21093.0,
+          "production_sum": 21093.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1996,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 50546.0,
+          "production_sum": 50546.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21275.0,
+          "production_sum": 21275.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 51795.0,
+          "production_sum": 51795.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22315.0,
+          "production_sum": 22315.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 53081.0,
+          "production_sum": 53081.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23048.0,
+          "production_sum": 23048.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F12",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 50801.0,
+          "production_sum": 50801.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23118.0,
+          "production_sum": 23118.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1997,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 46696.0,
+          "production_sum": 46696.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 19733.0,
+          "production_sum": 19733.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1998,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 45808.0,
+          "production_sum": 45808.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21350.0,
+          "production_sum": 21350.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 1999,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 48457.0,
+          "production_sum": 48457.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 21982.0,
+          "production_sum": 21982.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 50577.0,
+          "production_sum": 50577.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22221.0,
+          "production_sum": 22221.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 52784.0,
+          "production_sum": 52784.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23383.0,
+          "production_sum": 23383.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 52662.0,
+          "production_sum": 52662.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23258.0,
+          "production_sum": 23258.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F14",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 51678.0,
+          "production_sum": 51678.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23867.0,
+          "production_sum": 23867.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2000,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 54614.0,
+          "production_sum": 54614.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23662.0,
+          "production_sum": 23662.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2001,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 53783.0,
+          "production_sum": 53783.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23837.0,
+          "production_sum": 23837.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2002,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 55350.0,
+          "production_sum": 55350.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24321.0,
+          "production_sum": 24321.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2003,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 49898.0,
+          "production_sum": 49898.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22501.0,
+          "production_sum": 22501.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 51023.0,
+          "production_sum": 51023.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22624.0,
+          "production_sum": 22624.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 51980.0,
+          "production_sum": 51980.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23075.0,
+          "production_sum": 23075.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 54096.0,
+          "production_sum": 54096.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23557.0,
+          "production_sum": 23557.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F15",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 49581.0,
+          "production_sum": 49581.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 22053.0,
+          "production_sum": 22053.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2004,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 54692.0,
+          "production_sum": 54692.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24343.0,
+          "production_sum": 24343.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2005,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 52004.0,
+          "production_sum": 52004.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 23680.0,
+          "production_sum": 23680.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2006,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 56238.0,
+          "production_sum": 56238.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24529.0,
+          "production_sum": 24529.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2007,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 57576.0,
+          "production_sum": 57576.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25482.0,
+          "production_sum": 25482.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2008,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 57056.0,
+          "production_sum": 57056.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 24859.0,
+          "production_sum": 24859.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2009,
+      "satellite": "F16",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 60111.0,
+          "production_sum": 60111.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 25275.0,
+          "production_sum": 25275.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2010,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 65071.0,
+          "production_sum": 65071.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26249.0,
+          "production_sum": 26249.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2011,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 62817.0,
+          "production_sum": 62817.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 26779.0,
+          "production_sum": 26779.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2012,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 65725.0,
+          "production_sum": 65725.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27392.0,
+          "production_sum": 27392.0
+        }
+      ]
+    },
+    {
+      "series": "dmsp",
+      "year": 2013,
+      "satellite": "F18",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 1161,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 65720.0,
+          "production_sum": 65720.0
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 457,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 27168.0,
+          "production_sum": 27168.0
+        }
+      ]
+    }
+  ],
+  "annual_audits_sha256": {
+    "dmsp_like_1992_": "2f2fd206532a50ce36987a82e8556d5a72047ae2ff4d71409c8d888dd51bb233",
+    "dmsp_like_1993_": "3001708b562abe504d546bafb1c642bbafa9e2493d160b8b56a902068aa4a38a",
+    "dmsp_like_1994_": "dd03c4b56d558928c8627fa640ae27d2125cea660391654300377e68643de032",
+    "dmsp_like_1995_": "4ab0946e263fa60567989d6a81b07a52c77cf639fc594bf2a8ad8ca66952998d",
+    "dmsp_like_1996_": "f0b720b5db588dc421cd2d6cfb2f76e5d7fd9d0cadc955766c7578b5a69846a6",
+    "dmsp_like_1997_": "a6b4143b369ed6a9a1b3f529cd935446ac1f2cd54a1d11a3da0881c2c7e9876c",
+    "dmsp_like_1998_": "15a8758f6afb001fd83756f55bfde39ffbf44d042f94d8d19d642a60e7987908",
+    "dmsp_like_1999_": "7a31afe44f4178c1b4b1116a447f3fd8508f61a627400375a394a4bba8f47b90",
+    "dmsp_like_2000_": "57063442ae2fedb160cfe5aaf88858794b23ebcc293787dd9d1b8d98f35d8aa1",
+    "dmsp_like_2001_": "cf6aa415e17f7fa42920dc6d687deb72967902f6d8d50fd3ffaf1e3082c8c864",
+    "dmsp_like_2002_": "8a0bd2a9b06ff1276612003b852367aa5f305de74d7f59d7209dbf43a01641ad",
+    "dmsp_like_2003_": "42ea6350d7b591cce50bf90f5c458e2a570483118b0a2bc8118f061550b85602",
+    "dmsp_like_2004_": "5052bca66c8bbb3ad2a232e2ef505ea945c143252b3c5f758f2ab6e42a7cc46a",
+    "dmsp_like_2005_": "eeb100335f36f0bfa38d49a9113c2c763aa25cfcace1fb6274388c7f24ff0108",
+    "dmsp_like_2006_": "3236a7eb62c3b88b75a762678acb24ec13022bac153c7daee838746c9df20d75",
+    "dmsp_like_2007_": "0b27fb1b3a768c3515e6e8158b466ef4ecce3503c1a250d630b6bdd636378c09",
+    "dmsp_like_2008_": "474da6f7f73ea2efb38b3db0d757eea13c053072af4507c3ea7203385387aa2e",
+    "dmsp_like_2009_": "db511b196537fc06365ef61b821a1f11f084f9a556b596e82d36743027362260",
+    "dmsp_like_2010_": "903f200c215a241e516577bd9ec8096868bac9117013b8383af80c3632e9ada4",
+    "dmsp_like_2011_": "c94d4cdd15ac08f2649f5e74ca5174812763afb4af6f4fe695fe7d68a3c64628",
+    "dmsp_like_2012_": "774b4ec95e8549dd19ca0591030d2436f339938f68059a0325bf6d27b0d746fd",
+    "dmsp_like_2013_": "e48ad7ddc29cd88a006e5b445e2c939884c4208cccde3cd847c9b1926255d78c",
+    "dmsp_like_2014_": "d305afd739056403f9886fb47da3f1bc179c3ef80430679fc271e8bdac66a84b",
+    "dmsp_like_2015_": "71f1a6c79e6225c878a74b18f1b1887aea4e1684e8f520adb6f0a84be6c97ce4",
+    "dmsp_like_2016_": "b8757654c23aece6c07a75568377d57fb0abb4ce99d62ed2aef8cc7cdf3ce3ec",
+    "dmsp_like_2017_": "8d2e3a6e59ce6bb0e49254d94326ee14b5897d0e183be512ac77a62869e618ca",
+    "dmsp_like_2018_": "1920c04ad826eb2b495d7dfb31a3604b8ae736b4ff62d60347c90e0a718bb471",
+    "dmsp_like_2019_": "3338d0b5ec7bdaf4df8dc64105d5479cc86fe200fcd4dd021b53403acc66324e",
+    "dmsp_like_2020_": "5294cc231aed7c4fa92a9571921778b2388e48b7ed1db9ddfa3335f385b1d964",
+    "dmsp_like_2021_": "a95d3e74f4957102803812efa8e96613961b379dfaa3a62735a89caa47fbb237",
+    "dmsp_like_2022_": "ebdcc6ec58be8f8d1299293d63becf178616cccd8ef6a6fca5b18f0694f2e927",
+    "dmsp_like_2023_": "0d667e789c93bcb618352e9309767a9f384cdf282325bf469dae5d065c36f0ea",
+    "dmsp_like_2024_": "70c07571df624a08018e7690657be31ae463623633d8cb283d2b3a2f2da83fb7",
+    "viirs_like_1992_": "cc22f496bc464fe3f868cb89a55425f74ae6dd4a6ac807680d6f42a3335d0b9f",
+    "viirs_like_1993_": "ecb288c87318900ab075cb5aa4637a477d6db1ee786833fa2a5f1fb8d015a25f",
+    "viirs_like_1994_": "0b7abea5d28ef3aaa5a4453da11d510359072bbfe383eb95a30e6d16c92505f0",
+    "viirs_like_1995_": "8c250837987918de210d187fd0e5e96e88798c516a8963dbd8dfe5fd4f491d91",
+    "viirs_like_1996_": "72268f4d954e89aa76df6515ce476e8d651479f69857c7e62469c916fe828c3e",
+    "viirs_like_1997_": "b518e00806f2fecbe2fef30f1f65d95ee3355ed8f41b5b5b91dbf90a3574c58d",
+    "viirs_like_1998_": "b295fe6874c2ab4c0a351a510927109883e78f79c45af442ec8035e2ff7497f4",
+    "viirs_like_1999_": "d1663d3ec370b17cf8ee9735b09b7710f2f66d63c5547ace54ae7b9fcca0d919",
+    "viirs_like_2000_": "47f6cd3c1317c479508ed2a3ac3b5152183efdb1434684ee08760918b145e794",
+    "viirs_like_2001_": "cac2d14412669760e2e51be3a0e82a2a07c7eb7d4d3c8c52acd0039db921d4d7",
+    "viirs_like_2002_": "5bf363a89d2e11ff07e0e4695cc5c8c4aa8c4979aafc6430346eba8d386a664e",
+    "viirs_like_2003_": "a88162520f7ef48f549d70a1134eb1795dd251fbba074f0d5ebaaa21bec67b01",
+    "viirs_like_2004_": "24f3f193b7c93f8dae3fbf72489e57351a3d313ed923e9fe1c4b38687088befc",
+    "viirs_like_2005_": "2ec1751f387ace6f91e61484babc392eb49f07b92d0d62744ee32dd8fbf8ef94",
+    "viirs_like_2006_": "d1024ae8b9539a23a936e2df909cf5d1e73dddbf6f1c23c63409c3ecb5f8e2f0",
+    "viirs_like_2007_": "d74f07a1d9f6e69c7960e60d78332470e081dc0fabc98d6e91e278b5533dde0f",
+    "viirs_like_2008_": "54ceb48a23b1a7f8538df3225c8244ed63963878b4f8ac827a5e60e9f48139eb",
+    "viirs_like_2009_": "01ed5e7f92d4c346426d4a77b248612ed3750854e2b94e7e7b2ff15a6185102a",
+    "viirs_like_2010_": "77e78ef9cc61f448d9d3675ebc9256e2e4ef3334119da97346029644732b9b20",
+    "viirs_like_2011_": "82ddfeb29364c115e71db205d89c4a89105edca1270a5ac9c9a904065a7bec4f",
+    "viirs_like_2012_": "a04b6c81f2658fc4650035d2d16d2662af4a9329b6d958acc2562158a773523c",
+    "viirs_like_2013_": "1bfe2a0771f9e1074d44874cf15e730f33365db1c771baa7d9cf94635362f3b6",
+    "viirs_like_2014_": "845844c91d89730e296e19a3d143875414f46a67914a6173524590b7b22a4a30",
+    "viirs_like_2015_": "9bb90f1a2541beb718c1b8394d9d34ae41ac49b0fdf15a093d232334fd980075",
+    "viirs_like_2016_": "ace8f2f0326796f7cc75158bf2f346481b882ca86476f12406820a96ca7d6b9d",
+    "viirs_like_2017_": "60cd2320f673d301c481eeb351d1f85cc3754a2553c9fc1583f7b037765e86e6",
+    "viirs_like_2018_": "5380c2b9fa2a877d4ebf07351068860952d0aed075c715c48fbdd0378494142f",
+    "viirs_like_2019_": "34382f02d61018b5e8598ca57d5d02189c3692eaa0a4f936f59352eef368c8d8",
+    "viirs_like_2020_": "c189b1e159ca0dc2548e4dd923696d1dc8a86c2ab9d3e4421e3e155aeccc116c",
+    "viirs_like_2021_": "349650553854d005414a1385436adb2e8d61d2ce5c8e86ad8dd29587ac24c69a",
+    "viirs_like_2022_": "ed0e32653815be7d10bbb5916421ba343d589690acdcc17ae6b766a7402d925b",
+    "viirs_like_2023_": "5f118db009f02fa90da7c6ac75dbae94f1b236cc7a978e642010d1c791b80281",
+    "viirs_like_2024_": "786d5442043924aa9e4963637aa215fdf05bf6e5f5c59d5570f67b7836a2e023",
+    "viirs_like_2025_": "6aa3a86ce7657fd4a106f6ccfc4e463ea39db3de7b7b089425056c1d95022eab",
+    "viirs_2012_": "7b880c1c3a95865aee361a3786772a94732895b7e3b76239c3c48b08a1e81bd4",
+    "viirs_2013_": "0256d9bedb8ea56bc8728bd4011b986f69893acc0ac4dff27af7ae6938940600",
+    "viirs_2014_": "357933bff368907ba26856b87cd3152ecff05eefcf2a9f7db16c425006f9edae",
+    "viirs_2015_": "4bad7b4ae47d1db6b53b8300b8d389738fe6e80c7c1a88673179a05f8169a809",
+    "viirs_2016_": "8cc5bb5df86f2ae1af40c83577c951f0369ec1828f32a7625d0477bca9976a4e",
+    "viirs_2017_": "6d694453e5991836831081f9bf44bee8473ff1ca4e786da0e74739973dbe2dd1",
+    "viirs_2018_": "1ca4ff9973768c7c789f81ade6e9fd653d99438c8888084cb779cb0c395a0338",
+    "viirs_2019_": "248824763acc2f1087eeb3c52651a8c723f03a25f9ca6eb626d38257541e5638",
+    "viirs_2020_": "04e281ea6082420f24e6799350294ff7c7197fdd41b4e781a2e79c3c7fd38be5",
+    "viirs_2021_": "ef5d15c33123ef69a29ad136d30e07ed6d02c7ea61f70aea04918dd22ed7d09e",
+    "viirs_2022_": "a2392ca7c409a7167ec7ba7c81d1204dbe7449c58fc5d17a78fac86b3a72665c",
+    "viirs_2023_": "e54b20959d4330cc89a86b1bf71f1c1d798748299249008aa5fe51459b94a0b5",
+    "viirs_2024_": "cf62431ad79ff0473c0c11d39bdeb1fc71eae11e6550b16971f16d60088a322e",
+    "viirs_2025_": "b9a20e7485451143c1bc43cb73683f1404ff7cb006bdfb33e13679c0784a8f90",
+    "dmsp_1992_F10": "c076d6b391021e1273d350753be596c8894ba491690172ad6fa5e5a211bbcd54",
+    "dmsp_1993_F10": "b980635296d2b9f39dd64d17553cf2a11507de7e1cde90328bcadf09a2d87267",
+    "dmsp_1994_F10": "fc3da4ca724294ed78e5291c0c55cbdfb161ca2023656ca0af53b37a35f6283c",
+    "dmsp_1994_F12": "c48d01ef6e9b1df268cd2f92a73d7d22da5b80ee31ef851c849e97cc8de0d474",
+    "dmsp_1995_F12": "b8c2344b944dd6e73b11d485e7ee80a62f7b12d94e2ed32e225558c27837a7df",
+    "dmsp_1996_F12": "79ac7171635b62f09a6abfcd4cce9c476433dc32ae7dd69fefd71eb716099bf0",
+    "dmsp_1997_F12": "53ad9966d75056b78a400bb00e5ce058259699f31b2994e5f5c92275584d49a6",
+    "dmsp_1998_F12": "47a6147c93ee0a0573accbc1f963c808972343ae5a1041865553cbc9aab17bf8",
+    "dmsp_1999_F12": "cc79f68d008e45778a2e8e004597f8ffd45ed7a46f576c626214495a82869ff2",
+    "dmsp_1997_F14": "4a6d189bc0f76251510779a8249643f0e08d39920bf79e24f6b45fafc15c96a4",
+    "dmsp_1998_F14": "91ad6172d037db151b738e1f1a0976ef302aa288c07176691487ee557f9472d3",
+    "dmsp_1999_F14": "29c8494b2de570e0334f01080ac45508661f264dc816a59ca3b50a65ea2d3072",
+    "dmsp_2000_F14": "cb832b3a831811548cb55454ed73e02c0b741e0b12f1fc1a0a8ff6630b9b8c6c",
+    "dmsp_2001_F14": "b5648863df22bdab6be49cc0b1f281c47f4c23e0782a29bd09368cbcafb8d6f9",
+    "dmsp_2002_F14": "2e1a351a406068fea581ec1df84852252eaeaa9a08e2a22c9511eb41e8123c59",
+    "dmsp_2003_F14": "ecac53fd00e56ba8e2a4b60b57e599d8b06f70f564cd94145b5e951b23557f2c",
+    "dmsp_2000_F15": "cc131eeae0ab475e7b60fff021f698eaac8c539b8c3212230899eabd8e30757f",
+    "dmsp_2001_F15": "80c99ed109372e42104c418f9b1173c535498ab4dfa04365b4efcb1d1d232bcf",
+    "dmsp_2002_F15": "c908e81a69834ca01e307cdcc5271f6ffc5479f5cab16e64c49e37f2758a4c83",
+    "dmsp_2003_F15": "47120f33126cf35a36c46c443ca7f27a59ee62e55affaa3bd3f54db70e8d19e8",
+    "dmsp_2004_F15": "acf46aca96015ece58e34261c777328cedc603df69067162592354d8a8bbc2c3",
+    "dmsp_2005_F15": "4c26282ea47deef1afa918b267310787d6fd57387e357825fdf2f0de0460cd49",
+    "dmsp_2006_F15": "bfd3906f74ab9ebd398568f4e7606b3f8c20162f76c0d3bd8a6c2b82d364a307",
+    "dmsp_2007_F15": "d9b869f5b47aba16c52a7fd87e3e607ed2f3004a5a0605605f3e7e67d9020924",
+    "dmsp_2004_F16": "0bd1d711efb99bbcbc24a4208a1c8229f7e6d58bf97f6ffe60da19326e683e2e",
+    "dmsp_2005_F16": "958b338532d088c94f838fb14e0698cbb144928c0394f52a090af15dc75dc41d",
+    "dmsp_2006_F16": "027b9ce0fd74b692f76f0367608ce9a784ba2d23e445d8c79fec1d1f28461c07",
+    "dmsp_2007_F16": "1201b07fac008bedaac8b7bccf4363d551711932673ba90dfab16513d957a94a",
+    "dmsp_2008_F16": "d61449de98c840d87c6a885152eb612eefbe4eb613eef19d8b55cfa04352f895",
+    "dmsp_2009_F16": "789a847f3b2fca92b36215b982479dc1a91ae7dc354fb6847946b1aad32f4d6a",
+    "dmsp_2010_F18": "972e0b952cfad6f07f3d490d61ea16c5ec392cb7f8cf0dda9298c221d8791603",
+    "dmsp_2011_F18": "9f7209782ce46ec095c3c7415f79e604a1b0e041a626e267c95b2309388bb967",
+    "dmsp_2012_F18": "2f52cdde1fd21f24ce0ce31e4b56160d1f921118ad179d2b01158d802bf6f37d",
+    "dmsp_2013_F18": "4cdb0c67e72e61039f8e18916f9f6b3cc0cc14899bdc00ba11ad31c48291ab21"
+  },
+  "native_viirs_coverage_masks": {
+    "2012": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2012.tif",
+      "mask_sha256": "8f0a8764a78547bf390a8dd82b1bbb41e5dfa048f97a9e946759d5bfa163db75",
+      "reference_kind": "eog_original",
+      "report_sha256": "2956d40fe6c3b9e570251f30af2b4614b87c021bfbc085f3c5fda2cf05d6e6f6",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "652479ddd33a85f85149a0464cc2122cded42db4a7e6ea168055f6b20d8aae59",
+      "panels_sha256": {
+        "district": "07b48227863275b71413f48f4293b2692e8feb6a24e38bb4171be006406cf697",
+        "ac": "386fe5b9b2e2cf1f5cfa1ad926b815cf7a4940e533329f3ad3061a8d0e2aca3d",
+        "pc": "ce7357d909877d05cc3a07f644e1d8fb0816f1fbe99de214505df83c8a406b71"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 21,
+        "ac": 20,
+        "pc": 26
+      }
+    },
+    "2013": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2013.tif",
+      "mask_sha256": "1ffc09a4ec0ab9fbb9f80c27d2b0d19dfd0bb2cef837c00ca2eac25789b22d15",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "498d9e3ddb35ada62e80669518166ffc592c921898d823b527a6a13f84c49f0c",
+      "panels_sha256": {
+        "district": "8beda22d99c8a0cc7fc8f48378431e5ecd3a6a1038b6e9e8f3ada7d28e359128",
+        "ac": "ea74f61f711a22c07ff7e9103832d05b3d4d74a33ff03d16ee1a6d134551d422",
+        "pc": "e09d1c13698e8d044c2fc41c3aec68493acab1714ab1d339cb833b07bd4c4cf3"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 140,
+        "ac": 0,
+        "pc": 140
+      }
+    },
+    "2014": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2014.tif",
+      "mask_sha256": "e41108ffe85902134c1d04877d21c7b4b5bf6c71d38a4938eb0021faafcee090",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "e3e139121240a2c94770ddcf796648c1dce05abc514ff0151cb818134c52eaf0",
+      "panels_sha256": {
+        "district": "ccc25936c15a0a7a644e3f6586b2b9f38383a86b893d40fbecd1cbbdfdbb0e40",
+        "ac": "4a82b2f5ccc9ded7b700b9bb06dd6556a2fe5328fbcdf779cb3169e3bd27d7e9",
+        "pc": "5fc2fdf27cd85dcffe2969f63223e52e11269cf9745715e680dba518b3fae5e7"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 35,
+        "ac": 2,
+        "pc": 39
+      }
+    },
+    "2015": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2015.tif",
+      "mask_sha256": "c4197f54155baa4f7d07ef018445c71e24538c1a5e324aa39d9070452f321ec7",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "fd1fb9a3b2c1aef0d0a2b8bb0a5be01b95be2ab19b68f034a64fe9c299e9ce75",
+      "panels_sha256": {
+        "district": "d3b3be161f1c8f14e379c275ba24df8bee71b5e2a241842637209fd2742e30aa",
+        "ac": "7b102cf5d453c56fb88ad31934da5775f1b151f3d907bfe33698eb60b9c2d8cd",
+        "pc": "155bed37178ff9a081b16e034aa446c37c931449ed616964be610dae919207a8"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 187,
+        "ac": 67,
+        "pc": 191
+      }
+    },
+    "2016": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2016.tif",
+      "mask_sha256": "2401a5718f5064da1b493889bbc358d17fc0a0ce1282b53a998b9d770780a4a8",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "c2e167d7e1a7c7910b2909876af50e1891441312f054343a4d58d92923821ffb",
+      "panels_sha256": {
+        "district": "22fb20a80ff022bccbe24603853c665fd5e25949420dbbe1638d8e0b58b80ac4",
+        "ac": "08413581e30b86be71534f5fd2fc296104c561ac6bfc5777a5a700328f07316e",
+        "pc": "40fcf0bc72bfe3ca57d7cbad8426ba279e3c17b9caae333b900e970f4648b236"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 188,
+        "ac": 61,
+        "pc": 195
+      }
+    },
+    "2017": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2017.tif",
+      "mask_sha256": "6285fe672d55384aecf4a54003e2af81d37a7a2594ef6e84dafcfdb6e35920b1",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "405c304387b1035781f54a5c8ea3cc5897bf32da89c4e814215410acad02b1a9",
+      "panels_sha256": {
+        "district": "54ce29e4d9fa34e2e2432bf75cdbd829764e0ed511883589dd18614c0bde78a0",
+        "ac": "2fbf5f22e243a734447f4fb132aea655e52f52f7b92f8bbd723110bbbc75da7d",
+        "pc": "e0f349a412fc581bda350a02c641331df69dc241a22360f862ff8edcb4d56710"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 288,
+        "ac": 68,
+        "pc": 289
+      }
+    },
+    "2018": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2018.tif",
+      "mask_sha256": "4e88b1749fea58d07f25a2a6982b3c48100bc8fba7b9f16c4f8617ebe3ceb0ef",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "972bf822848940d2309d9843cdfd93e661692ff77fb64f0adf1ed5299443cee9",
+      "panels_sha256": {
+        "district": "387a0835086cdf375491014c680504a62ddb95e9df32e892bdade67f2839a99e",
+        "ac": "4ff43400bc0bc4978b23606cdab9145898c2c014f4fe932ce0433abc94923001",
+        "pc": "53a15e8dc9590c71c51bb75ddd1a2833b310515e9e4b599d649e4d6d9e1ebb2b"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 262,
+        "ac": 132,
+        "pc": 266
+      }
+    },
+    "2019": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2019.tif",
+      "mask_sha256": "9e8ffab1ae51da56f201f87b77942387e6d38a8fa0a8ab89474bd0e787d98206",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "a477e7531bcc8ca72df7ee169b5d689df53750f961b0069deffbe36228f698b4",
+      "panels_sha256": {
+        "district": "7469e3097da2fecfe3437304ff5f759349c0e90d65ebb52c9985fb88a7f2e8a8",
+        "ac": "9815546cc8f2f6addb66ac945f5a019ba20b769d06ae40cd9b6b756b2ab88523",
+        "pc": "3ceb7b11de609bfad529a79dbe611d11783ec0f0ca77eaf480d09365ae175fa1"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 227,
+        "ac": 135,
+        "pc": 229
+      }
+    },
+    "2020": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2020.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "f07bfdc867275b97ffae85351b2a093a9c1b8007e1c0cb1fa94866a36268ef10",
+      "panels_sha256": {
+        "district": "0b333fda8b3232ef4cae7eca7c26acce18199c77260c97485ef8df9462e05d96",
+        "ac": "e0a073c61445b7a5881a6489fa7023180b82e7d451a56925dada6ccf15a4c665",
+        "pc": "85eb5865688a613c87019b0c39a086c2bbdb4ffce2d45d4b0854433c351ed215"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2021": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2021.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "8af0bae7a356a344c4a78d2a13ba7e4b7d8b75a079c727690526ae7587b47c7c",
+      "panels_sha256": {
+        "district": "dbc7d1b5b292ec69f095b57817608867290b7cdfb3eef21892cef607a98526be",
+        "ac": "15c4bc943c0fa8f614af63535b498c8f0436eb4f7de23580bed7739d7ec70646",
+        "pc": "f54cbd09bfaf0bd071b8b39b5e38645da75019784b018632ca63148209ef16b2"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2022": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2022.tif",
+      "mask_sha256": "9d7f52f10b4005bf219606b01b39dc2df29a5766b3e7ce482205c6ee08a332db",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "4cafb5635bef35cef731a6ffc3f5820fd21ee68b6abe1c38a48ff5dcd34c2cd6",
+      "panels_sha256": {
+        "district": "7b82216fd23d89b4f3413cbcb98903b6560fdaf813305972ceaceca10ad74290",
+        "ac": "743c20464b8a98a09d67c361903bcddc32e6416a1151012db1349a720c6eb9bb",
+        "pc": "3d1fb85b97224b53cf4ae1889e0b850c8cd6911520d477143f1e8d7b3f085d51"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2023": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2023.tif",
+      "mask_sha256": "c3976a7c55f8a36e27ec542093a4fe94dd682fa3badfe7b6dce0f8eaa8046b4b",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "d347e77825aec4f422fbd591c5709a5dfd8caf8b1d7fe7386ac564874bafc1f4",
+      "panels_sha256": {
+        "district": "b749654a3a05a38d5c167f775b2ec0ee518c7ddc092fae225f86a35b7ba30e8e",
+        "ac": "8f8322729da07f22f3f08c64aee6f853adebf68cb41e7fa79083077211c21075",
+        "pc": "c8b30588dba03956abe37740950075adf0f30d2ac95a5e7dd9df9395880442d3"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 0,
+        "ac": 0,
+        "pc": 0
+      }
+    },
+    "2024": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2024.tif",
+      "mask_sha256": "36f940a70ffe4eded3009de2d735cc5ce5a923fc3687c5b00cc27b954d409e78",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "4bc2e0760dd103490e9ba0f084b84d6abe2beae8b63ddcf8005033d594566056",
+      "panels_sha256": {
+        "district": "1f5ccc284e4090aa6120e5f0ab79ede9b5839868cc5712d997634bcee0efc035",
+        "ac": "88d1ea8c8c97582bef97d45bdd98f4272a9c4354b0e46e3a707e224b32247d21",
+        "pc": "741befb12f4485aff4f75122b2278887ea5f92ad6a77214f0219b14e651bd8c7"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 8,
+        "ac": 8,
+        "pc": 8
+      }
+    },
+    "2025": {
+      "applied": true,
+      "rule": "cf_cvg > 0, finite and unmasked",
+      "mask_file": "2025.tif",
+      "mask_sha256": "2546011f48cb5e281ff9099d5910710c3e61aafb8e782773f422c52fe3eb9da7",
+      "reference_kind": "earth_engine",
+      "report_sha256": "ec4268e274ee7eb4876f65ef6967675d0d1b46d38117cedd817cfe0d12319348",
+      "code_sha256": "507d6e5c787a4cb6e7f2245324821c0627f4dff4a9a7edd4d1a868ea73e31432",
+      "base_validation_sha256": "68b562b32c5a2a5a40c30fb1f6ece4d524e8a1e2746e3bf4671b1bd6fbe37942",
+      "panels_sha256": {
+        "district": "3b3cc09006c75968664947068be41504fad04007e6c8a0c3f638493efa4cebe6",
+        "ac": "f357da5ca8c5b39c6ecfd338001f5c65263a1596596d50832b296fb1274b31aa",
+        "pc": "cc2d6ccbb457c92e333bfc6b620f514a64a024d211b4f07c3539d21e3ad6b228"
+      },
+      "pixels_without_observations_by_geography": {
+        "district": 16,
+        "ac": 16,
+        "pc": 16
+      }
+    }
+  },
+  "monthly_checks": [
+    {
+      "period": "2026-01",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 107340.08004117012,
+          "production_sum": 107340.08004117012
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44661.61002731323,
+          "production_sum": 44661.61002731323
+        }
+      ]
+    },
+    {
+      "period": "2026-02",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 129255.59000968933,
+          "production_sum": 129255.59000968933
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 54460.86001729965,
+          "production_sum": 54460.86001729965
+        }
+      ]
+    },
+    {
+      "period": "2026-03",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 125744.98994898796,
+          "production_sum": 125744.98994898796
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 52467.70006251335,
+          "production_sum": 52467.70006251335
+        }
+      ]
+    },
+    {
+      "period": "2026-04",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 117094.80001926422,
+          "production_sum": 117094.80001926422
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 50123.16001319885,
+          "production_sum": 50123.16001319885
+        }
+      ]
+    },
+    {
+      "period": "2026-05",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 111026.7400226593,
+          "production_sum": 111026.7400226593
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 47469.82996225357,
+          "production_sum": 47469.82996225357
+        }
+      ]
+    },
+    {
+      "period": "2026-06",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 111731.46990466118,
+          "production_sum": 111731.46990466118
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 47690.17002916336,
+          "production_sum": 47690.17002916336
+        }
+      ]
+    },
+    {
+      "period": "2026-07",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 94800.96006321907,
+          "production_sum": 94800.96006321907
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39354.19000840187,
+          "production_sum": 39354.19000840187
+        }
+      ]
+    },
+    {
+      "period": "2026-08",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 86060.3500418663,
+          "production_sum": 86060.3500418663
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 39052.42998981476,
+          "production_sum": 39052.42998981476
+        }
+      ]
+    },
+    {
+      "period": "2026-09",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 99812.73996782303,
+          "production_sum": 99812.73996782303
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 42573.77002739906,
+          "production_sum": 42573.77002739906
+        }
+      ]
+    },
+    {
+      "period": "2026-10",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 107062.95003271103,
+          "production_sum": 107062.95003271103
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 44543.130002975464,
+          "production_sum": 44543.130002975464
+        }
+      ]
+    },
+    {
+      "period": "partial-year",
+      "checks": [
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:3",
+          "checked_pixels": 4611,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 111980.76644419218,
+          "production_sum": 111980.76644419218
+        },
+        {
+          "region_id": "historical-pc-delhi-2004-coarse-research:U05:4",
+          "checked_pixels": 1831,
+          "boundary_ties": 0,
+          "unexplained_differences": 0,
+          "independent_sum": 47252.42436605567,
+          "production_sum": 47252.42436605567
+        }
+      ]
+    }
+  ],
+  "monthly_audit_sha256": "e688efe808a33e3e12cd7177004f4e830dc0d9caaca78afadea21bb59e6b27c8",
+  "csv_parquet_all_columns_roundtrip": "passed",
+  "geometry_metadata_and_source_flags": "preserved",
+  "geojson_coordinate_tolerance_degrees": 1e-12,
+  "geojson_symmetric_difference_m2": [
+    0.0,
+    0.0
+  ],
+  "license_scope": {
+    "boundary": "Original ECI archive terms undocumented; source coordinates unchanged; no new licence.",
+    "nightlights": "Original DMSP, VIIRS, Li and Chen product terms remain separate; derived aggregation does not relicense inputs.",
+    "reference_maps": "Comparison only; no original book/PDF/map image redistributed.",
+    "publication_basis": "User-authorized separate coarse research edition of the existing original archive, after independent geographic and raster checks.",
+    "grants_new_license": false,
+    "source_terms_resolved": false
+  },
+  "unchanged_editions_rebuilt": 0,
+  "files": [
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-delhi-2004-coarse-research",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_dmsp.csv",
+      "bytes": 91436,
+      "sha256": "aed0309bdea9b86a965862aa30f6028b4a7ee6238887f4b3236efc79c8d13b58",
+      "rows": 68,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/nightlights_historical-pc-delhi-2004-coarse-research_dmsp.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-delhi-2004-coarse-research",
+      "product": "dmsp",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_dmsp.parquet",
+      "bytes": 35653,
+      "sha256": "b745ad50129db4465981215eb2222dcf2137a30ff77d3726c7b27e7a33fde5f2",
+      "rows": 68,
+      "years": [
+        1992,
+        2013
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/nightlights_historical-pc-delhi-2004-coarse-research_dmsp.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-delhi-2004-coarse-research",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs.csv",
+      "bytes": 37045,
+      "sha256": "d427e7abfd32998eae65a379eccd27f720d9862e0eb32fed2eaf0aaf572f5adc",
+      "rows": 28,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/nightlights_historical-pc-delhi-2004-coarse-research_viirs.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-delhi-2004-coarse-research",
+      "product": "viirs",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs.parquet",
+      "bytes": 33499,
+      "sha256": "ab008778f0d480fd1cab9da410e8269c5a093a64d29539b1c876ec85b7e19210",
+      "rows": 28,
+      "years": [
+        2012,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/nightlights_historical-pc-delhi-2004-coarse-research_viirs.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-delhi-2004-coarse-research",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_harmonized.csv",
+      "bytes": 96867,
+      "sha256": "85f181711789169e04b741b5cced9a9f3fcd67461de4ebc494c196ad76ed409d",
+      "rows": 68,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/nightlights_historical-pc-delhi-2004-coarse-research_harmonized.csv"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-delhi-2004-coarse-research",
+      "product": "harmonized",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_harmonized.parquet",
+      "bytes": 42213,
+      "sha256": "3390bdc238eec70e9addb364c4669a3b1d7aa6a11ba93ccfd30021ee0180c9ff",
+      "rows": 68,
+      "years": [
+        1992,
+        2025
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/nightlights_historical-pc-delhi-2004-coarse-research_harmonized.parquet"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-delhi-2004-coarse-research",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs-monthly-2026.csv",
+      "bytes": 29650,
+      "sha256": "18dda23a9a133b106b08c9da4147a26cb4da6ba15872d9362387df664140c209",
+      "rows": 20,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/nightlights_historical-pc-delhi-2004-coarse-research_viirs-monthly-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-delhi-2004-coarse-research",
+      "product": "viirs-monthly-2026",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs-monthly-2026.parquet",
+      "bytes": 37515,
+      "sha256": "4e8821e0a75457f7a312fc5e5f63f22b78b218c7bbd4a4f592ae84d51509f040",
+      "rows": 20,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/nightlights_historical-pc-delhi-2004-coarse-research_viirs-monthly-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-delhi-2004-coarse-research",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs-partial-2026.csv",
+      "bytes": 3768,
+      "sha256": "8d478e10ecef189d65911e203cd6450f599354f55b0d2f19dd896233332bcbed",
+      "rows": 2,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/nightlights_historical-pc-delhi-2004-coarse-research_viirs-partial-2026.csv",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    },
+    {
+      "geography": "pc",
+      "boundary_edition": "historical-pc-delhi-2004-coarse-research",
+      "product": "viirs-partial-2026",
+      "file": "nightlights_historical-pc-delhi-2004-coarse-research_viirs-partial-2026.parquet",
+      "bytes": 36602,
+      "sha256": "259b0462eae967a9a0279bb61c8b9340d7452211fca1d22e6c4e79d5cec0bafc",
+      "rows": 2,
+      "years": [
+        2026,
+        2026
+      ],
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/nightlights_historical-pc-delhi-2004-coarse-research_viirs-partial-2026.parquet",
+      "partial_year": true,
+      "period_start": "2026-01-01",
+      "period_end": "2026-10-31"
+    }
+  ],
+  "boundaries": [
+    {
+      "file": "historical-pc-delhi-2004-coarse-research.parquet",
+      "sha256": "7064c9ec8bd085b92429396bd1ab90bcb9712d3000adc8165a2ea3b9a2d16d23",
+      "rows": 2,
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/historical-pc-delhi-2004-coarse-research.parquet"
+    },
+    {
+      "file": "historical-pc-delhi-2004-coarse-research.geojson",
+      "sha256": "6d305b33757fa580d9847333cb761c689063c2745250b1b5f6f790afdf04b4d1",
+      "rows": 2,
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/historical-pc-delhi-2004-coarse-research.geojson"
+    }
+  ]
+}

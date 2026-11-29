@@ -1,0 +1,57 @@
+{
+  "checks_passed": true,
+  "scope": "Coarse fixed research only; exact administered-area exclusion fails",
+  "candidate_sha256": "b7f05ca6bb989726f058697412e9609a439b938aa7d120de381bd245b38e225a",
+  "candidate_wkb_sha256": "ab42f4823f195bf15acaf81e9836a5fd13a202ad376eceee7f85db680600aeda",
+  "raw_source_union_exact": true,
+  "candidate_valid": true,
+  "geometry_repaired": true,
+  "candidate_area_km2": 7503.459452244643,
+  "addition_area_km2": 146.16944267428397,
+  "base_removed_m2": 0,
+  "candidate_parts": 1,
+  "candidate_holes": 0,
+  "neighbour_overlaps": [
+    {
+      "pc_no": 2,
+      "overlap_m2": 0.0,
+      "addition_overlap_m2": 0.0
+    },
+    {
+      "pc_no": 5,
+      "overlap_m2": 0.010705304476331426,
+      "addition_overlap_m2": 0.0
+    },
+    {
+      "pc_no": 3,
+      "overlap_m2": 0.0,
+      "addition_overlap_m2": 0.0
+    }
+  ],
+  "joint_enclosed_gaps_m2": 0.07805069326076691,
+  "named_old_rajauri_units": 13,
+  "named_old_rajauri_intersection_km2": 44.598946884529866,
+  "unlabelled_source_intersection_km2": 101.56930191649117,
+  "name_control_matches": 595,
+  "name_controls_total": 599,
+  "failures_retained": [
+    "Nah",
+    "Rewar",
+    "Mandhera",
+    "Kanah"
+  ],
+  "un_added_west_km2": 20.626198660569596,
+  "un_added_west_max_km": 1.7936657101682105,
+  "un_added_beyond_1km_km2": 4.378461411671877,
+  "un_added_beyond_2km_km2": 0.0,
+  "full_un_reference_max_inside_km": 4.893950036541551,
+  "full_un_reference_max_outside_km": 6.256483157770229,
+  "input_hashes": {
+    "india_pc_2019.shp": "b957908218b43eccf31bf6166bf2d01ed3a4576d6b218787334cb1756659ab51",
+    "JammuAndKashmir.zip": "bea8f01ef78af90a926cea8c31e9a7f56068643704ed58ad2089f3346b932197",
+    "Bhuvan_JK_Villages.parquet": "4b4edfa34b688f49a024fc7ded0c7f741e1f22132d614a287cb9c1469c817451",
+    "jammu-two-block-research-candidate.parquet": "b7f05ca6bb989726f058697412e9609a439b938aa7d120de381bd245b38e225a"
+  },
+  "script_sha256": "0100fd9b9ca07907de619c7ae7915a8a1cdecb73f8122863a186efcdfd7670fc",
+  "peer_scope_review_sha256": "4ef0fda0522897c2d684f207e48bf5e0215d991fe5c9cc117feb26baeca6aee8"
+}

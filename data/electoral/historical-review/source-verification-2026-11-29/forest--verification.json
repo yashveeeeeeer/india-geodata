@@ -1,0 +1,80 @@
+{
+  "review_date": "2026-11-29",
+  "accepted_for_pc_reconstruction": false,
+  "new_historical_identity_coverage": 0,
+  "historical_evidence": {
+    "2001_handbook_physical_page": 244,
+    "1991_f4_code": "02003099999999F4",
+    "2001_f4_code": "00233800",
+    "2011_f4_code": "042596",
+    "new_chamoli1991_source": {
+      "url": "https://d1gef1536bes4a.cloudfront.net/objects/sha256/be361441162ba423678ad9026789fa167ff7892d1cecd0a3cf7851818b892330",
+      "sha256": "be361441162ba423678ad9026789fa167ff7892d1cecd0a3cf7851818b892330",
+      "map_physical_page": 99,
+      "f4_area_table_physical_page": 316,
+      "area_unit_header_physical_page": 62,
+      "rudraprayag_tahsil_0030_f4_reported_hectares": 10264.8,
+      "rudraprayag_tahsil_0030_f4_reported_km2": 102.648,
+      "area_caution": "Reported 1991 area is not a measured GIS polygon and may have a different extent/accounting from the later map. The discrepancy remains unresolved; do not scale a polygon to force this area.",
+      "role": "Independent handbook side of old district border; not independently surveyed cartography."
+    }
+  },
+  "map_diagnostic": {
+    "area_km2": 18.784794753260613,
+    "valid": true,
+    "pixel_count": 11764,
+    "registration_heldout_rmse_m": 1324.88575774784,
+    "registration_heldout_max_m": 3645.55035764713,
+    "verified_village_overlap_km2": 6.909729659404135,
+    "overlapping_villages_above_0_001_km2": 8,
+    "fraction_of_1991_reported_f4_area": 0.18300205316480217,
+    "limitation": "Colour component excludes ink and does not prove exhaustive unit extent. Map registration error is large relative to forest strips; it is not cadastral boundary accuracy."
+  },
+  "whole_modern_forest_candidates": [
+    {
+      "blocks": [
+        "Syanri"
+      ],
+      "area_km2": 16.769205818325208,
+      "map_iou": 0.23668476801477914,
+      "map_coverage_fraction": 0.3622374256029913,
+      "selected_villages_overlap_km2": 6.583630543608511
+    },
+    {
+      "blocks": [
+        "Syanri",
+        "Badiyargard"
+      ],
+      "area_km2": 18.336037195462506,
+      "map_iou": 0.2801982656213777,
+      "map_coverage_fraction": 0.43251328832557223,
+      "selected_villages_overlap_km2": 6.687607368912142
+    },
+    {
+      "blocks": [
+        "Syanri",
+        "Badiyargard",
+        "Chauras"
+      ],
+      "area_km2": 33.77257359813387,
+      "map_iou": 0.3039013852261056,
+      "map_coverage_fraction": 0.6521013358251762,
+      "selected_villages_overlap_km2": 8.504530709336805
+    }
+  ],
+  "modern_source_lineage_check": {
+    "intersecting_fsi_rows": 28,
+    "topologically_equal_rfa_rows_for_these": 12,
+    "note": "Shared attributes and exact polygon equality are evidence of common lineage, not independent validation."
+  },
+  "rejection_reason": "No established historical Census-to-forest-compartment membership. The later-map diagnostic also overlaps verified village polygons; neither colour tracing nor a whole modern forest union is a defensible replacement.",
+  "required_evidence": "A dated territorial F-4 outline or component schedule with geographic controls fine enough to distinguish the forest from surrounding villages, followed by fixed district-shell and paired-PC topology checks.",
+  "source_hashes": {
+    "jakholi2011-block-map-private.png": "7153d5d80259d17529bfda069e36d2bce5697d3256ac21a9c6347ade769bb502",
+    "map2011-registration.json": "ad25e4f0d3b0470006ff61ec0f9f8b183c3322b899e705a2820173b6179b7f1d",
+    "former-tehri-168-source-villages.parquet": "02b89670cccea2f9685fd0d0752adf33ecd90c5f55a1e31127cfe3971cdb1ed6",
+    "shrug-rudraprayag-villages.parquet": "22e272cb9bd483e38363aa6c04fd850fe2a614664c105c59b0e69b7a9885dfa7",
+    "local-FSI_Beats.parquet": "eac3d80588cc46cb92a09cf7cde8341f5db3ac3154c56bc2d494f4af56a6e0e2",
+    "local-Bharatmaps_RFA.parquet": "96a079401e41af4522f8460202dc8aea73f50e605011ff025f16ed02f84e4da9"
+  }
+}

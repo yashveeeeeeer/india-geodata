@@ -1,0 +1,86 @@
+{
+  "checked_on": "2026-11-29",
+  "checks_passed": true,
+  "accepted_scope": "coarse_2004_reference_research_only",
+  "input_geometry_sha256": "512c2e5dfd5140d39cdee35676798b9b70d55b59d46cf14e859f3a9b2f26529d",
+  "pc_numbers": [
+    3,
+    4
+  ],
+  "source_coordinates_unchanged": true,
+  "source_datum_verified": false,
+  "exact_polling_area_extent_verified": false,
+  "fine_polling_area_splits_verified": false,
+  "scope": "Coarse fixed research footprints only. Original datum unknown; EPSG:4326 working interpretation. Fine polling-area splits unverified; internal map separations reach 2.37 km. Outer diagnostic map disagreement is 99.04 km2. Not exact, certified or annual geography.",
+  "independent_evidence": [
+    {
+      "path": "root-geometry-check.json",
+      "sha256": "ac3dc044bdc05f2f180a249d1ac5ef8eddd5abb00d344ed718ca6178e7365068"
+    },
+    {
+      "path": "REVIEW.md",
+      "sha256": "93736accd6645783e4faebf58bee31832032f05a9c3db3af7c15694dbfc1b288"
+    },
+    {
+      "path": "region-comparison.json",
+      "sha256": "eddf8e012954fc0cf5fd45e744d0e1a7ff2c51d6140cae46eb05d73ed90f04f3"
+    },
+    {
+      "path": "additional-independent-checks.json",
+      "sha256": "315e1698ce459ee7f884194e26c697b15f06dc71557c92d105a676a63c1b8967"
+    },
+    {
+      "path": "candidate-verification.json",
+      "sha256": "f13a674bbfaff9a977771e900e1b288af6829f7800e0b6616201f523ee1b862f"
+    },
+    {
+      "path": "east-2005-verification.json",
+      "sha256": "5ebd83b66e5953173249e99bea54e0a4203c3274f50ab0ab5c24137c350af42c"
+    },
+    {
+      "path": "all-independent-locality-controls.csv",
+      "sha256": "f6df0d2eca0def81bdbe48a30ee1e6d44e9e4c2ab5c20ed11cd88d2743f2ba46"
+    },
+    {
+      "path": "historical-pc-identity-proof.csv",
+      "sha256": "ccdc6152783f78c621de81cdb6544ebc7b70c3f003c3f5877e71f12c8dc5fb20"
+    },
+    {
+      "path": "input-hashes.json",
+      "sha256": "1435ab020c0faf95f82dd304e7d75d3e42aab7a324513f119460ade8cf065771"
+    }
+  ],
+  "source_terms_resolved": false,
+  "outer_diagnostic_iou": 0.8913800301305915,
+  "outer_diagnostic_symmetric_difference_km2": 99.03645937378289,
+  "diagnostic_is_accuracy_estimate": false,
+  "root_scope_review": {
+    "checked_on": "2026-11-29",
+    "accepted_scope": "coarse_2004_reference_research_only",
+    "source_selection_original_wkb_unchanged": true,
+    "features": 2,
+    "pc_numbers": [
+      3,
+      4
+    ],
+    "invalid_geometries": 0,
+    "mutual_overlap_m2": 0,
+    "source_datum_verified": false,
+    "exact_polling_area_extent_verified": false,
+    "gridded_east_2005_overlay_visually_inspected": true,
+    "source_shp_sha256": "97e49d15ca7cc90ff24963fa84f3f98da0710b0dff7fcb1f96dcbcc866199f5e",
+    "candidate_subset_wkb_sha256": {
+      "3": "87b44b6cc7a03fcd1e9ced49115ad0a069a322c01e236b32386812e2a34499dd",
+      "4": "c49a03f5325bd587586bc8486e53701eadb7ba23aaed62835cbdbdbcd86d0d3d"
+    },
+    "peer_review_sha256": "93736accd6645783e4faebf58bee31832032f05a9c3db3af7c15694dbfc1b288",
+    "limitations": [
+      "Outer diagnostic IoU 0.891 and about 99.04 sq km symmetric disagreement.",
+      "East partial interior checks do not establish whole-PC completeness or false inclusion.",
+      "Map separations reach 2.37 km; urban nightlights can be sensitive to uncertain edges."
+    ]
+  },
+  "publication_status": "geometry_only_raster_checks_pending",
+  "prepared_geometry_sha256": "7064c9ec8bd085b92429396bd1ab90bcb9712d3000adc8165a2ea3b9a2d16d23",
+  "monthly_prepared_geometry_sha256": "7064c9ec8bd085b92429396bd1ab90bcb9712d3000adc8165a2ea3b9a2d16d23"
+}

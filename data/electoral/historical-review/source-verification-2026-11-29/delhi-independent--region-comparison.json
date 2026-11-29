@@ -1,0 +1,85 @@
+{
+  "status": "private_cartographic_region_comparison_not_replacement_geometry",
+  "method_limitations": [
+    "Source regions are in-memory loops through already marked CSDS strokes; joins and scan generalisation prevent treating their area as exact.",
+    "PC2 has an approximately straight state-edge join between the final 2/3 and 1/2 anchors; this is only a diagnostic area approximation.",
+    "State-boundary registration does not establish internal cartographic accuracy.",
+    "The uncertainty-band sensitivity is geometric, not a statistical confidence interval."
+  ],
+  "per_pc_source_region_comparison": [
+    {
+      "pc_no": 2,
+      "name": "South Delhi",
+      "candidate_area_km2": 140.39761353409295,
+      "source_region_diagnostic_area_km2": 122.11388716478751,
+      "iou": 0.5838206818765839,
+      "source_region_fraction_covered": 0.7924224020908849,
+      "candidate_fraction_in_source_region": 0.6892266710237096,
+      "symmetric_difference_km2": 68.97994110732786,
+      "sensitivity": {
+        "500": {
+          "source_core_missed_km2": 13.178092040863307,
+          "candidate_beyond_source_uncertainty_band_km2": 22.501805188731183
+        },
+        "750": {
+          "source_core_missed_km2": 8.96428031193029,
+          "candidate_beyond_source_uncertainty_band_km2": 14.92911296504589
+        },
+        "1000": {
+          "source_core_missed_km2": 5.336919954362744,
+          "candidate_beyond_source_uncertainty_band_km2": 9.009113191807364
+        }
+      }
+    },
+    {
+      "pc_no": 6,
+      "name": "Delhi Sadar",
+      "candidate_area_km2": 28.060713840405207,
+      "source_region_diagnostic_area_km2": 33.91697537871781,
+      "iou": 0.5153751061279953,
+      "source_region_fraction_covered": 0.6214719797892941,
+      "candidate_fraction_in_source_region": 0.7511729728958356,
+      "symmetric_difference_km2": 19.82078954496998,
+      "sensitivity": {
+        "500": {
+          "source_core_missed_km2": 2.5305080639872233,
+          "candidate_beyond_source_uncertainty_band_km2": 1.4647849619045175
+        },
+        "750": {
+          "source_core_missed_km2": 0.650476049251747,
+          "candidate_beyond_source_uncertainty_band_km2": 0.2724479965855832
+        },
+        "1000": {
+          "source_core_missed_km2": 0.020169807653459576,
+          "candidate_beyond_source_uncertainty_band_km2": 0.00890263064634667
+        }
+      }
+    },
+    {
+      "pc_no": 3,
+      "name": "Outer Delhi",
+      "candidate_area_km2": 865.8594250155194,
+      "source_region_diagnostic_area_km2": 858.6446577937758,
+      "iou": 0.8913800301305915,
+      "source_region_fraction_covered": 0.9465310292688652,
+      "candidate_fraction_in_source_region": 0.9386440665044306,
+      "symmetric_difference_km2": 99.03645937378289,
+      "sensitivity": {
+        "500": {
+          "source_core_missed_km2": 13.418276163283872,
+          "candidate_beyond_source_uncertainty_band_km2": 19.229691140681105
+        },
+        "750": {
+          "source_core_missed_km2": 6.980131253002465,
+          "candidate_beyond_source_uncertainty_band_km2": 11.33214231772841
+        },
+        "1000": {
+          "source_core_missed_km2": 3.519498634212882,
+          "candidate_beyond_source_uncertainty_band_km2": 6.358838219397823
+        }
+      }
+    }
+  ],
+  "pc4_northern_source_region_one_way_coverage": 0.9605250074574923,
+  "pc4_complete_region_compared": false
+}

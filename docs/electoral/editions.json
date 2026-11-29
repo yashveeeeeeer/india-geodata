@@ -282,7 +282,7 @@
       "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/parliamentary-constituencies/eci-statewise",
       "license": "Original ECI/DataMeet source terms; archive license undocumented",
       "caution": "543 roster matches; 9 invalid geometries. Original archive only.",
-      "details": "Coordinates are broadly geographic, unlike the displaced AC archive. Datum, seat-level accuracy and island discrepancies remain unresolved. Research alternatives cover 526 of the 543 seats in the 2004 roster: 516 reconstructed and 10 retained-framework polygons. Later source geometry and positional limits are documented per edition. A CRS label alone is insufficient.",
+      "details": "Coordinates are broadly geographic, but original datum and seat-level accuracy remain unverified. Research alternatives cover 529 of 543 historical identities: 516 reconstructed, 10 retained-framework and 3 coarse footprints. Two current-land island alternatives are counted separately. Geometry dates and uncertainty vary by edition; a CRS label alone is insufficient.",
       "downloads": [
         {
           "format": "Shapefile ZIP · original coordinates",
@@ -298,7 +298,8 @@
         "invalid_geometries": 9,
         "duplicate_extra_rows": 0,
         "crs": "Unknown (no .prj)"
-      }
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/source-verification-2026-11-29"
     },
     {
       "id": "pre2008-ac",
@@ -854,7 +855,7 @@
       "license": "CC BY-SA 2.5 India",
       "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/",
       "caution": "Srinagar, Anantnag and Udhampur only. Later research geometry, not a certified historical map.",
-      "details": "Retained 1976 framework, checked against the 2004 roster and separate SOI district references. Geometry and all five nightlights products reused unchanged. Baramulla, Jammu and Ladakh remain unverified.",
+      "details": "Retained 1976 framework, checked against the 2004 roster and separate SOI district references. Geometry and all five nightlights products reused unchanged. Jammu is available separately as coarse research; Baramulla and Ladakh remain unverified.",
       "downloads": [
         {
           "bytes": 561630,
@@ -880,7 +881,7 @@
         "verified_election_year": 2004,
         "geometry_source_reference_year": 2019
       },
-      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/remaining-24"
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/source-verification-2026-11-29"
     },
     {
       "id": "historical-pc-goa-2004",
@@ -1041,6 +1042,102 @@
         "overlap_square_metres": 0
       },
       "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/islands-land-2026"
+    },
+    {
+      "id": "historical-pc-delhi-2004-coarse-research",
+      "level": "PC",
+      "region": "Delhi",
+      "label": "2004 -- Outer/East Delhi research (2 PCs)",
+      "vintage": "1976 framework; 2004 identities; original geometry date undocumented",
+      "identity_reference": 2004,
+      "fixed_boundary_series": true,
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/parliamentary-constituencies/eci-statewise",
+      "license": "Original ECI/DataMeet source terms; archive license undocumented. No new license granted.",
+      "caution": "Coarse research; datum and fine splits unverified. Map separations reach 2.37 km; Outer Delhi has about 99 sq km diagnostic disagreement. Not exact.",
+      "details": "Unchanged original Outer Delhi and East Delhi polygons, screened against independent maps and locality controls. Fine polling-area splits remain unresolved; raster checks do not remove boundary uncertainty.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/historical-pc-delhi-2004-coarse-research.parquet",
+          "bytes": 70196,
+          "sha256": "7064c9ec8bd085b92429396bd1ab90bcb9712d3000adc8165a2ea3b9a2d16d23"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-delhi-2026-11/historical-pc-delhi-2004-coarse-research.geojson",
+          "bytes": 66441,
+          "sha256": "6d305b33757fa580d9847333cb761c689063c2745250b1b5f6f790afdf04b4d1"
+        }
+      ],
+      "validation": {
+        "features": 2,
+        "unique_keys": 2,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "verified_election_year": 2004,
+        "geometry_status": "coarse research footprint",
+        "geometry_review": "passed_coarse_research_scope_only",
+        "source_datum_verified": false,
+        "fine_polling_area_splits_verified": false,
+        "exact_polling_area_extent_verified": false,
+        "coordinates_changed": false,
+        "overlap_square_metres": 0,
+        "maximum_sampled_map_separation_km": 2.3724,
+        "outer_diagnostic_iou": 0.8913800301305915,
+        "outer_diagnostic_symmetric_difference_km2": 99.03645937378289,
+        "diagnostic_is_accuracy_estimate": false
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/source-verification-2026-11-29"
+    },
+    {
+      "id": "historical-pc-jammu-research-2004",
+      "level": "PC",
+      "region": "Jammu and Kashmir",
+      "label": "2004 -- Jammu research (1 PC)",
+      "vintage": "2004 identity; DataMeet 2019 and PMGSY 2022 file revisions, survey dates unknown",
+      "source_url": "https://github.com/datameet/maps/tree/master/parliamentary-constituencies",
+      "license": "CC BY-SA 2.5 India (DataMeet); Government Open Data License India (PMGSY)",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/in/",
+      "identity_reference": 2004,
+      "fixed_boundary_series": true,
+      "caution": "Coarse research; exact 2004 extent and administered edge unverified. Map differences reach 6.26 km. Added forest and settlement limits remain.",
+      "details": "Existing DataMeet Jammu plus two PMGSY Rajouri blocks. Source file revisions are 2019 and 2022, not survey dates. Unlabelled forest coverage and four settlement checks remain unresolved; the map comparison does not prove precise administered-area exclusion.",
+      "downloads": [
+        {
+          "format": "GeoParquet",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/historical-pc-jammu-research-2004.parquet",
+          "bytes": 108590,
+          "sha256": "a4bcda1ae75a910f2786f548c6ef8b6d68a611b3ccfca3d144042cb5b08683ba"
+        },
+        {
+          "format": "GeoJSON",
+          "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-pc-jammu-2026-11/historical-pc-jammu-research-2004.geojson",
+          "bytes": 204438,
+          "sha256": "440ab00cd68f76395f457138ab150983bd8a96517aad5251e58a9cc4637039a8"
+        }
+      ],
+      "validation": {
+        "features": 1,
+        "unique_keys": 1,
+        "invalid_geometries": 0,
+        "crs": "EPSG:4326",
+        "duplicate_extra_rows": 0,
+        "display_only_features": 0,
+        "verified_election_year": 2004,
+        "geometry_status": "coarse fixed research footprint",
+        "geometry_review": "passed_coarse_research_scope_only",
+        "geometry_repaired": true,
+        "exact_historical_extent_verified": false,
+        "exact_administered_boundary_verified": false,
+        "source_coordinates_transformed": false,
+        "maximum_sampled_map_separation_km": 6.256483157770229,
+        "diagnostic_is_accuracy_estimate": false,
+        "added_area_km2": 146.16944267428397,
+        "unlabelled_forest_intersection_km2": 101.56930191649117
+      },
+      "review_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/source-verification-2026-11-29"
     }
   ]
 }

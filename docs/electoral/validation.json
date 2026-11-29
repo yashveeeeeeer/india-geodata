@@ -3225,6 +3225,90 @@
       "exact_historical_coastline_verified": false,
       "minor_island_inventory_complete": false,
       "overlap_square_metres": 0
+    },
+    "historical-pc-delhi-2004-coarse-research": {
+      "features": 2,
+      "unique_keys": 2,
+      "invalid_geometries": 0,
+      "crs": "EPSG:4326",
+      "duplicate_extra_rows": 0,
+      "display_only_features": 0,
+      "verified_election_year": 2004,
+      "geometry_status": "coarse research footprint",
+      "geometry_review": "passed_coarse_research_scope_only",
+      "source_datum_verified": false,
+      "fine_polling_area_splits_verified": false,
+      "exact_polling_area_extent_verified": false,
+      "coordinates_changed": false,
+      "overlap_square_metres": 0,
+      "maximum_sampled_map_separation_km": 2.3724,
+      "outer_diagnostic_iou": 0.8913800301305915,
+      "outer_diagnostic_symmetric_difference_km2": 99.03645937378289,
+      "diagnostic_is_accuracy_estimate": false,
+      "constituency_features": 2,
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 1,
+        "MultiPolygon": 1
+      },
+      "bounds": [
+        76.839733,
+        28.402693,
+        77.345114,
+        28.882327
+      ],
+      "key_columns": [
+        "state_code",
+        "pc_no"
+      ],
+      "state_counts": {
+        "Delhi": 2
+      },
+      "source_terms_resolved": false,
+      "verification_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/source-verification-2026-11-29",
+      "prepared_geometry_sha256": "7064c9ec8bd085b92429396bd1ab90bcb9712d3000adc8165a2ea3b9a2d16d23"
+    },
+    "historical-pc-jammu-research-2004": {
+      "features": 1,
+      "unique_keys": 1,
+      "invalid_geometries": 0,
+      "crs": "EPSG:4326",
+      "duplicate_extra_rows": 0,
+      "display_only_features": 0,
+      "verified_election_year": 2004,
+      "geometry_status": "coarse fixed research footprint",
+      "geometry_review": "passed_coarse_research_scope_only",
+      "geometry_repaired": true,
+      "exact_historical_extent_verified": false,
+      "exact_administered_boundary_verified": false,
+      "source_coordinates_transformed": false,
+      "maximum_sampled_map_separation_km": 6.256483157770229,
+      "diagnostic_is_accuracy_estimate": false,
+      "added_area_km2": 146.16944267428397,
+      "unlabelled_forest_intersection_km2": 101.56930191649117,
+      "constituency_features": 1,
+      "empty_geometries": 0,
+      "null_geometries": 0,
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "bounds": [
+        73.98500308422501,
+        32.440235665743444,
+        75.34359476458678,
+        33.99782709004825
+      ],
+      "key_columns": [
+        "state_code",
+        "pc_no"
+      ],
+      "state_counts": {
+        "Jammu and Kashmir": 1
+      },
+      "source_terms_resolved": true,
+      "verification_url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/electoral/historical-review/source-verification-2026-11-29",
+      "prepared_geometry_sha256": "a4bcda1ae75a910f2786f548c6ef8b6d68a611b3ccfca3d144042cb5b08683ba"
     }
   },
   "eci_state_files": [

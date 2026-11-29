@@ -35,7 +35,10 @@ def main():
     frame['source_id'] = frame.pc_no.astype(str)
     frame['region_name'] = frame.pc_name
     frame['state_name'] = frame.state
-    frame['geometry_repaired'] = False
+    if 'geometry_repaired' in frame:
+        assert frame.geometry_repaired.isin([True, False]).all()
+    else:
+        frame['geometry_repaired'] = False
     frame['status'] = 'computed'
     frame['area_km2'] = frame.to_crs(6933).area / 1e6
     assert frame.geometry.iloc[0].wkb == gpd.read_parquet(a.input).geometry.iloc[0].wkb

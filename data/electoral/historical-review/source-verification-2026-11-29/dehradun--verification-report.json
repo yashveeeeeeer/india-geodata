@@ -1,0 +1,35 @@
+{
+  "publication_pass": false,
+  "scope": "Dehradun municipality and cantonment components for the 1 August 1975 reference",
+  "accepted_pc_count_change": 0,
+  "original_map_tiles_hash_verified": 177,
+  "fit_count": 7,
+  "heldout_count": 5,
+  "fit_rmse_m": 420.33555801390384,
+  "heldout_rmse_m": 497.77186063666977,
+  "heldout_max_m": 681.6068702051683,
+  "pillar_point_count": 17,
+  "pillar_to_later_boundary_median_m": 94.48618788731812,
+  "pillar_to_later_boundary_max_m": 449.6020133322107,
+  "later_cantonment_area_km2": 22.72952923263784,
+  "later_cantonment_parts_area_km2": [
+    9.290893971379225,
+    13.438635261258616
+  ],
+  "later_cantonment_area_obscured_by_inset_km2": 0.22838772670290444,
+  "later_cantonment_boundary_obscured_by_inset_km": 1.2237460516511887,
+  "partial_findings": [
+    "The northern and western/southern Garhi pillar samples support geographic agreement with the existing later cantonment reference at this map's placement uncertainty.",
+    "The separate western FRI/Prem Nagar component is not established by those Garhi samples.",
+    "The complete statutory municipal perimeter is not established by the generic SOI legend or by the 1981 Census town total that includes outgrowths.",
+    "The 2007 ECI overview omits the Dehradun enclave and cannot resolve the street-level split documented in the 1976 order and 2004 split-segment roster."
+  ],
+  "input_sha256": {
+    "historical-pc-completion/uttaranchal/shrug-dehradun-villages.parquet": "c1de2730a3a63e75048bc757685cc18374f8e69413dc8cbfe080c56720012c11",
+    "historical-pc-completion/uttaranchal/dehradun1981-a.pdf": "9032120ba1867a7e0e9c327fc1e8a7123678e3ce552a9fcf52593dbed2eacb97",
+    "historical-pc-completion/uttaranchal/dehradun1982-guide.pdf": "5e99ab5a56fba0677c9c352c7867ed2a111feec0f40661013646ab0f28b00713",
+    "historical-pc-completion/uttaranchal/order1976.pdf": "de0ad7820164477d450d7abb0300935fa169ee696a9522e896ad1922743164e6",
+    "historical-pc-verification-20261129/dehradun/soi1971-habitation-controls.csv": "f1f16b2b84af63dbec9cc918af4f75bb42bd25d8ce376544fd318c9b99f71dfa",
+    "historical-pc-verification-20261129/dehradun/soi1971-all-pillar-checks.csv": "381ae057999306c065e7aed15bc532954871eee137e602787a8a449388e096ef"
+  }
+}

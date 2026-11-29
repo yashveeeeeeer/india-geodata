@@ -1,0 +1,10 @@
+{
+  "independent_method": "QR least-squares solve with direct pyproj projection, compared to builder least-squares and GeoPandas controls",
+  "control_residuals_reproduced": 12,
+  "pillar_distances_reproduced": 17,
+  "heldout_rmse_m": 497.7718606353958,
+  "pillar_max_m": 449.6020133326094,
+  "marked_map_sectors_visually_inspected": true,
+  "publication_pass": false,
+  "reason": "Partial sectors do not establish the complete statutory municipality and separate western cantonment component."
+}
