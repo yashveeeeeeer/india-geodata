@@ -5,8 +5,8 @@
   "files": [
     {
       "file": "india-soi.geojson",
-      "sha256": "51ae628d2253b9977d4d9dc1123254721074201e64485972dd4beb5621d01182",
-      "bytes": 12330598,
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "bytes": 12330591,
       "crs": "EPSG:4326",
       "bounds": [
         68.18624899229724,
@@ -22,12 +22,13 @@
         "Kavaratti": true,
         "GreatNicobar": true
       },
-      "coverage_note": "Includes mainland, Lakshadweep and Andaman and Nicobar."
+      "coverage_note": "Includes mainland, Lakshadweep and Andaman and Nicobar.",
+      "public_download_verified": true
     },
     {
       "file": "india-composite.geojson",
-      "sha256": "af3ef680ec9194c1c0b1ff166280d7c4ecd2a1305f9e6e770ef615eb2d218488",
-      "bytes": 10761301,
+      "sha256": "5e44c39b18aa8fe57267d8018fa4ad4a10eaa3aa4cb7cb7382a1813ef8eb8c53",
+      "bytes": 10761294,
       "crs": "EPSG:4326",
       "bounds": [
         68.16238599000008,
@@ -43,12 +44,13 @@
         "Kavaratti": false,
         "GreatNicobar": true
       },
-      "coverage_note": "Mainland and Andaman and Nicobar; the Kavaratti reference point is absent."
+      "coverage_note": "Mainland and Andaman and Nicobar; the Kavaratti reference point is absent.",
+      "public_download_verified": true
     },
     {
       "file": "india-osm.geojson",
-      "sha256": "a33f5965fe26063a94e9bc710c2b3c043d7daf1d40767837e4e4d55170a2beeb",
-      "bytes": 6651155,
+      "sha256": "10bcf1649f16c16fcbd9cba5a4bc355c03fdad820f35084b49062130a1e55aa2",
+      "bytes": 6651148,
       "crs": "EPSG:4326",
       "bounds": [
         68.2056009,
@@ -64,12 +66,13 @@
         "Kavaratti": true,
         "GreatNicobar": true
       },
-      "coverage_note": "Includes mainland, Lakshadweep and Andaman and Nicobar; source variant, not an official boundary."
+      "coverage_note": "Includes mainland, Lakshadweep and Andaman and Nicobar; source variant, not an official boundary.",
+      "public_download_verified": true
     },
     {
       "file": "india-land-simplified.geojson",
-      "sha256": "ac80163c3616b9056b8012747802aed9fd88cfe7ed3755b8a83855c5cc8ed14f",
-      "bytes": 44627,
+      "sha256": "5654930a2fd8b95fbfe4ce66752ef7d3324073b3d537c615e79bd153ddc4793c",
+      "bytes": 44621,
       "crs": "EPSG:4326",
       "bounds": [
         68.199,
@@ -85,7 +88,9 @@
         "Kavaratti": false,
         "GreatNicobar": false
       },
-      "coverage_note": "Covers only part of northern India. Not a national outline or a whole-India clipping mask."
+      "coverage_note": "Covers only part of northern India. Not a national outline or a whole-India clipping mask.",
+      "public_download_verified": true
     }
-  ]
+  ],
+  "hash_basis": "Git blob and fresh public raw download bytes; excludes platform-specific checkout newline conversion"
 }
