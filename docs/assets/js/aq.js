@@ -456,6 +456,7 @@
     var share = dayShare(p, 'city');
     var pts = [];
     cities.forEach(function (c) {
+      if (!Number.isFinite(c.lat) || !Number.isFinite(c.lon)) return;
       var xy = projection([c.lon, c.lat]);
       if (xy && values[c.id] != null) {
         pts.push({ c: c, x: xy[0], y: xy[1], v: values[c.id],
