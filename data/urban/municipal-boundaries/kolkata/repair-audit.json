@@ -1,0 +1,15 @@
+{
+  "reviewed_on": "2026-12-12",
+  "ward": "36",
+  "feature_count": 141,
+  "original_sha256": "397a9317bfd23f0e38056eb03428bd22713e24c21b966871122df5d0b24cdcbc",
+  "repaired_sha256": "280289fa2efb5ed57bcdd6e99064526f3438b6372574ae8f0f6419d6e4685e01",
+  "issue": "Ring Self-intersection[88.3746101603121 22.5633338136253]",
+  "method": "GEOS make_valid",
+  "equal_area_crs": "EPSG:6933",
+  "area_before_m2": 989409.3922107398,
+  "area_after_m2": 989409.3922107388,
+  "area_difference_m2": -9.313225746154785e-10,
+  "other_ward_geometries_changed": false,
+  "edition": "Legacy wards 1\u2013141; source reference date unverified"
+}

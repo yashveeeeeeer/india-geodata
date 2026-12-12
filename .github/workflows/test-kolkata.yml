@@ -1,0 +1,21 @@
+name: Validate Kolkata legacy wards
+on:
+  pull_request:
+    paths:
+      - 'data/urban/municipal-boundaries/kolkata/**'
+      - 'scripts/repair-kolkata-legacy.py'
+      - 'tests/test_kolkata_wards.py'
+      - '.github/workflows/test-kolkata.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install shapely pyproj
+      - run: python -m unittest discover -s tests -p test_kolkata_wards.py
+      - run: python scripts/validate-metadata.py
