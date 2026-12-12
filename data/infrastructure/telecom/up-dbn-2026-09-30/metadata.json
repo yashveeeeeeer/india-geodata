@@ -1,0 +1,46 @@
+{
+  "name": "up-dbn-2026-09-30",
+  "title": "Uttar Pradesh telecom programme: 30 September 2026",
+  "description": "Digital Bharat Nidhi Mobile Tower Project: 270 commissioned towers and 365 villages covered in 25 listed districts. All 75 portal districts included; 50 unlisted districts have blank counts, not zero. This is one programme, not overall mobile coverage.",
+  "category": "infrastructure",
+  "coverage": {
+    "spatial": "Uttar Pradesh",
+    "temporal": "2026-09-30",
+    "admin_level": 2
+  },
+  "sources": [
+    {
+      "name": "DBN towers commissioned",
+      "url": "https://dbn.gov.in/dashboard/mobile-tower-commissioned/uttar-pradesh",
+      "authority": "Department of Telecommunications, Government of India"
+    },
+    {
+      "name": "DBN villages covered",
+      "url": "https://dbn.gov.in/dashboard/mobile-tower-village-covered/uttar-pradesh",
+      "authority": "Department of Telecommunications, Government of India"
+    }
+  ],
+  "license": {
+    "id": "LicenseRef-DBN-Reproduction",
+    "name": "DBN reproduction policy: acknowledge source; preserve accuracy and context",
+    "url": "https://dbn.gov.in/policies/copyright-policy"
+  },
+  "formats": [
+    "csv"
+  ],
+  "coordinate_system": "Not applicable (district table, no geometry)",
+  "storage": {
+    "repo_files": true,
+    "release_tag": null
+  },
+  "files": [
+    {
+      "filename": "up-dbn-2026-09-30.csv",
+      "label": "DBN programme snapshot, 30 September 2026",
+      "format": "csv",
+      "storage": "repo",
+      "row_count": 75
+    }
+  ],
+  "last_updated": "2026-12-12"
+}
