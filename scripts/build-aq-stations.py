@@ -27,6 +27,8 @@ import os
 import re
 import sys
 import urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from aq_station_metadata import apply_corrections, build_cities, CORRECTIONS
 
 API = "https://airquality.xkdr.org/v1/stations?format=csv"
 DEMO_KEY = "aqi_demo_wbf92Qx21zX-Wa_Tg8Dx1nXe"   # published on airquality.xkdr.org
@@ -82,16 +84,17 @@ def canonical_states(rows):
 
 
 def build(rows):
+    reviewed = json.loads(CORRECTIONS.read_text(encoding='utf-8'))
     states = canonical_states(rows)
     fixed = sum(1 for r in rows
                 if states.get((r.get("state_name") or "").strip()) not in
                 (None, (r.get("state_name") or "").strip()))
     if fixed:
         print(f"  normalised {fixed} rows with variant state spellings")
-    stations, cities = [], {}
+    stations = []
     for r in rows:
         lat, lon = num(r.get("latitude")), num(r.get("longitude"))
-        if lat is None or lon is None:
+        if (lat is None or lon is None) and r['station_id'] not in reviewed:
             continue                          # decommissioned monitors carry no coordinates
         if r["station_id"] in CORRECTED:
             lat, lon, why = CORRECTED[r["station_id"]]
@@ -99,31 +102,19 @@ def build(rows):
         city = (r.get("city_name") or "").strip()
         state = states.get((r.get("state_name") or "").strip(),
                            (r.get("state_name") or "").strip())
-        if not city:
+        if not city and r['station_id'] not in reviewed:
             continue
         stations.append({
             "id": r["station_id"],
             "name": (r.get("station_name") or "").strip(),
             "city": city,
             "state": state,
-            "lat": round(lat, 5),
-            "lon": round(lon, 5),
+            "lat": round(lat, 5) if lat is not None else None,
+            "lon": round(lon, 5) if lon is not None else None,
             "source": r.get("source", ""),
         })
-        key = slug(f"{city}-{state}")
-        c = cities.setdefault(key, {"id": key, "name": city, "state": state,
-                                    "lat": 0.0, "lon": 0.0, "n": 0})
-        c["lat"] += lat
-        c["lon"] += lon
-        c["n"] += 1
-
-    out = []
-    for c in cities.values():
-        c["lat"] = round(c["lat"] / c["n"], 5)   # city point = centroid of its monitors
-        c["lon"] = round(c["lon"] / c["n"], 5)
-        out.append(c)
-    out.sort(key=lambda c: (-c["n"], c["name"]))
-    return stations, out
+    stations = apply_corrections(stations)
+    return stations, build_cities(stations)
 
 
 def main():

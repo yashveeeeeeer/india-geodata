@@ -29,6 +29,8 @@ from datetime import datetime, timezone
 import geopandas as gpd
 import pandas as pd
 from shapely.geometry import Point
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from aq_station_metadata import located
 
 EQUAL_AREA = "EPSG:6933"          # metres, equal area -- required for area shares
 WGS84 = "EPSG:4326"
@@ -128,6 +130,8 @@ def disagreements(pts, placed, states, slack_km):
     name_of = dict(zip(states["fid"], states["name"]))
     real, borderline, unknown = [], [], set()
     for _, row in pts.iterrows():
+        if row.geometry is None or row.geometry.is_empty:
+            continue
         key = fold(row["state"])
         want = fid_of.get(STATE_ALIAS.get(key, key))
         if want is None:
@@ -194,7 +198,7 @@ def main():
 
     pts = gpd.GeoDataFrame(
         pd.DataFrame(stations),
-        geometry=[Point(s["lon"], s["lat"]) for s in stations],
+        geometry=[Point(s["lon"], s["lat"]) if located(s) else None for s in stations],
         crs=WGS84).to_crs(EQUAL_AREA)
     reach = pts.geometry.buffer(args.radius * 1000).union_all()
     print(f"  {len(pts)} monitors, {args.radius:.0f} km reach")
@@ -206,7 +210,7 @@ def main():
     # values up to a district or state.
     cpts = gpd.GeoDataFrame(
         pd.DataFrame(cities),
-        geometry=[Point(c["lon"], c["lat"]) for c in cities],
+        geometry=[Point(c["lon"], c["lat"]) if located(c) else None for c in cities],
         crs=WGS84).to_crs(EQUAL_AREA)
     j_st = gpd.sjoin(cpts, states[["fid", "geometry"]].rename(columns={"fid": "st"}),
                      how="left", predicate="within")
@@ -228,7 +232,7 @@ def main():
     # the centroid lands in one of them and the rest would look unmonitored.
     spts = gpd.GeoDataFrame(
         pd.DataFrame(stations),
-        geometry=[Point(s["lon"], s["lat"]) for s in stations],
+        geometry=[Point(s["lon"], s["lat"]) if located(s) else None for s in stations],
         crs=WGS84).to_crs(EQUAL_AREA)
     s_st = gpd.sjoin(spts, states[["fid", "geometry"]].rename(columns={"fid": "st"}),
                      how="left", predicate="within")
@@ -259,6 +263,15 @@ def main():
 
     reconcile_borders(cpts, city_unit, states, args.border_slack)
     reconcile_borders(spts, station_unit, states, args.border_slack)
+    # A reviewed identity can be assigned to its state without inventing a pin
+    # or district. These records do not contribute to spatial coverage buffers.
+    state_ids = {fold(n): str(f) for f, n in zip(states['fid'], states['name'])}
+    for rows, units in ((cities, city_unit), (stations, station_unit)):
+        for row in rows:
+            if row.get('coordinate_status') == 'unverified' and not located(row):
+                units[row['id']]['state'] = state_ids[fold(row['state'])]
+                units[row['id']]['district'] = None
+                units[row['id']]['assignment_note'] = 'Reviewed city/state; coordinate and district unverified.'
     dplaced = sum(1 for v in station_unit.values() if v['district'])
     print(f"  {dplaced} of {len(stations)} monitors assigned to a district")
 
@@ -280,7 +293,7 @@ def main():
     payload = {
         "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "radius_km": args.radius,
-        "note": "cover = share of the unit's area within radius_km of any monitor; station counts follow reviewed assignments. Near-border conflicts use the publisher state and leave the district unassigned.",
+        "note": "cover = share of the unit's area within radius_km of located monitors; station counts follow reviewed assignments, including monitors without verified coordinates. Near-border conflicts and unverified coordinates leave the district unassigned.",
         "states": st_cov,
         "districts": di_cov,
         "cityUnit": city_unit,

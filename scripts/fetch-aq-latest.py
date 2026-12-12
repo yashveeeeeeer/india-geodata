@@ -327,6 +327,7 @@ def station_lookup(stations):
 def aggregate(rows, cities, stations=None):
     exact, bare = city_lookup(cities)
     by_name, by_base = station_lookup(stations or [])
+    station_meta = {s['id']: s for s in (stations or [])}
     per_station = defaultdict(dict)
     unmatched_stations = set()
     # pollutant -> city id -> [station values]
@@ -341,16 +342,17 @@ def aggregate(rows, cities, stations=None):
         v = to_concentration(p, to_float(r.get("avg_value")))
         if v is None:
             continue
-        cid = (exact.get(slug(f"{r.get('city','')}-{r.get('state','')}"))
-               or bare.get(slug(r.get("city", ""))))
+        raw = r.get("station") or ""
+        sid = by_name.get(_norm(raw)) or by_base.get(_without_agency(raw))
+        meta = station_meta.get(sid, {})
+        city, state = meta.get('city', r.get('city', '')), meta.get('state', r.get('state', ''))
+        cid = (exact.get(slug(f"{city}-{state}")) or bare.get(slug(city)))
         if not cid:
             if r.get("city"):
                 unknown.add(f"{r.get('city')} ({r.get('state')})")
             continue
         acc[p][cid].append(v)
         used.add(r.get("station", ""))
-        raw = r.get("station") or ""
-        sid = by_name.get(_norm(raw)) or by_base.get(_without_agency(raw))
         if sid:
             per_station[p][sid] = round(v, 2 if p == "CO" else 1)
         elif r.get("station"):

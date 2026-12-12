@@ -22,7 +22,27 @@ test('real Delhi and Haryana downloads use the map grouping, including Aya Nagar
     assert.equal(row[4], map[id].cities);
   }
   assert.equal(map['7'].monitors, 38);
-  assert.equal(map['6'].monitors, 31);
+  assert.equal(map['6'].monitors, 30); // Chamarajanagar is assigned to Karnataka.
+});
+
+test('Hisar and Karnataka charts and downloads use corrected membership on real dates', () => {
+  const coverage = read('coverage.json'), stations = read('stations.json');
+  const m = read('daily/PM2.5-2024.json');
+  for (const day of ['2024-11-04', '2024-08-11']) {
+    const values = Object.fromEntries(m.stations.map((sid,i) => [sid,m.v[m.t.indexOf(day)][i]]));
+    const table = { [day]: Object.fromEntries(Object.entries(values).map(([sid,v]) => [sid, { 'PM2.5':v }])) };
+    const rows = core.exportRows(table,coverage,stations,['PM2.5'],'city');
+    const hisar = rows.find(r=>r[1]==='Hisar');
+    if (day === '2024-11-04') assert.deepEqual(hisar, [day,'Hisar','Haryana',273,1]);
+    else assert.equal(hisar, undefined);
+    assert(rows.some(r=>r[1]==='Chamarajanagar' && r[2]==='Karnataka'));
+    const states = core.aggregate(values,coverage,'state');
+    for (const id of ['6','29']) {
+      const s = read('series/state-'+id+'/2024.json')['PM2.5'];
+      assert.equal(s.v[s.t.indexOf(day)], Math.round(states[id].v*10)/10);
+      assert.equal(s.n[s.t.indexOf(day)], states[id].monitors);
+    }
+  }
 });
 
 test('missing pollutants have separate denominators; each city has equal weight; zero is retained', () => {
