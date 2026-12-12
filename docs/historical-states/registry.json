@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "checked_on": "2026-11-29",
-  "scope": "Seven original source-year snapshots, one approximate 2001 state GIS edition and eight selected legal events. Exact-date geometry is not established.",
+  "checked_on": "2026-12-12",
+  "scope": "Seven original source-year snapshots, one approximate 2001 state GIS edition and nine selected legal events. Exact-date geometry is not established.",
   "interval_convention": "valid_from inclusive; valid_to exclusive. Entity/name dates are separate from geometry validity. Null means unknown, not unlimited validity.",
   "exact_date_geometry_available": false,
   "snapshots": [
@@ -213,6 +213,27 @@
       "note": "Selected event to explain why labels in the 1971 snapshot cannot establish an exact date; entity statuses also changed."
     },
     {
+      "id": "goa-statehood-1987",
+      "effective_date": "1987-05-30",
+      "change_type": "state_creation",
+      "title": "Goa statehood; Daman and Diu become a separate union territory",
+      "before": [
+        "Goa, Daman and Diu (union territory)"
+      ],
+      "after": [
+        "Goa (state)",
+        "Daman and Diu (union territory)"
+      ],
+      "source_url": "https://goaprintingpress.gov.in/gpp/acts/Central_-_Reorganisation_Act.pdf",
+      "effective_date_source_url": "https://www.goavidhansabha.gov.in/infrastructure_detail.php?i_id=6",
+      "enactment_date": "1987-05-23",
+      "notification": null,
+      "notification_date": null,
+      "geometry_id": null,
+      "geometry_status": "not_verified_for_effective_date",
+      "note": "Sections 3 and 4 establish the new state and union territory. Goa Legislative Assembly confirms 30 May 1987. No 1987 boundary is supplied. The 1981 and 1991 source snapshots do not establish this event geometry; their Anjadip and Simbor components are not verified."
+    },
+    {
       "id": "chhattisgarh-2000",
       "effective_date": "2000-11-01",
       "change_type": "state_creation",
@@ -401,7 +422,7 @@
   "unsupported": [
     "Every exact-day nationwide geometry request, including dates inside census years.",
     "Pre-1947 national outlines: 1941-1971 source maps are clipped to modern India.",
-    "Changes outside the eight listed events; unrecorded interstate and international boundary changes.",
+    "Changes outside the nine listed events; unrecorded interstate and international boundary changes.",
     "Post-2001 geometry transitions, national coastline history, and complete historical islands/enclaves."
   ],
   "source_terms": {

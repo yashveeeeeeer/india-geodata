@@ -26,7 +26,7 @@ test('renaming and unsupported dates never return an invented geometry or neares
 test('registry separates legal intervals from the geometry inventory and stays in sync with Jekyll', () => {
   assert.deepEqual(registry, JSON.parse(fs.readFileSync(path.join(root, 'docs/_data/historical_state_versions.json'))));
   assert.equal(registry.snapshots.length, 7);
-  assert.equal(registry.events.length, 8);
+  assert.equal(registry.events.length, 9);
   const u = registry.entity_intervals.find(item => item.id === 'uttaranchal');
   assert.equal(u.valid_from, '2000-11-09'); assert.equal(u.valid_to, '2007-01-01');
   assert.equal(u.geometry_id, null);
@@ -34,6 +34,18 @@ test('registry separates legal intervals from the geometry inventory and stays i
     assert.equal(snapshot.valid_from, null); assert.equal(snapshot.valid_to, null);
     assert.match(snapshot.sha256, /^[a-f0-9]{64}$/);
   }
+});
+
+test('Goa statehood has its legal date and never selects a census map as a 1987 boundary', () => {
+  const before = checkDate(registry, '1987-05-29');
+  const after = checkDate(registry, '1987-05-30');
+  assert.equal(before.nextEvent.id, 'goa-statehood-1987');
+  assert.equal(after.lastEvent.id, 'goa-statehood-1987');
+  assert.equal(after.exactGeometryAvailable, false);
+  assert.equal(after.snapshotYear, null);
+  assert.equal(after.lastEvent.geometry_id, null);
+  assert.equal(registry.snapshots.some(s => s.year === 1987), false);
+  assert.match(after.lastEvent.source_url, /Reorganisation_Act.pdf$/);
 });
 test('inspection keeps unassigned territory and exposes the displaced Delhi records', () => {
   const report = JSON.parse(fs.readFileSync(path.join(root, 'data/census/historical/snapshot-inspection.json')));
