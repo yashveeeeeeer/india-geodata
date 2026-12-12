@@ -1,0 +1,31 @@
+---
+layout: default
+title: Uttarakhand village name changes
+description: Search eight dated village aliases while preserving older polygon names and match uncertainty.
+---
+<h1>Uttarakhand village name changes</h1>
+<p>Effective 3 October 2026. These are name changes, not new boundaries. Search either the old or new name. Older polygon labels remain available.</p>
+<p><a href="https://egazette.servantsofknowledge.in/details/in.gazette.uttarakhand_weekly.2026-08-25.4776-141026104043/pdf/#page=31">Gazette schedule, printed page 747</a> · <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/village-name-changes/uttarakhand-2026">Download crosswalk and read matching notes</a></p>
+<p><strong>Chandpur in Dehradun has only a candidate polygon match.</strong> Its LGD code is unverified. Polygon links lead to older source files; no new polygons are supplied.</p>
+<label for="alias-search">Find a village or district</label>
+<input id="alias-search" type="search" placeholder="Old name, new name or district">
+<p id="alias-count" role="status">8 name changes</p>
+<div style="overflow-x:auto">
+<table>
+  <thead><tr><th scope="col">Old name</th><th scope="col">New name</th><th scope="col">District / block</th><th scope="col">Older polygon reference</th></tr></thead>
+  <tbody id="alias-rows">{% for row in site.data.uttarakhand_village_aliases %}
+    <tr><td>{{ row.old_name }}</td><td>{{ row.new_name }}</td><td>{{ row.district }} / {{ row.block }}</td><td><a href="{{ row.polygon_source_url }}">{{ row.polygon_source_name }}</a> ({{ row.polygon_match_status | replace: '_', ' ' }}; object {{ row.polygon_objectid }})</td></tr>
+  {% endfor %}</tbody>
+</table>
+</div>
+<script>
+document.getElementById('alias-search').addEventListener('input', function () {
+  const query = this.value.trim().toLocaleLowerCase();
+  let count = 0;
+  document.querySelectorAll('#alias-rows tr').forEach(row => {
+    row.hidden = !row.textContent.toLocaleLowerCase().includes(query);
+    if (!row.hidden) count++;
+  });
+  document.getElementById('alias-count').textContent = count + ' matching name changes';
+});
+</script>

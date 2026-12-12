@@ -1,0 +1,58 @@
+{
+  "name": "uttarakhand-village-aliases-2026",
+  "title": "Uttarakhand village name changes: 3 October 2026",
+  "description": "Eight gazetted aliases with older names preserved. Six confirmed LGD file matches, one explicitly provisional Chandpur R F candidate, and one external SOI match. Polygon sources linked, not mirrored. Search both old and new names at /village-name-changes/.",
+  "category": "administrative",
+  "coverage": {
+    "spatial": "Dehradun and Haridwar, Uttarakhand",
+    "temporal": "Effective 2026-10-03"
+  },
+  "sources": [
+    {
+      "name": "Uttarakhand Gazette, 3 October 2026, pages 745-747",
+      "url": "https://gazettes.uk.gov.in/GazetteFile/PDF%5C4776-141026104043.pdf",
+      "authority": "Government of Uttarakhand"
+    },
+    {
+      "name": "Gazette mirror, PDF page 31",
+      "url": "https://egazette.servantsofknowledge.in/details/in.gazette.uttarakhand_weekly.2026-08-25.4776-141026104043/pdf/#page=31",
+      "authority": "Servants of Knowledge"
+    },
+    {
+      "name": "Survey of India village boundary resource, updated 2 May 2025",
+      "url": "https://nwdp.nwic.gov.in/dataset/village-boundary/resource/a2897943-3b36-4a3e-a4cf-7c0d247c8b7b",
+      "authority": "National Water Informatics Centre"
+    }
+  ],
+  "license": {
+    "id": "CC0-1.0",
+    "name": "CC0 for this original factual crosswalk only; source documents and polygons retain their own terms",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "formats": [
+    "csv",
+    "json"
+  ],
+  "coordinate_system": "Not applicable (name crosswalk; no geometry)",
+  "storage": {
+    "repo_files": true,
+    "release_tag": null
+  },
+  "files": [
+    {
+      "filename": "aliases.csv",
+      "label": "Dated village aliases and polygon references",
+      "format": "csv",
+      "storage": "repo",
+      "row_count": 8
+    },
+    {
+      "filename": "aliases.json",
+      "label": "Dated village aliases (JSON)",
+      "format": "json",
+      "storage": "repo",
+      "row_count": 8
+    }
+  ],
+  "last_updated": "2026-12-12"
+}

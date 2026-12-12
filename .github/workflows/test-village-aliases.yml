@@ -1,0 +1,21 @@
+name: Validate village aliases
+on:
+  pull_request:
+    paths:
+      - 'data/administrative/village-name-changes/**'
+      - 'docs/_data/uttarakhand_village_aliases.json'
+      - 'docs/village-name-changes/**'
+      - 'tests/test_village_aliases.py'
+      - '.github/workflows/test-village-aliases.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_village_aliases.py
+      - run: python scripts/validate-metadata.py
