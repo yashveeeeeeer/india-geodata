@@ -1,0 +1,18 @@
+{
+  "name": "kolkata-legacy-wards",
+  "title": "Kolkata: Legacy wards 1–141",
+  "description": "Legacy Kolkata ward polygons, numbered 1 to 141. Source reference date unverified. Ward 36 geometry repaired on 12 December 2026. This is not a current 144-ward or 209-ward polygon edition; Joka wards 142-144 are absent.",
+  "category": "urban",
+  "level": "ward",
+  "coverage": {"spatial": "Kolkata, West Bengal", "temporal": "Legacy edition; source date unverified", "admin_level": null},
+  "sources": [
+    {"name": "DataMeet Municipal Spatial Data", "url": "https://github.com/datameet/Municipal_Spatial_Data/tree/master/Kolkata", "authority": "DataMeet community"},
+    {"name": "2026 Schedule II amendment, 209 wards (text reference only)", "url": "https://www.kmcgov.in/KMCPortal/downloads/1728_UDMA_KMC_Act_Schedule_II_Amendment.pdf", "authority": "West Bengal Urban Development and Municipal Affairs"}
+  ],
+  "license": {"id": "CC-BY-SA-2.5-IN", "name": "Creative Commons Attribution-ShareAlike 2.5 India", "url": "https://creativecommons.org/licenses/by-sa/2.5/in/"},
+  "formats": ["geojson"],
+  "coordinate_system": "EPSG:4326",
+  "storage": {"repo_files": true, "release_tag": null},
+  "files": [{"filename": "kolkata.geojson", "label": "Legacy wards 1–141", "format": "geojson", "storage": "repo", "row_count": 141, "description": "Ward 36 repaired; Joka 142-144 and 209-ward edition not represented."}],
+  "last_updated": "2026-12-12"
+}
