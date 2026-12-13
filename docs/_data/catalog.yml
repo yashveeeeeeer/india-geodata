@@ -1133,6 +1133,101 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-age-sex-2025/worldpop-grids.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/worldpop-india-age-sex-2025
+- name: economy-food-prices
+  title: Food Prices by Market and Zone (WFP)
+  description: Monthly food prices for 164 markets through July 2023 and five zones
+    from August 2023 to October 2026. A separate table contains national averages
+    for July 2015 to June 2019.
+  category: economy
+  level: market, zone and national
+  formats:
+  - CSV
+  - GeoPackage
+  - ZIP
+  license_id: CC BY 3.0 IGO
+  storage: release
+  release_tag: wfp-india-prices-1994-2026-10
+  url: data/economy/food-prices
+  sources:
+  - name: India food prices and market directory
+    url: https://data.humdata.org/dataset/wfp-food-prices-for-india
+    authority: World Food Programme via HDX
+  - name: Market analysis
+    url: https://www.wfp.org/market-analysis
+    authority: World Food Programme
+  citation: World Food Programme. India Food Prices, WFP Food Prices Database via
+    HDX, observations through October 2026. Includes Government of India, Department
+    of Consumer Affairs and FAO GIEWS data.
+  terms_summary: World Food Programme, CC BY 3.0 IGO. India Geodata separated the
+    three reporting levels and mapped named markets. The original WFP tables are included.
+  coverage:
+    spatial: India, 164 named markets and five zones
+    temporal: January 1994 to October 2026, varying by series
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://creativecommons.org/licenses/by/3.0/igo/
+  files:
+  - name: market-prices.csv
+    format: CSV
+    size: 25.2 MB
+    storage: release
+    description: Retail and wholesale observations by market, January 1994 to July
+      2023
+    size_bytes: 25156835
+    sha256: a752c2221c935bbd44e05cc9ca5fe20123f107360a9448812cf66da549315322
+    row_count: 210382
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/wfp-india-prices-1994-2026-10/market-prices.csv
+  - name: markets.gpkg
+    format: GeoPackage
+    size: 127 KB
+    storage: release
+    description: Market points with dates and observation counts
+    size_bytes: 126976
+    sha256: 0a9da4fa2ccbf18c273b816f4d343c6ab782efd8bfb9db3593f9f1f8eef7714b
+    row_count: 164
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/wfp-india-prices-1994-2026-10/markets.gpkg
+  - name: markets.csv
+    format: CSV
+    size: 13 KB
+    storage: release
+    description: Market IDs, coordinates and coverage by market
+    size_bytes: 12995
+    sha256: eb7afb730321e0716319481b810ca237380ac41e7a976b3d4e5d8be82c1d7589
+    row_count: 164
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/wfp-india-prices-1994-2026-10/markets.csv
+  - name: zone-prices.csv
+    format: CSV
+    size: 467 KB
+    storage: release
+    description: Retail prices by zone, August 2023 to October 2026
+    size_bytes: 467446
+    sha256: 2846e7f7a63c69ebf390767364ec607347279bfae7bc6b3ffc7231b09d6056c2
+    row_count: 4994
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/wfp-india-prices-1994-2026-10/zone-prices.csv
+  - name: national-average.csv
+    format: CSV
+    size: 76 KB
+    storage: release
+    description: National retail averages, July 2015 to June 2019
+    size_bytes: 75955
+    sha256: 4517f396763e9bc12be4226453ba98793163d0e3334fe2666adc129c2e87fed7
+    row_count: 775
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/wfp-india-prices-1994-2026-10/national-average.csv
+  - name: wfp-source.zip
+    format: ZIP
+    size: 2.0 MB
+    storage: release
+    description: Original WFP prices and market directory
+    size_bytes: 1989123
+    sha256: c010d2404233b766dfaed4ce9317c186a242dfbc496e14cf305f51e18e79df5e
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/wfp-india-prices-1994-2026-10/wfp-source.zip
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/wfp-india-prices-1994-2026-10
 - name: education-access
   title: Road Distance to Schools
   description: Estimated population within 5 to 50 km of a school by road, with separate
