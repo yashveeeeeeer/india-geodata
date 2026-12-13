@@ -1,0 +1,118 @@
+{
+  "name": "env-emission-sources",
+  "category": "environment",
+  "title": "Greenhouse Gas and PM2.5 Emissions",
+  "description": "Estimated emissions of methane, CO₂ equivalent and PM2.5 from 3,471 point sources. Separate tables cover area estimates and district totals by sector.",
+  "coverage": {
+    "spatial": "India, Climate TRACE source records",
+    "temporal": "2024–2025 and January–September 2026"
+  },
+  "license": {
+    "id": "CC BY 4.0",
+    "name": "Climate TRACE, with source-specific exceptions",
+    "url": "https://climatetrace.org/terms"
+  },
+  "terms_summary": "Credit Climate TRACE and the original contributors. District assignments use DataMeet Census 2011 boundaries.",
+  "sources": [
+    {
+      "name": "Climate TRACE India source data",
+      "url": "https://data.humdata.org/dataset/ind-climate-trace",
+      "authority": "HDX"
+    },
+    {
+      "name": "Emissions methods and downloads",
+      "url": "https://climatetrace.org/data",
+      "authority": "Climate TRACE"
+    },
+    {
+      "name": "Census 2011 districts and country outline",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet"
+    }
+  ],
+  "citation": "Climate TRACE, India emissions data via HDX, November 2026 files. DataMeet Maps, Census 2011 districts and SOI outline.",
+  "level": "national",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "climate-trace-india-2026-09"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "emission-sources.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 1138688,
+      "size": "1.1 MB",
+      "description": "Point sources by year",
+      "storage": "release",
+      "release_tag": "climate-trace-india-2026-09",
+      "sha256": "f8e056e0296e305ab96aa843ba0a5e1389bbc72dbf1a478345186d0652cd345b",
+      "derived": true,
+      "row_count": 3471
+    },
+    {
+      "filename": "emission-sources.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 319771,
+      "size": "320 KB",
+      "description": "Point sources by year",
+      "storage": "release",
+      "release_tag": "climate-trace-india-2026-09",
+      "sha256": "785eac5d479f0199925ec867806713cc4dcd82213cb5eae001a2155ba5717f9a",
+      "derived": true,
+      "row_count": 3471
+    },
+    {
+      "filename": "point-emissions.csv",
+      "format": "CSV",
+      "size_bytes": 2236695,
+      "size": "2.2 MB",
+      "description": "Point source and year",
+      "storage": "release",
+      "release_tag": "climate-trace-india-2026-09",
+      "sha256": "913fcc16561fc8b3a6aa6bb4a319457f6cc9c77cde94a26779b3977c099e7c28",
+      "derived": true,
+      "row_count": 10413
+    },
+    {
+      "filename": "district-sector.csv",
+      "format": "CSV",
+      "size_bytes": 223668,
+      "size": "224 KB",
+      "description": "Point emissions by Census district, sector and year",
+      "storage": "release",
+      "release_tag": "climate-trace-india-2026-09",
+      "sha256": "e83d95ff4eb68e72eecdb833a23cecef5ff9cdc4ac1359732358f5e7b57c8442",
+      "derived": true,
+      "row_count": 2247
+    },
+    {
+      "filename": "area-estimates.csv",
+      "format": "CSV",
+      "size_bytes": 1148209,
+      "size": "1.1 MB",
+      "description": "Area estimates by source and year",
+      "storage": "release",
+      "release_tag": "climate-trace-india-2026-09",
+      "sha256": "371c8f619aab40e29d2b40d198df9e7021deca523484ae255bf33f06ef35a233",
+      "derived": true,
+      "row_count": 6084
+    }
+  ],
+  "formats": [
+    "GeoPackage",
+    "GeoParquet",
+    "CSV"
+  ],
+  "validation": {
+    "point_sources": 3471,
+    "area_series": 2028,
+    "point_rows": 10413,
+    "area_rows": 6084,
+    "district_rows": 2247,
+    "within_outline": 3391,
+    "assigned_district": 3391
+  }
+}
