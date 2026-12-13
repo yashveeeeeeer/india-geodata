@@ -105,6 +105,7 @@ description: "Browse and download geospatial datasets and election results for I
               </thead>
               <tbody>
                 {% for file in item.files %}
+                {% if item.name == "urban-overture-places" and file.name != "places-counts.csv" and file.name != "places-pmtiles.zip" %}{% continue %}{% endif %}
                 <tr>
                   <td>{{ file.name }}</td>
                   <td><span class="tag tag-{{ file.format | replace: '.', '' }}">{% if file.format == "shapefile" %}Shapefile component{% else %}{{ file.format }}{% endif %}</span></td>

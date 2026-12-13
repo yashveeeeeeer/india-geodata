@@ -21,7 +21,14 @@
 .extract-files li { display:flex; align-items:baseline; flex-wrap:wrap; justify-content:space-between; padding:11px 2px; gap:4px 15px; border-bottom:1px solid var(--color-border); }
 .extract-files a { text-decoration:underline; text-underline-offset:3px; font-weight:600; }
 .extract-files small { color:#455b73; }
+.extract-files [hidden], .explorer .controls[hidden] { display:none; }
+.explorer .picker { margin-top:24px; padding:20px; background:#f1f6fa; border:1px solid #d2e3ed; border-radius:10px; }
+.explorer .pair { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.explorer input[type=checkbox] { display:inline; vertical-align:middle; width:1rem; height:1rem; margin:0 5px 2px 0; }
+.explorer .metric { font-size:1.75rem; letter-spacing:-.03em; color:#163757; margin-right:6px; }
+.explorer .extract-files code { overflow-wrap:anywhere; }
 @media(max-width:690px) {
+  .explorer .pair { grid-template-columns:minmax(0,1fr); }
   .atlas { display:flex; flex-direction:column-reverse; gap:14px; }
   .atlas > * { width:100%; }
   #storm-info { max-height:none; }
