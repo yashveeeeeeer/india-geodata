@@ -13,7 +13,7 @@ The extract contains 10,099 positions for 275 systems. Of those systems, 266 hav
 
 ## Sources and reuse
 
-[Gahtan et al. (2024), IBTrACS v04r01](https://doi.org/10.25921/82ty-9e16), NOAA NCEI, North Indian Ocean subset dated 10 December 2026, accessed 13 December 2026. Also cite [Knapp et al. (2010)](https://doi.org/10.1175/2009BAMS2755.1). [NOAA data policy](https://www.noaa.gov/office-education/outreach-communication/faq). [DataMeet Maps](https://github.com/datameet/maps) supplied the national outline (CC BY 4.0) and districts (CC BY 2.5 India). India Geodata filtered the archive, connected positions and computed intersections.
+[Gahtan et al. (2024), IBTrACS v04r01](https://doi.org/10.25921/82ty-9e16), NOAA NCEI, North Indian Ocean subset dated 10 December 2026, accessed 13 December 2026. [NOAA’s citation guidance](https://www.ncei.noaa.gov/products/international-best-track-archive) also calls for citing Knapp et al. (2010), DOI 10.1175/2009BAMS2755.1. [NOAA data policy](https://www.noaa.gov/office-education/outreach-communication/faq). [DataMeet Maps](https://github.com/datameet/maps) supplied the national outline (CC BY 4.0) and districts (CC BY 2.5 India). India Geodata filtered the archive, connected positions and computed intersections.
 
 ## Rebuild
 

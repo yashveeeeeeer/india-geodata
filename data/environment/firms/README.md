@@ -5,7 +5,7 @@ These are detections of heat by the VIIRS instrument. Consecutive observations a
 ## Suomi NPP archive
 
 - `viirs-snpp-2012-2025.zip` contains 14 annual GeoParquet files with 8,198,335 points in the India outline. The first observations are from 20 January 2012.
-- `district-month.csv` groups detections by month, 2011 Census district and source type. The source codes distinguish presumed vegetation fires (0), active volcanoes (1), other fixed land sources (2) and offshore sources (3). See the [NASA VIIRS guide](https://www.earthdata.nasa.gov/s3fs-public/2025-06/VIIRS_C2_AF-375m_User_Guide_1.2.pdf) for classification limits.
+- `district-month.csv` groups detections by month, 2011 Census district and source type. The source codes distinguish presumed vegetation fires (0), active volcanoes (1), other fixed land sources (2) and detections over water (3). See the [NASA VIIRS guide](https://ladsweb.modaps.eosdis.nasa.gov/archive/Document%20Archive/Science%20Data%20Product%20Documentation/VIIRS_C2_AF-375m_User_Guide_1.2.pdf#page=9) for classification limits.
 - `archive-coverage.csv` records the input and retained counts for each year. Of 8,223,393 records in NASA's India files, 25,058 fell outside the selected outline. Of the retained points, 10,592 have no unique district match.
 
 ## NOAA-20 and NOAA-21, 6–12 December 2026
