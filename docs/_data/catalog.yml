@@ -11149,6 +11149,77 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/buildings/urban/WB_AMRUT_buildings.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/buildings/urban
+- name: urban-built-up-surface
+  title: Historical Built-up Surface (GHSL)
+  description: Estimated built-up area in 1975, 1990, 2000, 2010 and 2020 for 640
+    Census districts. The 100 m grids measure the area occupied by buildings within
+    each cell.
+  category: urban
+  level: district
+  formats:
+  - CSV
+  - GeoPackage
+  license_id: EC reuse
+  storage: release
+  release_tag: ghsl-india-built-1975-2020
+  url: data/urban/built-up-surface
+  sources:
+  - name: GHS-BUILT-S R2023A
+    url: https://human-settlement.emergency.copernicus.eu/ghs_buS2023.php
+    authority: European Commission Joint Research Centre
+  - name: Original raster tiles
+    url: https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/
+    authority: European Commission Joint Research Centre
+  - name: Census 2011 district boundaries
+    url: https://github.com/datameet/maps/tree/master/Districts
+    authority: DataMeet
+  - name: India SOI outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: DataMeet
+  citation: Pesaresi, M. and Politis, P. (2023). GHS-BUILT-S R2023A, European Commission
+    Joint Research Centre. DOI 10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA. DataMeet
+    Maps.
+  terms_summary: © European Union, European Commission Joint Research Centre. India
+    Geodata aggregated GHS-BUILT-S R2023A on fixed district boundaries. DataMeet Maps,
+    2011 Census districts (CC BY 2.5 India) and India SOI outline (CC BY 4.0).
+  coverage:
+    spatial: India, 640 Census 2011 districts. Partial grid coverage in Lakshadweep.
+    temporal: 1975, 1990, 2000, 2010 and 2020
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://commission.europa.eu/legal-notice_en
+  files:
+  - name: district-built-up.csv
+    format: CSV
+    size: 199 KB
+    storage: release
+    description: Built-up area and grid coverage for each district and year
+    size_bytes: 198600
+    sha256: ec7fea803b106c6adf02a1b12f6ad99cadb180d173ec6e1b22d526b0e2b44ce2
+    row_count: 3200
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ghsl-india-built-1975-2020/district-built-up.csv
+  - name: district-built-up.gpkg
+    format: GeoPackage
+    size: 10.8 MB
+    storage: release
+    description: Census districts with built-up area for all five years
+    size_bytes: 10846208
+    sha256: 78944b2d9a19316324d830872cfdc836a9b68b4509d9b43f462b6a1b472f8f50
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ghsl-india-built-1975-2020/district-built-up.gpkg
+  - name: source-tiles.csv
+    format: CSV
+    size: 17 KB
+    storage: release
+    description: Grid editions, download links and SHA-256 checksums
+    size_bytes: 17246
+    sha256: eb73d9363784f1751259b278354fcfccb6edc9276decda2affd2238a73ce0087
+    row_count: 65
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ghsl-india-built-1975-2020/source-tiles.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/ghsl-india-built-1975-2020
 - name: urban-localities
   title: Urban Localities
   description: Neighbourhood and locality-level boundaries and point locations within
