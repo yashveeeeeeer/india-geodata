@@ -4,7 +4,7 @@ The [NOAA archive](https://doi.org/10.7289/V5TD9V7K) selects events by damage, d
 
 ## Coverage and interpretation
 
-The [HazEL India query](https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/earthquakes?country=INDIA) returned 102 events between 1618 and 2024. The original response is included in lossless gzip form. The CSV preserves all event IDs and source fields. Of 100 mapped locations, 87 fall inside the DataMeet SOI outline, including 19 before 1900. The other 13 may be offshore or across a border. Two records without coordinates remain in the table.
+The [HazEL India query](https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/earthquakes?country=INDIA) returned 102 events from 326 BCE to 2024. NOAA records the earliest event, in Kutch, as year `-326` (ID 9652). The original response is included in lossless gzip form. The CSV preserves all event IDs and source fields. Of 100 mapped locations, 87 fall inside the DataMeet SOI outline, including 19 before 1900. The other 13 may be offshore or across a border. Two records without coordinates remain in the table.
 
 - Filter `scope` for inside, outside or missing coordinates. Dates with missing components retain those gaps.
 - NOAA's `*AmountOrder` fields are severity bands. Keep event counts separate from `*Total` fields that can include associated hazards. Impacts can span countries. Missing values are unknown.
