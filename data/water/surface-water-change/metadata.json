@@ -1,0 +1,120 @@
+{
+  "name": "water-surface-change",
+  "category": "water",
+  "title": "Surface Water Occurrence and Change (JRC)",
+  "level": "grid and district",
+  "description": "Surface water occurrence and changes between seasonal water, permanent water and land, 1984–2024. Includes India raster tiles and area by class for 640 Census districts.",
+  "coverage": {
+    "spatial": "India, 640 Census 2011 districts",
+    "temporal": "1984–2024"
+  },
+  "license": {
+    "id": "Copernicus",
+    "name": "Copernicus data and information policy",
+    "url": "https://global-surface-water.appspot.com/download"
+  },
+  "terms_summary": "Source: EC JRC/Google. India Geodata clipped and paired the grids and calculated district areas. DataMeet Maps, 2011 Census districts (CC BY 2.5 India) and India SOI outline (CC BY 4.0).",
+  "citation": "Pekel, J.-F. et al. (2016). High-resolution mapping of global surface water and its long-term changes. Nature 540, 418–422. EC JRC/Google, Global Surface Water v1.5, 1984–2024. DataMeet Maps.",
+  "sources": [
+    {
+      "name": "Global Surface Water v1.5",
+      "url": "https://global-surface-water.appspot.com/download",
+      "authority": "European Commission Joint Research Centre"
+    },
+    {
+      "name": "Methods",
+      "url": "https://doi.org/10.1038/nature20584",
+      "authority": "Pekel et al., Nature"
+    },
+    {
+      "name": "Census 2011 district boundaries",
+      "url": "https://github.com/datameet/maps/tree/master/Districts",
+      "authority": "DataMeet"
+    },
+    {
+      "name": "India SOI outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "DataMeet"
+    }
+  ],
+  "storage": {
+    "repo_files": false,
+    "release_tag": "jrc-india-surface-water-1984-2024"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "district-water.csv",
+      "format": "CSV",
+      "size_bytes": 102532,
+      "size": "103 KB",
+      "description": "Area by transition class and area with at least 90% water occurrence",
+      "storage": "release",
+      "release_tag": "jrc-india-surface-water-1984-2024",
+      "sha256": "40cc87502d7dfe253554821eda976a81143f3e446a541a4bcd971d96c9ef68c6",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "district-water.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 10878976,
+      "size": "10.9 MB",
+      "description": "Census districts with water statistics",
+      "storage": "release",
+      "release_tag": "jrc-india-surface-water-1984-2024",
+      "sha256": "5276c5c77f54f668696f30c872f8bba54f0b3118006d7e1537ef8c36424b832e",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "district-occurrence.csv",
+      "format": "CSV",
+      "size_bytes": 1000305,
+      "size": "1.0 MB",
+      "description": "District area for each occurrence value from 0 to 100%",
+      "storage": "release",
+      "release_tag": "jrc-india-surface-water-1984-2024",
+      "sha256": "2d7624fda367cd8aab505069845b1eea2443602f6afdb2208af98da8257e266d",
+      "derived": true,
+      "row_count": 64640
+    },
+    {
+      "filename": "india-water-1984-2024.zip",
+      "format": "GeoTIFF ZIP",
+      "size_bytes": 243965784,
+      "size": "244.0 MB",
+      "description": "11 two-band GeoTIFF tiles clipped to India",
+      "storage": "release",
+      "release_tag": "jrc-india-surface-water-1984-2024",
+      "sha256": "732c0a5bb8e72eb02bfe0e593402e91d104c9c7d7fc6ce34e7b460627bfab7c2",
+      "derived": true
+    },
+    {
+      "filename": "source-tiles.csv",
+      "format": "CSV",
+      "size_bytes": 4939,
+      "size": "5 KB",
+      "description": "Original JRC tile URLs and SHA-256 checksums",
+      "storage": "release",
+      "release_tag": "jrc-india-surface-water-1984-2024",
+      "sha256": "46e1fbf9557a9d28dd16f9d78531d30e49203ad5b4c2bfaf08333b1eaf298c8f",
+      "derived": true,
+      "row_count": 22
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage",
+    "GeoTIFF ZIP"
+  ],
+  "validation": {
+    "districts": 640,
+    "tiles": 11,
+    "source_grids": 22,
+    "classes": 11,
+    "occurrence_rows": 64640
+  }
+}
