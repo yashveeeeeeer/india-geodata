@@ -1133,6 +1133,74 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-age-sex-2025/worldpop-grids.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/worldpop-india-age-sex-2025
+- name: population-displacement
+  title: Internal Displacement Updates (IDMC)
+  description: Internal displacement reports for 546 events in India. Separate tables
+    retain the recommended figures and the supporting reports used for comparison.
+  category: census
+  level: event and report
+  formats:
+  - CSV
+  license_id: CC BY 3.0 IGO
+  storage: release
+  release_tag: idmc-india-displacement-2025-2026
+  url: data/census/displacement-updates
+  sources:
+  - name: Internal Displacement Updates, India
+    url: https://data.humdata.org/dataset/ind-idmc-idu-events
+    authority: Internal Displacement Monitoring Centre via HDX
+  citation: Internal Displacement Monitoring Centre. Internal Displacement Updates,
+    India, 2025–26, via HDX.
+  terms_summary: Internal Displacement Monitoring Centre via HDX. India Geodata indexed
+    the events and separated reports by source role.
+  coverage:
+    spatial: India, mixed geographic precision
+    temporal: 2 January 2025 to 5 November 2026
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://creativecommons.org/licenses/by/3.0/igo/
+  files:
+  - name: events.csv
+    format: CSV
+    size: 49 KB
+    storage: release
+    description: One row per event with dates and report counts
+    size_bytes: 49028
+    sha256: f49b07efc4f28b5d50f5f0ddf2a568c49893a838fc6992d79a5a57aa56bc562e
+    row_count: 546
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/idmc-india-displacement-2025-2026/events.csv
+  - name: recommended.csv
+    format: CSV
+    size: 443 KB
+    storage: release
+    description: Figures recommended by IDMC
+    size_bytes: 442659
+    sha256: 189354e2f8c8547161fc7d3b9f43e6a2ca4e8b27ecbc93db857f11292778d301
+    row_count: 572
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/idmc-india-displacement-2025-2026/recommended.csv
+  - name: triangulation.csv
+    format: CSV
+    size: 262 KB
+    storage: release
+    description: Reports used for triangulation
+    size_bytes: 262326
+    sha256: 8f19275ddb16782ffbf9ba8dfa82d81111e5b95dffb0e02f00120a70cf8dae04
+    row_count: 376
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/idmc-india-displacement-2025-2026/triangulation.csv
+  - name: ind_idmc_idu_events.csv
+    format: CSV
+    size: 706 KB
+    storage: release
+    description: Original India extract from HDX
+    size_bytes: 705505
+    sha256: 13a6600f30dd81c66343b7f6bb63163cc8d6141b4262a28ad440e3002b6fa327
+    row_count: 948
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/idmc-india-displacement-2025-2026/ind_idmc_idu_events.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/idmc-india-displacement-2025-2026
 - name: population-global-mpi
   title: Global Multidimensional Poverty Index (OPHI)
   description: Global MPI scores and deprivation indicators for India and 36 states
