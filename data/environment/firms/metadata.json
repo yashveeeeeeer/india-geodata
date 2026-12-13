@@ -1,0 +1,148 @@
+{
+  "name": "env-firms",
+  "title": "Active Fires and Thermal Anomalies (VIIRS)",
+  "category": "environment",
+  "description": "NASA FIRMS satellite detections and monthly counts by Census district. A separate seven-day extract covers NOAA-20 and NOAA-21. One fire can produce multiple detections.",
+  "coverage": {
+    "spatial": "India, points within the DataMeet SOI outline",
+    "temporal": "20 January 2012 to 31 December 2025 and 6–12 December 2026"
+  },
+  "sources": [
+    {
+      "name": "FIRMS annual country files",
+      "url": "https://firms.modaps.eosdis.nasa.gov/country/",
+      "authority": "NASA"
+    },
+    {
+      "name": "FIRMS current observations",
+      "url": "https://firms.modaps.eosdis.nasa.gov/active_fire/",
+      "authority": "NASA"
+    },
+    {
+      "name": "South Asia VIIRS feeds",
+      "url": "https://data.humdata.org/dataset/nasa-firms-active-fire-south-asia-viirs",
+      "authority": "Humanitarian Data Exchange"
+    },
+    {
+      "name": "India outline and Census 2011 districts",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet"
+    }
+  ],
+  "license": {
+    "id": "Public domain / attribution",
+    "name": "NASA FIRMS and DataMeet boundaries",
+    "url": "https://data.humdata.org/dataset/nasa-firms-active-fire-south-asia-viirs"
+  },
+  "terms_summary": "Credit NASA FIRMS and DataMeet. Archive and near-real-time products differ in processing and satellite coverage.",
+  "citation": "NASA FIRMS, VIIRS Collection 2, Suomi NPP country archive and NOAA-20 and NOAA-21 South Asia feeds. Accessed 13 December 2026. DataMeet Maps.",
+  "level": "national",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "firms-india-2026-12-12"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "district-month.csv",
+      "format": "CSV",
+      "size_bytes": 3964277,
+      "size": "4.0 MB",
+      "description": "Monthly district counts by detection type",
+      "storage": "release",
+      "release_tag": "firms-india-2026-12-12",
+      "sha256": "c9b03ba08329cba4ed2e772560ef3f6c7363d5c099c82d30de741bcf91b47403",
+      "derived": true,
+      "row_count": 90411
+    },
+    {
+      "filename": "viirs-snpp-2012-2025.zip",
+      "format": "GeoParquet ZIP",
+      "size_bytes": 310368895,
+      "size": "310.4 MB",
+      "description": "Annual Suomi NPP points",
+      "storage": "release",
+      "release_tag": "firms-india-2026-12-12",
+      "sha256": "9e330939fc9d694d033f2d82a5d965c7e357543cae345ad0b6a784fadb412e26",
+      "derived": true,
+      "row_count": 8198335
+    },
+    {
+      "filename": "archive-coverage.csv",
+      "format": "CSV",
+      "size_bytes": 735,
+      "size": "1 KB",
+      "description": "Archive dates and counts",
+      "storage": "release",
+      "release_tag": "firms-india-2026-12-12",
+      "sha256": "edc230cd6f0da82a8b6d4a428d3c944eb87145e9f61e2933be278488ad116eae",
+      "derived": true,
+      "row_count": 14
+    },
+    {
+      "filename": "viirs-2026-12-06-to-12.csv",
+      "format": "CSV",
+      "size_bytes": 2919095,
+      "size": "2.9 MB",
+      "description": "NOAA-20 and NOAA-21 detections",
+      "storage": "release",
+      "release_tag": "firms-india-2026-12-12",
+      "sha256": "98f4869f4fdd0b13c097e8a9a58029a27fff6d1cbe68c3792da9af721c73fe7e",
+      "derived": true,
+      "row_count": 20178
+    },
+    {
+      "filename": "viirs-2026-12-06-to-12.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 5115904,
+      "size": "5.1 MB",
+      "description": "NOAA-20 and NOAA-21 points",
+      "storage": "release",
+      "release_tag": "firms-india-2026-12-12",
+      "sha256": "848cc26a8877a0f433b0bf088a169d238fe814132cdc04c03c06580aec83b09d",
+      "derived": true,
+      "row_count": 20178
+    },
+    {
+      "filename": "district-day-2026-12-06-to-12.csv",
+      "format": "CSV",
+      "size_bytes": 153494,
+      "size": "153 KB",
+      "description": "Daily counts by satellite and district",
+      "storage": "release",
+      "release_tag": "firms-india-2026-12-12",
+      "sha256": "d93b4c2c775388193ca3155f1573aef639a2543e49619ee8711fe89712d08a0e",
+      "derived": true,
+      "row_count": 3206
+    },
+    {
+      "filename": "firms-source-csv.zip",
+      "format": "CSV ZIP",
+      "size_bytes": 171294716,
+      "size": "171.3 MB",
+      "description": "Original country files and South Asia feeds",
+      "storage": "release",
+      "release_tag": "firms-india-2026-12-12",
+      "sha256": "2f18b97b52ebf907d442fc371f19064b2bbe04ac6ff7408d0c625d44869e3e59",
+      "derived": false
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoParquet ZIP",
+    "GeoPackage",
+    "CSV ZIP"
+  ],
+  "validation": {
+    "archive_rows": 8198335,
+    "source_rows": 8223393,
+    "monthly_rows": 90411,
+    "negative_frp": 7,
+    "archive_unassigned": 10592,
+    "recent_rows": 20178,
+    "recent_unassigned": 2,
+    "daily_rows": 3206
+  }
+}
