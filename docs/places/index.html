@@ -1,0 +1,38 @@
+---
+layout: default
+title: Overture Places in India
+description: Explore counts and get state GeoParquet, category GeoJSON or vector tiles from Overture Places for India.
+permalink: /places/
+---
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/data-explorers.css">
+{% assign dataset = site.data.catalog | where: "name", "urban-overture-places" | first %}
+<div class="container explorer">
+  <a class="return" href="{{ site.baseurl }}/#urban-overture-places">← Urban</a>
+  <h1>Overture Places in India</h1>
+  <p class="lede">Explore 4,756,016 records in the 18 November 2026 release. Select a state, a category or both to see how many places match.</p>
+  <p id="places-status" role="status">The interactive counts require JavaScript. All downloads are available in the <a href="{{ dataset.release_url }}">GitHub release</a>.</p>
+  <section class="controls picker" id="picker" aria-label="Place selection" hidden>
+    <div class="pair">
+      <label>State or union territory<select id="region"><option value="">All India</option></select></label>
+      <label>Category<select id="kind"><option value="">All categories</option></select></label>
+    </div>
+    <label><input type="checkbox" id="confident"> Count only records with confidence of 0.8 or higher</label>
+    <div role="status"><strong id="count" class="metric"></strong> matching records</div>
+  </section>
+  <h2>Download places</h2>
+  <p>The selection updates the count. Each ZIP contains either a whole state or categories for all India, at every confidence level. The two collections contain the same records.</p>
+  <ul class="extract-files">
+    <li hidden><a id="region-link"></a><small></small></li>
+    <li hidden><a id="kind-link"></a><small></small></li>
+    {% for asset in dataset.files limit:2 %}
+    <li><a href="{{ asset.download_url | escape }}">{{ asset.description | escape }}</a>
+      <small>{{ asset.format | escape }} · {{ asset.size }}</small></li>
+    {% endfor %}
+  </ul>
+  <p class="note" id="filter-help">Choose a state for GeoParquet or a category for GeoJSON. Some archives contain several categories.</p>
+  <h2>Reading the data</h2>
+  <p>Confidence measures evidence that a place exists. Listings may be duplicated, closed or missing. The unassigned group includes 3,360 points without a unique state match. Another field, basic category, is missing for 201,459 records.</p>
+  <p class="note">Credit <a href="https://docs.overturemaps.org/attribution/#places">Overture Maps Foundation and contributors</a>, DataMeet Maps and the Local Government Directory. Keep the notices in each ZIP. <a href="{{ dataset.release_url }}">All files, methods and terms</a></p>
+</div>
+<script type="application/json" id="place-files">{{ dataset.files | jsonify }}</script>
+<script src="{{ site.baseurl }}/assets/js/places.js" defer></script>

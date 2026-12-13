@@ -10698,6 +10698,597 @@
     size: 142 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/vijayawada/Vijayawada_Wards.geojson
+- name: urban-overture-places
+  title: Overture Places in India
+  description: Find 4,756,016 places across India. Explore counts for 263 categories,
+    download a state as GeoParquet or a category as GeoJSON, or get the national vector
+    tiles.
+  category: urban
+  level: national
+  formats:
+  - CSV
+  - PMTiles ZIP
+  - GeoParquet ZIP
+  - GeoJSON ZIP
+  license_id: CDLA 2.0 / CC0 / Apache 2.0
+  storage: release
+  release_tag: overture-places-india-2026-11-18
+  url: data/urban/overture-places
+  guide_url: /places/
+  guide_label: Choose a state or category
+  sources:
+  - name: Overture Places, 2026-11-18.0
+    url: https://stac.overturemaps.org/2026-11-18.0/places/place/collection.json
+    authority: Overture Maps Foundation
+  - name: Places attribution and licences
+    url: https://docs.overturemaps.org/attribution/#places
+    authority: Overture Maps Foundation
+  - name: India SOI variant
+    url: https://github.com/datameet/maps
+    authority: DataMeet
+  - name: LGD state boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/states
+    authority: Local Government Directory
+  citation: Overture Maps Foundation and contributors, Places 2026-11-18.0. India
+    extract using DataMeet Maps and Local Government Directory boundaries.
+  coverage:
+    spatial: India outline, 36 states and union territories plus unassigned points
+    temporal: Overture release 18 November 2026
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://docs.overturemaps.org/attribution/#places
+  files:
+  - name: places-counts.csv
+    format: CSV
+    size: 315 KB
+    storage: release
+    description: State and category counts
+    size_bytes: 322052
+    sha256: cd38137807d45c818330cdc2c01ad8323166896bbbf318b63e4e172d592dea7b
+    row_count: 7721
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-counts.csv
+  - name: places-pmtiles.zip
+    format: PMTiles ZIP
+    size: 273.5 MB
+    storage: release
+    description: National vector tiles
+    size_bytes: 286758877
+    sha256: 000850a7abc1210efb7f82a06445a633203bca72c03e9277e789d2cf958b15c9
+    row_count: 4756016
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-pmtiles.zip
+  - name: places-00.zip
+    format: GeoParquet ZIP
+    size: 253 KB
+    storage: release
+    description: Unassigned · all categories
+    size_bytes: 259520
+    sha256: 63ce934fb4062b3f3c2937f32056e508f40534bd295076aae955fe7b2b40410c
+    row_count: 3360
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-00.zip
+  - name: places-01.zip
+    format: GeoParquet ZIP
+    size: 3.0 MB
+    storage: release
+    description: Jammu & Kashmir · all categories
+    size_bytes: 3108129
+    sha256: 211594d99f91b5b25c1f3d9aab5fefd0ddaf1f071d1f5802727a3ea587ff8e9e
+    row_count: 44058
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-01.zip
+  - name: places-02.zip
+    format: GeoParquet ZIP
+    size: 3.2 MB
+    storage: release
+    description: Himachal Pradesh · all categories
+    size_bytes: 3319385
+    sha256: 4461d935ddb6babc0c145a23d44ed7aef2104a1a007a228774ca29a368ffd2b7
+    row_count: 47558
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-02.zip
+  - name: places-03.zip
+    format: GeoParquet ZIP
+    size: 12.2 MB
+    storage: release
+    description: Punjab · all categories
+    size_bytes: 12825516
+    sha256: 36496953b174d54edec08388f9182d253d9f9711ea48892cd1852ab7de845bd2
+    row_count: 187171
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-03.zip
+  - name: places-04.zip
+    format: GeoParquet ZIP
+    size: 1.2 MB
+    storage: release
+    description: Chandigarh · all categories
+    size_bytes: 1273094
+    sha256: 5c32971568c056f3842e78b2e2fe54ef35778f154d2b298ebc4f87364c9b785c
+    row_count: 18256
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-04.zip
+  - name: places-05.zip
+    format: GeoParquet ZIP
+    size: 4.7 MB
+    storage: release
+    description: Uttarakhand · all categories
+    size_bytes: 4976734
+    sha256: c8ad50aa910d87cc19898d2e378c6811c8ee88c0be62f108d25911347213dd05
+    row_count: 70839
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-05.zip
+  - name: places-06.zip
+    format: GeoParquet ZIP
+    size: 12.3 MB
+    storage: release
+    description: Haryana · all categories
+    size_bytes: 12903101
+    sha256: 4225a7253260a5c2c998803d8fe05470372b2b2c983ddb1a491cf1259f3cbd45
+    row_count: 187627
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-06.zip
+  - name: places-07.zip
+    format: GeoParquet ZIP
+    size: 14.3 MB
+    storage: release
+    description: Delhi · all categories
+    size_bytes: 14988231
+    sha256: ba1c370841e4a41005572740a9ba58d066a86dba2149f5723509d1ab08d2d2e8
+    row_count: 223426
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-07.zip
+  - name: places-08.zip
+    format: GeoParquet ZIP
+    size: 16.4 MB
+    storage: release
+    description: Rajasthan · all categories
+    size_bytes: 17182636
+    sha256: 83a7925856faa4d7600ceae540f65082961fd0ba9ca1984ecf6dbdb1fa0f2617
+    row_count: 248826
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-08.zip
+  - name: places-09.zip
+    format: GeoParquet ZIP
+    size: 29.2 MB
+    storage: release
+    description: Uttar Pradesh · all categories
+    size_bytes: 30665711
+    sha256: cee498fba86d5824e77dadbdc963d9599be8bd1feae7c76f8afbc464954fae50
+    row_count: 450129
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-09.zip
+  - name: places-10.zip
+    format: GeoParquet ZIP
+    size: 9.5 MB
+    storage: release
+    description: Bihar · all categories
+    size_bytes: 9951364
+    sha256: a0fffece4aee66aa7379d21cc063736d8eb8de6a0d792b1d6bbaa4ac56fa2beb
+    row_count: 142096
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-10.zip
+  - name: places-11.zip
+    format: GeoParquet ZIP
+    size: 433 KB
+    storage: release
+    description: Sikkim · all categories
+    size_bytes: 443265
+    sha256: 488e0cd87a321685447ad514392a64e413f4ac869fc12c342ed118de8805bbd4
+    row_count: 6327
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-11.zip
+  - name: places-12.zip
+    format: GeoParquet ZIP
+    size: 244 KB
+    storage: release
+    description: Arunachal Pradesh · all categories
+    size_bytes: 250130
+    sha256: 98c6728257b646e67a3182c1d3879164172ad28b9863ab67afbf551a4d03f3ee
+    row_count: 3415
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-12.zip
+  - name: places-13.zip
+    format: GeoParquet ZIP
+    size: 219 KB
+    storage: release
+    description: Nagaland · all categories
+    size_bytes: 224398
+    sha256: 58d5c91fcd5a1122cf1398be0664940f6fc77a6e55fd8c745308955f9088ae1d
+    row_count: 3093
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-13.zip
+  - name: places-14.zip
+    format: GeoParquet ZIP
+    size: 612 KB
+    storage: release
+    description: Manipur · all categories
+    size_bytes: 626756
+    sha256: 97521909f584064f725d5b153aa383d9845f44db6f49a492afd8dfbc330ad65a
+    row_count: 8662
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-14.zip
+  - name: places-15.zip
+    format: GeoParquet ZIP
+    size: 218 KB
+    storage: release
+    description: Mizoram · all categories
+    size_bytes: 222827
+    sha256: 307cc36a81479892dc884b1e0f845e35567e8e1c78e782cc4932378917cf74aa
+    row_count: 2981
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-15.zip
+  - name: places-16.zip
+    format: GeoParquet ZIP
+    size: 609 KB
+    storage: release
+    description: Tripura · all categories
+    size_bytes: 624072
+    sha256: 2b8cb2d2210f069e80037f921ab1b299ed26f5d9334f32a09fc58c33926d213c
+    row_count: 8760
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-16.zip
+  - name: places-17.zip
+    format: GeoParquet ZIP
+    size: 372 KB
+    storage: release
+    description: Meghalaya · all categories
+    size_bytes: 381358
+    sha256: 659ddf11cbb9336a2e16ab130a4f6b0f1dc2b4bab1c4f486d5bc6a05ecdab1b7
+    row_count: 5182
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-17.zip
+  - name: places-18.zip
+    format: GeoParquet ZIP
+    size: 4.6 MB
+    storage: release
+    description: Assam · all categories
+    size_bytes: 4826812
+    sha256: cc1c4e0f0700798dc27c60f5436b5555e334598bf3544acc911e3d24843f51cd
+    row_count: 68503
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-18.zip
+  - name: places-19.zip
+    format: GeoParquet ZIP
+    size: 20.2 MB
+    storage: release
+    description: West Bengal · all categories
+    size_bytes: 21170160
+    sha256: fc1c1e8cf3ddb6d553526a30151ac233524789febf38ead37d34c2783c6d85a2
+    row_count: 309624
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-19.zip
+  - name: places-20.zip
+    format: GeoParquet ZIP
+    size: 4.2 MB
+    storage: release
+    description: Jharkhand · all categories
+    size_bytes: 4407740
+    sha256: d2848c4a9dfa2100c6b3023f021c4d733cdf1ea2df0484bc28f3596b35b76b46
+    row_count: 62390
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-20.zip
+  - name: places-21.zip
+    format: GeoParquet ZIP
+    size: 5.4 MB
+    storage: release
+    description: Odisha · all categories
+    size_bytes: 5655670
+    sha256: 6ba4704d3ce80d56a04dfb32ff484e6893cbbdfe76c7de2d29369f7506f59ba8
+    row_count: 80937
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-21.zip
+  - name: places-22.zip
+    format: GeoParquet ZIP
+    size: 3.2 MB
+    storage: release
+    description: Chhattisgarh · all categories
+    size_bytes: 3305664
+    sha256: 7e166b3c5123676496157db4d98a7ad9ac683ad7262f80ba5f7a1f3087751c0d
+    row_count: 47292
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-22.zip
+  - name: places-23.zip
+    format: GeoParquet ZIP
+    size: 12.2 MB
+    storage: release
+    description: Madhya Pradesh · all categories
+    size_bytes: 12833915
+    sha256: 549b153be7f4123fbff7823c8228e8d05751704284b469c5bf42207a0b3119c4
+    row_count: 183287
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-23.zip
+  - name: places-24.zip
+    format: GeoParquet ZIP
+    size: 21.8 MB
+    storage: release
+    description: Gujarat · all categories
+    size_bytes: 22867948
+    sha256: 04a5585c8a7758cbdf35c4f94bb0023eb912e764e059cf1403bef8aab060a0ef
+    row_count: 339377
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-24.zip
+  - name: places-27.zip
+    format: GeoParquet ZIP
+    size: 43.2 MB
+    storage: release
+    description: Maharashtra · all categories
+    size_bytes: 45318678
+    sha256: 79dc7d139a7d0a96107ac21a3947d31638552ea900159dcf872fea1f9652b2f2
+    row_count: 672631
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-27.zip
+  - name: places-28.zip
+    format: GeoParquet ZIP
+    size: 7.5 MB
+    storage: release
+    description: Andhra Pradesh · all categories
+    size_bytes: 7866450
+    sha256: a5f9cc4d118f7bfd6e209ecc6628609d2cb42541dc35c752b0d5a5a661dcd4c3
+    row_count: 111292
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-28.zip
+  - name: places-29.zip
+    format: GeoParquet ZIP
+    size: 22.7 MB
+    storage: release
+    description: Karnataka · all categories
+    size_bytes: 23848705
+    sha256: fc3bf503f3577b94c514f81e8e18bec1f2b233f3e5e30e9204ec776754d84f0d
+    row_count: 349517
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-29.zip
+  - name: places-30.zip
+    format: GeoParquet ZIP
+    size: 1.8 MB
+    storage: release
+    description: Goa · all categories
+    size_bytes: 1882079
+    sha256: 27f006516b84d4061a7139bdcc45ba741ed418376050fbcf38d3ea4eb5c62cf6
+    row_count: 26351
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-30.zip
+  - name: places-31.zip
+    format: GeoParquet ZIP
+    size: 19 KB
+    storage: release
+    description: Lakshadweep · all categories
+    size_bytes: 19097
+    sha256: 6926b9688d92cfa8deba3a9e2929f928a7de00286882fa048a2223cd34378ccc
+    row_count: 46
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-31.zip
+  - name: places-32.zip
+    format: GeoParquet ZIP
+    size: 15.0 MB
+    storage: release
+    description: Kerala · all categories
+    size_bytes: 15770766
+    sha256: 6a511e7a414417c622272c91d6c70f266e1698189d28cd0e0f559e04fb498a9e
+    row_count: 228290
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-32.zip
+  - name: places-33.zip
+    format: GeoParquet ZIP
+    size: 25.2 MB
+    storage: release
+    description: Tamil Nadu · all categories
+    size_bytes: 26379170
+    sha256: 9b66f6ddbf03bce0b3be02de0b07727a896b911f6e652508bf38261f952af1b1
+    row_count: 386588
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-33.zip
+  - name: places-34.zip
+    format: GeoParquet ZIP
+    size: 658 KB
+    storage: release
+    description: Puducherry · all categories
+    size_bytes: 673892
+    sha256: 9225fcb952216ecba4864bfcb504b9e34f30a3f8fc818ac3db8a35fb0ea1c6e8
+    row_count: 9157
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-34.zip
+  - name: places-35.zip
+    format: GeoParquet ZIP
+    size: 135 KB
+    storage: release
+    description: Andaman & Nicobar · all categories
+    size_bytes: 137786
+    sha256: 9dee669460d29920477de5f57cfc0744ac5b56ac39eb7644f06d604a1a1bcbbb
+    row_count: 1856
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-35.zip
+  - name: places-36.zip
+    format: GeoParquet ZIP
+    size: 13.6 MB
+    storage: release
+    description: Telangana · all categories
+    size_bytes: 14270855
+    sha256: e65a3a4456dc35c38e714d69ae7f3f5e1ca27b366532b92b30acb4af76f7ef75
+    row_count: 208774
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-36.zip
+  - name: places-37.zip
+    format: GeoParquet ZIP
+    size: 375 KB
+    storage: release
+    description: Ladakh · all categories
+    size_bytes: 383756
+    sha256: cbeb1232c9cc8a52ea5ce01953eadf5e4cde9824252a91569b7fb2dff6ca621f
+    row_count: 5157
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-37.zip
+  - name: places-38.zip
+    format: GeoParquet ZIP
+    size: 233 KB
+    storage: release
+    description: Dadra, Nagar Haveli, Daman & Diu · all categories
+    size_bytes: 238458
+    sha256: 99a41c642443eae8d0feeb61395f261332f895c80596ecd516e5d989b20f9035
+    row_count: 3181
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/places-38.zip
+  - name: categories-a-b.zip
+    format: GeoJSON ZIP
+    size: 22.2 MB
+    storage: release
+    description: India · category group A-B
+    size_bytes: 23238788
+    sha256: e4f7e463ac6a8e65c99f74c1d045dec7efcc718cc51b149b8c0e32ce6ea9e70c
+    row_count: 307255
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-a-b.zip
+  - name: categories-atm.zip
+    format: GeoJSON ZIP
+    size: 2.3 MB
+    storage: release
+    description: India · atm
+    size_bytes: 2377194
+    sha256: 24a1985641e805f7c476574c227a1306d6efcbb024f5bdbc40a2ebd96e5eb305
+    row_count: 44838
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-atm.zip
+  - name: categories-bank_or_credit_union.zip
+    format: GeoJSON ZIP
+    size: 8.5 MB
+    storage: release
+    description: India · bank or credit union
+    size_bytes: 8909457
+    sha256: 8d2151c397b076667526fbd955776d90c39cb257a8d106ec1ec939391ea4da1c
+    row_count: 152473
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-bank_or_credit_union.zip
+  - name: categories-c-d.zip
+    format: GeoJSON ZIP
+    size: 31.0 MB
+    storage: release
+    description: India · category group C-D
+    size_bytes: 32487261
+    sha256: 23994aa44c3a1d366084086331a6ec98660ce31503e7ce0cfc57e1787082043f
+    row_count: 428345
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-c-d.zip
+  - name: categories-e-g.zip
+    format: GeoJSON ZIP
+    size: 61.9 MB
+    storage: release
+    description: India · category group E-G
+    size_bytes: 64930423
+    sha256: 9a2f06370fad85a1a792c80020dedc4781d79e3d351f17455e8127a018e891c5
+    row_count: 883394
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-e-g.zip
+  - name: categories-gas_station.zip
+    format: GeoJSON ZIP
+    size: 2.8 MB
+    storage: release
+    description: India · gas station
+    size_bytes: 2959943
+    sha256: 31de6c3e98b1cbe829b37d030b52f89c3e944819ffa6481e8e2f755dc5b7e9b8
+    row_count: 52563
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-gas_station.zip
+  - name: categories-government_office.zip
+    format: GeoJSON ZIP
+    size: 3.3 MB
+    storage: release
+    description: India · government office
+    size_bytes: 3467896
+    sha256: 31a0d6bdea316e9453fa8ae44b8520ee4c6ffa79d9697ef495b07206998afd3b
+    row_count: 43991
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-government_office.zip
+  - name: categories-h-l.zip
+    format: GeoJSON ZIP
+    size: 29.3 MB
+    storage: release
+    description: India · category group H-L
+    size_bytes: 30725395
+    sha256: bcb57dd2d43b475d294ba8b6c57bb56696676045fca290794b4f773edb58fc15
+    row_count: 404095
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-h-l.zip
+  - name: categories-historic_site.zip
+    format: GeoJSON ZIP
+    size: 5.7 MB
+    storage: release
+    description: India · historic site
+    size_bytes: 6007938
+    sha256: 68d781e868e84337a3bd39b37b8cef6a505e03fb42b56a6524211eff02ce8819
+    row_count: 81631
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-historic_site.zip
+  - name: categories-hospital.zip
+    format: GeoJSON ZIP
+    size: 6.8 MB
+    storage: release
+    description: India · hospital
+    size_bytes: 7111839
+    sha256: 6137d8920d0c3a4f86a47b0859053879c27bfcb4cbf0c23cdb10360c9a78cc66
+    row_count: 95601
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-hospital.zip
+  - name: categories-hotel.zip
+    format: GeoJSON ZIP
+    size: 9.3 MB
+    storage: release
+    description: India · hotel
+    size_bytes: 9784405
+    sha256: 73839f39a7179b291579076014b30d3dde53c223bdc80bd3864f0a3a13d8870a
+    row_count: 134059
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-hotel.zip
+  - name: categories-m-p.zip
+    format: GeoJSON ZIP
+    size: 47.0 MB
+    storage: release
+    description: India · category group M-P
+    size_bytes: 49237337
+    sha256: 6dd7a042b4a6a487a4f908ba60c41281400dd0145aaeaaf0c4d1864f26380e5b
+    row_count: 650475
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-m-p.zip
+  - name: categories-pharmacy_and_drug_store.zip
+    format: GeoJSON ZIP
+    size: 3.2 MB
+    storage: release
+    description: India · pharmacy and drug store
+    size_bytes: 3311818
+    sha256: 0783897906be76640398afcfc163b02ea656b9f3404b8b56819d1d17ed997eff
+    row_count: 47235
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-pharmacy_and_drug_store.zip
+  - name: categories-q-s.zip
+    format: GeoJSON ZIP
+    size: 54.2 MB
+    storage: release
+    description: India · category group Q-S
+    size_bytes: 56822536
+    sha256: 52961347daf326c2e90d90bd97303e66e598fec1b5685d550cbd47442cb162a4
+    row_count: 763413
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-q-s.zip
+  - name: categories-restaurant.zip
+    format: GeoJSON ZIP
+    size: 13.1 MB
+    storage: release
+    description: India · restaurant
+    size_bytes: 13699944
+    sha256: 664900e6d246e5f0325428e34c0d9864005723b9e7a92f26a159f0728d975a66
+    row_count: 181997
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-restaurant.zip
+  - name: categories-t-z.zip
+    format: GeoJSON ZIP
+    size: 34.6 MB
+    storage: release
+    description: India · category group T-Z
+    size_bytes: 36273575
+    sha256: ffbdfb9d7c38ebfdd319757bf0aa3463b8225089c68407145eded4edc637a503
+    row_count: 484651
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/overture-places-india-2026-11-18/categories-t-z.zip
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/overture-places-india-2026-11-18
 - name: urban-settlement-extents
   title: Urban Settlement Extents
   description: GHSL urban-centre polygons with linked statistics and a separate smaller-town
