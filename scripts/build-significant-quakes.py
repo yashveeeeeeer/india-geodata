@@ -10,9 +10,23 @@ import pandas as pd
 import shapely
 from pyproj import Geod
 
-from india_release import digest, gis, manifest, outline, points, table
+from india_release import ROOT, digest, gis, manifest, outline, points, table
 
 GEOD = Geod(ellps="WGS84")
+
+
+def check_coverage(items):
+    """Compare the published period with every NOAA record, including unmapped events."""
+    years = [event["year"] for event in items]
+    first, last = min(years), max(years)
+    start = f"{-first} BCE" if first < 0 else str(first)
+    period = f"{start} to {last}"
+    folder = ROOT / "data/environment/earthquake-impacts"
+    metadata = json.loads((folder / "metadata.json").read_text(encoding="utf-8"))
+    if metadata["coverage"]["temporal"].partition(" in ")[0] != period:
+        raise ValueError(f"Expected earthquake metadata to cover {period}")
+    if period not in (folder / "README.md").read_text(encoding="utf-8"):
+        raise ValueError(f"Expected earthquake README to cover {period}")
 
 
 def compare(event, usgs):
@@ -35,8 +49,9 @@ def compare(event, usgs):
 def build(source, usgs_file, out):
     records = json.loads(source.read_bytes())
     items = records["items"]
-    if len(items) != records["totalItems"] or not all(e["country"] == "INDIA" for e in items):
+    if not items or len(items) != records["totalItems"] or not all(e["country"] == "INDIA" for e in items):
         raise ValueError("Truncated or unfiltered NOAA response")
+    check_coverage(items)
     if digest(usgs_file) != "192e8e93254d13c453f93c0ef334779395120de441d049310adf1be86d43f71c":
         raise ValueError("Expected USGS India 2026-11-29")
     usgs = pd.read_csv(usgs_file)
