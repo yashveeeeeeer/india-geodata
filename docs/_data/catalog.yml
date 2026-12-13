@@ -1373,6 +1373,94 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-commuting-zones-2023-03/district-overlap.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-commuting-zones-2023-03
+- name: economy-district-crops
+  title: District Crop Area, Production and Yield
+  description: Area, production and yield for 115 crop names across 26 agricultural
+    years. Separate tables contain seasonal observations and totals. The district
+    map shows reporting coverage.
+  category: economy
+  level: district, crop and season
+  formats:
+  - CSV
+  - GeoPackage
+  - ZIP
+  license_id: ODC-By
+  storage: release
+  release_tag: india-district-crops-1997-2023
+  url: data/economy/district-crops
+  sources:
+  - name: Area, Production, Yield (APY)
+    url: https://ckan.indiadataportal.com/dataset/area-production-yield-apy
+    authority: India Data Portal, Indian School of Business
+  - name: Crop statistics
+    url: https://data.desagri.gov.in/website/crops-apy-report-web
+    authority: Ministry of Agriculture & Farmers Welfare
+  - name: LGD district layer
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet
+    authority: Local Government Directory via India Geodata
+  citation: Ministry of Agriculture & Farmers Welfare, Directorate of Economics and
+    Statistics. Crop Wise Area Production Yield, via India Data Portal, Indian School
+    of Business. Local Government Directory districts via India Geodata.
+  terms_summary: India Data Portal lists the Open Data Commons Attribution License
+    for the crop table. The API also reports isopen=false. LGD reference geometries
+    are from the India Geodata district release.
+  coverage:
+    spatial: India, 740 district codes with observations
+    temporal: 1997–98 to 2022–23
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://opendatacommons.org/licenses/by/1-0/
+  files:
+  - name: crop-seasons.csv
+    format: CSV
+    size: 55.0 MB
+    storage: release
+    description: Crop observations by season, including Whole Year
+    size_bytes: 55037910
+    sha256: 3f69f82b0632fd570ed5d1a2311eb311778dcf17e1856e6d81118e94f5c7de37
+    row_count: 407315
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-crops-1997-2023/crop-seasons.csv
+  - name: crop-totals.csv
+    format: CSV
+    size: 6.5 MB
+    storage: release
+    description: Source rows labelled Total
+    size_bytes: 6513415
+    sha256: c0b67e60bb6874079603e163f56fc7633ab60cd62d83808f03f9ea311ea30775
+    row_count: 48044
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-crops-1997-2023/crop-totals.csv
+  - name: district-coverage.gpkg
+    format: GeoPackage
+    size: 52.6 MB
+    storage: release
+    description: District reference map with reporting periods and row counts
+    size_bytes: 52637696
+    sha256: 28db13622012c660b2db22933b3691b4bba1cca6ded2ec9f5d73bde30653ecdb
+    row_count: 740
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-crops-1997-2023/district-coverage.gpkg
+  - name: district-coverage.csv
+    format: CSV
+    size: 49 KB
+    storage: release
+    description: Code pairs, years, crop counts and missing records
+    size_bytes: 48621
+    sha256: 1157b57ee496c163f7297c1f46f85ddcb709a0b557e46ea8c065691e1a35a1b1
+    row_count: 740
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-crops-1997-2023/district-coverage.csv
+  - name: des-source.zip
+    format: ZIP
+    size: 7.6 MB
+    storage: release
+    description: Original India Data Portal CSV
+    size_bytes: 7555441
+    sha256: 33995c5f77bb756d07f704a979b849953baaf4afcc21653431c644a510a13166
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-crops-1997-2023/des-source.zip
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-district-crops-1997-2023
 - name: economy-food-prices
   title: Food Prices by Market and Zone (WFP)
   description: Monthly food prices for 164 markets through July 2023 and five zones

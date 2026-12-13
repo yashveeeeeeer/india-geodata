@@ -1,0 +1,118 @@
+{
+  "name": "economy-district-crops",
+  "category": "economy",
+  "title": "District Crop Area, Production and Yield",
+  "level": "district, crop and season",
+  "description": "Area, production and yield for 115 crop names across 26 agricultural years. Separate tables contain seasonal observations and totals. The district map shows reporting coverage.",
+  "coverage": {
+    "spatial": "India, 740 district codes with observations",
+    "temporal": "1997–98 to 2022–23"
+  },
+  "license": {
+    "id": "ODC-By",
+    "name": "Open Data Commons Attribution License",
+    "url": "https://opendatacommons.org/licenses/by/1-0/"
+  },
+  "terms_summary": "India Data Portal lists the Open Data Commons Attribution License for the crop table. The API also reports isopen=false. LGD reference geometries are from the India Geodata district release.",
+  "citation": "Ministry of Agriculture & Farmers Welfare, Directorate of Economics and Statistics. Crop Wise Area Production Yield, via India Data Portal, Indian School of Business. Local Government Directory districts via India Geodata.",
+  "sources": [
+    {
+      "name": "Area, Production, Yield (APY)",
+      "url": "https://ckan.indiadataportal.com/dataset/area-production-yield-apy",
+      "authority": "India Data Portal, Indian School of Business"
+    },
+    {
+      "name": "Crop statistics",
+      "url": "https://data.desagri.gov.in/website/crops-apy-report-web",
+      "authority": "Ministry of Agriculture & Farmers Welfare"
+    },
+    {
+      "name": "LGD district layer",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "authority": "Local Government Directory via India Geodata"
+    }
+  ],
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-district-crops-1997-2023"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "crop-seasons.csv",
+      "format": "CSV",
+      "size_bytes": 55037910,
+      "size": "55.0 MB",
+      "description": "Crop observations by season, including Whole Year",
+      "storage": "release",
+      "release_tag": "india-district-crops-1997-2023",
+      "sha256": "3f69f82b0632fd570ed5d1a2311eb311778dcf17e1856e6d81118e94f5c7de37",
+      "derived": true,
+      "row_count": 407315
+    },
+    {
+      "filename": "crop-totals.csv",
+      "format": "CSV",
+      "size_bytes": 6513415,
+      "size": "6.5 MB",
+      "description": "Source rows labelled Total",
+      "storage": "release",
+      "release_tag": "india-district-crops-1997-2023",
+      "sha256": "c0b67e60bb6874079603e163f56fc7633ab60cd62d83808f03f9ea311ea30775",
+      "derived": true,
+      "row_count": 48044
+    },
+    {
+      "filename": "district-coverage.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 52637696,
+      "size": "52.6 MB",
+      "description": "District reference map with reporting periods and row counts",
+      "storage": "release",
+      "release_tag": "india-district-crops-1997-2023",
+      "sha256": "28db13622012c660b2db22933b3691b4bba1cca6ded2ec9f5d73bde30653ecdb",
+      "derived": true,
+      "row_count": 740
+    },
+    {
+      "filename": "district-coverage.csv",
+      "format": "CSV",
+      "size_bytes": 48621,
+      "size": "49 KB",
+      "description": "Code pairs, years, crop counts and missing records",
+      "storage": "release",
+      "release_tag": "india-district-crops-1997-2023",
+      "sha256": "1157b57ee496c163f7297c1f46f85ddcb709a0b557e46ea8c065691e1a35a1b1",
+      "derived": true,
+      "row_count": 740
+    },
+    {
+      "filename": "des-source.zip",
+      "format": "ZIP",
+      "size_bytes": 7555441,
+      "size": "7.6 MB",
+      "description": "Original India Data Portal CSV",
+      "storage": "release",
+      "release_tag": "india-district-crops-1997-2023",
+      "sha256": "33995c5f77bb756d07f704a979b849953baaf4afcc21653431c644a510a13166",
+      "derived": false
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage",
+    "ZIP"
+  ],
+  "validation": {
+    "rows": 455359,
+    "years": 26,
+    "crops": 115,
+    "districts": 740,
+    "totals": 48044,
+    "seasonal": 407315,
+    "missing_production": 5009,
+    "repairs": 8
+  }
+}
