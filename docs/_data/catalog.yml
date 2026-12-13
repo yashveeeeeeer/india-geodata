@@ -1133,6 +1133,95 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-age-sex-2025/worldpop-grids.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/worldpop-india-age-sex-2025
+- name: population-global-mpi
+  title: Global Multidimensional Poverty Index (OPHI)
+  description: Global MPI scores and deprivation indicators for India and 36 states
+    and union territories in 2019–21. A separate table tracks 29 regions and India
+    across three survey rounds.
+  category: census
+  level: state and national
+  formats:
+  - CSV
+  - GeoPackage
+  - GeoJSON ZIP
+  - ZIP
+  license_id: CC0
+  storage: release
+  release_tag: global-mpi-india-2005-2021
+  url: data/census/global-mpi
+  sources:
+  - name: India Global MPI and trends
+    url: https://data.humdata.org/dataset/ind-mpi
+    authority: OPHI via HDX
+  - name: Global MPI methodology and tables
+    url: https://ophi.org.uk/global-mpi/2025
+    authority: University of Oxford, OPHI
+  - name: LGD state boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/LGD_States.parquet
+    authority: Local Government Directory via India Geodata
+  citation: Oxford Poverty and Human Development Initiative (OPHI), University of
+    Oxford. Global Multidimensional Poverty Index, India and India Trends extracts
+    via HDX. Local Government Directory state boundaries via India Geodata.
+  terms_summary: HDX lists the OPHI India extracts as CC0. The project’s LGD state
+    boundary release is CC0. State codes and map joins were added by India Geodata.
+  coverage:
+    spatial: India, 36 states and union territories in 2019–21 and 29 regions in the
+      trend series
+    temporal: 2005–06, 2015–16 and 2019–21
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  files:
+  - name: global-mpi-2019-2021.csv
+    format: CSV
+    size: 3 KB
+    storage: release
+    description: India, states and union territories, 2019–21
+    size_bytes: 2620
+    sha256: ecc376b606d4ec34cb985d46aace0ca7083aa73f818568eeec9271f77cd655f8
+    row_count: 37
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/global-mpi-india-2005-2021/global-mpi-2019-2021.csv
+  - name: global-mpi-2019-2021.gpkg
+    format: GeoPackage
+    size: 15.8 MB
+    storage: release
+    description: State and union territory indicators, 2019–21
+    size_bytes: 15761408
+    sha256: 92d0f746ba398c454caf073fe8256f779ec1072b7b110967aa9c27db8d15574a
+    row_count: 36
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/global-mpi-india-2005-2021/global-mpi-2019-2021.gpkg
+  - name: global-mpi-2019-2021.geojson.zip
+    format: GeoJSON ZIP
+    size: 7.8 MB
+    storage: release
+    description: State and union territory indicators, 2019–21
+    size_bytes: 7771672
+    sha256: 2668cd677b66871e35482aeec41e0cbdd909870d5e886a70bed480480f3e88de
+    row_count: 36
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/global-mpi-india-2005-2021/global-mpi-2019-2021.geojson.zip
+  - name: global-mpi-trends.csv
+    format: CSV
+    size: 6 KB
+    storage: release
+    description: India and 29 comparable regions across three survey rounds
+    size_bytes: 5897
+    sha256: d6fb475b571c17e2e04eba86dcfa168718859c2945d673c70bdb80f53dba01f4
+    row_count: 90
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/global-mpi-india-2005-2021/global-mpi-trends.csv
+  - name: ophi-source.zip
+    format: ZIP
+    size: 3 KB
+    storage: release
+    description: Original OPHI India and trends tables
+    size_bytes: 3226
+    sha256: c49f58cec337fc19260950e45b323650c5ff4c5f3e96aa20d66bba9495ab7073
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/global-mpi-india-2005-2021/ophi-source.zip
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/global-mpi-india-2005-2021
 - name: economy-food-prices
   title: Food Prices by Market and Zone (WFP)
   description: Monthly food prices for 164 markets through July 2023 and five zones

@@ -1,0 +1,119 @@
+{
+  "name": "population-global-mpi",
+  "category": "census",
+  "title": "Global Multidimensional Poverty Index (OPHI)",
+  "level": "state and national",
+  "description": "Global MPI scores and deprivation indicators for India and 36 states and union territories in 2019–21. A separate table tracks 29 regions and India across three survey rounds.",
+  "coverage": {
+    "spatial": "India, 36 states and union territories in 2019–21 and 29 regions in the trend series",
+    "temporal": "2005–06, 2015–16 and 2019–21"
+  },
+  "license": {
+    "id": "CC0",
+    "name": "CC0 1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "terms_summary": "HDX lists the OPHI India extracts as CC0. The project’s LGD state boundary release is CC0. State codes and map joins were added by India Geodata.",
+  "citation": "Oxford Poverty and Human Development Initiative (OPHI), University of Oxford. Global Multidimensional Poverty Index, India and India Trends extracts via HDX. Local Government Directory state boundaries via India Geodata.",
+  "sources": [
+    {
+      "name": "India Global MPI and trends",
+      "url": "https://data.humdata.org/dataset/ind-mpi",
+      "authority": "OPHI via HDX"
+    },
+    {
+      "name": "Global MPI methodology and tables",
+      "url": "https://ophi.org.uk/global-mpi/2025",
+      "authority": "University of Oxford, OPHI"
+    },
+    {
+      "name": "LGD state boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/LGD_States.parquet",
+      "authority": "Local Government Directory via India Geodata"
+    }
+  ],
+  "storage": {
+    "repo_files": false,
+    "release_tag": "global-mpi-india-2005-2021"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "global-mpi-2019-2021.csv",
+      "format": "CSV",
+      "size_bytes": 2620,
+      "size": "3 KB",
+      "description": "India, states and union territories, 2019–21",
+      "storage": "release",
+      "release_tag": "global-mpi-india-2005-2021",
+      "sha256": "ecc376b606d4ec34cb985d46aace0ca7083aa73f818568eeec9271f77cd655f8",
+      "derived": true,
+      "row_count": 37
+    },
+    {
+      "filename": "global-mpi-2019-2021.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 15761408,
+      "size": "15.8 MB",
+      "description": "State and union territory indicators, 2019–21",
+      "storage": "release",
+      "release_tag": "global-mpi-india-2005-2021",
+      "sha256": "92d0f746ba398c454caf073fe8256f779ec1072b7b110967aa9c27db8d15574a",
+      "derived": true,
+      "row_count": 36
+    },
+    {
+      "filename": "global-mpi-2019-2021.geojson.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 7771672,
+      "size": "7.8 MB",
+      "description": "State and union territory indicators, 2019–21",
+      "storage": "release",
+      "release_tag": "global-mpi-india-2005-2021",
+      "sha256": "2668cd677b66871e35482aeec41e0cbdd909870d5e886a70bed480480f3e88de",
+      "derived": true,
+      "row_count": 36
+    },
+    {
+      "filename": "global-mpi-trends.csv",
+      "format": "CSV",
+      "size_bytes": 5897,
+      "size": "6 KB",
+      "description": "India and 29 comparable regions across three survey rounds",
+      "storage": "release",
+      "release_tag": "global-mpi-india-2005-2021",
+      "sha256": "d6fb475b571c17e2e04eba86dcfa168718859c2945d673c70bdb80f53dba01f4",
+      "derived": true,
+      "row_count": 90
+    },
+    {
+      "filename": "ophi-source.zip",
+      "format": "ZIP",
+      "size_bytes": 3226,
+      "size": "3 KB",
+      "description": "Original OPHI India and trends tables",
+      "storage": "release",
+      "release_tag": "global-mpi-india-2005-2021",
+      "sha256": "c49f58cec337fc19260950e45b323650c5ff4c5f3e96aa20d66bba9495ab7073",
+      "derived": false
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage",
+    "GeoJSON ZIP",
+    "ZIP"
+  ],
+  "validation": {
+    "snapshot": 37,
+    "mapped": 36,
+    "trends": 90,
+    "repaired": [
+      "RAJASTHAN",
+      "MADHYA PRADESH",
+      "ANDAMAN & NICOBAR"
+    ]
+  }
+}
