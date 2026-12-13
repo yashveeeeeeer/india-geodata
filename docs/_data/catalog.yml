@@ -3588,6 +3588,90 @@
       no national data archive'
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/india-envelope-download-plan.json
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/soil-bulk-density-india-2026-11-29
+- name: env-tsunami-observations
+  title: Historical Tsunami Observations
+  description: Historical reports of water height and inland flooding in India. Of
+    387 observations linked to 26 events, 376 have coordinates.
+  category: environment
+  level: national
+  formats:
+  - CSV
+  - GeoPackage
+  - GeoJSON ZIP
+  - JSON ZIP
+  license_id: NOAA
+  storage: release
+  release_tag: noaa-india-tsunami-2026-12-13
+  url: data/environment/tsunami-observations
+  sources:
+  - name: Global Historical Tsunami Database
+    url: https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.hazards:G02151
+    authority: NOAA NCEI
+  - name: Measurements and historical uncertainty
+    url: https://www.ncei.noaa.gov/products/natural-hazards/tsunamis-earthquakes-volcanoes/tsunamis/global-historical-data
+    authority: NOAA NCEI
+  citation: National Geophysical Data Center / World Data Service, NCEI/WDS Global
+    Historical Tsunami Database, doi:10.7289/V5PN93H7. India observations accessed
+    13 December 2026.
+  terms_summary: Some historical reports are disputed. The files retain NOAA’s event
+    validity and observation flags.
+  coverage:
+    spatial: India-tagged observations and associated events worldwide
+    temporal: 416–2023, historical reports
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://www.noaa.gov/office-education/outreach-communication/faq
+  files:
+  - name: tsunami-observations.csv
+    format: CSV
+    size: 40 KB
+    storage: release
+    description: All India observation records
+    size_bytes: 39611
+    sha256: 7d89e7948b00cb6a810800bdf7d2aa7287e339da833d38915306aff6922bafc8
+    row_count: 387
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/noaa-india-tsunami-2026-12-13/tsunami-observations.csv
+  - name: tsunami-events.csv
+    format: CSV
+    size: 2 KB
+    storage: release
+    description: Linked source events worldwide
+    size_bytes: 2094
+    sha256: 9fd0c3cdfa742c55644df06b47d491a2ad6842bb4210f40ea8fe58f7c2fcc34b
+    row_count: 26
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/noaa-india-tsunami-2026-12-13/tsunami-events.csv
+  - name: tsunami-observations.gpkg
+    format: GeoPackage
+    size: 172 KB
+    storage: release
+    description: Geolocated reports
+    size_bytes: 172032
+    sha256: abeada8e10d8fa96e98f4d02112595b89b5433078c977e3c46b7116756fd93e4
+    row_count: 376
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/noaa-india-tsunami-2026-12-13/tsunami-observations.gpkg
+  - name: tsunami-observations.geojson.zip
+    format: GeoJSON ZIP
+    size: 13 KB
+    storage: release
+    description: Geolocated reports
+    size_bytes: 13380
+    sha256: e6d83d628f71e1191c64dc1f2c95d7d518aa27457c33305f0ea6d2ae0e5f0249
+    row_count: 376
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/noaa-india-tsunami-2026-12-13/tsunami-observations.geojson.zip
+  - name: noaa-source-pages.zip
+    format: JSON ZIP
+    size: 173 KB
+    storage: release
+    description: Original India observations and global event pages
+    size_bytes: 173422
+    sha256: 5e2b29b87ace28e6bbc8e50655862408e060737b1eb406591c0c3bb0b4a0bbec
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/noaa-india-tsunami-2026-12-13/noaa-source-pages.zip
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/noaa-india-tsunami-2026-12-13
 - name: env-worldcover
   title: ESA WorldCover Land Cover (10m)
   description: 10-meter resolution global land cover map from ESA WorldCover v200
