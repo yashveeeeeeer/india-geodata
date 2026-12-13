@@ -3672,6 +3672,85 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/noaa-india-tsunami-2026-12-13/noaa-source-pages.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/noaa-india-tsunami-2026-12-13
+- name: env-vegetation-anomalies
+  title: Vegetation Anomalies (FAPAR)
+  description: Ten-day vegetation anomalies from the Copernicus Global Drought Observatory.
+    Includes the original India grids and means for 2011 Census districts with valid
+    observations.
+  category: environment
+  level: grid and district
+  formats:
+  - CSV gzip
+  - Parquet
+  - CSV
+  - GeoTIFF ZIP
+  license_id: CC BY 4.0
+  storage: release
+  release_tag: india-fapar-2012-2026-11
+  url: data/environment/vegetation-anomalies
+  sources:
+  - name: GDO FAPAR anomaly, VIIRS
+    url: https://data.jrc.ec.europa.eu/dataset/ea144baf-f8f4-4451-aefe-fc20edcc8cc7
+    authority: European Commission Joint Research Centre
+  - name: Annual India rasters
+    url: https://data.humdata.org/dataset/ind-anomalies-fapar-viirs
+    authority: Humanitarian Data Exchange
+  - name: Census 2011 districts
+    url: https://github.com/datameet/maps/tree/master/Districts
+    authority: DataMeet
+  citation: © European Union, Joint Research Centre. GDO FAPAR Anomaly, VIIRS, versions
+    3.0.0 and 3.1.0. India grids via HDX. DataMeet Maps, Census 2011 districts.
+  terms_summary: © European Union, Joint Research Centre. India Geodata calculated
+    district means using DataMeet boundaries (CC BY 2.5 India).
+  coverage:
+    spatial: India, partial raster coverage. At least one valid period in 616 of 640
+      districts.
+    temporal: 21 January 2012 to 20 November 2026
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  files:
+  - name: district-fapar.csv.gz
+    format: CSV gzip
+    size: 3.4 MB
+    storage: release
+    description: District means and cell counts
+    size_bytes: 3405377
+    sha256: 7b13032268aaafa95e6f3cda7a7a28c6cb26b4db0b83fb2681c279ad296777e6
+    row_count: 341760
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fapar-2012-2026-11/district-fapar.csv.gz
+  - name: district-fapar.parquet
+    format: Parquet
+    size: 2.8 MB
+    storage: release
+    description: District means and cell counts
+    size_bytes: 2844703
+    sha256: 584ab32d54b425fba0d3886f0e5b06bba7351c561f731e30657b0dc19feb9b3e
+    row_count: 341760
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fapar-2012-2026-11/district-fapar.parquet
+  - name: raster-index.csv
+    format: CSV
+    size: 60 KB
+    storage: release
+    description: Dates, filenames and product versions
+    size_bytes: 60415
+    sha256: d1ac450e48cd29ee9b6a7b4ebf434a1cd8959d0decd5c5e64f8839e28025cd76
+    row_count: 534
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fapar-2012-2026-11/raster-index.csv
+  - name: fapar-india-2012-2026.zip
+    format: GeoTIFF ZIP
+    size: 95.3 MB
+    storage: release
+    description: Original yearly archives
+    size_bytes: 95254686
+    sha256: fec785864a10a6f6d0dba3b9ef3bda9262bb4e3f6ece029ebf1c0ca318d6fe02
+    row_count: 534
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fapar-2012-2026-11/fapar-india-2012-2026.zip
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-fapar-2012-2026-11
 - name: env-worldcover
   title: ESA WorldCover Land Cover (10m)
   description: 10-meter resolution global land cover map from ESA WorldCover v200
