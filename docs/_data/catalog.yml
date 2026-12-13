@@ -1057,6 +1057,57 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/census/historical/snapshot-inspection.json
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/census/historical
+- name: education-access
+  title: Road Distance to Schools
+  description: Estimated population within 5 to 50 km of a school by road, with separate
+    figures for school-age children. Coverage varies by distance.
+  category: education
+  level: district
+  formats:
+  - CSV
+  license_id: CC BY-SA
+  storage: release
+  release_tag: heigit-india-access-2026-02
+  url: data/education/access
+  sources:
+  - name: HeiGIT India accessibility indicators
+    url: https://data.humdata.org/dataset/india-accessibility-indicators
+    authority: Heidelberg Institute for Geoinformation Technology
+  - name: India district identifiers, 2021
+    url: https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson
+    authority: geoBoundaries
+  citation: HeiGIT, India Accessibility Indicators, February 2026. OpenStreetMap contributors,
+    WorldPop and geoBoundaries. District selection and unit conversions by India Geodata.
+  terms_summary: HeiGIT models access using OpenStreetMap roads and facilities and
+    WorldPop population estimates. The tables use 2021 geoBoundaries district IDs.
+  coverage:
+    spatial: India, 722 districts
+    temporal: February 2026 release
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://data.humdata.org/dataset/india-accessibility-indicators
+  files:
+  - name: school-district-shares.csv
+    format: CSV
+    size: 65 KB
+    storage: release
+    description: District percentages by distance
+    size_bytes: 64946
+    sha256: d4fc395c6740ab77a4e94b3b7698f7f6e31f6b4850fa414670c88be198446c5b
+    row_count: 722
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-access-2026-02/school-district-shares.csv
+  - name: school-access.csv
+    format: CSV
+    size: 585 KB
+    storage: release
+    description: School access by population group
+    size_bytes: 584532
+    sha256: 7ff5f6183ab4da65c9df24d2a25c366a376ac59f3437f4c2bd80202b436b14e5
+    row_count: 7024
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-access-2026-02/school-access.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/heigit-india-access-2026-02
 - name: education-facilities
   title: Education Facilities
   description: Point and polygon locations of schools, colleges, universities, and
@@ -3505,6 +3556,67 @@
   external_url: https://www.devdatalab.org/shrug_download/
   external_docs: https://docs.devdatalab.org/
   files: []
+- name: healthcare-access
+  title: Travel Time to Hospitals and Primary Care
+  description: Estimated population within 10 to 120 minutes by road of a hospital
+    or primary care facility. Coverage varies by service and travel time.
+  category: healthcare
+  level: district
+  formats:
+  - CSV
+  license_id: CC BY-SA
+  storage: release
+  release_tag: heigit-india-access-2026-02
+  url: data/healthcare/access
+  sources:
+  - name: HeiGIT India accessibility indicators
+    url: https://data.humdata.org/dataset/india-accessibility-indicators
+    authority: Heidelberg Institute for Geoinformation Technology
+  - name: India district identifiers, 2021
+    url: https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson
+    authority: geoBoundaries
+  citation: HeiGIT, India Accessibility Indicators, February 2026. OpenStreetMap contributors,
+    WorldPop and geoBoundaries. District selection and unit conversions by India Geodata.
+  terms_summary: HeiGIT models access using OpenStreetMap roads and facilities and
+    WorldPop population estimates. The tables use 2021 geoBoundaries district IDs.
+  coverage:
+    spatial: India, 712 districts for hospitals and 249 for primary care
+    temporal: February 2026 release
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://data.humdata.org/dataset/india-accessibility-indicators
+  files:
+  - name: health-district-shares.csv
+    format: CSV
+    size: 86 KB
+    storage: release
+    description: District percentages by travel time
+    size_bytes: 85574
+    sha256: 58f03701983e8c930e5d52d5419d9d68723eaa6b7f07ad26218d66b9eb7008b4
+    row_count: 714
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-access-2026-02/health-district-shares.csv
+  - name: hospital-access.csv
+    format: CSV
+    size: 1.3 MB
+    storage: release
+    description: Hospital access by population group
+    size_bytes: 1302891
+    sha256: 4fe6a68bbdfcb1a2bf3ea3eaeb1d9442f41b9d60f50cde074da78e1a421a506f
+    row_count: 7546
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-access-2026-02/hospital-access.csv
+  - name: primary-access.csv
+    format: CSV
+    size: 300 KB
+    storage: release
+    description: Primary care access by population group
+    size_bytes: 299660
+    sha256: 6a0c0a4231fdd26eb798743bf7ba99fc6ffb08a63d9bf6752e4770d7a8dd8390
+    row_count: 1739
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-access-2026-02/primary-access.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/heigit-india-access-2026-02
 - name: healthcare-facilities
   title: Healthcare Facilities
   description: Healthcare facility points and dated hospital and clinic boundaries.

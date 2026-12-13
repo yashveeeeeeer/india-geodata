@@ -1,0 +1,82 @@
+{
+  "license": {
+    "id": "CC BY-SA",
+    "name": "Creative Commons Attribution-ShareAlike",
+    "url": "https://data.humdata.org/dataset/india-accessibility-indicators"
+  },
+  "terms_summary": "HeiGIT models access using OpenStreetMap roads and facilities and WorldPop population estimates. The tables use 2021 geoBoundaries district IDs.",
+  "level": "district",
+  "sources": [
+    {
+      "name": "HeiGIT India accessibility indicators",
+      "url": "https://data.humdata.org/dataset/india-accessibility-indicators",
+      "authority": "Heidelberg Institute for Geoinformation Technology"
+    },
+    {
+      "name": "India district identifiers, 2021",
+      "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson",
+      "authority": "geoBoundaries"
+    }
+  ],
+  "citation": "HeiGIT, India Accessibility Indicators, February 2026. OpenStreetMap contributors, WorldPop and geoBoundaries. District selection and unit conversions by India Geodata.",
+  "name": "education-access",
+  "category": "education",
+  "title": "Road Distance to Schools",
+  "coverage": {
+    "spatial": "India, 722 districts",
+    "temporal": "February 2026 release"
+  },
+  "description": "Estimated population within 5 to 50 km of a school by road, with separate figures for school-age children. Coverage varies by distance.",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "heigit-india-access-2026-02"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "Not applicable (tables keyed by shapeID)",
+  "files": [
+    {
+      "filename": "school-district-shares.csv",
+      "format": "CSV",
+      "size_bytes": 64946,
+      "size": "65 KB",
+      "description": "District percentages by distance",
+      "storage": "release",
+      "release_tag": "heigit-india-access-2026-02",
+      "sha256": "d4fc395c6740ab77a4e94b3b7698f7f6e31f6b4850fa414670c88be198446c5b",
+      "derived": true,
+      "row_count": 722
+    },
+    {
+      "filename": "school-access.csv",
+      "format": "CSV",
+      "size_bytes": 584532,
+      "size": "585 KB",
+      "description": "School access by population group",
+      "storage": "release",
+      "release_tag": "heigit-india-access-2026-02",
+      "sha256": "7ff5f6183ab4da65c9df24d2a25c366a376ac59f3437f4c2bd80202b436b14e5",
+      "derived": true,
+      "row_count": 7024
+    }
+  ],
+  "formats": [
+    "CSV"
+  ],
+  "validation": {
+    "school": {
+      "districts": 722,
+      "records": 7024
+    },
+    "hospital": {
+      "districts": 712,
+      "records": 7546
+    },
+    "primary": {
+      "districts": 249,
+      "records": 1739
+    },
+    "school_summary_rows": 722,
+    "health_summary_rows": 714
+  }
+}
