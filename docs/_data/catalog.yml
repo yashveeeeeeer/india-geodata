@@ -14059,6 +14059,97 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/water/rivers/WRIS_Streams.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/water/rivers
+- name: water-surface-change
+  title: Surface Water Occurrence and Change (JRC)
+  description: Surface water occurrence and changes between seasonal water, permanent
+    water and land, 1984–2024. Includes India raster tiles and area by class for 640
+    Census districts.
+  category: water
+  level: grid and district
+  formats:
+  - CSV
+  - GeoPackage
+  - GeoTIFF ZIP
+  license_id: Copernicus
+  storage: release
+  release_tag: jrc-india-surface-water-1984-2024
+  url: data/water/surface-water-change
+  sources:
+  - name: Global Surface Water v1.5
+    url: https://global-surface-water.appspot.com/download
+    authority: European Commission Joint Research Centre
+  - name: Methods
+    url: https://doi.org/10.1038/nature20584
+    authority: Pekel et al., Nature
+  - name: Census 2011 district boundaries
+    url: https://github.com/datameet/maps/tree/master/Districts
+    authority: DataMeet
+  - name: India SOI outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: DataMeet
+  citation: Pekel, J.-F. et al. (2016). High-resolution mapping of global surface
+    water and its long-term changes. Nature 540, 418–422. EC JRC/Google, Global Surface
+    Water v1.5, 1984–2024. DataMeet Maps.
+  terms_summary: 'Source: EC JRC/Google. India Geodata clipped and paired the grids
+    and calculated district areas. DataMeet Maps, 2011 Census districts (CC BY 2.5
+    India) and India SOI outline (CC BY 4.0).'
+  coverage:
+    spatial: India, 640 Census 2011 districts
+    temporal: 1984–2024
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://global-surface-water.appspot.com/download
+  files:
+  - name: district-water.csv
+    format: CSV
+    size: 103 KB
+    storage: release
+    description: Area by transition class and area with at least 90% water occurrence
+    size_bytes: 102532
+    sha256: 40cc87502d7dfe253554821eda976a81143f3e446a541a4bcd971d96c9ef68c6
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/jrc-india-surface-water-1984-2024/district-water.csv
+  - name: district-water.gpkg
+    format: GeoPackage
+    size: 10.9 MB
+    storage: release
+    description: Census districts with water statistics
+    size_bytes: 10878976
+    sha256: 5276c5c77f54f668696f30c872f8bba54f0b3118006d7e1537ef8c36424b832e
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/jrc-india-surface-water-1984-2024/district-water.gpkg
+  - name: district-occurrence.csv
+    format: CSV
+    size: 1.0 MB
+    storage: release
+    description: District area for each occurrence value from 0 to 100%
+    size_bytes: 1000305
+    sha256: 2d7624fda367cd8aab505069845b1eea2443602f6afdb2208af98da8257e266d
+    row_count: 64640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/jrc-india-surface-water-1984-2024/district-occurrence.csv
+  - name: india-water-1984-2024.zip
+    format: GeoTIFF ZIP
+    size: 244.0 MB
+    storage: release
+    description: 11 two-band GeoTIFF tiles clipped to India
+    size_bytes: 243965784
+    sha256: 732c0a5bb8e72eb02bfe0e593402e91d104c9c7d7fc6ce34e7b460627bfab7c2
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/jrc-india-surface-water-1984-2024/india-water-1984-2024.zip
+  - name: source-tiles.csv
+    format: CSV
+    size: 5 KB
+    storage: release
+    description: Original JRC tile URLs and SHA-256 checksums
+    size_bytes: 4939
+    sha256: 46e1fbf9557a9d28dd16f9d78531d30e49203ad5b4c2bfaf08333b1eaf298c8f
+    row_count: 22
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/jrc-india-surface-water-1984-2024/source-tiles.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/jrc-india-surface-water-1984-2024
 - name: water-urban-water
   title: Urban Water Features
   description: Point and line geometries of urban water infrastructure -- stormwater
