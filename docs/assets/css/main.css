@@ -512,6 +512,7 @@ main { flex: 1; }
 @media (max-width: 480px) {
   .btn { justify-content: center; }
   .file-table thead th, .file-table tbody td { padding-inline: 4px; }
+  .file-table .tag { white-space: normal; }
 
   .social-links { flex-direction: column; }
 }
