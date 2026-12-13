@@ -1,0 +1,28 @@
+.explorer { padding-block: 30px 60px; }
+.explorer h1 { margin: 14px 0 8px; font-size: clamp(1.65rem,4vw,2.25rem); line-height: 1.2; letter-spacing: -.03em; }
+.explorer h2 { margin: 30px 0 8px; font-size: 1.3rem; }
+.explorer .return { font-size: .9rem; font-weight: 600; }
+.explorer .lede { font-size: 1.07rem; max-width: 76ch; color: #42536a; }
+.atlas { display: grid; grid-template-columns: minmax(0,1.85fr) minmax(240px,1fr); gap: 24px; align-items: start; margin: 24px 0 14px; }
+#storm-map { display:block; width:100%; background: #edf5f8; border: 1px solid #d2e3ed; border-radius: 10px; }
+.key { display:flex; gap: 16px; flex-wrap:wrap; font-size:.84rem; color:#384c62; margin:10px 0; }
+.key span::before { content:""; display:inline-block; width:18px; height:3px; background:#bf4212; vertical-align:middle; margin-right:6px; }
+.key span:nth-child(2)::before { background:#377ea0; }
+.key span:last-child::before { background:#762e12; width:8px; height:8px; border-radius:50%; }
+.explorer .controls { display:grid; gap:14px; min-width:0; }
+.explorer label { font-weight:600; font-size:.93rem; min-width:0; }
+.explorer select, .explorer input { display:block; width:100%; min-width:0; border:1px solid #aebfd1; border-radius:6px; padding:10px; background:white; color:#163757; font:inherit; margin-top:5px; }
+.explorer :focus-visible { outline:3px solid #127890; outline-offset:2px; }
+.explorer .note, #storm-info { color:#43556a; font-size:.93rem; }
+#storm-info { max-height:310px; overflow:auto; }
+#storm-info p { margin-bottom:8px; }
+#storm-info strong { display:block; color:#193b60; font-size:1.16rem; }
+.extract-files { margin:16px 0; border-top:1px solid var(--color-border); }
+.extract-files li { display:flex; align-items:baseline; flex-wrap:wrap; justify-content:space-between; padding:11px 2px; gap:4px 15px; border-bottom:1px solid var(--color-border); }
+.extract-files a { text-decoration:underline; text-underline-offset:3px; font-weight:600; }
+.extract-files small { color:#455b73; }
+@media(max-width:690px) {
+  .atlas { display:flex; flex-direction:column-reverse; gap:14px; }
+  .atlas > * { width:100%; }
+  #storm-info { max-height:none; }
+}

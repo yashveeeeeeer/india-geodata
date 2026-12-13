@@ -1,0 +1,6 @@
+<ul class="extract-files">
+  {% for asset in dataset.files %}
+  <li><a href="{{ asset.download_url | escape }}">{{ asset.description | escape }}</a>
+    <small>{{ asset.format | escape }} · {{ asset.size }}</small></li>
+  {% endfor %}
+</ul>

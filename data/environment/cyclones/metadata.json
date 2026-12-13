@@ -1,0 +1,142 @@
+{
+  "name": "env-cyclones",
+  "title": "Cyclone Tracks and District Intersections",
+  "category": "environment",
+  "description": "Follow 275 North Indian Ocean storm systems that intersect India, including depressions. Download position records, tracks and Census 2011 district intersections. Crossings do not measure damage or landfall.",
+  "guide_url": "/cyclones/",
+  "guide_label": "Explore storm tracks",
+  "sources": [
+    {
+      "name": "International Best Track Archive for Climate Stewardship v04r01",
+      "url": "https://www.ncei.noaa.gov/products/international-best-track-archive",
+      "authority": "NOAA NCEI"
+    },
+    {
+      "name": "Census districts and SOI outline",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet"
+    }
+  ],
+  "coverage": {
+    "spatial": "North Indian Ocean main tracks intersecting the India outline",
+    "temporal": "1980–2025 seasons"
+  },
+  "license": {
+    "id": "Public domain / attribution",
+    "name": "NOAA data with DataMeet boundary attribution",
+    "url": "https://www.noaa.gov/office-education/outreach-communication/faq"
+  },
+  "citation": "Gahtan et al. (2024), IBTrACS v04r01. NOAA NCEI, doi:10.25921/82ty-9e16. North Indian Ocean subset accessed 13 December 2026. DataMeet Maps.",
+  "level": "national",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "ibtracs-india-1980-2025"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "storm-summary.csv",
+      "format": "CSV",
+      "size_bytes": 24238,
+      "size": "24 KB",
+      "description": "One row per system",
+      "storage": "release",
+      "release_tag": "ibtracs-india-1980-2025",
+      "sha256": "9e4f0458aaa5de9d55eb451a4fcb054484f5c894a30300ab45067ed8ce959bd9",
+      "derived": true,
+      "row_count": 275
+    },
+    {
+      "filename": "district-intersections.csv",
+      "format": "CSV",
+      "size_bytes": 100497,
+      "size": "98 KB",
+      "description": "Storm and district pairs",
+      "storage": "release",
+      "release_tag": "ibtracs-india-1980-2025",
+      "sha256": "899159507237a7442779bc23a46ce3a7190c1ed4e31f0f21f54c266fdc11d42d",
+      "derived": true,
+      "row_count": 2581
+    },
+    {
+      "filename": "observations.csv",
+      "format": "CSV",
+      "size_bytes": 1136039,
+      "size": "1.1 MB",
+      "description": "All recorded positions",
+      "storage": "release",
+      "release_tag": "ibtracs-india-1980-2025",
+      "sha256": "123374c78e43b03f9875afc7bba98932cfb9cf81da1d50ef7e2c94476a149603",
+      "derived": true,
+      "row_count": 10099
+    },
+    {
+      "filename": "observations.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 2113536,
+      "size": "2.0 MB",
+      "description": "Point layer",
+      "storage": "release",
+      "release_tag": "ibtracs-india-1980-2025",
+      "sha256": "4ed717aa6ce413a870c204a301f49f7b6d6a135dd0920aa86967393ea63fbad5",
+      "derived": true,
+      "row_count": 10099
+    },
+    {
+      "filename": "tracks.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 335872,
+      "size": "328 KB",
+      "description": "Track lines for GIS",
+      "storage": "release",
+      "release_tag": "ibtracs-india-1980-2025",
+      "sha256": "62ed13adf934800ae83532759b583847112501b4cbc5ed4925af57693d28f6c7",
+      "derived": true,
+      "row_count": 273
+    },
+    {
+      "filename": "tracks.geojson.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 42146,
+      "size": "41 KB",
+      "description": "Track lines for web maps",
+      "storage": "release",
+      "release_tag": "ibtracs-india-1980-2025",
+      "sha256": "7670fa2eb8bdcd45e1d9389ee68f483e091fd3320ecabbe781a06eb291d2eb88",
+      "derived": true,
+      "row_count": 273
+    },
+    {
+      "filename": "ibtracs-ni-source.csv.gz",
+      "format": "CSV gzip",
+      "size_bytes": 1678084,
+      "size": "1.6 MB",
+      "description": "Original basin archive, all years",
+      "storage": "release",
+      "release_tag": "ibtracs-india-1980-2025",
+      "sha256": "f87e70139b468f8755bcf03380ca62d3f513e40b743ebb6a90b75e4b9995300e",
+      "derived": true
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage",
+    "GeoJSON ZIP",
+    "CSV gzip"
+  ],
+  "validation": {
+    "systems": 275,
+    "lines": 273,
+    "observed_inside": 266,
+    "point_only": [
+      "1982237N26080",
+      "2017207N24085"
+    ],
+    "fixes": 10099,
+    "fixes_inside": 2959,
+    "pairs": 2581,
+    "districts": 444
+  }
+}
