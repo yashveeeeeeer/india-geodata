@@ -4357,6 +4357,87 @@
       no national data archive'
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/india-envelope-download-plan.json
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/soil-bulk-density-india-2026-11-29
+- name: env-tree-cover-loss
+  title: Annual Tree Cover Loss (Hansen)
+  description: Annual tree-cover loss in hectares from 2001 to 2025 for 639 Census
+    districts. The baseline includes land with at least 30% tree canopy in 2000. Lakshadweep
+    has no valid land pixels.
+  category: environment
+  level: district
+  formats:
+  - CSV
+  - GeoPackage
+  license_id: CC BY 4.0
+  storage: release
+  release_tag: india-tree-cover-loss-2001-2025
+  url: data/environment/tree-cover-loss
+  sources:
+  - name: Global Forest Change v1.13
+    url: https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download.html
+    authority: University of Maryland GLAD
+  - name: Band definitions
+    url: https://developers.google.com/earth-engine/datasets/catalog/UMD_hansen_global_forest_change_2025_v1_13
+    authority: Google Earth Engine Data Catalog
+  - name: Census 2011 district boundaries
+    url: https://github.com/datameet/maps/tree/master/Districts
+    authority: DataMeet
+  - name: India SOI outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: DataMeet
+  citation: Hansen, M. C. et al. (2013). High-Resolution Global Maps of 21st-Century
+    Forest Cover Change. Science 342, 850–853. Global Forest Change 2000–2025 v1.13.
+    DataMeet Maps.
+  terms_summary: Hansen Global Forest Change v1.13, CC BY 4.0. India Geodata applied
+    a 30% baseline canopy threshold and calculated district areas. DataMeet Maps,
+    2011 Census districts (CC BY 2.5 India) and India SOI outline (CC BY 4.0).
+  coverage:
+    spatial: India, 639 of 640 Census 2011 districts with land observations
+    temporal: 2000 baseline, annual loss from 2001 to 2025
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  files:
+  - name: annual-loss.csv
+    format: CSV
+    size: 247 KB
+    storage: release
+    description: Hectares lost by district and year, with blanks for Lakshadweep
+    size_bytes: 246842
+    sha256: ec40906f4c07e4647ad3359eff0ead169b69292198d84b84f65ab0f2e27070b3
+    row_count: 16000
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-tree-cover-loss-2001-2025/annual-loss.csv
+  - name: district-tree-cover.csv
+    format: CSV
+    size: 44 KB
+    storage: release
+    description: Land area, baseline canopy area and cumulative loss
+    size_bytes: 43818
+    sha256: 3ed95d0db4434108b4207dcc79ed93b051012c38b39847f01f127faec6fa5e04
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-tree-cover-loss-2001-2025/district-tree-cover.csv
+  - name: district-tree-cover.gpkg
+    format: GeoPackage
+    size: 10.8 MB
+    storage: release
+    description: District map with coverage and cumulative loss
+    size_bytes: 10825728
+    sha256: d63835b2c888676f28cc9dbb7b6fefe705bdae6350ce5d9b1f69a1f43d509e43
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-tree-cover-loss-2001-2025/district-tree-cover.gpkg
+  - name: source-tiles.csv
+    format: CSV
+    size: 7 KB
+    storage: release
+    description: Loss year, canopy and land mask tile URLs and checksums
+    size_bytes: 6732
+    sha256: 66d2f9535ddcd09bce1582618f84eb692c01a4df67fb36cac44a70316350366b
+    row_count: 33
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-tree-cover-loss-2001-2025/source-tiles.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-tree-cover-loss-2001-2025
 - name: env-tsunami-observations
   title: Historical Tsunami Observations
   description: Historical reports of water height and inland flooding in India. Of
