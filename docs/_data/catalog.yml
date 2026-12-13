@@ -2261,6 +2261,110 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/coastal/NCSCM_Goa_CRZ_Map.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/environment/coastal
+- name: env-cyclones
+  title: Cyclone Tracks and District Intersections
+  description: Follow 275 North Indian Ocean storm systems that intersect India, including
+    depressions. Download position records, tracks and Census 2011 district intersections.
+    Crossings do not measure damage or landfall.
+  category: environment
+  level: national
+  formats:
+  - CSV
+  - GeoPackage
+  - GeoJSON ZIP
+  - CSV gzip
+  license_id: Public domain / attribution
+  storage: release
+  release_tag: ibtracs-india-1980-2025
+  url: data/environment/cyclones
+  guide_url: /cyclones/
+  guide_label: Explore storm tracks
+  sources:
+  - name: International Best Track Archive for Climate Stewardship v04r01
+    url: https://www.ncei.noaa.gov/products/international-best-track-archive
+    authority: NOAA NCEI
+  - name: Census districts and SOI outline
+    url: https://github.com/datameet/maps
+    authority: DataMeet
+  citation: Gahtan et al. (2024), IBTrACS v04r01. NOAA NCEI, doi:10.25921/82ty-9e16.
+    North Indian Ocean subset accessed 13 December 2026. DataMeet Maps.
+  coverage:
+    spatial: North Indian Ocean main tracks intersecting the India outline
+    temporal: 1980–2025 seasons
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://www.noaa.gov/office-education/outreach-communication/faq
+  files:
+  - name: storm-summary.csv
+    format: CSV
+    size: 24 KB
+    storage: release
+    description: One row per system
+    size_bytes: 24238
+    sha256: 9e4f0458aaa5de9d55eb451a4fcb054484f5c894a30300ab45067ed8ce959bd9
+    row_count: 275
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ibtracs-india-1980-2025/storm-summary.csv
+  - name: district-intersections.csv
+    format: CSV
+    size: 98 KB
+    storage: release
+    description: Storm and district pairs
+    size_bytes: 100497
+    sha256: 899159507237a7442779bc23a46ce3a7190c1ed4e31f0f21f54c266fdc11d42d
+    row_count: 2581
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ibtracs-india-1980-2025/district-intersections.csv
+  - name: observations.csv
+    format: CSV
+    size: 1.1 MB
+    storage: release
+    description: All recorded positions
+    size_bytes: 1136039
+    sha256: 123374c78e43b03f9875afc7bba98932cfb9cf81da1d50ef7e2c94476a149603
+    row_count: 10099
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ibtracs-india-1980-2025/observations.csv
+  - name: observations.gpkg
+    format: GeoPackage
+    size: 2.0 MB
+    storage: release
+    description: Point layer
+    size_bytes: 2113536
+    sha256: 4ed717aa6ce413a870c204a301f49f7b6d6a135dd0920aa86967393ea63fbad5
+    row_count: 10099
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ibtracs-india-1980-2025/observations.gpkg
+  - name: tracks.gpkg
+    format: GeoPackage
+    size: 328 KB
+    storage: release
+    description: Track lines for GIS
+    size_bytes: 335872
+    sha256: 62ed13adf934800ae83532759b583847112501b4cbc5ed4925af57693d28f6c7
+    row_count: 273
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ibtracs-india-1980-2025/tracks.gpkg
+  - name: tracks.geojson.zip
+    format: GeoJSON ZIP
+    size: 41 KB
+    storage: release
+    description: Track lines for web maps
+    size_bytes: 42146
+    sha256: 7670fa2eb8bdcd45e1d9389ee68f483e091fd3320ecabbe781a06eb291d2eb88
+    row_count: 273
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ibtracs-india-1980-2025/tracks.geojson.zip
+  - name: ibtracs-ni-source.csv.gz
+    format: CSV gzip
+    size: 1.6 MB
+    storage: release
+    description: Original basin archive, all years
+    size_bytes: 1678084
+    sha256: f87e70139b468f8755bcf03380ca62d3f513e40b743ebb6a90b75e4b9995300e
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ibtracs-india-1980-2025/ibtracs-ni-source.csv.gz
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/ibtracs-india-1980-2025
 - name: env-dem
   title: Digital Elevation Model (ALOS AW3D30)
   description: 30-meter resolution digital elevation model covering India from JAXA's

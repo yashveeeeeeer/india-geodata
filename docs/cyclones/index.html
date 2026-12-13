@@ -1,0 +1,30 @@
+---
+layout: default
+title: Cyclone tracks in India, 1980–2025
+description: Explore North Indian Ocean storms that crossed India's mapped outline. Download tracks, positions and district intersections.
+permalink: /cyclones/
+---
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/data-explorers.css">
+{% assign dataset = site.data.catalog | where: "name", "env-cyclones" | first %}
+<div class="container explorer">
+  <a class="return" href="{{ site.baseurl }}/#env-cyclones">← Environment</a>
+  <h1>Cyclone tracks in India</h1>
+  <p class="lede">Explore 275 storm systems from 1980 to 2025, including weaker depressions. Each path joins successive positions in NOAA’s North Indian Ocean archive.</p>
+  <div class="atlas">
+    <div>
+      <svg id="storm-map" viewBox="0 0 620 500" role="img" aria-label="India and selected storm paths"></svg>
+      <p class="key"><span>Selected path</span> <span>Other paths</span> <span>First position</span></p>
+    </div>
+    <section class="controls" aria-label="Storm selection">
+      <label>Season<select id="season"><option value="">All seasons</option></select></label>
+      <label>Storm or depression<select id="storm"><option value="">All systems</option></select></label>
+      <div id="storm-info" aria-live="polite">Loading the tracks…</div>
+    </section>
+  </div>
+  <p class="note">A crossing means the recorded centre or a connecting segment intersected the outline. Districts refer to the 2011 Census. These intersections do not establish landfall, damage or the extent of wind and rain.</p>
+  <h2>Download the data</h2>
+  <p>Nine systems cross only between recorded positions. Two others have a single distinct position and appear only as points on the map. All 275 are in the summary and observation files.</p>
+  {% include extract-files.html %}
+  <p class="note"><a href="https://www.ncei.noaa.gov/products/international-best-track-archive">NOAA IBTrACS v04r01</a> · <a href="https://github.com/datameet/maps">DataMeet Maps</a> · <a href="{{ dataset.release_url }}">Methods, checksums and credits</a></p>
+</div>
+<script src="{{ site.baseurl }}/assets/js/storm-map.js" defer></script>
