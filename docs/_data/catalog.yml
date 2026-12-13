@@ -2440,6 +2440,65 @@
   external_url: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm
   external_docs: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/aw3d30v3.2_product_e_e1.2.pdf
   files: []
+- name: env-district-terrain
+  title: District Elevation and Slope (SRTM)
+  description: Elevation percentiles in metres and median slope in degrees for 640
+    Census 2011 districts, calculated from the February 2000 SRTM survey. Coverage
+    is partial in Lakshadweep.
+  category: environment
+  level: district
+  formats:
+  - CSV
+  license_id: Multiple
+  storage: release
+  release_tag: srtm-india-district-terrain-2000
+  url: data/environment/district-terrain
+  sources:
+  - name: SRTM Global 1 arc second
+    url: https://portal.opentopography.org/datasetMetadata?otCollectionID=OT.042013.4326.1
+    authority: NASA via OpenTopography
+  - name: SRTM GL1 tile index
+    url: https://opentopography.s3.sdsc.edu/raster/SRTM_GL1/SRTM_GL1_srtm.vrt
+    authority: OpenTopography
+  - name: Census 2011 district boundaries
+    url: https://github.com/datameet/maps/tree/master/Districts
+    authority: DataMeet
+  - name: India country outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: DataMeet
+  citation: NASA JPL. Shuttle Radar Topography Mission Global 1 arc second, SRTMGL1
+    v003. NASA LP DAAC via OpenTopography. DataMeet Maps, Census 2011 districts and
+    India SOI outline.
+  terms_summary: NASA SRTM via OpenTopography. DataMeet Census 2011 district boundaries
+    under CC BY 2.5 India and country outline under CC BY 4.0.
+  coverage:
+    spatial: India, 640 Census 2011 districts. Partial coverage in Lakshadweep.
+    temporal: 11–22 February 2000
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://forum.earthdata.nasa.gov/viewtopic.php?t=6891
+  files:
+  - name: district-terrain.csv
+    format: CSV
+    size: 42 KB
+    storage: release
+    description: Elevation, slope and sample counts by Census district
+    size_bytes: 41797
+    sha256: d93829d57bd63dc779393d315633030b007b50835a3b6dc1171ed8aae4d07ca2
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/srtm-india-district-terrain-2000/district-terrain.csv
+  - name: srtm-tiles.csv
+    format: CSV
+    size: 61 KB
+    storage: release
+    description: Tile availability, source URLs and SHA-256 checksums
+    size_bytes: 60679
+    sha256: 11511e46910c7325ef26bf20f29e48f6ce965a0009fc7aeff904e03b82248a60
+    row_count: 394
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/srtm-india-district-terrain-2000/srtm-tiles.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/srtm-india-district-terrain-2000
 - name: env-earthquake-impacts
   title: Significant Earthquakes and Reported Impacts (NOAA)
   description: Historical accounts of 102 India-tagged earthquakes, with deaths, injuries,

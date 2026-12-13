@@ -1,0 +1,90 @@
+{
+  "name": "env-district-terrain",
+  "category": "environment",
+  "title": "District Elevation and Slope (SRTM)",
+  "level": "district",
+  "description": "Elevation percentiles in metres and median slope in degrees for 640 Census 2011 districts, calculated from the February 2000 SRTM survey. Coverage is partial in Lakshadweep.",
+  "coverage": {
+    "spatial": "India, 640 Census 2011 districts. Partial coverage in Lakshadweep.",
+    "temporal": "11–22 February 2000"
+  },
+  "license": {
+    "id": "Multiple",
+    "name": "NASA Earthdata and DataMeet attribution terms",
+    "url": "https://forum.earthdata.nasa.gov/viewtopic.php?t=6891"
+  },
+  "terms_summary": "NASA SRTM via OpenTopography. DataMeet Census 2011 district boundaries under CC BY 2.5 India and country outline under CC BY 4.0.",
+  "citation": "NASA JPL. Shuttle Radar Topography Mission Global 1 arc second, SRTMGL1 v003. NASA LP DAAC via OpenTopography. DataMeet Maps, Census 2011 districts and India SOI outline.",
+  "sources": [
+    {
+      "name": "SRTM Global 1 arc second",
+      "url": "https://portal.opentopography.org/datasetMetadata?otCollectionID=OT.042013.4326.1",
+      "authority": "NASA via OpenTopography"
+    },
+    {
+      "name": "SRTM GL1 tile index",
+      "url": "https://opentopography.s3.sdsc.edu/raster/SRTM_GL1/SRTM_GL1_srtm.vrt",
+      "authority": "OpenTopography"
+    },
+    {
+      "name": "Census 2011 district boundaries",
+      "url": "https://github.com/datameet/maps/tree/master/Districts",
+      "authority": "DataMeet"
+    },
+    {
+      "name": "India country outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "DataMeet"
+    }
+  ],
+  "storage": {
+    "repo_files": false,
+    "release_tag": "srtm-india-district-terrain-2000"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "District tables, source grids in EPSG:4326",
+  "files": [
+    {
+      "filename": "district-terrain.csv",
+      "format": "CSV",
+      "size_bytes": 41797,
+      "size": "42 KB",
+      "description": "Elevation, slope and sample counts by Census district",
+      "storage": "release",
+      "release_tag": "srtm-india-district-terrain-2000",
+      "sha256": "d93829d57bd63dc779393d315633030b007b50835a3b6dc1171ed8aae4d07ca2",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "srtm-tiles.csv",
+      "format": "CSV",
+      "size_bytes": 60679,
+      "size": "61 KB",
+      "description": "Tile availability, source URLs and SHA-256 checksums",
+      "storage": "release",
+      "release_tag": "srtm-india-district-terrain-2000",
+      "sha256": "11511e46910c7325ef26bf20f29e48f6ce965a0009fc7aeff904e03b82248a60",
+      "derived": true,
+      "row_count": 394
+    }
+  ],
+  "formats": [
+    "CSV"
+  ],
+  "validation": {
+    "districts": 640,
+    "tiles": 391,
+    "absent": [
+      "N11E071",
+      "N11E074",
+      "N12E071"
+    ],
+    "elevation_districts": 640,
+    "slope_districts": 640,
+    "posts": 3654661683,
+    "elevations": 3654313107,
+    "slopes": 3654313107
+  }
+}
