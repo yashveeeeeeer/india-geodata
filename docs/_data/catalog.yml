@@ -2669,6 +2669,116 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/climate-trace-india-2026-09/area-estimates.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/climate-trace-india-2026-09
+- name: env-firms
+  title: Active Fires and Thermal Anomalies (VIIRS)
+  description: NASA FIRMS satellite detections and monthly counts by Census district.
+    A separate seven-day extract covers NOAA-20 and NOAA-21. One fire can produce
+    multiple detections.
+  category: environment
+  level: national
+  formats:
+  - CSV
+  - GeoParquet ZIP
+  - GeoPackage
+  - CSV ZIP
+  license_id: Public domain / attribution
+  storage: release
+  release_tag: firms-india-2026-12-12
+  url: data/environment/firms
+  sources:
+  - name: FIRMS annual country files
+    url: https://firms.modaps.eosdis.nasa.gov/country/
+    authority: NASA
+  - name: FIRMS current observations
+    url: https://firms.modaps.eosdis.nasa.gov/active_fire/
+    authority: NASA
+  - name: South Asia VIIRS feeds
+    url: https://data.humdata.org/dataset/nasa-firms-active-fire-south-asia-viirs
+    authority: Humanitarian Data Exchange
+  - name: India outline and Census 2011 districts
+    url: https://github.com/datameet/maps
+    authority: DataMeet
+  citation: NASA FIRMS, VIIRS Collection 2, Suomi NPP country archive and NOAA-20
+    and NOAA-21 South Asia feeds. Accessed 13 December 2026. DataMeet Maps.
+  terms_summary: Credit NASA FIRMS and DataMeet. Archive and near-real-time products
+    differ in processing and satellite coverage.
+  coverage:
+    spatial: India, points within the DataMeet SOI outline
+    temporal: 20 January 2012 to 31 December 2025 and 6–12 December 2026
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://data.humdata.org/dataset/nasa-firms-active-fire-south-asia-viirs
+  files:
+  - name: district-month.csv
+    format: CSV
+    size: 4.0 MB
+    storage: release
+    description: Monthly district counts by detection type
+    size_bytes: 3964277
+    sha256: c9b03ba08329cba4ed2e772560ef3f6c7363d5c099c82d30de741bcf91b47403
+    row_count: 90411
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/district-month.csv
+  - name: viirs-snpp-2012-2025.zip
+    format: GeoParquet ZIP
+    size: 310.4 MB
+    storage: release
+    description: Annual Suomi NPP points
+    size_bytes: 310368895
+    sha256: 9e330939fc9d694d033f2d82a5d965c7e357543cae345ad0b6a784fadb412e26
+    row_count: 8198335
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/viirs-snpp-2012-2025.zip
+  - name: archive-coverage.csv
+    format: CSV
+    size: 1 KB
+    storage: release
+    description: Archive dates and counts
+    size_bytes: 735
+    sha256: edc230cd6f0da82a8b6d4a428d3c944eb87145e9f61e2933be278488ad116eae
+    row_count: 14
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/archive-coverage.csv
+  - name: viirs-2026-12-06-to-12.csv
+    format: CSV
+    size: 2.9 MB
+    storage: release
+    description: NOAA-20 and NOAA-21 detections
+    size_bytes: 2919095
+    sha256: 98f4869f4fdd0b13c097e8a9a58029a27fff6d1cbe68c3792da9af721c73fe7e
+    row_count: 20178
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/viirs-2026-12-06-to-12.csv
+  - name: viirs-2026-12-06-to-12.gpkg
+    format: GeoPackage
+    size: 5.1 MB
+    storage: release
+    description: NOAA-20 and NOAA-21 points
+    size_bytes: 5115904
+    sha256: 848cc26a8877a0f433b0bf088a169d238fe814132cdc04c03c06580aec83b09d
+    row_count: 20178
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/viirs-2026-12-06-to-12.gpkg
+  - name: district-day-2026-12-06-to-12.csv
+    format: CSV
+    size: 153 KB
+    storage: release
+    description: Daily counts by satellite and district
+    size_bytes: 153494
+    sha256: d93b4c2c775388193ca3155f1573aef639a2543e49619ee8711fe89712d08a0e
+    row_count: 3206
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/district-day-2026-12-06-to-12.csv
+  - name: firms-source-csv.zip
+    format: CSV ZIP
+    size: 171.3 MB
+    storage: release
+    description: Original country files and South Asia feeds
+    size_bytes: 171294716
+    sha256: 2f18b97b52ebf907d442fc371f19064b2bbe04ac6ff7408d0c625d44869e3e59
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/firms-source-csv.zip
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/firms-india-2026-12-12
 - name: env-flood-atlas
   title: India Flood Atlas
   description: District-wise, state-wise, and sub-basin-wise annual flood area, flood
