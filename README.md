@@ -19,6 +19,10 @@ gh release download admin/states \
   --dir downloads/states
 ```
 
+### With an AI coding agent
+
+[`skills/india-geodata-finder`](skills/india-geodata-finder/SKILL.md) is a skill for Claude Code and Codex. It searches this catalog and helps the agent choose the boundary edition that fits your data. To install it, copy the folder into `~/.claude/skills/` or `~/.codex/skills/`.
+
 ## Available data
 
 | Theme | Includes |
