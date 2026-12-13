@@ -4909,6 +4909,103 @@
   external_url: https://github.com/yashveeeeeeer/indian_communications/releases
   external_docs: https://github.com/yashveeeeeeer/indian_communications/blob/main/README.md
   files: []
+- name: infra-ferry-terminals
+  title: Ferry Terminals and Port Facilities (OSM)
+  description: 681 ferry terminals and 91 other port and harbour features from OpenStreetMap.
+    The files preserve mapped points and polygons, including features along the coast.
+  category: infrastructure
+  level: facility
+  formats:
+  - GeoPackage
+  - GeoJSON ZIP
+  - CSV
+  - ZIP
+  license_id: ODbL 1.0
+  storage: release
+  release_tag: india-ferry-terminals-2026-10
+  url: data/infrastructure/ferry-terminals
+  sources:
+  - name: India Sea Ports
+    url: https://data.humdata.org/dataset/hotosm_ind_sea_ports
+    authority: Humanitarian OpenStreetMap Team via HDX
+  - name: Copyright and licence
+    url: https://www.openstreetmap.org/copyright
+    authority: OpenStreetMap
+  - name: India SOI outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: DataMeet
+  citation: © OpenStreetMap contributors. Humanitarian OpenStreetMap Team, India Sea
+    Ports extract via HDX, October 2026. DataMeet Maps, India SOI outline.
+  terms_summary: © OpenStreetMap contributors. Derived databases under ODbL 1.0. India
+    Geodata separated terminals from the remaining features and flagged intersections
+    with the DataMeet outline (CC BY 4.0).
+  coverage:
+    spatial: India extract, including coastal features
+    temporal: 9 October 2026
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://opendatacommons.org/licenses/odbl/1-0/
+  files:
+  - name: ferry-terminals.gpkg
+    format: GeoPackage
+    size: 315 KB
+    storage: release
+    description: Ferry terminal points and polygons
+    size_bytes: 315392
+    sha256: deb7dcdf2185c7a7ebc976b5f06ca2eba465ce7d3ad9b418b4f8be019d68e2f3
+    row_count: 681
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-ferry-terminals-2026-10/ferry-terminals.gpkg
+  - name: ferry-terminals.geojson.zip
+    format: GeoJSON ZIP
+    size: 33 KB
+    storage: release
+    description: Ferry terminal features
+    size_bytes: 33182
+    sha256: b4566c7e72a90f58fed7324070271ebb7860442f7970fd06de72599da6861ba1
+    row_count: 681
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-ferry-terminals-2026-10/ferry-terminals.geojson.zip
+  - name: other-port-features.gpkg
+    format: GeoPackage
+    size: 205 KB
+    storage: release
+    description: Other port and harbour features
+    size_bytes: 204800
+    sha256: 7094373a78b55d5585ca6898797a021f08a95ca9f153af2de5d7838316ced927
+    row_count: 91
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-ferry-terminals-2026-10/other-port-features.gpkg
+  - name: other-port-features.geojson.zip
+    format: GeoJSON ZIP
+    size: 33 KB
+    storage: release
+    description: Other features in the extract
+    size_bytes: 32926
+    sha256: ac608b54a7f5e3f1c791bdcfd4ed8470728aa3192665d3a9d6475164eb10211a
+    row_count: 91
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-ferry-terminals-2026-10/other-port-features.geojson.zip
+  - name: feature-index.csv
+    format: CSV
+    size: 155 KB
+    storage: release
+    description: Attributes, geometry types and outline flags
+    size_bytes: 155221
+    sha256: 7eef3743eaf448aa9ea825e8e83b5cc7badf679edba6ba86f431d72eecae659a
+    row_count: 772
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-ferry-terminals-2026-10/feature-index.csv
+  - name: hotosm_ind_sea_ports_osm_gpkg.zip
+    format: ZIP
+    size: 124 KB
+    storage: release
+    description: Original HOT export with configuration and notes
+    size_bytes: 123546
+    sha256: f71d548b1a340242a0a75719354541cba80b5ea5881ffd7b3fa13be956bbdac2
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-ferry-terminals-2026-10/hotosm_ind_sea_ports_osm_gpkg.zip
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-ferry-terminals-2026-10
 - name: infra-inland-waterways
   title: Inland Waterways
   description: Inland waterway routes, navigation canals, facilities (terminals, jetties,
