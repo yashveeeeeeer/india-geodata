@@ -5951,6 +5951,74 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/railways/SOI_Railway_Tracks.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/railways
+- name: infra-road-surfaces
+  title: Road Surfaces (HeiGIT)
+  description: Paved and unpaved classifications for 1,248,615 road features from
+    OpenStreetMap tags and Mapillary imagery. Coverage tables include 11,978,894 features
+    without a classification.
+  category: infrastructure
+  level: road feature
+  formats:
+  - GeoParquet
+  - CSV
+  license_id: ODbL 1.0
+  storage: release
+  release_tag: heigit-india-road-surfaces-2024
+  url: data/infrastructure/road-surfaces
+  sources:
+  - name: India Road Surface Data
+    url: https://data.humdata.org/dataset/india-road-surface-data
+    authority: HeiGIT via HDX
+  - name: Source GeoPackage (6.07 GB)
+    url: https://downloads.ohsome.org/hdx/mapillary_road_surface/heigit_ind_roadsurface_lines.gpkg
+    authority: HeiGIT
+  - name: OpenStreetMap copyright
+    url: https://www.openstreetmap.org/copyright
+    authority: OpenStreetMap contributors
+  citation: Heidelberg Institute for Geoinformation Technology. India Road Surface
+    Data, November 2024. © OpenStreetMap contributors. Predictions based on Mapillary
+    imagery.
+  terms_summary: HeiGIT and © OpenStreetMap contributors, ODbL 1.0. India Geodata
+    derived an OSM-first classification and grouped coverage counts. The provider’s
+    fields remain available for comparison.
+  coverage:
+    spatial: India extract, partial surface coverage
+    temporal: 7 November 2024
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://opendatacommons.org/licenses/odbl/1-0/
+  files:
+  - name: classified-roads.parquet
+    format: GeoParquet
+    size: 284.7 MB
+    storage: release
+    description: Classified lines, original surface fields and an OSM-first class
+    size_bytes: 284723185
+    sha256: 0f840aaaf81a02586b76ff13bfe1e5cc7aa12ebff9e7e73c5875b08d4e5c57c6
+    row_count: 1248615
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-road-surfaces-2024/classified-roads.parquet
+  - name: road-surface-summary.csv
+    format: CSV
+    size: 1 KB
+    storage: release
+    description: Coverage by surface and evidence source
+    size_bytes: 316
+    sha256: b7f7bc24d3482e17f9e9fd33532c754b2aac3297b76d5f7f2e06750c7e3fd515
+    row_count: 5
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-road-surfaces-2024/road-surface-summary.csv
+  - name: coverage-by-highway.csv
+    format: CSV
+    size: 7 KB
+    storage: release
+    description: Coverage by OSM highway tag, surface and evidence
+    size_bytes: 6758
+    sha256: 421ed550826bafa397b2c035592a3a690c15850977b93ad05b4777fc7c8e8cbd
+    row_count: 151
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-road-surfaces-2024/coverage-by-highway.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/heigit-india-road-surfaces-2024
 - name: infra-rural-roads
   title: Rural Roads (PMGSY)
   description: "PMGSY road networks for 24 states and union territories. Separate block boundaries, facilities, habitations and road proposals cover 29 states and union territories. Choose a layer to see its coverage."
