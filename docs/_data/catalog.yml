@@ -1057,6 +1057,82 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/census/historical/snapshot-inspection.json
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/census/historical
+- name: population-age-sex
+  title: Population by Age and Sex (WorldPop)
+  description: WorldPop estimates for 2025 by age and sex in 640 Census 2011 districts.
+    The district map groups ages into 0–4, 5–14, 15–64 and 65+. The detailed table
+    retains all 20 age groups.
+  category: census
+  level: district
+  formats:
+  - CSV
+  - GeoPackage
+  license_id: CC BY
+  storage: release
+  release_tag: worldpop-india-age-sex-2025
+  url: data/census/age-sex
+  sources:
+  - name: India age and sex grids, 2025
+    url: https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/IND/v1/1km_ua/constrained/
+    authority: WorldPop, University of Southampton
+  - name: Age and gender structures for India
+    url: https://data.humdata.org/dataset/worldpop-age-and-gender-structures-2015-2030-ind
+    authority: WorldPop via HDX
+  - name: Census 2011 district boundaries
+    url: https://github.com/datameet/maps/tree/master/Districts
+    authority: DataMeet
+  citation: WorldPop, University of Southampton. India age and sex structures, 2025,
+    R2025A v1, constrained 1 km, UN-adjusted. DataMeet Maps, Census 2011 districts.
+  terms_summary: WorldPop grids under CC BY. District estimates calculated using DataMeet
+    boundaries (CC BY 2.5 India).
+  coverage:
+    spatial: India, 640 Census 2011 districts
+    temporal: '2025'
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://opendefinition.org/licenses/cc-by/
+  files:
+  - name: district-population-2025.csv
+    format: CSV
+    size: 75 KB
+    storage: release
+    description: District totals by sex and four broad age groups
+    size_bytes: 74912
+    sha256: dc1aa9b30c3a644b20589810e117531cce9e5514ceceb73848da8db94b2f524d
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-age-sex-2025/district-population-2025.csv
+  - name: district-population-2025.gpkg
+    format: GeoPackage
+    size: 10.8 MB
+    storage: release
+    description: Census 2011 districts with 2025 estimates
+    size_bytes: 10846208
+    sha256: 30a4f373a80e4af5652c71d3506fe9255ce5f2a3835353ce28f9023bd695f497
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-age-sex-2025/district-population-2025.gpkg
+  - name: district-age-sex-2025.csv
+    format: CSV
+    size: 828 KB
+    storage: release
+    description: Female, male and combined estimates for each age group
+    size_bytes: 828090
+    sha256: 9c82cbe460cae086a5ad8c2f74cbb075c179e07d52e12fc4fe0fc188b243c562
+    row_count: 12800
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-age-sex-2025/district-age-sex-2025.csv
+  - name: worldpop-grids.csv
+    format: CSV
+    size: 16 KB
+    storage: release
+    description: Source grid URLs, file sizes and SHA-256 checksums
+    size_bytes: 15854
+    sha256: ed8fed7b562a710cc857c9649bf96a12a85853f48a58274c55a19a2daa3471f4
+    row_count: 60
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-age-sex-2025/worldpop-grids.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/worldpop-india-age-sex-2025
 - name: education-access
   title: Road Distance to Schools
   description: Estimated population within 5 to 50 km of a school by road, with separate
