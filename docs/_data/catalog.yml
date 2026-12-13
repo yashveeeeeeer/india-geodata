@@ -4486,6 +4486,81 @@
   external_url: https://www.devdatalab.org/shrug_download/
   external_docs: https://docs.devdatalab.org/
   files: []
+- name: health-births-pregnancies
+  title: Births and Pregnancies (WorldPop)
+  description: Estimated live births and pregnancies in 2015 for 640 Census districts.
+    Includes WorldPop’s original 1 km grids and district totals.
+  category: healthcare
+  level: district and grid
+  formats:
+  - CSV
+  - GeoPackage
+  - 7z
+  license_id: CC BY 4.0
+  storage: release
+  release_tag: worldpop-india-births-pregnancies-2015
+  url: data/healthcare/births-pregnancies
+  sources:
+  - name: India 1 km Births v2
+    url: https://data.humdata.org/dataset/worldpop-births-for-india
+    authority: WorldPop via HDX
+  - name: India 1 km Pregnancies v2
+    url: https://data.humdata.org/dataset/worldpop-pregnancies-for-india
+    authority: WorldPop via HDX
+  - name: Census 2011 district boundaries
+    url: https://github.com/datameet/maps/tree/master/Districts
+    authority: DataMeet
+  citation: WorldPop (2018). India 1km Births v2, doi:10.5258/SOTON/WP00554, and India
+    1km Pregnancies v2, doi:10.5258/SOTON/WP00605. University of Southampton. DataMeet
+    Maps, Census 2011 districts.
+  terms_summary: WorldPop, University of Southampton, CC BY 4.0. District sums calculated
+    with DataMeet Maps Census 2011 districts (CC BY 2.5 India).
+  coverage:
+    spatial: India, 640 Census 2011 districts
+    temporal: 2015 estimates, published April 2018
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  files:
+  - name: district-estimates-2015.csv
+    format: CSV
+    size: 38 KB
+    storage: release
+    description: Estimated counts and valid cells by Census district
+    size_bytes: 38089
+    sha256: 9b9ca6b0ac7dc1002db97bda16f99ecc04501974e135cb2ccb120eead7265302
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-births-pregnancies-2015/district-estimates-2015.csv
+  - name: district-estimates-2015.gpkg
+    format: GeoPackage
+    size: 10.8 MB
+    storage: release
+    description: Districts with 2015 estimates
+    size_bytes: 10821632
+    sha256: 75d82a160ca54fbb87e8975d40bbe5f01c60276d71e287e53278d5166b367cb4
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-births-pregnancies-2015/district-estimates-2015.gpkg
+  - name: India_1km_Births.7z
+    format: 7z
+    size: 14.2 MB
+    storage: release
+    description: Original births grid with documentation
+    size_bytes: 14234416
+    sha256: 936f06bd28d8a03b88e9bfc7940af1af15f61ebef289b2ee95b0a0e4498c5510
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-births-pregnancies-2015/India_1km_Births.7z
+  - name: India_1km_Pregnancies.7z
+    format: 7z
+    size: 14.2 MB
+    storage: release
+    description: Original pregnancies grid with documentation
+    size_bytes: 14239945
+    sha256: 5cadf542f59579fd0d712c07351d3271e17e5505e45aa4d6168be2a71358a431
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-births-pregnancies-2015/India_1km_Pregnancies.7z
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/worldpop-india-births-pregnancies-2015
 - name: healthcare-access
   title: Travel Time to Hospitals and Primary Care
   description: Estimated population within 10 to 120 minutes by road of a hospital

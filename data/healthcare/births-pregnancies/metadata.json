@@ -1,0 +1,102 @@
+{
+  "name": "health-births-pregnancies",
+  "category": "healthcare",
+  "title": "Births and Pregnancies (WorldPop)",
+  "level": "district and grid",
+  "description": "Estimated live births and pregnancies in 2015 for 640 Census districts. Includes WorldPop’s original 1 km grids and district totals.",
+  "coverage": {
+    "spatial": "India, 640 Census 2011 districts",
+    "temporal": "2015 estimates, published April 2018"
+  },
+  "license": {
+    "id": "CC BY 4.0",
+    "name": "Creative Commons Attribution 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "terms_summary": "WorldPop, University of Southampton, CC BY 4.0. District sums calculated with DataMeet Maps Census 2011 districts (CC BY 2.5 India).",
+  "citation": "WorldPop (2018). India 1km Births v2, doi:10.5258/SOTON/WP00554, and India 1km Pregnancies v2, doi:10.5258/SOTON/WP00605. University of Southampton. DataMeet Maps, Census 2011 districts.",
+  "sources": [
+    {
+      "name": "India 1 km Births v2",
+      "url": "https://data.humdata.org/dataset/worldpop-births-for-india",
+      "authority": "WorldPop via HDX"
+    },
+    {
+      "name": "India 1 km Pregnancies v2",
+      "url": "https://data.humdata.org/dataset/worldpop-pregnancies-for-india",
+      "authority": "WorldPop via HDX"
+    },
+    {
+      "name": "Census 2011 district boundaries",
+      "url": "https://github.com/datameet/maps/tree/master/Districts",
+      "authority": "DataMeet"
+    }
+  ],
+  "storage": {
+    "repo_files": false,
+    "release_tag": "worldpop-india-births-pregnancies-2015"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "district-estimates-2015.csv",
+      "format": "CSV",
+      "size_bytes": 38089,
+      "size": "38 KB",
+      "description": "Estimated counts and valid cells by Census district",
+      "storage": "release",
+      "release_tag": "worldpop-india-births-pregnancies-2015",
+      "sha256": "9b9ca6b0ac7dc1002db97bda16f99ecc04501974e135cb2ccb120eead7265302",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "district-estimates-2015.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 10821632,
+      "size": "10.8 MB",
+      "description": "Districts with 2015 estimates",
+      "storage": "release",
+      "release_tag": "worldpop-india-births-pregnancies-2015",
+      "sha256": "75d82a160ca54fbb87e8975d40bbe5f01c60276d71e287e53278d5166b367cb4",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "India_1km_Births.7z",
+      "format": "7z",
+      "size_bytes": 14234416,
+      "size": "14.2 MB",
+      "description": "Original births grid with documentation",
+      "storage": "release",
+      "release_tag": "worldpop-india-births-pregnancies-2015",
+      "sha256": "936f06bd28d8a03b88e9bfc7940af1af15f61ebef289b2ee95b0a0e4498c5510",
+      "derived": false
+    },
+    {
+      "filename": "India_1km_Pregnancies.7z",
+      "format": "7z",
+      "size_bytes": 14239945,
+      "size": "14.2 MB",
+      "description": "Original pregnancies grid with documentation",
+      "storage": "release",
+      "release_tag": "worldpop-india-births-pregnancies-2015",
+      "sha256": "5cadf542f59579fd0d712c07351d3271e17e5505e45aa4d6168be2a71358a431",
+      "derived": false
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage",
+    "7z"
+  ],
+  "validation": {
+    "districts": 640,
+    "year": 2015,
+    "grids": 2,
+    "min_birth_cells": 13,
+    "min_pregnancy_cells": 13
+  }
+}
