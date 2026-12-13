@@ -1,0 +1,103 @@
+{
+  "name": "urban-built-up-surface",
+  "category": "urban",
+  "title": "Historical Built-up Surface (GHSL)",
+  "level": "district",
+  "description": "Estimated built-up area in 1975, 1990, 2000, 2010 and 2020 for 640 Census districts. The 100 m grids measure the area occupied by buildings within each cell.",
+  "coverage": {
+    "spatial": "India, 640 Census 2011 districts. Partial grid coverage in Lakshadweep.",
+    "temporal": "1975, 1990, 2000, 2010 and 2020"
+  },
+  "license": {
+    "id": "EC reuse",
+    "name": "European Commission reuse policy",
+    "url": "https://commission.europa.eu/legal-notice_en"
+  },
+  "terms_summary": "© European Union, European Commission Joint Research Centre. India Geodata aggregated GHS-BUILT-S R2023A on fixed district boundaries. DataMeet Maps, 2011 Census districts (CC BY 2.5 India) and India SOI outline (CC BY 4.0).",
+  "citation": "Pesaresi, M. and Politis, P. (2023). GHS-BUILT-S R2023A, European Commission Joint Research Centre. DOI 10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA. DataMeet Maps.",
+  "sources": [
+    {
+      "name": "GHS-BUILT-S R2023A",
+      "url": "https://human-settlement.emergency.copernicus.eu/ghs_buS2023.php",
+      "authority": "European Commission Joint Research Centre"
+    },
+    {
+      "name": "Original raster tiles",
+      "url": "https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_BUILT_S_GLOBE_R2023A/",
+      "authority": "European Commission Joint Research Centre"
+    },
+    {
+      "name": "Census 2011 district boundaries",
+      "url": "https://github.com/datameet/maps/tree/master/Districts",
+      "authority": "DataMeet"
+    },
+    {
+      "name": "India SOI outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "DataMeet"
+    }
+  ],
+  "storage": {
+    "repo_files": false,
+    "release_tag": "ghsl-india-built-1975-2020"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "district-built-up.csv",
+      "format": "CSV",
+      "size_bytes": 198600,
+      "size": "199 KB",
+      "description": "Built-up area and grid coverage for each district and year",
+      "storage": "release",
+      "release_tag": "ghsl-india-built-1975-2020",
+      "sha256": "ec7fea803b106c6adf02a1b12f6ad99cadb180d173ec6e1b22d526b0e2b44ce2",
+      "derived": true,
+      "row_count": 3200
+    },
+    {
+      "filename": "district-built-up.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 10846208,
+      "size": "10.8 MB",
+      "description": "Census districts with built-up area for all five years",
+      "storage": "release",
+      "release_tag": "ghsl-india-built-1975-2020",
+      "sha256": "78944b2d9a19316324d830872cfdc836a9b68b4509d9b43f462b6a1b472f8f50",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "source-tiles.csv",
+      "format": "CSV",
+      "size_bytes": 17246,
+      "size": "17 KB",
+      "description": "Grid editions, download links and SHA-256 checksums",
+      "storage": "release",
+      "release_tag": "ghsl-india-built-1975-2020",
+      "sha256": "eb73d9363784f1751259b278354fcfccb6edc9276decda2affd2238a73ce0087",
+      "derived": true,
+      "row_count": 65
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage"
+  ],
+  "validation": {
+    "districts": 640,
+    "years": [
+      1975,
+      1990,
+      2000,
+      2010,
+      2020
+    ],
+    "tiles": 65,
+    "rows": 3200,
+    "no_samples": 0,
+    "incomplete": 5
+  }
+}
