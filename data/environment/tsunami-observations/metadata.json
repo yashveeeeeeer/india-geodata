@@ -1,0 +1,112 @@
+{
+  "name": "env-tsunami-observations",
+  "title": "Historical Tsunami Observations",
+  "description": "Historical reports of water height and inland flooding in India. Of 387 observations linked to 26 events, 376 have coordinates.",
+  "category": "environment",
+  "coverage": {
+    "spatial": "India-tagged observations and associated events worldwide",
+    "temporal": "416–2023, historical reports"
+  },
+  "license": {
+    "id": "NOAA",
+    "name": "NOAA data and attribution policy",
+    "url": "https://www.noaa.gov/office-education/outreach-communication/faq"
+  },
+  "sources": [
+    {
+      "name": "Global Historical Tsunami Database",
+      "url": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.hazards:G02151",
+      "authority": "NOAA NCEI"
+    },
+    {
+      "name": "Measurements and historical uncertainty",
+      "url": "https://www.ncei.noaa.gov/products/natural-hazards/tsunamis-earthquakes-volcanoes/tsunamis/global-historical-data",
+      "authority": "NOAA NCEI"
+    }
+  ],
+  "terms_summary": "Some historical reports are disputed. The files retain NOAA’s event validity and observation flags.",
+  "citation": "National Geophysical Data Center / World Data Service, NCEI/WDS Global Historical Tsunami Database, doi:10.7289/V5PN93H7. India observations accessed 13 December 2026.",
+  "level": "national",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "noaa-india-tsunami-2026-12-13"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "tsunami-observations.csv",
+      "format": "CSV",
+      "size_bytes": 39611,
+      "size": "40 KB",
+      "description": "All India observation records",
+      "storage": "release",
+      "release_tag": "noaa-india-tsunami-2026-12-13",
+      "sha256": "7d89e7948b00cb6a810800bdf7d2aa7287e339da833d38915306aff6922bafc8",
+      "derived": true,
+      "row_count": 387
+    },
+    {
+      "filename": "tsunami-events.csv",
+      "format": "CSV",
+      "size_bytes": 2094,
+      "size": "2 KB",
+      "description": "Linked source events worldwide",
+      "storage": "release",
+      "release_tag": "noaa-india-tsunami-2026-12-13",
+      "sha256": "9fd0c3cdfa742c55644df06b47d491a2ad6842bb4210f40ea8fe58f7c2fcc34b",
+      "derived": true,
+      "row_count": 26
+    },
+    {
+      "filename": "tsunami-observations.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 172032,
+      "size": "172 KB",
+      "description": "Geolocated reports",
+      "storage": "release",
+      "release_tag": "noaa-india-tsunami-2026-12-13",
+      "sha256": "abeada8e10d8fa96e98f4d02112595b89b5433078c977e3c46b7116756fd93e4",
+      "derived": true,
+      "row_count": 376
+    },
+    {
+      "filename": "tsunami-observations.geojson.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 13380,
+      "size": "13 KB",
+      "description": "Geolocated reports",
+      "storage": "release",
+      "release_tag": "noaa-india-tsunami-2026-12-13",
+      "sha256": "e6d83d628f71e1191c64dc1f2c95d7d518aa27457c33305f0ea6d2ae0e5f0249",
+      "derived": true,
+      "row_count": 376
+    },
+    {
+      "filename": "noaa-source-pages.zip",
+      "format": "JSON ZIP",
+      "size_bytes": 173422,
+      "size": "173 KB",
+      "description": "Original India observations and global event pages",
+      "storage": "release",
+      "release_tag": "noaa-india-tsunami-2026-12-13",
+      "sha256": "5e2b29b87ace28e6bbc8e50655862408e060737b1eb406591c0c3bb0b4a0bbec",
+      "derived": false
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage",
+    "GeoJSON ZIP",
+    "JSON ZIP"
+  ],
+  "validation": {
+    "records": 387,
+    "located": 376,
+    "events": 26,
+    "with_height": 288,
+    "with_distance": 226,
+    "located_validity4_flag_n": 344
+  }
+}
