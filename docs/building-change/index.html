@@ -1,0 +1,45 @@
+---
+layout: default
+title: Annual building estimates in India, 2016–2023
+description: Compare building count, area and volume estimates for 640 districts. Get annual district, Assembly and Parliamentary tables and original WorldPop grids.
+permalink: /building-change/
+---
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/data-explorers.css">
+{% assign dataset = site.data.catalog | where: "name", "buildings-temporal" | first %}
+<div class="container explorer">
+  <a class="return" href="{{ site.baseurl }}/#buildings-temporal">← Urban</a>
+  <h1>Annual building estimates in India</h1>
+  <p class="lede">Compare eight years of satellite estimates on fixed 2011 Census district boundaries. WorldPop derived these 100 m grids from Google Open Buildings Temporal using a presence threshold of 0.4.</p>
+  <p id="series-status" role="status">The interactive chart requires JavaScript. All tables and source links are available below.</p>
+  <section class="controls picker" id="district-view" aria-label="District estimates for 2016 to 2023" hidden>
+    <div class="pair">
+      <label>District and state in 2011<select id="district"></select></label>
+      <label>Estimate<select id="measure">
+        <option value="0">Building count</option>
+        <option value="1">Footprint area (m²)</option>
+        <option value="2">Building volume (m³)</option>
+      </select></label>
+    </div>
+    <table class="building-bars">
+      <caption id="series-title" aria-live="polite"></caption>
+      <tbody id="chart"></tbody>
+    </table>
+  </section>
+  <p class="note">A rise or fall can reflect changes in imagery or model accuracy. These estimates cannot establish how many buildings were built or demolished.</p>
+  <h2>Download annual tables</h2>
+  <p>Each CSV has one row per region per year. Match <code>region_id</code> and <code>year</code> with the same boundary edition in the <a href="{{ site.baseurl }}/nightlights/">nightlights data</a>. Blank estimates indicate missing data or a non-territorial seat.</p>
+  {% include extract-files.html %}
+  <p class="note">District boundaries require attribution. Parliamentary data carries share-alike terms. Assembly data is for non-commercial use with attribution and share-alike terms. <a href="{{ dataset.release_url }}">Methods, licences and checksums</a></p>
+  <h2>Original WorldPop grids</h2>
+  <p>Download the source GeoTIFFs for India. Each raw volume unit equals <strong>10 m³</strong>. The chart and CSV tables already use cubic metres.</p>
+  <section class="controls" id="source-view" aria-label="Original raster downloads" hidden>
+    <label>Year<select id="year"></select></label>
+    <ul class="extract-files">
+      <li><a id="raster-count">Building count</a><small></small></li>
+      <li><a id="raster-surface_m2">Footprint area</a><small></small></li>
+      <li><a id="raster-volume_m3">Building volume</a><small></small></li>
+    </ul>
+  </section>
+  <p class="note"><a href="https://data.worldpop.org/repo/prj/Google_OBT_v2_5/v1/T_0_4/IND/">WorldPop v1.0, University of Southampton</a> · <a href="https://sites.research.google/gr/open-buildings/temporal">Google Open Buildings Temporal</a> · <a href="https://github.com/datameet/maps">DataMeet</a> · <a href="https://doi.org/10.4119/unibi/2674065">Raphael Susewind</a>. Contains modified Copernicus Sentinel data 2016–2023.</p>
+</div>
+<script src="{{ site.baseurl }}/assets/js/building-change.js" defer></script>

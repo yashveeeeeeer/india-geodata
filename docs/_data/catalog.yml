@@ -9236,6 +9236,92 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/buildings/microsoft/ms_buildings_india.parquet.meta.json
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/buildings/microsoft
+- name: buildings-temporal
+  title: Annual Building Estimates by District and Constituency
+  description: Compare estimated building counts, footprint area and volume from 2016
+    to 2023. Download annual tables for Census districts and Assembly and Parliamentary
+    constituencies, with matching nightlights IDs. Assembly data is for non-commercial
+    use.
+  category: urban
+  level: district, AC, PC
+  formats:
+  - CSV
+  license_id: Per file · AC non-commercial
+  storage: release
+  release_tag: india-building-change-2016-2023
+  url: data/buildings/temporal
+  guide_url: /building-change/
+  guide_label: Explore a district and get rasters
+  sources:
+  - name: WorldPop Google OBT, version 1.0
+    url: https://doi.org/10.5258/SOTON/WP00850
+    authority: WorldPop, University of Southampton
+  - name: Original gridded data for India
+    url: https://data.worldpop.org/repo/prj/Google_OBT_v2_5/v1/T_0_4/IND/
+    authority: WorldPop
+  - name: Google Open Buildings 2.5D Temporal
+    url: https://sites.research.google/gr/open-buildings/temporal
+    authority: Google Research
+  - name: Building characteristics and unit definitions
+    url: https://gatesopenresearch.org/articles/10-33
+    authority: Priyatikanto et al.
+  - name: Census districts and 2019 Parliamentary constituencies
+    url: https://github.com/datameet/maps
+    authority: DataMeet
+  - name: Assembly constituencies, 2014 reference
+    url: https://doi.org/10.4119/unibi/2674065
+    authority: Raphael Susewind
+  citation: Priyatikanto et al. (2025), WorldPop, University of Southampton, doi:10.5258/SOTON/WP00850.
+    Google Open Buildings 2.5D Temporal. Contains modified Copernicus Sentinel data
+    2016–2023. DataMeet Maps and Raphael Susewind.
+  coverage:
+    spatial: India on fixed 2011 district, 2014 Assembly and 2019 Parliamentary boundaries
+    temporal: 2016–2023, annual
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/buildings/temporal#credits-and-terms
+  files:
+  - name: buildings-district-2016-2023.csv
+    format: CSV
+    size: 650 KB
+    storage: release
+    description: 640 Census districts · 2011 boundaries
+    size_bytes: 665694
+    sha256: f2b4ea37ce1f14a4f9a19f0033b556b29712fd44b39418365d5566b429158105
+    row_count: 5120
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-building-change-2016-2023/buildings-district-2016-2023.csv
+  - name: buildings-pc-2016-2023.csv
+    format: CSV
+    size: 534 KB
+    storage: release
+    description: 543 Parliamentary constituencies · 2019 · share-alike
+    size_bytes: 546978
+    sha256: 432f0dd82b823bfa89cc24a78398cd5165402140855caa79d798f014ffb1b4a2
+    row_count: 4344
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-building-change-2016-2023/buildings-pc-2016-2023.csv
+  - name: buildings-ac-2016-2023.csv
+    format: CSV
+    size: 4.0 MB
+    storage: release
+    description: 4,076 Assembly seats · 2014 · non-commercial, share-alike
+    size_bytes: 4158320
+    sha256: 7346192168debdb169abeba43f9694d754c7ac84d1ccca58f2f01238185cd658
+    row_count: 32608
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-building-change-2016-2023/buildings-ac-2016-2023.csv
+  - name: source-rasters.csv
+    format: CSV
+    size: 4 KB
+    storage: release
+    description: Source GeoTIFF links, units and file sizes
+    size_bytes: 4003
+    sha256: da25567bc4221ee907173983ef9320b4f5c65dc9fccfe236e4dbdf89c56bb237
+    row_count: 24
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-building-change-2016-2023/source-rasters.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-building-change-2016-2023
 - name: buildings-urban
   title: Urban Buildings India
   description: State-wise urban building footprint polygons from AMRUT/Bhuvan, GSDL

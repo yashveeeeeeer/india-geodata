@@ -1,0 +1,154 @@
+{
+  "name": "buildings-temporal",
+  "title": "Annual Building Estimates by District and Constituency",
+  "category": "urban",
+  "description": "Compare estimated building counts, footprint area and volume from 2016 to 2023. Download annual tables for Census districts and Assembly and Parliamentary constituencies, with matching nightlights IDs. Assembly data is for non-commercial use.",
+  "guide_url": "/building-change/",
+  "guide_label": "Explore a district and get rasters",
+  "coverage": {
+    "spatial": "India on fixed 2011 district, 2014 Assembly and 2019 Parliamentary boundaries",
+    "temporal": "2016–2023, annual"
+  },
+  "license": {
+    "id": "Per file · AC non-commercial",
+    "name": "Attribution for districts, share-alike for PC, non-commercial share-alike for AC",
+    "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/buildings/temporal#credits-and-terms"
+  },
+  "sources": [
+    {
+      "name": "WorldPop Google OBT, version 1.0",
+      "url": "https://doi.org/10.5258/SOTON/WP00850",
+      "authority": "WorldPop, University of Southampton"
+    },
+    {
+      "name": "Original gridded data for India",
+      "url": "https://data.worldpop.org/repo/prj/Google_OBT_v2_5/v1/T_0_4/IND/",
+      "authority": "WorldPop"
+    },
+    {
+      "name": "Google Open Buildings 2.5D Temporal",
+      "url": "https://sites.research.google/gr/open-buildings/temporal",
+      "authority": "Google Research"
+    },
+    {
+      "name": "Building characteristics and unit definitions",
+      "url": "https://gatesopenresearch.org/articles/10-33",
+      "authority": "Priyatikanto et al."
+    },
+    {
+      "name": "Census districts and 2019 Parliamentary constituencies",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet"
+    },
+    {
+      "name": "Assembly constituencies, 2014 reference",
+      "url": "https://doi.org/10.4119/unibi/2674065",
+      "authority": "Raphael Susewind"
+    }
+  ],
+  "citation": "Priyatikanto et al. (2025), WorldPop, University of Southampton, doi:10.5258/SOTON/WP00850. Google Open Buildings 2.5D Temporal. Contains modified Copernicus Sentinel data 2016–2023. DataMeet Maps and Raphael Susewind.",
+  "level": "district, AC, PC",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-building-change-2016-2023"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "buildings-district-2016-2023.csv",
+      "format": "CSV",
+      "size_bytes": 665694,
+      "size": "650 KB",
+      "description": "640 Census districts · 2011 boundaries",
+      "storage": "release",
+      "release_tag": "india-building-change-2016-2023",
+      "sha256": "f2b4ea37ce1f14a4f9a19f0033b556b29712fd44b39418365d5566b429158105",
+      "derived": true,
+      "row_count": 5120
+    },
+    {
+      "filename": "buildings-pc-2016-2023.csv",
+      "format": "CSV",
+      "size_bytes": 546978,
+      "size": "534 KB",
+      "description": "543 Parliamentary constituencies · 2019 · share-alike",
+      "storage": "release",
+      "release_tag": "india-building-change-2016-2023",
+      "sha256": "432f0dd82b823bfa89cc24a78398cd5165402140855caa79d798f014ffb1b4a2",
+      "derived": true,
+      "row_count": 4344
+    },
+    {
+      "filename": "buildings-ac-2016-2023.csv",
+      "format": "CSV",
+      "size_bytes": 4158320,
+      "size": "4.0 MB",
+      "description": "4,076 Assembly seats · 2014 · non-commercial, share-alike",
+      "storage": "release",
+      "release_tag": "india-building-change-2016-2023",
+      "sha256": "7346192168debdb169abeba43f9694d754c7ac84d1ccca58f2f01238185cd658",
+      "derived": true,
+      "row_count": 32608
+    },
+    {
+      "filename": "source-rasters.csv",
+      "format": "CSV",
+      "size_bytes": 4003,
+      "size": "4 KB",
+      "description": "Source GeoTIFF links, units and file sizes",
+      "storage": "release",
+      "release_tag": "india-building-change-2016-2023",
+      "sha256": "da25567bc4221ee907173983ef9320b4f5c65dc9fccfe236e4dbdf89c56bb237",
+      "derived": true,
+      "row_count": 24
+    }
+  ],
+  "formats": [
+    "CSV"
+  ],
+  "validation": {
+    "source_multipliers": {
+      "count": 1,
+      "surface_m2": 1,
+      "volume_m3": 10
+    },
+    "district": {
+      "rows": 5120,
+      "status": {
+        "computed": 5120
+      },
+      "missing_by_metric": {
+        "count": 0,
+        "surface_m2": 0,
+        "volume_m3": 0
+      }
+    },
+    "ac": {
+      "rows": 32608,
+      "status": {
+        "computed": 32573,
+        "no_coverage": 22,
+        "excluded_nonterritorial_sangha": 8,
+        "partial_metrics": 5
+      },
+      "missing_by_metric": {
+        "count": 35,
+        "surface_m2": 30,
+        "volume_m3": 30
+      }
+    },
+    "pc": {
+      "rows": 4344,
+      "status": {
+        "computed": 4344
+      },
+      "missing_by_metric": {
+        "count": 0,
+        "surface_m2": 0,
+        "volume_m3": 0
+      }
+    }
+  }
+}

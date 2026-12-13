@@ -27,6 +27,13 @@
 .explorer input[type=checkbox] { display:inline; vertical-align:middle; width:1rem; height:1rem; margin:0 5px 2px 0; }
 .explorer .metric { font-size:1.75rem; letter-spacing:-.03em; color:#163757; margin-right:6px; }
 .explorer .extract-files code { overflow-wrap:anywhere; }
+.building-bars { width:100%; border-spacing:0; font-variant-numeric:tabular-nums; color:#173958; }
+.building-bars th, .building-bars td { padding:4px 0; font-size:.92rem; text-align:right; }
+.building-bars th { text-align:left; width:4ch; }
+.building-bars td:nth-child(2) { width:100%; padding:0 16px; }
+.building-bars span { display:block; border-radius:0 3px 3px 0; background:#147581; height:13px; }
+.building-bars caption { text-align:left; font-size:.95rem; font-weight:600; margin:2px 0 8px; }
+@media (forced-colors:active) { .building-bars span { border-block:6px solid; } }
 @media(max-width:690px) {
   .explorer .pair { grid-template-columns:minmax(0,1fr); }
   .atlas { display:flex; flex-direction:column-reverse; gap:14px; }
