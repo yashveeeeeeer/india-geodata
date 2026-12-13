@@ -1,0 +1,94 @@
+{
+  "license": {
+    "id": "CC BY-SA",
+    "name": "Creative Commons Attribution-ShareAlike",
+    "url": "https://data.humdata.org/dataset/india-accessibility-indicators"
+  },
+  "terms_summary": "HeiGIT models access using OpenStreetMap roads and facilities and WorldPop population estimates. The tables use 2021 geoBoundaries district IDs.",
+  "level": "district",
+  "sources": [
+    {
+      "name": "HeiGIT India accessibility indicators",
+      "url": "https://data.humdata.org/dataset/india-accessibility-indicators",
+      "authority": "Heidelberg Institute for Geoinformation Technology"
+    },
+    {
+      "name": "India district identifiers, 2021",
+      "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson",
+      "authority": "geoBoundaries"
+    }
+  ],
+  "citation": "HeiGIT, India Accessibility Indicators, February 2026. OpenStreetMap contributors, WorldPop and geoBoundaries. District selection and unit conversions by India Geodata.",
+  "name": "healthcare-access",
+  "category": "healthcare",
+  "title": "Travel Time to Hospitals and Primary Care",
+  "coverage": {
+    "spatial": "India, 712 districts for hospitals and 249 for primary care",
+    "temporal": "February 2026 release"
+  },
+  "description": "Estimated population within 10 to 120 minutes by road of a hospital or primary care facility. Coverage varies by service and travel time.",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "heigit-india-access-2026-02"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "Not applicable (tables keyed by shapeID)",
+  "files": [
+    {
+      "filename": "health-district-shares.csv",
+      "format": "CSV",
+      "size_bytes": 85574,
+      "size": "86 KB",
+      "description": "District percentages by travel time",
+      "storage": "release",
+      "release_tag": "heigit-india-access-2026-02",
+      "sha256": "58f03701983e8c930e5d52d5419d9d68723eaa6b7f07ad26218d66b9eb7008b4",
+      "derived": true,
+      "row_count": 714
+    },
+    {
+      "filename": "hospital-access.csv",
+      "format": "CSV",
+      "size_bytes": 1302891,
+      "size": "1.3 MB",
+      "description": "Hospital access by population group",
+      "storage": "release",
+      "release_tag": "heigit-india-access-2026-02",
+      "sha256": "4fe6a68bbdfcb1a2bf3ea3eaeb1d9442f41b9d60f50cde074da78e1a421a506f",
+      "derived": true,
+      "row_count": 7546
+    },
+    {
+      "filename": "primary-access.csv",
+      "format": "CSV",
+      "size_bytes": 299660,
+      "size": "300 KB",
+      "description": "Primary care access by population group",
+      "storage": "release",
+      "release_tag": "heigit-india-access-2026-02",
+      "sha256": "6a0c0a4231fdd26eb798743bf7ba99fc6ffb08a63d9bf6752e4770d7a8dd8390",
+      "derived": true,
+      "row_count": 1739
+    }
+  ],
+  "formats": [
+    "CSV"
+  ],
+  "validation": {
+    "school": {
+      "districts": 722,
+      "records": 7024
+    },
+    "hospital": {
+      "districts": 712,
+      "records": 7546
+    },
+    "primary": {
+      "districts": 249,
+      "records": 1739
+    },
+    "school_summary_rows": 722,
+    "health_summary_rows": 714
+  }
+}
