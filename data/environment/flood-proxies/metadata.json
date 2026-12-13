@@ -1,0 +1,130 @@
+{
+  "name": "env-flood-proxies",
+  "category": "environment",
+  "title": "Satellite Flood Maps (EOS-RS)",
+  "level": "event",
+  "description": "Sentinel-1 maps of likely flooding around Delhi in July 2023 and in Odisha after Cyclone Dana in October 2024. Includes a superseded July 2023 map of northern Haryana for reference.",
+  "coverage": {
+    "spatial": "Parts of Delhi, northern Haryana and Odisha",
+    "temporal": "12 July 2023 and 28 October 2024"
+  },
+  "license": {
+    "id": "CC BY",
+    "name": "Creative Commons Attribution",
+    "url": "https://opendefinition.org/licenses/cc-by/"
+  },
+  "terms_summary": "EOS-RS via HDX (CC BY). Contains modified Copernicus Sentinel data processed by ESA. India Geodata extracted the marked pixels and preserved the original archives.",
+  "citation": "Earth Observatory of Singapore, Remote Sensing Lab (EOS-RS). India Flood Proxy Maps, July 2023 and October 2024. Contains modified Copernicus Sentinel data (2022–2024), processed by ESA. Northern Haryana uses ARIA, developed at NASA JPL, Caltech and adapted by EOS-RS.",
+  "sources": [
+    {
+      "name": "India floods, July 2023",
+      "url": "https://data.humdata.org/dataset/eos-rs-india-floods-jul-2023",
+      "authority": "Earth Observatory of Singapore via HDX"
+    },
+    {
+      "name": "Cyclone Dana, October 2024",
+      "url": "https://data.humdata.org/dataset/eos-rs-india-cyclone-dana-floods-oct-2024",
+      "authority": "Earth Observatory of Singapore via HDX"
+    }
+  ],
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-flood-proxies-2023-2024"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "flood-map-index.csv",
+      "format": "CSV",
+      "size_bytes": 890,
+      "size": "1 KB",
+      "description": "Dates, versions, status, bounds and marked pixel counts",
+      "storage": "release",
+      "release_tag": "india-flood-proxies-2023-2024",
+      "sha256": "a2b9da224229554653a3183b1e329b2e9f73aec254fed43aa61777f27fb76deb",
+      "derived": true,
+      "row_count": 3
+    },
+    {
+      "filename": "delhi-2023-07-12.tif",
+      "format": "GeoTIFF",
+      "size_bytes": 592414,
+      "size": "592 KB",
+      "description": "New Delhi, 12 July 2023, v0.9",
+      "storage": "release",
+      "release_tag": "india-flood-proxies-2023-2024",
+      "sha256": "a5cb37bae9d5b3a7b853fb39904e295efb2d58ae883991ce05eba8714d6d2e72",
+      "derived": true
+    },
+    {
+      "filename": "odisha-dana-2024-10-28.tif",
+      "format": "GeoTIFF",
+      "size_bytes": 784722,
+      "size": "785 KB",
+      "description": "Odisha, 28 October 2024, v0.9",
+      "storage": "release",
+      "release_tag": "india-flood-proxies-2023-2024",
+      "sha256": "99b13711e7e86b4eea24de1879ad6e6ccba03e9128051a2f5a86e3d5e8394256",
+      "derived": true
+    },
+    {
+      "filename": "northern-haryana-2023-07-12-superseded.tif",
+      "format": "GeoTIFF",
+      "size_bytes": 564692,
+      "size": "565 KB",
+      "description": "Archive only. Northern Haryana, 12 July 2023, v0.4, superseded",
+      "storage": "release",
+      "release_tag": "india-flood-proxies-2023-2024",
+      "sha256": "19b9f4cf3a578acf83b6620b1b7bd5ecbda4d68f2d9609a971c11105c67818cd",
+      "derived": true
+    },
+    {
+      "filename": "eos-rs_20230712_fpm_s1_india_newdelhi_floods_v0.9.zip",
+      "format": "ZIP",
+      "size_bytes": 17852824,
+      "size": "17.9 MB",
+      "description": "Original New Delhi map and notes, v0.9",
+      "storage": "release",
+      "release_tag": "india-flood-proxies-2023-2024",
+      "sha256": "51846725a4826e3233b564a86798b7d633fd3661b8643d366603fe77e758470e",
+      "derived": false
+    },
+    {
+      "filename": "eos-rs_20241028_fpm_s1_india_cyclone_dana_floods_v0.9.zip",
+      "format": "ZIP",
+      "size_bytes": 23434817,
+      "size": "23.4 MB",
+      "description": "Original Cyclone Dana map and notes, v0.9",
+      "storage": "release",
+      "release_tag": "india-flood-proxies-2023-2024",
+      "sha256": "3155aaead86e0eb00872bcfd0a20d8f1f1c69f4bb1408694441600fae6c103e6",
+      "derived": false
+    },
+    {
+      "filename": "eos-rs_20230712_fpm_s1_india_northernharyana_floods_v0.4.zip",
+      "format": "ZIP",
+      "size_bytes": 18792696,
+      "size": "18.8 MB",
+      "description": "Archived northern Haryana map and notes, v0.4, superseded",
+      "storage": "release",
+      "release_tag": "india-flood-proxies-2023-2024",
+      "sha256": "2f0e4093e7576c41cbd5afdaddb54ace35d9da181488cc2860f2b1aa410b2bcf",
+      "derived": false
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoTIFF",
+    "ZIP"
+  ],
+  "validation": {
+    "maps": 3,
+    "marked_pixels": {
+      "delhi": 1800050,
+      "northern-haryana": 717808,
+      "odisha-dana": 1030955
+    }
+  }
+}
