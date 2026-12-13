@@ -1,0 +1,106 @@
+{
+  "name": "population-age-sex",
+  "category": "census",
+  "title": "Population by Age and Sex (WorldPop)",
+  "level": "district",
+  "description": "WorldPop estimates for 2025 by age and sex in 640 Census 2011 districts. The district map groups ages into 0–4, 5–14, 15–64 and 65+. The detailed table retains all 20 age groups.",
+  "coverage": {
+    "spatial": "India, 640 Census 2011 districts",
+    "temporal": "2025"
+  },
+  "license": {
+    "id": "CC BY",
+    "name": "Creative Commons Attribution",
+    "url": "https://opendefinition.org/licenses/cc-by/"
+  },
+  "terms_summary": "WorldPop grids under CC BY. District estimates calculated using DataMeet boundaries (CC BY 2.5 India).",
+  "citation": "WorldPop, University of Southampton. India age and sex structures, 2025, R2025A v1, constrained 1 km, UN-adjusted. DataMeet Maps, Census 2011 districts.",
+  "sources": [
+    {
+      "name": "India age and sex grids, 2025",
+      "url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/IND/v1/1km_ua/constrained/",
+      "authority": "WorldPop, University of Southampton"
+    },
+    {
+      "name": "Age and gender structures for India",
+      "url": "https://data.humdata.org/dataset/worldpop-age-and-gender-structures-2015-2030-ind",
+      "authority": "WorldPop via HDX"
+    },
+    {
+      "name": "Census 2011 district boundaries",
+      "url": "https://github.com/datameet/maps/tree/master/Districts",
+      "authority": "DataMeet"
+    }
+  ],
+  "storage": {
+    "repo_files": false,
+    "release_tag": "worldpop-india-age-sex-2025"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "district-population-2025.csv",
+      "format": "CSV",
+      "size_bytes": 74912,
+      "size": "75 KB",
+      "description": "District totals by sex and four broad age groups",
+      "storage": "release",
+      "release_tag": "worldpop-india-age-sex-2025",
+      "sha256": "dc1aa9b30c3a644b20589810e117531cce9e5514ceceb73848da8db94b2f524d",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "district-population-2025.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 10846208,
+      "size": "10.8 MB",
+      "description": "Census 2011 districts with 2025 estimates",
+      "storage": "release",
+      "release_tag": "worldpop-india-age-sex-2025",
+      "sha256": "30a4f373a80e4af5652c71d3506fe9255ce5f2a3835353ce28f9023bd695f497",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "district-age-sex-2025.csv",
+      "format": "CSV",
+      "size_bytes": 828090,
+      "size": "828 KB",
+      "description": "Female, male and combined estimates for each age group",
+      "storage": "release",
+      "release_tag": "worldpop-india-age-sex-2025",
+      "sha256": "9c82cbe460cae086a5ad8c2f74cbb075c179e07d52e12fc4fe0fc188b243c562",
+      "derived": true,
+      "row_count": 12800
+    },
+    {
+      "filename": "worldpop-grids.csv",
+      "format": "CSV",
+      "size_bytes": 15854,
+      "size": "16 KB",
+      "description": "Source grid URLs, file sizes and SHA-256 checksums",
+      "storage": "release",
+      "release_tag": "worldpop-india-age-sex-2025",
+      "sha256": "ed8fed7b562a710cc857c9649bf96a12a85853f48a58274c55a19a2daa3471f4",
+      "derived": true,
+      "row_count": 60
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage"
+  ],
+  "validation": {
+    "districts": 640,
+    "rows": 12800,
+    "grids": 60,
+    "max_cell_difference": 0.028076171875,
+    "valid_grid_cells": 3169651,
+    "outside_districts": 8315,
+    "multiple_districts": 7,
+    "fewest_cells": 12
+  }
+}
