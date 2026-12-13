@@ -1,0 +1,119 @@
+{
+  "name": "energy-wri-plants",
+  "title": "Power Plants by Fuel and Capacity (WRI)",
+  "category": "energy",
+  "description": "Explore 1,589 Indian power plants across eight fuels, including 851 solar and 108 wind facilities. The 2021 archive includes capacity in MW and selected generation records. It does not track current operations.",
+  "sources": [
+    {
+      "name": "Global Power Plant Database v1.3.0",
+      "url": "https://datasets.wri.org/datasets/global-power-plant-database",
+      "authority": "World Resources Institute"
+    },
+    {
+      "name": "DataMeet country and Census district boundaries",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet"
+    }
+  ],
+  "coverage": {
+    "spatial": "India, WRI country code IND. Five coordinates outside the mapped outline are flagged.",
+    "temporal": "2 June 2021 release, with historical facility data"
+  },
+  "license": {
+    "id": "CC BY 4.0",
+    "name": "Creative Commons Attribution 4.0 with separate boundary attribution",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "citation": "Global Energy Observatory, Google, KTH, Enipedia and WRI. Global Power Plant Database v1.3.0 (2021). India subset with DataMeet boundary checks.",
+  "level": "national",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "wri-india-1.3.0"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "wri-india.csv",
+      "format": "CSV",
+      "size_bytes": 464961,
+      "size": "454 KB",
+      "description": "Plant records and coordinates",
+      "storage": "release",
+      "release_tag": "wri-india-1.3.0",
+      "sha256": "e270102cb31c458bb25931b4b86c8f4bca172ec6163c7da3a0b35b9de6292bcb",
+      "derived": true,
+      "row_count": 1589
+    },
+    {
+      "filename": "wri-india.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 733184,
+      "size": "716 KB",
+      "description": "QGIS point layer",
+      "storage": "release",
+      "release_tag": "wri-india-1.3.0",
+      "sha256": "7a0001f0c692a81fc07c1526363d4540252fbfaeac2c8b8099f441dc36f751d0",
+      "derived": true,
+      "row_count": 1589
+    },
+    {
+      "filename": "wri-india.geojson.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 154253,
+      "size": "151 KB",
+      "description": "Points for web mapping",
+      "storage": "release",
+      "release_tag": "wri-india-1.3.0",
+      "sha256": "2dc784fdb43129ba5e3a924a6c4c21c843865423a8454f65e0ef399b125ff7ed",
+      "derived": true,
+      "row_count": 1589
+    },
+    {
+      "filename": "wri-india.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 167435,
+      "size": "164 KB",
+      "description": "Plant points and attributes",
+      "storage": "release",
+      "release_tag": "wri-india-1.3.0",
+      "sha256": "5c51e703f37f10d7a9282c68af95f30c3e2412884ebfe81976c79077b7bcebfd",
+      "derived": true,
+      "row_count": 1589
+    },
+    {
+      "filename": "wri-fuel-summary.csv",
+      "format": "CSV",
+      "size_bytes": 173,
+      "size": "1 KB",
+      "description": "Counts and installed capacity by fuel",
+      "storage": "release",
+      "release_tag": "wri-india-1.3.0",
+      "sha256": "daa01dfde7942d2023bf48a92e2398a437313c1a31981113d77da8b5a7ce9b03",
+      "derived": true,
+      "row_count": 8
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage",
+    "GeoJSON ZIP",
+    "GeoParquet"
+  ],
+  "validation": {
+    "plants": 1589,
+    "inside_outline": 1584,
+    "assigned_2011": 1582,
+    "fuels": {
+      "Biomass": 50,
+      "Coal": 253,
+      "Gas": 68,
+      "Hydro": 233,
+      "Nuclear": 9,
+      "Oil": 17,
+      "Solar": 851,
+      "Wind": 108
+    }
+  }
+}
