@@ -2413,7 +2413,7 @@
     description: Original basin archive, all years
     size_bytes: 1678084
     sha256: f87e70139b468f8755bcf03380ca62d3f513e40b743ebb6a90b75e4b9995300e
-    derived: true
+    derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ibtracs-india-1980-2025/ibtracs-ni-source.csv.gz
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/ibtracs-india-1980-2025
 - name: env-dem
@@ -2513,7 +2513,7 @@
     size_bytes: 5963
     sha256: d767db990ca378631bf948182b991207463d190103da84b78176e8b2c0535194
     row_count: 102
-    derived: true
+    derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/noaa-india-impacts-2026-12-13/hazel-india.json.gz
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/noaa-india-impacts-2026-12-13
 - name: env-earthquakes
