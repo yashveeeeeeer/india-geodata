@@ -2583,6 +2583,92 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/earth-science-2026-11-29/usgs-india-earthquakes-2026-11-29.geojson.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/earth-science-2026-11-29
+- name: env-emission-sources
+  title: Greenhouse Gas and PM2.5 Emissions
+  description: Estimated emissions of methane, CO₂ equivalent and PM2.5 from 3,471
+    point sources. Separate tables cover area estimates and district totals by sector.
+  category: environment
+  level: national
+  formats:
+  - GeoPackage
+  - GeoParquet
+  - CSV
+  license_id: CC BY 4.0
+  storage: release
+  release_tag: climate-trace-india-2026-09
+  url: data/environment/emissions
+  sources:
+  - name: Climate TRACE India source data
+    url: https://data.humdata.org/dataset/ind-climate-trace
+    authority: HDX
+  - name: Emissions methods and downloads
+    url: https://climatetrace.org/data
+    authority: Climate TRACE
+  - name: Census 2011 districts and country outline
+    url: https://github.com/datameet/maps
+    authority: DataMeet
+  citation: Climate TRACE, India emissions data via HDX, November 2026 files. DataMeet
+    Maps, Census 2011 districts and SOI outline.
+  terms_summary: Credit Climate TRACE and the original contributors. District assignments
+    use DataMeet Census 2011 boundaries.
+  coverage:
+    spatial: India, Climate TRACE source records
+    temporal: 2024–2025 and January–September 2026
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://climatetrace.org/terms
+  files:
+  - name: emission-sources.gpkg
+    format: GeoPackage
+    size: 1.1 MB
+    storage: release
+    description: Point sources by year
+    size_bytes: 1138688
+    sha256: f8e056e0296e305ab96aa843ba0a5e1389bbc72dbf1a478345186d0652cd345b
+    row_count: 3471
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/climate-trace-india-2026-09/emission-sources.gpkg
+  - name: emission-sources.parquet
+    format: GeoParquet
+    size: 320 KB
+    storage: release
+    description: Point sources by year
+    size_bytes: 319771
+    sha256: 785eac5d479f0199925ec867806713cc4dcd82213cb5eae001a2155ba5717f9a
+    row_count: 3471
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/climate-trace-india-2026-09/emission-sources.parquet
+  - name: point-emissions.csv
+    format: CSV
+    size: 2.2 MB
+    storage: release
+    description: Point source and year
+    size_bytes: 2236695
+    sha256: 913fcc16561fc8b3a6aa6bb4a319457f6cc9c77cde94a26779b3977c099e7c28
+    row_count: 10413
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/climate-trace-india-2026-09/point-emissions.csv
+  - name: district-sector.csv
+    format: CSV
+    size: 224 KB
+    storage: release
+    description: Point emissions by Census district, sector and year
+    size_bytes: 223668
+    sha256: e83d95ff4eb68e72eecdb833a23cecef5ff9cdc4ac1359732358f5e7b57c8442
+    row_count: 2247
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/climate-trace-india-2026-09/district-sector.csv
+  - name: area-estimates.csv
+    format: CSV
+    size: 1.1 MB
+    storage: release
+    description: Area estimates by source and year
+    size_bytes: 1148209
+    sha256: 371c8f619aab40e29d2b40d198df9e7021deca523484ae255bf33f06ef35a233
+    row_count: 6084
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/climate-trace-india-2026-09/area-estimates.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/climate-trace-india-2026-09
 - name: env-flood-atlas
   title: India Flood Atlas
   description: District-wise, state-wise, and sub-basin-wise annual flood area, flood
