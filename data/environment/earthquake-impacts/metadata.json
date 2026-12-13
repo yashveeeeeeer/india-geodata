@@ -1,0 +1,112 @@
+{
+  "name": "env-earthquake-impacts",
+  "title": "Significant Earthquakes and Reported Impacts (NOAA)",
+  "category": "environment",
+  "description": "Historical accounts of 102 India-tagged earthquakes, with deaths, injuries, damage and tsunami links where reported. Map 100 epicentres or use the full table. Candidate links connect 63 events to our USGS edition.",
+  "sources": [
+    {
+      "name": "NOAA Significant Earthquake Database",
+      "url": "https://www.ncei.noaa.gov/products/natural-hazards/tsunamis-earthquakes-volcanoes/earthquakes",
+      "authority": "NOAA NCEI / WDS"
+    },
+    {
+      "name": "USGS ComCat, India edition of 29 November 2026",
+      "url": "https://yashveeeeeeer.github.io/india-geodata/earth-science/#env-earthquakes",
+      "authority": "USGS / India Geodata"
+    },
+    {
+      "name": "Outline from DataMeet",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet"
+    }
+  ],
+  "coverage": {
+    "spatial": "NOAA country tag INDIA, including offshore and cross-border events",
+    "temporal": "1618 to 2024 in the December 2026 snapshot"
+  },
+  "license": {
+    "id": "Public domain / attribution",
+    "name": "NOAA and USGS data with DataMeet outline attribution",
+    "url": "https://www.noaa.gov/office-education/outreach-communication/faq"
+  },
+  "citation": "NGDC/WDS Global Significant Earthquake Database. NOAA NCEI, doi:10.7289/V5TD9V7K (13 December 2026). USGS ComCat and DataMeet Maps.",
+  "level": "national",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "noaa-india-impacts-2026-12-13"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "significant-earthquakes.csv",
+      "format": "CSV",
+      "size_bytes": 16881,
+      "size": "16 KB",
+      "description": "Complete impact table",
+      "storage": "release",
+      "release_tag": "noaa-india-impacts-2026-12-13",
+      "sha256": "f30d32b007397e06e55afa6cb5de069b7df300c2ef5c5f47b2470b004864354a",
+      "derived": true,
+      "row_count": 102
+    },
+    {
+      "filename": "significant-earthquakes.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 131072,
+      "size": "128 KB",
+      "description": "Located events",
+      "storage": "release",
+      "release_tag": "noaa-india-impacts-2026-12-13",
+      "sha256": "1506519764a6a66695cd69e1398d52670a0eb5a999eb98ff186e1d8a74776b00",
+      "derived": true,
+      "row_count": 100
+    },
+    {
+      "filename": "significant-earthquakes.geojson.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 9444,
+      "size": "9 KB",
+      "description": "Located events",
+      "storage": "release",
+      "release_tag": "noaa-india-impacts-2026-12-13",
+      "sha256": "a420fcabf3519a1ca0c9af2a335a373ddfaea2cb4a0c7d4265a71be137ccd1db",
+      "derived": true,
+      "row_count": 100
+    },
+    {
+      "filename": "hazel-india.json.gz",
+      "format": "JSON gzip",
+      "size_bytes": 5963,
+      "size": "6 KB",
+      "description": "Original NOAA response, gzip compressed",
+      "storage": "release",
+      "release_tag": "noaa-india-impacts-2026-12-13",
+      "sha256": "d767db990ca378631bf948182b991207463d190103da84b78176e8b2c0535194",
+      "derived": true,
+      "row_count": 102
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage",
+    "GeoJSON ZIP",
+    "JSON gzip"
+  ],
+  "validation": {
+    "events": 102,
+    "scope": {
+      "inside": 87,
+      "outside": 13,
+      "missing_coordinates": 2
+    },
+    "comparison": {
+      "candidate": 63,
+      "before_usgs_period": 24,
+      "outside_comparison": 10,
+      "no_candidate": 5
+    },
+    "historic_inside": 19
+  }
+}
