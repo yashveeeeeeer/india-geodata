@@ -1,0 +1,114 @@
+{
+  "name": "economy-commuting-zones",
+  "category": "economy",
+  "title": "Commuting Zones (Meta)",
+  "level": "commuting zone and district",
+  "description": "164 commuting zones derived from aggregated home and work locations. The overlap table shows how much of each 2011 Census district falls in each zone.",
+  "coverage": {
+    "spatial": "India, about 94.4% of the project outline",
+    "temporal": "March 2023"
+  },
+  "license": {
+    "id": "CC BY",
+    "name": "Creative Commons Attribution",
+    "url": "https://opendefinition.org/licenses/cc-by/"
+  },
+  "terms_summary": "Data for Good at Meta via HDX (CC BY). India Geodata clipped the zones and calculated area intersections. DataMeet Maps, 2011 Census districts (CC BY 2.5 India) and India SOI outline (CC BY 4.0).",
+  "citation": "Data for Good at Meta, Commuting Zones, March 2023. DataMeet Maps, Census districts and India outline.",
+  "sources": [
+    {
+      "name": "Commuting Zones",
+      "url": "https://dataforgood.facebook.com/dfg/tools/commuting-zones",
+      "authority": "Data for Good at Meta"
+    },
+    {
+      "name": "Global CSV",
+      "url": "https://data.humdata.org/dataset/commuting-zones",
+      "authority": "Meta via HDX"
+    },
+    {
+      "name": "Methodology",
+      "url": "https://ai.meta.com/ai-for-good/docs/methodology-commuting-zones/",
+      "authority": "Meta"
+    },
+    {
+      "name": "Census 2011 district boundaries",
+      "url": "https://github.com/datameet/maps/tree/master/Districts",
+      "authority": "DataMeet"
+    },
+    {
+      "name": "India SOI outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "DataMeet"
+    }
+  ],
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-commuting-zones-2023-03"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "commuting-zones.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 3235840,
+      "size": "3.2 MB",
+      "description": "Zone polygons clipped to the India outline",
+      "storage": "release",
+      "release_tag": "india-commuting-zones-2023-03",
+      "sha256": "22e85c93dd295d09d3715a22c03d548360d77ae474a57cdc8a1e65ca6a40d3bf",
+      "derived": true,
+      "row_count": 164
+    },
+    {
+      "filename": "commuting-zones.geojson.zip",
+      "format": "GeoJSON ZIP",
+      "size_bytes": 2285991,
+      "size": "2.3 MB",
+      "description": "Zone polygons in WGS 84",
+      "storage": "release",
+      "release_tag": "india-commuting-zones-2023-03",
+      "sha256": "ce23f7c48485bdc979a6de42977adfa19dd19ca87cca340932d3a77334ab87d1",
+      "derived": true,
+      "row_count": 164
+    },
+    {
+      "filename": "commuting-zones.csv",
+      "format": "CSV",
+      "size_bytes": 10185,
+      "size": "10 KB",
+      "description": "Zone identifiers, names and area before and after clipping",
+      "storage": "release",
+      "release_tag": "india-commuting-zones-2023-03",
+      "sha256": "25eca59488bbc09c30d49a05689c27dbc5aae0c26c9bef83a5adb7ef197916f6",
+      "derived": true,
+      "row_count": 164
+    },
+    {
+      "filename": "district-overlap.csv",
+      "format": "CSV",
+      "size_bytes": 127875,
+      "size": "128 KB",
+      "description": "Intersection area and share of each district",
+      "storage": "release",
+      "release_tag": "india-commuting-zones-2023-03",
+      "sha256": "f0bae530999b01abbf46f8df27b741fc30e316918e0422c9994b72a9e2c8acd4",
+      "derived": true,
+      "row_count": 1733
+    }
+  ],
+  "formats": [
+    "GeoPackage",
+    "GeoJSON ZIP",
+    "CSV"
+  ],
+  "validation": {
+    "zones": 164,
+    "clipped": 69,
+    "coverage_pct": 94.4185,
+    "overlaps": 1733,
+    "districts": 640
+  }
+}
