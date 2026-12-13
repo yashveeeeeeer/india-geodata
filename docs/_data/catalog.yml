@@ -1222,6 +1222,89 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/global-mpi-india-2005-2021/ophi-source.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/global-mpi-india-2005-2021
+- name: economy-commuting-zones
+  title: Commuting Zones (Meta)
+  description: 164 commuting zones derived from aggregated home and work locations.
+    The overlap table shows how much of each 2011 Census district falls in each zone.
+  category: economy
+  level: commuting zone and district
+  formats:
+  - GeoPackage
+  - GeoJSON ZIP
+  - CSV
+  license_id: CC BY
+  storage: release
+  release_tag: india-commuting-zones-2023-03
+  url: data/economy/commuting-zones
+  sources:
+  - name: Commuting Zones
+    url: https://dataforgood.facebook.com/dfg/tools/commuting-zones
+    authority: Data for Good at Meta
+  - name: Global CSV
+    url: https://data.humdata.org/dataset/commuting-zones
+    authority: Meta via HDX
+  - name: Methodology
+    url: https://ai.meta.com/ai-for-good/docs/methodology-commuting-zones/
+    authority: Meta
+  - name: Census 2011 district boundaries
+    url: https://github.com/datameet/maps/tree/master/Districts
+    authority: DataMeet
+  - name: India SOI outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: DataMeet
+  citation: Data for Good at Meta, Commuting Zones, March 2023. DataMeet Maps, Census
+    districts and India outline.
+  terms_summary: Data for Good at Meta via HDX (CC BY). India Geodata clipped the
+    zones and calculated area intersections. DataMeet Maps, 2011 Census districts
+    (CC BY 2.5 India) and India SOI outline (CC BY 4.0).
+  coverage:
+    spatial: India, about 94.4% of the project outline
+    temporal: March 2023
+  last_updated: '2026-12-13'
+  checked_on: '2026-12-13'
+  license_url: https://opendefinition.org/licenses/cc-by/
+  files:
+  - name: commuting-zones.gpkg
+    format: GeoPackage
+    size: 3.2 MB
+    storage: release
+    description: Zone polygons clipped to the India outline
+    size_bytes: 3235840
+    sha256: 22e85c93dd295d09d3715a22c03d548360d77ae474a57cdc8a1e65ca6a40d3bf
+    row_count: 164
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-commuting-zones-2023-03/commuting-zones.gpkg
+  - name: commuting-zones.geojson.zip
+    format: GeoJSON ZIP
+    size: 2.3 MB
+    storage: release
+    description: Zone polygons in WGS 84
+    size_bytes: 2285991
+    sha256: ce23f7c48485bdc979a6de42977adfa19dd19ca87cca340932d3a77334ab87d1
+    row_count: 164
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-commuting-zones-2023-03/commuting-zones.geojson.zip
+  - name: commuting-zones.csv
+    format: CSV
+    size: 10 KB
+    storage: release
+    description: Zone identifiers, names and area before and after clipping
+    size_bytes: 10185
+    sha256: 25eca59488bbc09c30d49a05689c27dbc5aae0c26c9bef83a5adb7ef197916f6
+    row_count: 164
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-commuting-zones-2023-03/commuting-zones.csv
+  - name: district-overlap.csv
+    format: CSV
+    size: 128 KB
+    storage: release
+    description: Intersection area and share of each district
+    size_bytes: 127875
+    sha256: f0bae530999b01abbf46f8df27b741fc30e316918e0422c9994b72a9e2c8acd4
+    row_count: 1733
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-commuting-zones-2023-03/district-overlap.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-commuting-zones-2023-03
 - name: economy-food-prices
   title: Food Prices by Market and Zone (WFP)
   description: Monthly food prices for 164 markets through July 2023 and five zones
