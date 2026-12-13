@@ -1,0 +1,109 @@
+{
+  "name": "env-vegetation-anomalies",
+  "title": "Vegetation Anomalies (FAPAR)",
+  "category": "environment",
+  "level": "grid and district",
+  "description": "Ten-day vegetation anomalies from the Copernicus Global Drought Observatory. Includes the original India grids and means for 2011 Census districts with valid observations.",
+  "coverage": {
+    "spatial": "India, partial raster coverage. At least one valid period in 616 of 640 districts.",
+    "temporal": "21 January 2012 to 20 November 2026"
+  },
+  "sources": [
+    {
+      "name": "GDO FAPAR anomaly, VIIRS",
+      "url": "https://data.jrc.ec.europa.eu/dataset/ea144baf-f8f4-4451-aefe-fc20edcc8cc7",
+      "authority": "European Commission Joint Research Centre"
+    },
+    {
+      "name": "Annual India rasters",
+      "url": "https://data.humdata.org/dataset/ind-anomalies-fapar-viirs",
+      "authority": "Humanitarian Data Exchange"
+    },
+    {
+      "name": "Census 2011 districts",
+      "url": "https://github.com/datameet/maps/tree/master/Districts",
+      "authority": "DataMeet"
+    }
+  ],
+  "license": {
+    "id": "CC BY 4.0",
+    "name": "Creative Commons Attribution 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "terms_summary": "© European Union, Joint Research Centre. India Geodata calculated district means using DataMeet boundaries (CC BY 2.5 India).",
+  "citation": "© European Union, Joint Research Centre. GDO FAPAR Anomaly, VIIRS, versions 3.0.0 and 3.1.0. India grids via HDX. DataMeet Maps, Census 2011 districts.",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-fapar-2012-2026-11"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "district-fapar.csv.gz",
+      "format": "CSV gzip",
+      "size_bytes": 3405377,
+      "size": "3.4 MB",
+      "description": "District means and cell counts",
+      "storage": "release",
+      "release_tag": "india-fapar-2012-2026-11",
+      "sha256": "7b13032268aaafa95e6f3cda7a7a28c6cb26b4db0b83fb2681c279ad296777e6",
+      "derived": true,
+      "row_count": 341760
+    },
+    {
+      "filename": "district-fapar.parquet",
+      "format": "Parquet",
+      "size_bytes": 2844703,
+      "size": "2.8 MB",
+      "description": "District means and cell counts",
+      "storage": "release",
+      "release_tag": "india-fapar-2012-2026-11",
+      "sha256": "584ab32d54b425fba0d3886f0e5b06bba7351c561f731e30657b0dc19feb9b3e",
+      "derived": true,
+      "row_count": 341760
+    },
+    {
+      "filename": "raster-index.csv",
+      "format": "CSV",
+      "size_bytes": 60415,
+      "size": "60 KB",
+      "description": "Dates, filenames and product versions",
+      "storage": "release",
+      "release_tag": "india-fapar-2012-2026-11",
+      "sha256": "d1ac450e48cd29ee9b6a7b4ebf434a1cd8959d0decd5c5e64f8839e28025cd76",
+      "derived": true,
+      "row_count": 534
+    },
+    {
+      "filename": "fapar-india-2012-2026.zip",
+      "format": "GeoTIFF ZIP",
+      "size_bytes": 95254686,
+      "size": "95.3 MB",
+      "description": "Original yearly archives",
+      "storage": "release",
+      "release_tag": "india-fapar-2012-2026-11",
+      "sha256": "fec785864a10a6f6d0dba3b9ef3bda9262bb4e3f6ece029ebf1c0ca318d6fe02",
+      "derived": false,
+      "row_count": 534
+    }
+  ],
+  "formats": [
+    "CSV gzip",
+    "Parquet",
+    "CSV",
+    "GeoTIFF ZIP"
+  ],
+  "validation": {
+    "periods": 534,
+    "rows": 341760,
+    "valid_rows": 315718,
+    "with_data": 616,
+    "no_cell_centre": 14,
+    "provisional": [
+      "2022-07-21",
+      "2022-08-01"
+    ]
+  }
+}
