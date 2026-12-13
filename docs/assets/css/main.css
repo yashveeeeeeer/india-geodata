@@ -320,6 +320,7 @@ main { flex: 1; }
 }
 .file-table tbody tr:nth-child(even) { background: var(--color-bg-light); }
 .file-table tbody td { padding: 6px 8px; vertical-align: middle; }
+.file-table tbody td:first-child { overflow-wrap: anywhere; }
 .btn-file-dl {
   display: inline-flex;
   align-items: center;
@@ -510,6 +511,7 @@ main { flex: 1; }
 
 @media (max-width: 480px) {
   .btn { justify-content: center; }
+  .file-table thead th, .file-table tbody td { padding-inline: 4px; }
 
   .social-links { flex-direction: column; }
 }
