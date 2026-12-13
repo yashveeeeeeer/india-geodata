@@ -1,0 +1,111 @@
+{
+  "name": "env-tree-cover-loss",
+  "category": "environment",
+  "title": "Annual Tree Cover Loss (Hansen)",
+  "level": "district",
+  "description": "Annual tree-cover loss in hectares from 2001 to 2025 for 639 Census districts. The baseline includes land with at least 30% tree canopy in 2000. Lakshadweep has no valid land pixels.",
+  "coverage": {
+    "spatial": "India, 639 of 640 Census 2011 districts with land observations",
+    "temporal": "2000 baseline, annual loss from 2001 to 2025"
+  },
+  "license": {
+    "id": "CC BY 4.0",
+    "name": "Creative Commons Attribution 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "terms_summary": "Hansen Global Forest Change v1.13, CC BY 4.0. India Geodata applied a 30% baseline canopy threshold and calculated district areas. DataMeet Maps, 2011 Census districts (CC BY 2.5 India) and India SOI outline (CC BY 4.0).",
+  "citation": "Hansen, M. C. et al. (2013). High-Resolution Global Maps of 21st-Century Forest Cover Change. Science 342, 850–853. Global Forest Change 2000–2025 v1.13. DataMeet Maps.",
+  "sources": [
+    {
+      "name": "Global Forest Change v1.13",
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download.html",
+      "authority": "University of Maryland GLAD"
+    },
+    {
+      "name": "Band definitions",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/UMD_hansen_global_forest_change_2025_v1_13",
+      "authority": "Google Earth Engine Data Catalog"
+    },
+    {
+      "name": "Census 2011 district boundaries",
+      "url": "https://github.com/datameet/maps/tree/master/Districts",
+      "authority": "DataMeet"
+    },
+    {
+      "name": "India SOI outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "DataMeet"
+    }
+  ],
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-tree-cover-loss-2001-2025"
+  },
+  "last_updated": "2026-12-13",
+  "checked_on": "2026-12-13",
+  "coordinate_system": "EPSG:4326",
+  "files": [
+    {
+      "filename": "annual-loss.csv",
+      "format": "CSV",
+      "size_bytes": 246842,
+      "size": "247 KB",
+      "description": "Hectares lost by district and year, with blanks for Lakshadweep",
+      "storage": "release",
+      "release_tag": "india-tree-cover-loss-2001-2025",
+      "sha256": "ec40906f4c07e4647ad3359eff0ead169b69292198d84b84f65ab0f2e27070b3",
+      "derived": true,
+      "row_count": 16000
+    },
+    {
+      "filename": "district-tree-cover.csv",
+      "format": "CSV",
+      "size_bytes": 43818,
+      "size": "44 KB",
+      "description": "Land area, baseline canopy area and cumulative loss",
+      "storage": "release",
+      "release_tag": "india-tree-cover-loss-2001-2025",
+      "sha256": "3ed95d0db4434108b4207dcc79ed93b051012c38b39847f01f127faec6fa5e04",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "district-tree-cover.gpkg",
+      "format": "GeoPackage",
+      "size_bytes": 10825728,
+      "size": "10.8 MB",
+      "description": "District map with coverage and cumulative loss",
+      "storage": "release",
+      "release_tag": "india-tree-cover-loss-2001-2025",
+      "sha256": "d63835b2c888676f28cc9dbb7b6fefe705bdae6350ce5d9b1f69a1f43d509e43",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "source-tiles.csv",
+      "format": "CSV",
+      "size_bytes": 6732,
+      "size": "7 KB",
+      "description": "Loss year, canopy and land mask tile URLs and checksums",
+      "storage": "release",
+      "release_tag": "india-tree-cover-loss-2001-2025",
+      "sha256": "66d2f9535ddcd09bce1582618f84eb692c01a4df67fb36cac44a70316350366b",
+      "derived": true,
+      "row_count": 33
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage"
+  ],
+  "validation": {
+    "districts": 640,
+    "source_grids": 33,
+    "threshold_pct": 30,
+    "annual_rows": 16000,
+    "no_land": [
+      "587"
+    ],
+    "districts_without_baseline": 3
+  }
+}
