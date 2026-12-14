@@ -31,7 +31,7 @@ State-level road network files exceeding 50 MB are distributed via GitHub Releas
 | West Bengal |
 
 ```bash
-gh release download infra/rural-roads-large --repo <owner>/india-geodata
+gh release download infra/rural-roads-large --repo yashveeeeeeer/india-geodata --pattern "*.zip"
 ```
 
 Karnataka's road network is `Karnataka.zip` in the release, like the other five

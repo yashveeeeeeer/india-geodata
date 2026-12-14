@@ -19,7 +19,7 @@ Each dataset is available in Parquet, PMTiles, and GeoJSONL.7z formats.
 ## Download
 
 ```bash
-gh release download urban/boundaries --repo <owner>/india-geodata --pattern "*Localities*"
+gh release download urban/boundaries --repo yashveeeeeeer/india-geodata --pattern "*Localities*"
 ```
 
 ## Sources

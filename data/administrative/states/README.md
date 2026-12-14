@@ -29,7 +29,7 @@ Available under the GitHub release tag **`admin/states`**.
 ### Download
 
 ```bash
-gh release download admin/states -R <owner>/india-geodata
+gh release download admin/states -R yashveeeeeeer/india-geodata
 ```
 
 ## Sources

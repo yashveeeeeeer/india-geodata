@@ -20,7 +20,7 @@ All files are distributed via GitHub Releases under the tag **`admin/subdistrict
 ### Download
 
 ```bash
-gh release download admin/subdistricts -R <owner>/india-geodata
+gh release download admin/subdistricts -R yashveeeeeeer/india-geodata
 ```
 
 ## Sources

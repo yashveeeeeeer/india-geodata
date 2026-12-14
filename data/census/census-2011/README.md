@@ -25,7 +25,7 @@ All files are distributed via GitHub Releases only (not stored in the repository
 ## Download
 
 ```bash
-gh release download census/2011 --repo <owner>/india-geodata
+gh release download census/2011 --repo yashveeeeeeer/india-geodata
 ```
 
 ## Sources

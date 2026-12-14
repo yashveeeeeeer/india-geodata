@@ -26,13 +26,13 @@ Each dataset is available in Parquet, PMTiles, and GeoJSONL.7z formats.
 ## Download
 
 ```bash
-gh release download environment/coastal --repo <owner>/india-geodata
+gh release download environment/coastal --repo yashveeeeeeer/india-geodata
 ```
 
 To download a specific dataset:
 
 ```bash
-gh release download environment/coastal --repo <owner>/india-geodata --pattern "NCSCM_CRZ_Regulation_Zones*"
+gh release download environment/coastal --repo yashveeeeeeer/india-geodata --pattern "NCSCM_CRZ_Regulation_Zones*"
 ```
 
 ## Sources

@@ -30,7 +30,7 @@ Available under the GitHub release tag **`admin/districts`**.
 ### Download
 
 ```bash
-gh release download admin/districts -R <owner>/india-geodata
+gh release download admin/districts -R yashveeeeeeer/india-geodata
 ```
 
 ## Sources

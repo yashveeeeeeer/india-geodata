@@ -36,7 +36,7 @@ Year-wise GeoJSON files containing district polygons with nightlight statistics:
 **Download:**
 
 ```bash
-gh release download remote-sensing/nightlights
+gh release download remote-sensing/nightlights --repo yashveeeeeeer/india-geodata
 ```
 
 ## Attributes

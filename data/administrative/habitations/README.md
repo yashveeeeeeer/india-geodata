@@ -21,20 +21,25 @@ All files are distributed via GitHub Releases under the tag **`admin/habitations
 | `SOI_places.parquet` | Survey of India | Parquet |
 | `SOI_places.pmtiles` | Survey of India | PMTiles |
 | `SOI_places.geojsonl.7z` | Survey of India | GeoJSONL (7z) |
-| `karmashapes.parquet` | KarmaShapes | Parquet |
-| `karmashapes.pmtiles` | KarmaShapes | PMTiles |
-| `karmashapes.geojsonl.7z` | KarmaShapes | GeoJSONL (7z) |
-| `GatiShakti_Settlement_Areas.parquet` | PM GatiShakti | Parquet |
+| `karmashapes_points_v0.parquet` | KarmaShapes | Parquet |
+| `karmashapes_points_v0.pmtiles` | KarmaShapes | PMTiles |
+| `karmashapes_points_v0.geojsonl.7z` | KarmaShapes | GeoJSONL (7z) |
+| `karmashapes_polygons_v0.parquet` | KarmaShapes | Parquet |
+| `karmashapes_polygons_v0.pmtiles` | KarmaShapes | PMTiles |
+| `karmashapes_polygons_v0.geojsonl.7z` | KarmaShapes | GeoJSONL (7z) |
+| `GatiShakti_Settlement_Areas.00.parquet` | PM GatiShakti | Parquet |
+| `GatiShakti_Settlement_Areas.01.parquet` | PM GatiShakti | Parquet |
+| `GatiShakti_Settlement_Areas.parquet.meta.json` | PM GatiShakti | Partition extents |
 | `GatiShakti_Settlement_Areas.pmtiles` | PM GatiShakti | PMTiles |
 | `GatiShakti_Settlement_Areas.geojsonl.7z` | PM GatiShakti | GeoJSONL (7z) |
-| `ESRI_Sentinel2_Builtup_Area.parquet` | ESRI / Sentinel-2 | Parquet |
-| `ESRI_Sentinel2_Builtup_Area.pmtiles` | ESRI / Sentinel-2 | PMTiles |
-| `ESRI_Sentinel2_Builtup_Area.geojsonl.7z` | ESRI / Sentinel-2 | GeoJSONL (7z) |
-| `JJM.parquet` | Jal Jeevan Mission | Parquet |
-| `JJM.pmtiles` | Jal Jeevan Mission | PMTiles |
-| `JJM.geojsonl.7z` | Jal Jeevan Mission | GeoJSONL (7z) |
+| `ESRI_Sentinel2_10m_2023_Builtup_Area.parquet` | ESRI / Sentinel-2 | Parquet |
+| `ESRI_Sentinel2_10m_2023_Builtup_Area.pmtiles` | ESRI / Sentinel-2 | PMTiles |
+| `ESRI_Sentinel2_10m_2023_Builtup_Area.geojsonl.7z` | ESRI / Sentinel-2 | GeoJSONL (7z) |
+| `JJM.zip` | Jal Jeevan Mission | CSV tables (ZIP) |
+| `PMGSY_Masterdata.csv` | PMGSY | CSV |
+| `PMGSY_Masterdata.corrections.csv` | PMGSY | CSV |
 
-**Total**: 29 files (~11.7 GB) -- includes additional variants not listed above.
+**Total**: 29 files (11.7 GiB)
 
 ### Repaired: PMGSY_Habitations
 
@@ -48,7 +53,7 @@ other columns are kept. Nothing else in the files changed. The fix is
 ### Download
 
 ```bash
-gh release download admin/habitations -R <owner>/india-geodata
+gh release download admin/habitations -R yashveeeeeeer/india-geodata
 ```
 
 ## Sources
@@ -57,7 +62,7 @@ gh release download admin/habitations -R <owner>/india-geodata
 |--------|-------------|
 | PMGSY | Pradhan Mantri Gram Sadak Yojana habitation points |
 | SOI | Survey of India -- human settlements (HUTS, VILLAGE_BLOCKS) and places |
-| KarmaShapes | Settlement boundary polygons |
+| KarmaShapes | Settlement points and boundary polygons |
 | PM GatiShakti | Settlement area polygons from the GatiShakti platform |
 | ESRI / Sentinel-2 | Built-up area derived from Sentinel-2 satellite imagery |
 | JJM | Jal Jeevan Mission habitation data |

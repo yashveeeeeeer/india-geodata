@@ -24,8 +24,7 @@ Each dataset is available in Parquet, PMTiles, and GeoJSONL.7z formats.
 ## Download
 
 ```bash
-gh release download urban/boundaries --repo <owner>/india-geodata --pattern "*Wards*"
-gh release download urban/boundaries --repo <owner>/india-geodata --pattern "*ULBs*"
+gh release download urban/boundaries --repo yashveeeeeeer/india-geodata --pattern "*Wards*" --pattern "*ULBs*" --pattern "SBM_Areas.*"
 ```
 
 ## Sources
