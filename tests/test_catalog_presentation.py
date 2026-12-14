@@ -13,6 +13,16 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class CatalogueTests(unittest.TestCase):
+    def test_shapefile_components(self):
+        spec = importlib.util.spec_from_file_location('catalog', ROOT/'scripts/generate-catalog.py')
+        generator = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(generator)
+        files = generator.scan_directory_files(ROOT/'data/survey-of-india', 'data/survey-of-india')
+        self.assertFalse(any(f['name'].lower().endswith('.sr.lock') for f in files))
+        for ext in ['sbn', 'sbx']:
+            self.assertEqual(generator.get_format_from_filename('sample.' + ext), 'shapefile')
+        self.assertEqual(generator.get_format_from_filename('india_pincodes.shp.z01'), 'zip-part')
+
     def test_simplified_parliamentary_download(self):
         path = 'data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson'
         raw = subprocess.check_output(['git', 'show', 'HEAD:' + path], cwd=ROOT)

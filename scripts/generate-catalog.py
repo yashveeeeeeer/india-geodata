@@ -107,10 +107,13 @@ def get_format_from_filename(filename):
         return "geojsonl.7z"
     if lower.endswith(".geojson"):
         return "geojson"
+    if stem.endswith(".shp") and suffix.startswith(".z") and suffix[2:].isdigit():
+        return "zip-part"
     ext_map = {
         ".parquet": "parquet", ".pmtiles": "pmtiles",
         ".shp": "shapefile", ".shx": "shapefile", ".dbf": "shapefile",
         ".prj": "shapefile", ".cpg": "shapefile",
+        ".sbn": "shapefile", ".sbx": "shapefile",
         ".csv": "csv", ".tsv": "tsv", ".json": "json",
         ".kml": "kml", ".kmz": "kmz", ".topojson": "topojson",
         ".zip": "zip", ".7z": "7z",
@@ -165,7 +168,7 @@ def scan_directory_files(dataset_dir, dataset_rel_path):
     for root, dirs, filenames in os.walk(dataset_dir):
         dirs.sort()
         for fname in sorted(filenames):
-            if fname in SKIP_FILES:
+            if fname in SKIP_FILES or fname.lower().endswith(".sr.lock"):
                 continue
             fpath = os.path.join(root, fname)
             size = os.path.getsize(fpath)

@@ -98,6 +98,7 @@ description: "Browse and download geospatial datasets and election results for I
             </div>
             {% elsif item.files.size > 0 %}
             {% if item.formats contains "shapefile" %}<p class="file-help">Shapefiles need matching .shp, .shx and .dbf files, plus .prj for the coordinate system. Keep all components together; use a complete ZIP when available.</p>{% endif %}
+            {% if item.name == "postal-pincodes" %}<p class="file-help">For the original DataMeet layer, save <code>india_pincodes.shp.z01</code> through <code>.z05</code> beside <code>india_pincodes.shp.zip</code> before extracting it. Extract the matching component ZIPs into the same folder. The separate <code>DataMeet_Pincodes.shp.zip</code> contains the full layer with adjusted northern boundaries.</p>{% endif %}
             <div class="file-table-wrap">
             <table class="file-table">
               <thead>
@@ -108,7 +109,7 @@ description: "Browse and download geospatial datasets and election results for I
                 {% if item.name == "urban-overture-places" and file.name != "places-counts.csv" and file.name != "places-pmtiles.zip" %}{% continue %}{% endif %}
                 <tr>
                   <td>{{ file.name }}</td>
-                  <td><span class="tag tag-{{ file.format | replace: '.', '' }}">{% if file.format == "shapefile" %}Shapefile component{% else %}{{ file.format }}{% endif %}</span></td>
+                  <td><span class="tag tag-{{ file.format | replace: '.', '' }}">{% if file.format == "shapefile" %}Shapefile component{% elsif file.format == "zip-part" %}ZIP part{% else %}{{ file.format }}{% endif %}</span></td>
                   <td>{{ file.size }}</td>
                   <td>{% if file.download_url %}<a href="{{ file.download_url }}" class="btn-file-dl">Download</a>{% endif %}</td>
                 </tr>
