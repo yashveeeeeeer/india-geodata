@@ -192,11 +192,21 @@ def build_file_list(metadata, dataset_dir, dataset_rel_path):
         result = []
         for f in files_meta:
             fname = f.get("filename", f.get("name", ""))
+            file_storage = f.get("storage", "repo")
+            size = f.get("size", "")
+            if not size:
+                byte_count = f.get("size_bytes")
+                if byte_count is None and file_storage == "repo":
+                    local_path = os.path.join(dataset_dir, fname)
+                    if os.path.isfile(local_path):
+                        byte_count = os.path.getsize(local_path)
+                if byte_count is not None:
+                    size = human_size(byte_count)
             entry = {
                 "name": fname,
                 "format": f.get("format", get_format_from_filename(fname)),
-                "size": f.get("size", ""),
-                "storage": f.get("storage", "repo"),
+                "size": size,
+                "storage": file_storage,
             }
             if f.get("description"):
                 entry["description"] = f["description"]
@@ -205,7 +215,6 @@ def build_file_list(metadata, dataset_dir, dataset_rel_path):
                 if key in f:
                     entry[key] = f[key]
 
-            file_storage = f.get("storage", "repo")
             file_release_tag = f.get("release_tag", release_tag)
             if file_storage == "release" and file_release_tag:
                 entry["download_url"] = f"{RELEASE_BASE}/{file_release_tag}/{quote(fname)}"

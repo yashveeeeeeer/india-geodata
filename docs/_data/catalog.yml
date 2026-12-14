@@ -942,6 +942,51 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/SOI_VILLAGE_POINT.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/villages
+- name: uttarakhand-village-aliases-2026
+  title: 'Uttarakhand village name changes: 3 October 2026'
+  description: Eight gazetted aliases with older names preserved. Six confirmed LGD
+    file matches, one explicitly provisional Chandpur R F candidate, and one external
+    SOI match. Polygon sources linked, not mirrored. Search both old and new names
+    at /village-name-changes/.
+  category: administrative
+  level: null
+  formats:
+  - csv
+  - json
+  license_id: CC0-1.0
+  storage: repo
+  release_tag: null
+  url: data/administrative/village-name-changes/uttarakhand-2026
+  sources:
+  - name: Uttarakhand Gazette, 3 October 2026, pages 745-747
+    url: https://gazettes.uk.gov.in/GazetteFile/PDF%5C4776-141026104043.pdf
+    authority: Government of Uttarakhand
+  - name: Gazette mirror, PDF page 31
+    url: https://egazette.servantsofknowledge.in/details/in.gazette.uttarakhand_weekly.2026-08-25.4776-141026104043/pdf/#page=31
+    authority: Servants of Knowledge
+  - name: Survey of India village boundary resource, updated 2 May 2025
+    url: https://nwdp.nwic.gov.in/dataset/village-boundary/resource/a2897943-3b36-4a3e-a4cf-7c0d247c8b7b
+    authority: National Water Informatics Centre
+  coverage:
+    spatial: Dehradun and Haridwar, Uttarakhand
+    temporal: Effective 2026-10-03
+  last_updated: '2026-12-12'
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  files:
+  - name: aliases.csv
+    format: csv
+    size: 3 KB
+    storage: repo
+    label: Dated village aliases and polygon references
+    row_count: 8
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/village-name-changes/uttarakhand-2026/aliases.csv
+  - name: aliases.json
+    format: json
+    size: 6 KB
+    storage: repo
+    label: Dated village aliases (JSON)
+    row_count: 8
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/village-name-changes/uttarakhand-2026/aliases.json
 - name: census-2011
   title: Census 2011 Boundaries and Data
   description: Administrative unit geometries and demographic tables from the 2011
@@ -1073,9 +1118,9 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/2011/SubDistricts_2011.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/census/2011
 - name: census-historical
-  title: Historical State and District Snapshots
-  description: Seven census-year district maps, 1941-2001, with state labels and selected
-    change dates. Exact-day boundaries are not verified.
+  title: Historical State Boundaries and Snapshots
+  description: 2001 state and UT polygons (approximated), plus original 1941-2001
+    district editions. Choose a version.
   category: census
   level: historical
   formats:
@@ -1084,7 +1129,9 @@
   - parquet
   - geojsonl.7z
   - pmtiles
-  license_id: Source terms unverified
+  - geojson
+  - gpkg
+  license_id: CC-BY-2.5-IN / Public domain / Source terms unverified
   storage: both
   release_tag: census/historical
   url: data/census/historical
@@ -1104,48 +1151,195 @@
     url: https://censusindia.gov.in/
     authority: Registrar General and Census Commissioner; Administrative Atlas underlying
       the digitized maps
-  terms_summary: Source-specific redistribution terms not verified. Existing files
-    retain their URLs; new geometry derivatives are not published. The separate ISDED
-    tables use CC BY 4.0; that license does not establish terms for these maps.
+  - name: DataMeet Census 2001 districts
+    url: https://github.com/datameet/maps/tree/master/Districts/Census_2001
+    authority: DataMeet community
+  - name: USGS/NASA SWBD and SRTMGL3S island reference
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/historical-pc-islands-srtm-2026-11
+    authority: NASA, NGA, USGS; existing independently reviewed research derivative
+  terms_summary: '2001 state GIS: DataMeet CC BY 2.5 India; USGS/NASA public-domain
+    island geometry. Original snapshots retain their source-specific terms, which
+    remain unverified. No exact-day or complete-islet claim.'
   coverage:
     spatial: Source coverage clipped to modern India in 1941-1971; completeness and
       placement limitations apply.
     temporal: 1941-2001 snapshots; selected events 1972-2020
     admin_level: null
-  last_updated: '2024-08-15'
+  last_updated: '2026-11-29'
   checked_on: '2026-11-29'
-  license_url: https://www.indiastatestory.in/datadownloads
+  license_url: https://github.com/datameet/maps/blob/master/Districts/README.md
   files:
-  - name: District_Timeseries_1951-2024.csv
-    format: csv
-    size: 131 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/census/historical/District_Timeseries_1951-2024.csv
-  - name: District_name_changes_1951_to_2021.csv
-    format: csv
-    size: 9 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/census/historical/District_name_changes_1951_to_2021.csv
-  - name: District_splits_and_carveouts_1951_to_2024.csv
-    format: csv
-    size: 43 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/census/historical/District_splits_and_carveouts_1951_to_2024.csv
-  - name: New_districts_created_1951_to_2024.csv
-    format: csv
-    size: 26 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/census/historical/New_districts_created_1951_to_2024.csv
-  - name: reference-inventory.json
-    format: json
-    size: 8 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/census/historical/reference-inventory.json
-  - name: snapshot-inspection.json
-    format: json
+  - name: india-states-2001-approximated.geojson
+    format: geojson
+    size: 13.7 MB
+    storage: release
+    description: 2001 state framework (approximated); 35 state/UT polygons
+    size_bytes: 14392562
+    sha256: 0e918c9734cf662086a3ad89ea6e2487ba13ff96d9b8f13effb4701fbc2e426f
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.geojson
+  - name: india-states-2001-approximated.gpkg
+    format: gpkg
+    size: 5.6 MB
+    storage: release
+    description: 2001 state framework (approximated); 35 state/UT polygons
+    size_bytes: 5836800
+    sha256: 53db3560a4055c2b905feded0bfa82226f9912dd2092b0e7db66bbbe750db883
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.gpkg
+  - name: india-states-2001-approximated.parquet
+    format: parquet
+    size: 4.9 MB
+    storage: release
+    description: 2001 state framework (approximated); 35 state/UT polygons
+    size_bytes: 5146102
+    sha256: a02d9ff68214a7d85469592cea5ee6ca74d01f82b577911de78443380305b893
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/historical-states-2001-2026-11-29/india-states-2001-approximated.parquet
+  - name: India-State-Districts-1941.parquet
+    format: parquet
+    size: 389 KB
+    storage: release
+    description: Original 1941 district snapshot
+    size_bytes: 398753
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1941.parquet
+  - name: India-State-Districts-1941.geojsonl.7z
+    format: geojsonl.7z
+    size: 277 KB
+    storage: release
+    description: Original 1941 district snapshot
+    size_bytes: 283584
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1941.geojsonl.7z
+  - name: India-State-Districts-1941.pmtiles
+    format: pmtiles
+    size: 161 KB
+    storage: release
+    description: Original 1941 district snapshot
+    size_bytes: 165065
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1941.pmtiles
+  - name: India-State-Districts-1951.parquet
+    format: parquet
+    size: 293 KB
+    storage: release
+    description: Original 1951 district snapshot
+    size_bytes: 300538
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1951.parquet
+  - name: India-State-Districts-1951.geojsonl.7z
+    format: geojsonl.7z
+    size: 199 KB
+    storage: release
+    description: Original 1951 district snapshot
+    size_bytes: 203647
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1951.geojsonl.7z
+  - name: India-State-Districts-1951.pmtiles
+    format: pmtiles
+    size: 132 KB
+    storage: release
+    description: Original 1951 district snapshot
+    size_bytes: 134935
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1951.pmtiles
+  - name: India-State-Districts-1961.parquet
+    format: parquet
+    size: 324 KB
+    storage: release
+    description: Original 1961 district snapshot
+    size_bytes: 331794
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1961.parquet
+  - name: India-State-Districts-1961.geojsonl.7z
+    format: geojsonl.7z
+    size: 224 KB
+    storage: release
+    description: Original 1961 district snapshot
+    size_bytes: 229843
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1961.geojsonl.7z
+  - name: India-State-Districts-1961.pmtiles
+    format: pmtiles
+    size: 143 KB
+    storage: release
+    description: Original 1961 district snapshot
+    size_bytes: 146527
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1961.pmtiles
+  - name: India-State-Districts-1971.parquet
+    format: parquet
+    size: 284 KB
+    storage: release
+    description: Original 1971 district snapshot
+    size_bytes: 290860
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1971.parquet
+  - name: India-State-Districts-1971.geojsonl.7z
+    format: geojsonl.7z
     size: 195 KB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/census/historical/snapshot-inspection.json
+    storage: release
+    description: Original 1971 district snapshot
+    size_bytes: 200037
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1971.geojsonl.7z
+  - name: India-State-Districts-1971.pmtiles
+    format: pmtiles
+    size: 137 KB
+    storage: release
+    description: Original 1971 district snapshot
+    size_bytes: 140680
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1971.pmtiles
+  - name: India-State-Districts-1981.parquet
+    format: parquet
+    size: 280 KB
+    storage: release
+    description: Original 1981 district snapshot
+    size_bytes: 286913
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1981.parquet
+  - name: India-State-Districts-1981.geojsonl.7z
+    format: geojsonl.7z
+    size: 195 KB
+    storage: release
+    description: Original 1981 district snapshot
+    size_bytes: 199372
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1981.geojsonl.7z
+  - name: India-State-Districts-1981.pmtiles
+    format: pmtiles
+    size: 146 KB
+    storage: release
+    description: Original 1981 district snapshot
+    size_bytes: 149872
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1981.pmtiles
+  - name: India-State-Districts-1991.parquet
+    format: parquet
+    size: 382 KB
+    storage: release
+    description: Original 1991 district snapshot
+    size_bytes: 390920
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1991.parquet
+  - name: India-State-Districts-1991.geojsonl.7z
+    format: geojsonl.7z
+    size: 272 KB
+    storage: release
+    description: Original 1991 district snapshot
+    size_bytes: 278142
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1991.geojsonl.7z
+  - name: India-State-Districts-1991.pmtiles
+    format: pmtiles
+    size: 169 KB
+    storage: release
+    description: Original 1991 district snapshot
+    size_bytes: 172553
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-1991.pmtiles
+  - name: India-State-Districts-2001.parquet
+    format: parquet
+    size: 372 KB
+    storage: release
+    description: Original 2001 district snapshot
+    size_bytes: 381397
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-2001.parquet
+  - name: India-State-Districts-2001.geojsonl.7z
+    format: geojsonl.7z
+    size: 263 KB
+    storage: release
+    description: Original 2001 district snapshot
+    size_bytes: 268843
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-2001.geojsonl.7z
+  - name: India-State-Districts-2001.pmtiles
+    format: pmtiles
+    size: 189 KB
+    storage: release
+    description: Original 2001 district snapshot
+    size_bytes: 193057
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/census/historical/India-State-Districts-2001.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/census/historical
 - name: population-age-sex
   title: Population by Age and Sex (WorldPop)
@@ -2732,11 +2926,11 @@
 - name: air-quality-monitor-coverage
   title: Air Quality Monitor Coverage by State and District
   description: 'How well each state and district is covered by India''s continuous
-    air quality monitoring network. For every unit: the number of CPCB monitors inside
-    it, the number of monitored cities, and the share of its area lying within 50
-    km of any monitor. Nationally 36.2% of India''s land area is within 50 km of a
-    monitor, and 564 of 785 districts have none at all -- the figure behind any claim
-    that a district or state has an air quality reading.'
+    air quality monitoring network. For every unit: the number of CPCB monitors assigned
+    to it, the number of monitored cities, and the share of its area lying within
+    50 km of any monitor. Nationally 36.2% of India''s land area is within 50 km of
+    a monitor, and 564 of 785 districts have none at all -- the figure behind any
+    claim that a district or state has an air quality reading.'
   category: environment
   level: district
   formats:
@@ -2745,7 +2939,6 @@
   storage: repo
   release_tag: null
   url: data/air-quality
-  last_updated: "2026-11-29"
   sources:
   - name: Continuous Ambient Air Quality Monitoring network
     url: https://airquality.cpcb.gov.in/
@@ -2760,11 +2953,12 @@
     spatial: India (national)
     temporal: '2026'
     admin_level: 3
+  last_updated: '2026-11-29'
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: monitor-coverage.csv
     format: csv
-    size: ''
+    size: 32 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/air-quality/monitor-coverage.csv
 - name: env-coastal
@@ -4336,7 +4530,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/soil-bulk-density-india-2026-11-29/india-bulk-density-100-200cm.tif
   - name: national-verification.json
     format: json
-    size: ''
+    size: 34 KB
     storage: repo
     description: Full national raster verification report
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/soil-bulk-density/national-verification.json
@@ -5050,7 +5244,7 @@
   files:
   - name: delhi-bus.gpkg
     format: gpkg
-    size: ''
+    size: 38.3 MB
     storage: release
     description: Bus -- DTC and DIMTS; GeoPackage -- all GIS layers
     label: GeoPackage -- all GIS layers
@@ -5060,7 +5254,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus.gpkg
   - name: delhi-bus-stops.geojson
     format: geojson
-    size: ''
+    size: 2.7 MB
     storage: release
     description: Bus -- DTC and DIMTS; Stops GeoJSON
     label: Stops GeoJSON
@@ -5070,7 +5264,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus-stops.geojson
   - name: delhi-bus-routes.geojson
     format: geojson
-    size: ''
+    size: 21.9 MB
     storage: release
     description: Bus -- DTC and DIMTS; Routes GeoJSON
     label: Routes GeoJSON
@@ -5080,7 +5274,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus-routes.geojson
   - name: delhi-bus-shapes.geojson
     format: geojson
-    size: ''
+    size: 21.2 MB
     storage: release
     description: Bus -- DTC and DIMTS; Shapes GeoJSON
     label: Shapes GeoJSON
@@ -5090,7 +5284,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus-shapes.geojson
   - name: delhi_buses_static_gtfs_v1.zip
     format: zip
-    size: ''
+    size: 28.7 MB
     storage: release
     description: Bus -- DTC and DIMTS; Original GTFS ZIP
     label: Original GTFS ZIP
@@ -5100,7 +5294,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi_buses_static_gtfs_v1.zip
   - name: delhi-bus-routes.csv
     format: csv
-    size: ''
+    size: 217 KB
     storage: release
     description: Bus -- DTC and DIMTS; Route table CSV
     label: Route table CSV
@@ -5110,7 +5304,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus-routes.csv
   - name: delhi-bus-route-shape-links.csv
     format: csv
-    size: ''
+    size: 65 KB
     storage: release
     description: Bus -- DTC and DIMTS; Route-to-shape CSV
     label: Route-to-shape CSV
@@ -5120,7 +5314,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-bus-route-shape-links.csv
   - name: delhi-metro.gpkg
     format: gpkg
-    size: ''
+    size: 468 KB
     storage: release
     description: Metro -- DMRC feed; GeoPackage -- all GIS layers
     label: GeoPackage -- all GIS layers
@@ -5130,7 +5324,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro.gpkg
   - name: delhi-metro-stops.geojson
     format: geojson
-    size: ''
+    size: 88 KB
     storage: release
     description: Metro -- DMRC feed; Stops GeoJSON
     label: Stops GeoJSON
@@ -5140,7 +5334,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro-stops.geojson
   - name: delhi-metro-routes.geojson
     format: geojson
-    size: ''
+    size: 162 KB
     storage: release
     description: Metro -- DMRC feed; Routes GeoJSON
     label: Routes GeoJSON
@@ -5150,7 +5344,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro-routes.geojson
   - name: delhi-metro-shapes.geojson
     format: geojson
-    size: ''
+    size: 151 KB
     storage: release
     description: Metro -- DMRC feed; Shapes GeoJSON
     label: Shapes GeoJSON
@@ -5160,7 +5354,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro-shapes.geojson
   - name: dmrc_static_gtfs_v1.zip
     format: zip
-    size: ''
+    size: 1.1 MB
     storage: release
     description: Metro -- DMRC feed; Original GTFS ZIP
     label: Original GTFS ZIP
@@ -5170,7 +5364,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/dmrc_static_gtfs_v1.zip
   - name: delhi-metro-routes.csv
     format: csv
-    size: ''
+    size: 2 KB
     storage: release
     description: Metro -- DMRC feed; Route table CSV
     label: Route table CSV
@@ -5180,7 +5374,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro-routes.csv
   - name: delhi-metro-route-shape-links.csv
     format: csv
-    size: ''
+    size: 618 B
     storage: release
     description: Metro -- DMRC feed; Route-to-shape CSV
     label: Route-to-shape CSV
@@ -5190,7 +5384,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/delhi-transit-gis-2026-11-29/delhi-metro-route-shape-links.csv
   - name: sources.csv
     format: csv
-    size: ''
+    size: 4 KB
     storage: repo
     description: Source register
     size_bytes: 4306
@@ -5198,7 +5392,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/transport/delhi-source-guide/sources.csv
   - name: sources.json
     format: json
-    size: ''
+    size: 8 KB
     storage: repo
     description: Source register
     size_bytes: 8129
@@ -5206,7 +5400,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/transport/delhi-source-guide/sources.json
   - name: verification.json
     format: json
-    size: ''
+    size: 6 KB
     storage: repo
     description: Verification and provenance
     size_bytes: 6154
@@ -5214,7 +5408,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/transport/delhi-source-guide/verification.json
   - name: source-receipts.json
     format: json
-    size: ''
+    size: 4 KB
     storage: repo
     description: Verification and provenance
     size_bytes: 3861
@@ -7255,6 +7449,41 @@
     storage: repo
     description: Polygon outlines of airport and aerodrome areas
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/transport/airports/INDIA_AIRPORTS_POLYGONS.geojson
+- name: up-dbn-2026-09-30
+  title: 'Uttar Pradesh telecom programme: 30 September 2026'
+  description: 'Digital Bharat Nidhi Mobile Tower Project: 270 commissioned towers
+    and 365 villages covered in 25 listed districts. All 75 portal districts included;
+    50 unlisted districts have blank counts, not zero. This is one programme, not
+    overall mobile coverage.'
+  category: infrastructure
+  level: null
+  formats:
+  - csv
+  license_id: LicenseRef-DBN-Reproduction
+  storage: repo
+  release_tag: null
+  url: data/infrastructure/telecom/up-dbn-2026-09-30
+  sources:
+  - name: DBN towers commissioned
+    url: https://dbn.gov.in/dashboard/mobile-tower-commissioned/uttar-pradesh
+    authority: Department of Telecommunications, Government of India
+  - name: DBN villages covered
+    url: https://dbn.gov.in/dashboard/mobile-tower-village-covered/uttar-pradesh
+    authority: Department of Telecommunications, Government of India
+  coverage:
+    spatial: Uttar Pradesh
+    temporal: '2026-09-30'
+    admin_level: 2
+  last_updated: '2026-12-12'
+  license_url: https://dbn.gov.in/policies/copyright-policy
+  files:
+  - name: up-dbn-2026-09-30.csv
+    format: csv
+    size: 13 KB
+    storage: repo
+    label: DBN programme snapshot, 30 September 2026
+    row_count: 75
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/telecom/up-dbn-2026-09-30/up-dbn-2026-09-30.csv
 - name: police-jurisdictions
   title: Police Station Jurisdictions
   description: Police station jurisdiction boundaries for select Indian states, useful
@@ -11577,6 +11806,41 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/buildings/urban/WB_AMRUT_buildings.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/buildings/urban
+- name: kolkata-legacy-wards
+  title: 'Kolkata: Legacy wards 1–141'
+  description: Legacy Kolkata ward polygons, numbered 1 to 141. Source reference date
+    unverified. Ward 36 geometry repaired on 12 December 2026. This is not a current
+    144-ward or 209-ward polygon edition; Joka wards 142-144 are absent.
+  category: urban
+  level: ward
+  formats:
+  - geojson
+  license_id: CC-BY-SA-2.5-IN
+  storage: repo
+  release_tag: null
+  url: data/urban/municipal-boundaries/kolkata
+  sources:
+  - name: DataMeet Municipal Spatial Data
+    url: https://github.com/datameet/Municipal_Spatial_Data/tree/master/Kolkata
+    authority: DataMeet community
+  - name: 2026 Schedule II amendment, 209 wards (text reference only)
+    url: https://www.kmcgov.in/KMCPortal/downloads/1728_UDMA_KMC_Act_Schedule_II_Amendment.pdf
+    authority: West Bengal Urban Development and Municipal Affairs
+  coverage:
+    spatial: Kolkata, West Bengal
+    temporal: Legacy edition; source date unverified
+    admin_level: null
+  last_updated: '2026-12-12'
+  license_url: https://creativecommons.org/licenses/by-sa/2.5/in/
+  files:
+  - name: kolkata.geojson
+    format: geojson
+    size: 2.7 MB
+    storage: repo
+    description: Ward 36 repaired; Joka 142-144 and 209-ward edition not represented.
+    label: Legacy wards 1–141
+    row_count: 141
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kolkata/kolkata.geojson
 - name: urban-built-up-surface
   title: Historical Built-up Surface (GHSL)
   description: Estimated built-up area in 1975, 1990, 2000, 2010 and 2020 for 640
