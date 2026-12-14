@@ -1,28 +1,28 @@
 {
   "name": "env-seismic-zones",
   "title": "Seismic Zones of India",
-  "description": "India seismic hazard zonation map delineating five earthquake risk zones (II-V) based on BIS IS 1893:2016 standards. Essential for earthquake risk assessment, structural engineering compliance, and disaster management planning.",
+  "description": "National seismic zone boundaries in Shapefile format. The BIS 2016 map classifies India into four zones (II, III, IV and V).",
   "category": "environment",
   "level": "seismic-zones",
   "coverage": {
     "spatial": "India (national)",
-    "temporal": "2016"
+    "temporal": "Published September 2022"
   },
   "sources": [
     {
-      "name": "National Disaster Management Authority / Bureau of Indian Standards",
-      "url": "https://data.gov.in/resource/seismic-zones-india",
-      "authority": "Bureau of Indian Standards (BIS)"
+      "name": "Shape file of Seismic Zones",
+      "url": "https://www.data.gov.in/resource/shape-file-seismic-zones",
+      "authority": "Ministry of Jal Shakti, Department of Water Resources, River Development and Ganga Rejuvenation"
     }
   ],
   "license": {
     "id": "GODL-2.0",
     "name": "Government Open Data License - India 2.0",
-    "url": "https://data.gov.in/government-open-data-license-india"
+    "url": "https://www.data.gov.in/Godl"
   },
-  "formats": ["Shapefile", "KML"],
-  "coordinate_system": "EPSG:4326",
+  "formats": ["Shapefile"],
+  "coordinate_system": "See the .prj file in the source ZIP",
   "storage": "external",
-  "external_url": "https://data.gov.in/resource/seismic-zones-india",
-  "external_docs": "https://ndma.gov.in/Natural-Hazards/Earthquakes"
+  "external_url": "https://www.data.gov.in/resource/shape-file-seismic-zones",
+  "external_docs": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247533&lang=2&reg=48"
 }

@@ -12,21 +12,21 @@
   storage: release
   release_tag: admin/blocks
   url: data/administrative/blocks
-  last_updated: "2024-08-15"
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
     authority: Ministry of Panchayati Raj
   - name: PMGSY (OMMAS)
-    url: https://omms.nic.in/
+    url: https://pmgsy.dord.gov.in/
     authority: Ministry of Rural Development
   - name: Bhuvan
     url: https://bhuvan.nrsc.gov.in/
     authority: ISRO/NRSC
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: 4
+  last_updated: '2024-08-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: bhuvan_blocks.geojsonl.7z
@@ -430,10 +430,9 @@
   storage: release
   release_tag: admin/habitations
   url: data/administrative/habitations
-  last_updated: "2024-08-15"
   sources:
   - name: PMGSY (OMMAS)
-    url: https://omms.nic.in/
+    url: https://pmgsy.dord.gov.in/
     authority: Ministry of Rural Development
   - name: Bhuvan
     url: https://bhuvan.nrsc.gov.in/
@@ -443,8 +442,9 @@
     authority: Ministry of Drinking Water and Sanitation
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: 7
+  last_updated: '2024-08-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: ESRI_Sentinel2_10m_2023_Builtup_Area.geojsonl.7z
@@ -3007,9 +3007,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/ibtracs-india-1980-2025
 - name: env-dem
   title: Digital Elevation Model (ALOS AW3D30)
-  description: 30-meter resolution digital elevation model covering India from JAXA's
-    ALOS World 3D-30m dataset. Elevation, slope, and aspect data for terrain analysis,
-    watershed delineation, and flood modeling.
+  description: ALOS World 3D (AW3D30) is a digital surface model with a grid spacing
+    of about 30 m. The Earth Engine collection includes elevation, mask and scene
+    count bands.
   category: environment
   level: dem
   formats:
@@ -3020,14 +3020,14 @@
   url: data/environment/dem
   sources:
   - name: ALOS World 3D-30m
-    url: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm
+    url: https://earth.jaxa.jp/en/data/2552/index.html
     authority: JAXA Earth Observation Research Center
   coverage:
     spatial: India (national)
-    temporal: '2021'
+    temporal: 2006-2011 (ALOS observations)
   license_url: https://earth.jaxa.jp/policy/en.html
-  external_url: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm
-  external_docs: https://www.eorc.jaxa.jp/ALOS/en/aw3d30/aw3d30v3.2_product_e_e1.2.pdf
+  external_url: https://developers.google.com/earth-engine/datasets/catalog/JAXA_ALOS_AW3D30_V4_1
+  external_docs: https://earth.jaxa.jp/en/data/2552/index.html
   files: []
 - name: env-district-terrain
   title: District Elevation and Slope (SRTM)
@@ -3664,7 +3664,7 @@
       It differs from the current upstream Parquet; see README.md for the source trail
       and archive hashes.
   - name: PM GatiShakti
-    url: https://pmgatishakti.gov.in/
+    url: https://www.dpiit.gov.in/static/uploads/2026/03/863a5fef349d79a1bba316c4b51eaacb.pdf#page=49
     authority: DPIIT
   - name: Survey of India
     url: https://onlinemaps.surveyofindia.gov.in/
@@ -4144,28 +4144,27 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/mining/india_mining_polygons_maus_v2_2019.geojson
 - name: env-seismic-zones
   title: Seismic Zones of India
-  description: India seismic hazard zonation map delineating five earthquake risk
-    zones (II-V) based on BIS IS 1893:2016 standards. Essential for earthquake risk
-    assessment, structural engineering compliance, and disaster management planning.
+  description: National seismic zone boundaries in Shapefile format. The BIS 2016
+    map classifies India into four zones (II, III, IV and V).
   category: environment
   level: seismic-zones
   formats:
   - Shapefile
-  - KML
   license_id: GODL-2.0
   storage: external
   release_tag: null
   url: data/environment/seismic-zones
   sources:
-  - name: National Disaster Management Authority / Bureau of Indian Standards
-    url: https://data.gov.in/resource/seismic-zones-india
-    authority: Bureau of Indian Standards (BIS)
+  - name: Shape file of Seismic Zones
+    url: https://www.data.gov.in/resource/shape-file-seismic-zones
+    authority: Ministry of Jal Shakti, Department of Water Resources, River Development
+      and Ganga Rejuvenation
   coverage:
     spatial: India (national)
-    temporal: '2016'
-  license_url: https://data.gov.in/government-open-data-license-india
-  external_url: https://data.gov.in/resource/seismic-zones-india
-  external_docs: https://ndma.gov.in/Natural-Hazards/Earthquakes
+    temporal: Published September 2022
+  license_url: https://www.data.gov.in/Godl
+  external_url: https://www.data.gov.in/resource/shape-file-seismic-zones
+  external_docs: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247533&lang=2&reg=48
   files: []
 - name: env-soil
   title: Soil Map of India (FAO DSMW)
@@ -4181,16 +4180,16 @@
   storage: repo
   release_tag: null
   url: data/environment/soil
-  last_updated: "2026-03-16"
   sources:
   - name: FAO/UNESCO Digital Soil Map of the World (DSMW)
-    url: https://data.apps.fao.org/map/catalog/srv/search?keyword=DSMW
+    url: https://www.fao.org/land-water/land/land-governance-and-planning/land-resources-planning-toolbox/detail/fao-digital-soil-map-of-the-world-%28dsmw%29/en
     authority: Food and Agriculture Organization / UNESCO
   coverage:
     spatial: India (national)
     temporal: '1995'
     admin_level: null
-  license_url: https://www.fao.org/land-water/land/land-governance/land-resources-planning-toolbox/category/details/en/c/1026564/
+  last_updated: '2026-03-16'
+  license_url: https://www.fao.org/land-water/land/land-governance-and-planning/land-resources-planning-toolbox/detail/fao-digital-soil-map-of-the-world-%28dsmw%29/en
   files:
   - name: INDIA_SOIL_MAP_FAO.geojson
     format: geojson
@@ -4707,13 +4706,13 @@
   url: data/environment/worldcover
   sources:
   - name: ESA WorldCover
-    url: https://worldcover2021.esa.int/downloader
+    url: https://zenodo.org/records/7254221
     authority: European Space Agency
   coverage:
     spatial: India (national)
     temporal: '2021'
   license_url: https://creativecommons.org/licenses/by/4.0/
-  external_url: https://worldcover2021.esa.int/downloader
+  external_url: https://zenodo.org/records/7254221
   external_docs: https://esa-worldcover.org/en/data-access
   files: []
 - name: shrug
@@ -5739,7 +5738,8 @@
   storage: release
   release_tag: infra/pmgsy-roads
   url: data/infrastructure/pmgsy-roads
-  last_updated: "2026-03-15"
+  guide_url: /downloads/pmgsy-roads/
+  guide_label: Choose road layer & format
   sources:
   - name: PMGSY GeoSadak Open Data
     url: https://geosadak-pmgsy.nic.in/OpenData
@@ -5754,7 +5754,8 @@
     spatial: India (national)
     temporal: '2024'
     admin_level: null
-  license_url: https://data.gov.in/government-open-data-license-india
+  last_updated: '2026-03-15'
+  license_url: https://www.data.gov.in/Godl
   files:
   - name: GatiShakti_MORD_Bridges.geojsonl.7z
     format: geojsonl.7z
@@ -5877,8 +5878,6 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/pmgsy-roads/pmgsy_roads_proposals_rcplwea.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/pmgsy-roads
-  guide_url: "/downloads/pmgsy-roads/"
-  guide_label: "Choose road layer & format"
 - name: infra-railways
   title: Indian Railways
   description: Comprehensive Indian railway data -- track lines, stations, level crossings,
@@ -6207,14 +6206,14 @@
   guide_label: Choose layer & state
   sources:
   - name: Ministry of Rural Development (OMMAS/PMGSY)
-    url: https://omms.nic.in/
+    url: https://pmgsy.dord.gov.in/
     authority: Ministry of Rural Development
   coverage:
     spatial: India (national)
     temporal: Source reference dates unverified; see individual files
     admin_level: null
   last_updated: '2024-08-15'
-  license_url: https://data.gov.in/government-open-data-license-india
+  license_url: https://www.data.gov.in/Godl
   files:
   - name: block-boundaries/AndhraPradesh.zip
     format: zip
@@ -7131,7 +7130,6 @@
   storage: release
   release_tag: infra/urban-roads
   url: data/infrastructure/urban-roads
-  last_updated: "2026-03-15"
   sources:
   - name: AMRUT / Bhuvan
     url: https://bhuvan.nrsc.gov.in/
@@ -7140,7 +7138,7 @@
     url: https://bhuvan.nrsc.gov.in/
     authority: ISRO
   - name: Telangana CDMA
-    url: https://cdma.telangana.gov.in/
+    url: https://www.telangana.gov.in/departments/municipal-administration-urban-development/
     authority: CDMA Telangana
   - name: ramSeraph/indian_transport
     url: https://github.com/ramSeraph/indian_transport
@@ -7149,6 +7147,7 @@
     spatial: India (select cities and states)
     temporal: '2024'
     admin_level: null
+  last_updated: '2026-03-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: AMRUT_Bridges_and_Flyovers.geojsonl.7z
@@ -10197,11 +10196,10 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/remote-sensing/population-density
 - name: rs-ndvi
   title: NDVI India (Bhuvan/ISRO OCM-2)
-  description: Normalized Difference Vegetation Index (NDVI) composites for India
-    from ISRO's Oceansat-2 OCM sensor at 1 km resolution (fortnightly, 2011-2021).
-    Useful for vegetation health monitoring, agricultural drought assessment, and
-    land cover change analysis.
-  category: "environment"
+  description: Fortnightly vegetation index (NDVI) composites from the Oceansat-2
+    Ocean Colour Monitor. NRSC distributes the 1,080 m GeoTIFFs through the Bhuvan
+    Open Data Archive.
+  category: environment
   level: ndvi
   formats:
   - GeoTIFF
@@ -10210,15 +10208,15 @@
   release_tag: null
   url: data/remote-sensing/ndvi
   sources:
-  - name: Bhuvan NDVI Portal
-    url: https://bhuvan-app1.nrsc.gov.in/thematic/thematic/index.php
+  - name: Bhuvan Open Data Archive
+    url: https://bhuvan-app3.nrsc.gov.in/data/download/tools/download1/tooldown1.php
     authority: ISRO / National Remote Sensing Centre
   coverage:
     spatial: India (national)
-    temporal: 2011-2021
-  license_url: https://data.gov.in/government-open-data-license-india
-  external_url: https://bhuvan-app1.nrsc.gov.in/thematic/thematic/index.php
-  external_docs: https://bhuvan.nrsc.gov.in/home/index.php
+    temporal: Fortnightly production began in January 2012
+  license_url: https://www.data.gov.in/Godl
+  external_url: https://bhuvan-app3.nrsc.gov.in/data/download/tools/download1/tooldown1.php
+  external_docs: https://bhuvan-app3.nrsc.gov.in/data/download/tools/document/OCM2%20NDVI%20Filtered%20Product_for_bhuvan.pdf
   files: []
 - name: soi-reference
   title: Survey of India Reference Data
@@ -14269,7 +14267,6 @@
   storage: release
   release_tag: water/urban-water
   url: data/water/urban-water
-  last_updated: "2026-03-15"
   sources:
   - name: Swachh Bharat Mission (SBM)
     url: https://sbm.gov.in/
@@ -14284,7 +14281,8 @@
     spatial: India (national)
     temporal: '2024'
     admin_level: null
-  license_url: https://data.gov.in/government-open-data-license-india
+  last_updated: '2026-03-15'
+  license_url: https://www.data.gov.in/Godl
   files:
   - name: SBM_Ghats.geojsonl.7z
     format: geojsonl.7z
@@ -14523,7 +14521,6 @@
   storage: release
   release_tag: water/waterbody-census
   url: data/water/waterbody-census
-  last_updated: "2026-03-15"
   sources:
   - name: Jal Dharohar (National Water Body Census)
     url: https://jaldhrohar.gov.in/
@@ -14535,7 +14532,8 @@
     spatial: India (national)
     temporal: '2024'
     admin_level: null
-  license_url: https://data.gov.in/government-open-data-license-india
+  last_updated: '2026-03-15'
+  license_url: https://www.data.gov.in/Godl
   files:
   - name: JalDharohar_Waterbody_Census.geojsonl.7z
     format: geojsonl.7z

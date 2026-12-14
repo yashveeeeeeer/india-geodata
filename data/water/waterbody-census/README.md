@@ -30,4 +30,4 @@ gh release download water/waterbody-census --repo yashveeeeeeer/india-geodata
 
 ## License
 
-**India Open Government License** -- https://data.gov.in/government-open-data-license-india
+**India Open Government License** -- https://www.data.gov.in/Godl

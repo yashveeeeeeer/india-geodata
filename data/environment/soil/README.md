@@ -45,7 +45,7 @@ This classification map has no density field. For modelled density by coordinate
 **FAO Digital Soil Map of the World (DSMW)**
 - Scale: 1:5,000,000
 - Original source: FAO-UNESCO Soil Map of the World
-- URL: https://data.apps.fao.org/map/catalog/srv/search?keyword=DSMW
+- URL: https://www.fao.org/land-water/land/land-governance-and-planning/land-resources-planning-toolbox/detail/fao-digital-soil-map-of-the-world-%28dsmw%29/en
 - India features extracted from the global dataset using GeoPandas
 
 ## License

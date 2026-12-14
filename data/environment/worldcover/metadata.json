@@ -11,7 +11,7 @@
   "sources": [
     {
       "name": "ESA WorldCover",
-      "url": "https://worldcover2021.esa.int/downloader",
+      "url": "https://zenodo.org/records/7254221",
       "authority": "European Space Agency"
     }
   ],
@@ -23,6 +23,6 @@
   "formats": ["GeoTIFF"],
   "coordinate_system": "EPSG:4326",
   "storage": "external",
-  "external_url": "https://worldcover2021.esa.int/downloader",
+  "external_url": "https://zenodo.org/records/7254221",
   "external_docs": "https://esa-worldcover.org/en/data-access"
 }
