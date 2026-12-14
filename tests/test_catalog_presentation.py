@@ -13,6 +13,26 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class CatalogueTests(unittest.TestCase):
+    def test_municipal_geojson_copies(self):
+        root = ROOT/'data/urban/municipal-boundaries'
+        metadata = json.loads((root/'metadata.json').read_bytes())
+        catalogue = yaml.safe_load((ROOT/'docs/_data/catalog.yml').read_text(encoding='utf-8'))
+        files = {f['name'] for item in catalogue if item['name'] == metadata['name'] for f in item['files']}
+        for path in metadata['storage']['archive_only']:
+            source = root / path
+            derived = source.with_suffix('.checked.geojson')
+            self.assertNotIn(path, files)
+            self.assertIn(derived.relative_to(root).as_posix(), files)
+            raw = source.read_text(encoding='utf-8-sig')
+            if path == 'kochi/KCH_wards.geojson':
+                features = [json.loads(line) for line in raw.splitlines() if line.strip()]
+            else:
+                features = json.JSONDecoder().raw_decode(raw)[0]['features']
+            output = json.loads(derived.read_bytes())
+            self.assertEqual(output['type'], 'FeatureCollection')
+            self.assertEqual([f['properties'] for f in features],
+                             [f['properties'] for f in output['features']], path)
+
     def test_release_only_and_mixed_directories(self):
         spec = importlib.util.spec_from_file_location('catalog', ROOT/'scripts/generate-catalog.py')
         generator = importlib.util.module_from_spec(spec)

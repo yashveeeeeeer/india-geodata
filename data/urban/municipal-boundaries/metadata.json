@@ -1,18 +1,18 @@
 {
   "name": "urban-municipal",
-  "title": "Municipal Boundaries",
-  "description": "Outer boundary polygons of municipal corporations, municipalities, and town councils (Urban Local Bodies) across India. From DataMeet.",
+  "title": "Municipal Boundaries and City Facilities",
+  "description": "Municipal limits, wards, zones and public facilities from DataMeet. Layers and reference years vary by city. Files marked .checked are derived copies.",
   "category": "urban",
   "level": "municipal",
   "coverage": {
-    "spatial": "India (national)",
+    "spatial": "Selected Indian cities and metropolitan areas",
     "temporal": "Source reference dates unverified; see individual files",
     "admin_level": null
   },
   "sources": [
     {
       "name": "DataMeet",
-      "url": "https://github.com/datameet/maps",
+      "url": "https://github.com/datameet/Municipal_Spatial_Data",
       "authority": "DataMeet Community"
     }
   ],
@@ -29,7 +29,25 @@
   "coordinate_system": "EPSG:4326",
   "storage": {
     "repo_files": true,
-    "release_tag": null
+    "release_tag": null,
+    "archive_only": [
+      "ahmedabad/Ward_office.geojson",
+      "ahmedabad/Zonal_office.geojson",
+      "bangalore/BBMP.geojson",
+      "bhopal/Bhopal_wards.geojson",
+      "coimbatore/CbeCensus2011Wards.geojson",
+      "kanpur/Kanpur_wards.geojson",
+      "katihar/Katihar_Wards.geojson",
+      "kochi/KCH_wards.geojson",
+      "mira-bhayandar/Mira-Bhayandar.geojson",
+      "mumbai/bmc_electoral_wards_2017",
+      "mumbai/slumClusters.geojson",
+      "nmmc/NMC_ElectoralWards.geojson",
+      "purnia/Purnia_Wards.geojson",
+      "vadodara/vardodara_wards.geojson"
+    ]
   },
-  "last_updated": "2024-08-15"
+  "terms_summary": "Check each city’s source notes for attribution and terms. Ahmedabad lists CC BY-SA 2.5 India.",
+  "last_updated": "2026-12-14",
+  "checked_on": "2026-12-14"
 }
