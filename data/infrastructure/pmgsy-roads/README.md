@@ -33,9 +33,9 @@ gh release download infra/pmgsy-roads --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **PMGSY GeoSadak Open Data** -- https://geosadak-pmgsy.nic.in/OpenData
+- **PMGSY GeoSadak data release** -- https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1909253
 - **PM GatiShakti National Master Plan** -- https://bharatmaps.gov.in/
-- **indian_transport** by ramSeraph -- https://github.com/ramSeraph/indian_transport
+- **indian_transport** by ramSeraph -- https://github.com/ramSeraph/indian_transport/releases/tag/pmgsy-roads
 
 ## License
 
