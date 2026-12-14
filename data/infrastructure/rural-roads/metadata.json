@@ -1,7 +1,7 @@
 {
   "name": "infra-rural-roads",
   "title": "Rural Roads (PMGSY)",
-  "description": "PMGSY road networks for 24 states and union territories. Separate block boundaries, facilities, habitations and road proposals cover 29 states and union territories. Choose a layer to see its coverage.",
+  "description": "PMGSY road networks, proposed roads, block boundaries, facilities and habitations for 29 states and union territories.",
   "category": "infrastructure",
   "level": "rural-roads",
   "coverage": {
@@ -28,7 +28,11 @@
   "coordinate_system": "EPSG:4326",
   "storage": {
     "repo_files": true,
-    "release_tag": "infra/rural-roads-large"
+    "release_tag": "infra/rural-roads-large",
+    "archive_only": [
+      "road-network/Karnataka-split.zip",
+      "Karnataka-split.z01"
+    ]
   },
   "last_updated": "2024-08-15",
   "guide_url": "/downloads/rural-roads/",

@@ -39,7 +39,16 @@
   "coordinate_system": "EPSG:4326",
   "storage": {
     "repo_files": false,
-    "release_tag": "urban/boundaries"
+    "release_tag": "urban/boundaries",
+    "release_layers": [
+      "BBMP_Bangalore_Slum_Boundaries",
+      "DUSIB_Delhi_Slum_Boundaries",
+      "TNGIS_TN_Slum_Boundaries",
+      "TRACGIS_GHMC_Slums",
+      "TS_CDMA_Slum_Boundaries",
+      "UMD_Mumbai_Slum_Boundaries_2016",
+      "WB_AMRUT_Slum_boundaries"
+    ]
   },
   "last_updated": "2024-08-15"
 }

@@ -1,7 +1,7 @@
 {
   "name": "urban-wards",
   "title": "Municipal Wards",
-  "description": "Municipal ward boundaries for 28 cities across India -- the smallest urban electoral and administrative unit. From SBM, AMRUT, and DataMeet.",
+  "description": "Ward boundaries from SBM, AMRUT, Living Atlas and Shillong, with separate layers for urban local bodies and SBM areas.",
   "category": "urban",
   "level": "ward",
   "coverage": {
@@ -39,7 +39,16 @@
   "coordinate_system": "EPSG:4326",
   "storage": {
     "repo_files": false,
-    "release_tag": "urban/boundaries"
+    "release_tag": "urban/boundaries",
+    "release_layers": [
+      "LivingAtlas_Wards",
+      "SBM_Areas",
+      "SBM_ULBs",
+      "SBM_Wards",
+      "Shillong_Wards",
+      "WB_AMRUT_ULBs",
+      "WB_AMRUT_Wards"
+    ]
   },
   "last_updated": "2024-08-15"
 }

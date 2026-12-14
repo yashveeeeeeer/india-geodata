@@ -13,6 +13,40 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class CatalogueTests(unittest.TestCase):
+    def test_release_only_and_mixed_directories(self):
+        spec = importlib.util.spec_from_file_location('catalog', ROOT/'scripts/generate-catalog.py')
+        generator = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(generator)
+        asset = {'name': 'layer.parquet', 'size': 123, 'url': 'https://example.org/layer.parquet'}
+        with patch.object(generator, 'fetch_release_assets', return_value=[asset]):
+            for path, expected in [('police', {'release'}), ('administrative/states', {'release', 'repo'}),
+                                   ('administrative/districts', {'release', 'repo'}), ('postal', {'release', 'repo'})]:
+                metadata = ROOT / 'data' / path / 'metadata.json'
+                item = generator.process_metadata_file(str(metadata), str(ROOT))
+                self.assertEqual({f['storage'] for f in item['files']}, expected, path)
+
+    def test_urban_downloads_partition_the_shared_release(self):
+        catalog = yaml.safe_load((ROOT/'docs/_data/catalog.yml').read_text(encoding='utf-8'))
+        files = []
+        for name in ('wards', 'slums', 'localities'):
+            item = next(e for e in catalog if e['name'] == 'urban-' + name)
+            metadata = json.loads((ROOT/item['url']/'metadata.json').read_text(encoding='utf-8'))
+            expected = {layer + '.' + ext for layer in metadata['storage']['release_layers']
+                        for ext in ('parquet', 'pmtiles', 'geojsonl.7z')}
+            self.assertEqual({f['name'] for f in item['files']}, expected)
+            files.extend(f['download_url'] for f in item['files'])
+        self.assertEqual(len(files), len(set(files)))
+
+    def test_rural_road_downloads_are_complete_archives(self):
+        groups = json.loads((ROOT/'docs/_data/grouped_downloads.json').read_text(encoding='utf-8'))
+        roads = next(e for e in groups if e['name'] == 'infra-rural-roads')
+        network = [f for f in roads['files'] if f['layer'] == 'Existing road network']
+        self.assertEqual(len(network), 29)
+        self.assertEqual(len({f['region'] for f in network}), 29)
+        self.assertTrue(all(f['url'].endswith('.zip') and '-split.' not in f['url'] for f in network))
+        karnataka = next(f for f in network if f['region'] == 'Karnataka')
+        self.assertTrue(karnataka['url'].endswith('/infra/rural-roads-large/Karnataka.zip'))
+
     def test_pmgsy_downloads_survive_without_release_api_access(self):
         spec = importlib.util.spec_from_file_location('catalog', ROOT/'scripts/generate-catalog.py')
         catalog_module = importlib.util.module_from_spec(spec)
