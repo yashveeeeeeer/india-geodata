@@ -12,7 +12,13 @@ Building footprint polygons for India from Microsoft GlobalMLBuildingFootprints.
 
 [Download from India GeoData](https://github.com/yashveeeeeeer/india-geodata/releases/tag/buildings/microsoft)
 
-For GeoJSONL, save all three volumes in the same folder and open `ms_buildings_india.geojsonl.7z.001` with 7-Zip. The four GeoParquet files can be opened individually. The two JSON indexes describe the GeoParquet and PMTiles coverage.
+## Coverage by format
+
+The four GeoParquet files contain 43,409,882 rows. Their easternmost coordinate is 77.9701°E, so combining them still leaves out eastern locations. Use `ms_buildings_india.parquet.meta.json` to check each file's extent.
+
+The GeoJSONL archive contains 86,783,030 lines and includes footprints east of 78°E. Save all three volumes in the same folder and open `ms_buildings_india.geojsonl.7z.001` with 7-Zip. Allow 31.7 GB for the extracted file.
+
+For map display, use the two PMTiles files with `ms_buildings_india.mosaic.json`.
 
 ## Source
 

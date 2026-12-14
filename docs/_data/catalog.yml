@@ -11185,8 +11185,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/buildings/google
 - name: buildings-microsoft
   title: Microsoft Building Footprints India
-  description: Microsoft building footprints for India in four GeoParquet files, two
-    PMTiles files and one GeoJSONL archive split into three parts.
+  description: Microsoft building footprints for India. The four GeoParquet files
+    cover only part of India, all west of 78°E. For wider coverage, download all three
+    GeoJSONL archive parts.
   category: urban
   level: buildings-microsoft
   formats:
@@ -11205,8 +11206,8 @@
     url: https://github.com/ramSeraph/indian_buildings/releases/tag/MSBI
     authority: ramSeraph (aggregated from upstream sources)
   coverage:
-    spatial: India (national)
-    temporal: '2023'
+    spatial: India. GeoParquet coverage ends at 77.9701°E.
+    temporal: MSBI release published in November 2025. Imagery dates unspecified.
   license_url: https://opendatacommons.org/licenses/odbl/1-0/
   files:
   - name: ms_buildings_india-part0000.pmtiles
