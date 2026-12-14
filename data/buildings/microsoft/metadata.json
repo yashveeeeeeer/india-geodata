@@ -1,12 +1,12 @@
 {
   "name": "buildings-microsoft",
   "title": "Microsoft Building Footprints India",
-  "description": "Microsoft building footprints for India in four GeoParquet files, two PMTiles files and one GeoJSONL archive split into three parts.",
+  "description": "Microsoft building footprints for India. The four GeoParquet files cover only part of India, all west of 78°E. For wider coverage, download all three GeoJSONL archive parts.",
   "category": "urban",
   "level": "buildings-microsoft",
   "coverage": {
-    "spatial": "India (national)",
-    "temporal": "2023"
+    "spatial": "India. GeoParquet coverage ends at 77.9701°E.",
+    "temporal": "MSBI release published in November 2025. Imagery dates unspecified."
   },
   "sources": [
     {
