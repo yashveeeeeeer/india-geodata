@@ -11,8 +11,8 @@ Natural boundaries, environmental observations and recorded events across India.
 | `landuse/` | Land use classification data |
 | `earthquakes/` | USGS earthquake epicentres with event dates, magnitudes and dated CSV/GIS downloads |
 | `soil/` | Soil classification map (FAO DSMW) |
-| `flood-inventory/` | India Flood Inventory -- 1,006 flood event polygons (1960s–2020) |
-| `flood-atlas/` | India Flood Atlas -- district/state/subbasin flood statistics (1901–2020) |
+| [flood-inventory/](flood-inventory/) | Districts affected by 290 reported flood events, 2014-2016 |
+| [flood-atlas/](flood-atlas/) | Annual flood area and fraction by district and state, 1901-2020, plus flood risk tables |
 
 ## Sources
 

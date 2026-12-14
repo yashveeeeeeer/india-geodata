@@ -1,7 +1,9 @@
 # India Flood Atlas
 
-District-wise, state-wise, and sub-basin-wise flood statistics for India
-(1901–2020), produced by the Water and Climate Lab at IIT Gandhinagar.
+The Water and Climate Lab at IIT Gandhinagar provides 120 annual values
+(1901-2020) for 711 district IDs and 34 state-level IDs. The risk tables use
+742 district IDs, 40 state-level IDs and 80 sub-basin IDs. Check the IDs before
+joining tables. The sub-basin file contains risk indicators only.
 
 ## Contents
 

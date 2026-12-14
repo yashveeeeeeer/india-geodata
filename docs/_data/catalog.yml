@@ -3429,9 +3429,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/firms-india-2026-12-12
 - name: env-flood-atlas
   title: India Flood Atlas
-  description: District-wise, state-wise, and sub-basin-wise annual flood area, flood
-    fraction, and flood risk data for India (1901-2020) derived from H08-CaMa-Flood
-    hydrological/hydrodynamic modeling at 10 km resolution.
+  description: Annual flood area and fraction for 711 districts and 34 states and
+    union territories, 1901-2020. Separate risk tables cover 742 district units, 40
+    state-level units and 80 sub-basins.
   category: environment
   level: flood-atlas
   formats:
@@ -3499,9 +3499,9 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/flood-atlas/Subbasin_Wise_flood_risk_data.json
 - name: env-flood-inventory
   title: India Flood Inventory
-  description: Multi-source geospatial inventory of 1,006 flood events across India
-    (1960s-2020) with flood extent polygons, dates, affected states and districts,
-    and causal factors.
+  description: Districts affected by 290 IMD flood events from 2014 to 2016. Each
+    polygon represents a reported district. The checked copy contains 1,005 event
+    and district pairs, with dates and reported causes.
   category: environment
   level: flood-inventory
   formats:
@@ -3511,17 +3511,22 @@
   release_tag: environment/flood-inventory
   url: data/environment/flood-inventory
   sources:
-  - name: India Flood Inventory (IFI)
-    url: https://github.com/hydrosenselab/India-Flood-Inventory
+  - name: India Flood Inventory, corrected Shapefile (Girish Patidar)
+    url: https://github.com/hydrosenselab/India-Flood-Inventory/tree/db1d8f8321e8dfaebc87369f77474a6e8d66f5fa/Shapefile_corrected
     authority: HydroSense Lab, IIT Delhi (Saharia et al.)
   citation: 'Saharia, M., Jain, A., Baishya, R.R. et al. India flood inventory: creation
     of a multi-source national geospatial database to facilitate comprehensive flood
     research. Nat Hazards 108, 619-633 (2021). https://doi.org/10.1007/s11069-021-04698-6'
   coverage:
-    spatial: India (national)
-    temporal: 1960s-2020
+    spatial: India, 321 affected districts
+    temporal: 2014-2016
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
+  - name: INDIA_FLOOD_INVENTORY_V3.checked.geojson
+    format: geojson
+    size: 24.8 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/flood-inventory/INDIA_FLOOD_INVENTORY_V3.checked.geojson
   - name: INDIA_FLOOD_INVENTORY_V3.geojson
     format: geojson
     size: 28.6 MB

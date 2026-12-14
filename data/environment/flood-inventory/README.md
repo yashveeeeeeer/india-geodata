@@ -1,13 +1,27 @@
-# India Flood Inventory (IFI v3.0)
+# India Flood Inventory, 2014-2016
 
-Multi-source geospatial inventory of flood events across India, produced by
-the HydroSense Lab at IIT Delhi in collaboration with IMD.
+The [district layer](https://github.com/hydrosenselab/India-Flood-Inventory/tree/db1d8f8321e8dfaebc87369f77474a6e8d66f5fa/Shapefile_corrected) covers
+290 IMD event IDs and 321 districts. Count distinct `FID` values to count events.
+The polygons show the affected districts. They do not measure the area inundated.
+Use this layer's dates and IDs together. Later inventory tables can assign a
+different date or district list to the same ID.
 
 ## Contents
 
 | File | Description | Size |
 |---|---|---|
-| `INDIA_FLOOD_INVENTORY_V3.geojson` | 1,006 flood event polygons with dates, states, districts, and causal factors | ~28.6 MB |
+| [Checked GeoJSON](https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/flood-inventory/INDIA_FLOOD_INVENTORY_V3.checked.geojson) | 1,005 distinct event and district pairs | 24.8 MiB |
+| [Original GeoJSON](https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/flood-inventory/INDIA_FLOOD_INVENTORY_V3.geojson) | 1,006 records, including one duplicate | 28.6 MiB |
+
+The [check script](../../../scripts/check-flood-inventory.py) removes the repeated
+Etah record for `UEI-IMD-FL-2015-0100` and repairs the self-intersecting Cuddalore
+rings for `UEI-IMD-FL-2015-0092` and `UEI-IMD-FL-2015-0093`. The district bounds,
+attributes and event count are unchanged. To rebuild with Python and Shapely 2,
+run this from the repository root after downloading the original.
+
+```bash
+python scripts/check-flood-inventory.py INDIA_FLOOD_INVENTORY_V3.geojson INDIA_FLOOD_INVENTORY_V3.checked.geojson
+```
 
 ## Attributes
 
@@ -19,7 +33,7 @@ the HydroSense Lab at IIT Delhi in collaboration with IMD.
 
 ## Source
 
-- **Repository:** <https://github.com/hydrosenselab/India-Flood-Inventory>
+- **Repository:** [HydroSense Lab, IIT Delhi](https://github.com/hydrosenselab/India-Flood-Inventory). The corrected Shapefile credits Girish Patidar.
 - **Zenodo (latest):** <https://zenodo.org/doi/10.5281/zenodo.4742142>
 
 ## Citation
