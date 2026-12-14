@@ -5942,14 +5942,14 @@
   guide_url: /downloads/pmgsy-roads/
   guide_label: Choose road layer & format
   sources:
-  - name: PMGSY GeoSadak Open Data
-    url: https://geosadak-pmgsy.nic.in/OpenData
+  - name: PMGSY GeoSadak data release
+    url: https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1909253
     authority: Ministry of Rural Development
   - name: GatiShakti
     url: https://bharatmaps.gov.in/
     authority: DPIIT
   - name: ramSeraph/indian_transport
-    url: https://github.com/ramSeraph/indian_transport
+    url: https://github.com/ramSeraph/indian_transport/releases/tag/pmgsy-roads
     authority: ramSeraph (aggregated from government sources)
   coverage:
     spatial: India (national)
