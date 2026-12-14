@@ -1094,7 +1094,7 @@
   files:
   - name: district-population-2025.csv
     format: CSV
-    size: 75 KB
+    size: 73 KB
     storage: release
     description: District totals by sex and four broad age groups
     size_bytes: 74912
@@ -1104,7 +1104,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-age-sex-2025/district-population-2025.csv
   - name: district-population-2025.gpkg
     format: GeoPackage
-    size: 10.8 MB
+    size: 10.3 MB
     storage: release
     description: Census 2011 districts with 2025 estimates
     size_bytes: 10846208
@@ -1114,7 +1114,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-age-sex-2025/district-population-2025.gpkg
   - name: district-age-sex-2025.csv
     format: CSV
-    size: 828 KB
+    size: 809 KB
     storage: release
     description: Female, male and combined estimates for each age group
     size_bytes: 828090
@@ -1124,7 +1124,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-age-sex-2025/district-age-sex-2025.csv
   - name: worldpop-grids.csv
     format: CSV
-    size: 16 KB
+    size: 15 KB
     storage: release
     description: Source grid URLs, file sizes and SHA-256 checksums
     size_bytes: 15854
@@ -1162,7 +1162,7 @@
   files:
   - name: events.csv
     format: CSV
-    size: 49 KB
+    size: 48 KB
     storage: release
     description: One row per event with dates and report counts
     size_bytes: 49028
@@ -1172,7 +1172,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/idmc-india-displacement-2025-2026/events.csv
   - name: recommended.csv
     format: CSV
-    size: 443 KB
+    size: 432 KB
     storage: release
     description: Figures recommended by IDMC
     size_bytes: 442659
@@ -1182,7 +1182,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/idmc-india-displacement-2025-2026/recommended.csv
   - name: triangulation.csv
     format: CSV
-    size: 262 KB
+    size: 256 KB
     storage: release
     description: Reports used for triangulation
     size_bytes: 262326
@@ -1192,7 +1192,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/idmc-india-displacement-2025-2026/triangulation.csv
   - name: ind_idmc_idu_events.csv
     format: CSV
-    size: 706 KB
+    size: 689 KB
     storage: release
     description: Original India extract from HDX
     size_bytes: 705505
@@ -1252,7 +1252,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/global-mpi-india-2005-2021/global-mpi-2019-2021.csv
   - name: global-mpi-2019-2021.gpkg
     format: GeoPackage
-    size: 15.8 MB
+    size: 15.0 MB
     storage: release
     description: State and union territory indicators, 2019–21
     size_bytes: 15761408
@@ -1262,7 +1262,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/global-mpi-india-2005-2021/global-mpi-2019-2021.gpkg
   - name: global-mpi-2019-2021.geojson.zip
     format: GeoJSON ZIP
-    size: 7.8 MB
+    size: 7.4 MB
     storage: release
     description: State and union territory indicators, 2019–21
     size_bytes: 7771672
@@ -1334,7 +1334,7 @@
   files:
   - name: commuting-zones.gpkg
     format: GeoPackage
-    size: 3.2 MB
+    size: 3.1 MB
     storage: release
     description: Zone polygons clipped to the India outline
     size_bytes: 3235840
@@ -1344,7 +1344,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-commuting-zones-2023-03/commuting-zones.gpkg
   - name: commuting-zones.geojson.zip
     format: GeoJSON ZIP
-    size: 2.3 MB
+    size: 2.2 MB
     storage: release
     description: Zone polygons in WGS 84
     size_bytes: 2285991
@@ -1364,7 +1364,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-commuting-zones-2023-03/commuting-zones.csv
   - name: district-overlap.csv
     format: CSV
-    size: 128 KB
+    size: 125 KB
     storage: release
     description: Intersection area and share of each district
     size_bytes: 127875
@@ -1413,7 +1413,7 @@
   files:
   - name: crop-seasons.csv
     format: CSV
-    size: 55.0 MB
+    size: 52.5 MB
     storage: release
     description: Crop observations by season, including Whole Year
     size_bytes: 55037910
@@ -1423,7 +1423,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-crops-1997-2023/crop-seasons.csv
   - name: crop-totals.csv
     format: CSV
-    size: 6.5 MB
+    size: 6.2 MB
     storage: release
     description: Source rows labelled Total
     size_bytes: 6513415
@@ -1433,7 +1433,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-crops-1997-2023/crop-totals.csv
   - name: district-coverage.gpkg
     format: GeoPackage
-    size: 52.6 MB
+    size: 50.2 MB
     storage: release
     description: District reference map with reporting periods and row counts
     size_bytes: 52637696
@@ -1443,7 +1443,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-crops-1997-2023/district-coverage.gpkg
   - name: district-coverage.csv
     format: CSV
-    size: 49 KB
+    size: 47 KB
     storage: release
     description: Code pairs, years, crop counts and missing records
     size_bytes: 48621
@@ -1453,7 +1453,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-crops-1997-2023/district-coverage.csv
   - name: des-source.zip
     format: ZIP
-    size: 7.6 MB
+    size: 7.2 MB
     storage: release
     description: Original India Data Portal CSV
     size_bytes: 7555441
@@ -1497,7 +1497,7 @@
   files:
   - name: market-prices.csv
     format: CSV
-    size: 25.2 MB
+    size: 24.0 MB
     storage: release
     description: Retail and wholesale observations by market, January 1994 to July
       2023
@@ -1508,7 +1508,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/wfp-india-prices-1994-2026-10/market-prices.csv
   - name: markets.gpkg
     format: GeoPackage
-    size: 127 KB
+    size: 124 KB
     storage: release
     description: Market points with dates and observation counts
     size_bytes: 126976
@@ -1528,7 +1528,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/wfp-india-prices-1994-2026-10/markets.csv
   - name: zone-prices.csv
     format: CSV
-    size: 467 KB
+    size: 456 KB
     storage: release
     description: Retail prices by zone, August 2023 to October 2026
     size_bytes: 467446
@@ -1538,7 +1538,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/wfp-india-prices-1994-2026-10/zone-prices.csv
   - name: national-average.csv
     format: CSV
-    size: 76 KB
+    size: 74 KB
     storage: release
     description: National retail averages, July 2015 to June 2019
     size_bytes: 75955
@@ -1548,7 +1548,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/wfp-india-prices-1994-2026-10/national-average.csv
   - name: wfp-source.zip
     format: ZIP
-    size: 2.0 MB
+    size: 1.9 MB
     storage: release
     description: Original WFP prices and market directory
     size_bytes: 1989123
@@ -1588,7 +1588,7 @@
   files:
   - name: school-district-shares.csv
     format: CSV
-    size: 65 KB
+    size: 63 KB
     storage: release
     description: District percentages by distance
     size_bytes: 64946
@@ -1598,7 +1598,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-access-2026-02/school-district-shares.csv
   - name: school-access.csv
     format: CSV
-    size: 585 KB
+    size: 571 KB
     storage: release
     description: School access by population group
     size_bytes: 584532
@@ -2630,7 +2630,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/wri-india-1.3.0/wri-india.parquet
   - name: wri-fuel-summary.csv
     format: CSV
-    size: 1 KB
+    size: 173 B
     storage: release
     description: Counts and installed capacity by fuel
     size_bytes: 173
@@ -2979,7 +2979,7 @@
   files:
   - name: district-terrain.csv
     format: CSV
-    size: 42 KB
+    size: 41 KB
     storage: release
     description: Elevation, slope and sample counts by Census district
     size_bytes: 41797
@@ -2989,7 +2989,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/srtm-india-district-terrain-2000/district-terrain.csv
   - name: srtm-tiles.csv
     format: CSV
-    size: 61 KB
+    size: 59 KB
     storage: release
     description: Tile availability, source URLs and SHA-256 checksums
     size_bytes: 60679
@@ -3188,7 +3188,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/climate-trace-india-2026-09/emission-sources.gpkg
   - name: emission-sources.parquet
     format: GeoParquet
-    size: 320 KB
+    size: 312 KB
     storage: release
     description: Point sources by year
     size_bytes: 319771
@@ -3198,7 +3198,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/climate-trace-india-2026-09/emission-sources.parquet
   - name: point-emissions.csv
     format: CSV
-    size: 2.2 MB
+    size: 2.1 MB
     storage: release
     description: Point source and year
     size_bytes: 2236695
@@ -3208,7 +3208,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/climate-trace-india-2026-09/point-emissions.csv
   - name: district-sector.csv
     format: CSV
-    size: 224 KB
+    size: 218 KB
     storage: release
     description: Point emissions by Census district, sector and year
     size_bytes: 223668
@@ -3269,7 +3269,7 @@
   files:
   - name: district-month.csv
     format: CSV
-    size: 4.0 MB
+    size: 3.8 MB
     storage: release
     description: Monthly district counts by detection type
     size_bytes: 3964277
@@ -3279,7 +3279,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/district-month.csv
   - name: viirs-snpp-2012-2025.zip
     format: GeoParquet ZIP
-    size: 310.4 MB
+    size: 296.0 MB
     storage: release
     description: Annual Suomi NPP points
     size_bytes: 310368895
@@ -3289,7 +3289,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/viirs-snpp-2012-2025.zip
   - name: archive-coverage.csv
     format: CSV
-    size: 1 KB
+    size: 735 B
     storage: release
     description: Archive dates and counts
     size_bytes: 735
@@ -3299,7 +3299,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/archive-coverage.csv
   - name: viirs-2026-12-06-to-12.csv
     format: CSV
-    size: 2.9 MB
+    size: 2.8 MB
     storage: release
     description: NOAA-20 and NOAA-21 detections
     size_bytes: 2919095
@@ -3309,7 +3309,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/viirs-2026-12-06-to-12.csv
   - name: viirs-2026-12-06-to-12.gpkg
     format: GeoPackage
-    size: 5.1 MB
+    size: 4.9 MB
     storage: release
     description: NOAA-20 and NOAA-21 points
     size_bytes: 5115904
@@ -3319,7 +3319,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/viirs-2026-12-06-to-12.gpkg
   - name: district-day-2026-12-06-to-12.csv
     format: CSV
-    size: 153 KB
+    size: 150 KB
     storage: release
     description: Daily counts by satellite and district
     size_bytes: 153494
@@ -3329,7 +3329,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/firms-india-2026-12-12/district-day-2026-12-06-to-12.csv
   - name: firms-source-csv.zip
     format: CSV ZIP
-    size: 171.3 MB
+    size: 163.4 MB
     storage: release
     description: Original country files and South Asia feeds
     size_bytes: 171294716
@@ -3476,7 +3476,7 @@
   files:
   - name: flood-map-index.csv
     format: CSV
-    size: 1 KB
+    size: 890 B
     storage: release
     description: Dates, versions, status, bounds and marked pixel counts
     size_bytes: 890
@@ -3486,7 +3486,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-proxies-2023-2024/flood-map-index.csv
   - name: delhi-2023-07-12.tif
     format: GeoTIFF
-    size: 592 KB
+    size: 579 KB
     storage: release
     description: New Delhi, 12 July 2023, v0.9
     size_bytes: 592414
@@ -3495,7 +3495,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-proxies-2023-2024/delhi-2023-07-12.tif
   - name: odisha-dana-2024-10-28.tif
     format: GeoTIFF
-    size: 785 KB
+    size: 766 KB
     storage: release
     description: Odisha, 28 October 2024, v0.9
     size_bytes: 784722
@@ -3504,7 +3504,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-proxies-2023-2024/odisha-dana-2024-10-28.tif
   - name: northern-haryana-2023-07-12-superseded.tif
     format: GeoTIFF
-    size: 565 KB
+    size: 551 KB
     storage: release
     description: Archive only. Northern Haryana, 12 July 2023, v0.4, superseded
     size_bytes: 564692
@@ -3513,7 +3513,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-proxies-2023-2024/northern-haryana-2023-07-12-superseded.tif
   - name: eos-rs_20230712_fpm_s1_india_newdelhi_floods_v0.9.zip
     format: ZIP
-    size: 17.9 MB
+    size: 17.0 MB
     storage: release
     description: Original New Delhi map and notes, v0.9
     size_bytes: 17852824
@@ -3522,7 +3522,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-proxies-2023-2024/eos-rs_20230712_fpm_s1_india_newdelhi_floods_v0.9.zip
   - name: eos-rs_20241028_fpm_s1_india_cyclone_dana_floods_v0.9.zip
     format: ZIP
-    size: 23.4 MB
+    size: 22.3 MB
     storage: release
     description: Original Cyclone Dana map and notes, v0.9
     size_bytes: 23434817
@@ -3531,7 +3531,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-proxies-2023-2024/eos-rs_20241028_fpm_s1_india_cyclone_dana_floods_v0.9.zip
   - name: eos-rs_20230712_fpm_s1_india_northernharyana_floods_v0.4.zip
     format: ZIP
-    size: 18.8 MB
+    size: 17.9 MB
     storage: release
     description: Archived northern Haryana map and notes, v0.4, superseded
     size_bytes: 18792696
@@ -4399,7 +4399,7 @@
   files:
   - name: annual-loss.csv
     format: CSV
-    size: 247 KB
+    size: 241 KB
     storage: release
     description: Hectares lost by district and year, with blanks for Lakshadweep
     size_bytes: 246842
@@ -4409,7 +4409,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-tree-cover-loss-2001-2025/annual-loss.csv
   - name: district-tree-cover.csv
     format: CSV
-    size: 44 KB
+    size: 43 KB
     storage: release
     description: Land area, baseline canopy area and cumulative loss
     size_bytes: 43818
@@ -4419,7 +4419,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-tree-cover-loss-2001-2025/district-tree-cover.csv
   - name: district-tree-cover.gpkg
     format: GeoPackage
-    size: 10.8 MB
+    size: 10.3 MB
     storage: release
     description: District map with coverage and cumulative loss
     size_bytes: 10825728
@@ -4474,7 +4474,7 @@
   files:
   - name: tsunami-observations.csv
     format: CSV
-    size: 40 KB
+    size: 39 KB
     storage: release
     description: All India observation records
     size_bytes: 39611
@@ -4494,7 +4494,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/noaa-india-tsunami-2026-12-13/tsunami-events.csv
   - name: tsunami-observations.gpkg
     format: GeoPackage
-    size: 172 KB
+    size: 168 KB
     storage: release
     description: Geolocated reports
     size_bytes: 172032
@@ -4514,7 +4514,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/noaa-india-tsunami-2026-12-13/tsunami-observations.geojson.zip
   - name: noaa-source-pages.zip
     format: JSON ZIP
-    size: 173 KB
+    size: 169 KB
     storage: release
     description: Original India observations and global event pages
     size_bytes: 173422
@@ -4562,7 +4562,7 @@
   files:
   - name: district-fapar.csv.gz
     format: CSV gzip
-    size: 3.4 MB
+    size: 3.2 MB
     storage: release
     description: District means and cell counts
     size_bytes: 3405377
@@ -4572,7 +4572,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fapar-2012-2026-11/district-fapar.csv.gz
   - name: district-fapar.parquet
     format: Parquet
-    size: 2.8 MB
+    size: 2.7 MB
     storage: release
     description: District means and cell counts
     size_bytes: 2844703
@@ -4582,7 +4582,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fapar-2012-2026-11/district-fapar.parquet
   - name: raster-index.csv
     format: CSV
-    size: 60 KB
+    size: 59 KB
     storage: release
     description: Dates, filenames and product versions
     size_bytes: 60415
@@ -4592,7 +4592,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fapar-2012-2026-11/raster-index.csv
   - name: fapar-india-2012-2026.zip
     format: GeoTIFF ZIP
-    size: 95.3 MB
+    size: 90.8 MB
     storage: release
     description: Original yearly archives
     size_bytes: 95254686
@@ -4693,7 +4693,7 @@
   files:
   - name: district-estimates-2015.csv
     format: CSV
-    size: 38 KB
+    size: 37 KB
     storage: release
     description: Estimated counts and valid cells by Census district
     size_bytes: 38089
@@ -4703,7 +4703,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-births-pregnancies-2015/district-estimates-2015.csv
   - name: district-estimates-2015.gpkg
     format: GeoPackage
-    size: 10.8 MB
+    size: 10.3 MB
     storage: release
     description: Districts with 2015 estimates
     size_bytes: 10821632
@@ -4713,7 +4713,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-births-pregnancies-2015/district-estimates-2015.gpkg
   - name: India_1km_Births.7z
     format: 7z
-    size: 14.2 MB
+    size: 13.6 MB
     storage: release
     description: Original births grid with documentation
     size_bytes: 14234416
@@ -4722,7 +4722,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/worldpop-india-births-pregnancies-2015/India_1km_Births.7z
   - name: India_1km_Pregnancies.7z
     format: 7z
-    size: 14.2 MB
+    size: 13.6 MB
     storage: release
     description: Original pregnancies grid with documentation
     size_bytes: 14239945
@@ -4762,7 +4762,7 @@
   files:
   - name: health-district-shares.csv
     format: CSV
-    size: 86 KB
+    size: 84 KB
     storage: release
     description: District percentages by travel time
     size_bytes: 85574
@@ -4772,7 +4772,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-access-2026-02/health-district-shares.csv
   - name: hospital-access.csv
     format: CSV
-    size: 1.3 MB
+    size: 1.2 MB
     storage: release
     description: Hospital access by population group
     size_bytes: 1302891
@@ -4782,7 +4782,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-access-2026-02/hospital-access.csv
   - name: primary-access.csv
     format: CSV
-    size: 300 KB
+    size: 293 KB
     storage: release
     description: Primary care access by population group
     size_bytes: 299660
@@ -5192,7 +5192,7 @@
   files:
   - name: ferry-terminals.gpkg
     format: GeoPackage
-    size: 315 KB
+    size: 308 KB
     storage: release
     description: Ferry terminal points and polygons
     size_bytes: 315392
@@ -5202,7 +5202,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-ferry-terminals-2026-10/ferry-terminals.gpkg
   - name: ferry-terminals.geojson.zip
     format: GeoJSON ZIP
-    size: 33 KB
+    size: 32 KB
     storage: release
     description: Ferry terminal features
     size_bytes: 33182
@@ -5212,7 +5212,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-ferry-terminals-2026-10/ferry-terminals.geojson.zip
   - name: other-port-features.gpkg
     format: GeoPackage
-    size: 205 KB
+    size: 200 KB
     storage: release
     description: Other port and harbour features
     size_bytes: 204800
@@ -5222,7 +5222,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-ferry-terminals-2026-10/other-port-features.gpkg
   - name: other-port-features.geojson.zip
     format: GeoJSON ZIP
-    size: 33 KB
+    size: 32 KB
     storage: release
     description: Other features in the extract
     size_bytes: 32926
@@ -5232,7 +5232,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-ferry-terminals-2026-10/other-port-features.geojson.zip
   - name: feature-index.csv
     format: CSV
-    size: 155 KB
+    size: 152 KB
     storage: release
     description: Attributes, geometry types and outline flags
     size_bytes: 155221
@@ -5242,7 +5242,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-ferry-terminals-2026-10/feature-index.csv
   - name: hotosm_ind_sea_ports_osm_gpkg.zip
     format: ZIP
-    size: 124 KB
+    size: 121 KB
     storage: release
     description: Original HOT export with configuration and notes
     size_bytes: 123546
@@ -6071,7 +6071,7 @@
   files:
   - name: classified-roads.parquet
     format: GeoParquet
-    size: 284.7 MB
+    size: 271.5 MB
     storage: release
     description: Classified lines, original surface fields and an OSM-first class
     size_bytes: 284723185
@@ -6081,7 +6081,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/heigit-india-road-surfaces-2024/classified-roads.parquet
   - name: road-surface-summary.csv
     format: CSV
-    size: 1 KB
+    size: 316 B
     storage: release
     description: Coverage by surface and evidence source
     size_bytes: 316
@@ -11272,7 +11272,7 @@
   files:
   - name: district-built-up.csv
     format: CSV
-    size: 199 KB
+    size: 194 KB
     storage: release
     description: Built-up area and grid coverage for each district and year
     size_bytes: 198600
@@ -11282,7 +11282,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/ghsl-india-built-1975-2020/district-built-up.csv
   - name: district-built-up.gpkg
     format: GeoPackage
-    size: 10.8 MB
+    size: 10.3 MB
     storage: release
     description: Census districts with built-up area for all five years
     size_bytes: 10846208
@@ -14322,7 +14322,7 @@
   files:
   - name: district-water.csv
     format: CSV
-    size: 103 KB
+    size: 100 KB
     storage: release
     description: Area by transition class and area with at least 90% water occurrence
     size_bytes: 102532
@@ -14332,7 +14332,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/jrc-india-surface-water-1984-2024/district-water.csv
   - name: district-water.gpkg
     format: GeoPackage
-    size: 10.9 MB
+    size: 10.4 MB
     storage: release
     description: Census districts with water statistics
     size_bytes: 10878976
@@ -14342,7 +14342,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/jrc-india-surface-water-1984-2024/district-water.gpkg
   - name: district-occurrence.csv
     format: CSV
-    size: 1.0 MB
+    size: 977 KB
     storage: release
     description: District area for each occurrence value from 0 to 100%
     size_bytes: 1000305
@@ -14352,7 +14352,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/jrc-india-surface-water-1984-2024/district-occurrence.csv
   - name: india-water-1984-2024.zip
     format: GeoTIFF ZIP
-    size: 244.0 MB
+    size: 232.7 MB
     storage: release
     description: 11 two-band GeoTIFF tiles clipped to India
     size_bytes: 243965784
