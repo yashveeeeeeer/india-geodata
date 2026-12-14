@@ -11717,9 +11717,9 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Localities.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/urban/boundaries
 - name: urban-municipal
-  title: Municipal Boundaries
-  description: Outer boundary polygons of municipal corporations, municipalities,
-    and town councils (Urban Local Bodies) across India. From DataMeet.
+  title: Municipal Boundaries and City Facilities
+  description: Municipal limits, wards, zones and public facilities from DataMeet.
+    Layers and reference years vary by city. Files marked .checked are derived copies.
   category: urban
   level: municipal
   formats:
@@ -11730,15 +11730,18 @@
   storage: repo
   release_tag: null
   url: data/urban/municipal-boundaries
-  last_updated: "2024-08-15"
   sources:
   - name: DataMeet
-    url: https://github.com/datameet/maps
+    url: https://github.com/datameet/Municipal_Spatial_Data
     authority: DataMeet Community
+  terms_summary: Check each city’s source notes for attribution and terms. Ahmedabad
+    lists CC BY-SA 2.5 India.
   coverage:
-    spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    spatial: Selected Indian cities and metropolitan areas
+    temporal: Source reference dates unverified; see individual files
     admin_level: null
+  last_updated: '2026-12-14'
+  checked_on: '2026-12-14'
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: ahmedabad/AMC Facilities.kml
@@ -11767,26 +11770,26 @@
     size: 7 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/ahmedabad/Swimming_pools.geojson
-  - name: ahmedabad/Ward_office.geojson
+  - name: ahmedabad/Ward_office.checked.geojson
     format: geojson
-    size: 27 KB
+    size: 11 KB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/ahmedabad/Ward_office.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/ahmedabad/Ward_office.checked.geojson
   - name: ahmedabad/Wards.geojson
     format: geojson
     size: 1.2 MB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/ahmedabad/Wards.geojson
-  - name: ahmedabad/Zonal_office.geojson
+  - name: ahmedabad/Zonal_office.checked.geojson
     format: geojson
-    size: 3 KB
+    size: 787 B
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/ahmedabad/Zonal_office.geojson
-  - name: bangalore/BBMP.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/ahmedabad/Zonal_office.checked.geojson
+  - name: bangalore/BBMP.checked.geojson
     format: geojson
-    size: 2.0 MB
+    size: 1.7 MB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bangalore/BBMP.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bangalore/BBMP.checked.geojson
   - name: bangalore/BBMP_oldWards.geojson
     format: geojson
     size: 1.8 MB
@@ -11802,11 +11805,11 @@
     size: 598 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bangalore/Readme.md
-  - name: bhopal/Bhopal_wards.geojson
+  - name: bhopal/Bhopal_wards.checked.geojson
     format: geojson
-    size: 1.7 MB
+    size: 290 KB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bhopal/Bhopal_wards.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bhopal/Bhopal_wards.checked.geojson
   - name: bhopal/Planning_ Boundary_ 2031.geojson
     format: geojson
     size: 360 KB
@@ -11991,11 +11994,11 @@
     size: 367 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/coimbatore/Cbe2011Wards.geojson
-  - name: coimbatore/CbeCensus2011Wards.geojson
+  - name: coimbatore/CbeCensus2011Wards.checked.geojson
     format: geojson
-    size: 134 KB
+    size: 118 KB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/coimbatore/CbeCensus2011Wards.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/coimbatore/CbeCensus2011Wards.checked.geojson
   - name: coimbatore/ReadMe.md
     format: md
     size: 496 B
@@ -12166,11 +12169,11 @@
     size: 68 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kanpur/Kanpur_wards-SHP.zip
-  - name: kanpur/Kanpur_wards.geojson
+  - name: kanpur/Kanpur_wards.checked.geojson
     format: geojson
-    size: 200 KB
+    size: 202 KB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kanpur/Kanpur_wards.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kanpur/Kanpur_wards.checked.geojson
   - name: kanpur/kanpur_nagar_nigam.jpg
     format: jpg
     size: 18.0 MB
@@ -12196,11 +12199,11 @@
     size: 88 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/katihar/Katihar_Wards-SHP.zip
-  - name: katihar/Katihar_Wards.geojson
+  - name: katihar/Katihar_Wards.checked.geojson
     format: geojson
-    size: 377 KB
+    size: 331 KB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/katihar/Katihar_Wards.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/katihar/Katihar_Wards.checked.geojson
   - name: katihar/Readme.md
     format: md
     size: 546 B
@@ -12236,14 +12239,14 @@
     size: 71 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kochi/KCH_Corporation_Boundary.geojson
-  - name: kochi/KCH_wards.geojson
+  - name: kochi/KCH_wards.checked.geojson
     format: geojson
-    size: 921 KB
+    size: 874 KB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kochi/KCH_wards.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kochi/KCH_wards.checked.geojson
   - name: kolkata/Readme.md
     format: md
-    size: 504 B
+    size: 1 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kolkata/Readme.md
   - name: kolkata/kolkata.geojson
@@ -12251,6 +12254,11 @@
     size: 2.7 MB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kolkata/kolkata.geojson
+  - name: kolkata/repair-audit.json
+    format: json
+    size: 644 B
+    storage: repo
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kolkata/repair-audit.json
   - name: lucknow/Lucknow_city_boundary-SHP.zip
     format: zip
     size: 4 KB
@@ -12291,11 +12299,11 @@
     size: 11 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/lucknow/readme.md
-  - name: mira-bhayandar/Mira-Bhayandar.geojson
+  - name: mira-bhayandar/Mira-Bhayandar.checked.geojson
     format: geojson
-    size: 13 KB
+    size: 4 KB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/mira-bhayandar/Mira-Bhayandar.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/mira-bhayandar/Mira-Bhayandar.checked.geojson
   - name: mira-bhayandar/Readme.md
     format: md
     size: 481 B
@@ -12331,21 +12339,21 @@
     size: 534 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/mumbai/Readme.md
-  - name: mumbai/bmc_electoral_wards_2017
-    format: unknown
-    size: 2.9 MB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/mumbai/bmc_electoral_wards_2017
-  - name: mumbai/slumClusters.geojson
+  - name: mumbai/bmc_electoral_wards_2017.checked.geojson
     format: geojson
-    size: 3.2 MB
+    size: 2.6 MB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/mumbai/slumClusters.geojson
-  - name: nmmc/NMC_ElectoralWards.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/mumbai/bmc_electoral_wards_2017.checked.geojson
+  - name: mumbai/slumClusters.checked.geojson
     format: geojson
-    size: 415 KB
+    size: 2.8 MB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/nmmc/NMC_ElectoralWards.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/mumbai/slumClusters.checked.geojson
+  - name: nmmc/NMC_ElectoralWards.checked.geojson
+    format: geojson
+    size: 360 KB
+    storage: repo
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/nmmc/NMC_ElectoralWards.checked.geojson
   - name: nmmc/NMMCElection_final_ward 18032015.kml
     format: kml
     size: 1.0 MB
@@ -12407,11 +12415,11 @@
     size: 165 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/purnia/Purnia_Wards-SHP.zip
-  - name: purnia/Purnia_Wards.geojson
+  - name: purnia/Purnia_Wards.checked.geojson
     format: geojson
-    size: 666 KB
+    size: 584 KB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/purnia/Purnia_Wards.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/purnia/Purnia_Wards.checked.geojson
   - name: purnia/Readme.md
     format: md
     size: 536 B
@@ -12422,11 +12430,11 @@
     size: 55 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/vadodara/vadodara_wards.kml
-  - name: vadodara/vardodara_wards.geojson
+  - name: vadodara/vardodara_wards.checked.geojson
     format: geojson
-    size: 143 KB
+    size: 57 KB
     storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/vadodara/vardodara_wards.geojson
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/vadodara/vardodara_wards.checked.geojson
   - name: vijayawada/Readme.md
     format: md
     size: 574 B
