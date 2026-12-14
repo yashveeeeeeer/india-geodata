@@ -1,17 +1,17 @@
 {
   "name": "env-flood-inventory",
   "title": "India Flood Inventory",
-  "description": "Multi-source geospatial inventory of 1,006 flood events across India (1960s-2020) with flood extent polygons, dates, affected states and districts, and causal factors.",
+  "description": "Districts affected by 290 IMD flood events from 2014 to 2016. Each polygon represents a reported district. The checked copy contains 1,005 event and district pairs, with dates and reported causes.",
   "category": "environment",
   "level": "flood-inventory",
   "coverage": {
-    "spatial": "India (national)",
-    "temporal": "1960s-2020"
+    "spatial": "India, 321 affected districts",
+    "temporal": "2014-2016"
   },
   "sources": [
     {
-      "name": "India Flood Inventory (IFI)",
-      "url": "https://github.com/hydrosenselab/India-Flood-Inventory",
+      "name": "India Flood Inventory, corrected Shapefile (Girish Patidar)",
+      "url": "https://github.com/hydrosenselab/India-Flood-Inventory/tree/db1d8f8321e8dfaebc87369f77474a6e8d66f5fa/Shapefile_corrected",
       "authority": "HydroSense Lab, IIT Delhi (Saharia et al.)"
     }
   ],
@@ -29,5 +29,7 @@
     "release_tag": "environment/flood-inventory"
   },
   "feature_count": 1006,
+  "checked_feature_count": 1005,
+  "event_count": 290,
   "citation": "Saharia, M., Jain, A., Baishya, R.R. et al. India flood inventory: creation of a multi-source national geospatial database to facilitate comprehensive flood research. Nat Hazards 108, 619-633 (2021). https://doi.org/10.1007/s11069-021-04698-6"
 }
