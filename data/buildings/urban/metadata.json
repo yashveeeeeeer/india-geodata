@@ -1,7 +1,7 @@
 {
   "name": "buildings-urban",
   "title": "Urban Buildings India",
-  "description": "State-wise urban building footprint polygons from AMRUT/Bhuvan, GSDL Delhi, VEDAS, NESDR, and other government sources. 84 files across 28 state/source groups (~9 GB total).",
+  "description": "Urban building footprints from AMRUT, Bhuvan, GSDL Delhi, VEDAS and NESDR. Each of the 28 collections includes GeoParquet, PMTiles and compressed GeoJSONL.",
   "category": "urban",
   "level": "buildings-urban",
   "coverage": {
@@ -48,6 +48,7 @@
   "coordinate_system": "EPSG:4326",
   "storage": {
     "repo_files": false,
-    "release_tag": "buildings/urban"
+    "release_tag": "buildings/urban",
+    "archive_only": ["PB_AMRUT_Buildings.parquet.damaged"]
   }
 }

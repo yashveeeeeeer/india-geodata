@@ -100,7 +100,10 @@ def get_format_from_filename(filename):
     lower = filename.lower()
     if lower.endswith(".csv.gz"):
         return "csv.gz"
-    if lower.endswith(".geojsonl.7z"):
+    stem, suffix = os.path.splitext(lower)
+    if lower.endswith(".geojsonl.7z") or (
+        stem.endswith(".geojsonl.7z") and len(suffix) == 4 and suffix[1:].isdigit()
+    ):
         return "geojsonl.7z"
     if lower.endswith(".geojson"):
         return "geojson"

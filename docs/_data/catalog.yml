@@ -10698,9 +10698,8 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/state-boundary/StateBoundary.shx
 - name: buildings-google
   title: Google Open Buildings India
-  description: ML-derived building footprint polygons for India from Google Open Buildings
-    V3 (2023). State-wise partitioned parquet files with confidence scores and geometry
-    (47 files, ~66 GB total).
+  description: Google Open Buildings V3 footprints for India (2023) with confidence
+    scores. The 32 GeoParquet files cover geographic tiles that can cross state boundaries.
   category: urban
   level: buildings-google
   formats:
@@ -10960,9 +10959,8 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/buildings/google
 - name: buildings-microsoft
   title: Microsoft Building Footprints India
-  description: ML-derived building footprint polygons for India from Microsoft global
-    building dataset. Partitioned parquet, GeoJSON archives, and metadata (11 files,
-    ~12 GB total).
+  description: Microsoft building footprints for India in four GeoParquet files, two
+    PMTiles files and one GeoJSONL archive split into three parts.
   category: urban
   level: buildings-microsoft
   formats:
@@ -11016,17 +11014,17 @@
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/buildings/microsoft/ms_buildings_india.011.parquet
   - name: ms_buildings_india.geojsonl.7z.001
-    format: '001'
+    format: geojsonl.7z
     size: 2.0 GB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/buildings/microsoft/ms_buildings_india.geojsonl.7z.001
   - name: ms_buildings_india.geojsonl.7z.002
-    format: '002'
+    format: geojsonl.7z
     size: 2.0 GB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/buildings/microsoft/ms_buildings_india.geojsonl.7z.002
   - name: ms_buildings_india.geojsonl.7z.003
-    format: '003'
+    format: geojsonl.7z
     size: 1.8 GB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/buildings/microsoft/ms_buildings_india.geojsonl.7z.003
@@ -11129,9 +11127,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-building-change-2016-2023
 - name: buildings-urban
   title: Urban Buildings India
-  description: State-wise urban building footprint polygons from AMRUT/Bhuvan, GSDL
-    Delhi, VEDAS, NESDR, and other government sources. 84 files across 28 state/source
-    groups (~9 GB total).
+  description: Urban building footprints from AMRUT, Bhuvan, GSDL Delhi, VEDAS and
+    NESDR. Each of the 28 collections includes GeoParquet, PMTiles and compressed
+    GeoJSONL.
   category: urban
   level: buildings-urban
   formats:

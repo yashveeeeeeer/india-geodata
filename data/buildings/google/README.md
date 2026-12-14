@@ -7,10 +7,12 @@ Building footprint polygons for India derived from Google Research Open Building
 | Item | Details |
 |------|---------|
 | **Assets** | 47 files |
-| **Total size** | ~66 GB |
+| **Total size** | 66.3 GiB |
 | **Formats** | Parquet, PMTiles |
 
-**External download:** Data is not hosted in this repository. Download from the source release.
+[Download from India GeoData](https://github.com/yashveeeeeeer/india-geodata/releases/tag/buildings/google)
+
+Use `google-open-buildings-india-2023.parquet.meta.json` to find the bounding box of each of the 32 Parquet files. The mosaic index lists 13 PMTiles files for map display.
 
 ## Source
 

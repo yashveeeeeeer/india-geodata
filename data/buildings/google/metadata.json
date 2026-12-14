@@ -1,7 +1,7 @@
 {
   "name": "buildings-google",
   "title": "Google Open Buildings India",
-  "description": "ML-derived building footprint polygons for India from Google Open Buildings V3 (2023). State-wise partitioned parquet files with confidence scores and geometry (47 files, ~66 GB total).",
+  "description": "Google Open Buildings V3 footprints for India (2023) with confidence scores. The 32 GeoParquet files cover geographic tiles that can cross state boundaries.",
   "category": "urban",
   "level": "buildings-google",
   "coverage": {
