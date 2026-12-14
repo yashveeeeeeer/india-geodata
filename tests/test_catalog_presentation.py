@@ -13,6 +13,19 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class CatalogueTests(unittest.TestCase):
+    def test_explicit_download_sizes(self):
+        spec = importlib.util.spec_from_file_location('catalog', ROOT/'scripts/generate-catalog.py')
+        generator = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(generator)
+        with patch.object(generator, 'fetch_release_assets', side_effect=AssertionError):
+            for folder in ('census/historical', 'air-quality'):
+                path = ROOT/'data'/folder/'metadata.json'
+                item = generator.process_metadata_file(str(path), str(ROOT))
+                self.assertTrue(item['files'])
+                for file in item['files']:
+                    size = file['size_bytes'] if file['storage'] == 'release' else (path.parent/file['name']).stat().st_size
+                    self.assertEqual(file['size'], generator.human_size(size))
+
     def test_shapefile_components(self):
         spec = importlib.util.spec_from_file_location('catalog', ROOT/'scripts/generate-catalog.py')
         generator = importlib.util.module_from_spec(spec)
