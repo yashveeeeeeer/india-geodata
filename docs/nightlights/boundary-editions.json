@@ -1,7 +1,7 @@
 {
   "checked_on": "2026-11-29",
   "code_sha256": "a5c0a02fc8dc3374399e204b14dccf6e20a67d7b20016af3cf5cceb815cd7049",
-  "published_boundary_index_sha256": "38e53698a2931b0282757965a9793aa23ab45922ad20e30cd87b88e584be6f04",
+  "published_boundary_index_sha256": "65f23cb439c4fb0e14fadcfdfd670fbd7812fc1c82f34c3d528e4186e8945462",
   "geometry_rule": "Repair polygonal copies; union repeated seat keys before extraction; exclude non-seat and Sangha geometry.",
   "editions": [
     {
@@ -427,16 +427,16 @@
         {
           "format": "GeoJSON",
           "url": "https://raw.githubusercontent.com/yashveeeeeeer/india-geodata/main/data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson",
-          "bytes": 1926034,
-          "sha256": "a107535720a916e35be7295873cb86c42363a2480f0452912083c931ac2b09f2"
+          "bytes": 1925484,
+          "sha256": "54840686c3c5ceabb223940127f3067d921d052abd312e2eb4c6784c323ffc41"
         }
       ],
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "input": {
         "kind": "repository",
         "path": "data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson",
-        "sha256": "a107535720a916e35be7295873cb86c42363a2480f0452912083c931ac2b09f2",
-        "bytes": 1926034,
+        "sha256": "54840686c3c5ceabb223940127f3067d921d052abd312e2eb4c6784c323ffc41",
+        "bytes": 1925484,
         "url": "https://raw.githubusercontent.com/yashveeeeeeer/india-geodata/main/data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson"
       },
       "source_rows": 543,

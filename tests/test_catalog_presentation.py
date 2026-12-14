@@ -13,6 +13,21 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class CatalogueTests(unittest.TestCase):
+    def test_simplified_parliamentary_download(self):
+        path = 'data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson'
+        raw = subprocess.check_output(['git', 'show', 'HEAD:' + path], cwd=ROOT)
+        for source in ('_data/electoral_editions.json', 'electoral/editions.json',
+                       'nightlights/boundary-editions.json'):
+            registry = json.loads((ROOT/'docs'/source).read_bytes())
+            entry = next(e for e in registry['editions'] if e['id'] == 'datameet-pc-simplified')
+            link = next(f for f in entry['downloads'] if f['url'].endswith('/' + path))
+            self.assertEqual(link['bytes'], len(raw), source)
+            self.assertEqual(link['sha256'], hashlib.sha256(raw).hexdigest(), source)
+        nightlights = json.loads((ROOT/'docs/nightlights/boundary-editions.json').read_bytes())
+        index = (ROOT/'docs/electoral/editions.json').read_bytes()
+        self.assertEqual(nightlights['published_boundary_index_sha256'], hashlib.sha256(index).hexdigest())
+        self.assertEqual(index, (ROOT/'docs/_data/electoral_editions.json').read_bytes())
+
     def test_building_archives(self):
         spec = importlib.util.spec_from_file_location('catalog', ROOT/'scripts/generate-catalog.py')
         generator = importlib.util.module_from_spec(spec)

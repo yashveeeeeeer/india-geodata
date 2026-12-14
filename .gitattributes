@@ -1,4 +1,7 @@
 # Keep verification code stable across Windows and Unix checkouts.
+data/electoral/parliamentary-constituencies/national/india_pc_2019_simplified.geojson text eol=lf
+docs/electoral/editions.json text eol=lf
+docs/_data/electoral_editions.json text eol=lf
 requirements-constituency-data.txt text eol=lf
 scripts/build-boundary-nightlights.py text eol=lf
 scripts/constituency_data.py text eol=lf
