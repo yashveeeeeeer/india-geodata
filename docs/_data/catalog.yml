@@ -213,12 +213,12 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/districts/census-2001/2001_Dist.prj
   - name: census-2001/2001_Dist.sbn
-    format: sbn
+    format: shapefile
     size: 6 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/districts/census-2001/2001_Dist.sbn
   - name: census-2001/2001_Dist.sbx
-    format: sbx
+    format: shapefile
     size: 604 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/districts/census-2001/2001_Dist.sbx
@@ -248,12 +248,12 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/districts/census-2011/2011_Dist.prj
   - name: census-2011/2011_Dist.sbn
-    format: sbn
+    format: shapefile
     size: 7 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/districts/census-2011/2011_Dist.sbn
   - name: census-2011/2011_Dist.sbx
-    format: sbx
+    format: shapefile
     size: 604 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/districts/census-2011/2011_Dist.sbx
@@ -7552,27 +7552,27 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/postal/pincodes-datameet/india_pincodes.sbx.zip
   - name: pincodes-datameet/india_pincodes.shp.z01
-    format: z01
+    format: zip-part
     size: 10.0 MB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/postal/pincodes-datameet/india_pincodes.shp.z01
   - name: pincodes-datameet/india_pincodes.shp.z02
-    format: z02
+    format: zip-part
     size: 10.0 MB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/postal/pincodes-datameet/india_pincodes.shp.z02
   - name: pincodes-datameet/india_pincodes.shp.z03
-    format: z03
+    format: zip-part
     size: 10.0 MB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/postal/pincodes-datameet/india_pincodes.shp.z03
   - name: pincodes-datameet/india_pincodes.shp.z04
-    format: z04
+    format: zip-part
     size: 10.0 MB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/postal/pincodes-datameet/india_pincodes.shp.z04
   - name: pincodes-datameet/india_pincodes.shp.z05
-    format: z05
+    format: zip-part
     size: 10.0 MB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/postal/pincodes-datameet/india_pincodes.shp.z05
@@ -10222,7 +10222,7 @@
   title: Survey of India Reference Data
   description: Survey of India topographic index maps, outline maps, and administrative
     reference boundaries -- the authoritative cartographic source for India.
-  category: "reference"
+  category: reference
   level: reference
   formats:
   - shapefile
@@ -10231,7 +10231,6 @@
   storage: repo
   release_tag: null
   url: data/survey-of-india
-  last_updated: "2024-08-15"
   sources:
   - name: Survey of India
     url: https://onlinemaps.surveyofindia.gov.in/
@@ -10241,8 +10240,9 @@
     authority: DataMeet Community
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: null
+  last_updated: '2024-08-15'
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: India-Districts-2011Census.dbf
@@ -10421,12 +10421,12 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/india-boundary/IndiaBoundary.prj
   - name: india-boundary/IndiaBoundary.sbn
-    format: sbn
+    format: shapefile
     size: 3 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/india-boundary/IndiaBoundary.sbn
   - name: india-boundary/IndiaBoundary.sbx
-    format: sbx
+    format: shapefile
     size: 188 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/india-boundary/IndiaBoundary.sbx
@@ -10627,12 +10627,12 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/outline-maps/india-outline-vector/polymap15m_area.prj
   - name: outline-maps/india-outline-vector/polymap15m_area.sbn
-    format: sbn
+    format: shapefile
     size: 3 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/outline-maps/india-outline-vector/polymap15m_area.sbn
   - name: outline-maps/india-outline-vector/polymap15m_area.sbx
-    format: sbx
+    format: shapefile
     size: 244 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/outline-maps/india-outline-vector/polymap15m_area.sbx
@@ -10641,16 +10641,6 @@
     size: 179 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/outline-maps/india-outline-vector/polymap15m_area.shp
-  - name: outline-maps/india-outline-vector/polymap15m_area.shp.DESKTOP-KNMFRJB.8700.4904.sr.lock
-    format: lock
-    size: 0 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/outline-maps/india-outline-vector/polymap15m_area.shp.DESKTOP-KNMFRJB.8700.4904.sr.lock
-  - name: outline-maps/india-outline-vector/polymap15m_area.shp.IBD05.8520.2836.sr.lock
-    format: lock
-    size: 0 B
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/outline-maps/india-outline-vector/polymap15m_area.shp.IBD05.8520.2836.sr.lock
   - name: outline-maps/india-outline-vector/polymap15m_area.shp.xml
     format: xml
     size: 10 KB
@@ -10677,12 +10667,12 @@
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/state-boundary/StateBoundary.prj
   - name: state-boundary/StateBoundary.sbn
-    format: sbn
+    format: shapefile
     size: 516 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/state-boundary/StateBoundary.sbn
   - name: state-boundary/StateBoundary.sbx
-    format: sbx
+    format: shapefile
     size: 164 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/state-boundary/StateBoundary.sbx
