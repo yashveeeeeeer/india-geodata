@@ -35,4 +35,4 @@ gh release download water/urban-water --repo yashveeeeeeer/india-geodata
 
 ## License
 
-**India Open Government License** -- https://data.gov.in/government-open-data-license-india
+**India Open Government License** -- https://www.data.gov.in/Godl

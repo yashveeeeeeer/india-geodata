@@ -1,17 +1,17 @@
 {
   "name": "env-dem",
   "title": "Digital Elevation Model (ALOS AW3D30)",
-  "description": "30-meter resolution digital elevation model covering India from JAXA's ALOS World 3D-30m dataset. Elevation, slope, and aspect data for terrain analysis, watershed delineation, and flood modeling.",
+  "description": "ALOS World 3D (AW3D30) is a digital surface model with a grid spacing of about 30 m. The Earth Engine collection includes elevation, mask and scene count bands.",
   "category": "environment",
   "level": "dem",
   "coverage": {
     "spatial": "India (national)",
-    "temporal": "2021"
+    "temporal": "2006-2011 (ALOS observations)"
   },
   "sources": [
     {
       "name": "ALOS World 3D-30m",
-      "url": "https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm",
+      "url": "https://earth.jaxa.jp/en/data/2552/index.html",
       "authority": "JAXA Earth Observation Research Center"
     }
   ],
@@ -23,6 +23,6 @@
   "formats": ["GeoTIFF"],
   "coordinate_system": "EPSG:4326",
   "storage": "external",
-  "external_url": "https://www.eorc.jaxa.jp/ALOS/en/aw3d30/data/index.htm",
-  "external_docs": "https://www.eorc.jaxa.jp/ALOS/en/aw3d30/aw3d30v3.2_product_e_e1.2.pdf"
+  "external_url": "https://developers.google.com/earth-engine/datasets/catalog/JAXA_ALOS_AW3D30_V4_1",
+  "external_docs": "https://earth.jaxa.jp/en/data/2552/index.html"
 }

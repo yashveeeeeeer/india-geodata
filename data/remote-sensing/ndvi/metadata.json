@@ -1,28 +1,28 @@
 {
   "name": "rs-ndvi",
   "title": "NDVI India (Bhuvan/ISRO OCM-2)",
-  "description": "Normalized Difference Vegetation Index (NDVI) composites for India from ISRO's Oceansat-2 OCM sensor at 1 km resolution (fortnightly, 2011-2021). Useful for vegetation health monitoring, agricultural drought assessment, and land cover change analysis.",
+  "description": "Fortnightly vegetation index (NDVI) composites from the Oceansat-2 Ocean Colour Monitor. NRSC distributes the 1,080 m GeoTIFFs through the Bhuvan Open Data Archive.",
   "category": "environment",
   "level": "ndvi",
   "coverage": {
     "spatial": "India (national)",
-    "temporal": "2011-2021"
+    "temporal": "Fortnightly production began in January 2012"
   },
   "sources": [
     {
-      "name": "Bhuvan NDVI Portal",
-      "url": "https://bhuvan-app1.nrsc.gov.in/thematic/thematic/index.php",
+      "name": "Bhuvan Open Data Archive",
+      "url": "https://bhuvan-app3.nrsc.gov.in/data/download/tools/download1/tooldown1.php",
       "authority": "ISRO / National Remote Sensing Centre"
     }
   ],
   "license": {
     "id": "GODL-2.0",
     "name": "Government Open Data License - India 2.0",
-    "url": "https://data.gov.in/government-open-data-license-india"
+    "url": "https://www.data.gov.in/Godl"
   },
   "formats": ["GeoTIFF"],
   "coordinate_system": "EPSG:4326",
   "storage": "external",
-  "external_url": "https://bhuvan-app1.nrsc.gov.in/thematic/thematic/index.php",
-  "external_docs": "https://bhuvan.nrsc.gov.in/home/index.php"
+  "external_url": "https://bhuvan-app3.nrsc.gov.in/data/download/tools/download1/tooldown1.php",
+  "external_docs": "https://bhuvan-app3.nrsc.gov.in/data/download/tools/document/OCM2%20NDVI%20Filtered%20Product_for_bhuvan.pdf"
 }
