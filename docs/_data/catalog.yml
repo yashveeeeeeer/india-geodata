@@ -5417,20 +5417,19 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/delhi-transit-gis-2026-11-29
 - name: indian_communications
   title: Indian Communications Infrastructure
-  description: Communication infrastructure for India -- BBNL/Bharatnet broadband
-    network data and cell tower locations. Data is published as GitHub Releases on
-    the maintainer’s fork of ramSeraph/indian_communications.
+  description: BharatNet fibre links and network equipment, PM-WANI Wi-Fi hotspots,
+    Tamil Nadu fibre network links and nodes, and cell tower locations. The two releases
+    contain 11 layers, each in three formats.
   category: infrastructure
   level: national
   formats:
-  - geojson
-  - csv
-  - zip
+  - parquet
+  - pmtiles
+  - geojsonl.7z
   license_id: Unspecified
   storage: external
   release_tag: null
   url: data/infrastructure/indian_communications
-  last_updated: "2026-04-04"
   sources:
   - name: ramSeraph / indian_communications
     url: https://github.com/ramSeraph/indian_communications
@@ -5438,6 +5437,7 @@
   coverage:
     spatial: India
     temporal: varies by release
+  last_updated: '2026-12-14'
   external_url: https://github.com/yashveeeeeeer/indian_communications/releases
   external_docs: https://github.com/yashveeeeeeer/indian_communications/blob/main/README.md
   files: []
