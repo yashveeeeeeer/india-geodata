@@ -59,6 +59,7 @@ jobs:
         with:
           source: docs
           destination: ./_site
+      - run: python scripts/check-catalog-downloads.py _site/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./_site
