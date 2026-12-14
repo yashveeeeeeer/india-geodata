@@ -1,3 +1,4 @@
+import csv
 import hashlib
 import importlib.util
 import json
@@ -13,6 +14,29 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class CatalogueTests(unittest.TestCase):
+    def test_format_counts_reference_downloads(self):
+        folder = ROOT / 'docs/_data'
+        catalog = yaml.safe_load((folder / 'catalog.yml').read_text(encoding='utf-8'))
+        by_name = {item['name']: item for item in catalog}
+        seen = set()
+        with (folder / 'format_counts.csv').open(encoding='utf-8', newline='') as stream:
+            for row in csv.DictReader(stream):
+                item = by_name[row['dataset']]
+                layer = row['layer']
+                key = (item['name'], layer)
+                self.assertNotIn(key, seen)
+                seen.add(key)
+                self.assertNotEqual(row['geojsonl'], row['parquet'], key)
+                for value in (row['geojsonl'], row['parquet']):
+                    self.assertEqual(value, f"{int(value.replace(',', '')):,}", key)
+                if item['storage'] == 'external':
+                    self.assertTrue({'parquet', 'geojsonl.7z'} <= set(item['formats']), key)
+                    continue
+                files = {f['name'] for f in item['files']}
+                self.assertIn(layer + '.geojsonl.7z', files)
+                self.assertTrue({layer + '.parquet', layer + '.parquet.meta.json'} & files, key)
+        self.assertTrue(seen)
+
     def test_explicit_download_sizes(self):
         spec = importlib.util.spec_from_file_location('catalog', ROOT/'scripts/generate-catalog.py')
         generator = importlib.util.module_from_spec(spec)

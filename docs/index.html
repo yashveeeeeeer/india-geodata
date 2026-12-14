@@ -86,6 +86,15 @@ description: "Browse and download geospatial datasets and election results for I
                 {% if item.name == "nightlights-viirs" %}<a href="https://github.com/yashveeeeeeer/india-district-nightlights-viirs" target="_blank" rel="noopener">Source repository</a>{% endif %}
               {% endif %}
             </div>
+            {% assign count_differences = site.data.format_counts | where: "dataset", item.name %}
+            {% if count_differences.size > 0 %}
+            <details class="file-help format-counts">
+              <summary>Record counts differ by format</summary>
+              {% for layer in count_differences %}
+              <p><code>{{ layer.layer | escape }}</code> has {{ layer.geojsonl | escape }} records in GeoJSONL and {{ layer.parquet | escape }} in Parquet.</p>
+              {% endfor %}
+            </details>
+            {% endif %}
             {% if item.dataset_kind == "election-results" %}
             <p class="file-help"><a href="{{ item.metadata_url | escape }}">Sources &amp; metadata</a></p>
             {% endif %}

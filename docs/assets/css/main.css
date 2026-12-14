@@ -386,6 +386,8 @@ main { flex: 1; }
 .release-hint { font-size: 0.8rem; color: var(--color-muted); margin-top: 4px; }
 .file-help { margin-top: 10px; font-size: 14px; line-height: 1.6; color: var(--color-muted); }
 .file-help code { font-size: 13px; }
+.format-counts summary { cursor: pointer; }
+.format-counts p { margin-top: .35rem; overflow-wrap: anywhere; }
 
 /* --- Footer --- */
 .site-footer {
