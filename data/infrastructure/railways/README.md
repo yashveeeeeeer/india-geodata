@@ -51,7 +51,7 @@ gh release download infra/railways --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **Indian Railways GeoPortal** -- https://gis.indianrailways.gov.in/
+- **Indian Railways GeoPortal** -- https://irgeoportal.gov.in/
 - **Survey of India** -- https://indiamaps.gov.in/
 - **PM GatiShakti National Master Plan** -- https://bharatmaps.gov.in/
 - **ISRO Bhuvan** -- https://bhuvan.nrsc.gov.in/

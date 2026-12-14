@@ -32,7 +32,8 @@ Point features with properties including facility name, type (PHC, CHC, sub-cent
 
 ## Sources
 
-- **NIC HealthGIS** -- https://healthgis.in/ (National Informatics Centre)
+- **NIC HealthGIS** -- https://bharatmaps.gov.in/ (National Informatics Centre)
+- [Original point file and source notes](https://github.com/planemad/india_health_facilities#data-sources)
 
 ## Original NIC point-data licence
 

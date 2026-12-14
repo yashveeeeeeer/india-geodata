@@ -31,7 +31,7 @@ gh release download water/hydro-boundaries --repo yashveeeeeeer/india-geodata
 ## Sources
 
 - **India-WRIS** -- https://indiawris.gov.in/
-- **SLUSI (Soil and Land Use Survey of India)** -- https://slusi.dacnet.nic.in/
+- **SLUSI (Soil and Land Use Survey of India)** -- https://slusi.da.gov.in/
 
 ## License
 
