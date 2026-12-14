@@ -26,7 +26,7 @@ gh release download water/waterbody-census --repo yashveeeeeeer/india-geodata
 
 ## Sources
 
-- **Jal Dharohar (National Water Body Census)** -- https://jaldhrohar.gov.in/
+- **Jal Dharohar (National Water Body Census)** -- https://indiawris.gov.in/wris/#/jaldharohar
 
 ## License
 

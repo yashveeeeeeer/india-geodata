@@ -418,14 +418,16 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/divisions/tamilnadu.topo.json
 - name: admin-habitations
   title: Habitations
-  description: Point locations and boundary polygons for 600,000+ habitations (hamlets
-    and settlements) mapped under PMGSY and the National Habitation Survey.
+  description: Settlement points and built-up areas across India, including PMGSY
+    habitations, Survey of India village blocks and the 2023 Sentinel-2 built-up layer.
   category: administrative
   level: habitation
   formats:
   - parquet
   - pmtiles
   - geojsonl.7z
+  - zip
+  - csv
   license_id: CC0-1.0
   storage: release
   release_tag: admin/habitations
@@ -434,12 +436,12 @@
   - name: PMGSY (OMMAS)
     url: https://pmgsy.dord.gov.in/
     authority: Ministry of Rural Development
-  - name: Bhuvan
-    url: https://bhuvan.nrsc.gov.in/
-    authority: ISRO/NRSC
-  - name: National Habitation Survey
-    url: https://habitation.gov.in/
-    authority: Ministry of Drinking Water and Sanitation
+  - name: Jal Jeevan Mission
+    url: https://ejalshakti.gov.in/imisreports/
+    authority: Department of Drinking Water and Sanitation
+  - name: Settlement layers and source notes
+    url: https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/habitations
+    authority: ramSeraph
   coverage:
     spatial: India (national)
     temporal: Source reference dates unverified; see individual files
@@ -5093,7 +5095,6 @@
   storage: release
   release_tag: healthcare/facilities
   url: data/healthcare/facilities
-  last_updated: "2026-11-29"
   guide_url: /polygons/#healthcare-facilities
   guide_label: Choose version & download
   dataset_kind: versioned-polygons
@@ -5102,7 +5103,7 @@
     url: https://nhm.gov.in/
     authority: Ministry of Health and Family Welfare
   - name: NIC HealthGIS
-    url: https://healthgis.in/
+    url: https://bharatmaps.gov.in/
     authority: National Informatics Centre
   - name: OpenStreetMap contributors / Geofabrik
     url: https://download.geofabrik.de/asia/india/
@@ -5111,6 +5112,7 @@
     spatial: India; partial mapped coverage varies by source and edition
     temporal: See dated editions; legacy source dates are undocumented
     admin_level: null
+  last_updated: "2026-11-29"
   metadata_url: /india-geodata/polygons/editions.json
   license_url: https://yashveeeeeeer.github.io/india-geodata/polygons/#healthcare-facilities
   files:
@@ -5187,7 +5189,7 @@
     description: Healthcare facility points (NIC)
     size_bytes: 49502037
     sha256: 2a9100cfa6ed33c90a3888e40b63400d876106d64ba4ab9148f3c0fd3c616f70
-    source_url: https://healthgis.in/
+    source_url: https://github.com/planemad/india_health_facilities/blob/6c00e9b8703b11373f3d95b4fb0547a8db1b00e5/map/public_health_facilities_nic.geojson
     edition: Existing edition; date undocumented
     coordinate_system: EPSG:4326
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/healthcare/facilities/INDIA_HEALTH_FACILITIES_NIC.geojson
@@ -6093,10 +6095,9 @@
   storage: release
   release_tag: infra/railways
   url: data/infrastructure/railways
-  last_updated: "2026-03-15"
   sources:
   - name: Indian Railways GeoPortal
-    url: https://gis.indianrailways.gov.in/
+    url: https://irgeoportal.gov.in/
     authority: Indian Railways
   - name: Survey of India (indiamaps.gov.in)
     url: https://indiamaps.gov.in/
@@ -6117,6 +6118,7 @@
     spatial: India (national)
     temporal: '2024'
     admin_level: null
+  last_updated: "2026-03-15"
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bhuvan_Railway_bridges.geojsonl.7z
@@ -13772,13 +13774,12 @@
   storage: release
   release_tag: water/hydro-boundaries
   url: data/water/hydro-boundaries
-  last_updated: "2026-03-15"
   sources:
   - name: India-WRIS
     url: https://indiawris.gov.in/
     authority: Ministry of Jal Shakti
   - name: SLUSI (Soil and Land Use Survey of India)
-    url: https://slusi.dacnet.nic.in/
+    url: https://slusi.da.gov.in/
     authority: Dept of Agriculture
   - name: ramSeraph/indian_water_features
     url: https://github.com/ramSeraph/indian_water_features
@@ -13787,6 +13788,7 @@
     spatial: India (national)
     temporal: '2024'
     admin_level: null
+  last_updated: "2026-03-15"
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: SLUSI_MicroWatersheds.geojsonl.7z
@@ -14780,7 +14782,7 @@
   url: data/water/waterbody-census
   sources:
   - name: Jal Dharohar (National Water Body Census)
-    url: https://jaldhrohar.gov.in/
+    url: https://indiawris.gov.in/wris/#/jaldharohar
     authority: Ministry of Jal Shakti
   - name: ramSeraph/indian_water_features
     url: https://github.com/ramSeraph/indian_water_features

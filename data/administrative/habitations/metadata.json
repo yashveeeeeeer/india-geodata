@@ -1,7 +1,7 @@
 {
   "name": "admin-habitations",
   "title": "Habitations",
-  "description": "Point locations and boundary polygons for 600,000+ habitations (hamlets and settlements) mapped under PMGSY and the National Habitation Survey.",
+  "description": "Settlement points and built-up areas across India, including PMGSY habitations, Survey of India village blocks and the 2023 Sentinel-2 built-up layer.",
   "category": "administrative",
   "level": "habitation",
   "coverage": {
@@ -16,14 +16,14 @@
       "authority": "Ministry of Rural Development"
     },
     {
-      "name": "Bhuvan",
-      "url": "https://bhuvan.nrsc.gov.in/",
-      "authority": "ISRO/NRSC"
+      "name": "Jal Jeevan Mission",
+      "url": "https://ejalshakti.gov.in/imisreports/",
+      "authority": "Department of Drinking Water and Sanitation"
     },
     {
-      "name": "National Habitation Survey",
-      "url": "https://habitation.gov.in/",
-      "authority": "Ministry of Drinking Water and Sanitation"
+      "name": "Settlement layers and source notes",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/habitations",
+      "authority": "ramSeraph"
     }
   ],
   "license": {
@@ -34,7 +34,9 @@
   "formats": [
     "parquet",
     "pmtiles",
-    "geojsonl.7z"
+    "geojsonl.7z",
+    "zip",
+    "csv"
   ],
   "coordinate_system": "EPSG:4326",
   "storage": {
