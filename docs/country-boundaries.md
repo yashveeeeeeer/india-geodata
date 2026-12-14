@@ -4,7 +4,17 @@ title: India country outlines
 description: Download country outline variants with mainland and island coverage clearly labelled.
 permalink: /country-boundaries/
 ---
-<style>.country-page{max-width:960px;margin:auto;padding:2rem 1.25rem}.country-page p{margin:1rem 0}.country-page table{width:100%;border-collapse:collapse}.country-page td,.country-page th{text-align:left;padding:.7rem;border-bottom:1px solid #ddd}.country-page a{text-decoration:underline}</style>
+<style>
+.country-page{max-width:960px;margin:auto;padding:2rem 1.25rem;overflow-wrap:anywhere}
+.country-page p{margin:1rem 0}
+.country-page table{width:100%;border-collapse:collapse}
+.country-page td,.country-page th{text-align:left;padding:.7rem;border-bottom:1px solid #ddd}
+.country-page a{text-decoration:underline}
+@media (max-width:420px){
+  .country-page{padding:1.25rem .75rem}
+  .country-page td,.country-page th{padding:.6rem .2rem}
+}
+</style>
 <article class="country-page" markdown="1">
 
 # India country outlines
