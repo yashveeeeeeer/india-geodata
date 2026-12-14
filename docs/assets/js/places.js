@@ -34,6 +34,7 @@
         else for (const pair of Object.values(item.counts)) total += pair[column];
       }
       get("count").textContent = total.toLocaleString("en-US");
+      get("count-label").textContent = total === 1 ? "matching record" : "matching records";
       download("region-link", "places-" + state + ".zip", region.selectedOptions[0].text + " · all categories");
       const archive = categories[category];
       const group = archive && archive !== category ? " · " + archive.toUpperCase() + " bundle" : "";

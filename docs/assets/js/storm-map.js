@@ -55,19 +55,23 @@
         }
       }
       info.replaceChildren();
+      const systems = list.length === 1 ? '1 system' : list.length+' systems';
       if (chosen) {
         line(chosen.name === 'UNNAMED' ? chosen.id : chosen.name,'strong');
-        line(chosen.start+' to '+chosen.end+' (UTC)');
+        const dates = chosen.start === chosen.end ? chosen.start : chosen.start+' to '+chosen.end;
+        line(dates+' (UTC)');
         line(chosen.peak ? 'Peak reported WMO wind of '+chosen.peak+' knots.' : 'No WMO wind value recorded.');
-        line(chosen.inside ? chosen.inside+' recorded positions inside the outline.' : 'Crosses between recorded positions only.');
+        if (chosen.inside === 1) line('1 recorded position inside the outline.');
+        else if (chosen.inside) line(chosen.inside+' recorded positions inside the outline.');
+        else line('Crosses between recorded positions only.');
         line(chosen.districts.length ? 'District intersections ('+chosen.districts.length+')' : 'No district intersection recorded.','strong');
         line(chosen.districts.join(', '));
       } else {
-        line(list.length+' systems','strong');
+        line(systems,'strong');
         line(list.filter(t => t.inside).length+' with at least one position inside the outline.');
         line('Choose a storm to see recorded winds and district intersections.');
       }
-      map.setAttribute('aria-label',chosen ? title(chosen)+' track' : list.length+' storm systems');
+      map.setAttribute('aria-label',chosen ? title(chosen)+' track' : 'Storm tracks for '+systems);
       info.scrollTop = 0;
     }
     season.onchange = () => { populate(); render(); };
