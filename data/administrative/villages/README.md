@@ -11,7 +11,7 @@ All files are distributed via GitHub Releases under the tag **`admin/villages`**
 | `LGD_Villages.parquet` | Local Government Directory | Parquet |
 | `LGD_Villages.pmtiles` | Local Government Directory | PMTiles |
 | `LGD_Villages.geojsonl.7z` | Local Government Directory | GeoJSONL (7z) |
-| `SOI_Villages.parquet` | Survey of India | Parquet |
+| `SOI_villages.parquet` | Survey of India | Parquet |
 | `SOI_Villages.pmtiles` | Survey of India | PMTiles |
 | `SOI_Villages.geojsonl.7z` | Survey of India | GeoJSONL (7z) |
 | `bhuvan_villages.parquet` | Bhuvan (ISRO) | Parquet |
@@ -29,7 +29,7 @@ All files are distributed via GitHub Releases under the tag **`admin/villages`**
 ### Download
 
 ```bash
-gh release download admin/villages -R <owner>/india-geodata
+gh release download admin/villages -R yashveeeeeeer/india-geodata
 ```
 
 ## Sources

@@ -8,7 +8,7 @@ All files are distributed via GitHub Releases under the tag **`admin/panchayats`
 
 | File | Source | Format |
 |------|--------|--------|
-| `LGD_Panchayats.parquet` | Local Government Directory | Parquet |
+| `LGD_panchayats.parquet` | Local Government Directory | Parquet |
 | `LGD_Panchayats.pmtiles` | Local Government Directory | PMTiles |
 | `LGD_Panchayats.geojsonl.7z` | Local Government Directory | GeoJSONL (7z) |
 | `bhuvan_panchayats.parquet` | Bhuvan (ISRO) | Parquet |
@@ -39,7 +39,7 @@ they are, because nothing in the row says where they should be.
 ### Download
 
 ```bash
-gh release download admin/panchayats -R <owner>/india-geodata
+gh release download admin/panchayats -R yashveeeeeeer/india-geodata
 ```
 
 ## Sources

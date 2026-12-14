@@ -63,7 +63,7 @@ Rebuild it with `python scripts/build-datameet-pincodes.py`.
 ### Download
 
 ```bash
-gh release download postal/boundaries --repo <owner>/india-geodata
+gh release download postal/boundaries --repo yashveeeeeeer/india-geodata
 ```
 
 ### PincodeBoundaries: most rows are villages with no PIN code

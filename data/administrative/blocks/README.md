@@ -23,7 +23,7 @@ All files are distributed via GitHub Releases under the tag **`admin/blocks`**.
 ### Download
 
 ```bash
-gh release download admin/blocks -R <owner>/india-geodata
+gh release download admin/blocks -R yashveeeeeeer/india-geodata
 ```
 
 ## Sources
