@@ -1,7 +1,7 @@
 {
   "name": "indian_communications",
   "title": "Indian Communications Infrastructure",
-  "description": "Communication infrastructure for India -- BBNL/Bharatnet broadband network data and cell tower locations. Data is published as GitHub Releases on the maintainer’s fork of ramSeraph/indian_communications.",
+  "description": "BharatNet fibre links and network equipment, PM-WANI Wi-Fi hotspots, Tamil Nadu fibre network links and nodes, and cell tower locations. The two releases contain 11 layers, each in three formats.",
   "category": "infrastructure",
   "level": "national",
   "coverage": {
@@ -21,9 +21,9 @@
     "url": ""
   },
   "formats": [
-    "geojson",
-    "csv",
-    "zip"
+    "parquet",
+    "pmtiles",
+    "geojsonl.7z"
   ],
   "coordinate_system": "EPSG:4326",
   "storage": "external",
@@ -31,5 +31,5 @@
   "external_docs": "https://github.com/yashveeeeeeer/indian_communications/blob/main/README.md",
   "files": [],
   "attributes": [],
-  "last_updated": "2026-04-04"
+  "last_updated": "2026-12-14"
 }
