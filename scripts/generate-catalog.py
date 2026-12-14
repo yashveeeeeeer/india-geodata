@@ -209,28 +209,34 @@ def build_file_list(metadata, dataset_dir, dataset_rel_path):
             result.append(entry)
         return result
 
-    # No files in metadata -- scan the directory first
-    local_files = scan_directory_files(dataset_dir, dataset_rel_path)
-    if local_files:
-        return local_files
+    # A directory can contain a separate child dataset and a release can
+    # contain several collections. Respect both sides of the storage record.
+    storage = metadata.get("storage", {})
+    if not isinstance(storage, dict):
+        storage = {"repo_files": storage != "release"}
+    excluded = set(storage.get("archive_only", []))
+    result = []
+    if storage.get("repo_files", True):
+        result = [f for f in scan_directory_files(dataset_dir, dataset_rel_path)
+                  if f["name"] not in excluded]
 
-    # No local data files either -- try fetching from GitHub Releases
     if release_tag:
         assets = fetch_release_assets(release_tag)
-        if assets:
-            print(f"  Fetched {len(assets)} release asset(s) for tag '{release_tag}'")
-            return [
-                {
-                    "name": a["name"],
-                    "format": get_format_from_filename(a["name"]),
-                    "size": human_size(a["size"]),
+        layers = storage.get("release_layers")
+        if layers:
+            assets = [a for a in assets if a["name"].split(".", 1)[0] in layers]
+        if not assets and os.environ.get("GITHUB_ACTIONS") == "true":
+            raise ValueError(f"No downloads for {metadata['name']} in release {release_tag}")
+        for asset in assets:
+            if asset["name"] not in excluded:
+                result.append({
+                    "name": asset["name"],
+                    "format": get_format_from_filename(asset["name"]),
+                    "size": human_size(asset["size"]),
                     "storage": "release",
-                    "download_url": a["url"],
-                }
-                for a in assets
-            ]
-
-    return []
+                    "download_url": asset["url"],
+                })
+    return result
 
 
 def extract_level(metadata, dataset_rel_path):

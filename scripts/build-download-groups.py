@@ -52,12 +52,14 @@ def build():
             for index, file in enumerate(item['files']):
                 filename = file['name']
                 if name == 'infra-rural-roads':
-                    kind, region = filename.split('/', 1)
+                    if file['storage'] == 'release':
+                        kind, region = 'road-network', filename
+                    else:
+                        kind, region = filename.split('/', 1)
                     region = re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', Path(region).stem).replace('_', ' ')
                     region = {'Tamilnadu': 'Tamil Nadu', 'Jammu And Kashmir': 'Jammu & Kashmir', 'Karnataka-split': 'Karnataka'}.get(region, region)
                     layer = labels[kind]
-                    count = sum(f['name'].startswith(kind + '/') for f in item['files'])
-                    note = f'This layer covers {count} states and union territories. Source reference date is unverified.'
+                    note = 'Source reference date is unverified.'
                 else:
                     region = 'India'
                     key = re.sub(r'\.(geojsonl\.7z|parquet|pmtiles)$', '', filename)
@@ -68,6 +70,13 @@ def build():
                     note = 'Source reference date unverified. Existing roads, candidates, proposals and bridges are separate layers.'
                 collection['files'].append({'id': str(index), 'layer': layer, 'region': region,
                     'edition': 'Source date unverified', 'format': file['format'], 'url': file['download_url'], 'size': file['size'], 'note': note})
+        if name == 'infra-rural-roads':
+            for layer in labels.values():
+                rows = [f for f in collection['files'] if f['layer'] == layer]
+                if len({f['region'] for f in rows}) != len(rows):
+                    raise ValueError(f'Duplicate regional download for {layer}')
+                for row in rows:
+                    row['note'] = f"This layer covers {len(rows)} states and union territories. " + row['note']
         collections.append(collection)
     output = ROOT / 'docs/_data/grouped_downloads.json'
     output.write_text(json.dumps(collections, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')

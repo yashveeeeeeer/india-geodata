@@ -176,11 +176,12 @@
   - pmtiles
   - geojsonl.7z
   - shapefile
-  license_id: CC0-1.0 / CC-BY-4.0
+  license_id: CC0-1.0 / CC-BY-2.5-IN
   storage: both
   release_tag: admin/districts
   url: data/administrative/districts
-  last_updated: "2024-08-15"
+  guide_url: /downloads/districts/
+  guide_label: Choose boundary year & download
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
@@ -196,9 +197,10 @@
     authority: DataMeet Community
   coverage:
     spatial: India (national)
-    temporal: "Census 2001 and 2011; other source editions vary"
+    temporal: Census 2001 and 2011; other source editions vary
     admin_level: 2
-  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  last_updated: '2024-08-15'
+  license_url: https://github.com/datameet/maps/blob/master/Districts/README.md
   files:
   - name: census-2001/2001_Dist.dbf
     format: shapefile
@@ -265,9 +267,52 @@
     size: 5 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/districts/census-2011/2011_Dist.shx
+  - name: bhuvan_districts.geojsonl.7z
+    format: geojsonl.7z
+    size: 29.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/bhuvan_districts.geojsonl.7z
+  - name: bhuvan_districts.parquet
+    format: parquet
+    size: 35.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/bhuvan_districts.parquet
+  - name: bhuvan_districts.pmtiles
+    format: pmtiles
+    size: 16.8 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/bhuvan_districts.pmtiles
+  - name: LGD_Districts.geojsonl.7z
+    format: geojsonl.7z
+    size: 21.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.geojsonl.7z
+  - name: LGD_Districts.parquet
+    format: parquet
+    size: 21.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet
+  - name: LGD_Districts.pmtiles
+    format: pmtiles
+    size: 12.1 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.pmtiles
+  - name: SOI_Districts.geojsonl.7z
+    format: geojsonl.7z
+    size: 26.4 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/SOI_Districts.geojsonl.7z
+  - name: SOI_Districts.parquet
+    format: parquet
+    size: 27.4 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/SOI_Districts.parquet
+  - name: SOI_Districts.pmtiles
+    format: pmtiles
+    size: 11.8 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/SOI_Districts.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/districts
-  guide_url: "/downloads/districts/"
-  guide_label: "Choose boundary year & download"
 - name: admin-divisions
   title: Revenue Divisions
   description: Revenue division boundaries used in some states as an intermediate
@@ -640,7 +685,6 @@
   storage: both
   release_tag: admin/states
   url: data/administrative/states
-  last_updated: "2024-08-15"
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
@@ -656,8 +700,9 @@
     authority: DataMeet Community
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: 1
+  last_updated: '2024-08-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: datameet/Admin2.cpg
@@ -685,6 +730,51 @@
     size: 388 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/states/datameet/Admin2.shx
+  - name: bhuvan_states.geojsonl.7z
+    format: geojsonl.7z
+    size: 1.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/bhuvan_states.geojsonl.7z
+  - name: bhuvan_states.parquet
+    format: parquet
+    size: 2.1 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/bhuvan_states.parquet
+  - name: bhuvan_states.pmtiles
+    format: pmtiles
+    size: 1.1 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/bhuvan_states.pmtiles
+  - name: LGD_States.geojsonl.7z
+    format: geojsonl.7z
+    size: 6.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/LGD_States.geojsonl.7z
+  - name: LGD_States.parquet
+    format: parquet
+    size: 7.0 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/LGD_States.parquet
+  - name: LGD_States.pmtiles
+    format: pmtiles
+    size: 3.4 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/LGD_States.pmtiles
+  - name: SOI_States.geojsonl.7z
+    format: geojsonl.7z
+    size: 8.7 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/SOI_States.geojsonl.7z
+  - name: SOI_States.parquet
+    format: parquet
+    size: 10.3 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/SOI_States.parquet
+  - name: SOI_States.pmtiles
+    format: pmtiles
+    size: 5.3 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/SOI_States.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/states
 - name: admin-subdistricts
   title: Sub-Districts (Tehsils/Talukas)
@@ -6102,7 +6192,8 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/heigit-india-road-surfaces-2024
 - name: infra-rural-roads
   title: Rural Roads (PMGSY)
-  description: "PMGSY road networks for 24 states and union territories. Separate block boundaries, facilities, habitations and road proposals cover 29 states and union territories. Choose a layer to see its coverage."
+  description: PMGSY road networks, proposed roads, block boundaries, facilities and
+    habitations for 29 states and union territories.
   category: infrastructure
   level: rural-roads
   formats:
@@ -6112,15 +6203,17 @@
   storage: both
   release_tag: infra/rural-roads-large
   url: data/infrastructure/rural-roads
-  last_updated: "2024-08-15"
+  guide_url: /downloads/rural-roads/
+  guide_label: Choose layer & state
   sources:
   - name: Ministry of Rural Development (OMMAS/PMGSY)
     url: https://omms.nic.in/
     authority: Ministry of Rural Development
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: null
+  last_updated: '2024-08-15'
   license_url: https://data.gov.in/government-open-data-license-india
   files:
   - name: block-boundaries/AndhraPradesh.zip
@@ -6603,11 +6696,6 @@
     size: 35.7 MB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Jharkhand.zip
-  - name: road-network/Karnataka-split.zip
-    format: zip
-    size: 29.0 MB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-network/Karnataka-split.zip
   - name: road-network/Kerala.zip
     format: zip
     size: 37.6 MB
@@ -6823,9 +6911,37 @@
     size: 772 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/infrastructure/rural-roads/road-proposals/WestBengal.zip
+  - name: Bihar.zip
+    format: zip
+    size: 81.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/rural-roads-large/Bihar.zip
+  - name: Karnataka.zip
+    format: zip
+    size: 109.0 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/rural-roads-large/Karnataka.zip
+  - name: Maharashtra.zip
+    format: zip
+    size: 95.0 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/rural-roads-large/Maharashtra.zip
+  - name: Rajasthan.zip
+    format: zip
+    size: 63.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/rural-roads-large/Rajasthan.zip
+  - name: Uttarakhand.zip
+    format: zip
+    size: 64.6 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/rural-roads-large/Uttarakhand.zip
+  - name: WestBengal.zip
+    format: zip
+    size: 59.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/rural-roads-large/WestBengal.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/rural-roads-large
-  guide_url: "/downloads/rural-roads/"
-  guide_label: "Choose layer & state"
 - name: infra-soi-roads
   title: SOI Roads and Transport Structures
   description: Road network and transport infrastructure from Survey of India topographic
@@ -7149,22 +7265,197 @@
   storage: release
   release_tag: police/jurisdictions
   url: data/police
-  last_updated: "2024-08-15"
   sources:
   - name: State GIS Portals
     url: https://bharatmaps.gov.in/
     authority: Various State Police Departments
   coverage:
     spatial: India (select states)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: null
+  last_updated: '2024-08-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
-  - name: stations/INDIA_POLICE_STATIONS.geojson
-    format: geojson
-    size: 5.0 MB
-    storage: repo
-    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/police/stations/INDIA_POLICE_STATIONS.geojson
+  - name: APSAC_Police_station_boundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 4.6 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/APSAC_Police_station_boundaries.geojsonl.7z
+  - name: APSAC_Police_station_boundaries.parquet
+    format: parquet
+    size: 5.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/APSAC_Police_station_boundaries.parquet
+  - name: APSAC_Police_station_boundaries.pmtiles
+    format: pmtiles
+    size: 4.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/APSAC_Police_station_boundaries.pmtiles
+  - name: Bhugoal_BH_Police_Thana_Boundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 2.4 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/Bhugoal_BH_Police_Thana_Boundaries.geojsonl.7z
+  - name: Bhugoal_BH_Police_Thana_Boundaries.parquet
+    format: parquet
+    size: 2.9 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/Bhugoal_BH_Police_Thana_Boundaries.parquet
+  - name: Bhugoal_BH_Police_Thana_Boundaries.pmtiles
+    format: pmtiles
+    size: 1.6 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/Bhugoal_BH_Police_Thana_Boundaries.pmtiles
+  - name: GSDL_DL_Police_Station_Boundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 561 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/GSDL_DL_Police_Station_Boundaries.geojsonl.7z
+  - name: GSDL_DL_Police_Station_Boundaries.parquet
+    format: parquet
+    size: 1.0 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/GSDL_DL_Police_Station_Boundaries.parquet
+  - name: GSDL_DL_Police_Station_Boundaries.pmtiles
+    format: pmtiles
+    size: 311 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/GSDL_DL_Police_Station_Boundaries.pmtiles
+  - name: KGISMAPS_KN_Police_Station_Boundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 5.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/KGISMAPS_KN_Police_Station_Boundaries.geojsonl.7z
+  - name: KGISMAPS_KN_Police_Station_Boundaries.parquet
+    format: parquet
+    size: 6.6 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/KGISMAPS_KN_Police_Station_Boundaries.parquet
+  - name: KGISMAPS_KN_Police_Station_Boundaries.pmtiles
+    format: pmtiles
+    size: 4.0 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/KGISMAPS_KN_Police_Station_Boundaries.pmtiles
+  - name: KGISMAPS_KN_Railway_Police_Station_Boundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 318 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/KGISMAPS_KN_Railway_Police_Station_Boundaries.geojsonl.7z
+  - name: KGISMAPS_KN_Railway_Police_Station_Boundaries.parquet
+    format: parquet
+    size: 580 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/KGISMAPS_KN_Railway_Police_Station_Boundaries.parquet
+  - name: KGISMAPS_KN_Railway_Police_Station_Boundaries.pmtiles
+    format: pmtiles
+    size: 116 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/KGISMAPS_KN_Railway_Police_Station_Boundaries.pmtiles
+  - name: KGISMAPS_KN_Traffic_Police_Station_Boundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 114 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/KGISMAPS_KN_Traffic_Police_Station_Boundaries.geojsonl.7z
+  - name: KGISMAPS_KN_Traffic_Police_Station_Boundaries.parquet
+    format: parquet
+    size: 217 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/KGISMAPS_KN_Traffic_Police_Station_Boundaries.parquet
+  - name: KGISMAPS_KN_Traffic_Police_Station_Boundaries.pmtiles
+    format: pmtiles
+    size: 104 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/KGISMAPS_KN_Traffic_Police_Station_Boundaries.pmtiles
+  - name: NCOG_Marine_Police_Boundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 594 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/NCOG_Marine_Police_Boundaries.geojsonl.7z
+  - name: NCOG_Marine_Police_Boundaries.parquet
+    format: parquet
+    size: 809 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/NCOG_Marine_Police_Boundaries.parquet
+  - name: NCOG_Marine_Police_Boundaries.pmtiles
+    format: pmtiles
+    size: 652 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/NCOG_Marine_Police_Boundaries.pmtiles
+  - name: Rajdharaa_RJ_GRP_Thana_Boundary.geojsonl.7z
+    format: geojsonl.7z
+    size: 4 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/Rajdharaa_RJ_GRP_Thana_Boundary.geojsonl.7z
+  - name: Rajdharaa_RJ_GRP_Thana_Boundary.parquet
+    format: parquet
+    size: 12 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/Rajdharaa_RJ_GRP_Thana_Boundary.parquet
+  - name: Rajdharaa_RJ_GRP_Thana_Boundary.pmtiles
+    format: pmtiles
+    size: 15 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/Rajdharaa_RJ_GRP_Thana_Boundary.pmtiles
+  - name: Rajdharaa_RJ_Police_Thana_Boundary.geojsonl.7z
+    format: geojsonl.7z
+    size: 5.6 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/Rajdharaa_RJ_Police_Thana_Boundary.geojsonl.7z
+  - name: Rajdharaa_RJ_Police_Thana_Boundary.parquet
+    format: parquet
+    size: 6.0 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/Rajdharaa_RJ_Police_Thana_Boundary.parquet
+  - name: Rajdharaa_RJ_Police_Thana_Boundary.pmtiles
+    format: pmtiles
+    size: 2.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/Rajdharaa_RJ_Police_Thana_Boundary.pmtiles
+  - name: TNGIS_TN_Police_Station_Boundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 6.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/TNGIS_TN_Police_Station_Boundaries.geojsonl.7z
+  - name: TNGIS_TN_Police_Station_Boundaries.parquet
+    format: parquet
+    size: 6.8 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/TNGIS_TN_Police_Station_Boundaries.parquet
+  - name: TNGIS_TN_Police_Station_Boundaries.pmtiles
+    format: pmtiles
+    size: 3.0 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/TNGIS_TN_Police_Station_Boundaries.pmtiles
+  - name: TNGIS_TN_Traffic_Police_Station_Boundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 5.9 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/TNGIS_TN_Traffic_Police_Station_Boundaries.geojsonl.7z
+  - name: TNGIS_TN_Traffic_Police_Station_Boundaries.parquet
+    format: parquet
+    size: 6.6 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/TNGIS_TN_Traffic_Police_Station_Boundaries.parquet
+  - name: TNGIS_TN_Traffic_Police_Station_Boundaries.pmtiles
+    format: pmtiles
+    size: 2.9 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/TNGIS_TN_Traffic_Police_Station_Boundaries.pmtiles
+  - name: TRACGIS_TG_Police_Station_Boundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 3.0 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/TRACGIS_TG_Police_Station_Boundaries.geojsonl.7z
+  - name: TRACGIS_TG_Police_Station_Boundaries.parquet
+    format: parquet
+    size: 3.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/TRACGIS_TG_Police_Station_Boundaries.parquet
+  - name: TRACGIS_TG_Police_Station_Boundaries.pmtiles
+    format: pmtiles
+    size: 1.7 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/police/jurisdictions/TRACGIS_TG_Police_Station_Boundaries.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/police/jurisdictions
 - name: police-stations
   title: Police Station Locations
@@ -7211,7 +7502,6 @@
   storage: both
   release_tag: postal/boundaries
   url: data/postal
-  last_updated: "2024-08-15"
   sources:
   - name: DataMeet
     url: https://github.com/datameet/maps
@@ -7227,8 +7517,9 @@
     authority: Department of Posts
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: null
+  last_updated: '2024-08-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: pincodes-datameet/india_pincodes.cpg.zip
@@ -7296,6 +7587,71 @@
     size: 103 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/postal/pincodes-datameet/india_pincodes.shx.zip
+  - name: Datagov_Pincode_Boundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 16.3 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/Datagov_Pincode_Boundaries.geojsonl.7z
+  - name: Datagov_Pincode_Boundaries.parquet
+    format: parquet
+    size: 18.9 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/Datagov_Pincode_Boundaries.parquet
+  - name: Datagov_Pincode_Boundaries.pmtiles
+    format: pmtiles
+    size: 19.9 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/Datagov_Pincode_Boundaries.pmtiles
+  - name: DataMeet_Pincodes.geojsonl.7z
+    format: geojsonl.7z
+    size: 48.8 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/DataMeet_Pincodes.geojsonl.7z
+  - name: DataMeet_Pincodes.parquet
+    format: parquet
+    size: 66.6 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/DataMeet_Pincodes.parquet
+  - name: DataMeet_Pincodes.qml
+    format: qml
+    size: 11 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/DataMeet_Pincodes.qml
+  - name: DataMeet_Pincodes.shp.zip
+    format: zip
+    size: 61.7 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/DataMeet_Pincodes.shp.zip
+  - name: GSDL_Pincodes.geojsonl.7z
+    format: geojsonl.7z
+    size: 1.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/GSDL_Pincodes.geojsonl.7z
+  - name: GSDL_Pincodes.parquet
+    format: parquet
+    size: 2.1 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/GSDL_Pincodes.parquet
+  - name: GSDL_Pincodes.pmtiles
+    format: pmtiles
+    size: 2.1 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/GSDL_Pincodes.pmtiles
+  - name: PincodeBoundaries.geojsonl.7z
+    format: geojsonl.7z
+    size: 204.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/PincodeBoundaries.geojsonl.7z
+  - name: PincodeBoundaries.parquet
+    format: parquet
+    size: 257.7 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/PincodeBoundaries.parquet
+  - name: PincodeBoundaries.pmtiles
+    format: pmtiles
+    size: 113.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/postal/boundaries/PincodeBoundaries.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/postal/boundaries
 - name: nightlights-boundaries
   title: Nightlights by district, AC and PC
@@ -11315,7 +11671,6 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/localities
-  last_updated: "2024-08-15"
   sources:
   - name: Geo-Spatial Delhi Limited (GSDL)
     url: https://gsdl.org.in/
@@ -11325,40 +11680,11 @@
     authority: Ministry of Housing and Urban Affairs
   coverage:
     spatial: India (select cities)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: null
+  last_updated: '2024-08-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
-  - name: BBMP_Bangalore_Slum_Boundaries.geojsonl.7z
-    format: geojsonl.7z
-    size: 68 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/BBMP_Bangalore_Slum_Boundaries.geojsonl.7z
-  - name: BBMP_Bangalore_Slum_Boundaries.parquet
-    format: parquet
-    size: 110 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/BBMP_Bangalore_Slum_Boundaries.parquet
-  - name: BBMP_Bangalore_Slum_Boundaries.pmtiles
-    format: pmtiles
-    size: 181 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/BBMP_Bangalore_Slum_Boundaries.pmtiles
-  - name: DUSIB_Delhi_Slum_Boundaries.geojsonl.7z
-    format: geojsonl.7z
-    size: 135 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/DUSIB_Delhi_Slum_Boundaries.geojsonl.7z
-  - name: DUSIB_Delhi_Slum_Boundaries.parquet
-    format: parquet
-    size: 290 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/DUSIB_Delhi_Slum_Boundaries.parquet
-  - name: DUSIB_Delhi_Slum_Boundaries.pmtiles
-    format: pmtiles
-    size: 391 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/DUSIB_Delhi_Slum_Boundaries.pmtiles
   - name: GSDL_Localities.geojsonl.7z
     format: geojsonl.7z
     size: 526 KB
@@ -11374,141 +11700,6 @@
     size: 579 KB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/GSDL_Localities.pmtiles
-  - name: LivingAtlas_Wards.geojsonl.7z
-    format: geojsonl.7z
-    size: 7.0 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/LivingAtlas_Wards.geojsonl.7z
-  - name: LivingAtlas_Wards.parquet
-    format: parquet
-    size: 9.8 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/LivingAtlas_Wards.parquet
-  - name: LivingAtlas_Wards.pmtiles
-    format: pmtiles
-    size: 9.9 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/LivingAtlas_Wards.pmtiles
-  - name: SBM_Areas.geojsonl.7z
-    format: geojsonl.7z
-    size: 14.6 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Areas.geojsonl.7z
-  - name: SBM_Areas.parquet
-    format: parquet
-    size: 22.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Areas.parquet
-  - name: SBM_Areas.pmtiles
-    format: pmtiles
-    size: 31.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Areas.pmtiles
-  - name: SBM_ULBs.geojsonl.7z
-    format: geojsonl.7z
-    size: 9.6 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_ULBs.geojsonl.7z
-  - name: SBM_ULBs.parquet
-    format: parquet
-    size: 13.9 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_ULBs.parquet
-  - name: SBM_ULBs.pmtiles
-    format: pmtiles
-    size: 10.7 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_ULBs.pmtiles
-  - name: SBM_Wards.geojsonl.7z
-    format: geojsonl.7z
-    size: 48.9 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Wards.geojsonl.7z
-  - name: SBM_Wards.parquet
-    format: parquet
-    size: 67.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Wards.parquet
-  - name: SBM_Wards.pmtiles
-    format: pmtiles
-    size: 74.1 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Wards.pmtiles
-  - name: Shillong_Wards.geojsonl.7z
-    format: geojsonl.7z
-    size: 33 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/Shillong_Wards.geojsonl.7z
-  - name: Shillong_Wards.parquet
-    format: parquet
-    size: 59 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/Shillong_Wards.parquet
-  - name: Shillong_Wards.pmtiles
-    format: pmtiles
-    size: 48 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/Shillong_Wards.pmtiles
-  - name: TNGIS_TN_Slum_Boundaries.geojsonl.7z
-    format: geojsonl.7z
-    size: 513 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TNGIS_TN_Slum_Boundaries.geojsonl.7z
-  - name: TNGIS_TN_Slum_Boundaries.parquet
-    format: parquet
-    size: 899 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TNGIS_TN_Slum_Boundaries.parquet
-  - name: TNGIS_TN_Slum_Boundaries.pmtiles
-    format: pmtiles
-    size: 815 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TNGIS_TN_Slum_Boundaries.pmtiles
-  - name: TRACGIS_GHMC_Slums.geojsonl.7z
-    format: geojsonl.7z
-    size: 313 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TRACGIS_GHMC_Slums.geojsonl.7z
-  - name: TRACGIS_GHMC_Slums.parquet
-    format: parquet
-    size: 598 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TRACGIS_GHMC_Slums.parquet
-  - name: TRACGIS_GHMC_Slums.pmtiles
-    format: pmtiles
-    size: 947 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TRACGIS_GHMC_Slums.pmtiles
-  - name: TS_CDMA_Slum_Boundaries.geojsonl.7z
-    format: geojsonl.7z
-    size: 1.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TS_CDMA_Slum_Boundaries.geojsonl.7z
-  - name: TS_CDMA_Slum_Boundaries.parquet
-    format: parquet
-    size: 1.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TS_CDMA_Slum_Boundaries.parquet
-  - name: TS_CDMA_Slum_Boundaries.pmtiles
-    format: pmtiles
-    size: 910 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TS_CDMA_Slum_Boundaries.pmtiles
-  - name: UMD_Mumbai_Slum_Boundaries_2016.geojsonl.7z
-    format: geojsonl.7z
-    size: 587 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/UMD_Mumbai_Slum_Boundaries_2016.geojsonl.7z
-  - name: UMD_Mumbai_Slum_Boundaries_2016.parquet
-    format: parquet
-    size: 1011 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/UMD_Mumbai_Slum_Boundaries_2016.parquet
-  - name: UMD_Mumbai_Slum_Boundaries_2016.pmtiles
-    format: pmtiles
-    size: 1.9 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/UMD_Mumbai_Slum_Boundaries_2016.pmtiles
   - name: WB_AMRUT_Localities.geojsonl.7z
     format: geojsonl.7z
     size: 271 KB
@@ -11524,51 +11715,6 @@
     size: 249 KB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Localities.pmtiles
-  - name: WB_AMRUT_Slum_boundaries.geojsonl.7z
-    format: geojsonl.7z
-    size: 3.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Slum_boundaries.geojsonl.7z
-  - name: WB_AMRUT_Slum_boundaries.parquet
-    format: parquet
-    size: 6.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Slum_boundaries.parquet
-  - name: WB_AMRUT_Slum_boundaries.pmtiles
-    format: pmtiles
-    size: 3.6 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Slum_boundaries.pmtiles
-  - name: WB_AMRUT_ULBs.geojsonl.7z
-    format: geojsonl.7z
-    size: 596 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_ULBs.geojsonl.7z
-  - name: WB_AMRUT_ULBs.parquet
-    format: parquet
-    size: 1.2 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_ULBs.parquet
-  - name: WB_AMRUT_ULBs.pmtiles
-    format: pmtiles
-    size: 456 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_ULBs.pmtiles
-  - name: WB_AMRUT_Wards.geojsonl.7z
-    format: geojsonl.7z
-    size: 3.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Wards.geojsonl.7z
-  - name: WB_AMRUT_Wards.parquet
-    format: parquet
-    size: 5.1 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Wards.parquet
-  - name: WB_AMRUT_Wards.pmtiles
-    format: pmtiles
-    size: 2.0 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Wards.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/urban/boundaries
 - name: urban-municipal
   title: Municipal Boundaries
@@ -13022,7 +13168,6 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/slums
-  last_updated: "2024-08-15"
   sources:
   - name: Municipal GIS Portals
     url: https://smartcities.gov.in/
@@ -13035,8 +13180,9 @@
     authority: Ministry of Housing and Urban Affairs
   coverage:
     spatial: India (select cities)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: null
+  last_updated: '2024-08-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: BBMP_Bangalore_Slum_Boundaries.geojsonl.7z
@@ -13069,96 +13215,6 @@
     size: 391 KB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/DUSIB_Delhi_Slum_Boundaries.pmtiles
-  - name: GSDL_Localities.geojsonl.7z
-    format: geojsonl.7z
-    size: 526 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/GSDL_Localities.geojsonl.7z
-  - name: GSDL_Localities.parquet
-    format: parquet
-    size: 852 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/GSDL_Localities.parquet
-  - name: GSDL_Localities.pmtiles
-    format: pmtiles
-    size: 579 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/GSDL_Localities.pmtiles
-  - name: LivingAtlas_Wards.geojsonl.7z
-    format: geojsonl.7z
-    size: 7.0 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/LivingAtlas_Wards.geojsonl.7z
-  - name: LivingAtlas_Wards.parquet
-    format: parquet
-    size: 9.8 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/LivingAtlas_Wards.parquet
-  - name: LivingAtlas_Wards.pmtiles
-    format: pmtiles
-    size: 9.9 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/LivingAtlas_Wards.pmtiles
-  - name: SBM_Areas.geojsonl.7z
-    format: geojsonl.7z
-    size: 14.6 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Areas.geojsonl.7z
-  - name: SBM_Areas.parquet
-    format: parquet
-    size: 22.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Areas.parquet
-  - name: SBM_Areas.pmtiles
-    format: pmtiles
-    size: 31.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Areas.pmtiles
-  - name: SBM_ULBs.geojsonl.7z
-    format: geojsonl.7z
-    size: 9.6 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_ULBs.geojsonl.7z
-  - name: SBM_ULBs.parquet
-    format: parquet
-    size: 13.9 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_ULBs.parquet
-  - name: SBM_ULBs.pmtiles
-    format: pmtiles
-    size: 10.7 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_ULBs.pmtiles
-  - name: SBM_Wards.geojsonl.7z
-    format: geojsonl.7z
-    size: 48.9 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Wards.geojsonl.7z
-  - name: SBM_Wards.parquet
-    format: parquet
-    size: 67.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Wards.parquet
-  - name: SBM_Wards.pmtiles
-    format: pmtiles
-    size: 74.1 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/SBM_Wards.pmtiles
-  - name: Shillong_Wards.geojsonl.7z
-    format: geojsonl.7z
-    size: 33 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/Shillong_Wards.geojsonl.7z
-  - name: Shillong_Wards.parquet
-    format: parquet
-    size: 59 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/Shillong_Wards.parquet
-  - name: Shillong_Wards.pmtiles
-    format: pmtiles
-    size: 48 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/Shillong_Wards.pmtiles
   - name: TNGIS_TN_Slum_Boundaries.geojsonl.7z
     format: geojsonl.7z
     size: 513 KB
@@ -13219,21 +13275,6 @@
     size: 1.9 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/UMD_Mumbai_Slum_Boundaries_2016.pmtiles
-  - name: WB_AMRUT_Localities.geojsonl.7z
-    format: geojsonl.7z
-    size: 271 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Localities.geojsonl.7z
-  - name: WB_AMRUT_Localities.parquet
-    format: parquet
-    size: 422 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Localities.parquet
-  - name: WB_AMRUT_Localities.pmtiles
-    format: pmtiles
-    size: 249 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Localities.pmtiles
   - name: WB_AMRUT_Slum_boundaries.geojsonl.7z
     format: geojsonl.7z
     size: 3.3 MB
@@ -13249,41 +13290,11 @@
     size: 3.6 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Slum_boundaries.pmtiles
-  - name: WB_AMRUT_ULBs.geojsonl.7z
-    format: geojsonl.7z
-    size: 596 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_ULBs.geojsonl.7z
-  - name: WB_AMRUT_ULBs.parquet
-    format: parquet
-    size: 1.2 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_ULBs.parquet
-  - name: WB_AMRUT_ULBs.pmtiles
-    format: pmtiles
-    size: 456 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_ULBs.pmtiles
-  - name: WB_AMRUT_Wards.geojsonl.7z
-    format: geojsonl.7z
-    size: 3.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Wards.geojsonl.7z
-  - name: WB_AMRUT_Wards.parquet
-    format: parquet
-    size: 5.1 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Wards.parquet
-  - name: WB_AMRUT_Wards.pmtiles
-    format: pmtiles
-    size: 2.0 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Wards.pmtiles
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/urban/boundaries
 - name: urban-wards
   title: Municipal Wards
-  description: Municipal ward boundaries for 28 cities across India -- the smallest
-    urban electoral and administrative unit. From SBM, AMRUT, and DataMeet.
+  description: Ward boundaries from SBM, AMRUT, Living Atlas and Shillong, with separate
+    layers for urban local bodies and SBM areas.
   category: urban
   level: ward
   formats:
@@ -13294,7 +13305,6 @@
   storage: release
   release_tag: urban/boundaries
   url: data/urban/wards
-  last_updated: "2024-08-15"
   sources:
   - name: Swachh Bharat Mission (SBM)
     url: https://sbm.gov.in/
@@ -13307,55 +13317,11 @@
     authority: Esri
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: null
+  last_updated: '2024-08-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
-  - name: BBMP_Bangalore_Slum_Boundaries.geojsonl.7z
-    format: geojsonl.7z
-    size: 68 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/BBMP_Bangalore_Slum_Boundaries.geojsonl.7z
-  - name: BBMP_Bangalore_Slum_Boundaries.parquet
-    format: parquet
-    size: 110 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/BBMP_Bangalore_Slum_Boundaries.parquet
-  - name: BBMP_Bangalore_Slum_Boundaries.pmtiles
-    format: pmtiles
-    size: 181 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/BBMP_Bangalore_Slum_Boundaries.pmtiles
-  - name: DUSIB_Delhi_Slum_Boundaries.geojsonl.7z
-    format: geojsonl.7z
-    size: 135 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/DUSIB_Delhi_Slum_Boundaries.geojsonl.7z
-  - name: DUSIB_Delhi_Slum_Boundaries.parquet
-    format: parquet
-    size: 290 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/DUSIB_Delhi_Slum_Boundaries.parquet
-  - name: DUSIB_Delhi_Slum_Boundaries.pmtiles
-    format: pmtiles
-    size: 391 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/DUSIB_Delhi_Slum_Boundaries.pmtiles
-  - name: GSDL_Localities.geojsonl.7z
-    format: geojsonl.7z
-    size: 526 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/GSDL_Localities.geojsonl.7z
-  - name: GSDL_Localities.parquet
-    format: parquet
-    size: 852 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/GSDL_Localities.parquet
-  - name: GSDL_Localities.pmtiles
-    format: pmtiles
-    size: 579 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/GSDL_Localities.pmtiles
   - name: LivingAtlas_Wards.geojsonl.7z
     format: geojsonl.7z
     size: 7.0 MB
@@ -13431,96 +13397,6 @@
     size: 48 KB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/Shillong_Wards.pmtiles
-  - name: TNGIS_TN_Slum_Boundaries.geojsonl.7z
-    format: geojsonl.7z
-    size: 513 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TNGIS_TN_Slum_Boundaries.geojsonl.7z
-  - name: TNGIS_TN_Slum_Boundaries.parquet
-    format: parquet
-    size: 899 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TNGIS_TN_Slum_Boundaries.parquet
-  - name: TNGIS_TN_Slum_Boundaries.pmtiles
-    format: pmtiles
-    size: 815 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TNGIS_TN_Slum_Boundaries.pmtiles
-  - name: TRACGIS_GHMC_Slums.geojsonl.7z
-    format: geojsonl.7z
-    size: 313 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TRACGIS_GHMC_Slums.geojsonl.7z
-  - name: TRACGIS_GHMC_Slums.parquet
-    format: parquet
-    size: 598 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TRACGIS_GHMC_Slums.parquet
-  - name: TRACGIS_GHMC_Slums.pmtiles
-    format: pmtiles
-    size: 947 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TRACGIS_GHMC_Slums.pmtiles
-  - name: TS_CDMA_Slum_Boundaries.geojsonl.7z
-    format: geojsonl.7z
-    size: 1.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TS_CDMA_Slum_Boundaries.geojsonl.7z
-  - name: TS_CDMA_Slum_Boundaries.parquet
-    format: parquet
-    size: 1.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TS_CDMA_Slum_Boundaries.parquet
-  - name: TS_CDMA_Slum_Boundaries.pmtiles
-    format: pmtiles
-    size: 910 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/TS_CDMA_Slum_Boundaries.pmtiles
-  - name: UMD_Mumbai_Slum_Boundaries_2016.geojsonl.7z
-    format: geojsonl.7z
-    size: 587 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/UMD_Mumbai_Slum_Boundaries_2016.geojsonl.7z
-  - name: UMD_Mumbai_Slum_Boundaries_2016.parquet
-    format: parquet
-    size: 1011 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/UMD_Mumbai_Slum_Boundaries_2016.parquet
-  - name: UMD_Mumbai_Slum_Boundaries_2016.pmtiles
-    format: pmtiles
-    size: 1.9 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/UMD_Mumbai_Slum_Boundaries_2016.pmtiles
-  - name: WB_AMRUT_Localities.geojsonl.7z
-    format: geojsonl.7z
-    size: 271 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Localities.geojsonl.7z
-  - name: WB_AMRUT_Localities.parquet
-    format: parquet
-    size: 422 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Localities.parquet
-  - name: WB_AMRUT_Localities.pmtiles
-    format: pmtiles
-    size: 249 KB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Localities.pmtiles
-  - name: WB_AMRUT_Slum_boundaries.geojsonl.7z
-    format: geojsonl.7z
-    size: 3.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Slum_boundaries.geojsonl.7z
-  - name: WB_AMRUT_Slum_boundaries.parquet
-    format: parquet
-    size: 6.3 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Slum_boundaries.parquet
-  - name: WB_AMRUT_Slum_boundaries.pmtiles
-    format: pmtiles
-    size: 3.6 MB
-    storage: release
-    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/urban/boundaries/WB_AMRUT_Slum_boundaries.pmtiles
   - name: WB_AMRUT_ULBs.geojsonl.7z
     format: geojsonl.7z
     size: 596 KB

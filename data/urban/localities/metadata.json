@@ -34,7 +34,11 @@
   "coordinate_system": "EPSG:4326",
   "storage": {
     "repo_files": false,
-    "release_tag": "urban/boundaries"
+    "release_tag": "urban/boundaries",
+    "release_layers": [
+      "GSDL_Localities",
+      "WB_AMRUT_Localities"
+    ]
   },
   "last_updated": "2024-08-15"
 }

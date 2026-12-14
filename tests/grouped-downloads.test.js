@@ -32,7 +32,9 @@ test('all combinations stay within their dataset and preserve the original downl
 test('roads default to existing roads, with layer-specific coverage; malformed links recover',()=>{
   const {nodes}=picker('infra-rural-roads');
   assert.equal(nodes.groupedLayer.value,'Existing road network');
-  assert.equal(nodes.groupedRegion.children.length,24);
+  assert.equal(nodes.groupedRegion.children.length,29);
+  nodes.groupedRegion.change('Karnataka');
+  assert.match(nodes.groupedDownload.href,/\/infra\/rural-roads-large\/Karnataka\.zip$/);
   nodes.groupedLayer.change('Proposed roads');
   assert.equal(nodes.groupedRegion.children.length,29);
   assert.match(nodes.groupedCoverage.textContent,/29 states and union territories/);
