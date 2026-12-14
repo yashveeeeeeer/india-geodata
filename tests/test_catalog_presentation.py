@@ -13,6 +13,20 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class CatalogueTests(unittest.TestCase):
+    def test_building_archives(self):
+        spec = importlib.util.spec_from_file_location('catalog', ROOT/'scripts/generate-catalog.py')
+        generator = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(generator)
+        for volume in ('001', '002', '003'):
+            name = 'ms_buildings_india.geojsonl.7z.' + volume
+            self.assertEqual(generator.get_format_from_filename(name), 'geojsonl.7z')
+        meta = ROOT/'data/buildings/urban/metadata.json'
+        assets = [dict(name='PB_AMRUT_Buildings.parquet' + suffix, size=1, url='https://example.org/')
+                  for suffix in ('', '.damaged')]
+        with patch.object(generator, 'fetch_release_assets', return_value=assets):
+            urban = generator.process_metadata_file(str(meta), str(ROOT))
+        self.assertEqual([f['name'] for f in urban['files']], ['PB_AMRUT_Buildings.parquet'])
+
     def test_municipal_geojson_copies(self):
         root = ROOT/'data/urban/municipal-boundaries'
         metadata = json.loads((root/'metadata.json').read_bytes())

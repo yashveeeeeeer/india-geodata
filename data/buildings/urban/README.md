@@ -6,11 +6,15 @@ Building footprint polygons for urban areas across Indian states and UTs. Aggreg
 
 | Item | Details |
 |------|---------|
-| **Assets** | 84 state/UT-level files |
-| **Total size** | ~9 GB |
+| **Assets** | 84 downloads in 28 collections |
+| **Total size** | 9.0 GiB |
 | **Formats** | GeoJSONL (.7z), Parquet, PMTiles |
 
-**External download:** Data is not hosted in this repository. Download from the source release.
+[Download from India GeoData](https://github.com/yashveeeeeeer/india-geodata/releases/tag/buildings/urban)
+
+Choose a location and format. Each collection has the same filename prefix across its three formats.
+
+The Punjab file `PB_AMRUT_Buildings.parquet` was restored from the upstream release on 14 December 2026. All 2,375,933 rows decode. The archived file ending in `.damaged` has two unreadable row groups.
 
 ## Source
 
