@@ -32,6 +32,9 @@
   "coordinate_system": "EPSG:4326",
   "storage": {
     "repo_files": false,
-    "release_tag": "buildings/google"
+    "release_tag": "buildings/google",
+    "archive_only": [
+      "google-open-buildings-india-2023.mosaic.json"
+    ]
   }
 }
