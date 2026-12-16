@@ -15624,3 +15624,54 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-public-toilets-2026-12/public-toilets.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-public-toilets-2026-12
+- name: water-river-surveys
+  title: River Water Quality Surveys (Thoreau)
+  description: 297 field surveys at 15 locations in the Ganga, Yamuna, Godavari and
+    Hindon map groups. Includes medians for temperature, pH, conductivity, dissolved
+    oxygen and turbidity.
+  category: water
+  level: survey
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  license_id: CC-BY-4.0
+  storage: release
+  release_tag: india-river-surveys-2026-12
+  url: data/water/river-surveys
+  sources:
+  - name: Thoreau Watermaps
+    url: https://thoreau.uchicago.edu/thoreau-watermaps/
+    authority: Water-to-Cloud, University of Chicago Trust
+  - name: Water-to-Cloud field programme
+    url: https://thoreau.uchicago.edu/about/
+    authority: Guha Lab, University of Chicago
+  terms_summary: Survey summaries by India Geodata, CC BY 4.0. Original sensor files
+    remain with Water-to-Cloud, University of Chicago Trust.
+  coverage:
+    spatial: 15 survey locations in India
+    temporal: 2017-2020 and 2023
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  files:
+  - name: river-surveys.csv
+    format: CSV
+    size: 78 KB
+    storage: release
+    description: River surveys
+    size_bytes: 79764
+    sha256: 7079256bf4f3cb282bc7431b7a7562fc11d542dd12ca8e1d093b1829d6b17c2c
+    row_count: 297
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-river-surveys-2026-12/river-surveys.csv
+  - name: river-surveys.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 47 KB
+    storage: release
+    description: River surveys
+    size_bytes: 47645
+    sha256: 6754b2ddd9d190dedc35365d278942e83d645172103bb647f1e85f03160110ef
+    row_count: 297
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-river-surveys-2026-12/river-surveys.gpkg.zip
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-river-surveys-2026-12
