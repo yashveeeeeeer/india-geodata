@@ -1,0 +1,241 @@
+{
+  "name": "urban-solid-waste",
+  "category": "urban",
+  "title": "Urban Solid Waste Facilities",
+  "level": "facility and site",
+  "description": "39,840 Swachh Bharat Mission records covering dumpsites, landfills, processing plants, transfer stations, storage sites and bulk waste locations.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Observation dates unavailable"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Indian Open Maps and original provider terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Indian Open Maps applies CC0 to its compilation. Credit DataMeet and the original providers. DataMeet outlines are CC BY 4.0. Original agency terms still apply.",
+  "sources": [
+    {
+      "name": "Swachh Bharat Mission Urban via Indian Open Maps",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/urban-sanitation",
+      "authority": "Ministry of Housing and Urban Affairs"
+    },
+    {
+      "name": "Swachh Bharat Mission Urban",
+      "url": "https://sbmurban.org/",
+      "authority": "Ministry of Housing and Urban Affairs"
+    },
+    {
+      "name": "Country and state outlines",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-solid-waste-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "bulkwaste.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 607177,
+      "size": "593 KB",
+      "description": "Bulk waste locations",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "0f5da7117870617654d66080ae35ea92c1014b783b5a4b23208538689d666d12",
+      "derived": true,
+      "row_count": 10815
+    },
+    {
+      "filename": "bulkwaste.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 344227,
+      "size": "336 KB",
+      "description": "Bulk waste locations",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "40bcece0de25eea8260792089710d9d6b58985516bbd6617c6e08c179d6b3733",
+      "derived": true,
+      "row_count": 10815
+    },
+    {
+      "filename": "dumpsites.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 375101,
+      "size": "366 KB",
+      "description": "Dumpsites",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "9bb37e3308400477888bcb1526b7d66e76cd5d0ab79c91133eea1b3cfd0e357d",
+      "derived": true,
+      "row_count": 2286
+    },
+    {
+      "filename": "dumpsites.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 325282,
+      "size": "318 KB",
+      "description": "Dumpsites",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "899f0bc7cf31d045b01acdf9d3d26caf0a88b9e63cd33c0c04886289b7576772",
+      "derived": true,
+      "row_count": 2286
+    },
+    {
+      "filename": "landfills.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 158216,
+      "size": "155 KB",
+      "description": "Landfills",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "3f7d8671745ef189669d84e8bd49ac48589e08779fbd4171cc86393c2ed36010",
+      "derived": true,
+      "row_count": 982
+    },
+    {
+      "filename": "landfills.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 143547,
+      "size": "140 KB",
+      "description": "Landfills",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "c98e2d3a67def88db7648d7ab095160e03b0017e39861345f452ce4b39ba6af3",
+      "derived": true,
+      "row_count": 982
+    },
+    {
+      "filename": "processing-plants.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 1267533,
+      "size": "1.2 MB",
+      "description": "Processing plants",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "b521e0f4d0adf77e08af7fe88f170e141e75d938377491a056154834743b6147",
+      "derived": true,
+      "row_count": 19186
+    },
+    {
+      "filename": "processing-plants.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 711938,
+      "size": "695 KB",
+      "description": "Processing plants",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "d18d591442c0aa95f9cbd30b5e4ed1d6da41d5705a91fd11f70bc6855010619c",
+      "derived": true,
+      "row_count": 19186
+    },
+    {
+      "filename": "secondary-storages.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 661289,
+      "size": "646 KB",
+      "description": "Secondary storage",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "6fede27fcc4a175ea7109e362e1b83b448895e967056737c8c7c600cbb01beff",
+      "derived": true,
+      "row_count": 5433
+    },
+    {
+      "filename": "secondary-storages.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 498976,
+      "size": "487 KB",
+      "description": "Secondary storage",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "76f8dc69f3eea1ab131a1427e7310a5ea4fab604b9ba9bf20828f8a669c92cf2",
+      "derived": true,
+      "row_count": 5433
+    },
+    {
+      "filename": "transfer-stations.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 162643,
+      "size": "159 KB",
+      "description": "Transfer stations",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "d806da1f8eaea0efa7ba6c1da9e3ac0cc0e38f9966f0c1f4e4912fcfc759e8b0",
+      "derived": true,
+      "row_count": 1138
+    },
+    {
+      "filename": "transfer-stations.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 139334,
+      "size": "136 KB",
+      "description": "Transfer stations",
+      "storage": "release",
+      "release_tag": "india-solid-waste-2026-12",
+      "sha256": "33f93fa039feb2f1d46c5917322691e53b974a1b4e9cdddc9fb4f7a4e6ab5cd9",
+      "derived": true,
+      "row_count": 1138
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "SBM_Bulkwaste.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/SBM_Bulkwaste.parquet",
+      "sha256": "f6a227f460deb54ee2dd47dc3b1fb9998a8343312d449966a8ddcc48fb91fc2f",
+      "row_count": 17998,
+      "output_layer": "bulkwaste",
+      "retained": 10815
+    },
+    {
+      "filename": "SBM_Dumpsites.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/SBM_Dumpsites.parquet",
+      "sha256": "e986562c8ec144cf339b91117785d61c389755e96f15c242a03de113c1d94124",
+      "row_count": 5396,
+      "output_layer": "dumpsites",
+      "retained": 2286
+    },
+    {
+      "filename": "SBM_Landfills.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/SBM_Landfills.parquet",
+      "sha256": "25dbfeed69813f6e143736227058213470b28a7e1d7dc8eb6d447a9b1e31fbad",
+      "row_count": 1473,
+      "output_layer": "landfills",
+      "retained": 982
+    },
+    {
+      "filename": "SBM_Processing_plants.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/SBM_Processing_plants.parquet",
+      "sha256": "7354bb684e0e7ffaccd82c2338850c70133c45183063f480e994a762eb63d22b",
+      "row_count": 30555,
+      "output_layer": "processing-plants",
+      "retained": 19186
+    },
+    {
+      "filename": "SBM_Secondary_storages.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/SBM_Secondary_storages.parquet",
+      "sha256": "19360014a1b1e69c2a8e658816cbd9ce5027f9c7730dfeb88f765649fd4a8afd",
+      "row_count": 10669,
+      "output_layer": "secondary-storages",
+      "retained": 5433
+    },
+    {
+      "filename": "SBM_Transfer_stations.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/SBM_Transfer_stations.parquet",
+      "sha256": "178beba27abc7f567a9532d573a4dc86142cc2753653c18fd3d4d683df9c923f",
+      "row_count": 3578,
+      "output_layer": "transfer-stations",
+      "retained": 1138
+    }
+  ]
+}
