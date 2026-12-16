@@ -15416,3 +15416,157 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-assessment-2026-12/groundwater-states.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-groundwater-assessment-2026-12
+- name: urban-solid-waste
+  title: Urban Solid Waste Facilities
+  description: 39,840 Swachh Bharat Mission records covering dumpsites, landfills,
+    processing plants, transfer stations, storage sites and bulk waste locations.
+  category: urban
+  level: facility and site
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: Source terms
+  storage: release
+  release_tag: india-solid-waste-2026-12
+  url: data/urban/solid-waste
+  sources:
+  - name: Swachh Bharat Mission Urban via Indian Open Maps
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/urban-sanitation
+    authority: Ministry of Housing and Urban Affairs
+  - name: Swachh Bharat Mission Urban
+    url: https://sbmurban.org/
+    authority: Ministry of Housing and Urban Affairs
+  - name: Country and state outlines
+    url: https://github.com/datameet/maps
+    authority: DataMeet
+  terms_summary: Indian Open Maps applies CC0 to its compilation. Credit DataMeet
+    and the original providers. DataMeet outlines are CC BY 4.0. Original agency terms
+    still apply.
+  coverage:
+    spatial: India
+    temporal: Observation dates unavailable
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: bulkwaste.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 593 KB
+    storage: release
+    description: Bulk waste locations
+    size_bytes: 607177
+    sha256: 0f5da7117870617654d66080ae35ea92c1014b783b5a4b23208538689d666d12
+    row_count: 10815
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/bulkwaste.gpkg.zip
+  - name: bulkwaste.parquet
+    format: GeoParquet
+    size: 336 KB
+    storage: release
+    description: Bulk waste locations
+    size_bytes: 344227
+    sha256: 40bcece0de25eea8260792089710d9d6b58985516bbd6617c6e08c179d6b3733
+    row_count: 10815
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/bulkwaste.parquet
+  - name: dumpsites.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 366 KB
+    storage: release
+    description: Dumpsites
+    size_bytes: 375101
+    sha256: 9bb37e3308400477888bcb1526b7d66e76cd5d0ab79c91133eea1b3cfd0e357d
+    row_count: 2286
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/dumpsites.gpkg.zip
+  - name: dumpsites.parquet
+    format: GeoParquet
+    size: 318 KB
+    storage: release
+    description: Dumpsites
+    size_bytes: 325282
+    sha256: 899f0bc7cf31d045b01acdf9d3d26caf0a88b9e63cd33c0c04886289b7576772
+    row_count: 2286
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/dumpsites.parquet
+  - name: landfills.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 155 KB
+    storage: release
+    description: Landfills
+    size_bytes: 158216
+    sha256: 3f7d8671745ef189669d84e8bd49ac48589e08779fbd4171cc86393c2ed36010
+    row_count: 982
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/landfills.gpkg.zip
+  - name: landfills.parquet
+    format: GeoParquet
+    size: 140 KB
+    storage: release
+    description: Landfills
+    size_bytes: 143547
+    sha256: c98e2d3a67def88db7648d7ab095160e03b0017e39861345f452ce4b39ba6af3
+    row_count: 982
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/landfills.parquet
+  - name: processing-plants.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 1.2 MB
+    storage: release
+    description: Processing plants
+    size_bytes: 1267533
+    sha256: b521e0f4d0adf77e08af7fe88f170e141e75d938377491a056154834743b6147
+    row_count: 19186
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/processing-plants.gpkg.zip
+  - name: processing-plants.parquet
+    format: GeoParquet
+    size: 695 KB
+    storage: release
+    description: Processing plants
+    size_bytes: 711938
+    sha256: d18d591442c0aa95f9cbd30b5e4ed1d6da41d5705a91fd11f70bc6855010619c
+    row_count: 19186
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/processing-plants.parquet
+  - name: secondary-storages.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 646 KB
+    storage: release
+    description: Secondary storage
+    size_bytes: 661289
+    sha256: 6fede27fcc4a175ea7109e362e1b83b448895e967056737c8c7c600cbb01beff
+    row_count: 5433
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/secondary-storages.gpkg.zip
+  - name: secondary-storages.parquet
+    format: GeoParquet
+    size: 487 KB
+    storage: release
+    description: Secondary storage
+    size_bytes: 498976
+    sha256: 76f8dc69f3eea1ab131a1427e7310a5ea4fab604b9ba9bf20828f8a669c92cf2
+    row_count: 5433
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/secondary-storages.parquet
+  - name: transfer-stations.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 159 KB
+    storage: release
+    description: Transfer stations
+    size_bytes: 162643
+    sha256: d806da1f8eaea0efa7ba6c1da9e3ac0cc0e38f9966f0c1f4e4912fcfc759e8b0
+    row_count: 1138
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/transfer-stations.gpkg.zip
+  - name: transfer-stations.parquet
+    format: GeoParquet
+    size: 136 KB
+    storage: release
+    description: Transfer stations
+    size_bytes: 139334
+    sha256: 33f93fa039feb2f1d46c5917322691e53b974a1b4e9cdddc9fb4f7a4e6ab5cd9
+    row_count: 1138
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/transfer-stations.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-solid-waste-2026-12
