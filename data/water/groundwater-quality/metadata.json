@@ -1,0 +1,113 @@
+{
+  "name": "water-groundwater-quality",
+  "category": "water",
+  "title": "Seasonal Groundwater Quality (Bhuvan)",
+  "level": "sample",
+  "description": "549,883 pre-monsoon and 525,408 post-monsoon records. Includes pH, total dissolved solids, fluoride, arsenic, nitrate and other reported measurements.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "1999-2021 where dated"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Indian Open Maps and original provider terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Indian Open Maps applies CC0 to its compilation. Credit DataMeet and the original providers. DataMeet outlines are CC BY 4.0. Original agency terms still apply.",
+  "sources": [
+    {
+      "name": "Bhuvan groundwater quality layers via Indian Open Maps",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/groundwater-prospects",
+      "authority": "National Remote Sensing Centre, ISRO"
+    },
+    {
+      "name": "Ground Water Information System",
+      "url": "https://bhuvan-app1.nrsc.gov.in/gwis/",
+      "authority": "National Remote Sensing Centre, ISRO"
+    },
+    {
+      "name": "Country and state outlines",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-groundwater-quality-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "premonsoon.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 34057841,
+      "size": "32.5 MB",
+      "description": "Pre-monsoon samples",
+      "storage": "release",
+      "release_tag": "india-groundwater-quality-2026-12",
+      "sha256": "a1839c7ace3e3dbe6a1f881676c9078fc1d7017c95d196171e7b954fc1c2a9a0",
+      "derived": true,
+      "row_count": 549883
+    },
+    {
+      "filename": "premonsoon.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 15900290,
+      "size": "15.2 MB",
+      "description": "Pre-monsoon samples",
+      "storage": "release",
+      "release_tag": "india-groundwater-quality-2026-12",
+      "sha256": "c1c8a59f77ba9a2815e102b47d8856c0f9c105cd67b06e013d059a941a57955d",
+      "derived": true,
+      "row_count": 549883
+    },
+    {
+      "filename": "postmonsoon.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 32571732,
+      "size": "31.1 MB",
+      "description": "Post-monsoon samples",
+      "storage": "release",
+      "release_tag": "india-groundwater-quality-2026-12",
+      "sha256": "8171c497ba56cab76d33d0f9700a89ca6d12d798033f6ed8eb4890c559559ff1",
+      "derived": true,
+      "row_count": 525408
+    },
+    {
+      "filename": "postmonsoon.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 15318398,
+      "size": "14.6 MB",
+      "description": "Post-monsoon samples",
+      "storage": "release",
+      "release_tag": "india-groundwater-quality-2026-12",
+      "sha256": "e3f860bdeebdc1c7741096666fd50148942ab927b08127155a33e2a435a04186",
+      "derived": true,
+      "row_count": 525408
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "Bhuvan_Groundwater_Quality_Premonsoon.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/groundwater-prospects/Bhuvan_Groundwater_Quality_Premonsoon.parquet",
+      "sha256": "d3f0ff6000ecbe802419018213141f353454cc6a47cfc876b1b38c3d480364c1",
+      "row_count": 549982,
+      "output_layer": "premonsoon",
+      "retained": 549883
+    },
+    {
+      "filename": "Bhuvan_Groundwater_Quality_Postmonsoon.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/groundwater-prospects/Bhuvan_Groundwater_Quality_Postmonsoon.parquet",
+      "sha256": "9cdb351b28a91ac6bbd3065429b6abe5f62f039adcefc307aa12d777b189f847",
+      "row_count": 525502,
+      "output_layer": "postmonsoon",
+      "retained": 525408
+    }
+  ]
+}
