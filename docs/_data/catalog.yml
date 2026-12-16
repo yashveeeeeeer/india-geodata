@@ -15118,3 +15118,60 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-markets-2026-12/cold-storage.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-agricultural-markets-2026-12
+- name: postal-post-offices
+  title: Post Office Locations (Bhuvan)
+  description: 146,370 post office records with delivery status and PIN codes where
+    available. Office names and codes are checked against an October 2025 directory.
+  category: postal
+  level: post office
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: Source terms
+  storage: release
+  release_tag: india-post-offices-2026-12
+  url: data/postal/post-offices
+  sources:
+  - name: Bhuvan and PostalGIS via Indian Open Maps
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/post-offices
+    authority: Department of Posts and ISRO
+  - name: All India PIN code directory
+    url: https://www.data.gov.in/catalog/all-india-pincode-directory-through-webservice
+    authority: Department of Posts
+  - name: Directory snapshot, 3 October 2025
+    url: https://github.com/devzoy/indian-pincode/tree/de51d22420f79573e61875e734403aa526fbcac4/data
+    authority: Department of Posts via devzoy
+  - name: Country and state outlines
+    url: https://github.com/datameet/maps
+    authority: DataMeet
+  terms_summary: Indian Open Maps applies CC0 to its compilation. Credit DataMeet
+    and the original providers. DataMeet outlines are CC BY 4.0. Original agency terms
+    still apply.
+  coverage:
+    spatial: India
+    temporal: Historical survey, mostly 2015-2016
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: post-offices.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 8.7 MB
+    storage: release
+    description: Post offices
+    size_bytes: 9140253
+    sha256: 80c27959ab88adecf91de7f7b2dd09277e03a4479e0330934f65ac398455038c
+    row_count: 146370
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-post-offices-2026-12/post-offices.gpkg.zip
+  - name: post-offices.parquet
+    format: GeoParquet
+    size: 4.5 MB
+    storage: release
+    description: Post offices
+    size_bytes: 4673428
+    sha256: 68475456f49f548f3bb43a7445cd423a1708175c1cbf82639af81675c3ec7fd5
+    row_count: 146370
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-post-offices-2026-12/post-offices.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-post-offices-2026-12

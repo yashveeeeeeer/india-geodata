@@ -1,0 +1,99 @@
+{
+  "name": "postal-post-offices",
+  "category": "postal",
+  "title": "Post Office Locations (Bhuvan)",
+  "level": "post office",
+  "description": "146,370 post office records with delivery status and PIN codes where available. Office names and codes are checked against an October 2025 directory.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Historical survey, mostly 2015-2016"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Indian Open Maps and original provider terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Indian Open Maps applies CC0 to its compilation. Credit DataMeet and the original providers. DataMeet outlines are CC BY 4.0. Original agency terms still apply.",
+  "sources": [
+    {
+      "name": "Bhuvan and PostalGIS via Indian Open Maps",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/post-offices",
+      "authority": "Department of Posts and ISRO"
+    },
+    {
+      "name": "All India PIN code directory",
+      "url": "https://www.data.gov.in/catalog/all-india-pincode-directory-through-webservice",
+      "authority": "Department of Posts"
+    },
+    {
+      "name": "Directory snapshot, 3 October 2025",
+      "url": "https://github.com/devzoy/indian-pincode/tree/de51d22420f79573e61875e734403aa526fbcac4/data",
+      "authority": "Department of Posts via devzoy"
+    },
+    {
+      "name": "Country and state outlines",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-post-offices-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "post-offices.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 9140253,
+      "size": "8.7 MB",
+      "description": "Post offices",
+      "storage": "release",
+      "release_tag": "india-post-offices-2026-12",
+      "sha256": "80c27959ab88adecf91de7f7b2dd09277e03a4479e0330934f65ac398455038c",
+      "derived": true,
+      "row_count": 146370
+    },
+    {
+      "filename": "post-offices.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 4673428,
+      "size": "4.5 MB",
+      "description": "Post offices",
+      "storage": "release",
+      "release_tag": "india-post-offices-2026-12",
+      "sha256": "68475456f49f548f3bb43a7445cd423a1708175c1cbf82639af81675c3ec7fd5",
+      "derived": true,
+      "row_count": 146370
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "Bhuvan_PostOffices.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/post-offices/Bhuvan_PostOffices.parquet",
+      "sha256": "601dacd9cd866b06827aea90f24d9b2f280cb54a374bf683f6cd179ae5c6a445",
+      "row_count": 152118,
+      "output_layer": "post-offices",
+      "retained": 146370
+    }
+  ],
+  "checks_against": [
+    {
+      "file": "PostalGIS_PostOffices.parquet",
+      "sha256": "3a533e57e22c909763bb2c12a9ce72266b86d07c2e5a2ced453382915cbbce08",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/post-offices/PostalGIS_PostOffices.parquet",
+      "rows": 110917
+    },
+    {
+      "url": "https://raw.githubusercontent.com/devzoy/indian-pincode/de51d22420f79573e61875e734403aa526fbcac4/data/raw-data.csv.gz",
+      "sha256": "a0e22c04db16515da4035268db7a19b11d427981c2ad785484f1aa3ebb79083e",
+      "rows": 165627
+    }
+  ]
+}
