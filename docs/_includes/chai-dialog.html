@@ -1,0 +1,15 @@
+<dialog id="chai-dialog" class="chai-dialog" aria-labelledby="chai-title" aria-describedby="chai-help">
+  <form method="dialog">
+    <button class="chai-close" aria-label="Close" autofocus>&times;</button>
+  </form>
+  <h2 id="chai-title">Buy me a chai</h2>
+  <p id="chai-help">Scan with any UPI app and choose an amount.</p>
+  <a id="chai-scan">
+    <img id="chai-qr" width="216" height="216" src="{{ site.data.chai.qr | escape }}" alt="UPI QR code for the ID below">
+  </a>
+  <button type="button" id="chai-copy" aria-label="Copy {{ site.data.chai.id | escape }}">
+    <code id="chai-id">{{ site.data.chai.id | escape }}</code>
+  </button>
+  <span id="chai-status" role="status"></span>
+  <a id="chai-app" href="{{ site.data.chai.uri | escape }}" hidden>Open UPI app</a>
+</dialog>

@@ -25,6 +25,9 @@ _site/
 .jekyll-metadata
 .sass-cache/
 
+# Generated for the Pages build only
+/docs/_data/chai.json
+
 # Large geospatial formats -- these belong in GitHub Releases, not in git
 *.parquet
 *.pmtiles
