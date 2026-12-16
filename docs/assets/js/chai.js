@@ -12,7 +12,10 @@
   }
   app.hidden = !android && !ios;
   if (!app.hidden) {
-    document.getElementById('chai-help').textContent = 'Choose an amount in your UPI app.';
+    const scan = document.getElementById('chai-scan');
+    scan.href = app.getAttribute('href');
+    scan.setAttribute('aria-label', app.textContent);
+    document.getElementById('chai-help').textContent = 'Tap the QR code to pay or the ID to copy it.';
   }
 
   for (const link of document.querySelectorAll('.chai-link')) {
@@ -26,14 +29,24 @@
 
   const copy = document.getElementById('chai-copy');
   const id = document.getElementById('chai-id');
+  const status = document.getElementById('chai-status');
+  let timer;
+  function clearStatus() {
+    clearTimeout(timer);
+    status.textContent = '';
+  }
   copy.addEventListener('click', async () => {
+    clearStatus();
     try {
       await navigator.clipboard.writeText(id.textContent);
-      copy.textContent = 'Copied';
+      if (!dialog.open) return;
+      status.textContent = 'Copied';
+      timer = setTimeout(clearStatus, 1800);
     } catch {
+      if (!dialog.open) return;
       window.getSelection().selectAllChildren(id);
-      copy.textContent = 'Copy manually';
+      status.textContent = 'ID selected. Copy it manually.';
     }
   });
-  dialog.addEventListener('close', () => { copy.textContent = 'Copy UPI ID'; });
+  dialog.addEventListener('close', clearStatus);
 })();
