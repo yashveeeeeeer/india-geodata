@@ -14990,3 +14990,57 @@
   license_id: Terms unverified
   license_url: https://github.com/yashveeeeeeer/india-geodata/blob/main/data/environment/mining/ugi/README.md#terms
   release_tag: null
+- name: env-landslides
+  title: Landslide Inventory (GSI)
+  description: 30,842 Geological Survey of India records at 28,414 locations. Includes
+    reported triggers, geology, movement type and district.
+  category: environment
+  level: landslide
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: Source terms
+  storage: release
+  release_tag: india-landslides-2026-12
+  url: data/environment/landslides
+  sources:
+  - name: GSI landslide inventory via Indian Open Maps
+    url: https://github.com/ramSeraph/india_natural_disasters/releases/tag/landslides
+    authority: Geological Survey of India
+  - name: Bhukosh
+    url: https://bhukosh.gsi.gov.in/
+    authority: Geological Survey of India
+  - name: Country and state outlines
+    url: https://github.com/datameet/maps
+    authority: DataMeet
+  terms_summary: Indian Open Maps applies CC0 to its compilation. Credit DataMeet
+    and the original providers. DataMeet outlines are CC BY 4.0. Original agency terms
+    still apply.
+  coverage:
+    spatial: India
+    temporal: Observation dates unavailable
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: landslides.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 2.0 MB
+    storage: release
+    description: Landslide inventory
+    size_bytes: 2079574
+    sha256: a6a3af5617a9243e117304e5893e420dc5e18f54257727e70894539719066195
+    row_count: 30842
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-landslides-2026-12/landslides.gpkg.zip
+  - name: landslides.parquet
+    format: GeoParquet
+    size: 1.0 MB
+    storage: release
+    description: Landslide inventory
+    size_bytes: 1096117
+    sha256: 3836ae18f24d3c70a48311ceefdc8f54cf8ccd413dad1008363425a4ca80cd16
+    row_count: 30842
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-landslides-2026-12/landslides.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-landslides-2026-12
