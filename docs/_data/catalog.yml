@@ -15044,3 +15044,77 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-landslides-2026-12/landslides.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-landslides-2026-12
+- name: economy-agricultural-markets
+  title: Agricultural Markets and Cold Storage
+  description: Locations of 3,327 mandis and 4,925 cold storage records from Bhuvan.
+    Each layer includes names and source districts.
+  category: economy
+  level: facility
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: Source terms
+  storage: release
+  release_tag: india-agricultural-markets-2026-12
+  url: data/economy/agricultural-markets
+  sources:
+  - name: Bhuvan agriculture layers via Indian Open Maps
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/agriculture
+    authority: National Remote Sensing Centre, ISRO
+  - name: Bhuvan
+    url: https://bhuvan.nrsc.gov.in/
+    authority: National Remote Sensing Centre, ISRO
+  - name: Country and state outlines
+    url: https://github.com/datameet/maps
+    authority: DataMeet
+  terms_summary: Indian Open Maps applies CC0 to its compilation. Credit DataMeet
+    and the original providers. DataMeet outlines are CC BY 4.0. Original agency terms
+    still apply.
+  coverage:
+    spatial: India
+    temporal: Observation dates unavailable
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: mandis.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 198 KB
+    storage: release
+    description: Mandis
+    size_bytes: 202391
+    sha256: 6ed5e7b458cb27685e91ec274801faf6043c43a61d1ef496f5dcb44d8f7256a0
+    row_count: 3327
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-markets-2026-12/mandis.gpkg.zip
+  - name: mandis.parquet
+    format: GeoParquet
+    size: 113 KB
+    storage: release
+    description: Mandis
+    size_bytes: 116062
+    sha256: de43341ab94b1836d49b28eeabf03622c325f0548264c01a520b26a12c63c762
+    row_count: 3327
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-markets-2026-12/mandis.parquet
+  - name: cold-storage.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 270 KB
+    storage: release
+    description: Cold storage
+    size_bytes: 276375
+    sha256: e11de80803fbf6fe323cc3a1055c22265426563375faed84d3127e0273f2f863
+    row_count: 4925
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-markets-2026-12/cold-storage.gpkg.zip
+  - name: cold-storage.parquet
+    format: GeoParquet
+    size: 160 KB
+    storage: release
+    description: Cold storage
+    size_bytes: 163535
+    sha256: 316ede4452626ccf6f25d2c752e215b45bb87f1450b9049a38abb29c4c6636f3
+    row_count: 4925
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-markets-2026-12/cold-storage.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-agricultural-markets-2026-12
