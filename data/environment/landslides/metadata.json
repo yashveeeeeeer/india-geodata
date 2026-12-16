@@ -1,0 +1,81 @@
+{
+  "name": "env-landslides",
+  "category": "environment",
+  "title": "Landslide Inventory (GSI)",
+  "level": "landslide",
+  "description": "30,842 Geological Survey of India records at 28,414 locations. Includes reported triggers, geology, movement type and district.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Observation dates unavailable"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Indian Open Maps and original provider terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Indian Open Maps applies CC0 to its compilation. Credit DataMeet and the original providers. DataMeet outlines are CC BY 4.0. Original agency terms still apply.",
+  "sources": [
+    {
+      "name": "GSI landslide inventory via Indian Open Maps",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/tag/landslides",
+      "authority": "Geological Survey of India"
+    },
+    {
+      "name": "Bhukosh",
+      "url": "https://bhukosh.gsi.gov.in/",
+      "authority": "Geological Survey of India"
+    },
+    {
+      "name": "Country and state outlines",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-landslides-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "landslides.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 2079574,
+      "size": "2.0 MB",
+      "description": "Landslide inventory",
+      "storage": "release",
+      "release_tag": "india-landslides-2026-12",
+      "sha256": "a6a3af5617a9243e117304e5893e420dc5e18f54257727e70894539719066195",
+      "derived": true,
+      "row_count": 30842
+    },
+    {
+      "filename": "landslides.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1096117,
+      "size": "1.0 MB",
+      "description": "Landslide inventory",
+      "storage": "release",
+      "release_tag": "india-landslides-2026-12",
+      "sha256": "3836ae18f24d3c70a48311ceefdc8f54cf8ccd413dad1008363425a4ca80cd16",
+      "derived": true,
+      "row_count": 30842
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "GSI_Landslide_Inventory.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/GSI_Landslide_Inventory.parquet",
+      "sha256": "a431a1c51cb56d2fdb224b80ef8e93cd755539fb47d904d408de42272da4b767",
+      "row_count": 30842,
+      "output_layer": "landslides",
+      "retained": 30842
+    }
+  ]
+}
