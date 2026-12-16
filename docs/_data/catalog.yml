@@ -15323,3 +15323,46 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-quality-2026-12/postmonsoon.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-groundwater-quality-2026-12
+- name: health-nfhs5-districts
+  title: District Health and Nutrition (NFHS-5)
+  description: Twelve indicators for 707 survey districts, including child nutrition,
+    anaemia, vaccination, institutional births, drinking water and sanitation.
+  category: healthcare
+  level: district
+  formats:
+  - CSV
+  license_id: CC-BY-4.0
+  storage: release
+  release_tag: india-nfhs5-districts-2026-12
+  url: data/healthcare/nfhs5-districts
+  sources:
+  - name: NFHS-5 fact sheets
+    url: https://www.nfhsiips.in/nfhsuser/publication.php
+    authority: International Institute for Population Sciences and Ministry of Health
+      and Family Welfare
+  - name: District fact sheets, provisional
+    url: https://www.data.gov.in/catalog/national-family-health-survey-5-nfhs-5-india-districts-factsheet-data-provisional
+    authority: Ministry of Health and Family Welfare
+  - name: Archived district sheets
+    url: https://github.com/SaiSiddhardhaKalla/NFHS/tree/3403a17c5717fe08dc6414980965e5af83209411/pdfs
+    authority: IIPS via Sai Siddhardha Kalla
+  terms_summary: Derived table by India Geodata, CC BY 4.0. Cite the Ministry of Health
+    and Family Welfare and IIPS for the provisional NFHS-5 fact sheets.
+  coverage:
+    spatial: India
+    temporal: 2019-2021, provisional fact sheets
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  files:
+  - name: nfhs5-districts.csv
+    format: CSV
+    size: 210 KB
+    storage: release
+    description: District indicators
+    size_bytes: 214607
+    sha256: b2d9e475b9bdf139b43aa85219c344d4bf61dd71e547bb6cc52cfb2001621546
+    row_count: 707
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-nfhs5-districts-2026-12/nfhs5-districts.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-nfhs5-districts-2026-12
