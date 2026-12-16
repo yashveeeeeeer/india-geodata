@@ -15570,3 +15570,57 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solid-waste-2026-12/transfer-stations.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-solid-waste-2026-12
+- name: urban-public-toilets
+  title: Public and Community Toilets
+  description: 35,365 public toilet records, 20,619 community toilet records and 4,505
+    urinals. Includes urban local body and ward names where reported.
+  category: urban
+  level: facility
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: Source terms
+  storage: release
+  release_tag: india-public-toilets-2026-12
+  url: data/urban/public-toilets
+  sources:
+  - name: Swachh Bharat Mission Urban via Indian Open Maps
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/urban-sanitation
+    authority: Ministry of Housing and Urban Affairs
+  - name: Swachh Bharat Mission Urban
+    url: https://sbmurban.org/
+    authority: Ministry of Housing and Urban Affairs
+  - name: Country and state outlines
+    url: https://github.com/datameet/maps
+    authority: DataMeet
+  terms_summary: Indian Open Maps applies CC0 to its compilation. Credit DataMeet
+    and the original providers. DataMeet outlines are CC BY 4.0. Original agency terms
+    still apply.
+  coverage:
+    spatial: India
+    temporal: Observation dates unavailable
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: public-toilets.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 3.3 MB
+    storage: release
+    description: Public toilets, community toilets and urinals
+    size_bytes: 3425721
+    sha256: 754fc788ce2664c80e3a1f74391053d72be5f74630867d1372f41a6a6a9bcb7e
+    row_count: 60489
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-public-toilets-2026-12/public-toilets.gpkg.zip
+  - name: public-toilets.parquet
+    format: GeoParquet
+    size: 1.8 MB
+    storage: release
+    description: Public toilets, community toilets and urinals
+    size_bytes: 1873496
+    sha256: 87c573b99417878fe77ec02d7ff227c824267ab930ecc115831043dc336e8056
+    row_count: 60489
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-public-toilets-2026-12/public-toilets.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-public-toilets-2026-12
