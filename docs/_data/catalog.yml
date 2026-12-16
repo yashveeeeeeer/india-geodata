@@ -15175,3 +15175,77 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-post-offices-2026-12/post-offices.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-post-offices-2026-12
+- name: economy-banking-outlets
+  title: Bank Branches and Service Points (RBI)
+  description: 162,056 branches, 58 extension counters and 216,858 service point records.
+    The service layer distinguishes ATMs, cash recyclers, deposit machines and kiosks.
+  category: economy
+  level: banking outlet
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: Source terms
+  storage: release
+  release_tag: india-banking-outlets-2026-12
+  url: data/economy/banking-outlets
+  sources:
+  - name: RBI banking outlets via Indian Open Maps
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/banking
+    authority: Reserve Bank of India
+  - name: Banking Outlet Locator
+    url: https://data.rbi.org.in/DBIE/#/banking-outlet
+    authority: Reserve Bank of India
+  - name: Country and state outlines
+    url: https://github.com/datameet/maps
+    authority: DataMeet
+  terms_summary: Indian Open Maps applies CC0 to its compilation. Credit DataMeet
+    and the original providers. DataMeet outlines are CC BY 4.0. Original agency terms
+    still apply.
+  coverage:
+    spatial: India
+    temporal: '2025'
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: bank-branches.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 10.3 MB
+    storage: release
+    description: Branches and extension counters
+    size_bytes: 10813302
+    sha256: bddedc02d68faff67929554df884461fde7424722fd951dec45df82dfac5e96b
+    row_count: 162114
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-banking-outlets-2026-12/bank-branches.gpkg.zip
+  - name: bank-branches.parquet
+    format: GeoParquet
+    size: 5.2 MB
+    storage: release
+    description: Branches and extension counters
+    size_bytes: 5430548
+    sha256: 9c2b139abd485338ed9c4d3a7613df8370da081b985f58920698401beb55e2d0
+    row_count: 162114
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-banking-outlets-2026-12/bank-branches.parquet
+  - name: bank-service-points.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 11.3 MB
+    storage: release
+    description: Service points
+    size_bytes: 11882682
+    sha256: 0d4b03e968b59c8f6bdf724faa05fe822a1a71d64455ea94d93465e721dec3be
+    row_count: 216858
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-banking-outlets-2026-12/bank-service-points.gpkg.zip
+  - name: bank-service-points.parquet
+    format: GeoParquet
+    size: 5.0 MB
+    storage: release
+    description: Service points
+    size_bytes: 5236076
+    sha256: 2c139f3ee67d2dcddffcdda5b42d93fe359845625e5a4a61e700b72fb8ada5c5
+    row_count: 216858
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-banking-outlets-2026-12/bank-service-points.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-banking-outlets-2026-12
