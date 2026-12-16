@@ -33,6 +33,26 @@ class ChaiTests(unittest.TestCase):
         generate(self.output, "", "")
         self.assertFalse(self.output.exists())
 
+    def test_original_static_qr_must_match_mobile_destination(self):
+        uri = "upi://pay?mode=01&ver=01&pa=test@invalid&pn=SAMPLE%20%20TEST&txntype=pay&qrmedium=02"
+        generate(self.output, "test@invalid", "Sample Test", uri)
+        data = json.loads(self.output.read_text(encoding="utf-8"))
+        self.assertEqual(data["qr"], segno.make_qr(uri, error="M").png_data_uri(scale=6, border=4))
+        self.assertNotIn("qrmedium", data["uri"])
+        for changed in (uri.replace("test@", "other@"), uri.replace("SAMPLE", "OTHER"),
+                        uri + "&am=100", uri + "&pa=other@invalid", uri + "&cu=USD",
+                        uri + "&url=https://example.org", uri + "&tr=1234567890"):
+            with self.subTest(uri=changed), self.assertRaises(ValueError):
+                generate(self.output, "test@invalid", "Sample Test", changed)
+            self.assertFalse(self.output.exists())
+
+    def test_phone_based_payment_details_are_not_published(self):
+        with self.assertRaises(ValueError):
+            generate(self.output, "1234567890@invalid", "Test")
+        with self.assertRaises(ValueError):
+            generate(self.output, "test@invalid", "Test 1234567890")
+        self.assertFalse(self.output.exists())
+
     def test_check_rejects_changed_links_images_and_copy_target(self):
         site = self.output.parent
         details = {"id": "test@invalid", "uri": "upi://pay?pa=test@invalid&pn=Test", "qr": "test-qr"}

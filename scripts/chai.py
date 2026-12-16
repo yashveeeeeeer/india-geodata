@@ -5,12 +5,27 @@ import json
 import os
 from pathlib import Path
 import re
-from urllib.parse import quote, urlencode
+from urllib.parse import parse_qsl, quote, urlencode
 
 import segno
 
 
-def generate(output, upi_id, name):
+def validate_receiving_qr(uri, upi_id, name):
+    """Only accept a static QR for the same recipient, without an amount or redirect."""
+    if not uri.startswith("upi://pay?") or not uri.isprintable() or "#" in uri:
+        raise ValueError("Expected a UPI payment QR")
+    pairs = parse_qsl(uri.partition("?")[2], keep_blank_values=True)
+    fields = dict(pairs)
+    if (len(fields) != len(pairs) or fields.get("pa") != upi_id
+            or fields.get("pn", "").casefold().split() != name.casefold().split()):
+        raise ValueError("QR must match the configured UPI recipient")
+    optional = {"mode": "01", "ver": "01", "txntype": "pay", "qrmedium": "02", "cu": "INR"}
+    for key in fields.keys() - {"pa", "pn"}:
+        if key not in optional or fields[key].lower() != optional[key].lower():
+            raise ValueError("Unexpected static QR payment options")
+
+
+def generate(output, upi_id, name, qr_uri=""):
     # A rebuild with support disabled must not retain an old payment destination.
     output.unlink(missing_ok=True)
     if not upi_id and not name:
@@ -19,11 +34,15 @@ def generate(output, upi_id, name):
         raise ValueError("Check CHAI_UPI_ID in the Pages build settings")
     if not name.strip() or not name.isprintable() or len(name) > 100:
         raise ValueError("Check CHAI_PAYEE_NAME in the Pages build settings")
+    if re.search(r"\d{10}", upi_id) or re.search(r"\d{10}", name):
+        raise ValueError("Use a UPI alias and payee name without a phone number")
 
-    # Leave the amount to the sender. Both payment methods use exactly this URI.
+    # Preserve the receiving app's static QR fields separately from mobile intents.
     uri = "upi://pay?" + urlencode({"pa": upi_id, "pn": name, "cu": "INR"},
                                    quote_via=quote, safe="@")
-    qr = segno.make_qr(uri, error="M").png_data_uri(scale=6, border=4)
+    if qr_uri:
+        validate_receiving_qr(qr_uri, upi_id, name)
+    qr = segno.make_qr(qr_uri or uri, error="M").png_data_uri(scale=6, border=4)
     output.write_text(json.dumps({"id": upi_id, "uri": uri, "qr": qr}),
                       encoding="utf-8")
 
@@ -72,4 +91,5 @@ if __name__ == "__main__":
     if args.check:
         check_site(args.check, json.loads(output.read_text(encoding="utf-8")) if output.exists() else None)
     else:
-        generate(output, os.getenv("CHAI_UPI_ID", "").strip(), os.getenv("CHAI_PAYEE_NAME", "").strip())
+        generate(output, os.getenv("CHAI_UPI_ID", "").strip(), os.getenv("CHAI_PAYEE_NAME", "").strip(),
+                 os.getenv("CHAI_QR_URI", "").strip())
