@@ -401,6 +401,69 @@ main { flex: 1; }
 .site-footer a { color: var(--color-accent); }
 .site-footer a:hover { color: #fff; }
 
+/* Optional UPI support */
+.site-footer .chai-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  min-height: 24px;
+  white-space: nowrap;
+}
+.site-footer .chai-link svg { width: 15px; height: 15px; }
+.chai-dialog {
+  margin: auto;
+  width: min(360px, 92vw);
+  max-height: 92dvh;
+  padding: 24px;
+  color: var(--color-text);
+  text-align: center;
+  border: 0;
+  border-radius: 14px;
+  box-shadow: 0 16px 60px #0f172a38;
+  overflow-wrap: anywhere;
+}
+.chai-dialog:not([open]) { display: none; }
+.chai-dialog::backdrop { background: rgba(15, 23, 42, 0.55); }
+.chai-close {
+  position: absolute;
+  right: 6px;
+  top: 6px;
+  width: 40px;
+  height: 40px;
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  border-radius: 50%;
+}
+.chai-close:hover { background: var(--color-bg-light); }
+.chai-dialog h2 { font-size: 1.3rem; color: var(--color-primary); }
+.chai-dialog p { font-size: 0.88rem; color: #475569; margin-top: 4px; }
+.chai-dialog img { margin: 8px auto; image-rendering: pixelated; }
+.chai-recipient {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px 10px;
+  background: var(--color-bg-light);
+  border-radius: var(--radius);
+  font-size: 0.88rem;
+  padding: 4px 8px;
+  margin-top: 10px;
+}
+#chai-id { user-select: all; }
+#chai-copy { min-height: 36px; font-weight: 600; color: var(--color-link); }
+#chai-copy:hover { text-decoration: underline; }
+#chai-app:not([hidden]) {
+  display: block;
+  margin-top: 14px;
+  padding: 10px;
+  color: white;
+  background: var(--color-primary);
+  border-radius: var(--radius);
+  font-weight: 500;
+}
+
 /* ==========================================================================
    About Page
    ========================================================================== */

@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'docs/**'
+      - 'scripts/chai.py'
+      - 'tests/test_chai.py'
       - 'data/**/metadata.json'
       - '.github/workflows/build-site.yml'
   workflow_dispatch:
@@ -39,12 +41,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install pyyaml
+      - run: pip install pyyaml segno==1.6.6
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
       - run: node --test tests/map-layers.test.js tests/core.test.js tests/map-project.test.js tests/electoral.test.js tests/electoral-results.test.js tests/polygon-downloads.test.js tests/earth-science-downloads.test.js tests/grid-urban-downloads.test.js tests/publishing.test.js
       - run: python -m unittest discover -s tests -p test_electoral_results.py
+      - run: python -m unittest discover -s tests -p test_chai.py
       - run: python scripts/validate-metadata.py
       - run: python scripts/generate-catalog.py
         env:
@@ -55,11 +58,18 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - uses: actions/configure-pages@v5
+      - name: Prepare optional UPI links and QR for the public site
+        if: github.ref == 'refs/heads/main'
+        env:
+          CHAI_UPI_ID: ${{ secrets.CHAI_UPI_ID }}
+          CHAI_PAYEE_NAME: ${{ secrets.CHAI_PAYEE_NAME }}
+        run: python scripts/chai.py
       - uses: actions/jekyll-build-pages@v1
         with:
           source: docs
           destination: ./_site
       - run: python scripts/check-catalog-downloads.py _site/index.html
+      - run: python scripts/chai.py --check _site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./_site
