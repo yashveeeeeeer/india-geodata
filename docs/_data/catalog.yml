@@ -15366,3 +15366,53 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-nfhs5-districts-2026-12/nfhs5-districts.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-nfhs5-districts-2026-12
+- name: water-groundwater-assessment
+  title: Groundwater Assessment by District (CGWB)
+  description: Counts of 6,762 assessment units in 709 districts. The Central Ground
+    Water Board classifies units as safe, semi-critical, critical, over-exploited
+    or saline.
+  category: water
+  level: district and state
+  formats:
+  - CSV
+  license_id: CC-BY-4.0
+  storage: release
+  release_tag: india-groundwater-assessment-2026-12
+  url: data/water/groundwater-assessment
+  sources:
+  - name: National Compilation on Dynamic Ground Water Resources of India, 2025
+    url: https://cgwb.gov.in/cgwbpnm/publication-detail/1741
+    authority: Central Ground Water Board
+  - name: District tables, printed pages 191 to 236
+    url: https://cgwb.gov.in/cgwbpnm/download/1741
+    authority: Central Ground Water Board
+  terms_summary: Derived tables by India Geodata, CC BY 4.0. Cite the Central Ground
+    Water Board for the 2025 assessment.
+  coverage:
+    spatial: India
+    temporal: '2025'
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  files:
+  - name: groundwater-districts.csv
+    format: CSV
+    size: 26 KB
+    storage: release
+    description: District counts
+    size_bytes: 26426
+    sha256: 709ba98189a5df14650d71d203cc2bf8e8dd06f3c7a0b24c942e16149effa301
+    row_count: 709
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-assessment-2026-12/groundwater-districts.csv
+  - name: groundwater-states.csv
+    format: CSV
+    size: 1 KB
+    storage: release
+    description: State and territory totals
+    size_bytes: 1200
+    sha256: 7ceac0a221e0ade50e05ef8967e2846ad4977f78d13edacc0e0e6f38aa9f8f41
+    row_count: 36
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-assessment-2026-12/groundwater-states.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-groundwater-assessment-2026-12
