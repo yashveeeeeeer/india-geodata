@@ -1,0 +1,113 @@
+{
+  "name": "economy-agricultural-markets",
+  "category": "economy",
+  "title": "Agricultural Markets and Cold Storage",
+  "level": "facility",
+  "description": "Locations of 3,327 mandis and 4,925 cold storage records from Bhuvan. Each layer includes names and source districts.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Observation dates unavailable"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Indian Open Maps and original provider terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Indian Open Maps applies CC0 to its compilation. Credit DataMeet and the original providers. DataMeet outlines are CC BY 4.0. Original agency terms still apply.",
+  "sources": [
+    {
+      "name": "Bhuvan agriculture layers via Indian Open Maps",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/agriculture",
+      "authority": "National Remote Sensing Centre, ISRO"
+    },
+    {
+      "name": "Bhuvan",
+      "url": "https://bhuvan.nrsc.gov.in/",
+      "authority": "National Remote Sensing Centre, ISRO"
+    },
+    {
+      "name": "Country and state outlines",
+      "url": "https://github.com/datameet/maps",
+      "authority": "DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-agricultural-markets-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "mandis.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 202391,
+      "size": "198 KB",
+      "description": "Mandis",
+      "storage": "release",
+      "release_tag": "india-agricultural-markets-2026-12",
+      "sha256": "6ed5e7b458cb27685e91ec274801faf6043c43a61d1ef496f5dcb44d8f7256a0",
+      "derived": true,
+      "row_count": 3327
+    },
+    {
+      "filename": "mandis.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 116062,
+      "size": "113 KB",
+      "description": "Mandis",
+      "storage": "release",
+      "release_tag": "india-agricultural-markets-2026-12",
+      "sha256": "de43341ab94b1836d49b28eeabf03622c325f0548264c01a520b26a12c63c762",
+      "derived": true,
+      "row_count": 3327
+    },
+    {
+      "filename": "cold-storage.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 276375,
+      "size": "270 KB",
+      "description": "Cold storage",
+      "storage": "release",
+      "release_tag": "india-agricultural-markets-2026-12",
+      "sha256": "e11de80803fbf6fe323cc3a1055c22265426563375faed84d3127e0273f2f863",
+      "derived": true,
+      "row_count": 4925
+    },
+    {
+      "filename": "cold-storage.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 163535,
+      "size": "160 KB",
+      "description": "Cold storage",
+      "storage": "release",
+      "release_tag": "india-agricultural-markets-2026-12",
+      "sha256": "316ede4452626ccf6f25d2c752e215b45bb87f1450b9049a38abb29c4c6636f3",
+      "derived": true,
+      "row_count": 4925
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "Bhuvan_Mandis.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/agriculture/Bhuvan_Mandis.parquet",
+      "sha256": "3bb6f52c66cd26aae08b5cc1185fca2634842207427423eb2a0ab0fdae1a6616",
+      "row_count": 3334,
+      "output_layer": "mandis",
+      "retained": 3327
+    },
+    {
+      "filename": "Bhuvan_Cold_Storages.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/agriculture/Bhuvan_Cold_Storages.parquet",
+      "sha256": "6f5541fdb8409122f412405eac9c5f43788952e6c90a58b2f092863cdc02984e",
+      "row_count": 5001,
+      "output_layer": "cold-storage",
+      "retained": 4925
+    }
+  ]
+}
