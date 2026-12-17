@@ -16664,3 +16664,120 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/raw-industrial-parks.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-industrial-parks-2026-12
+- name: infrastructure-urban-rail
+  title: Metro and Regional Rapid Transit
+  description: 875 station locations and 54 lines across 22 metro and regional rapid
+    transit systems. A separate table links stations to the systems and lines they
+    serve.
+  category: infrastructure
+  level: station and line
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: ODbL-1.0
+  storage: release
+  release_tag: india-urban-rail-2026-12
+  url: data/infrastructure/urban-rail
+  sources:
+  - name: Metro and RRTS stations
+    url: https://bharatlas.com/view/urban_rail_stations
+    authority: OpenStreetMap contributors via bharatlas
+  - name: Metro and RRTS routes
+    url: https://bharatlas.com/view/urban_rail_lines
+    authority: OpenStreetMap contributors via bharatlas
+  - name: Mandai station
+    url: https://www.wikidata.org/wiki/Q130381236
+    authority: Wikidata
+  - name: Pune Metro route
+    url: https://punemetrorail.org/project-profile?lang=en-US
+    authority: Maha Metro
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: © OpenStreetMap contributors, ODbL 1.0. Metro and RRTS extracts via
+    bharatlas. Station name from Wikidata. Boundary checks use LGD, Indian Open Maps,
+    Survey of India and DataMeet.
+  coverage:
+    spatial: 22 systems in India
+    temporal: 17 November 2026
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://www.openstreetmap.org/copyright
+  files:
+  - name: cleaned-rail-lines.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 357 KB
+    storage: release
+    description: Cleaned rail lines
+    size_bytes: 365453
+    sha256: 31b890ee714cc847722ff07b114801d573b5dc97ad77c60203f8b0106d5a0276
+    row_count: 54
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/cleaned-rail-lines.gpkg.zip
+  - name: cleaned-rail-lines.parquet
+    format: GeoParquet
+    size: 435 KB
+    storage: release
+    description: Cleaned rail lines
+    size_bytes: 444965
+    sha256: 86011e0ecf247bae20ee1fb51fb0eb4a72ec04ecbebcb1f7d1271261da956809
+    row_count: 54
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/cleaned-rail-lines.parquet
+  - name: cleaned-rail-stations.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 71 KB
+    storage: release
+    description: Cleaned rail stations
+    size_bytes: 73104
+    sha256: 67236e77d34c52bc29b772bf69dc792ca7caa67278f2577a98fbe6ffcb53a569
+    row_count: 875
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/cleaned-rail-stations.gpkg.zip
+  - name: cleaned-rail-stations.parquet
+    format: GeoParquet
+    size: 53 KB
+    storage: release
+    description: Cleaned rail stations
+    size_bytes: 54746
+    sha256: b1bcef90d71c40eadb0cee85c05c4c8e59f2cc62e4f71e7b98f35f910b064258
+    row_count: 875
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/cleaned-rail-stations.parquet
+  - name: cleaned-station-systems.csv
+    format: CSV
+    size: 81 KB
+    storage: release
+    description: Cleaned station systems
+    size_bytes: 83393
+    sha256: ce4db2f831740a9484ca24c840cd2e85fa312c46498cc0f45f8417dcccbb4319
+    row_count: 883
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/cleaned-station-systems.csv
+  - name: raw-rail-lines.parquet
+    format: GeoParquet
+    size: 380 KB
+    storage: release
+    description: Raw rail lines
+    size_bytes: 389284
+    sha256: 357aad776fefa6c57b75ec39904a47ec63b5cb12866bee68ca9ef7f6694664c0
+    source_url: https://data.bharatlas.com/transport/transit/Urban_Rail_Lines.095379ba.parquet
+    row_count: 54
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/raw-rail-lines.parquet
+  - name: raw-rail-stations.parquet
+    format: GeoParquet
+    size: 60 KB
+    storage: release
+    description: Raw rail stations
+    size_bytes: 60946
+    sha256: 881a848ba2ab2c4f094ea9fddccda743ec5a5a2950116847484ec4263db23359
+    source_url: https://data.bharatlas.com/transport/transit/Urban_Rail_Stations.8f422b58.parquet
+    row_count: 883
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/raw-rail-stations.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-urban-rail-2026-12

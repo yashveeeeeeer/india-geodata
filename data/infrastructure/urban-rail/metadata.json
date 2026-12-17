@@ -1,0 +1,180 @@
+{
+  "name": "infrastructure-urban-rail",
+  "category": "infrastructure",
+  "title": "Metro and Regional Rapid Transit",
+  "level": "station and line",
+  "description": "875 station locations and 54 lines across 22 metro and regional rapid transit systems. A separate table links stations to the systems and lines they serve.",
+  "coverage": {
+    "spatial": "22 systems in India",
+    "temporal": "17 November 2026"
+  },
+  "license": {
+    "id": "ODbL-1.0",
+    "name": "Open Database License 1.0",
+    "url": "https://www.openstreetmap.org/copyright"
+  },
+  "terms_summary": "© OpenStreetMap contributors, ODbL 1.0. Metro and RRTS extracts via bharatlas. Station name from Wikidata. Boundary checks use LGD, Indian Open Maps, Survey of India and DataMeet.",
+  "sources": [
+    {
+      "name": "Metro and RRTS stations",
+      "url": "https://bharatlas.com/view/urban_rail_stations",
+      "authority": "OpenStreetMap contributors via bharatlas"
+    },
+    {
+      "name": "Metro and RRTS routes",
+      "url": "https://bharatlas.com/view/urban_rail_lines",
+      "authority": "OpenStreetMap contributors via bharatlas"
+    },
+    {
+      "name": "Mandai station",
+      "url": "https://www.wikidata.org/wiki/Q130381236",
+      "authority": "Wikidata"
+    },
+    {
+      "name": "Pune Metro route",
+      "url": "https://punemetrorail.org/project-profile?lang=en-US",
+      "authority": "Maha Metro"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-urban-rail-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-rail-lines.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 365453,
+      "size": "357 KB",
+      "description": "Cleaned rail lines",
+      "storage": "release",
+      "release_tag": "india-urban-rail-2026-12",
+      "sha256": "31b890ee714cc847722ff07b114801d573b5dc97ad77c60203f8b0106d5a0276",
+      "derived": true,
+      "row_count": 54
+    },
+    {
+      "filename": "cleaned-rail-lines.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 444965,
+      "size": "435 KB",
+      "description": "Cleaned rail lines",
+      "storage": "release",
+      "release_tag": "india-urban-rail-2026-12",
+      "sha256": "86011e0ecf247bae20ee1fb51fb0eb4a72ec04ecbebcb1f7d1271261da956809",
+      "derived": true,
+      "row_count": 54
+    },
+    {
+      "filename": "cleaned-rail-stations.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 73104,
+      "size": "71 KB",
+      "description": "Cleaned rail stations",
+      "storage": "release",
+      "release_tag": "india-urban-rail-2026-12",
+      "sha256": "67236e77d34c52bc29b772bf69dc792ca7caa67278f2577a98fbe6ffcb53a569",
+      "derived": true,
+      "row_count": 875
+    },
+    {
+      "filename": "cleaned-rail-stations.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 54746,
+      "size": "53 KB",
+      "description": "Cleaned rail stations",
+      "storage": "release",
+      "release_tag": "india-urban-rail-2026-12",
+      "sha256": "b1bcef90d71c40eadb0cee85c05c4c8e59f2cc62e4f71e7b98f35f910b064258",
+      "derived": true,
+      "row_count": 875
+    },
+    {
+      "filename": "cleaned-station-systems.csv",
+      "format": "CSV",
+      "size_bytes": 83393,
+      "size": "81 KB",
+      "description": "Cleaned station systems",
+      "storage": "release",
+      "release_tag": "india-urban-rail-2026-12",
+      "sha256": "ce4db2f831740a9484ca24c840cd2e85fa312c46498cc0f45f8417dcccbb4319",
+      "derived": true,
+      "row_count": 883
+    },
+    {
+      "filename": "raw-rail-lines.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 389284,
+      "size": "380 KB",
+      "description": "Raw rail lines",
+      "storage": "release",
+      "release_tag": "india-urban-rail-2026-12",
+      "sha256": "357aad776fefa6c57b75ec39904a47ec63b5cb12866bee68ca9ef7f6694664c0",
+      "derived": false,
+      "source_url": "https://data.bharatlas.com/transport/transit/Urban_Rail_Lines.095379ba.parquet",
+      "row_count": 54
+    },
+    {
+      "filename": "raw-rail-stations.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 60946,
+      "size": "60 KB",
+      "description": "Raw rail stations",
+      "storage": "release",
+      "release_tag": "india-urban-rail-2026-12",
+      "sha256": "881a848ba2ab2c4f094ea9fddccda743ec5a5a2950116847484ec4263db23359",
+      "derived": false,
+      "source_url": "https://data.bharatlas.com/transport/transit/Urban_Rail_Stations.8f422b58.parquet",
+      "row_count": 883
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-rail-stations.parquet",
+      "url": "https://data.bharatlas.com/transport/transit/Urban_Rail_Stations.8f422b58.parquet",
+      "sha256": "881a848ba2ab2c4f094ea9fddccda743ec5a5a2950116847484ec4263db23359",
+      "size_bytes": 60946,
+      "retrieved_at": "2026-12-17T00:36:40.413716+00:00",
+      "row_count": 883
+    },
+    {
+      "filename": "raw-rail-lines.parquet",
+      "url": "https://data.bharatlas.com/transport/transit/Urban_Rail_Lines.095379ba.parquet",
+      "sha256": "357aad776fefa6c57b75ec39904a47ec63b5cb12866bee68ca9ef7f6694664c0",
+      "size_bytes": 389284,
+      "retrieved_at": "2026-12-17T00:36:40.711886+00:00",
+      "row_count": 54
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/urban_rail.py"
+}
