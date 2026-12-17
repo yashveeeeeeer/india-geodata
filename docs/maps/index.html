@@ -9,7 +9,7 @@ image:
 permalink: /maps/
 ---
 
-<div class="maps-page" id="mapMaker" data-base="{{ site.baseurl }}/maps/data/" data-assets="{{ site.baseurl }}/assets/" data-versions="{{ site.data.asset_versions.maps | jsonify | escape }}" data-worker="{{ site.data.asset_versions.js['maps-worker'] }}" data-xlsx="{{ site.data.asset_versions.xlsx }}">
+<div class="maps-page" id="mapMaker" data-base="{{ site.baseurl }}/maps/data/" data-assets="{{ site.baseurl }}/assets/" data-versions="{{ site.data.asset_versions.maps | jsonify | escape }}" data-xlsx="{{ site.data.asset_versions.xlsx }}">
   <noscript><p class="status">The map maker needs JavaScript.</p></noscript>
 
   <div class="maps-intro">
@@ -288,7 +288,7 @@ permalink: /maps/
     </aside>
 
     <section class="maps-stage">
-      <div class="stage-frame"><div class="stage-loading" id="stageLoading" hidden></div><div id="stage"></div><button type="button" class="unmatched-badge" id="unmatchedBadge" hidden></button><div class="sel-tools" id="selTools" hidden><button type="button" id="selDelete" aria-label="Remove selected item" title="Remove"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div></div>
+      <div class="stage-frame"><div class="stage-loading" id="stageLoading" hidden></div><div id="stage"><svg viewBox="0 0 1000 1000" width="1000" height="1000" aria-hidden="true"></svg></div><button type="button" class="unmatched-badge" id="unmatchedBadge" hidden></button><div class="sel-tools" id="selTools" hidden><button type="button" id="selDelete" aria-label="Remove selected item" title="Remove"><svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div></div>
     </section>
 
   </div>
@@ -365,5 +365,6 @@ permalink: /maps/
 </script>
 <script defer src="{{ site.baseurl }}/assets/vendor/d3-7.9.0.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
 <script defer src="{{ site.baseurl }}/assets/vendor/topojson-3.0.2.min.js" integrity="sha384-9dCJK6nh7skY14HrcvlLYlFga9/MehJjL9ONWRflmiXNRuf8p2jiF4Y5PR881PTq" crossorigin="anonymous"></script>
+<script defer src="{{ site.baseurl }}/assets/js/maps-worker.js?v={{ site.data.asset_versions.js['maps-worker'] }}"></script>
 <script defer src="{{ site.baseurl }}/assets/js/maps-core.js?v={{ site.data.asset_versions.js['maps-core'] }}"></script>
 <script defer src="{{ site.baseurl }}/assets/js/maps.js?v={{ site.data.asset_versions.js['maps'] }}"></script>

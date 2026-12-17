@@ -120,12 +120,20 @@
   }
 
   var statesTopo = null;
+  var initialLayout = null;
   function loadStates() {
     return getJSON(boundaryURL('states')).then(function (topo) {
       statesTopo = topo;
       statesFeat = topojson.feature(topo, topo.objects.states).features;
       statesFeat.forEach(function (f, i) { f.id = String(topo.objects.states.geometries[i].id); });
       layerCache.states = statesFeat;
+      var w = ui.map.clientWidth, h = ui.map.clientHeight;
+      if (window.projectBoundaries && w > 16 && h > 16) {
+        return window.projectBoundaries(topo, 'states', [[8, 8], [w - 8, h - 8]])
+          .then(function (result) {
+            if (result) initialLayout = { width: w, height: h, geometry: result };
+          });
+      }
     });
   }
 
@@ -436,9 +444,15 @@
       .attr('viewBox', '0 0 ' + W + ' ' + H);
 
     var fc = { type: 'FeatureCollection', features: statesFeat };
-    var projection = d3.geoMercator().fitExtent([[8, 8], [W - 8, H - 8]], fc);
+    var projection = d3.geoMercator();
+    var ready = initialLayout && initialLayout.width === W && initialLayout.height === H
+      ? initialLayout.geometry : null;
+    initialLayout = null;
+    if (ready) projection.scale(ready.scale).translate(ready.translate);
+    else projection.fitExtent([[8, 8], [W - 8, H - 8]], fc);
     var path = d3.geoPath(projection);
     var paths = new WeakMap();
+    if (ready) statesFeat.forEach(function (f, i) { paths.set(f, ready.paths[i]); });
     function shape(feature) {
       if (!paths.has(feature)) paths.set(feature, path(feature));
       return paths.get(feature);
@@ -461,13 +475,13 @@
       .on('click', function (e, d) { e.stopPropagation(); zoomToState(d); });
     if (statesTopo) {
       ctx.append('path').attr('class', 'aq-inner')
-        .attr('d', path(topojson.mesh(statesTopo, statesTopo.objects.states,
-                                      function (a, b) { return a !== b; })))
+        .attr('d', ready ? ready.outlines.state : path(topojson.mesh(statesTopo, statesTopo.objects.states,
+          function (a, b) { return a !== b; })))
         .attr('fill', 'none').attr('stroke', '#d3dce6').attr('stroke-width', 0.6)
         .attr('stroke-linejoin', 'round').attr('pointer-events', 'none');
       ctx.append('path').attr('class', 'aq-outer')
-        .attr('d', path(topojson.mesh(statesTopo, statesTopo.objects.states,
-                                      function (a, b) { return a === b; })))
+        .attr('d', ready ? ready.outlines.outer : path(topojson.mesh(statesTopo, statesTopo.objects.states,
+          function (a, b) { return a === b; })))
         .attr('fill', 'none').attr('stroke', '#9aa9bb').attr('stroke-width', 1.1)
         .attr('stroke-linejoin', 'round').attr('pointer-events', 'none');
     }
