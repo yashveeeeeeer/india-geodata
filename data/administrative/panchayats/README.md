@@ -2,6 +2,21 @@
 
 Panchayat-level administrative boundaries of India.
 
+## Checked polygons, 17 December 2026
+
+| Source layer | Rows | Repaired | Null geometry | Original | Cleaned |
+| --- | ---: | ---: | ---: | --- | --- |
+| LGD panchayats | 319,287 | 872 | 15 | [Parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/panchayats/LGD_panchayats.parquet) | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/panchayats/cleaned-LGD_panchayats.parquet) |
+| Bhuvan panchayats | 246,060 | 591 | 18 | [Parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/panchayats/bhuvan_panchayats.parquet) | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/panchayats/cleaned-bhuvan_panchayats.parquet) |
+
+Choose one version of each layer. The cleaned GeoParquets keep every original row and attribute. Use `source_row` for the original one-based position within each file. Check `geometry_status` before mapping. A null geometry means a usable footprint could not be verified. It does not mean zero area. Exclude these rows from spatial joins and area totals.
+
+Use the file name and source row to trace a feature. LGD gpcode is missing on 53,275 records and can repeat. Bhuvan contains non-panchayat labels including Forest and placeholder codes such as 999999999. The eGramSwaraj activity files are unchanged.
+
+Only the new GeoParquets contain the repairs. The original archives and tiles remain available. Source dates are unverified. Valid polygons can overlap, and original measurement fields are unchanged. Recalculate areas from the checked geometry for analysis.
+
+[Read the verification results and rebuild instructions](../rural-checks/).
+
 ## Files
 
 All files are distributed via GitHub Releases under the tag **`admin/panchayats`**.
@@ -18,7 +33,6 @@ All files are distributed via GitHub Releases under the tag **`admin/panchayats`
 | `egramswaraj_activities.pmtiles` | eGramSwaraj | PMTiles |
 | `egramswaraj_activities.geojsonl.7z` | eGramSwaraj | GeoJSONL (7z) |
 
-**Total**: 9 files (~4.2 GB)
 
 ### Repaired: egramswaraj_activities
 
@@ -37,6 +51,8 @@ out, some in neighbouring countries, and are probably wrong. They are left as
 they are, because nothing in the row says where they should be.
 
 ### Download
+
+The release command retrieves all files, including both versions.
 
 ```bash
 gh release download admin/panchayats -R yashveeeeeeer/india-geodata

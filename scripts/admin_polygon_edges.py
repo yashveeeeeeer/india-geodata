@@ -58,16 +58,22 @@ def split_edges(segments, vertices):
     return result
 
 
-def verify_edges(original, cleaned):
+def verify_edges(original, cleaned, *, convert=rational, include_source_vertices=False):
     """Remove unchanged edges first. Prove both residuals cover the same odd edges."""
     before, after = edges(original), edges(cleaned)
     raw = before - after
     built = after - before
     if not raw and not built:
         return 0
-    src = [(rational(a), rational(b)) for a, b in raw]
+    src = [(convert(a), convert(b)) for a, b in raw]
     vertices = {p for edge in src for p in edge}
     introduced = {p for edge in built for p in edge} - {p for edge in raw for p in edge}
+    if introduced and include_source_vertices:
+        # A junction may lie on an otherwise unchanged edge. Cancelling
+        # common segments above must not erase its known source coordinates.
+        existing = introduced & {p for edge in before for p in edge}
+        vertices.update(map(convert, existing))
+        introduced -= existing
     crossings = set()
     if introduced:
         for first, second in combinations(src, 2):
@@ -83,7 +89,7 @@ def verify_edges(original, cleaned):
     if len(set(exact.values())) != len(exact):
         raise ValueError("Multiple vertices represent one crossing")
     vertices.update(exact.values())
-    dst = [(exact.get(a, rational(a)), exact.get(b, rational(b))) for a, b in built]
+    dst = [(exact.get(a, convert(a)), exact.get(b, convert(b))) for a, b in built]
     if split_edges(src, vertices) != split_edges(dst, vertices):
         raise ValueError("Boundary edges differ after splitting at source intersections")
     return len(introduced)
