@@ -40,6 +40,7 @@ def build():
                         if not f.is_file():
                             continue
                         info = zipfile.ZipInfo(f.name, date_time=(2000, 1, 1, 0, 0, 0))
+                        info.create_system = 3  # Match the published Unix header on every platform.
                         info.compress_type = zipfile.ZIP_DEFLATED
                         # Read Git bytes so Windows line-ending conversion cannot alter sources.
                         original = subprocess.check_output(['git', 'show', 'HEAD:' + f.relative_to(ROOT).as_posix()], cwd=ROOT)

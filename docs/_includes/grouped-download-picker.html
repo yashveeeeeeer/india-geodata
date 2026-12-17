@@ -3,7 +3,15 @@
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/electoral.css">
 <section class="electoral-page container" id="groupedDownloads" data-baseurl="{{ site.baseurl }}">
   <a href="{{ site.baseurl }}/#{{ page.category }}">&larr; {{ page.category_label }}</a>
-  <h1>{{ item.title | escape }}</h1>
+  <h1>{{ site.data.discovery.entries[page.dataset_id].title | default: item.title | escape }}</h1>
+  {% if page.dataset_id == "admin-districts" %}
+  <p>For new 2011 analysis, use the <a href="{{ site.data.discovery.entries[page.dataset_id].picks.first.url | escape }}">cleaned Census 2011 Shapefile ZIP</a>. The picker keeps both original Census editions for replication.</p>
+  <p>There are 640 district codes and one unassigned feature. Exclude <code>censuscode = 0</code> from district totals. <a href="#district-join">See the join example</a>.</p>
+  {% elsif page.dataset_id == "infra-rural-roads" %}
+  <p>Download Shapefiles for 29 states and union territories. For nationwide files, <a href="{{ site.baseurl }}/downloads/pmgsy-roads/">compare PMGSY formats</a>.</p>
+  {% else %}
+  <p>Choose mapped roads, planned routes or bridge layers. For regional files, <a href="{{ site.baseurl }}/downloads/rural-roads/">choose a state Shapefile</a>.</p>
+  {% endif %}
   <p>{{ page.intro }}</p>
   <div id="groupedPicker" hidden>
     <div class="boundary-filters">

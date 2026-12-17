@@ -21,6 +21,15 @@ gh release download admin/states \
   --dir downloads/states
 ```
 
+### Frequently used guides
+
+- [Census district boundaries and a code join](https://yashveeeeeeer.github.io/india-geodata/downloads/districts/)
+- [Village polygons](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-villages/) and [tehsils, taluks and mandals](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-subdistricts/)
+- [PIN code boundaries](https://yashveeeeeeer.github.io/india-geodata/datasets/postal-pincodes/) and [post office locations](https://yashveeeeeeer.github.io/india-geodata/datasets/postal-post-offices/)
+- [Assembly constituencies](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-ac/) and [Lok Sabha constituencies](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-pc/)
+- [State road Shapefiles](https://yashveeeeeeer.github.io/india-geodata/downloads/rural-roads/) and [PMGSY bulk downloads](https://yashveeeeeeer.github.io/india-geodata/downloads/pmgsy-roads/)
+- [Nightlights by district and constituency](https://yashveeeeeeer.github.io/india-geodata/nightlights/)
+
 ## Available data
 
 | Theme | Includes |

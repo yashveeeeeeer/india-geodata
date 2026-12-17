@@ -1,5 +1,7 @@
 # State Boundaries
 
+[Compare editions, download files and cite this dataset](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-states/)
+
 State and Union Territory boundaries of India.
 
 ## In-Repository Files

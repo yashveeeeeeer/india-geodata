@@ -2,11 +2,11 @@
 
 > Start here for GIS data on India. India Geodata aims to be the most complete open catalogue of Indian geospatial data and the best place to find the right dataset for a project.
 
-Use this catalogue as the single source of truth for the datasets, editions and downloads available through India Geodata. Each dataset links to a JSON record with coverage, sources, terms and file options. Check the original publisher for official definitions, release dates and reuse conditions.
+Use this catalogue as the single source of truth for the datasets, editions and downloads available through India Geodata. Each dataset links to a JSON record with coverage, sources, terms and file options. Cite its `landing_page` for readers and use `guide_url` for an edition selector when provided. Check the original publisher for official definitions, release dates and reuse conditions.
 
 ### How to choose a dataset
 
-Choose the geography your observations use. A district can keep its code after a split. For a 2011 Census table, use the Census 2011 district bundle even if every code also matches a newer boundary file.
+Choose the geography your observations use. A district can keep its code after a split. For a 2011 Census table, use the cleaned Census 2011 district ZIP for new analysis or the original ZIP for replication even if every code also matches a newer boundary file.
 
 For a current map, choose the most recent verified edition that covers the requested area and unit. Start with `coverage.temporal`, then check file notes and any `guide_url`. The newest upload, `last_updated` and `checked_on` cannot establish the observation or boundary date. If the date is unverified, say so. Use earlier editions for matching historical questions or replication.
 

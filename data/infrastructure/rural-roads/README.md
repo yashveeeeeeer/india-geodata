@@ -1,5 +1,7 @@
 # PMGSY Rural Road Data
 
+[Compare editions, download files and cite this dataset](https://yashveeeeeeer.github.io/india-geodata/downloads/rural-roads/)
+
 State-wise rural connectivity datasets from the Pradhan Mantri Gram Sadak Yojana (PMGSY) programme,
 sourced via the GeoSadak portal. Files are stored in-repo as state-wise ZIP archives.
 

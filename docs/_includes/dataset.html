@@ -1,0 +1,88 @@
+{% assign record = entry.record %}
+{% assign item = entry.catalog %}
+{% assign standalone = false %}
+{% if page.url contains "/datasets/" %}{% assign standalone = true %}{% endif %}
+<article class="dataset-page container" id="dataset-details">
+  {% if standalone %}
+    <a href="{{ site.baseurl }}/#{{ record.category }}">&larr; {{ entry.subject | escape }}</a>
+    <h1>{{ entry.title | escape }}</h1>
+  {% else %}
+    <h2>Dataset details</h2>
+  {% endif %}
+  <p>{{ record.description | escape }}</p>
+  {% if entry.advice %}<p>{{ entry.advice | escape }}</p>{% endif %}
+  {% if record.guide_url and standalone %}
+  <p><a class="btn btn-download" href="{{ record.guide_url | escape }}">{{ item.guide_label | default: "Choose version and download" | escape }}</a></p>
+  {% elsif record.external_url %}
+  <p><a class="btn btn-download" href="{{ record.external_url | escape }}">Open provider downloads</a>{% if record.external_docs %} · <a href="{{ record.external_docs | escape }}">Provider documentation</a>{% endif %}</p>
+  {% endif %}
+  {% if record.name == "air-quality-monitor-coverage" %}<p><a href="{{ site.baseurl }}/projects/air-quality/">Explore monitoring station readings</a></p>{% endif %}
+  {% if entry.picks.size > 0 %}
+  <div class="dataset-download-links">{% for pick in entry.picks %}<a href="{{ pick.url | escape }}">{{ pick.label | escape }}</a>{% endfor %}</div>
+  {% elsif record.files.size > 0 %}<p><a href="#dataset-files">Browse all {{ record.files.size }} files</a></p>{% endif %}
+  <dl class="record-facts">
+    {% if record.creator %}<dt>Data creator</dt><dd>{{ record.creator.name | escape }}</dd>{% endif %}
+    <dt>Coverage</dt><dd>{{ record.coverage.spatial | escape }}</dd>
+    <dt>Reference period</dt><dd>{{ record.coverage.temporal | escape }}</dd>
+    {% if record.row_unit %}<dt>Each row</dt><dd>{{ record.row_unit | escape }}</dd>{% endif %}
+    {% if record.coordinate_system %}<dt>Coordinate system</dt><dd>{{ record.coordinate_system | escape }}</dd>{% endif %}
+    <dt>Source terms</dt><dd>{% if item.license_url %}<a href="{{ item.license_url | escape }}">{{ item.license_id | escape }}</a>{% else %}{{ item.license_id | escape }}{% endif %}{% if item.terms_summary %} · {{ item.terms_summary | escape }}{% endif %}</dd>
+    {% if record.last_updated %}<dt>Record updated</dt><dd>{{ record.last_updated | escape }}</dd>{% endif %}
+    {% if record.checked_on %}<dt>Last checked</dt><dd>{{ record.checked_on | escape }}</dd>{% endif %}
+  </dl>
+  {% if record.join_guidance %}<p>{{ record.join_guidance | escape }}</p>{% endif %}
+  {% for warning in record.limitations %}<p>{{ warning | escape }}</p>{% endfor %}
+  {% for issue in record.known_issues %}<p>{{ issue.field | escape }} ({{ issue.period | escape }}) · {{ issue.summary | escape }}</p>{% endfor %}
+  {% if record.name == "admin-districts" %}{% include district-join.html %}{% endif %}
+  {% if record.name == "infra-rural-roads" %}
+  <h2 id="road-example">Extract village roads for Andhra Pradesh in QGIS</h2>
+  <p>Choose Existing road network and Andhra Pradesh in the picker. Unzip the file and open <code>Road_DRRP.shp</code> with the other three components beside it. This WGS 84 layer contains 40,552 lines. The source date is unverified.</p>
+  <p>Filter with <code>"RoadCatego" = 'RR(VR)'</code>. Check for 27,206 features. Right-click the filtered layer and choose Export → Save Features As → GeoPackage. Reopen the export and confirm the count. The count measures line features, so a road with several segments may appear more than once.</p>
+  {% endif %}
+  {% if record.format_counts.size > 0 %}
+  <h3>Record counts differ by format</h3>
+  {% for layer in record.format_counts %}<p><code>{{ layer.layer | escape }}</code> has {{ layer.geojsonl | escape }} rows in GeoJSONL and {{ layer.parquet | escape }} in Parquet.</p>{% endfor %}
+  {% endif %}
+  <h2 id="dataset-files">Downloads</h2>
+  {% if record.external_url %}
+  <p><a href="{{ record.external_url | escape }}">Get the files from the original provider</a>. Check access conditions and source terms before use.</p>
+  {% else %}
+  {% if record.bundles %}<p>{% for b in record.bundles %}<a href="{{ b.url | escape }}">Original {{ b.edition | escape }} {{ b.format | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>{% endif %}
+  {% if item.formats contains "shapefile" %}<p>Keep .shp, .shx, .dbf and .prj together. Use a complete ZIP when available.</p>{% endif %}
+  {% if record.name == "postal-pincodes" %}<p>For the split archive, keep .z01 through .z05 beside india_pincodes.shp.zip. Extract the matching component ZIPs into the same folder.</p>{% endif %}
+  {% if item.formats contains "geojsonl.7z" %}<p>Extract .7z archives with 7-Zip before opening the GeoJSON Lines file in QGIS. For split archives, keep all parts in one folder and start with .001. To make a GeoJSON file, use Export → Save Features As and choose GeoJSON.</p>{% endif %}
+  {% if record.name == "infra-rural-roads" %}<p>For a state extract, unzip the road network file and load the .shp layer in QGIS. Verify its projection and state extent before combining it with proposed roads or district boundaries.</p>{% endif %}
+  <div class="file-table-wrap" role="region" tabindex="0" aria-label="All dataset files">
+    <table class="file-table">
+      <thead><tr><th>File and edition</th><th>Format</th><th>Size</th><th>Link</th></tr></thead>
+      <tbody>{% for file in record.files %}
+      <tr>
+        <td>{{ file.name | escape }}
+          {% if file.region or file.edition or file.layer %}<small>{{ file.layer | escape }} {{ file.region | escape }} {{ file.edition | escape }}</small>{% endif %}
+          {% if file.description %}<small>{{ file.description | escape }}</small>{% endif %}
+          {% if file.note %}<small>{{ file.note | escape }}</small>{% endif %}
+          {% if file.coverage_note %}<small>{{ file.coverage_note | escape }}</small>{% endif %}
+          {% if file.license or file.terms_url %}<small>{% if file.terms_url %}<a href="{{ file.terms_url | escape }}">{{ file.license | default: "Source terms" | escape }}</a>{% else %}{{ file.license | escape }}{% endif %}</small>{% endif %}
+          {% if file.sha256 or file.columns or file.row_count %}<details><summary>File details</summary>
+          {% if file.row_count %}{{ file.row_count }} rows{% endif %}
+          {% if file.columns %}<small>Fields · {{ file.columns | join: ", " | escape }}</small>{% endif %}
+          {% if file.sha256 %}<small>SHA-256 · <code>{{ file.sha256 | escape }}</code></small>{% endif %}</details>{% endif %}
+        </td>
+        <td>{% if file.format == "shapefile" %}Shapefile component{% elsif file.format == "zip-part" %}ZIP part{% else %}{{ file.format | escape }}{% endif %}</td>
+        <td>{{ file.size | escape }}</td>
+        <td><a href="{{ file.download_url | escape }}" class="btn-file-dl" aria-label="Download {{ file.name | escape }}">Download</a></td>
+      </tr>{% endfor %}</tbody>
+    </table>
+  </div>
+  {% endif %}
+  <h2 id="dataset-sources">Sources and citation</h2>
+  <ul>{% for source in record.sources %}
+    <li>{% if source.url %}<a href="{{ source.url | escape }}">{{ source.name | escape }}</a>{% else %}{{ source.name | escape }}{% endif %}{% if source.authority and source.authority != source.name %} · {{ source.authority | escape }}{% endif %}</li>
+  {% endfor %}</ul>
+  <p>Check the terms for your chosen file. Include its exact filename, edition and access date when citing it.</p>
+  <blockquote>{{ entry.cite | escape }}</blockquote>
+  <p><a href="{{ site.baseurl }}/datasets/{{ record.name }}.json">JSON record</a> · <a href="{{ record.metadata_url | escape }}">Source metadata</a>{% if record.readme_url %} · <a href="https://github.com/yashveeeeeeer/india-geodata/tree/main/{{ item.url | escape }}">Read the documentation</a>{% endif %}</p>
+  {% if entry.related.size > 0 %}<h2>Related datasets</h2>
+  <ul>{% for related in entry.related %}<li><a href="{{ related.url | escape }}">{{ related.title | escape }}</a></li>{% endfor %}</ul>{% endif %}
+  <p><a href="{{ site.baseurl }}/#{{ record.name }}">Back to the catalogue entry</a></p>
+</article>

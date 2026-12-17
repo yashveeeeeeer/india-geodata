@@ -1,5 +1,7 @@
 # Subdistrict Boundaries
 
+[Compare editions, download files and cite this dataset](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-subdistricts/)
+
 Subdistrict-level (Tehsil / Taluk / Mandal) administrative boundaries of India.
 
 ## Files

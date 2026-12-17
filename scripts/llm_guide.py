@@ -122,6 +122,9 @@ def records():
                 break
         if item.get("guide_url"):
             record["guide_url"] = urljoin(base, item["guide_url"].lstrip("/"))
+        # Keep existing standalone guides. Selector anchors identify choices on shared pages.
+        guide = record.get("guide_url", "")
+        record["landing_page"] = guide if guide and "#" not in guide else base + f"datasets/{name}/"
         differences = [row for row in counts if row["dataset"] == name]
         if differences:
             record["format_counts"] = differences

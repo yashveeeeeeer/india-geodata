@@ -1,5 +1,7 @@
 # Postal / Pincode Boundary Data
 
+[Compare editions, download files and cite this dataset](https://yashveeeeeeer.github.io/india-geodata/datasets/postal-pincodes/)
+
 Pincode-level boundary datasets for India, from both community and government sources.
 
 ## In-repo Files

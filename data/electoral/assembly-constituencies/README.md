@@ -1,5 +1,7 @@
 # Assembly constituency boundaries
 
+[Compare editions, download files and cite this dataset](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-ac/)
+
 [Choose version and format](https://yashveeeeeeer.github.io/india-geodata/electoral/#susewind-ac).
 
 | Edition | File contents | Terms |

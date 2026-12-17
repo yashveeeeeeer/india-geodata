@@ -1,5 +1,7 @@
 # Nightlights on fixed district, AC and PC boundaries
 
+[Compare editions, download files and cite this dataset](https://yashveeeeeeer.github.io/india-geodata/nightlights/)
+
 Panel data are aggregated from source raster pixels inside fixed boundary editions. The download page offers original DMSP, original VIIRS, two harmonized series, and January–October 2026 monthly and partial-year VIIRS. No district-to-AC allocation is used for these panels.
 
 The [edition and 2026 extension](EXTENDED.md) covers 20 electoral editions plus Census 2011 districts. It documents the monthly calculation, source differences and reproducible commands. The original annual files below remain unchanged.

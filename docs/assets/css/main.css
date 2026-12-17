@@ -180,7 +180,17 @@ main { flex: 1; }
 
 /* --- Category navigation --- */
 .category-select { display: block; margin-bottom: 28px; font-size: 14px; font-weight: 500; }
-.category-select select { display: block; width: 100%; min-width: 0; min-height: 46px; margin-top: 6px; padding: 10px 12px; font: inherit; font-size: 16px; font-weight: 400; color: var(--color-text); background: var(--color-bg); border: 1px solid #8290a3; border-radius: 4px; }
+.catalog-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 20px; }
+.catalog-controls .category-select { min-width: 0; margin-bottom: 0; }
+.catalog-controls .category-select:only-child { grid-column: 1 / -1; }
+.catalog-section [hidden] { display: none; }
+.catalog-shortcuts { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 12px 0 20px; font-size: 14px; }
+.catalog-shortcuts a, .catalog-guide { text-decoration: underline; text-underline-offset: 3px; }
+.catalog-guide { grid-column: 1 / -1; font-size: 14px; padding-top: 6px; }
+.dataset-title a { color: inherit; text-decoration: underline; text-decoration-color: #b9c4ce; text-underline-offset: 4px; }
+.dataset-title a:hover { color: var(--color-link); }
+@media (max-width: 600px) { .catalog-controls { grid-template-columns: 1fr; } }
+.category-select input, .category-select select { display: block; width: 100%; min-width: 0; min-height: 46px; margin-top: 6px; padding: 10px 12px; font: inherit; font-size: 16px; font-weight: 400; color: var(--color-text); background: var(--color-bg); border: 1px solid #8290a3; border-radius: 4px; }
 
 /* --- Dataset details --- */
 .catalog-note { font-size: 14px; color: var(--color-muted); margin-bottom: 12px; }
