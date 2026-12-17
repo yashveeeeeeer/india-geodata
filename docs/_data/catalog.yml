@@ -18239,3 +18239,123 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-regions-2026-12/raw-agro-ecological.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-agricultural-regions-2026-12
+- name: energy-solar-footprints
+  title: Solar Installation Footprints
+  description: Satellite detections of solar installations in 2018 and 2023. District
+    figures measure the land covered by detected arrays in hectares.
+  category: energy
+  level: footprint and district
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-solar-footprints-2026-12
+  url: data/energy/solar-footprints
+  sources:
+  - name: Solar panel footprints
+    url: https://github.com/ramSeraph/indian_power_infra/releases/tag/power-sources
+    authority: ISRO VEDAS via Indian Open Maps
+  - name: Satellite extraction method
+    url: https://vedas.sac.gov.in/vcms/en/
+    authority: Space Applications Centre, ISRO
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Solar footprint data from ISRO VEDAS via Indian Open Maps. Credit
+    to the DataMeet community. District and outline checks use LGD, Survey of India
+    and DataMeet. Original source terms apply.
+  coverage:
+    spatial: Selected areas in India. The 2023 extraction targets ten states
+    temporal: 2018 and 2023 imagery
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-solar-2018.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 1.1 MB
+    storage: release
+    description: Cleaned solar 2018
+    size_bytes: 1125287
+    sha256: 759b6eba55d680125f94e3bcf7998b555049702b61eaf7ad52c4a7f47f3a5871
+    row_count: 2734
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solar-footprints-2026-12/cleaned-solar-2018.gpkg.zip
+  - name: cleaned-solar-2018.parquet
+    format: GeoParquet
+    size: 1.1 MB
+    storage: release
+    description: Cleaned solar 2018
+    size_bytes: 1194473
+    sha256: 26a1f34695b39d479658cd00abfe12897396c21dab1997f9b0425969519147b8
+    row_count: 2734
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solar-footprints-2026-12/cleaned-solar-2018.parquet
+  - name: cleaned-solar-2023.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 2.2 MB
+    storage: release
+    description: Cleaned solar 2023
+    size_bytes: 2331038
+    sha256: ae31cf54cb1a0c88c363944572d4b091c148f52de35b4a43d60a656fcadd362d
+    row_count: 4528
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solar-footprints-2026-12/cleaned-solar-2023.gpkg.zip
+  - name: cleaned-solar-2023.parquet
+    format: GeoParquet
+    size: 2.4 MB
+    storage: release
+    description: Cleaned solar 2023
+    size_bytes: 2494892
+    sha256: 515c6673bba6f5e10cee0f7f8916b7e2cab0b10cbf1960f0dc1c2e36dd435565
+    row_count: 4528
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solar-footprints-2026-12/cleaned-solar-2023.parquet
+  - name: cleaned-solar-by-district.csv
+    format: CSV
+    size: 19 KB
+    storage: release
+    description: Cleaned solar by district
+    size_bytes: 19484
+    sha256: abbaccd0461455c1438e7ad440ffb37d01bfefcc0ce85b4573a0c2b1afbd55d7
+    row_count: 382
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solar-footprints-2026-12/cleaned-solar-by-district.csv
+  - name: cleaned-solar-parts.csv
+    format: CSV
+    size: 699 KB
+    storage: release
+    description: Cleaned solar parts
+    size_bytes: 715705
+    sha256: 21f8e2ba8a5af7b0de2721d2fdcfd54e23f03b94ab0e0c37270a6e95c1926458
+    row_count: 7265
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solar-footprints-2026-12/cleaned-solar-parts.csv
+  - name: raw-solar-2018.parquet
+    format: GeoParquet
+    size: 1.1 MB
+    storage: release
+    description: Raw solar 2018
+    size_bytes: 1176641
+    sha256: 6c3df4837da0c80f02d7511ee50a0322073377ec021d520fd670ef5089230d66
+    source_url: https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Solar_Panels_AI_2018.parquet
+    row_count: 1669
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solar-footprints-2026-12/raw-solar-2018.parquet
+  - name: raw-solar-2023.parquet
+    format: GeoParquet
+    size: 2.4 MB
+    storage: release
+    description: Raw solar 2023
+    size_bytes: 2473733
+    sha256: 4f82a3b74cdc1dfc702232b32d23f6947e02550939b1c351569f8a57c1a4d3d8
+    source_url: https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Solar_Panels_AI_2023.parquet
+    row_count: 2817
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solar-footprints-2026-12/raw-solar-2023.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-solar-footprints-2026-12
