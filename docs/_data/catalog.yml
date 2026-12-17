@@ -358,8 +358,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/districts
 - name: admin-divisions
   title: Revenue Divisions
-  description: Revenue division boundaries used in some states as an intermediate
-    tier between state and district. From DataMeet.
+  description: Revenue divisions in selected states from DataMeet, based on Census
+    2011 boundaries. Checked copies cover Bihar, Gujarat, Haryana, Karnataka and Tamil
+    Nadu.
   category: administrative
   level: division
   formats:
@@ -368,15 +369,15 @@
   storage: repo
   release_tag: null
   url: data/administrative/divisions
-  last_updated: "2024-08-15"
   sources:
   - name: DataMeet
     url: https://github.com/datameet/maps
     authority: DataMeet Community
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: 2
+  last_updated: '2026-12-17'
   license_url: https://creativecommons.org/licenses/by/4.0/
   files:
   - name: assam.topo.json
@@ -394,6 +395,31 @@
     size: 45 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/divisions/chhattisgarh.topo.json
+  - name: cleaned-bihar.topo.json
+    format: json
+    size: 422 KB
+    storage: repo
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/divisions/cleaned-bihar.topo.json
+  - name: cleaned-gujarat-divisions.topo.json
+    format: json
+    size: 4.2 MB
+    storage: repo
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/divisions/cleaned-gujarat-divisions.topo.json
+  - name: cleaned-haryana.topo.json
+    format: json
+    size: 179 KB
+    storage: repo
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/divisions/cleaned-haryana.topo.json
+  - name: cleaned-karnataka.topo.json
+    format: json
+    size: 421 KB
+    storage: repo
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/divisions/cleaned-karnataka.topo.json
+  - name: cleaned-tamilnadu.topo.json
+    format: json
+    size: 337 KB
+    storage: repo
+    download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/divisions/cleaned-tamilnadu.topo.json
   - name: gujarat-divisions.topo.json
     format: json
     size: 860 KB
