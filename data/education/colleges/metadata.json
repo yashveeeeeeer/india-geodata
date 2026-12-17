@@ -1,0 +1,127 @@
+{
+  "name": "education-colleges",
+  "category": "education",
+  "title": "Colleges by AISHE Code",
+  "level": "college",
+  "description": "25,443 colleges in the 2020 NCOG directory. The map covers 19,959 colleges whose coordinates match their reported state and district.",
+  "coverage": {
+    "spatial": "34 states and union territories",
+    "temporal": "Survey year 2020"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Indian Open Maps and original provider terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "NCOG college records via Indian Open Maps. Boundary checks use LGD, Indian Open Maps, Survey of India and DataMeet. Original source terms apply.",
+  "sources": [
+    {
+      "name": "NCOG college locations",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/education",
+      "authority": "National Centre of Geo-informatics via Indian Open Maps"
+    },
+    {
+      "name": "AISHE survey reports",
+      "url": "https://aishe.gov.in/document-category/aishe-final-reports/",
+      "authority": "Ministry of Education"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-colleges-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-college-directory.csv",
+      "format": "CSV",
+      "size_bytes": 5350910,
+      "size": "5.1 MB",
+      "description": "Cleaned college directory",
+      "storage": "release",
+      "release_tag": "india-colleges-2026-12",
+      "sha256": "61071db9aa5358f6f8102dd5e358ceb9944769e6ddcc6f0bf2822fd1930b3be5",
+      "derived": true,
+      "row_count": 25443
+    },
+    {
+      "filename": "cleaned-colleges.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 1591805,
+      "size": "1.5 MB",
+      "description": "Cleaned colleges",
+      "storage": "release",
+      "release_tag": "india-colleges-2026-12",
+      "sha256": "f19a964c8ca5df7700e664bbbdca65a6e425513b1360c238c8db8cefc2e40279",
+      "derived": true,
+      "row_count": 19959
+    },
+    {
+      "filename": "cleaned-colleges.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1014701,
+      "size": "991 KB",
+      "description": "Cleaned colleges",
+      "storage": "release",
+      "release_tag": "india-colleges-2026-12",
+      "sha256": "5587e89f6297f315b2007a105e42fad840eeb0fb24249b44a33876506fc61124",
+      "derived": true,
+      "row_count": 19959
+    },
+    {
+      "filename": "raw-colleges.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 3498077,
+      "size": "3.3 MB",
+      "description": "Raw colleges",
+      "storage": "release",
+      "release_tag": "india-colleges-2026-12",
+      "sha256": "4769143a084d9ac742b08ec74294ec25181406f220c7f14ac1b6ed52f1b8be8c",
+      "derived": false,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/education/NCOG_Colleges.parquet",
+      "row_count": 25443
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-colleges.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/education/NCOG_Colleges.parquet",
+      "size_bytes": 3498077,
+      "sha256": "4769143a084d9ac742b08ec74294ec25181406f220c7f14ac1b6ed52f1b8be8c",
+      "retrieved_at": "2026-12-16T23:00:03.673815+00:00",
+      "row_count": 25443
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/colleges.py",
+  "join_guidance": "Use aishe_code to join the directory and map. The directory gives the institution name, affiliation, management, year established and district. The map covers 669 districts. The source is a survey extract with its own coverage.\n\nThe shared_point field marks a location reported for several institutions in the source. The mapped records occupy 18,174 distinct locations. Count colleges by AISHE code.",
+  "limitations": "Every AISHE code is unique. We converted single-member MultiPoints to points and checked each against the source longitude and latitude. The map excludes 5,355 district mismatches, 106 state mismatches, 13 points without a unique district and 10 outside the reference outline. The directory retains each record with its map_status.\n\nThe establishment year for C-63570 was recorded as 1. We left the year blank and set year_withheld. We converted the source text NULL to a blank in the directory fields. The survey year remains 2020."
+}
