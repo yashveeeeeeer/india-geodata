@@ -1,0 +1,139 @@
+{
+  "name": "env-watershed-drought",
+  "category": "environment",
+  "title": "Drought by Micro-watershed",
+  "level": "micro-watershed and monsoon",
+  "description": "Weeks with mild, moderate or severe drought in 47,225 micro-watersheds. The table covers eight monsoons from 2017 to 2024. Coverage varies by year.",
+  "coverage": {
+    "spatial": "Selected watersheds in 436 districts",
+    "temporal": "2017 to 2024, with fewer observations in 2023 and 2024"
+  },
+  "license": {
+    "id": "CC-BY-4.0",
+    "name": "Creative Commons Attribution 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "terms_summary": "CoRE Stack drought data via bharatlas, CC BY 4.0. Changes include merging repeated watershed records, checking weekly classes and adding district references. Boundary checks use LGD, Indian Open Maps, Survey of India and DataMeet.",
+  "sources": [
+    {
+      "name": "Drought by micro-watershed",
+      "url": "https://bharatlas.com/view/core_mws_drought",
+      "authority": "CoRE Stack via bharatlas"
+    },
+    {
+      "name": "CoRE Stack",
+      "url": "https://core-stack.org/",
+      "authority": "CoRE Stack"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-watershed-drought-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-drought-weeks.csv",
+      "format": "CSV",
+      "size_bytes": 28668650,
+      "size": "27.3 MB",
+      "description": "Cleaned drought weeks",
+      "storage": "release",
+      "release_tag": "india-watershed-drought-2026-12",
+      "sha256": "840fb29f82fd161f3e3d35988247d64b3bfa4c41fed5567a6975aa3fa151bc75",
+      "derived": true,
+      "row_count": 377800
+    },
+    {
+      "filename": "cleaned-watershed-index.csv",
+      "format": "CSV",
+      "size_bytes": 2761475,
+      "size": "2.6 MB",
+      "description": "Cleaned watershed index",
+      "storage": "release",
+      "release_tag": "india-watershed-drought-2026-12",
+      "sha256": "f68e8d38c1ce3ddf7fa56d0b134fd120d300ea1303b1f61b6787485ce0e77af0",
+      "derived": true,
+      "row_count": 58368
+    },
+    {
+      "filename": "cleaned-watersheds.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 149986774,
+      "size": "143.0 MB",
+      "description": "Cleaned watersheds",
+      "storage": "release",
+      "release_tag": "india-watershed-drought-2026-12",
+      "sha256": "0521346c95492e94d2e4e4afa5e7189b9883e98be9601f740c4e76be5aa7c6f7",
+      "derived": true,
+      "row_count": 47225
+    },
+    {
+      "filename": "cleaned-watersheds.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 143728988,
+      "size": "137.1 MB",
+      "description": "Cleaned watersheds",
+      "storage": "release",
+      "release_tag": "india-watershed-drought-2026-12",
+      "sha256": "c369fad05dc35f9c9f4290adc6c0f7c29ff7a63d6657533424cd48f03ef6697f",
+      "derived": true,
+      "row_count": 47225
+    },
+    {
+      "filename": "raw-drought.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 181513186,
+      "size": "173.1 MB",
+      "description": "Raw drought",
+      "storage": "release",
+      "release_tag": "india-watershed-drought-2026-12",
+      "sha256": "be2f150d7e66008be9b3b3cc5f7d1d9371911ce72d79875514742154e849e207",
+      "derived": false,
+      "source_url": "https://data.bharatlas.com/agriculture/core-mws-drought/CoRE_MWS_Drought.3ad35821.parquet",
+      "row_count": 58368
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-drought.parquet",
+      "url": "https://data.bharatlas.com/agriculture/core-mws-drought/CoRE_MWS_Drought.3ad35821.parquet",
+      "size_bytes": 181513186,
+      "sha256": "be2f150d7e66008be9b3b3cc5f7d1d9371911ce72d79875514742154e849e207",
+      "retrieved_at": "2026-12-17T00:37:27.451092+00:00",
+      "row_count": 58368
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/drought.py",
+  "join_guidance": "Join the annual table to the map on uid. Each row covers one watershed and monsoon. In weekly_codes, 0 means no drought, 1 mild, 2 moderate and 3 severe. The four counts sum to weeks. Seasons vary in length. A missing or conflicting season has blank counts.\n\nThe table contains 336,628 usable observations. Coverage falls from 45,962 watersheds in 2022 to 29,296 in 2023 and 29,303 in 2024. Compare the same watersheds across years. The index retains each source tehsil. District codes locate a point inside each watershed. The area_ha field uses EPSG:6933.",
+  "limitations": "The source contains 58,368 rows with 49,613 identifiers. We compared polygon rings independently of their starting vertex and direction. We withheld 1,644 identifiers with conflicting footprints. We also screened for overlaps using interior points and a 12 m inset, excluding both shapes where the full overlap exceeded 1% of the smaller area. The index records exclusions for the country outline, district matches and watersheds with no usable year.\n\nWe counted drought classes from the weekly sequences. We restored 885 missing season lengths. The table marks 6,286 conflicting observations and 34,886 missing observations. A measured zero stays zero."
+}
