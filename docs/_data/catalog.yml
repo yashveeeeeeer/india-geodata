@@ -17984,3 +17984,140 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-training-institutes-2026-12/raw-sources.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-training-institutes-2026-12
+- name: infrastructure-airport-traffic
+  title: Airport Passenger Traffic and Aircraft Movements
+  description: Annual passenger and aircraft movements at 145 airports. In 2025-26
+    these airports reported 420,089,356 passenger movements and 2,906,241 aircraft
+    movements.
+  category: infrastructure
+  level: airport and financial year
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  - PDF
+  license_id: Source terms
+  storage: release
+  release_tag: india-airport-traffic-2026-12
+  url: data/infrastructure/airport-traffic
+  sources:
+  - name: Passenger traffic, March 2026
+    url: https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex3_0.pdf
+    authority: Airports Authority of India
+  - name: Aircraft movements, March 2026
+    url: https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex2_0.pdf
+    authority: Airports Authority of India
+  - name: Passenger traffic, March 2025
+    url: https://www.aai.aero/sites/default/files/traffic-news/Mar2k25Annex3_0.pdf
+    authority: Airports Authority of India
+  - name: Airport identifiers and coordinates
+    url: https://ourairports.com/data/
+    authority: OurAirports
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Traffic figures from Airports Authority of India. The reports link
+    to AAI. Airport locations and identifiers from OurAirports are in the public domain.
+    Boundary checks use LGD, Indian Open Maps, Survey of India and DataMeet.
+  coverage:
+    spatial: 145 reporting airports in India
+    temporal: 2024-25 and 2025-26, April to March
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://aai.aero/en/disclaimer
+  files:
+  - name: cleaned-airport-traffic.csv
+    format: CSV
+    size: 11 KB
+    storage: release
+    description: Cleaned airport traffic
+    size_bytes: 11295
+    sha256: 36f4fc9b3c1f3d2c7ce8e8b9f183dc24c3337ed32c5bfe4f3308be02b130e3d2
+    row_count: 290
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-airport-traffic-2026-12/cleaned-airport-traffic.csv
+  - name: cleaned-airports.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 16 KB
+    storage: release
+    description: Cleaned airports
+    size_bytes: 16568
+    sha256: 11064d7c9178c491d166c323f5413d4ca7f459c7b23f7a8e74dc899629f27af3
+    row_count: 145
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-airport-traffic-2026-12/cleaned-airports.gpkg.zip
+  - name: cleaned-airports.parquet
+    format: GeoParquet
+    size: 24 KB
+    storage: release
+    description: Cleaned airports
+    size_bytes: 24542
+    sha256: 7b6ac5b75f45dbff613f3e55b67bfbba84239bdd91930d1a336a8b56d6b01ac9
+    row_count: 145
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-airport-traffic-2026-12/cleaned-airports.parquet
+  - name: cleaned-passenger-revisions-2024-25.csv
+    format: CSV
+    size: 4 KB
+    storage: release
+    description: Cleaned passenger revisions 2024 25
+    size_bytes: 3675
+    sha256: 0131e73099fed270345483481e1c52bf76193c28d90d5733afc666226308068d
+    row_count: 146
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-airport-traffic-2026-12/cleaned-passenger-revisions-2024-25.csv
+  - name: raw-airports.csv
+    format: CSV
+    size: 12.2 MB
+    storage: release
+    description: OurAirports worldwide airport directory
+    size_bytes: 12790372
+    sha256: b5fc2447cbf57fcf6ab90c8008ccfa7af33d0bd995d0cd0d17d0ab13e0fbb363
+    source_url: https://davidmegginson.github.io/ourairports-data/airports.csv
+    row_count: 86581
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-airport-traffic-2026-12/raw-airports.csv
+  - name: raw-movements-2026.pdf
+    format: PDF
+    size: 478 KB
+    storage: publisher
+    description: AAI aircraft movements, March 2026
+    size_bytes: 489212
+    sha256: 5dc24a51aec9fd2536abe418d948ef6738ac1bdfc9693b0f333ef34b2197a904
+    source_url: https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex2_0.pdf
+    derived: false
+    download_url: https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex2_0.pdf
+  - name: raw-passengers-2025.pdf
+    format: PDF
+    size: 379 KB
+    storage: publisher
+    description: AAI passenger traffic, March 2025
+    size_bytes: 387632
+    sha256: 3b1abb3d23cc77c38f4bf08013136fc090e6707e396943e322e11553087fd8c6
+    source_url: https://www.aai.aero/sites/default/files/traffic-news/Mar2k25Annex3_0.pdf
+    derived: false
+    download_url: https://www.aai.aero/sites/default/files/traffic-news/Mar2k25Annex3_0.pdf
+  - name: raw-passengers-2026.pdf
+    format: PDF
+    size: 480 KB
+    storage: publisher
+    description: AAI passenger traffic, March 2026
+    size_bytes: 491192
+    sha256: cf694f01fc623695298beb51aa09444f6131f6246792ee2a7e85c0b7f50e05b0
+    source_url: https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex3_0.pdf
+    derived: false
+    download_url: https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex3_0.pdf
+  - name: raw-sources.csv
+    format: CSV
+    size: 659 B
+    storage: release
+    description: Publisher downloads and checksums
+    size_bytes: 659
+    sha256: d6f8cf81a53cfa9c5cdbcc7e2407d18887b48d6a9f0cf6cd219919e9cb4e5a3f
+    row_count: 3
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-airport-traffic-2026-12/raw-sources.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-airport-traffic-2026-12

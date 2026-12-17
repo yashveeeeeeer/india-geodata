@@ -140,3 +140,18 @@ education-training-institutes:
   related:
   - education-colleges
   - education-school-profiles
+infrastructure-airport-traffic:
+  aliases:
+  - AAI
+  - aviation
+  - passenger traffic
+  advice: Use the annual table for traffic figures. The revision table compares two reports for the same financial year.
+  picks:
+  - - cleaned-airports.gpkg.zip
+    - Airport map
+  - - cleaned-airport-traffic.csv
+    - Annual traffic
+  - - cleaned-passenger-revisions-2024-25.csv
+    - Passenger revisions
+  related:
+  - transport-airports
