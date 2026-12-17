@@ -1,7 +1,7 @@
 {
   "name": "admin-districts",
   "title": "Districts",
-  "description": "District boundaries from LGD, Survey of India, Bhuvan and DataMeet, including Census 2001 and 2011. LGD Jalore contains Sanchor. Bhuvan lists only West for Delhi.",
+  "description": "Census 2001 and 2011 districts, including a cleaned 2011 ZIP for Cuddalore. In other editions, LGD Jalore contains Sanchor and Bhuvan lists only West for Delhi.",
   "category": "administrative",
   "level": "district",
   "coverage": {
@@ -40,7 +40,8 @@
     "parquet",
     "pmtiles",
     "geojsonl.7z",
-    "shapefile"
+    "shapefile",
+    "zip"
   ],
   "coordinate_system": "EPSG:4326",
   "storage": {
