@@ -1,0 +1,169 @@
+{
+  "name": "infrastructure-internet-speeds",
+  "category": "infrastructure",
+  "title": "Mobile and Fixed Internet Speeds",
+  "level": "tile",
+  "description": "Download speed, upload speed, latency and test counts for 442,831 mobile tiles and 292,870 fixed tiles in India. District medians are available separately.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "July to September 2026"
+  },
+  "license": {
+    "id": "CC-BY-NC-SA-4.0",
+    "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "terms_summary": "Speedtest® by Ookla® Global Fixed and Mobile Network Performance Maps, Q3 2026, accessed on 17 December 2026 via AWS. India Geodata selected Indian tiles and calculated district medians. CC BY-NC-SA 4.0. Boundary credits include Survey of India, DataMeet, LGD and Indian Open Maps.",
+  "sources": [
+    {
+      "name": "Speedtest open data",
+      "url": "https://registry.opendata.aws/speedtest-global-performance/",
+      "authority": "Ookla"
+    },
+    {
+      "name": "Tile attributes",
+      "url": "https://github.com/teamookla/ookla-open-data",
+      "authority": "Ookla"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "Parquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-internet-speeds-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-district-speeds-2026-q3.csv",
+      "format": "CSV",
+      "size_bytes": 106904,
+      "size": "104 KB",
+      "description": "Cleaned district speeds 2026 q3",
+      "storage": "release",
+      "release_tag": "india-internet-speeds-2026-12",
+      "sha256": "133d71520a2bd4c8e6c65aa8a4775a2e9cd8f448a3ef5d9cae10614ecfdb6b33",
+      "derived": true,
+      "row_count": 1566
+    },
+    {
+      "filename": "cleaned-fixed-india-2026-q3.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 18383904,
+      "size": "17.5 MB",
+      "description": "Cleaned fixed india 2026 q3",
+      "storage": "release",
+      "release_tag": "india-internet-speeds-2026-12",
+      "sha256": "2551bffc1e767ea2fbbdd3ef69aaee91b19d1865cfbdbf62acb7686a3115974d",
+      "derived": true,
+      "row_count": 292870
+    },
+    {
+      "filename": "cleaned-fixed-india-2026-q3.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 9114406,
+      "size": "8.7 MB",
+      "description": "Cleaned fixed india 2026 q3",
+      "storage": "release",
+      "release_tag": "india-internet-speeds-2026-12",
+      "sha256": "2c72d34b5da1ce3e411baacc708bb637cca9a08d75ee6aeb592bba91986faadd",
+      "derived": true,
+      "row_count": 292870
+    },
+    {
+      "filename": "cleaned-mobile-india-2026-q3.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 27915377,
+      "size": "26.6 MB",
+      "description": "Cleaned mobile india 2026 q3",
+      "storage": "release",
+      "release_tag": "india-internet-speeds-2026-12",
+      "sha256": "c5d4145a7ec9fbebc319370acf57c3caf5c8bd8738549bb8c0b7b33da16dfe84",
+      "derived": true,
+      "row_count": 442831
+    },
+    {
+      "filename": "cleaned-mobile-india-2026-q3.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 13698879,
+      "size": "13.1 MB",
+      "description": "Cleaned mobile india 2026 q3",
+      "storage": "release",
+      "release_tag": "india-internet-speeds-2026-12",
+      "sha256": "006fd0875acf777da47a2bc4b8fd57e3e2c821473e12e98162e1e527cfa902c5",
+      "derived": true,
+      "row_count": 442831
+    },
+    {
+      "filename": "raw-fixed-world-2026-q3.parquet",
+      "format": "Parquet",
+      "size_bytes": 365146218,
+      "size": "348.2 MB",
+      "description": "Raw fixed world 2026 q3",
+      "storage": "release",
+      "release_tag": "india-internet-speeds-2026-12",
+      "sha256": "989168fd06431217e500f2de9a55d766de72120022609bc1bea916817303c622",
+      "derived": false,
+      "source_url": "https://ookla-open-data.s3.amazonaws.com/parquet/performance/type=fixed/year=2026/quarter=3/2026-07-01_performance_fixed_tiles.parquet",
+      "row_count": 6640362
+    },
+    {
+      "filename": "raw-mobile-world-2026-q3.parquet",
+      "format": "Parquet",
+      "size_bytes": 189644612,
+      "size": "180.9 MB",
+      "description": "Raw mobile world 2026 q3",
+      "storage": "release",
+      "release_tag": "india-internet-speeds-2026-12",
+      "sha256": "a91d8cba1035f86d859016bb3734fe6ae16998397d8b36896653ee5f53f617f8",
+      "derived": false,
+      "source_url": "https://ookla-open-data.s3.amazonaws.com/parquet/performance/type=mobile/year=2026/quarter=3/2026-07-01_performance_mobile_tiles.parquet",
+      "row_count": 3477926
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-mobile-world-2026-q3.parquet",
+      "url": "https://ookla-open-data.s3.amazonaws.com/parquet/performance/type=mobile/year=2026/quarter=3/2026-07-01_performance_mobile_tiles.parquet",
+      "sha256": "a91d8cba1035f86d859016bb3734fe6ae16998397d8b36896653ee5f53f617f8",
+      "size_bytes": 189644612,
+      "row_count": 3477926
+    },
+    {
+      "filename": "raw-fixed-world-2026-q3.parquet",
+      "url": "https://ookla-open-data.s3.amazonaws.com/parquet/performance/type=fixed/year=2026/quarter=3/2026-07-01_performance_fixed_tiles.parquet",
+      "sha256": "989168fd06431217e500f2de9a55d766de72120022609bc1bea916817303c622",
+      "size_bytes": 365146218,
+      "row_count": 6640362
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/speedtest.py"
+}

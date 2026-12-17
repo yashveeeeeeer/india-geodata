@@ -15750,3 +15750,115 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mgnrega-2026-12/raw-mgnrega-2025-26.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-mgnrega-2026-12
+- name: infrastructure-internet-speeds
+  title: Mobile and Fixed Internet Speeds
+  description: Download speed, upload speed, latency and test counts for 442,831 mobile
+    tiles and 292,870 fixed tiles in India. District medians are available separately.
+  category: infrastructure
+  level: tile
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  - Parquet
+  license_id: CC-BY-NC-SA-4.0
+  storage: release
+  release_tag: india-internet-speeds-2026-12
+  url: data/infrastructure/internet-speeds
+  sources:
+  - name: Speedtest open data
+    url: https://registry.opendata.aws/speedtest-global-performance/
+    authority: Ookla
+  - name: Tile attributes
+    url: https://github.com/teamookla/ookla-open-data
+    authority: Ookla
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  terms_summary: Speedtest® by Ookla® Global Fixed and Mobile Network Performance
+    Maps, Q3 2026, accessed on 17 December 2026 via AWS. India Geodata selected Indian
+    tiles and calculated district medians. CC BY-NC-SA 4.0. Boundary credits include
+    Survey of India, DataMeet, LGD and Indian Open Maps.
+  coverage:
+    spatial: India
+    temporal: July to September 2026
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  files:
+  - name: cleaned-district-speeds-2026-q3.csv
+    format: CSV
+    size: 104 KB
+    storage: release
+    description: Cleaned district speeds 2026 q3
+    size_bytes: 106904
+    sha256: 133d71520a2bd4c8e6c65aa8a4775a2e9cd8f448a3ef5d9cae10614ecfdb6b33
+    row_count: 1566
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-internet-speeds-2026-12/cleaned-district-speeds-2026-q3.csv
+  - name: cleaned-fixed-india-2026-q3.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 17.5 MB
+    storage: release
+    description: Cleaned fixed india 2026 q3
+    size_bytes: 18383904
+    sha256: 2551bffc1e767ea2fbbdd3ef69aaee91b19d1865cfbdbf62acb7686a3115974d
+    row_count: 292870
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-internet-speeds-2026-12/cleaned-fixed-india-2026-q3.gpkg.zip
+  - name: cleaned-fixed-india-2026-q3.parquet
+    format: GeoParquet
+    size: 8.7 MB
+    storage: release
+    description: Cleaned fixed india 2026 q3
+    size_bytes: 9114406
+    sha256: 2c72d34b5da1ce3e411baacc708bb637cca9a08d75ee6aeb592bba91986faadd
+    row_count: 292870
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-internet-speeds-2026-12/cleaned-fixed-india-2026-q3.parquet
+  - name: cleaned-mobile-india-2026-q3.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 26.6 MB
+    storage: release
+    description: Cleaned mobile india 2026 q3
+    size_bytes: 27915377
+    sha256: c5d4145a7ec9fbebc319370acf57c3caf5c8bd8738549bb8c0b7b33da16dfe84
+    row_count: 442831
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-internet-speeds-2026-12/cleaned-mobile-india-2026-q3.gpkg.zip
+  - name: cleaned-mobile-india-2026-q3.parquet
+    format: GeoParquet
+    size: 13.1 MB
+    storage: release
+    description: Cleaned mobile india 2026 q3
+    size_bytes: 13698879
+    sha256: 006fd0875acf777da47a2bc4b8fd57e3e2c821473e12e98162e1e527cfa902c5
+    row_count: 442831
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-internet-speeds-2026-12/cleaned-mobile-india-2026-q3.parquet
+  - name: raw-fixed-world-2026-q3.parquet
+    format: Parquet
+    size: 348.2 MB
+    storage: release
+    description: Raw fixed world 2026 q3
+    size_bytes: 365146218
+    sha256: 989168fd06431217e500f2de9a55d766de72120022609bc1bea916817303c622
+    source_url: https://ookla-open-data.s3.amazonaws.com/parquet/performance/type=fixed/year=2026/quarter=3/2026-07-01_performance_fixed_tiles.parquet
+    row_count: 6640362
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-internet-speeds-2026-12/raw-fixed-world-2026-q3.parquet
+  - name: raw-mobile-world-2026-q3.parquet
+    format: Parquet
+    size: 180.9 MB
+    storage: release
+    description: Raw mobile world 2026 q3
+    size_bytes: 189644612
+    sha256: a91d8cba1035f86d859016bb3734fe6ae16998397d8b36896653ee5f53f617f8
+    source_url: https://ookla-open-data.s3.amazonaws.com/parquet/performance/type=mobile/year=2026/quarter=3/2026-07-01_performance_mobile_tiles.parquet
+    row_count: 3477926
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-internet-speeds-2026-12/raw-mobile-world-2026-q3.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-internet-speeds-2026-12
