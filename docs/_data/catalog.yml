@@ -16310,3 +16310,126 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-school-profiles-2026-12/raw-udise.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-school-profiles-2026-12
+- name: urban-urban-housing
+  title: Urban Housing (PMAY-U)
+  description: Houses sanctioned, grounded, completed and occupied in 752 district
+    records. A separate PMAY-U table covers 5,113 urban areas. The maps cover 729
+    districts and 2,136 urban areas.
+  category: urban
+  level: district and urban area
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  - PDF
+  license_id: Source terms
+  storage: release
+  release_tag: india-urban-housing-2026-12
+  url: data/urban/urban-housing
+  sources:
+  - name: District and city reports
+    url: https://pmay-urban.gov.in/city-additional-details
+    authority: Ministry of Housing and Urban Affairs
+  - name: CityFinance municipal boundaries
+    url: https://bharatlas.com/view/cityfinance_ulbs
+    authority: CityFinance and Swachh Bharat Mission via bharatlas
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Housing figures from the Ministry of Housing and Urban Affairs. CityFinance
+    and Swachh Bharat Mission boundaries via bharatlas. Reference boundaries from
+    LGD, Indian Open Maps, Survey of India and DataMeet. Each source retains its terms.
+  coverage:
+    spatial: India
+    temporal: District reply dated 20 July 2026. Separate PMAY-U city report with
+      file date 090925.
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://pmay-urban.gov.in/city-additional-details
+  files:
+  - name: cleaned-pmay-cities.csv
+    format: CSV
+    size: 492 KB
+    storage: release
+    description: Cleaned PMAY-U cities
+    size_bytes: 503758
+    sha256: b28d8716dcd2ca02a9ac0caeabc5c293e92cdcbf2b165352ed5dbf737ad4c663
+    row_count: 5113
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-cities.csv
+  - name: cleaned-pmay-cities.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 10.9 MB
+    storage: release
+    description: Cleaned PMAY-U cities
+    size_bytes: 11433084
+    sha256: 529fecb9b6a863eea675c6ca4709cb98021ee66833dffdd86ea6ddcde1b7ee37
+    row_count: 2136
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-cities.gpkg.zip
+  - name: cleaned-pmay-cities.parquet
+    format: GeoParquet
+    size: 13.2 MB
+    storage: release
+    description: Cleaned PMAY-U cities
+    size_bytes: 13793141
+    sha256: 41594496b0bcf38e86741db64322a7ba502b4bc439c71763a88db2627851a59e
+    row_count: 2136
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-cities.parquet
+  - name: cleaned-pmay-districts.csv
+    format: CSV
+    size: 46 KB
+    storage: release
+    description: Cleaned PMAY-U districts
+    size_bytes: 47041
+    sha256: 7b540dd075b1b08f675f5a0b17b46eadf8c1096d3f1bf26061681198bbc662b2
+    row_count: 752
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-districts.csv
+  - name: cleaned-pmay-districts.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 34.6 MB
+    storage: release
+    description: Cleaned PMAY-U districts
+    size_bytes: 36246634
+    sha256: 3bbbf464345cfa22f2fcbdc2003146e355539ba2c79e5c59c91a46d584dd3727
+    row_count: 729
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-districts.gpkg.zip
+  - name: cleaned-pmay-districts.parquet
+    format: GeoParquet
+    size: 40.9 MB
+    storage: release
+    description: Cleaned PMAY-U districts
+    size_bytes: 42848249
+    sha256: 05275b97bfcb026e50a7668dea0c003674e4436b2e073211a9e56b42e6bd04ce
+    row_count: 729
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-districts.parquet
+  - name: raw-pmay-cities.pdf
+    format: PDF
+    size: 450 KB
+    storage: release
+    description: Raw PMAY-U cities
+    size_bytes: 460644
+    sha256: 64e70851219c0354db73ea949a8b18c086afc87aa1c4d89acfc6d7b7eebb2587
+    source_url: https://pmay-urban.gov.in/uploads/progress-pdfs/City_wise_Progress_PMAY-U_090925.pdf
+    row_count: 5113
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/raw-pmay-cities.pdf
+  - name: raw-pmay-districts.pdf
+    format: PDF
+    size: 369 KB
+    storage: release
+    description: Raw PMAY-U districts
+    size_bytes: 378330
+    sha256: ee94e770082aa338f98677ce0ca7cf3e856313361e2cac9766cd19b8f5b52687
+    source_url: https://pmay-urban.gov.in/PHQ/RSSQ-3.pdf
+    row_count: 752
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/raw-pmay-districts.pdf
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-urban-housing-2026-12
