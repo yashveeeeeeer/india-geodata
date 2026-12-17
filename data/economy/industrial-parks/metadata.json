@@ -1,0 +1,149 @@
+{
+  "name": "economy-industrial-parks",
+  "category": "economy",
+  "title": "Industrial Parks and Estates",
+  "level": "industrial site",
+  "description": "2,775 industrial park footprints and 1,350 point records from GatiShakti. Separate layers give the park name, type, sector and location.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "GatiShakti extract retrieved December 2026"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Indian Open Maps and original provider terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "GatiShakti industrial park data via Indian Open Maps. Reference boundaries from LGD, Indian Open Maps, Survey of India and DataMeet. Original source terms apply.",
+  "sources": [
+    {
+      "name": "GatiShakti industrial parks",
+      "url": "https://github.com/ramSeraph/indian_industries/releases/tag/general",
+      "authority": "GatiShakti via Indian Open Maps"
+    },
+    {
+      "name": "District code comparison",
+      "url": "https://mahavillages.mahabhumi.gov.in/all_list.php",
+      "authority": "Government of Maharashtra"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-industrial-parks-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-park-footprints.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 5822941,
+      "size": "5.6 MB",
+      "description": "Cleaned park footprints",
+      "storage": "release",
+      "release_tag": "india-industrial-parks-2026-12",
+      "sha256": "13e95584b59dfe5c237f7388b79eb39bc5362bf69255e2dc7c3c7803a858c23d",
+      "derived": true,
+      "row_count": 2775
+    },
+    {
+      "filename": "cleaned-park-footprints.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 6901427,
+      "size": "6.6 MB",
+      "description": "Cleaned park footprints",
+      "storage": "release",
+      "release_tag": "india-industrial-parks-2026-12",
+      "sha256": "8a5bc884bc306569aca4abc6afa4ec5f90f841bce9ae0e461d34b28655304190",
+      "derived": true,
+      "row_count": 2775
+    },
+    {
+      "filename": "cleaned-park-index.csv",
+      "format": "CSV",
+      "size_bytes": 189087,
+      "size": "185 KB",
+      "description": "Cleaned park index",
+      "storage": "release",
+      "release_tag": "india-industrial-parks-2026-12",
+      "sha256": "c7700215e3ae5a50c0a8e3b3e7820093165817eb41b976829e7b1c4a1e184f17",
+      "derived": true,
+      "row_count": 4248
+    },
+    {
+      "filename": "cleaned-park-points.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 120337,
+      "size": "118 KB",
+      "description": "Cleaned park points",
+      "storage": "release",
+      "release_tag": "india-industrial-parks-2026-12",
+      "sha256": "a927eee37e4eb9d40fe2d7363295d25cfec219252a9d4c6a19a42d0c1aeeeef9",
+      "derived": true,
+      "row_count": 1350
+    },
+    {
+      "filename": "cleaned-park-points.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 92432,
+      "size": "90 KB",
+      "description": "Cleaned park points",
+      "storage": "release",
+      "release_tag": "india-industrial-parks-2026-12",
+      "sha256": "21489a9437134e6bc68ddeab548d4a95552531c98caa213a4c573347f5a1c3d3",
+      "derived": true,
+      "row_count": 1350
+    },
+    {
+      "filename": "raw-industrial-parks.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 5914631,
+      "size": "5.6 MB",
+      "description": "Raw industrial parks",
+      "storage": "release",
+      "release_tag": "india-industrial-parks-2026-12",
+      "sha256": "d45371da34898758f6c5456525abdc45f98ad671574f580a44eb87cd70a70b76",
+      "derived": false,
+      "source_url": "https://github.com/ramSeraph/indian_industries/releases/download/general/GatiShakti_Industrial_Parks.parquet",
+      "row_count": 4248
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-industrial-parks.parquet",
+      "url": "https://github.com/ramSeraph/indian_industries/releases/download/general/GatiShakti_Industrial_Parks.parquet",
+      "sha256": "d45371da34898758f6c5456525abdc45f98ad671574f580a44eb87cd70a70b76",
+      "size_bytes": 5914631,
+      "retrieved_at": "2026-12-16T23:00:06.637893+00:00",
+      "row_count": 4248
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/parks.py"
+}
