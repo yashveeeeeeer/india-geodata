@@ -6,8 +6,10 @@ on:
     paths:
       - 'docs/**'
       - 'scripts/chai.py'
+      - 'scripts/llm_guide.py'
       - 'tests/test_chai.py'
       - 'data/**/metadata.json'
+      - 'data/**/*.md'
       - '.github/workflows/build-site.yml'
   workflow_dispatch:
   # GITHUB_TOKEN commits do not trigger push workflows. Deploy refreshed data
@@ -52,6 +54,7 @@ jobs:
       - run: python scripts/generate-catalog.py
         env:
           GH_TOKEN: ${{ github.token }}
+      - run: python scripts/llm_guide.py --output docs/datasets
       # Counted at build time as well as committed, so the card cannot be
       # wrong even if something forgets to commit it.
       - run: python scripts/aq_national.py
@@ -70,6 +73,7 @@ jobs:
           source: docs
           destination: ./_site
       - run: python scripts/check-catalog-downloads.py _site/index.html
+      - run: python scripts/llm_guide.py --check-site _site
       - run: python scripts/chai.py --check _site
       - uses: actions/upload-pages-artifact@v3
         with:
