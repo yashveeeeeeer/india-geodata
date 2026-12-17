@@ -44,10 +44,11 @@
   <footer class="site-footer">
     <div class="container">
       <p>Site content is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Dataset terms vary by source; check each download.</p>
-      <p>Built with open data from India's government portals and community projects.{% if page.url == "/" %}<br><a href="{{ '/llms.txt' | relative_url }}">LLM guide</a>{% endif %}{% if site.data.chai %} &middot; {% include chai-link.html %}{% endif %}</p>
-      {% if jekyll.environment == "production" %}
-      <p>This site uses <a href="https://developers.cloudflare.com/web-analytics/about/">Cloudflare Web Analytics</a> to count page views and visits without tracking cookies.</p>
-      {% endif %}
+      <p>Built with open data from India's government portals and community projects.
+        {% if page.url == "/" %}<br><a href="{{ '/llms.txt' | relative_url }}">LLM guide</a>{% endif %}
+        {% if site.data.chai %} &middot; {% include chai-link.html %}{% endif %}
+        {% if jekyll.environment == "production" %} &middot; <a href="https://developers.cloudflare.com/web-analytics/about/" title="Cloudflare Web Analytics" aria-label="Analytics by Cloudflare">Analytics</a>{% endif %}
+      </p>
     </div>
   </footer>
 

@@ -23,5 +23,7 @@ test('a layout that measures visits also discloses analytics in its footer', () 
   const layout = fs.readFileSync(path.join(root, 'docs/_layouts/default.html'), 'utf8');
   if (!layout.includes('data-cf-beacon=')) return;
   const footer = layout.match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/);
-  assert.ok(footer && footer[1].includes('Cloudflare Web Analytics'), 'Missing analytics notice');
+  assert.ok(footer && footer[1].includes('Cloudflare Web Analytics'), 'Missing analytics disclosure');
+  assert.match(footer[1], /<a href="https:\/\/developers\.cloudflare\.com\/web-analytics\/about\/"[^>]*>Analytics<\/a>/);
+  assert.doesNotMatch(footer[1], /to count page views and visits without tracking cookies/);
 });
