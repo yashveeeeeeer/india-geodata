@@ -2965,8 +2965,9 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/air-quality/monitor-coverage.csv
 - name: env-coastal
   title: Coastal Zone Boundaries
-  description: Coastal Regulation Zone (CRZ) boundaries and shoreline delineations
-    for India's coastline. From NCSCM (MoEFCC) and Bharatmaps.
+  description: Coastal Regulation Zone boundaries and shoreline data from NCSCM and
+    Bharatmaps. Three cleaned line files omit 36 zero-length features. The NCSCM line
+    archive has six more records than its original Parquet.
   category: environment
   level: coastal
   formats:
@@ -2977,7 +2978,7 @@
   storage: release
   release_tag: environment/coastal
   url: data/environment/coastal
-  last_updated: "2024-08-15"
+  last_updated: "2026-12-17"
   sources:
   - name: National Centre for Sustainable Coastal Management
     url: https://ncscm.res.in/
@@ -3051,6 +3052,21 @@
     size: 154.7 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/coastal/Bharatmaps_Parivesh_CRZ_Regulatory_Zones.pmtiles
+  - name: cleaned-Bharatmaps_Parivesh_CRZ2019_Regulatory_Lines.parquet
+    format: parquet
+    size: 227.6 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/coastal/cleaned-Bharatmaps_Parivesh_CRZ2019_Regulatory_Lines.parquet
+  - name: cleaned-Bharatmaps_Parivesh_CRZ_Regulatory_Lines.parquet
+    format: parquet
+    size: 245.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/coastal/cleaned-Bharatmaps_Parivesh_CRZ_Regulatory_Lines.parquet
+  - name: cleaned-NCSCM_CRZ_Regulation_Lines.parquet
+    format: parquet
+    size: 820.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/coastal/cleaned-NCSCM_CRZ_Regulation_Lines.parquet
   - name: CZMP-2019-Landuse-Goa-25k.pmtiles
     format: pmtiles
     size: 11.0 MB
@@ -3650,32 +3666,32 @@
   files:
   - name: District_Wise_annual_flood_area.json
     format: json
-    size: 1.7 MB
+    size: 1.6 MB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/flood-atlas/District_Wise_annual_flood_area.json
   - name: District_Wise_annual_flood_frac.json
     format: json
-    size: 1.6 MB
+    size: 1.5 MB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/flood-atlas/District_Wise_annual_flood_frac.json
   - name: District_Wise_flood_risk_data.json
     format: json
-    size: 95 KB
+    size: 90 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/flood-atlas/District_Wise_flood_risk_data.json
   - name: District_Wise_max_flood_area_frac.json
     format: json
-    size: 53 KB
+    size: 49 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/flood-atlas/District_Wise_max_flood_area_frac.json
   - name: State_Wise_annual_flood_area.json
     format: json
-    size: 85 KB
+    size: 81 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/flood-atlas/State_Wise_annual_flood_area.json
   - name: State_Wise_annual_flood_frac.json
     format: json
-    size: 76 KB
+    size: 72 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/flood-atlas/State_Wise_annual_flood_frac.json
   - name: State_Wise_flood_risk_data.json
@@ -3685,7 +3701,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/flood-atlas/State_Wise_flood_risk_data.json
   - name: State_Wise_max_flood_area_frac.json
     format: json
-    size: 3 KB
+    size: 2 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/environment/flood-atlas/State_Wise_max_flood_area_frac.json
   - name: Subbasin_Wise_flood_risk_data.json
@@ -5544,7 +5560,8 @@
   title: Inland Waterways
   description: Inland waterway routes, navigation canals, facilities (terminals, jetties,
     lighthouses, beacons), navigation locks, ferry routes, and steamer services from
-    WRIS and Survey of India.
+    WRIS and Survey of India. The cleaned ferry and steamer files omit 10 rows with
+    no usable line. Two ferry routes retain only their nonzero segments.
   category: infrastructure
   level: inland-waterways
   formats:
@@ -5555,7 +5572,6 @@
   storage: release
   release_tag: infra/inland-waterways
   url: data/infrastructure/inland-waterways
-  last_updated: "2026-03-15"
   sources:
   - name: Water Resources Information System (WRIS)
     url: https://indiawris.gov.in/
@@ -5570,8 +5586,19 @@
     spatial: India (national)
     temporal: '2024'
     admin_level: null
+  last_updated: '2026-03-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
+  - name: cleaned-SOI_Ferries.parquet
+    format: parquet
+    size: 1.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/inland-waterways/cleaned-SOI_Ferries.parquet
+  - name: cleaned-SOI_Steamer_service.parquet
+    format: parquet
+    size: 218 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/inland-waterways/cleaned-SOI_Steamer_service.parquet
   - name: SOI_Ferries.geojsonl.7z
     format: geojsonl.7z
     size: 850 KB
@@ -6083,7 +6110,9 @@
   title: Indian Railways
   description: Comprehensive Indian railway data -- track lines, stations, level crossings,
     sidings, metros, dedicated freight corridors, goods sheds, railway lands, and
-    bridges from IR GeoPortal, Survey of India, GatiShakti, and Bhuvan.
+    bridges from IR GeoPortal, Survey of India, GatiShakti, and Bhuvan. The cleaned
+    metro file retains 17 of 19 features. The two excluded records each repeat a single
+    coordinate.
   category: infrastructure
   level: railways
   formats:
@@ -6118,7 +6147,7 @@
     spatial: India (national)
     temporal: '2024'
     admin_level: null
-  last_updated: "2026-03-15"
+  last_updated: '2026-03-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bhuvan_Railway_bridges.geojsonl.7z
@@ -6136,6 +6165,11 @@
     size: 1.4 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/railways/Bhuvan_Railway_bridges.pmtiles
+  - name: cleaned-SOI_Metros.parquet
+    format: parquet
+    size: 22 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/railways/cleaned-SOI_Metros.parquet
   - name: GatiShakti_Dedicated_Freight_Corridors.geojsonl.7z
     format: geojsonl.7z
     size: 6.8 MB
@@ -7146,7 +7180,8 @@
   title: SOI Roads and Transport Structures
   description: Road network and transport infrastructure from Survey of India topographic
     maps -- includes roads, tracks, bridges, tolls, mountain passes, causeways, culverts,
-    viaducts, fords, and glacier routes.
+    viaducts, fords, and glacier routes. The cleaned glacier routes file omits two
+    collapsed lines and retains the usable segment of route 243.
   category: infrastructure
   level: soi-roads
   formats:
@@ -7157,7 +7192,6 @@
   storage: release
   release_tag: infra/soi-roads
   url: data/infrastructure/soi-roads
-  last_updated: "2026-03-15"
   sources:
   - name: Survey of India (indiamaps.gov.in)
     url: https://indiamaps.gov.in/
@@ -7169,8 +7203,14 @@
     spatial: India (national)
     temporal: '2024'
     admin_level: null
+  last_updated: '2026-03-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
+  - name: cleaned-SOI_Routes_over_glaciers.parquet
+    format: parquet
+    size: 107 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/soi-roads/cleaned-SOI_Routes_over_glaciers.parquet
   - name: SOI_Bridges.geojsonl.7z
     format: geojsonl.7z
     size: 53.4 MB
@@ -10276,11 +10316,13 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/remote-sensing/nightlights-dmsp-viirs/nightlights_dmsp_viirs_district_panel.csv
   guide_label: "Earlier release & download"
 - name: nightlights-viirs
-  title: "District VIIRS nightlights, earlier release (2012–2024)"
+  title: District VIIRS nightlights, earlier release (2012–2024)
   description: Annual district-level nighttime light statistics for 641 Indian districts
     (2012-2024), derived from NOAA VIIRS DNB satellite imagery. Includes mean, median,
-    sum, min, max, standard deviation, and log-transformed radiance values.
-  category: "nightlights"
+    sum, min, max, standard deviation, and log-transformed radiance values. Cleaned
+    annual maps fix the Cuddalore ring and keep all 8,333 district-year observations.
+    Use one version per year.
+  category: nightlights
   level: district
   formats:
   - csv
@@ -10289,7 +10331,6 @@
   storage: both
   release_tag: remote-sensing/nightlights
   url: data/remote-sensing/nightlights
-  last_updated: "2026-03-08"
   sources:
   - name: NOAA VIIRS DNB Monthly Composites
     url: https://eogdata.mines.edu/products/vnl/
@@ -10304,14 +10345,16 @@
     spatial: India -- 641 districts, 35 states/UTs
     temporal: 2012–2024 (annual)
     admin_level: district (Census 2011 boundaries)
+  last_updated: '2026-12-17'
   license_url: https://opensource.org/licenses/MIT
   files:
   - name: nightlights_district_panel.csv
     format: csv
     size: 1.5 MB
     storage: repo
-    description: Panel dataset -- 8,334 rows (641 districts x 13 years) with nightlight
-      statistics
+    description: Annual panel of 641 districts over 13 years, excluding the header
+      from the row count
+    row_count: 8333
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/remote-sensing/nightlights/nightlights_district_panel.csv
   - name: india-nightlights-timelapse.gif
     format: gif
@@ -10324,80 +10367,249 @@
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2012 nightlight statistics
+    description: Original 2012 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28199375
+    sha256: edd9ddba14997a30afaf0b7cf427dfce6c24594391796ad32e313a7615035539
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2012.geojson
+  - name: cleaned-nightlights_districts_2012.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2012 district map with the Cuddalore ring repaired
+    size_bytes: 28195129
+    sha256: a2ff1091a943365669c82c58962928228024edba132eca0802967a0bafab85c6
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2012.geojson
   - name: nightlights_districts_2013.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2013 nightlight statistics
+    description: Original 2013 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28203819
+    sha256: 972e82a2807235d016c84f7af8696d8276db42e1a383a9bd06d616891ea44918
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2013.geojson
+  - name: cleaned-nightlights_districts_2013.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2013 district map with the Cuddalore ring repaired
+    size_bytes: 28199573
+    sha256: a85135fb8c3546fbd7b6324ce3e2c6a06ff0479c75c0a93a0fcfc0417e18f5d3
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2013.geojson
   - name: nightlights_districts_2014.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2014 nightlight statistics
+    description: Original 2014 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28204124
+    sha256: 167f7d772ef946cbc97f8fa92e698adef428a72cf8fa917f607345c792b56925
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2014.geojson
+  - name: cleaned-nightlights_districts_2014.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2014 district map with the Cuddalore ring repaired
+    size_bytes: 28199878
+    sha256: bc7be85131bf74e4b7afce1a72eaef77abbb57b58d90b7ee7b7560c0049f0b1a
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2014.geojson
   - name: nightlights_districts_2015.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2015 nightlight statistics
+    description: Original 2015 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28203949
+    sha256: 48115770ad764a150e87e32fd7c903caf5255b384e99f8bf49d9051000061309
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2015.geojson
+  - name: cleaned-nightlights_districts_2015.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2015 district map with the Cuddalore ring repaired
+    size_bytes: 28199703
+    sha256: 5234057804593d2d1172744f873f1ddc736a1975a835302eb497821a471f0783
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2015.geojson
   - name: nightlights_districts_2016.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2016 nightlight statistics
+    description: Original 2016 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28204523
+    sha256: 633560ea9a2aba098cb9071dd63d54581ddce980ba50579e3f5a1e60bbd30ab2
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2016.geojson
+  - name: cleaned-nightlights_districts_2016.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2016 district map with the Cuddalore ring repaired
+    size_bytes: 28200277
+    sha256: bc90b4ee1a67b6527a7414e7896c467ca68d60a95f31ec61d262910f20153169
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2016.geojson
   - name: nightlights_districts_2017.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2017 nightlight statistics
+    description: Original 2017 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28203455
+    sha256: 3d6d5a3fce1d108951e888c0678c274100f7a546c92a5816ebf120c5f95e5eb6
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2017.geojson
+  - name: cleaned-nightlights_districts_2017.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2017 district map with the Cuddalore ring repaired
+    size_bytes: 28199209
+    sha256: 113127ffb41f94ba8db99e5e4723cb6e887b7303555699458d277ce969834326
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2017.geojson
   - name: nightlights_districts_2018.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2018 nightlight statistics
+    description: Original 2018 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202408
+    sha256: 80fd7581283e536acf5b283ee7f663771d6148c935741828750ae96193661388
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2018.geojson
+  - name: cleaned-nightlights_districts_2018.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2018 district map with the Cuddalore ring repaired
+    size_bytes: 28198162
+    sha256: ab9b66d50831f1a008c2aa9f25b1d5ec3ff576ec68e569206dd32930b710b3b3
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2018.geojson
   - name: nightlights_districts_2019.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2019 nightlight statistics
+    description: Original 2019 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202339
+    sha256: 1d893b2a551b99a90baaff0085077a7ce743ec19ec91f263ecf978480baf0ece
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2019.geojson
+  - name: cleaned-nightlights_districts_2019.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2019 district map with the Cuddalore ring repaired
+    size_bytes: 28198093
+    sha256: b2298458bc71dd404f8e42aab8cd3001593a760b090054d5749288db50b70399
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2019.geojson
   - name: nightlights_districts_2020.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2020 nightlight statistics
+    description: Original 2020 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202844
+    sha256: f8ec44988cf29ef134203f4458ba2ef10b38f52c0d78331ff457a62bd1d78719
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2020.geojson
+  - name: cleaned-nightlights_districts_2020.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2020 district map with the Cuddalore ring repaired
+    size_bytes: 28198598
+    sha256: 0bf6e68bf45d3896fc4ee63b516ed68282ae74f307ffcd62faefc86b25de12c3
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2020.geojson
   - name: nightlights_districts_2021.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2021 nightlight statistics
+    description: Original 2021 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202831
+    sha256: d68d9ee002cea012f82847403252e7cd4421efa8d89acf73adc4242a15e0c64d
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2021.geojson
+  - name: cleaned-nightlights_districts_2021.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2021 district map with the Cuddalore ring repaired
+    size_bytes: 28198585
+    sha256: 9c3b02646646b918dd0af9a51913c44084e2e3fa5baadd90aa8e09133191c350
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2021.geojson
   - name: nightlights_districts_2022.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2022 nightlight statistics
+    description: Original 2022 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202556
+    sha256: cfac43bf0c59356ec0d46b2a8e0ef70ca11430d411bb3be54890a3eebe177b45
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2022.geojson
+  - name: cleaned-nightlights_districts_2022.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2022 district map with the Cuddalore ring repaired
+    size_bytes: 28198310
+    sha256: f53c806aa14c8696f1629307e8d9f0735888834939c37441df5c7e708f1a46c3
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2022.geojson
   - name: nightlights_districts_2023.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2023 nightlight statistics
+    description: Original 2023 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202190
+    sha256: 7fd4a779a1e0f9478a19c1819b86bfcd888f6dc18505f3fefc9dcd407aa32402
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2023.geojson
+  - name: cleaned-nightlights_districts_2023.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2023 district map with the Cuddalore ring repaired
+    size_bytes: 28197944
+    sha256: f3f1f1564a164830cffab4a42c6ffe62520c8701efe968bdb670673f6cb48092
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2023.geojson
   - name: nightlights_districts_2024.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2024 nightlight statistics
+    description: Original 2024 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202030
+    sha256: 4621f3f021df641ecae2542becc0e798ff3290ec92403fccce72661320617b70
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2024.geojson
+  - name: cleaned-nightlights_districts_2024.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2024 district map with the Cuddalore ring repaired
+    size_bytes: 28197784
+    sha256: 9de50d85d6a2cbe3108cd7e3caafe87e6b8013aeec44d83217dcd4f9781871ba
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2024.geojson
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/remote-sensing/nightlights
 - name: population-density
   title: Gridded Population Density (WorldPop)
@@ -10673,7 +10885,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/india-boundary/IndiaBoundary.shp
   - name: india-boundary/IndiaBoundary.shp.xml
     format: xml
-    size: 481 B
+    size: 479 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/survey-of-india/india-boundary/IndiaBoundary.shp.xml
   - name: india-boundary/IndiaBoundary.shx
@@ -12004,13 +12216,13 @@
   files:
   - name: ahmedabad/AMC Facilities.kml
     format: kml
-    size: 315 KB
+    size: 311 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/ahmedabad/AMC
       Facilities.kml
   - name: ahmedabad/Library.geojson
     format: geojson
-    size: 28 KB
+    size: 27 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/ahmedabad/Library.geojson
   - name: ahmedabad/Municipal_gyms.geojson
@@ -12020,7 +12232,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/ahmedabad/Municipal_gyms.geojson
   - name: ahmedabad/Readme.md
     format: md
-    size: 1003 B
+    size: 959 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/ahmedabad/Readme.md
   - name: ahmedabad/Swimming_pools.geojson
@@ -12060,7 +12272,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bangalore/BBMP_oldWards.kml
   - name: bangalore/Readme.md
     format: md
-    size: 598 B
+    size: 580 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bangalore/Readme.md
   - name: bhopal/Bhopal_wards.checked.geojson
@@ -12076,12 +12288,12 @@
       Boundary_ 2031.geojson
   - name: bhopal/Readme.md
     format: md
-    size: 834 B
+    size: 810 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bhopal/Readme.md
   - name: bhopal/Ward Map of Bhopal.kml
     format: kml
-    size: 384 KB
+    size: 379 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bhopal/Ward
       Map of Bhopal.kml
@@ -12118,7 +12330,7 @@
       Boundary.GeoJSON
   - name: bhubaneswar/BMC Boundary.kml
     format: kml
-    size: 334 KB
+    size: 333 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bhubaneswar/BMC
       Boundary.kml
@@ -12134,7 +12346,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bhubaneswar/Police_Jurisdiction.kml
   - name: bhubaneswar/Readme.md
     format: md
-    size: 682 B
+    size: 652 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bhubaneswar/Readme.md
   - name: bhubaneswar/Wards.GeoJSON
@@ -12144,7 +12356,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bhubaneswar/Wards.GeoJSON
   - name: bhubaneswar/Wards.kml
     format: kml
-    size: 700 KB
+    size: 698 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bhubaneswar/Wards.kml
   - name: bodh_gaya/Bodh_Gaya_Boundary-SHP.zip
@@ -12169,7 +12381,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bodh_gaya/Bodh_Gaya_Wards.geojson
   - name: bodh_gaya/Readme.md
     format: md
-    size: 566 B
+    size: 540 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/bodh_gaya/Readme.md
   - name: chandigarh/Chandigarh_Boundary-SHP.zip
@@ -12204,7 +12416,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/chandigarh/Chandigarh_Wards.geojson
   - name: chandigarh/Readme.md
     format: md
-    size: 742 B
+    size: 708 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/chandigarh/Readme.md
   - name: chennai/CMA.geojson
@@ -12219,12 +12431,12 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/chennai/CMA.kml
   - name: chennai/Readme.md
     format: md
-    size: 476 B
+    size: 454 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/chennai/Readme.md
   - name: chennai/Wards-2008.geojson
     format: geojson
-    size: 169 KB
+    size: 168 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/chennai/Wards-2008.geojson
   - name: chennai/Wards.geojson
@@ -12234,7 +12446,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/chennai/Wards.geojson
   - name: chennai/Wards.kml
     format: kml
-    size: 558 KB
+    size: 556 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/chennai/Wards.kml
   - name: chennai/Zones.geojson
@@ -12259,7 +12471,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/coimbatore/CbeCensus2011Wards.checked.geojson
   - name: coimbatore/ReadMe.md
     format: md
-    size: 496 B
+    size: 478 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/coimbatore/ReadMe.md
   - name: delhi/Delhi_Boundary-SHP.zip
@@ -12284,7 +12496,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/delhi/Delhi_Wards.geojson
   - name: delhi/Readme.md
     format: md
-    size: 749 B
+    size: 718 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/delhi/Readme.md
   - name: faridabad/Faridabad_Boundary-SHP.zip
@@ -12309,7 +12521,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/faridabad/Faridabad_Wards.geojson
   - name: faridabad/Faridabad_Wards.kml
     format: kml
-    size: 177 KB
+    size: 171 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/faridabad/Faridabad_Wards.kml
   - name: faridabad/Layer1_Symbol_ae90e30_0.png
@@ -12319,7 +12531,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/faridabad/Layer1_Symbol_ae90e30_0.png
   - name: faridabad/Readme.md
     format: md
-    size: 638 B
+    size: 608 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/faridabad/Readme.md
   - name: hyderabad/Readme.md
@@ -12329,7 +12541,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/hyderabad/Readme.md
   - name: hyderabad/ghmc-area.geojson
     format: geojson
-    size: 75 KB
+    size: 71 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/hyderabad/ghmc-area.geojson
   - name: hyderabad/ghmc-area.kml
@@ -12339,7 +12551,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/hyderabad/ghmc-area.kml
   - name: hyderabad/ghmc-wards.geojson
     format: geojson
-    size: 601 KB
+    size: 573 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/hyderabad/ghmc-wards.geojson
   - name: hyderabad/ghmc-wards.kml
@@ -12349,7 +12561,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/hyderabad/ghmc-wards.kml
   - name: hyderabad/ghmc-zones.geojson
     format: geojson
-    size: 158 KB
+    size: 151 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/hyderabad/ghmc-zones.geojson
   - name: hyderabad/ghmc-zones.kml
@@ -12399,7 +12611,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/jaipur/Jaipur_Zones.geojson
   - name: jaipur/Readme.md
     format: md
-    size: 906 B
+    size: 865 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/jaipur/Readme.md
   - name: kanpur/Kanpur_city_boundaries-SHP.zip
@@ -12439,7 +12651,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kanpur/kanpur_nagar_nigam.jpg
   - name: kanpur/readme.md
     format: md
-    size: 10 B
+    size: 9 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kanpur/readme.md
   - name: katihar/Katihar_Boundary-SHP.zip
@@ -12464,7 +12676,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/katihar/Katihar_Wards.checked.geojson
   - name: katihar/Readme.md
     format: md
-    size: 546 B
+    size: 520 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/katihar/Readme.md
   - name: kishangarh/Kishangarh_Boundary-SHP.zip
@@ -12489,7 +12701,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kishangarh/Kishangarh_Wards.geojson
   - name: kishangarh/Readme.md
     format: md
-    size: 709 B
+    size: 678 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kishangarh/Readme.md
   - name: kochi/KCH_Corporation_Boundary.geojson
@@ -12514,7 +12726,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kolkata/kolkata.geojson
   - name: kolkata/repair-audit.json
     format: json
-    size: 644 B
+    size: 629 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/kolkata/repair-audit.json
   - name: lucknow/Lucknow_city_boundary-SHP.zip
@@ -12539,7 +12751,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/lucknow/Lucknow_ward_boundary-SHP.zip
   - name: lucknow/Lucknow_ward_boundary.geojson
     format: geojson
-    size: 323 KB
+    size: 322 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/lucknow/Lucknow_ward_boundary.geojson
   - name: lucknow/Lucknow_zone_boundary-SHP.zip
@@ -12554,7 +12766,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/lucknow/Lucknow_zone_boundary.geojson
   - name: lucknow/readme.md
     format: md
-    size: 11 B
+    size: 10 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/lucknow/readme.md
   - name: mira-bhayandar/Mira-Bhayandar.checked.geojson
@@ -12564,7 +12776,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/mira-bhayandar/Mira-Bhayandar.checked.geojson
   - name: mira-bhayandar/Readme.md
     format: md
-    size: 481 B
+    size: 466 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/mira-bhayandar/Readme.md
   - name: mmr/MMR.geojson
@@ -12594,7 +12806,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/mumbai/BMC_Wards.kml
   - name: mumbai/Readme.md
     format: md
-    size: 534 B
+    size: 520 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/mumbai/Readme.md
   - name: mumbai/bmc_electoral_wards_2017.checked.geojson
@@ -12620,12 +12832,12 @@
       18032015.kml
   - name: nmmc/Readme.md
     format: md
-    size: 443 B
+    size: 423 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/nmmc/Readme.md
   - name: pcmc/Readme.md
     format: md
-    size: 613 B
+    size: 598 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/pcmc/Readme.md
   - name: pcmc/pcmc-electoral-wards.geojson
@@ -12680,12 +12892,12 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/purnia/Purnia_Wards.checked.geojson
   - name: purnia/Readme.md
     format: md
-    size: 536 B
+    size: 510 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/purnia/Readme.md
   - name: vadodara/vadodara_wards.kml
     format: kml
-    size: 55 KB
+    size: 54 KB
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/vadodara/vadodara_wards.kml
   - name: vadodara/vardodara_wards.checked.geojson
@@ -12695,7 +12907,7 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/vadodara/vardodara_wards.checked.geojson
   - name: vijayawada/Readme.md
     format: md
-    size: 574 B
+    size: 549 B
     storage: repo
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/urban/municipal-boundaries/vijayawada/Readme.md
   - name: vijayawada/Vijayawada_Boundary-SHP.zip
@@ -16098,3 +16310,549 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-school-profiles-2026-12/raw-udise.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-school-profiles-2026-12
+- name: urban-urban-housing
+  title: Urban Housing (PMAY-U)
+  description: Houses sanctioned, grounded, completed and occupied in 752 district
+    records. A separate PMAY-U table covers 5,113 urban areas. The maps cover 729
+    districts and 2,136 urban areas.
+  category: urban
+  level: district and urban area
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  - PDF
+  license_id: Source terms
+  storage: release
+  release_tag: india-urban-housing-2026-12
+  url: data/urban/urban-housing
+  sources:
+  - name: District and city reports
+    url: https://pmay-urban.gov.in/city-additional-details
+    authority: Ministry of Housing and Urban Affairs
+  - name: CityFinance municipal boundaries
+    url: https://bharatlas.com/view/cityfinance_ulbs
+    authority: CityFinance and Swachh Bharat Mission via bharatlas
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Housing figures from the Ministry of Housing and Urban Affairs. CityFinance
+    and Swachh Bharat Mission boundaries via bharatlas. Reference boundaries from
+    LGD, Indian Open Maps, Survey of India and DataMeet. Each source retains its terms.
+  coverage:
+    spatial: India
+    temporal: District reply dated 20 July 2026. Separate PMAY-U city report with
+      file date 090925.
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://pmay-urban.gov.in/city-additional-details
+  files:
+  - name: cleaned-pmay-cities.csv
+    format: CSV
+    size: 492 KB
+    storage: release
+    description: Cleaned PMAY-U cities
+    size_bytes: 503758
+    sha256: b28d8716dcd2ca02a9ac0caeabc5c293e92cdcbf2b165352ed5dbf737ad4c663
+    row_count: 5113
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-cities.csv
+  - name: cleaned-pmay-cities.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 10.9 MB
+    storage: release
+    description: Cleaned PMAY-U cities
+    size_bytes: 11433084
+    sha256: 529fecb9b6a863eea675c6ca4709cb98021ee66833dffdd86ea6ddcde1b7ee37
+    row_count: 2136
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-cities.gpkg.zip
+  - name: cleaned-pmay-cities.parquet
+    format: GeoParquet
+    size: 13.2 MB
+    storage: release
+    description: Cleaned PMAY-U cities
+    size_bytes: 13793141
+    sha256: 41594496b0bcf38e86741db64322a7ba502b4bc439c71763a88db2627851a59e
+    row_count: 2136
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-cities.parquet
+  - name: cleaned-pmay-districts.csv
+    format: CSV
+    size: 46 KB
+    storage: release
+    description: Cleaned PMAY-U districts
+    size_bytes: 47041
+    sha256: 7b540dd075b1b08f675f5a0b17b46eadf8c1096d3f1bf26061681198bbc662b2
+    row_count: 752
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-districts.csv
+  - name: cleaned-pmay-districts.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 34.6 MB
+    storage: release
+    description: Cleaned PMAY-U districts
+    size_bytes: 36246634
+    sha256: 3bbbf464345cfa22f2fcbdc2003146e355539ba2c79e5c59c91a46d584dd3727
+    row_count: 729
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-districts.gpkg.zip
+  - name: cleaned-pmay-districts.parquet
+    format: GeoParquet
+    size: 40.9 MB
+    storage: release
+    description: Cleaned PMAY-U districts
+    size_bytes: 42848249
+    sha256: 05275b97bfcb026e50a7668dea0c003674e4436b2e073211a9e56b42e6bd04ce
+    row_count: 729
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/cleaned-pmay-districts.parquet
+  - name: raw-pmay-cities.pdf
+    format: PDF
+    size: 450 KB
+    storage: release
+    description: Raw PMAY-U cities
+    size_bytes: 460644
+    sha256: 64e70851219c0354db73ea949a8b18c086afc87aa1c4d89acfc6d7b7eebb2587
+    source_url: https://pmay-urban.gov.in/uploads/progress-pdfs/City_wise_Progress_PMAY-U_090925.pdf
+    row_count: 5113
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/raw-pmay-cities.pdf
+  - name: raw-pmay-districts.pdf
+    format: PDF
+    size: 369 KB
+    storage: release
+    description: Raw PMAY-U districts
+    size_bytes: 378330
+    sha256: ee94e770082aa338f98677ce0ca7cf3e856313361e2cac9766cd19b8f5b52687
+    source_url: https://pmay-urban.gov.in/PHQ/RSSQ-3.pdf
+    row_count: 752
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/raw-pmay-districts.pdf
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-urban-housing-2026-12
+- name: water-groundwater-levels
+  title: Groundwater Levels
+  description: Groundwater depth in metres below ground level at 66,209 India-WRIS
+    stations. A separate table covers 5,352 Atal Bhujal well records before and after
+    the monsoon from 2015 to 2022.
+  category: water
+  level: station and well
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: Source terms / GODL-India
+  storage: release
+  release_tag: india-groundwater-levels-2026-12
+  url: data/water/groundwater-levels
+  sources:
+  - name: India-WRIS station summaries
+    url: https://bharatlas.com/view/wris_groundwater_levels
+    authority: India-WRIS via bharatlas
+  - name: Atal Bhujal monitoring wells
+    url: https://bharatlas.com/view/atal_bhujal_wells
+    authority: Ministry of Jal Shakti via data.gov.in and bharatlas
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: India-WRIS station summaries via bharatlas follow the source terms.
+    Atal Bhujal data from data.gov.in via bharatlas, GODL-India. Boundaries from LGD,
+    Indian Open Maps, Survey of India and DataMeet.
+  coverage:
+    spatial: India-WRIS in 32 states and union territories. Atal Bhujal in seven states.
+    temporal: India-WRIS readings through November 2024. Atal Bhujal seasons from
+      2015 to 2022.
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://cwc.gov.in/sites/default/files/hddp2013.pdf
+  files:
+  - name: cleaned-atal-checks.csv
+    format: CSV
+    size: 97 KB
+    storage: release
+    description: Cleaned atal checks
+    size_bytes: 99256
+    sha256: 6d2a03b4186b96558a56c77f887e81aa26117d698f98ee3293b8676609672876
+    row_count: 5490
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-atal-checks.csv
+  - name: cleaned-atal-levels.csv
+    format: CSV
+    size: 2.2 MB
+    storage: release
+    description: Cleaned atal levels
+    size_bytes: 2266774
+    sha256: 88f6275cd5a908529651f2ab7204a8b95d7f772788d751aed112b0bb6d6fde33
+    row_count: 85632
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-atal-levels.csv
+  - name: cleaned-atal-wells.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 320 KB
+    storage: release
+    description: Cleaned atal wells
+    size_bytes: 327361
+    sha256: 0801d1be87013ec29caf891688602e202f502260af3b155f7020d69b9aa1ea4a
+    row_count: 5352
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-atal-wells.gpkg.zip
+  - name: cleaned-atal-wells.parquet
+    format: GeoParquet
+    size: 207 KB
+    storage: release
+    description: Cleaned atal wells
+    size_bytes: 212095
+    sha256: 3aa2e6ad92a05485c51c86bc2025500de1c149bb631ec754b5d904af1023ce2d
+    row_count: 5352
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-atal-wells.parquet
+  - name: cleaned-wris-checks.csv
+    format: CSV
+    size: 2.2 MB
+    storage: release
+    description: Cleaned WRIS checks
+    size_bytes: 2309185
+    sha256: 3d31680707f4344e599ea946d9ecca9631db6ba7706e623f3d5153189c97bfcc
+    row_count: 92973
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-wris-checks.csv
+  - name: cleaned-wris-stations.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 4.3 MB
+    storage: release
+    description: Cleaned WRIS stations
+    size_bytes: 4487450
+    sha256: 9c4a6434cdf384fa0d523f161d61eed32b9d3c0efd9ffda03c2741d03e376d23
+    row_count: 66209
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-wris-stations.gpkg.zip
+  - name: cleaned-wris-stations.parquet
+    format: GeoParquet
+    size: 2.4 MB
+    storage: release
+    description: Cleaned WRIS stations
+    size_bytes: 2557971
+    sha256: 1f607e86f5b8c3ecf7c258abfc811f4e464e81adb37f0f29a5676fa2b37b140d
+    row_count: 66209
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-wris-stations.parquet
+  - name: raw-atal-bhujal.parquet
+    format: GeoParquet
+    size: 430 KB
+    storage: release
+    description: Raw Atal Bhujal
+    size_bytes: 440394
+    sha256: 82dc6dc615cfef1b5253c0ebf43f4e0ee9ba14d5ed867ba5be296207487a779f
+    source_url: https://data.bharatlas.com/water/atal-bhujal-wells/Atal_Bhujal_Wells.50cac699.parquet
+    row_count: 5490
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/raw-atal-bhujal.parquet
+  - name: raw-wris.parquet
+    format: GeoParquet
+    size: 5.9 MB
+    storage: release
+    description: Raw WRIS
+    size_bytes: 6142383
+    sha256: bd285eae7632b948d755d693015a356bc04b1c7f99423991314d8831ec8a67b3
+    source_url: https://data.bharatlas.com/water/wris-groundwater-levels/WRIS_Groundwater_Levels.2728c74b.parquet
+    row_count: 92973
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/raw-wris.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-groundwater-levels-2026-12
+- name: economy-industrial-parks
+  title: Industrial Parks and Estates
+  description: 2,775 industrial park footprints and 1,350 point records from GatiShakti.
+    Separate layers give the park name, type, sector and location.
+  category: economy
+  level: industrial site
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-industrial-parks-2026-12
+  url: data/economy/industrial-parks
+  sources:
+  - name: GatiShakti industrial parks
+    url: https://github.com/ramSeraph/indian_industries/releases/tag/general
+    authority: GatiShakti via Indian Open Maps
+  - name: District code comparison
+    url: https://mahavillages.mahabhumi.gov.in/all_list.php
+    authority: Government of Maharashtra
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: GatiShakti industrial park data via Indian Open Maps. Reference boundaries
+    from LGD, Indian Open Maps, Survey of India and DataMeet. Original source terms
+    apply.
+  coverage:
+    spatial: India
+    temporal: GatiShakti extract retrieved December 2026
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-park-footprints.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 5.6 MB
+    storage: release
+    description: Cleaned park footprints
+    size_bytes: 5822941
+    sha256: 13e95584b59dfe5c237f7388b79eb39bc5362bf69255e2dc7c3c7803a858c23d
+    row_count: 2775
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/cleaned-park-footprints.gpkg.zip
+  - name: cleaned-park-footprints.parquet
+    format: GeoParquet
+    size: 6.6 MB
+    storage: release
+    description: Cleaned park footprints
+    size_bytes: 6901427
+    sha256: 8a5bc884bc306569aca4abc6afa4ec5f90f841bce9ae0e461d34b28655304190
+    row_count: 2775
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/cleaned-park-footprints.parquet
+  - name: cleaned-park-index.csv
+    format: CSV
+    size: 185 KB
+    storage: release
+    description: Cleaned park index
+    size_bytes: 189087
+    sha256: c7700215e3ae5a50c0a8e3b3e7820093165817eb41b976829e7b1c4a1e184f17
+    row_count: 4248
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/cleaned-park-index.csv
+  - name: cleaned-park-points.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 118 KB
+    storage: release
+    description: Cleaned park points
+    size_bytes: 120337
+    sha256: a927eee37e4eb9d40fe2d7363295d25cfec219252a9d4c6a19a42d0c1aeeeef9
+    row_count: 1350
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/cleaned-park-points.gpkg.zip
+  - name: cleaned-park-points.parquet
+    format: GeoParquet
+    size: 90 KB
+    storage: release
+    description: Cleaned park points
+    size_bytes: 92432
+    sha256: 21489a9437134e6bc68ddeab548d4a95552531c98caa213a4c573347f5a1c3d3
+    row_count: 1350
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/cleaned-park-points.parquet
+  - name: raw-industrial-parks.parquet
+    format: GeoParquet
+    size: 5.6 MB
+    storage: release
+    description: Raw industrial parks
+    size_bytes: 5914631
+    sha256: d45371da34898758f6c5456525abdc45f98ad671574f580a44eb87cd70a70b76
+    source_url: https://github.com/ramSeraph/indian_industries/releases/download/general/GatiShakti_Industrial_Parks.parquet
+    row_count: 4248
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/raw-industrial-parks.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-industrial-parks-2026-12
+- name: infrastructure-urban-rail
+  title: Metro and Regional Rapid Transit
+  description: 875 station locations and 54 lines across 22 metro and regional rapid
+    transit systems. A separate table links stations to the systems and lines they
+    serve.
+  category: infrastructure
+  level: station and line
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: ODbL-1.0
+  storage: release
+  release_tag: india-urban-rail-2026-12
+  url: data/infrastructure/urban-rail
+  sources:
+  - name: Metro and RRTS stations
+    url: https://bharatlas.com/view/urban_rail_stations
+    authority: OpenStreetMap contributors via bharatlas
+  - name: Metro and RRTS routes
+    url: https://bharatlas.com/view/urban_rail_lines
+    authority: OpenStreetMap contributors via bharatlas
+  - name: Mandai station
+    url: https://www.wikidata.org/wiki/Q130381236
+    authority: Wikidata
+  - name: Pune Metro route
+    url: https://punemetrorail.org/project-profile?lang=en-US
+    authority: Maha Metro
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: © OpenStreetMap contributors, ODbL 1.0. Metro and RRTS extracts via
+    bharatlas. Station name from Wikidata. Boundary checks use LGD, Indian Open Maps,
+    Survey of India and DataMeet.
+  coverage:
+    spatial: 22 systems in India
+    temporal: 17 November 2026
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://www.openstreetmap.org/copyright
+  files:
+  - name: cleaned-rail-lines.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 357 KB
+    storage: release
+    description: Cleaned rail lines
+    size_bytes: 365453
+    sha256: 31b890ee714cc847722ff07b114801d573b5dc97ad77c60203f8b0106d5a0276
+    row_count: 54
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/cleaned-rail-lines.gpkg.zip
+  - name: cleaned-rail-lines.parquet
+    format: GeoParquet
+    size: 435 KB
+    storage: release
+    description: Cleaned rail lines
+    size_bytes: 444965
+    sha256: 86011e0ecf247bae20ee1fb51fb0eb4a72ec04ecbebcb1f7d1271261da956809
+    row_count: 54
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/cleaned-rail-lines.parquet
+  - name: cleaned-rail-stations.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 71 KB
+    storage: release
+    description: Cleaned rail stations
+    size_bytes: 73104
+    sha256: 67236e77d34c52bc29b772bf69dc792ca7caa67278f2577a98fbe6ffcb53a569
+    row_count: 875
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/cleaned-rail-stations.gpkg.zip
+  - name: cleaned-rail-stations.parquet
+    format: GeoParquet
+    size: 53 KB
+    storage: release
+    description: Cleaned rail stations
+    size_bytes: 54746
+    sha256: b1bcef90d71c40eadb0cee85c05c4c8e59f2cc62e4f71e7b98f35f910b064258
+    row_count: 875
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/cleaned-rail-stations.parquet
+  - name: cleaned-station-systems.csv
+    format: CSV
+    size: 81 KB
+    storage: release
+    description: Cleaned station systems
+    size_bytes: 83393
+    sha256: ce4db2f831740a9484ca24c840cd2e85fa312c46498cc0f45f8417dcccbb4319
+    row_count: 883
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/cleaned-station-systems.csv
+  - name: raw-rail-lines.parquet
+    format: GeoParquet
+    size: 380 KB
+    storage: release
+    description: Raw rail lines
+    size_bytes: 389284
+    sha256: 357aad776fefa6c57b75ec39904a47ec63b5cb12866bee68ca9ef7f6694664c0
+    source_url: https://data.bharatlas.com/transport/transit/Urban_Rail_Lines.095379ba.parquet
+    row_count: 54
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/raw-rail-lines.parquet
+  - name: raw-rail-stations.parquet
+    format: GeoParquet
+    size: 60 KB
+    storage: release
+    description: Raw rail stations
+    size_bytes: 60946
+    sha256: 881a848ba2ab2c4f094ea9fddccda743ec5a5a2950116847484ec4263db23359
+    source_url: https://data.bharatlas.com/transport/transit/Urban_Rail_Stations.8f422b58.parquet
+    row_count: 883
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/raw-rail-stations.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-urban-rail-2026-12
+- name: economy-district-products
+  title: One District One Product
+  description: 1,243 district and product entries from the December 2025 list. The
+    map links 1,220 entries to 751 districts and gives each district’s primary product
+    and sector.
+  category: economy
+  level: district and product
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  - PDF
+  license_id: Source terms
+  storage: release
+  release_tag: india-district-products-2026-12
+  url: data/economy/district-products
+  sources:
+  - name: Product list, version 33
+    url: https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf
+    authority: Department for Promotion of Industry and Internal Trade, Invest India
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  terms_summary: Products and sectors from DPIIT and Invest India. District boundaries
+    from the Local Government Directory via Indian Open Maps. Original source terms
+    apply.
+  coverage:
+    spatial: India
+    temporal: 31 December 2025, version 33
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf
+  files:
+  - name: cleaned-district-products.csv
+    format: CSV
+    size: 91 KB
+    storage: release
+    description: Cleaned district products
+    size_bytes: 92828
+    sha256: 93361bf297f7cbd2e9a0466d05fe4e3afd2ec2b29f44b03848d11af52b5f6d8a
+    row_count: 1243
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-products-2026-12/cleaned-district-products.csv
+  - name: cleaned-district-products.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 36.0 MB
+    storage: release
+    description: Cleaned district products
+    size_bytes: 37732923
+    sha256: a443e51dacad63d99185c01d3c7120e212c6c37257be54288b579a5ee32a926f
+    row_count: 751
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-products-2026-12/cleaned-district-products.gpkg.zip
+  - name: cleaned-district-products.parquet
+    format: GeoParquet
+    size: 42.5 MB
+    storage: release
+    description: Cleaned district products
+    size_bytes: 44572503
+    sha256: ede58558509ee86c82699eab485ea4be839da38ebb98e0d2853209e3c605585e
+    row_count: 751
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-products-2026-12/cleaned-district-products.parquet
+  - name: raw-odop-v33.pdf
+    format: PDF
+    size: 831 KB
+    storage: release
+    description: Raw ODOP v33
+    size_bytes: 851128
+    sha256: bd6ada1d0e0bdb421ffd117a4145c785611ba641e4febcf2dbdd0505f0122a94
+    source_url: https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf
+    row_count: 1243
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-products-2026-12/raw-odop-v33.pdf
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-district-products-2026-12

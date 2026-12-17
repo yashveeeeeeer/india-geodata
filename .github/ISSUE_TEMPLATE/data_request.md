@@ -19,10 +19,14 @@ Which government body or organization publishes it?
 What license is the data under? (Provide URL if available)
 
 **Coverage**
-Geographic scope (national, state-specific, city-specific)?
+Which places, geographic units, reference periods or boundary editions do you need?
 
 **Format**
-What format(s) is the data available in?
+Which fields and file formats would be useful?
 
-**Why include it?**
-How does this dataset complement the existing collection?
+**Project and intended use**
+What are you trying to map, analyse or decide? Why do you need this dataset for that work?
+This issue is public. Omit personal, confidential and sensitive details.
+
+**Gap in the catalogue**
+Which related datasets did you check, and what is missing from them?

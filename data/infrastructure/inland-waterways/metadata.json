@@ -1,7 +1,7 @@
 {
   "name": "infra-inland-waterways",
   "title": "Inland Waterways",
-  "description": "Inland waterway routes, navigation canals, facilities (terminals, jetties, lighthouses, beacons), navigation locks, ferry routes, and steamer services from WRIS and Survey of India.",
+  "description": "Inland waterway routes, navigation canals, facilities (terminals, jetties, lighthouses, beacons), navigation locks, ferry routes, and steamer services from WRIS and Survey of India. The cleaned ferry and steamer files omit 10 rows with no usable line. Two ferry routes retain only their nonzero segments.",
   "category": "infrastructure",
   "level": "inland-waterways",
   "coverage": {

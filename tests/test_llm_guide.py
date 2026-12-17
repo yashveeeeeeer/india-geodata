@@ -47,6 +47,19 @@ class GuideTests(unittest.TestCase):
                 self.assertEqual(record["external_url"], source["external_url"])
                 self.assertFalse(record["files"])
 
+    def test_dataset_requests_use_this_repository_and_public_template(self):
+        text = (guide.DOCS / "llms.txt").read_text(encoding="utf-8")
+        project = "https://github.com/yashveeeeeeer/india-geodata"
+        template = guide.ROOT / ".github/ISSUE_TEMPLATE/data_request.md"
+        self.assertIn(f"({project}/issues/new?template={template.name})", text)
+        self.assertIn(f"({project}/issues?q=is%3Aissue)", text)
+        self.assertIn(f"({project}/pulls)", text)
+        _, header, body = template.read_text(encoding="utf-8").split("---", 2)
+        self.assertIn(yaml.safe_load(header)["title"], text)
+        self.assertIn("Project and intended use", body)
+        self.assertIn("Gap in the catalogue", body)
+        self.assertIn("This issue is public", body)
+
     def test_shared_release_and_withdrawn_assets(self):
         item = {"name": "wards", "files": [
             {"storage": "release", "name": "wards.parquet", "download_url": "https://example.org/file"}

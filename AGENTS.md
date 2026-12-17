@@ -9,6 +9,8 @@
 
 Start with [the LLM guide](docs/llms.txt). For unpublished changes, read the local `metadata.json` and README. Check the reference period, boundary edition and source terms before selecting a file. Use only listed downloads, since releases can contain multiple datasets and withdrawn files.
 
+For missing data, follow the request procedure in the guide. Check existing issues and PRs first. When authorized to post publicly, automatically file one [dataset request](https://github.com/yashveeeeeeer/india-geodata/issues/new?template=data_request.md) describing the project's intended use and the gap in available data. Share only public details. Otherwise provide a draft.
+
 When adding, renaming or removing a dataset, update its entry in `docs/llms.txt` in the same PR. Revise the entry if the recommended use changes. Follow [the contribution steps](CONTRIBUTING.md#adding-data-via-pull-request).
 
 ## Contribute improvements back

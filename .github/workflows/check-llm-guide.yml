@@ -17,6 +17,7 @@ jobs:
         with:
           persist-credentials: false
           sparse-checkout: |
+            /.github/ISSUE_TEMPLATE/data_request.md
             /scripts/
             /tests/
             /docs/

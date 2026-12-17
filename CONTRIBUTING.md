@@ -32,7 +32,7 @@ Use the [Data correction](../../issues/new?template=data_correction.md) issue te
 
 ## Suggesting a new dataset
 
-Use the [Dataset request](../../issues/new?template=data_request.md) issue template. Include the data source URL, publisher, license, and geographic coverage.
+Search [existing requests](https://github.com/yashveeeeeeer/india-geodata/issues?q=is%3Aissue) and [pull requests](https://github.com/yashveeeeeeer/india-geodata/pulls) first. If the dataset is missing, use the [dataset request](https://github.com/yashveeeeeeer/india-geodata/issues/new?template=data_request.md) template. Explain what your project needs and where the closest dataset falls short. Include the area, period, format and any known source or license details. Keep private information out of public issues.
 
 Requirements for inclusion:
 - Must be openly licensed (CC0, CC BY, OGL, or equivalent)

@@ -57,5 +57,8 @@
   {% if page.url == "/" %}
   <script src="{{ site.baseurl }}/assets/js/catalog.js?v=8"></script>
   {% endif %}
+  {% if jekyll.environment == "production" %}
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f46d5ba63dc74ba48aa98ae71e386b0e"}'></script>
+  {% endif %}
 </body>
 </html>
