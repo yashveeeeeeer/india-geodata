@@ -1,0 +1,123 @@
+{
+  "name": "water-village-taps",
+  "category": "water",
+  "title": "Village Household Tap Connections",
+  "level": "village",
+  "description": "Households with tap connections in 481,760 villages across 626 districts. The figures come from the May 2024 Jal Jeevan Mission archive.",
+  "coverage": {
+    "spatial": "Matched villages in 25 states and union territories",
+    "temporal": "Archive updated 14 May 2024. Household reporting dates unverified."
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Indian Open Maps and original provider terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "The raw files retain the original source terms. Credit DataMeet, Indian Open Maps and the original government agencies for the source layers.",
+  "sources": [
+    {
+      "name": "Jal Jeevan Mission",
+      "url": "https://ejalshakti.gov.in/JJMReport/",
+      "authority": "Department of Drinking Water and Sanitation"
+    },
+    {
+      "name": "Habitation archive and update notes",
+      "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/habitations",
+      "authority": "Indian Open Maps"
+    },
+    {
+      "name": "Village boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fvillages",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "ZIP"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-village-taps-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-village-taps.csv",
+      "format": "CSV",
+      "size_bytes": 40467669,
+      "size": "38.6 MB",
+      "description": "Cleaned village taps",
+      "storage": "release",
+      "release_tag": "india-village-taps-2026-12",
+      "sha256": "cbbb5b8c37995b1860274ab76c42ff01fd82340465ae98aebd9634d1d4a083fd",
+      "derived": true,
+      "row_count": 481760
+    },
+    {
+      "filename": "cleaned-village-taps.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 523277839,
+      "size": "499.0 MB",
+      "description": "Cleaned village taps",
+      "storage": "release",
+      "release_tag": "india-village-taps-2026-12",
+      "sha256": "cc88105fda72ae7adf6089acd7d01c78c45611e616bf7339fa1085c32c381f70",
+      "derived": true,
+      "row_count": 481760
+    },
+    {
+      "filename": "cleaned-village-taps.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 535030833,
+      "size": "510.2 MB",
+      "description": "Cleaned village taps",
+      "storage": "release",
+      "release_tag": "india-village-taps-2026-12",
+      "sha256": "2b2c4d94f5aaea75c47eeb1119dfa957895db4a6a7f9890360a9fbfffc7bf7c1",
+      "derived": true,
+      "row_count": 481760
+    },
+    {
+      "filename": "raw-jjm.zip",
+      "format": "ZIP",
+      "size_bytes": 140899690,
+      "size": "134.4 MB",
+      "description": "Raw JJM",
+      "storage": "release",
+      "release_tag": "india-village-taps-2026-12",
+      "sha256": "4480fe9a48756708ce27c659366f7a7cfa9a890a1fadf9a3a4c553c13783119f",
+      "derived": false,
+      "source_url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/habitations/JJM.zip"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-jjm.zip",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/habitations/JJM.zip",
+      "sha256": "4480fe9a48756708ce27c659366f7a7cfa9a890a1fadf9a3a4c553c13783119f",
+      "size_bytes": 140899690
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "LGD_Villages.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/LGD_Villages.parquet",
+      "sha256": "0b4afd82ed5ee45f707a87dd554ed1a53702535495aaca55f379a0de2379c3d3",
+      "size_bytes": 474332457
+    }
+  ],
+  "build_script": "scripts/release_layers/taps.py"
+}
