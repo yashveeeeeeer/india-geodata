@@ -1,7 +1,7 @@
 {
   "name": "admin-states",
   "title": "States and Union Territories",
-  "description": "Polygon boundaries of all 36 states and union territories of India. Sourced from LGD, Survey of India, Bhuvan, and DataMeet.",
+  "description": "State and union territory boundaries from LGD, Survey of India, Bhuvan and DataMeet. The 40 SOI rows include four disputed areas. Cleaned polygons can overlap.",
   "category": "administrative",
   "level": "state",
   "coverage": {
@@ -47,5 +47,5 @@
     "repo_files": true,
     "release_tag": "admin/states"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2026-12-17"
 }

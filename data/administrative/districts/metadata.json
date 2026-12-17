@@ -1,7 +1,7 @@
 {
   "name": "admin-districts",
   "title": "Districts",
-  "description": "Polygon boundaries for all districts of India with Census 2001 and 2011 delineations. Sourced from LGD, Survey of India, Bhuvan, and DataMeet.",
+  "description": "District boundaries from LGD, Survey of India, Bhuvan and DataMeet, including Census 2001 and 2011. LGD Jalore contains Sanchor. Bhuvan lists only West for Delhi.",
   "category": "administrative",
   "level": "district",
   "coverage": {
@@ -47,7 +47,7 @@
     "repo_files": true,
     "release_tag": "admin/districts"
   },
-  "last_updated": "2024-08-15",
+  "last_updated": "2026-12-17",
   "guide_url": "/downloads/districts/",
   "guide_label": "Choose boundary year & download"
 }

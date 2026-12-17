@@ -1,7 +1,8 @@
 - name: admin-blocks
   title: Blocks (Community Development Blocks)
-  description: Polygon boundaries of community development blocks -- the primary rural
-    administrative unit below the district level. Sourced from LGD, PMGSY, and Bhuvan.
+  description: Community development blocks from LGD, PMGSY and Bhuvan. The cleaned
+    files retain repeated footprints in PMGSY and Bhuvan. Check for overlaps before
+    adding areas.
   category: administrative
   level: block
   formats:
@@ -26,7 +27,7 @@
     spatial: India (national)
     temporal: Source reference dates unverified; see individual files
     admin_level: 4
-  last_updated: '2024-08-15'
+  last_updated: '2026-12-17'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: bhuvan_blocks.geojsonl.7z
@@ -44,6 +45,21 @@
     size: 44.3 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/blocks/bhuvan_blocks.pmtiles
+  - name: cleaned-bhuvan_blocks.parquet
+    format: parquet
+    size: 100.3 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/blocks/cleaned-bhuvan_blocks.parquet
+  - name: cleaned-LGD_Blocks.parquet
+    format: parquet
+    size: 71.1 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/blocks/cleaned-LGD_Blocks.parquet
+  - name: cleaned-PMGSY_Blocks.parquet
+    format: parquet
+    size: 131.4 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/blocks/cleaned-PMGSY_Blocks.parquet
   - name: LGD_Blocks.geojsonl.7z
     format: geojsonl.7z
     size: 58.1 MB
@@ -167,8 +183,9 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/disputed/shaksgam-ne.geojson
 - name: admin-districts
   title: Districts
-  description: Polygon boundaries for all districts of India with Census 2001 and
-    2011 delineations. Sourced from LGD, Survey of India, Bhuvan, and DataMeet.
+  description: District boundaries from LGD, Survey of India, Bhuvan and DataMeet,
+    including Census 2001 and 2011. LGD Jalore contains Sanchor. Bhuvan lists only
+    West for Delhi.
   category: administrative
   level: district
   formats:
@@ -199,7 +216,7 @@
     spatial: India (national)
     temporal: Census 2001 and 2011; other source editions vary
     admin_level: 2
-  last_updated: '2024-08-15'
+  last_updated: '2026-12-17'
   license_url: https://github.com/datameet/maps/blob/master/Districts/README.md
   files:
   - name: census-2001/2001_Dist.dbf
@@ -282,6 +299,21 @@
     size: 16.8 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/bhuvan_districts.pmtiles
+  - name: cleaned-bhuvan_districts.parquet
+    format: parquet
+    size: 38.3 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/cleaned-bhuvan_districts.parquet
+  - name: cleaned-LGD_Districts.parquet
+    format: parquet
+    size: 22.9 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/cleaned-LGD_Districts.parquet
+  - name: cleaned-SOI_Districts.parquet
+    format: parquet
+    size: 28.9 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/cleaned-SOI_Districts.parquet
   - name: LGD_Districts.geojsonl.7z
     format: geojsonl.7z
     size: 21.2 MB
@@ -674,8 +706,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/panchayats
 - name: admin-states
   title: States and Union Territories
-  description: Polygon boundaries of all 36 states and union territories of India.
-    Sourced from LGD, Survey of India, Bhuvan, and DataMeet.
+  description: State and union territory boundaries from LGD, Survey of India, Bhuvan
+    and DataMeet. The 40 SOI rows include four disputed areas. Cleaned polygons can
+    overlap.
   category: administrative
   level: state
   formats:
@@ -704,7 +737,7 @@
     spatial: India (national)
     temporal: Source reference dates unverified; see individual files
     admin_level: 1
-  last_updated: '2024-08-15'
+  last_updated: '2026-12-17'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: datameet/Admin2.cpg
@@ -747,6 +780,21 @@
     size: 1.1 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/bhuvan_states.pmtiles
+  - name: cleaned-bhuvan_states.parquet
+    format: parquet
+    size: 2.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-bhuvan_states.parquet
+  - name: cleaned-LGD_States.parquet
+    format: parquet
+    size: 7.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-LGD_States.parquet
+  - name: cleaned-SOI_States.parquet
+    format: parquet
+    size: 10.6 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet
   - name: LGD_States.geojsonl.7z
     format: geojsonl.7z
     size: 6.2 MB
@@ -780,8 +828,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/states
 - name: admin-subdistricts
   title: Sub-Districts (Tehsils/Talukas)
-  description: Boundaries of all tehsils, talukas, and mandals -- the administrative
-    tier between district and block. From LGD and Survey of India.
+  description: Tehsil, taluk and mandal boundaries from Survey of India and LGD. SOI
+    has 4,723 rows and no subdistrict code field. LGD has 6,471 rows and some repeated
+    codes.
   category: administrative
   level: subdistrict
   formats:
@@ -792,7 +841,6 @@
   storage: release
   release_tag: admin/subdistricts
   url: data/administrative/subdistricts
-  last_updated: "2024-08-15"
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
@@ -802,10 +850,21 @@
     authority: Survey of India
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: 3
+  last_updated: '2026-12-17'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
+  - name: cleaned-LGD_Subdistricts.parquet
+    format: parquet
+    size: 67.7 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/subdistricts/cleaned-LGD_Subdistricts.parquet
+  - name: cleaned-SOI_Subdistricts.parquet
+    format: parquet
+    size: 57.9 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/subdistricts/cleaned-SOI_Subdistricts.parquet
   - name: LGD_Subdistricts.geojsonl.7z
     format: geojsonl.7z
     size: 57.1 MB

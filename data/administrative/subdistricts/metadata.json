@@ -1,7 +1,7 @@
 {
   "name": "admin-subdistricts",
   "title": "Sub-Districts (Tehsils/Talukas)",
-  "description": "Boundaries of all tehsils, talukas, and mandals -- the administrative tier between district and block. From LGD and Survey of India.",
+  "description": "Tehsil, taluk and mandal boundaries from Survey of India and LGD. SOI has 4,723 rows and no subdistrict code field. LGD has 6,471 rows and some repeated codes.",
   "category": "administrative",
   "level": "subdistrict",
   "coverage": {
@@ -36,5 +36,5 @@
     "repo_files": false,
     "release_tag": "admin/subdistricts"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2026-12-17"
 }

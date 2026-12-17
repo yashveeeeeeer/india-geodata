@@ -1,7 +1,7 @@
 {
   "name": "admin-blocks",
   "title": "Blocks (Community Development Blocks)",
-  "description": "Polygon boundaries of community development blocks -- the primary rural administrative unit below the district level. Sourced from LGD, PMGSY, and Bhuvan.",
+  "description": "Community development blocks from LGD, PMGSY and Bhuvan. The cleaned files retain repeated footprints in PMGSY and Bhuvan. Check for overlaps before adding areas.",
   "category": "administrative",
   "level": "block",
   "coverage": {
@@ -41,5 +41,5 @@
     "repo_files": false,
     "release_tag": "admin/blocks"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2026-12-17"
 }
