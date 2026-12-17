@@ -293,6 +293,21 @@ main { flex: 1; }
 .dataset-files[hidden] { display: none; }
 
 /* --- File Table --- */
+.file-versions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  border: 0;
+  font-size: 14px;
+}
+.file-versions label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  cursor: pointer;
+}
+.file-versions input { accent-color: var(--color-primary); }
 .file-table-wrap {
   max-height: 400px;
   overflow-y: auto;
