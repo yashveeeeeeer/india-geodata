@@ -183,9 +183,9 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/country/disputed/shaksgam-ne.geojson
 - name: admin-districts
   title: Districts
-  description: District boundaries from LGD, Survey of India, Bhuvan and DataMeet,
-    including Census 2001 and 2011. LGD Jalore contains Sanchor. Bhuvan lists only
-    West for Delhi.
+  description: Census 2001 and 2011 districts, including a cleaned 2011 ZIP for Cuddalore.
+    In other editions, LGD Jalore contains Sanchor and Bhuvan lists only West for
+    Delhi.
   category: administrative
   level: district
   formats:
@@ -193,6 +193,7 @@
   - pmtiles
   - geojsonl.7z
   - shapefile
+  - zip
   license_id: CC0-1.0 / CC-BY-2.5-IN
   storage: both
   release_tag: admin/districts
@@ -304,6 +305,11 @@
     size: 38.3 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/cleaned-bhuvan_districts.parquet
+  - name: cleaned-districts-census-2011.zip
+    format: zip
+    size: 7.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/cleaned-districts-census-2011.zip
   - name: cleaned-LGD_Districts.parquet
     format: parquet
     size: 22.9 MB
@@ -314,6 +320,11 @@
     size: 28.9 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/cleaned-SOI_Districts.parquet
+  - name: districts-census-2011.zip
+    format: zip
+    size: 7.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/districts-census-2011.zip
   - name: LGD_Districts.geojsonl.7z
     format: geojsonl.7z
     size: 21.2 MB
