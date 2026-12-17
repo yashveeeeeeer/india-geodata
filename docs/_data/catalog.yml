@@ -15675,3 +15675,78 @@
     derived: true
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-river-surveys-2026-12/river-surveys.gpkg.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-river-surveys-2026-12
+- name: economy-mgnrega
+  title: MGNREGA Employment by District
+  description: Households employed, days worked, wages and spending under MGNREGA
+    in 739 districts. March 2026 figures are available for 719 districts.
+  category: economy
+  level: district
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: GODL-India
+  storage: release
+  release_tag: india-mgnrega-2026-12
+  url: data/economy/mgnrega
+  sources:
+  - name: MGNREGA district statistics
+    url: https://data.gov.in/resource/district-wise-mgnrega-data-glance
+    authority: Ministry of Rural Development
+  - name: District extract
+    url: https://bharatlas.com/view/mgnrega_districts
+    authority: bharatlas
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  terms_summary: Ministry of Rural Development figures via bharatlas, GODL-India.
+    District boundaries from LGD via Indian Open Maps.
+  coverage:
+    spatial: 739 districts
+    temporal: FY 2025-26, reporting month varies by district
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://www.data.gov.in/government-open-data-license-india
+  files:
+  - name: cleaned-mgnrega-2025-26.csv
+    format: CSV
+    size: 109 KB
+    storage: release
+    description: Cleaned MGNREGA 2025 26
+    size_bytes: 111721
+    sha256: a48df07461667a5a6a31c13eec9a345958ac56502ad487f57335b8b786e7c0f2
+    row_count: 739
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mgnrega-2026-12/cleaned-mgnrega-2025-26.csv
+  - name: cleaned-mgnrega-2025-26.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 37.0 MB
+    storage: release
+    description: Cleaned MGNREGA 2025 26
+    size_bytes: 38823880
+    sha256: e31e7f3a021fe5fbe1bc7fa525c711b4a7dc50e5b0ec19f1c6a6409ceb7e48c5
+    row_count: 739
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mgnrega-2026-12/cleaned-mgnrega-2025-26.gpkg.zip
+  - name: cleaned-mgnrega-2025-26.parquet
+    format: GeoParquet
+    size: 44.1 MB
+    storage: release
+    description: Cleaned MGNREGA 2025 26
+    size_bytes: 46264851
+    sha256: 58d0bc41cb855124f446108693fc1a4e4cbd43b24107d3c0761595c7bf3f3655
+    row_count: 739
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mgnrega-2026-12/cleaned-mgnrega-2025-26.parquet
+  - name: raw-mgnrega-2025-26.parquet
+    format: GeoParquet
+    size: 23.1 MB
+    storage: release
+    description: Raw MGNREGA 2025 26
+    size_bytes: 24229000
+    sha256: 37034c3a6c808d4f10b2961bc3c9cb37181c69ec7e9c499b68f91ce5ea28600f
+    source_url: https://data.bharatlas.com/economy/mgnrega-districts/MGNREGA_Districts_2025_26.parquet
+    row_count: 785
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mgnrega-2026-12/raw-mgnrega-2025-26.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-mgnrega-2026-12
