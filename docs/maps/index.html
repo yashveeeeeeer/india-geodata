@@ -9,7 +9,7 @@ image:
 permalink: /maps/
 ---
 
-<div class="maps-page" id="mapMaker" data-base="{{ site.baseurl }}/maps/data/" data-assets="{{ site.baseurl }}/assets/" data-versions="{{ site.data.asset_versions.maps | jsonify | escape }}" data-xlsx="{{ site.data.asset_versions.xlsx }}">
+<div class="maps-page" id="mapMaker" data-base="{{ site.baseurl }}/maps/data/" data-assets="{{ site.baseurl }}/assets/" data-versions="{{ site.data.asset_versions.maps | jsonify | escape }}" data-worker="{{ site.data.asset_versions.js['maps-worker'] }}" data-xlsx="{{ site.data.asset_versions.xlsx }}">
   <noscript><p class="status">The map maker needs JavaScript.</p></noscript>
 
   <div class="maps-intro">
