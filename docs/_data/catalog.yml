@@ -16781,3 +16781,78 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-rail-2026-12/raw-rail-stations.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-urban-rail-2026-12
+- name: economy-district-products
+  title: One District One Product
+  description: 1,243 district and product entries from the December 2025 list. The
+    map links 1,220 entries to 751 districts and gives each district’s primary product
+    and sector.
+  category: economy
+  level: district and product
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  - PDF
+  license_id: Source terms
+  storage: release
+  release_tag: india-district-products-2026-12
+  url: data/economy/district-products
+  sources:
+  - name: Product list, version 33
+    url: https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf
+    authority: Department for Promotion of Industry and Internal Trade, Invest India
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  terms_summary: Products and sectors from DPIIT and Invest India. District boundaries
+    from the Local Government Directory via Indian Open Maps. Original source terms
+    apply.
+  coverage:
+    spatial: India
+    temporal: 31 December 2025, version 33
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf
+  files:
+  - name: cleaned-district-products.csv
+    format: CSV
+    size: 91 KB
+    storage: release
+    description: Cleaned district products
+    size_bytes: 92828
+    sha256: 93361bf297f7cbd2e9a0466d05fe4e3afd2ec2b29f44b03848d11af52b5f6d8a
+    row_count: 1243
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-products-2026-12/cleaned-district-products.csv
+  - name: cleaned-district-products.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 36.0 MB
+    storage: release
+    description: Cleaned district products
+    size_bytes: 37732923
+    sha256: a443e51dacad63d99185c01d3c7120e212c6c37257be54288b579a5ee32a926f
+    row_count: 751
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-products-2026-12/cleaned-district-products.gpkg.zip
+  - name: cleaned-district-products.parquet
+    format: GeoParquet
+    size: 42.5 MB
+    storage: release
+    description: Cleaned district products
+    size_bytes: 44572503
+    sha256: ede58558509ee86c82699eab485ea4be839da38ebb98e0d2853209e3c605585e
+    row_count: 751
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-products-2026-12/cleaned-district-products.parquet
+  - name: raw-odop-v33.pdf
+    format: PDF
+    size: 831 KB
+    storage: release
+    description: Raw ODOP v33
+    size_bytes: 851128
+    sha256: bd6ada1d0e0bdb421ffd117a4145c785611ba641e4febcf2dbdd0505f0122a94
+    source_url: https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf
+    row_count: 1243
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-products-2026-12/raw-odop-v33.pdf
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-district-products-2026-12
