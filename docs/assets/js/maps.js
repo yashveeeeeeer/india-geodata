@@ -142,28 +142,17 @@
   // Prime one layout alongside the initial layer load. A blocked worker, a
   // timeout or a different layout all fall back to the normal renderer.
   function prepareDistricts(topo) {
-    if (!window.Worker || region.state || assets.length || view.k !== 1 || view.dx || view.dy) {
+    if (!window.projectBoundaries || region.state || assets.length || view.k !== 1 || view.dx || view.dy) {
       return Promise.resolve(null);
     }
     var size = ui.canvas.value.split('x').map(Number);
     var pad = Math.round(size[0] * 0.03);
     var key = geometryKey('all', size[0], pad, size[1] - pad);
-    return new Promise(function (resolve) {
-      var worker;
-      var timer = setTimeout(function () { finish(null); }, 5000);
-      function finish(result) {
-        clearTimeout(timer);
-        if (worker) worker.terminate();
+    return window.projectBoundaries(topo, 'districts', [[pad, pad], [size[0] - pad, size[1] - pad]])
+      .then(function (result) {
         if (result) result.key = key;
-        resolve(result);
-      }
-      try {
-        worker = new Worker(ASSETS + 'js/maps-worker.js?v=' + (root.dataset.worker || ''));
-        worker.onmessage = function (e) { finish(e.data); };
-        worker.onerror = worker.onmessageerror = function () { finish(null); };
-        worker.postMessage({ topo: topo, extent: [[pad, pad], [size[0] - pad, size[1] - pad]] });
-      } catch (err) { finish(null); }
-    });
+        return result;
+      });
   }
 
   var loadsInFlight = 0;
