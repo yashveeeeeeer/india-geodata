@@ -155,3 +155,21 @@ infrastructure-airport-traffic:
     - Passenger revisions
   related:
   - transport-airports
+economy-agricultural-regions:
+  aliases:
+  - farming zones
+  - agroecological
+  - agroclimatic
+  - NBSS
+  advice: Select one classification before adding district shares. Check coverage for districts near the coast or a border.
+  picks:
+  - - cleaned-agro-climatic.gpkg.zip
+    - Climatic zones
+  - - cleaned-agro-ecological.gpkg.zip
+    - Ecological regions
+  - - cleaned-district-region-shares.csv
+    - District shares
+  related:
+  - economy-district-crops
+  - env-imd-rainfall
+  - env-watershed-drought
