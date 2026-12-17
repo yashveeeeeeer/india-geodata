@@ -1,0 +1,110 @@
+{
+  "name": "economy-district-products",
+  "category": "economy",
+  "title": "One District One Product",
+  "level": "district and product",
+  "description": "1,243 district and product entries from the December 2025 list. The map links 1,220 entries to 751 districts and gives each district’s primary product and sector.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "31 December 2025, version 33"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "DPIIT product list and LGD reference boundaries",
+    "url": "https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf"
+  },
+  "terms_summary": "Products and sectors from DPIIT and Invest India. District boundaries from the Local Government Directory via Indian Open Maps. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Product list, version 33",
+      "url": "https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf",
+      "authority": "Department for Promotion of Industry and Internal Trade, Invest India"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "PDF"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-district-products-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-district-products.csv",
+      "format": "CSV",
+      "size_bytes": 92828,
+      "size": "91 KB",
+      "description": "Cleaned district products",
+      "storage": "release",
+      "release_tag": "india-district-products-2026-12",
+      "sha256": "93361bf297f7cbd2e9a0466d05fe4e3afd2ec2b29f44b03848d11af52b5f6d8a",
+      "derived": true,
+      "row_count": 1243
+    },
+    {
+      "filename": "cleaned-district-products.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 37732923,
+      "size": "36.0 MB",
+      "description": "Cleaned district products",
+      "storage": "release",
+      "release_tag": "india-district-products-2026-12",
+      "sha256": "a443e51dacad63d99185c01d3c7120e212c6c37257be54288b579a5ee32a926f",
+      "derived": true,
+      "row_count": 751
+    },
+    {
+      "filename": "cleaned-district-products.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 44572503,
+      "size": "42.5 MB",
+      "description": "Cleaned district products",
+      "storage": "release",
+      "release_tag": "india-district-products-2026-12",
+      "sha256": "ede58558509ee86c82699eab485ea4be839da38ebb98e0d2853209e3c605585e",
+      "derived": true,
+      "row_count": 751
+    },
+    {
+      "filename": "raw-odop-v33.pdf",
+      "format": "PDF",
+      "size_bytes": 851128,
+      "size": "831 KB",
+      "description": "Raw ODOP v33",
+      "storage": "release",
+      "release_tag": "india-district-products-2026-12",
+      "sha256": "bd6ada1d0e0bdb421ffd117a4145c785611ba641e4febcf2dbdd0505f0122a94",
+      "derived": false,
+      "source_url": "https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf",
+      "row_count": 1243
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-odop-v33.pdf",
+      "url": "https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf",
+      "sha256": "bd6ada1d0e0bdb421ffd117a4145c785611ba641e4febcf2dbdd0505f0122a94",
+      "size_bytes": 851128,
+      "retrieved_at": "2026-12-17T00:44:12.878379+00:00",
+      "row_count": 1243
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    }
+  ],
+  "build_script": "scripts/release_layers/products.py"
+}
