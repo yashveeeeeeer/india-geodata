@@ -4,6 +4,11 @@ name: Check LLM guide
 on:
   pull_request:
   merge_group:
+  # The local publisher triggers a push. A push made with GITHUB_TOKEN
+  # cannot start another workflow, so hosted publishers dispatch it explicitly.
+  push:
+    branches: ['aq-check/*']
+  workflow_dispatch:
 
 permissions:
   contents: read

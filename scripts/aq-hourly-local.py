@@ -10,7 +10,7 @@ that workflow, from such a computer:
   1. bring a dedicated clone up to date with origin/main
   2. fetch the current hour (scripts/fetch-aq-latest.py)
   3. fold the snapshot into today's Parquet in the aq-live release
-  4. commit the refreshed latest.json and push it
+  4. commit the refreshed latest.json, wait for guide coverage and push it
 
 It works in its own clone, never in a working copy someone is editing. The clone
 is partial and sparse (only scripts/ and the air-quality data), so it stays small
@@ -228,8 +228,12 @@ def commit_and_push(clone, dry_run):
         return
     run(["git", "commit", "--quiet", "-m", "Air quality: refresh the hourly feed"], cwd=clone)
     for attempt in range(1, 4):
-        if run(["git", "push", "--quiet", "origin", "HEAD:main"], cwd=clone, check=False).returncode == 0:
+        result = run([sys.executable, "scripts/aq_publish.py", "--once"], cwd=clone,
+                     check=False, timeout=480)
+        if result.returncode == 0:
             return
+        if result.returncode != 1:
+            raise RuntimeError("air quality publication check failed")
         log(f"push rejected, rebasing (attempt {attempt})")
         run(["git", "fetch", "--quiet", "origin", "main"], cwd=clone)
         if run(["git", "rebase", "--quiet", "origin/main"], cwd=clone, check=False).returncode != 0:

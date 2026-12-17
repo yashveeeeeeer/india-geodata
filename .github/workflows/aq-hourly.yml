@@ -38,6 +38,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # Dispatch the guide check for the candidate commit.
 
 concurrency:
   group: aq-hourly
@@ -136,6 +137,8 @@ jobs:
 
       - name: Commit the refreshed feed
         if: steps.fetch.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           git config user.name  "github-actions[bot]"
@@ -146,11 +149,4 @@ jobs:
             exit 0
           fi
           git commit -m "Air quality: refresh the hourly feed"
-          # main may have moved while this ran; rebase rather than fail the hour
-          for attempt in 1 2 3; do
-            if git push; then exit 0; fi
-            echo "push rejected, rebasing (attempt $attempt)"
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
-          done
-          echo "could not push after 3 attempts" >&2
-          exit 1
+          python scripts/aq_publish.py
