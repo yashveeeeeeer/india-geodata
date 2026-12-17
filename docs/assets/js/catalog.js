@@ -170,16 +170,19 @@
     }
   });
 
-  // Only paired releases use the raw- and cleaned- file naming convention.
+  // Older releases keep the original file name beside a cleaned- copy.
   cards.forEach(function (card) {
     var wrap = card.querySelector('.file-table-wrap');
     if (!wrap) return;
     var rows = Array.from(wrap.querySelectorAll('tbody tr'));
-    var versions = rows.map(function (row) {
-      return row.cells[0].textContent.trim().split('-', 1)[0];
+    var names = rows.map(function (row) { return row.cells[0].textContent.trim(); });
+    var files = new Set(names);
+    var versions = names.map(function (name) {
+      if (name.startsWith('cleaned-')) return 'cleaned';
+      if (name.startsWith('raw-') || files.has('cleaned-' + name)) return 'raw';
+      return 'other';
     });
     if (!versions.includes('raw') || !versions.includes('cleaned')) return;
-    if (versions.some(function (v) { return v !== 'raw' && v !== 'cleaned'; })) return;
 
     var chooser = document.createElement('fieldset');
     chooser.className = 'file-versions';
