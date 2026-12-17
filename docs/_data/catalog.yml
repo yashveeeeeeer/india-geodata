@@ -17159,3 +17159,159 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-irrigation-wells-2026-12/raw-irrigation-wells.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-irrigation-wells-2026-12
+- name: reference-monuments
+  title: Archaeological Monuments and Boundaries
+  description: 4,103 Bhuvan site points and 9,153 protected, prohibited and regulated
+    boundaries. A separate Wikidata register has 3,957 records with ASI identifiers,
+    including 2,894 mapped locations.
+  category: reference
+  level: monument and boundary
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms / CC0-1.0
+  storage: release
+  release_tag: india-monuments-2026-12
+  url: data/reference/monuments
+  sources:
+  - name: Bhuvan monuments and boundaries
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/cultural
+    authority: ISRO Bhuvan via Indian Open Maps
+  - name: ASI identifiers in Wikidata
+    url: https://bharatlas.com/view/asi_monuments
+    authority: Wikidata via bharatlas
+  - name: List of centrally protected monuments
+    url: https://asi.nic.in/admin/whatsnew/download/719
+    authority: Archaeological Survey of India
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Bhuvan layers via Indian Open Maps retain their source terms. Wikidata
+    records via bharatlas are CC0. Boundary checks use LGD, Indian Open Maps, Survey
+    of India and DataMeet.
+  coverage:
+    spatial: India
+    temporal: Source files retrieved December 2026. Individual survey dates vary or
+      are unspecified.
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-bhuvan-boundaries.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 14.8 MB
+    storage: release
+    description: Cleaned Bhuvan boundaries
+    size_bytes: 15532155
+    sha256: f40186fb09cd9e1481e45a5b1b6132a1496c06714718d902c0f3335fea6cf06b
+    row_count: 9153
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/cleaned-bhuvan-boundaries.gpkg.zip
+  - name: cleaned-bhuvan-boundaries.parquet
+    format: GeoParquet
+    size: 17.1 MB
+    storage: release
+    description: Cleaned Bhuvan boundaries
+    size_bytes: 17973106
+    sha256: c4049f74bd309a82da141e21db46444d9db9fce0c21385741e227cf73d2fa70e
+    row_count: 9153
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/cleaned-bhuvan-boundaries.parquet
+  - name: cleaned-bhuvan-index.csv
+    format: CSV
+    size: 3.1 MB
+    storage: release
+    description: Cleaned Bhuvan index
+    size_bytes: 3221393
+    sha256: ad229fc11b0e8f37bf855ec985db67369efa64725cc38d3cc60814bf185f3177
+    row_count: 14289
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/cleaned-bhuvan-index.csv
+  - name: cleaned-bhuvan-sites.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 326 KB
+    storage: release
+    description: Cleaned Bhuvan sites
+    size_bytes: 333321
+    sha256: fe33597b3f77907e1a8b499597840375cecc180c8e63df28f29296507f236b8d
+    row_count: 4103
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/cleaned-bhuvan-sites.gpkg.zip
+  - name: cleaned-bhuvan-sites.parquet
+    format: GeoParquet
+    size: 228 KB
+    storage: release
+    description: Cleaned Bhuvan sites
+    size_bytes: 233372
+    sha256: 7e3d489f58939077694d1b3cb53b0ffc550a3a0ab119bcaba903992169ab4515
+    row_count: 4103
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/cleaned-bhuvan-sites.parquet
+  - name: cleaned-monument-locations.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 200 KB
+    storage: release
+    description: Cleaned monument locations
+    size_bytes: 205304
+    sha256: 460e54a3f78a570bfb52f3c2f9697abd8eff48e0db8a07433039e64d719c2567
+    row_count: 2894
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/cleaned-monument-locations.gpkg.zip
+  - name: cleaned-monument-locations.parquet
+    format: GeoParquet
+    size: 139 KB
+    storage: release
+    description: Cleaned monument locations
+    size_bytes: 142549
+    sha256: 184be6587c9dbd6a072eca58e691f1facda644a2bf0d949f6847ec6c983d4606
+    row_count: 2894
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/cleaned-monument-locations.parquet
+  - name: cleaned-monument-register.csv
+    format: CSV
+    size: 476 KB
+    storage: release
+    description: Cleaned monument register
+    size_bytes: 487533
+    sha256: 64d8dfddf8184e7df8add7dcd1e03f581444e0ac99ed511f8eaa5c168942c3ca
+    row_count: 3957
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/cleaned-monument-register.csv
+  - name: raw-bhuvan-boundaries.parquet
+    format: GeoParquet
+    size: 16.7 MB
+    storage: release
+    description: Raw Bhuvan boundaries
+    size_bytes: 17459552
+    sha256: 58d8f0e89365220486e8db63e80d7b5ad59e027117dcd828bcd8cf527e27c5e7
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/cultural/Bhuvan_ASI_Boundaries.parquet
+    row_count: 10006
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/raw-bhuvan-boundaries.parquet
+  - name: raw-bhuvan-sites.parquet
+    format: GeoParquet
+    size: 354 KB
+    storage: release
+    description: Raw Bhuvan sites
+    size_bytes: 362674
+    sha256: 2aa1ea441ffdb2beea9b096d72f29f5c2fcfcd3359dba048c49478ef0fad5c0d
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/cultural/Bhuvan_ASI_Monuments.parquet
+    row_count: 4283
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/raw-bhuvan-sites.parquet
+  - name: raw-monuments.parquet
+    format: GeoParquet
+    size: 197 KB
+    storage: release
+    description: Raw monuments
+    size_bytes: 201905
+    sha256: 6f476d5086ea058df1edc371b99905952514f1a14a3187c811a7973194fea179
+    source_url: https://data.bharatlas.com/boundaries/designations/asi_monuments.06d7f24e.parquet
+    row_count: 3957
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/raw-monuments.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-monuments-2026-12
