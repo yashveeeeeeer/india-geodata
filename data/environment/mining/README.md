@@ -54,3 +54,5 @@ The script downloads the two upstream files when missing, checks their reviewed 
 Maus, Victor; da Silva, Dieison M; Gutschlhofer, Jakob; da Rosa, Robson; Giljum, Stefan; Gass, Sidnei L B; Luckeneder, Sebastian; Lieber, Mirko; McCallum, Ian (2022): *Global-scale mining polygons (Version 2)* [dataset]. PANGAEA. https://doi.org/10.1594/PANGAEA.942325.
 
 The source and this India selection are distributed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). Credit the authors, link the source and license, identify your changes, and apply the same license to adaptations. Changes here: country selection and GeoJSON/GeoPackage packaging with original numeric IDs retained. No source-author endorsement is implied. The repository's general license does not replace these dataset terms.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-mining-footprints/)

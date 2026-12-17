@@ -51,3 +51,5 @@ This classification map has no density field. For modelled density by coordinate
 ## License
 
 FAO Open Access -- attribution required. Source: Land and Water Development Division, FAO, Rome.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-soil/)

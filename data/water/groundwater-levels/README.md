@@ -52,3 +52,5 @@ python scripts/release_layers/groundwater.py source output
 India-WRIS station summaries via bharatlas follow the source terms. Atal Bhujal data from data.gov.in via bharatlas, GODL-India. Boundaries from LGD, Indian Open Maps, Survey of India and DataMeet.
 
 [Reuse terms](https://cwc.gov.in/sites/default/files/hddp2013.pdf)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/water-groundwater-levels/)

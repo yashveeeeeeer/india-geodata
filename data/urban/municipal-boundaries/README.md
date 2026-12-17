@@ -62,3 +62,5 @@ File availability varies by city.
 
 The catalogue lists **CC BY 4.0**. Check the source notes in each city folder
 for its terms. [Ahmedabad](ahmedabad/Readme.md) specifies CC BY-SA 2.5 India.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-municipal/)

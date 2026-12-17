@@ -53,3 +53,5 @@ gh release download environment/coastal --repo yashveeeeeeer/india-geodata --pat
 ## License
 
 **CC0** (Public Domain)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-coastal/)

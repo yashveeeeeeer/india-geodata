@@ -42,3 +42,5 @@ SHRUG data can be linked to india-geodata datasets using Census 2011 district co
 ## Citation
 
 > Asher, Sam, Tobias Lunt, Ryu Matsuura, and Paul Novosad. "Development Research at High Geographic Resolution: An Analysis of Night Lights, Firms, and Poverty in India using the SHRUG Open Data Platform." World Bank Economic Review, 2021.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/shrug/)

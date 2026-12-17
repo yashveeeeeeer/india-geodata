@@ -45,3 +45,5 @@ python scripts/release_layers/taps.py source output
 The raw files retain the original source terms. Credit DataMeet, Indian Open Maps and the original government agencies for the source layers.
 
 [Reuse terms](https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/water-village-taps/)

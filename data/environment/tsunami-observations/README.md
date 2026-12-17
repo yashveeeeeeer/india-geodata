@@ -25,3 +25,5 @@ python scripts/build-tsunami-india.py source out
 ```
 
 The script checks page counts, unique IDs, dates, validity codes, earthquake IDs, coordinate ranges and record counts. The two GIS files were reopened and checked against the observation IDs and coordinates in the CSV.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-tsunami-observations/)

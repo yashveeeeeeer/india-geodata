@@ -443,6 +443,7 @@ main { flex: 1; }
   font-size: 0.84rem;
 }
 .site-footer a { color: var(--color-accent); }
+.site-footer p a:not(.chai-link), #groupedDownloads p a { text-decoration: underline; text-underline-offset: 3px; }
 .site-footer a:hover { color: #fff; }
 
 /* Optional UPI support */

@@ -25,3 +25,5 @@ Point locations of power plants across India.
 ## License
 
 See source repository for licensing details.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/energy-power-plants/)

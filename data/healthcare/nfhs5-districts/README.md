@@ -31,3 +31,5 @@ Verified 707 distinct fact sheets across 36 states and union territories. Checke
 Derived table by India Geodata, CC BY 4.0. Cite the Ministry of Health and Family Welfare and IIPS for the provisional NFHS-5 fact sheets.
 
 [Reuse terms](https://creativecommons.org/licenses/by/4.0/)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/health-nfhs5-districts/)

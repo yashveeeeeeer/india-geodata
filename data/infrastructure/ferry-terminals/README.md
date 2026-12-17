@@ -15,3 +15,5 @@ python scripts/build-ferry-terminals.py source out
 ```
 
 The two groups account for all 772 original features. Both GIS formats passed geometry and record-count checks.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-ferry-terminals/)

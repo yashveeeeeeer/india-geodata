@@ -38,3 +38,5 @@ See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
 [Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v5/in-rolls-electoral-gis.zip) (116.8 MB). 3,491 of 3,491 territorial contests mapped. 1 non-territorial Sangha result included separately. Community boundaries are approximate.
 
 See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-inrolls/)

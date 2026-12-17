@@ -53,3 +53,5 @@ WGS 84 (EPSG:4326)
 ## License
 
 CC0 (Public Domain)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-blocks/)

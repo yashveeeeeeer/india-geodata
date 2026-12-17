@@ -27,3 +27,5 @@ Choose one version per state. The following copies correct invalid rings in the 
 | Tamil Nadu | 4 | 1 | [TopoJSON](tamilnadu.topo.json) | [TopoJSON](cleaned-tamilnadu.topo.json) |
 
 All 28 divisions are valid in the five checked files. The same pairs of divisions share a boundary before and after the repair. These copies retain DataMeet attribution under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [changes, area diagnostics and rebuild instructions](../division-checks/).
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-divisions/)

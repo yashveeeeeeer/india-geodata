@@ -19,3 +19,5 @@ python scripts/build-displacement-updates.py source out
 ```
 
 The two reporting roles account for all 948 unique report IDs. The event index preserves 546 event IDs and separates report counts from displacement figures.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/population-displacement/)

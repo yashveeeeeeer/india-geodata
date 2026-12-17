@@ -24,3 +24,5 @@ python scripts/build-trace-india.py source out
 ```
 
 The script pins the source hashes, compares all source-year identifiers and locations across pollutants, checks reporting periods and reconciles matched totals by pollutant. The release checks also compared every GIS value and both observation tables to the original series.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-emission-sources/)

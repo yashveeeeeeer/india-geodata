@@ -16,3 +16,5 @@ Whole intersecting glaciers are retained, including portions across borders. Geo
 Original investigators and regional references: https://rgidata.org/user_guide/appendix/contributors.html and https://rgidata.org/user_guide/05_description_by_region.html.
 
 Downloads: https://yashveeeeeeer.github.io/india-geodata/earth-science/#water-glaciers
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/water-glaciers/)

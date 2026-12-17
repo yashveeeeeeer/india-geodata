@@ -19,3 +19,5 @@ python scripts/build-tree-cover-loss.py source out
 ```
 
 The annual table includes 25 years for each of 640 district codes. Cumulative loss stays within baseline area. Both original masks for Lakshadweep were checked separately.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-tree-cover-loss/)

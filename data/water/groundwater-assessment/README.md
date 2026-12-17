@@ -29,3 +29,5 @@ All district rows balance and all 36 state and territory totals reconcile. The n
 Derived tables by India Geodata, CC BY 4.0. Cite the Central Ground Water Board for the 2025 assessment.
 
 [Reuse terms](https://creativecommons.org/licenses/by/4.0/)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/water-groundwater-assessment/)

@@ -22,3 +22,5 @@ Install `requirements-constituency-data.txt`. Decompress the source JSON. Keep t
 ```sh
 python scripts/build-significant-quakes.py hazel-india.json usgs-india-earthquakes-2026-11-29.csv.gz output
 ```
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-earthquake-impacts/)

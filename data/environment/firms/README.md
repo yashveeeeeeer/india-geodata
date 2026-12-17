@@ -31,3 +31,5 @@ python scripts/build-firms-india.py source work out
 ```
 
 The builder validates years, satellites, timestamps, confidence classes and coordinates. It counts only unique polygon matches as assigned. We checked the archive members against the source bytes, reconciled all monthly groups against the annual points and verified district assignments for the December extract and a sample from every year.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-firms/)

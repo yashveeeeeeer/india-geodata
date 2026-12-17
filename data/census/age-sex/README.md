@@ -19,3 +19,5 @@ python scripts/build-worldpop-age.py source out
 ```
 
 An independent point-in-polygon check reproduced all 38,400 district, age and sex estimates to the published precision. The GeoPackage matches the district CSV.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/population-age-sex/)

@@ -50,3 +50,5 @@ python scripts/release_layers/urban_rail.py source output
 © OpenStreetMap contributors, ODbL 1.0. Metro and RRTS extracts via bharatlas. Station name from Wikidata. Boundary checks use LGD, Indian Open Maps, Survey of India and DataMeet.
 
 [Reuse terms](https://www.openstreetmap.org/copyright)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/infrastructure-urban-rail/)

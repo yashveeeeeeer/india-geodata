@@ -17,3 +17,5 @@ python scripts/build-commuting-zones.py source out
 ```
 
 All 164 zone IDs are unique. The 1,733 intersections cover parts of all 640 districts. No district’s area shares exceed 100% in total before rounding.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-commuting-zones/)

@@ -33,3 +33,5 @@ gh release download infra/national-highways --repo yashveeeeeeer/india-geodata
 ## License
 
 **CC0 1.0** (Public Domain) for GatiShakti data. See individual files for details.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-national-highways/)

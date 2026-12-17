@@ -47,3 +47,5 @@ Every CSV cell was read back with the original column types and compared with th
 [Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/sage-electoral-gis.zip) (113.3 MB). 658,615 of 1,020,235 stations have locations. Vote-quality flags are included; leading candidates are not constituency winners.
 
 See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-sage/)

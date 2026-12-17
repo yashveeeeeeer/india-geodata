@@ -33,3 +33,5 @@ Point and polygon features with properties including facility name, type (school
 ## License
 
 [Open Database License (ODbL)](https://opendatacommons.org/licenses/odbl/) -- © OpenStreetMap contributors.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/education-facilities/)

@@ -31,3 +31,5 @@ gh release download remote-sensing/population-density --repo yashveeeeeeer/india
 ## License
 
 [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/population-density/)

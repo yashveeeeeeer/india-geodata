@@ -22,3 +22,5 @@ python scripts/build-wri-india.py globalpowerplantdatabasev130.zip output
 ```
 
 The builder checks the original archive hash and reopens every output. The release manifest records checksums for each format.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/energy-wri-plants/)

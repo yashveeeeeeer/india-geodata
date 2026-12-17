@@ -29,3 +29,5 @@ Matched 297 distinct source hashes and 15 locations. Removed 174 repeated rows w
 Survey summaries by India Geodata, CC BY 4.0. Original sensor files remain with Water-to-Cloud, University of Chicago Trust.
 
 [Reuse terms](https://creativecommons.org/licenses/by/4.0/)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/water-river-surveys/)

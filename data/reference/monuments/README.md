@@ -57,3 +57,5 @@ python scripts/release_layers/monuments.py source output
 Bhuvan layers via Indian Open Maps retain their source terms. Wikidata records via bharatlas are CC0. Boundary checks use LGD, Indian Open Maps, Survey of India and DataMeet.
 
 [Reuse terms](https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/reference-monuments/)

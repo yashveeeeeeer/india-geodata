@@ -37,3 +37,5 @@ See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
 See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).
 
 [Download all election contests as CSV](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-29-v7/tcpd-election-results.csv) (12.4 MB). Includes all 64,649 contests, with result and geometry statuses.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-tcpd/)

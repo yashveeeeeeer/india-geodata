@@ -79,3 +79,5 @@ The current upstream GeoJSONL archive was downloaded and its SHA-256 matches the
 **CC0** (Public Domain)
 
 For Bharatmaps RFA, this is the [upstream maintainer's CC0 statement](https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md), which relinquishes the maintainer's rights and requests attribution to the DataMeet community and original government sources. Retain attribution to FSI, Bharatmaps/NIC, DataMeet and the upstream mirror. It does not independently establish the government service's redistribution terms; public download access and research use are separate from that question.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-forests/)
