@@ -4,6 +4,7 @@ import importlib.util
 import json
 from pathlib import Path
 import subprocess
+import tempfile
 import unittest
 from unittest.mock import patch
 import zipfile
@@ -47,8 +48,39 @@ class CatalogueTests(unittest.TestCase):
                 item = generator.process_metadata_file(str(path), str(ROOT))
                 self.assertTrue(item['files'])
                 for file in item['files']:
-                    size = file['size_bytes'] if file['storage'] == 'release' else (path.parent/file['name']).stat().st_size
+                    if file['storage'] == 'release':
+                        size = file['size_bytes']
+                    else:
+                        key = (path.parent/file['name']).relative_to(ROOT).as_posix()
+                        size = int(subprocess.check_output(['git', 'cat-file', '-s', ':' + key], cwd=ROOT))
                     self.assertEqual(file['size'], generator.human_size(size))
+
+    def test_public_size_uses_git_bytes(self):
+        spec = importlib.util.spec_from_file_location("catalog", ROOT / "scripts/generate-catalog.py")
+        generator = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(generator)
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            subprocess.run(["git", "init", "-q"], cwd=repo, check=True)
+            folder = repo / "test layer"
+            folder.mkdir()
+            (repo / ".gitattributes").write_bytes(b"*.csv text eol=crlf\n*.bin -text\n")
+            path = folder / "two words.csv"
+            path.write_bytes(b"a\r\nb\r\n")
+            (folder / "reference.bin").write_bytes(b"a\r\nb\r\n")
+            subprocess.run(["git", "add", "."], cwd=repo, check=True)
+
+            def labels():
+                files = generator.scan_directory_files(folder, "data/test")
+                return {file["name"]: file["size"] for file in files}
+
+            self.assertEqual(labels(), {"two words.csv": "4 B", "reference.bin": "6 B"})
+            meta = {"files": [{"filename": path.name, "storage": "repo"}]}
+            self.assertEqual(generator.build_file_list(meta, folder, "data/test")[0]["size"], "4 B")
+            path.write_bytes(b"new values\n")
+            (folder / "new.csv").write_bytes(b"data\n")
+            self.assertEqual(labels()["two words.csv"], "11 B")
+            self.assertEqual(labels()["new.csv"], "5 B")
 
     def test_shapefile_components(self):
         spec = importlib.util.spec_from_file_location('catalog', ROOT/'scripts/generate-catalog.py')
