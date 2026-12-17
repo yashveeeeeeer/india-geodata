@@ -18,3 +18,10 @@ test('authored website copy and dataset metadata use the publishing punctuation 
   }
   assert.deepEqual(bad, [], 'Use a space, two hyphens and a space in authored copy');
 });
+
+test('a layout that measures visits also discloses analytics in its footer', () => {
+  const layout = fs.readFileSync(path.join(root, 'docs/_layouts/default.html'), 'utf8');
+  if (!layout.includes('data-cf-beacon=')) return;
+  const footer = layout.match(/<footer\b[^>]*>([\s\S]*?)<\/footer>/);
+  assert.ok(footer && footer[1].includes('Cloudflare Web Analytics'), 'Missing analytics notice');
+});
