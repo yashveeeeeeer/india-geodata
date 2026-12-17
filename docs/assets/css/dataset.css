@@ -1,0 +1,39 @@
+.dataset-page { overflow-wrap: anywhere; color: var(--color-text); }
+.dataset-page h1 { font-size: clamp(1.6rem, 4vw, 1.95rem); letter-spacing: -.025em; line-height: 1.25; margin: 18px 0 12px; }
+.dataset-page h2 { font-size: 1.35rem; margin: 24px 0 10px; scroll-margin-top: 120px; }
+.dataset-page h3 { margin-top: 15px; }
+.dataset-page p, .dataset-page ul, .dataset-page .dataset-download-links { margin: 10px 0; }
+.dataset-page a:not(.btn) { text-decoration: underline; text-underline-offset: 3px; }
+.dataset-page ul { padding-left: 22px; list-style: disc; }
+.dataset-page li { margin: 6px 0; }
+.dataset-page details { margin: 6px 0; }
+.dataset-page summary { cursor: pointer; color: var(--color-link); }
+.dataset-page pre { overflow: auto; font-size: 14px; padding: 16px; background: var(--color-code-bg); color: white; }
+.dataset-page pre code { background: none; color: inherit; padding: 0; }
+.dataset-page blockquote { padding: 12px 16px; border-left: 3px solid var(--color-primary-light); background: var(--color-bg-light); }
+.dataset-page small { display: block; color: #475569; font-size: 13px; }
+.dataset-page .file-table-wrap { max-height: 65vh; }
+.dataset-page .file-table td { vertical-align: top; overflow-wrap: anywhere; }
+.dataset-page .file-table td:first-child { width: 60%; }
+.dataset-page .file-table td:last-child { white-space: nowrap; }
+.dataset-page .file-table details { font-size: 13px; }
+.dataset-page :focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+.record-facts { display: grid; grid-template-columns: 155px minmax(0,1fr); gap: 8px 18px; margin: 18px 0; padding: 16px 0; border-block: 1px solid var(--color-border); }
+.record-facts dt { font-weight: 600; }
+@media (max-width: 640px) {
+  .dataset-page.container { padding: 16px; }
+  .record-facts { display: block; }
+  .record-facts dd + dt { margin-top: 8px; }
+  .dataset-page .file-table thead { position: absolute; height: 1px; width: 1px; clip-path: inset(50%); overflow: hidden; }
+  .dataset-page .file-table, .dataset-page tbody { display: block; }
+  .dataset-page .file-table tr { display: grid; grid-template-columns: minmax(0,1fr) auto auto; align-items: center; border-bottom: 1px solid var(--color-border); padding: 8px; }
+  .dataset-page .file-table td:first-child { grid-column: 1 / -1; width: auto; }
+}
+
+.district-controls select { display: block; font: inherit; font-size: 16px; width: 100%; max-width: 420px; padding: 8px; color: inherit; background: white; border: 1px solid #8290a3; border-radius: 4px; }
+.district-controls svg { display: block; width: 100%; max-width: 500px; margin: 8px auto; }
+.district-controls path { fill: #dce9f2; stroke: var(--color-primary); stroke-width: .6; cursor: pointer; }
+.district-controls path:hover { fill: #a3bfd8; }
+.district-controls path[data-code="0"] { fill: #b3b3b3; cursor: default; }
+.district-controls path.selected { fill: var(--color-accent); stroke-width: 1.6; }
+#district-preview output { display: block; font-weight: 600; margin: 12px 0; }

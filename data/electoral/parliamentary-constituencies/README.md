@@ -1,5 +1,7 @@
 # Parliamentary constituency boundaries
 
+[Compare editions, download files and cite this dataset](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-pc/)
+
 [Choose version and format](https://yashveeeeeeer.github.io/india-geodata/electoral/#datameet-pc).
 
 | Edition | File contents | Terms |

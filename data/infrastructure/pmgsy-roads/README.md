@@ -1,5 +1,7 @@
 # PMGSY Roads (Enhanced Formats)
 
+[Compare editions, download files and cite this dataset](https://yashveeeeeeer.github.io/india-geodata/downloads/pmgsy-roads/)
+
 PMGSY/GeoSadak rural road network in modern geospatial formats. This complements the existing shapefile-based `rural-roads/` dataset with Parquet, PMTiles, and GeoJSONL versions, plus road proposals by phase and bridge data.
 
 All files are distributed via GitHub Releases.

@@ -1,7 +1,7 @@
 ---
 layout: default
-title: "Download India's Open Geospatial Data"
-description: "Browse and download geospatial datasets and election results for India -- administrative boundaries, electoral maps, census data, forest cover, soil classification, flood inventory, flood atlas, seismic zones, DEM, land cover, NDVI, rainfall, rivers, lakes, watersheds, irrigation, wetlands, urban/Microsoft/Google building footprints, nighttime lights, roads, railways, airports, healthcare, education, population density, and more. Free Parquet, GeoJSON, Shapefile, PMTiles, and GeoTIFF formats."
+title: Open GIS Data for India
+description: "Download Indian district, village, PIN code and electoral boundaries. Compare sources, years and formats before choosing a file for QGIS, Python or R."
 ---
 
 {% assign cats = site.data.subjects | map: "id" %}
@@ -10,10 +10,12 @@ description: "Browse and download geospatial datasets and election results for I
 <section class="hero">
   <div class="hero-inner">
     <h1>Geospatial data for India</h1>
+    <p>Find open GIS data by place or topic. Compare editions, sources and reuse terms before downloading.</p>
   </div>
 </section>
 
 <section class="catalog-section">
+  <div class="catalog-controls">
   <label class="category-select" for="categorySelect">Jump to a category
     <select id="categorySelect" aria-controls="datasetList">
       <option value="">Choose a category</option>
@@ -23,8 +25,14 @@ description: "Browse and download geospatial datasets and election results for I
       {% endfor %}
     </select>
   </label>
-
+  <label class="category-select" id="searchLabel" hidden>Search datasets
+    <input id="catalogSearch" type="search" autocomplete="off" aria-controls="datasetList" placeholder="Districts, tehsils, PIN codes…">
+  </label>
+  </div>
+  <p class="catalog-shortcuts">{% assign popular = "admin-districts,admin-states,admin-villages,postal-pincodes,electoral-ac,nightlights-boundaries" | split: "," %}{% assign labels = "Districts,States,Villages,PIN codes,Assembly constituencies,Nightlights" | split: "," %}{% for key in popular %}<a href="{{ site.data.discovery.entries[key].route | relative_url }}">{{ labels[forloop.index0] }}</a>{% endfor %}</p>
+  <p class="catalog-note" id="searchStatus" role="status" hidden></p>
   {% capture open_help %}<p class="file-help"><strong>Opening these files:</strong> <code>.parquet</code> files need no unzipping, but QGIS needs a GDAL build with Parquet support. If your installation cannot open them, use the GeoJSONL download instead. A <code>.7z</code> file has to be unzipped first: use 7-Zip on Windows, Keka or The Unarchiver on Mac (the built-in Archive Utility may not open it), or <code>7z x</code> on Linux. A download split into parts (<code>.7z.001</code>, <code>.7z.002</code>, ...) needs every part in one folder; open the <code>.001</code> file. Inside is a <code>.geojsonl</code> file with one shape per line; drag it into QGIS to open it. Files over 1 GB can take a few minutes to open in QGIS; the Parquet file is faster where it works.</p>{% endcapture %}
+  <template id="openingHelp">{{ open_help }}</template>
   <div id="datasetList">
     {% for cat in cats %}
       {% assign cat_items = site.data.catalog | where: "category", cat %}
@@ -39,12 +47,13 @@ description: "Browse and download geospatial datasets and election results for I
         {% endif %}
 
         {% for item in cat_items %}
-        <div class="dataset-card" id="{{ item.name }}" data-category="{{ item.category }}">
+        {% assign entry = site.data.discovery.entries[item.name] %}
+        <div class="dataset-card" id="{{ item.name }}" data-category="{{ item.category }}" data-aliases="{{ entry.aliases | join: ' ' | escape }}">
 
           <div class="dataset-header">
             <div>
-              <h3 class="dataset-title">{{ item.title }}</h3>
-              <p class="dataset-desc">{{ item.description }}</p>
+              <h3 class="dataset-title"><a href="{{ entry.route | relative_url }}">{{ item.title | escape }}</a></h3>
+              <p class="dataset-desc">{{ item.description | escape }}</p>
               <dl class="dataset-meta">
                 {% if item.coverage.temporal %}<div><dt>Reference period</dt><dd>{{ item.coverage.temporal | escape }}</dd></div>{% endif %}
                 {% if item.last_updated %}<div><dt>Record updated</dt><dd><time datetime="{{ item.last_updated | escape }}">{{ item.last_updated | date: "%d %b %Y" }}</time></dd></div>{% endif %}
@@ -63,6 +72,7 @@ description: "Browse and download geospatial datasets and election results for I
             <button class="btn expand-card-btn" type="button" aria-label="Downloads for {{ item.title | escape }}" aria-expanded="false" aria-controls="files-{{ item.name }}"><span class="download-label">Downloads</span><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
           </div>
 
+          {% if item.guide_url and item.guide_url != entry.route %}<a class="catalog-guide" href="{{ item.guide_url | relative_url }}">{{ item.guide_label | default: "Choose an edition" | escape }}</a>{% endif %}
           <details class="dataset-sources">
             <summary>Sources and terms<span class="sr-only"> for {{ item.title | escape }}</span></summary>
             <p class="catalog-note">Reference periods describe the data. Record updates describe the catalogue entry. Unverified source dates are marked explicitly.</p>
@@ -79,6 +89,7 @@ description: "Browse and download geospatial datasets and election results for I
           <div class="dataset-files" id="files-{{ item.name }}" hidden>
             <template>
             <div class="dataset-download-links">
+              {% unless item.guide_url %}<a href="{{ entry.route | relative_url }}#dataset-files">Dataset details</a>{% endunless %}
               {% if item.storage == "external" %}
                 <a href="{{ item.external_url }}" class="btn btn-download" target="_blank" rel="noopener">Download portal</a>
                 {% if item.external_docs %}<a href="{{ item.external_docs }}" target="_blank" rel="noopener">Documentation</a>{% endif %}
@@ -110,28 +121,18 @@ description: "Browse and download geospatial datasets and election results for I
             {% elsif item.files.size > 0 %}
             {% if item.formats contains "shapefile" %}<p class="file-help">Shapefiles need matching .shp, .shx and .dbf files, plus .prj for the coordinate system. Keep all components together; use a complete ZIP when available.</p>{% endif %}
             {% if item.name == "postal-pincodes" %}<p class="file-help">For the original DataMeet layer, save <code>india_pincodes.shp.z01</code> through <code>.z05</code> beside <code>india_pincodes.shp.zip</code> before extracting it. Extract the matching component ZIPs into the same folder. The separate <code>DataMeet_Pincodes.shp.zip</code> contains the full layer with adjusted northern boundaries.</p>{% endif %}
-            <div class="file-table-wrap">
+            <div class="file-table-wrap" data-file-list>
             <table class="file-table">
               <thead>
                 <tr><th>File</th><th>Format</th><th>Size</th><th></th></tr>
               </thead>
-              <tbody>
-                {% for file in item.files %}
-                {% if item.name == "urban-overture-places" and file.name != "places-counts.csv" and file.name != "places-pmtiles.zip" %}{% continue %}{% endif %}
-                <tr>
-                  <td>{{ file.name }}</td>
-                  <td><span class="tag tag-{{ file.format | replace: '.', '' }}">{% if file.format == "shapefile" %}Shapefile component{% elsif file.format == "zip-part" %}ZIP part{% else %}{{ file.format }}{% endif %}</span></td>
-                  <td>{{ file.size }}</td>
-                  <td>{% if file.download_url %}<a href="{{ file.download_url }}" class="btn-file-dl">Download</a>{% endif %}</td>
-                </tr>
-                {% endfor %}
-              </tbody>
+              <tbody></tbody>
             </table>
             </div>
             {% if item.release_url and item.dataset_kind != "versioned-polygons" and item.dataset_kind != "versioned-geodata" %}
             <p class="release-link"><a href="{{ item.release_url }}" target="_blank" rel="noopener">View all files on GitHub Releases &rarr;</a></p>
             {% endif %}
-            {% if item.formats contains "geojsonl.7z" %}{{ open_help }}{% endif %}
+            {% if item.formats contains "geojsonl.7z" %}<div data-opening-help></div>{% endif %}
             {% else %}
               {% if item.release_url %}
               <div class="release-download-box">
@@ -140,7 +141,7 @@ description: "Browse and download geospatial datasets and election results for I
                   <a href="{{ item.release_url }}" class="btn btn-download" target="_blank" rel="noopener">Go to Release Page</a>
                 </div>
                 <p class="release-hint">The release page lists every file for this dataset.</p>
-                {% if item.formats contains "geojsonl.7z" %}{{ open_help }}{% endif %}
+                {% if item.formats contains "geojsonl.7z" %}<div data-opening-help></div>{% endif %}
               </div>
               {% else %}
               <div class="release-download-box">
@@ -162,44 +163,4 @@ description: "Browse and download geospatial datasets and election results for I
   </div>
 </section>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "DataCatalog",
-  "name": "India Geodata",
-  "description": "India's geospatial data and geographically linked datasets, including electoral boundaries, candidate votes and polling-station locations, with source credits and reuse terms.",
-  "url": "https://yashveeeeeeer.github.io/india-geodata/",
-  "creator": {
-    "@type": "Person",
-    "name": "Yashveer Singh",
-    "url": "https://github.com/yashveeeeeeer",
-    "sameAs": [
-      "https://x.com/yashv_r",
-      "https://www.linkedin.com/in/yashveersinghh/"
-    ]
-  },
-  "license": "https://creativecommons.org/licenses/by/4.0/",
-  "keywords": ["India", "GIS", "geospatial", "boundaries", "shapefile", "GeoJSON", "Parquet", "PMTiles", "open data", "administrative boundaries", "census", "districts", "nightlights", "electoral map", "forest cover"],
-  "dataset": [
-    {% for item in site.data.catalog %}
-    {% assign downloads = item.files | where_exp: "file", "file.download_url" %}
-    {
-      "@type": "Dataset",
-      "url": {{ '/' | absolute_url | append: '#' | append: item.name | jsonify }},
-      "name": {{ item.title | jsonify }},
-      "description": {{ item.description | jsonify }},
-      {% if item.license_url %}"license": {{ item.license_url | jsonify }},{% endif %}
-      "spatialCoverage": {
-        "@type": "Place",
-        "name": "India"
-      }{% if downloads.size > 0 %},
-      "distribution": [
-        {% for file in downloads -%}
-        {"@type": "DataDownload", "contentUrl": {{ file.download_url | replace: ' ', '%20' | jsonify }}, "encodingFormat": {{ file.format | jsonify }}}{% unless forloop.last %},{% endunless %}
-        {% endfor -%}
-      ]{% endif %}
-    }{% unless forloop.last %},{% endunless %}
-    {% endfor %}
-  ]
-}
-</script>
+<script type="application/ld+json">{{ site.data.discovery.catalog }}</script>

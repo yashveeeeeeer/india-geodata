@@ -1,0 +1,107 @@
+admin-districts:
+  title: India district boundaries for Census 2001 and 2011
+  aliases: [district shapefile, district map, zila, jila]
+  advice: Match the Census year to your table. Use the checked 2011 ZIP for new analysis. Keep the original when reproducing an earlier result. District names repeat.
+  related: [census-2011, admin-subdistricts, census-historical, nightlights-boundaries]
+  picks:
+    - [cleaned-districts-census-2011.zip, Cleaned 2011 Shapefile]
+    - [districts-census-2011.zip, Original 2011 Shapefile]
+admin-states:
+  title: State and union territory boundaries of India
+  aliases: [state shapefile, UT boundaries]
+  advice: Choose the same publisher as your table. The Survey of India file includes four disputed areas. Treat its 40 features as geometry records. Ring repairs preserve the source overlaps.
+  related: [admin-country, admin-districts, census-historical]
+  picks:
+    - [cleaned-LGD_States.parquet, Checked LGD polygons]
+    - [cleaned-SOI_States.parquet, Checked SOI polygons]
+admin-villages:
+  title: Village boundaries in India
+  aliases: [village polygons, village map, gram, gaon]
+  advice: Use the checked polygons for area joins. Exclude rows with missing geometry. The checked LGD layer retains 12 such rows, Survey of India 15 and Bhuvan 22. Choose one source and edition before matching codes. For a Census 2011 table, compare the Census collection. Habitation points and gram panchayats represent different geographic units.
+  related: [census-2011, admin-habitations, admin-panchayats, uttarakhand-village-aliases-2026]
+  picks:
+    - [cleaned-LGD_Villages.parquet, Checked LGD village polygons]
+    - [cleaned-bhuvan_villages.parquet, Checked Bhuvan village polygons]
+admin-subdistricts:
+  title: Tehsil, taluk and mandal boundaries in India
+  aliases: [taluka, taluks, tehsils, tahsil, mandals, subdistrict, sub-district]
+  advice: For a code join, check the LGD codes within each parent district and inspect repeats before merging. The SOI file lacks a subdistrict code field. Check points in overlapping polygons separately.
+  related: [admin-districts, admin-blocks, admin-villages]
+  picks:
+    - [cleaned-LGD_Subdistricts.parquet, Checked LGD boundaries]
+    - [cleaned-SOI_Subdistricts.parquet, Checked SOI boundaries]
+admin-habitations:
+  title: Habitation locations and settlement features in India
+  related: [admin-villages, infra-rural-roads]
+postal-pincodes:
+  title: India PIN code boundaries and postal areas
+  aliases: [pincode, pin code, zip code, postal code, postcode]
+  advice: Use approximate areas to map PIN codes. Use the separate post office layer for locations. The complete DataMeet ZIP has adjusted northern boundaries. Check the edition and terms before combining files.
+  related: [postal-post-offices, admin-districts]
+  picks:
+    - [DataMeet_Pincodes.shp.zip, Complete DataMeet Shapefile]
+    - [Datagov_Pincode_Boundaries.parquet, Data.gov.in polygons]
+postal-post-offices:
+  aliases: [pincode, pin code, post office, postal code]
+  related: [postal-pincodes]
+electoral-ac:
+  title: Assembly constituency boundaries in India
+  aliases: [vidhan sabha, AC, delimitation, MLA]
+  advice: Start with the election year and state in the boundary guide. For pre-2008 elections inspect the historical options. A file date cannot establish the delimitation year. Review coverage and approximation notes before attaching votes.
+  related: [electoral-pc, electoral-results-tcpd, electoral-results-sage]
+electoral-pc:
+  title: Lok Sabha constituency boundaries in India
+  aliases: [lok sabha, parliamentary, PC, delimitation, MP]
+  advice: Select the matching 2014, 2019 or 2024 reference in the guide. Check the separate Assam and Jammu and Kashmir changes before comparing results across elections.
+  related: [electoral-ac, electoral-results-eci, electoral-results-inrolls]
+infra-rural-roads:
+  creator:
+    '@type': Organization
+    name: Ministry of Rural Development
+    url: https://pmgsy.dord.gov.in/
+  title: PMGSY rural road Shapefiles by state
+  aliases: [geosadak, statewise, Pradhan Mantri Gram Sadak Yojana]
+  advice: Choose Existing road network for mapped routes. Proposed roads, facilities and habitations are separate layers. For a national Parquet or PMTiles layer, see the enhanced formats.
+  related: [infra-pmgsy-roads, admin-habitations]
+  picks:
+    - [road-network/AndhraPradesh.zip, Andhra Pradesh road network ZIP]
+infra-pmgsy-roads:
+  title: PMGSY roads and bridges in Parquet, GeoJSONL and PMTiles
+  aliases: [geosadak, Pradhan Mantri Gram Sadak Yojana]
+  advice: Choose the road network for mapped routes and the proposal layer for planned works. For individual state Shapefiles use the state download guide. Check the format counts below before switching formats.
+  related: [infra-rural-roads, infra-national-highways]
+  picks:
+    - [pmgsy_roads.parquet, Road network in Parquet]
+nightlights-boundaries:
+  aliases: [night lights, nighttime lights, night time lights, luminosity, DMSP, VIIRS]
+  advice: Select a fixed geography and one sensor series. For long-run comparisons check the harmonization method first. Label partial years separately from complete annual observations.
+  related: [admin-districts, electoral-ac, electoral-pc, nightlights-dmsp-viirs, nightlights-viirs]
+  picks:
+    - [nightlights_district_harmonized.csv, Harmonized district CSV]
+nightlights-viirs:
+  advice: Use this earlier release to reproduce existing work. For new comparisons see Nightlights by district, AC and PC.
+  related: [nightlights-boundaries]
+nightlights-dmsp-viirs:
+  advice: Preserve this earlier release for replication. Check the current boundary series before starting a new analysis.
+  related: [nightlights-boundaries]
+census-2011:
+  advice: Match the Census unit and code to your table. Use the district guide for a complete district Shapefile or the village polygons below for a village-level analysis.
+  related: [admin-districts, admin-villages, admin-subdistricts]
+  picks:
+    - [Census_Villages.parquet, Census village polygons]
+    - [Districts_2011.parquet, Census district polygons]
+air-quality-monitor-coverage:
+  aliases: [AQI, PM2.5, PM10, CPCB, pollution]
+  advice: Use monitor coverage to assess geographic gaps. For time-specific readings, see the hourly air quality project.
+urban-wards:
+  related: [urban-municipal, kolkata-legacy-wards]
+kolkata-legacy-wards:
+  related: [urban-wards, urban-municipal]
+infrastructure-urban-rail:
+  related: [delhi-transit-source-guide]
+delhi-transit-source-guide:
+  related: [infrastructure-urban-rail]
+env-ugi-mining-leases-blocks:
+  related: [env-mining-footprints]
+env-mining-footprints:
+  related: [env-ugi-mining-leases-blocks]

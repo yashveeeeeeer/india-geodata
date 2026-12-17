@@ -1,0 +1,50 @@
+<h2>Which district edition fits my table?</h2>
+<ul>
+  <li>For a Census 2001 table use the <a href="{{ record.bundles.first.url | escape }}">2001 Shapefile ZIP</a>. The codes in the example below belong to 2011.</li>
+  <li>For Census 2011, the cleaned ZIP repairs a ring in Cuddalore. Both 2011 ZIPs retain the same codes. The DataMeet editions use <a href="https://creativecommons.org/licenses/by/2.5/in/">CC BY 2.5 India</a>.</li>
+  <li>LGD, Survey of India and Bhuvan files have separate coverage and CC0 terms. LGD Jalore contains Sanchor, Survey of India has 11 records without a district code and Bhuvan covers only West in Delhi. Check overlaps before summing areas.</li>
+</ul>
+<details id="district-preview" hidden data-url="{{ site.baseurl }}/downloads/districts/preview.json">
+  <summary>Preview the original Census 2011 districts</summary>
+  <p>Choose a district or select it on the map. Grey shows the unassigned feature. Small areas may disappear at this scale. Use the full geometry for analysis.</p>
+  <output aria-live="polite"></output>
+  <div class="district-controls" hidden>
+    <label>Find a district <select aria-label="Find a district"></select></label>
+    <svg viewBox="0 0 704 780" role="img" aria-label="Generalized DataMeet district outlines for 2011" fill-rule="evenodd"></svg>
+  </div>
+  <p><a href="https://projects.datameet.org/maps/districts/">DataMeet</a> · <a href="https://creativecommons.org/licenses/by/2.5/in/">CC BY 2.5 India</a> · Display simplified by India Geodata</p>
+</details>
+<script defer src="{{ site.baseurl }}/assets/js/district-preview.js?v={{ site.data.asset_versions.js['district-preview'] }}"></script>
+<h2 id="district-join">Join a Census 2011 district table</h2>
+<p>The original and cleaned versions have 641 features. Row 136 is “Data Not Available”. Exclude its zero code to obtain 640 district codes. For example, Cuddalore in Tamil Nadu uses <code>censuscode</code> 617. Its geometry changed in the cleaned edition. Some district polygons still overlap.</p>
+<p>Use <code>DISTRICT</code> and <code>ST_NM</code> for display. <code>ST_CEN_CD</code> and <code>DT_CEN_CD</code> are state and district fields. Use the national <code>censuscode</code> for this join, preserving the original codes. These examples expect an extracted Shapefile and one table row per district.</p>
+<details><summary>Python with GeoPandas</summary>
+<pre><code>import geopandas as gpd
+import pandas as pd
+
+area = gpd.read_file("2011_Dist.shp")
+table = pd.read_csv("districts.csv", dtype={"censuscode": "string"})
+for frame in (area, table):
+    frame["key"] = frame["censuscode"].astype("string").str.strip().str.zfill(3)
+    assert frame["key"].str.fullmatch("[0-9]{3}").fillna(False).all()
+area = area[area.key != "000"]
+assert len(area) == 640 and area.key.is_unique
+assert set(table.key) == set(area.key), "Review unmatched codes"
+result = area.merge(table, on="key", validate="one_to_one")</code></pre></details>
+<details><summary>R with sf</summary>
+<pre><code>area &lt;- sf::st_read("2011_Dist.shp", quiet = TRUE)
+tab &lt;- read.csv("districts.csv", colClasses = c(censuscode = "character"))
+key &lt;- function(x) {
+  x &lt;- trimws(as.character(x))
+  stopifnot(all(grepl("^[0-9]{1,3}$", x)))
+  sprintf("%03d", as.integer(x))
+}
+area$key &lt;- key(area$censuscode)
+tab$key &lt;- key(tab$censuscode)
+area &lt;- area[area$key != "000", ]
+stopifnot(nrow(area) == 640, !anyDuplicated(area$key),
+          !anyDuplicated(tab$key), setequal(area$key, tab$key))
+result &lt;- merge(area, tab, by = "key", all.x = TRUE)</code></pre></details>
+<details><summary>QGIS</summary>
+<p>Unzip the bundle and add 2011_Dist.shp. Filter on <code>"censuscode" &lt;&gt; 0</code>. Check that 640 features remain. Load your CSV, align the two code formats, and check for repeated or unmatched keys. In Layer Properties → Joins, select the CSV and match the two code fields. Inspect Cuddalore and verify the number of joined districts before exporting.</p></details>
+<p><a href="{{ site.baseurl }}/projects/district-to-ac/">Estimate constituency totals from district data</a> · <a href="{{ site.baseurl }}/maps/">Open Map Maker</a>. Its default district map uses a different edition.</p>

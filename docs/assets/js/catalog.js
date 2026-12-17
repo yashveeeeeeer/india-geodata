@@ -236,6 +236,7 @@
   }
 
   function jumpToCategory(category) {
+    clearSearch();
     var group = document.getElementById(category);
     if (!group || !group.classList.contains('category-group')) return;
     revealCategory(group);
@@ -249,6 +250,41 @@
     categorySelect.addEventListener('change', function () { jumpToCategory(categorySelect.value); });
   }
 
+  // All URLs come from the same validated list as the static dataset page.
+  // Keep a normal link to that page if the optional table asset did not load.
+  function mountFiles(card, files) {
+    var slot = files.querySelector('[data-opening-help]');
+    if (slot) slot.replaceWith(document.getElementById('openingHelp').content.cloneNode(true));
+    var wrap = files.querySelector('[data-file-list]');
+    if (!wrap) return;
+    var list = window.indiaGeodataFiles && window.indiaGeodataFiles[card.id];
+    if (!Array.isArray(list) || !list.length) {
+      var fallback = document.createElement('a');
+      fallback.href = card.querySelector('.dataset-title a').href + '#dataset-files';
+      fallback.textContent = 'View all downloads on the dataset page';
+      wrap.replaceWith(fallback);
+      return;
+    }
+    var body = wrap.querySelector('tbody');
+    list.forEach(function (file) {
+      var row = body.insertRow();
+      row.insertCell().textContent = file[0];
+      var tag = document.createElement('span');
+      tag.className = 'tag tag-' + file[1].replace(/\./g, '');
+      tag.textContent = file[1] === 'shapefile' ? 'Shapefile component' :
+        file[1] === 'zip-part' ? 'ZIP part' : file[1];
+      row.insertCell().appendChild(tag);
+      row.insertCell().textContent = file[2];
+      var link = document.createElement('a');
+      link.href = file[3];
+      link.className = 'btn-file-dl';
+      link.textContent = 'Download';
+      link.setAttribute('aria-label', 'Download ' + file[0]);
+      row.insertCell().appendChild(link);
+    });
+    initDownloads(card);
+  }
+
   function setExpanded(card, expanded) {
     var files = card.querySelector('.dataset-files');
     if (!expanded && files.contains(document.activeElement)) {
@@ -258,7 +294,7 @@
     var template = expanded && files.querySelector('template');
     if (template) {
       template.replaceWith(template.content);
-      initDownloads(card);
+      mountFiles(card, files);
     }
     files.hidden = !expanded;
     card.classList.toggle('expanded', expanded);
@@ -293,9 +329,55 @@
     }
   });
 
+  var search = document.getElementById('catalogSearch');
+  var status = document.getElementById('searchStatus');
+  var groups = Array.from(document.querySelectorAll('.category-group'));
+  var previous = null;
+  function normalize(text) {
+    return text.toLowerCase().replace(/[-_/]/g, ' ').trim();
+  }
+  var words = Array.from(cards, function (card) {
+    return normalize([card.id, card.dataset.aliases, card.querySelector('.dataset-header').textContent,
+      card.querySelector('.dataset-sources').textContent].join(' '));
+  });
+  function filterCards() {
+    var query = normalize(search.value);
+    var terms = query.split(/\s+/);
+    var matches = 0;
+    if (query && !previous) previous = groups.filter(function (group) { return group.open; });
+    cards.forEach(function (card, i) {
+      var match = terms.every(function (term) { return words[i].includes(term); });
+      card.hidden = !match;
+      if (match) matches++;
+    });
+    groups.forEach(function (group) {
+      group.hidden = !!query && !group.querySelector('.dataset-card:not([hidden])');
+      if (query || previous) {
+        group.open = query ? !group.hidden : previous.includes(group);
+        group.querySelector('.category-content').inert = !group.open;
+      }
+    });
+    if (!query) previous = null;
+    status.hidden = !query;
+    status.textContent = matches ? matches + (matches === 1 ? ' dataset' : ' datasets') :
+      'No matching datasets. Try a shorter name or a different spelling.';
+  }
+  function clearSearch() {
+    if (search.value || previous) {
+      search.value = '';
+      filterCards();
+    }
+  }
+  document.getElementById('searchLabel').hidden = false;
+  search.addEventListener('input', filterCards);
+  search.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') clearSearch();
+  });
+
   // --- Hash routing ---
   // Category links open that section. Dataset links also reveal its downloads.
   function handleHash() {
+    clearSearch();
     var target = document.getElementById(window.location.hash.slice(1));
     if (target && target.dataset.categoryTarget) target = document.getElementById(target.dataset.categoryTarget);
     if (target && target.classList.contains('category-group')) {

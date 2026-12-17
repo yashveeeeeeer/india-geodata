@@ -67,6 +67,16 @@ The hourly publisher and the daily and historical rebuilds also require **LLM gu
 
 Local pushes trigger the check directly. Hosted jobs use `workflow_dispatch` because pushes made with the repository token do not start push workflows. If the check fails, inspect **Check LLM guide** in Actions. Resolve the reported problem before retrying publication.
 
+## Dataset pages and search
+
+Keep the dataset ID and existing download paths stable. Use a standalone guide for a dataset that already has one. A shared selector with a fragment remains a guide link, with a separate dataset page for the record. Add concise selection advice, local names and verified file choices in `docs/_data/dataset_notes.yml`. Cite original authors and source terms. Do not infer a date or creator from a hosting service.
+
+After generating the catalogue, run `python scripts/llm_guide.py --output docs/datasets`, `python scripts/dataset_pages.py`, `python scripts/district_preview.py` and `python scripts/asset_versions.py` before Jekyll. The preview uses pyshp 2.3.1. Generated HTML, JS file lists and previews stay out of Git. Use the Test catalogue pages workflow for the exact dependencies and build order.
+
+Run `python scripts/check-catalog-downloads.py _site/index.html` after Jekyll to trim indentation, finalize sitemap membership and verify the HTML and downloads. Then run `python scripts/llm_guide.py --check-site _site` and `python tests/check_catalog_browser.py _site`. The browser test uses local files only. Include the preferred HTML link in each new dataset README and release description.
+
+On a production deployment, the build compares page content with the last published search-state.json. Only changed pages get new sitemap dates. After a successful deployment the workflow sends changed URLs to IndexNow. Pull requests never send notifications.
+
 ## Style guide
 
 - Directory names: lowercase, hyphen-separated (`census-2011`, `rural-roads`)

@@ -1,5 +1,7 @@
 # Village Boundaries
 
+[Compare editions, download files and cite this dataset](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-villages/)
+
 Village-level administrative boundaries and point locations for India.
 
 ## Checked polygons, 17 December 2026
