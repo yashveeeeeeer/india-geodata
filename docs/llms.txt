@@ -10,6 +10,8 @@ For an election map, match the election, state and constituency level to the bou
 
 Read the linked metadata and any README before downloading. For new work, exclude superseded and archive-only files. Never use damaged files. Select the smallest complete set from `files[].download_url` or `bundles[].url`. Follow `external_url` for external datasets. Other files in a shared release may belong to a different dataset. If the required edition is missing, report the gap.
 
+Where a record pairs `cleaned-` and `raw-` files, start with the checked version for analysis. Use the original to inspect or reproduce the transformation. Compare the geographic scope and unit of observation before switching versions.
+
 Check size, geographic coverage and `format_counts` before choosing a format. Keep Shapefile components and split archive parts together. Verify supplied checksums. Preserve leading zeros in codes, check join cardinality and unmatched records on both sides, and verify the coordinate system before measuring distance or area.
 
 Report the dataset ID, source, edition, geographic unit, file URL, applicable terms and limitations. Distinguish missing observations from zero. For time series, identify changes in boundaries and partial periods.
@@ -53,6 +55,7 @@ Report the dataset ID, source, edition, geographic unit, file URL, applicable te
 - [Commuting zones and their overlap with Census 2011 districts](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-commuting-zones.json)
 - [Crop area, production and yield with seasonal rows separate from totals](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-district-crops.json)
 - [Monthly food prices by market, zone or national series](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-food-prices.json)
+- [MGNREGA district employment and spending by last reported month](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-mgnrega.json)
 
 ## Elections
 
@@ -106,6 +109,7 @@ Report the dataset ID, source, edition, geographic unit, file URL, applicable te
 - [Drains, ghats and urban water infrastructure](https://yashveeeeeeer.github.io/india-geodata/datasets/water-urban-water.json)
 - [Lake, reservoir, tank and pond geometries](https://yashveeeeeeer.github.io/india-geodata/datasets/water-waterbodies.json)
 - [Water Body Census points with ownership, use and condition](https://yashveeeeeeer.github.io/india-geodata/datasets/water-waterbody-census.json)
+- [Village household tap connections and coverage from Jal Jeevan Mission](https://yashveeeeeeer.github.io/india-geodata/datasets/water-village-taps.json)
 - [Wetland polygons and Ramsar sites](https://yashveeeeeeer.github.io/india-geodata/datasets/water-wetlands.json)
 - [Glacier outlines with source observation dates](https://yashveeeeeeer.github.io/india-geodata/datasets/water-glaciers.json)
 
@@ -125,6 +129,7 @@ Report the dataset ID, source, edition, geographic unit, file URL, applicable te
 - [Ferry terminals and port features](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-ferry-terminals.json)
 - [Airport, aerodrome and helipad locations](https://yashveeeeeeer.github.io/india-geodata/datasets/transport-airports.json)
 - [Fibre links, Wi-Fi hotspots and cell towers](https://yashveeeeeeer.github.io/india-geodata/datasets/indian_communications.json)
+- [Mobile and fixed internet speeds in India by tile or district median](https://yashveeeeeeer.github.io/india-geodata/datasets/infrastructure-internet-speeds.json)
 - [Uttar Pradesh tower programme coverage and unreported districts](https://yashveeeeeeer.github.io/india-geodata/datasets/up-dbn-2026-09-30.json)
 
 ## Energy
