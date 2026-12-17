@@ -8,17 +8,16 @@
   <link rel="describedby" href="{{ '/llms.txt' | relative_url }}">
   {%- endif %}
   <meta name="keywords" content="India GIS data, India shapefile download, India district boundaries, India geospatial data, India administrative boundaries, census 2011 boundaries, India electoral map, India village boundaries, India tehsil map, VIIRS nightlights India, India open data, free India map data, GeoJSON India, Parquet India, PMTiles India, India block boundaries, India panchayat boundaries, India constituency map, India forest cover data, India pincode boundaries">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/main.css?v=23">
-  {% if page.url contains "/projects/district-to-ac/" or page.url contains "/nightlights/" or page.url contains "/projects/delhi-transit/" or page.url contains "/soil-bulk-density/" %}<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/methods.css?v=2">{% endif %}
-  {% if page.url contains "/projects/air-quality/" %}<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/aq.css?v={{ site.time | date: '%s' }}">
-  <link rel="preload" as="fetch" crossorigin="anonymous" href="{{ site.baseurl }}/maps/data/states.topo.json">{% endif %}
-  {% if page.url contains "/maps/" %}<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/maps.css?v={{ site.time | date: '%s' }}">
-  <link rel="preload" as="fetch" crossorigin="anonymous" href="{{ site.baseurl }}/maps/data/districts.topo.json?v={{ site.time | date: '%s' }}">{% endif %}
+  <link rel="icon" type="image/svg+xml" href="{{ site.baseurl }}/assets/favicon.svg?v={{ site.data.asset_versions.favicon }}">
+  <link rel="preload" as="font" type="font/woff2" href="{{ site.baseurl }}/assets/vendor/inter-latin-5.3.2.woff2" crossorigin>
+  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/main.css?v={{ site.data.asset_versions.css['main'] }}">
+  {% if page.url contains "/projects/district-to-ac/" or page.url contains "/nightlights/" or page.url contains "/projects/delhi-transit/" or page.url contains "/soil-bulk-density/" %}<link rel="stylesheet" href="{{ site.baseurl }}/assets/css/methods.css?v={{ site.data.asset_versions.css['methods'] }}">{% endif %}
+  {% if page.url contains "/projects/air-quality/" %}
+  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/aq.css?v={{ site.data.asset_versions.css['aq'] }}">
+  <link rel="preload" as="fetch" crossorigin="anonymous" href="{{ site.baseurl }}/maps/data/states.topo.json?v={{ site.data.asset_versions.maps.states }}">{% endif %}
+  {% if page.url contains "/maps/" %}
+  <link rel="stylesheet" href="{{ site.baseurl }}/assets/css/maps.css?v={{ site.data.asset_versions.css['maps'] }}">
+  <link rel="preload" as="fetch" crossorigin="anonymous" href="{{ site.baseurl }}/maps/data/districts.topo.json?v={{ site.data.asset_versions.maps.districts }}">{% endif %}
 </head>
 <body{% if page.url contains "/maps/" %} class="page-maps"{% elsif page.url contains "/projects/air-quality/" %} class="page-aq"{% endif %}>
   <header class="site-header">
@@ -51,11 +50,11 @@
 
   {% if site.data.chai %}
   {% include chai-dialog.html %}
-  <script src="{{ site.baseurl }}/assets/js/chai.js?v=1" defer></script>
+  <script src="{{ site.baseurl }}/assets/js/chai.js?v={{ site.data.asset_versions.js['chai'] }}" defer></script>
   {% endif %}
 
   {% if page.url == "/" %}
-  <script src="{{ site.baseurl }}/assets/js/catalog.js?v=8"></script>
+  <script defer src="{{ site.baseurl }}/assets/js/catalog.js?v={{ site.data.asset_versions.js['catalog'] }}"></script>
   {% endif %}
   {% if jekyll.environment == "production" %}
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f46d5ba63dc74ba48aa98ae71e386b0e"}'></script>

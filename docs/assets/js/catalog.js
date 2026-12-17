@@ -171,7 +171,7 @@
   });
 
   // Older releases keep the original file name beside a cleaned- copy.
-  cards.forEach(function (card) {
+  function initDownloads(card) {
     var wrap = card.querySelector('.file-table-wrap');
     if (!wrap) return;
     var rows = Array.from(wrap.querySelectorAll('tbody tr'));
@@ -207,7 +207,7 @@
       chooser.appendChild(label);
     });
     wrap.before(chooser);
-  });
+  }
 
   // --- Category navigation ---
   document.querySelectorAll('.category-group').forEach(function (group) {
@@ -253,6 +253,12 @@
     var files = card.querySelector('.dataset-files');
     if (!expanded && files.contains(document.activeElement)) {
       card.querySelector('.expand-card-btn').focus();
+    }
+    // Mount once. Collapsing must preserve selections and active downloads.
+    var template = expanded && files.querySelector('template');
+    if (template) {
+      template.replaceWith(template.content);
+      initDownloads(card);
     }
     files.hidden = !expanded;
     card.classList.toggle('expanded', expanded);

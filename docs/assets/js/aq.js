@@ -9,6 +9,10 @@
   if (!root || !window.d3 || !window.topojson) return;
 
   var MAPS = root.dataset.maps;
+  var versions = JSON.parse(root.dataset.versions || 'null') || {};
+  function boundaryURL(level) {
+    return MAPS + level + '.topo.json?v=' + (versions[level] || '');
+  }
   var DATA = root.dataset.data;
 
   // CPCB AQI breakpoints (concentration), the 24-hour national standard, and units.
@@ -117,7 +121,7 @@
 
   var statesTopo = null;
   function loadStates() {
-    return getJSON(MAPS + 'states.topo.json').then(function (topo) {
+    return getJSON(boundaryURL('states')).then(function (topo) {
       statesTopo = topo;
       statesFeat = topojson.feature(topo, topo.objects.states).features;
     });
@@ -146,7 +150,7 @@
   // Boundary layers are a megabyte each, so they load only when a level needs them.
   function loadLayer(level) {
     if (layerCache[level]) return Promise.resolve(layerCache[level]);
-    return getJSON(MAPS + level + '.topo.json').then(function (topo) {
+    return getJSON(boundaryURL(level)).then(function (topo) {
       var obj = topo.objects[level];
       var fc = topojson.feature(topo, obj);
       fc.features.forEach(function (f, i) { f.id = String(obj.geometries[i].id); });

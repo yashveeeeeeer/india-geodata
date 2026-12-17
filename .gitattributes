@@ -149,3 +149,6 @@ scripts/build-historical-state-gis.py text eol=lf
 scripts/verify-historical-state-gis.py text eol=lf
 data/census/historical/corrected-2001/*.json text eol=lf
 data/census/historical/corrected-2001/*.csv text eol=lf
+docs/assets/vendor/*.min.js -text
+docs/assets/vendor/*-LICENSE.txt -text
+docs/assets/vendor/*.woff2 binary

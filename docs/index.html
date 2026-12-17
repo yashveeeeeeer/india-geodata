@@ -75,7 +75,9 @@ description: "Browse and download geospatial datasets and election results for I
             <p>Terms: {{ item.license_id | escape }}.{% if item.license_url %} <a href="{{ item.license_url | escape }}" target="_blank" rel="noopener">License reference</a>.{% endif %} Check the <a href="https://github.com/yashveeeeeeer/india-geodata/blob/main/{{ item.url }}/metadata.json" target="_blank" rel="noopener">dataset record</a> for source-specific terms.</p>
           </details>
 
+          <noscript><a href="{% if item.storage == 'external' %}{{ item.external_url | escape }}{% elsif item.release_url %}{{ item.release_url | escape }}{% else %}https://github.com/yashveeeeeeer/india-geodata/tree/main/{{ item.url }}{% endif %}">Browse downloads</a></noscript>
           <div class="dataset-files" id="files-{{ item.name }}" hidden>
+            <template>
             <div class="dataset-download-links">
               {% if item.storage == "external" %}
                 <a href="{{ item.external_url }}" class="btn btn-download" target="_blank" rel="noopener">Download portal</a>
@@ -149,6 +151,7 @@ description: "Browse and download geospatial datasets and election results for I
               </div>
               {% endif %}
             {% endif %}
+            </template>
           </div>
         </div>
         {% endfor %}
