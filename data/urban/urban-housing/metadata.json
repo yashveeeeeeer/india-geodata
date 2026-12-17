@@ -1,0 +1,189 @@
+{
+  "name": "urban-urban-housing",
+  "category": "urban",
+  "title": "Urban Housing (PMAY-U)",
+  "level": "district and urban area",
+  "description": "Houses sanctioned, grounded, completed and occupied in 752 district records. A separate PMAY-U table covers 5,113 urban areas. The maps cover 729 districts and 2,136 urban areas.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "District reply dated 20 July 2026. Separate PMAY-U city report with file date 090925."
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "PMAY-U reports and municipal boundaries",
+    "url": "https://pmay-urban.gov.in/city-additional-details"
+  },
+  "terms_summary": "Housing figures from the Ministry of Housing and Urban Affairs. CityFinance and Swachh Bharat Mission boundaries via bharatlas. Reference boundaries from LGD, Indian Open Maps, Survey of India and DataMeet. Each source retains its terms.",
+  "sources": [
+    {
+      "name": "District and city reports",
+      "url": "https://pmay-urban.gov.in/city-additional-details",
+      "authority": "Ministry of Housing and Urban Affairs"
+    },
+    {
+      "name": "CityFinance municipal boundaries",
+      "url": "https://bharatlas.com/view/cityfinance_ulbs",
+      "authority": "CityFinance and Swachh Bharat Mission via bharatlas"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "PDF"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-urban-housing-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-pmay-cities.csv",
+      "format": "CSV",
+      "size_bytes": 503758,
+      "size": "492 KB",
+      "description": "Cleaned PMAY-U cities",
+      "storage": "release",
+      "release_tag": "india-urban-housing-2026-12",
+      "sha256": "b28d8716dcd2ca02a9ac0caeabc5c293e92cdcbf2b165352ed5dbf737ad4c663",
+      "derived": true,
+      "row_count": 5113
+    },
+    {
+      "filename": "cleaned-pmay-cities.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 11433084,
+      "size": "10.9 MB",
+      "description": "Cleaned PMAY-U cities",
+      "storage": "release",
+      "release_tag": "india-urban-housing-2026-12",
+      "sha256": "529fecb9b6a863eea675c6ca4709cb98021ee66833dffdd86ea6ddcde1b7ee37",
+      "derived": true,
+      "row_count": 2136
+    },
+    {
+      "filename": "cleaned-pmay-cities.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 13793141,
+      "size": "13.2 MB",
+      "description": "Cleaned PMAY-U cities",
+      "storage": "release",
+      "release_tag": "india-urban-housing-2026-12",
+      "sha256": "41594496b0bcf38e86741db64322a7ba502b4bc439c71763a88db2627851a59e",
+      "derived": true,
+      "row_count": 2136
+    },
+    {
+      "filename": "cleaned-pmay-districts.csv",
+      "format": "CSV",
+      "size_bytes": 47041,
+      "size": "46 KB",
+      "description": "Cleaned PMAY-U districts",
+      "storage": "release",
+      "release_tag": "india-urban-housing-2026-12",
+      "sha256": "7b540dd075b1b08f675f5a0b17b46eadf8c1096d3f1bf26061681198bbc662b2",
+      "derived": true,
+      "row_count": 752
+    },
+    {
+      "filename": "cleaned-pmay-districts.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 36246634,
+      "size": "34.6 MB",
+      "description": "Cleaned PMAY-U districts",
+      "storage": "release",
+      "release_tag": "india-urban-housing-2026-12",
+      "sha256": "3bbbf464345cfa22f2fcbdc2003146e355539ba2c79e5c59c91a46d584dd3727",
+      "derived": true,
+      "row_count": 729
+    },
+    {
+      "filename": "cleaned-pmay-districts.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 42848249,
+      "size": "40.9 MB",
+      "description": "Cleaned PMAY-U districts",
+      "storage": "release",
+      "release_tag": "india-urban-housing-2026-12",
+      "sha256": "05275b97bfcb026e50a7668dea0c003674e4436b2e073211a9e56b42e6bd04ce",
+      "derived": true,
+      "row_count": 729
+    },
+    {
+      "filename": "raw-pmay-cities.pdf",
+      "format": "PDF",
+      "size_bytes": 460644,
+      "size": "450 KB",
+      "description": "Raw PMAY-U cities",
+      "storage": "release",
+      "release_tag": "india-urban-housing-2026-12",
+      "sha256": "64e70851219c0354db73ea949a8b18c086afc87aa1c4d89acfc6d7b7eebb2587",
+      "derived": false,
+      "source_url": "https://pmay-urban.gov.in/uploads/progress-pdfs/City_wise_Progress_PMAY-U_090925.pdf",
+      "row_count": 5113
+    },
+    {
+      "filename": "raw-pmay-districts.pdf",
+      "format": "PDF",
+      "size_bytes": 378330,
+      "size": "369 KB",
+      "description": "Raw PMAY-U districts",
+      "storage": "release",
+      "release_tag": "india-urban-housing-2026-12",
+      "sha256": "ee94e770082aa338f98677ce0ca7cf3e856313361e2cac9766cd19b8f5b52687",
+      "derived": false,
+      "source_url": "https://pmay-urban.gov.in/PHQ/RSSQ-3.pdf",
+      "row_count": 752
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-pmay-districts.pdf",
+      "url": "https://pmay-urban.gov.in/PHQ/RSSQ-3.pdf",
+      "sha256": "ee94e770082aa338f98677ce0ca7cf3e856313361e2cac9766cd19b8f5b52687",
+      "size_bytes": 378330,
+      "retrieved_at": "2026-12-17T00:38:39.648157+00:00",
+      "row_count": 752
+    },
+    {
+      "filename": "raw-pmay-cities.pdf",
+      "url": "https://pmay-urban.gov.in/uploads/progress-pdfs/City_wise_Progress_PMAY-U_090925.pdf",
+      "sha256": "64e70851219c0354db73ea949a8b18c086afc87aa1c4d89acfc6d7b7eebb2587",
+      "size_bytes": 460644,
+      "retrieved_at": "2026-12-17T00:36:45.752223+00:00",
+      "row_count": 5113
+    },
+    {
+      "filename": "raw-cityfinance.parquet",
+      "url": "https://data.bharatlas.com/economy/cityfinance-ulbs/CityFinance_ULBs.parquet",
+      "sha256": "b999069a89e25a7360e3423d033ababa0db92ad732c86c2a8b01add096ffb55c",
+      "size_bytes": 15265584
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/housing.py"
+}
