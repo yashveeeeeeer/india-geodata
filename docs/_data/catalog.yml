@@ -2965,8 +2965,9 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/air-quality/monitor-coverage.csv
 - name: env-coastal
   title: Coastal Zone Boundaries
-  description: Coastal Regulation Zone (CRZ) boundaries and shoreline delineations
-    for India's coastline. From NCSCM (MoEFCC) and Bharatmaps.
+  description: Coastal Regulation Zone boundaries and shoreline data from NCSCM and
+    Bharatmaps. Three cleaned line files omit 36 zero-length features. The NCSCM line
+    archive has six more records than its original Parquet.
   category: environment
   level: coastal
   formats:
@@ -2977,7 +2978,7 @@
   storage: release
   release_tag: environment/coastal
   url: data/environment/coastal
-  last_updated: "2024-08-15"
+  last_updated: "2026-12-17"
   sources:
   - name: National Centre for Sustainable Coastal Management
     url: https://ncscm.res.in/
@@ -3051,6 +3052,21 @@
     size: 154.7 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/coastal/Bharatmaps_Parivesh_CRZ_Regulatory_Zones.pmtiles
+  - name: cleaned-Bharatmaps_Parivesh_CRZ2019_Regulatory_Lines.parquet
+    format: parquet
+    size: 227.6 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/coastal/cleaned-Bharatmaps_Parivesh_CRZ2019_Regulatory_Lines.parquet
+  - name: cleaned-Bharatmaps_Parivesh_CRZ_Regulatory_Lines.parquet
+    format: parquet
+    size: 245.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/coastal/cleaned-Bharatmaps_Parivesh_CRZ_Regulatory_Lines.parquet
+  - name: cleaned-NCSCM_CRZ_Regulation_Lines.parquet
+    format: parquet
+    size: 820.2 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/environment/coastal/cleaned-NCSCM_CRZ_Regulation_Lines.parquet
   - name: CZMP-2019-Landuse-Goa-25k.pmtiles
     format: pmtiles
     size: 11.0 MB

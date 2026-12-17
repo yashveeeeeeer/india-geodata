@@ -1,7 +1,7 @@
 {
   "name": "env-coastal",
   "title": "Coastal Zone Boundaries",
-  "description": "Coastal Regulation Zone (CRZ) boundaries and shoreline delineations for India's coastline. From NCSCM (MoEFCC) and Bharatmaps.",
+  "description": "Coastal Regulation Zone boundaries and shoreline data from NCSCM and Bharatmaps. Three cleaned line files omit 36 zero-length features. The NCSCM line archive has six more records than its original Parquet.",
   "category": "environment",
   "level": "coastal",
   "coverage": {
@@ -36,5 +36,5 @@
     "repo_files": false,
     "release_tag": "environment/coastal"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2026-12-17"
 }
