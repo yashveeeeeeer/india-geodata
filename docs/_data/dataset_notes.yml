@@ -173,3 +173,19 @@ economy-agricultural-regions:
   - economy-district-crops
   - env-imd-rainfall
   - env-watershed-drought
+energy-solar-footprints:
+  aliases:
+  - solar panels
+  - photovoltaic
+  - VEDAS
+  advice: Use the district table for detected area. Overlapping footprints count once within each edition.
+  picks:
+  - - cleaned-solar-2018.gpkg.zip
+    - 2018 footprints
+  - - cleaned-solar-2023.gpkg.zip
+    - 2023 footprints
+  - - cleaned-solar-by-district.csv
+    - District area
+  related:
+  - energy-wri-plants
+  - energy-power-grid

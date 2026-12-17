@@ -1,0 +1,181 @@
+{
+  "name": "energy-solar-footprints",
+  "category": "energy",
+  "title": "Solar Installation Footprints",
+  "level": "footprint and district",
+  "description": "Satellite detections of solar installations in 2018 and 2023. District figures measure the land covered by detected arrays in hectares.",
+  "coverage": {
+    "spatial": "Selected areas in India. The 2023 extraction targets ten states",
+    "temporal": "2018 and 2023 imagery"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Solar footprint data from ISRO VEDAS via Indian Open Maps. Credit to the DataMeet community. District and outline checks use LGD, Survey of India and DataMeet. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Solar panel footprints",
+      "url": "https://github.com/ramSeraph/indian_power_infra/releases/tag/power-sources",
+      "authority": "ISRO VEDAS via Indian Open Maps"
+    },
+    {
+      "name": "Satellite extraction method",
+      "url": "https://vedas.sac.gov.in/vcms/en/",
+      "authority": "Space Applications Centre, ISRO"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-solar-footprints-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-solar-2018.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 1125287,
+      "size": "1.1 MB",
+      "description": "Cleaned solar 2018",
+      "storage": "release",
+      "release_tag": "india-solar-footprints-2026-12",
+      "sha256": "759b6eba55d680125f94e3bcf7998b555049702b61eaf7ad52c4a7f47f3a5871",
+      "derived": true,
+      "row_count": 2734
+    },
+    {
+      "filename": "cleaned-solar-2018.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1194473,
+      "size": "1.1 MB",
+      "description": "Cleaned solar 2018",
+      "storage": "release",
+      "release_tag": "india-solar-footprints-2026-12",
+      "sha256": "26a1f34695b39d479658cd00abfe12897396c21dab1997f9b0425969519147b8",
+      "derived": true,
+      "row_count": 2734
+    },
+    {
+      "filename": "cleaned-solar-2023.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 2331038,
+      "size": "2.2 MB",
+      "description": "Cleaned solar 2023",
+      "storage": "release",
+      "release_tag": "india-solar-footprints-2026-12",
+      "sha256": "ae31cf54cb1a0c88c363944572d4b091c148f52de35b4a43d60a656fcadd362d",
+      "derived": true,
+      "row_count": 4528
+    },
+    {
+      "filename": "cleaned-solar-2023.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 2494892,
+      "size": "2.4 MB",
+      "description": "Cleaned solar 2023",
+      "storage": "release",
+      "release_tag": "india-solar-footprints-2026-12",
+      "sha256": "515c6673bba6f5e10cee0f7f8916b7e2cab0b10cbf1960f0dc1c2e36dd435565",
+      "derived": true,
+      "row_count": 4528
+    },
+    {
+      "filename": "cleaned-solar-by-district.csv",
+      "format": "CSV",
+      "size_bytes": 19484,
+      "size": "19 KB",
+      "description": "Cleaned solar by district",
+      "storage": "release",
+      "release_tag": "india-solar-footprints-2026-12",
+      "sha256": "abbaccd0461455c1438e7ad440ffb37d01bfefcc0ce85b4573a0c2b1afbd55d7",
+      "derived": true,
+      "row_count": 382
+    },
+    {
+      "filename": "cleaned-solar-parts.csv",
+      "format": "CSV",
+      "size_bytes": 715705,
+      "size": "699 KB",
+      "description": "Cleaned solar parts",
+      "storage": "release",
+      "release_tag": "india-solar-footprints-2026-12",
+      "sha256": "21f8e2ba8a5af7b0de2721d2fdcfd54e23f03b94ab0e0c37270a6e95c1926458",
+      "derived": true,
+      "row_count": 7265
+    },
+    {
+      "filename": "raw-solar-2018.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1176641,
+      "size": "1.1 MB",
+      "description": "Raw solar 2018",
+      "storage": "release",
+      "release_tag": "india-solar-footprints-2026-12",
+      "sha256": "6c3df4837da0c80f02d7511ee50a0322073377ec021d520fd670ef5089230d66",
+      "derived": false,
+      "source_url": "https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Solar_Panels_AI_2018.parquet",
+      "row_count": 1669
+    },
+    {
+      "filename": "raw-solar-2023.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 2473733,
+      "size": "2.4 MB",
+      "description": "Raw solar 2023",
+      "storage": "release",
+      "release_tag": "india-solar-footprints-2026-12",
+      "sha256": "4f82a3b74cdc1dfc702232b32d23f6947e02550939b1c351569f8a57c1a4d3d8",
+      "derived": false,
+      "source_url": "https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Solar_Panels_AI_2023.parquet",
+      "row_count": 2817
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-solar-2018.parquet",
+      "url": "https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Solar_Panels_AI_2018.parquet",
+      "size_bytes": 1176641,
+      "sha256": "6c3df4837da0c80f02d7511ee50a0322073377ec021d520fd670ef5089230d66",
+      "retrieved_at": "2026-12-17T03:13:41.008155+00:00",
+      "row_count": 1669
+    },
+    {
+      "filename": "raw-solar-2023.parquet",
+      "url": "https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Solar_Panels_AI_2023.parquet",
+      "size_bytes": 2473733,
+      "sha256": "4f82a3b74cdc1dfc702232b32d23f6947e02550939b1c351569f8a57c1a4d3d8",
+      "retrieved_at": "2026-12-17T03:13:40.946709+00:00",
+      "row_count": 2817
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    }
+  ],
+  "build_script": "scripts/release_layers/solar.py",
+  "join_guidance": "Use edition and dist_lgd for the district table. Only districts with mapped area appear. Coverage varies between editions. Compare areas only where both surveys have coverage. Missing districts have no estimate. A polygon can cover part of an installation. Counts cannot establish generating capacity or the number of plants.\n\nJoin the part index to each map using kept_key in the index and part_key in the map. Source rows start at one. Source identifiers repeat. The point codes locate an interior point and state_differs flags a difference from the source state. District area uses the actual footprint on each side of a boundary.",
+  "limitations": [
+    "The two source files contain 1,669 and 2,817 multipart records. We repaired 15 geometries in 2018 and 25 in 2023 without measurable loss of area. Three repeated parts were grouped in 2023. The maps retain 2,734 parts in 2018 and 4,528 in 2023. We dissolved overlaps before measuring area in EPSG:6933. District areas reconcile to the union in each edition."
+  ],
+  "row_unit": "One detected polygon part per map feature and one district per edition in the area table."
+}
