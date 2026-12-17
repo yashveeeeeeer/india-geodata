@@ -1,7 +1,7 @@
 {
   "name": "admin-villages",
   "title": "Villages",
-  "description": "Polygon boundaries for all census villages of India -- the smallest administrative unit with defined boundaries. From LGD, Survey of India, and Bhuvan.",
+  "description": "Village boundaries from SOI, LGD and Bhuvan. The checked copies retain all source rows and withhold 49 uncertain geometries. Coverage and village codes vary by source.",
   "category": "administrative",
   "level": "village",
   "coverage": {
@@ -41,5 +41,5 @@
     "repo_files": false,
     "release_tag": "admin/villages"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2026-12-17"
 }
