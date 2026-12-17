@@ -135,19 +135,53 @@
   // ---------------------------------------------------------------------------
   //  Data loading
   // ---------------------------------------------------------------------------
+  function geometryKey(mesh, width, top, bottom) {
+    return [mesh, width, top, bottom, view.k, view.dx, view.dy].join('|');
+  }
+
+  // Prime one layout alongside the initial layer load. A blocked worker, a
+  // timeout or a different layout all fall back to the normal renderer.
+  function prepareDistricts(topo) {
+    if (!window.Worker || region.state || assets.length || view.k !== 1 || view.dx || view.dy) {
+      return Promise.resolve(null);
+    }
+    var size = ui.canvas.value.split('x').map(Number);
+    var pad = Math.round(size[0] * 0.03);
+    var key = geometryKey('all', size[0], pad, size[1] - pad);
+    return new Promise(function (resolve) {
+      var worker;
+      var timer = setTimeout(function () { finish(null); }, 5000);
+      function finish(result) {
+        clearTimeout(timer);
+        if (worker) worker.terminate();
+        if (result) result.key = key;
+        resolve(result);
+      }
+      try {
+        worker = new Worker(ASSETS + 'js/maps-worker.js?v=' + (root.dataset.worker || ''));
+        worker.onmessage = function (e) { finish(e.data); };
+        worker.onerror = worker.onmessageerror = function () { finish(null); };
+        worker.postMessage({ topo: topo, extent: [[pad, pad], [size[0] - pad, size[1] - pad]] });
+      } catch (err) { finish(null); }
+    });
+  }
+
   var loadsInFlight = 0;
-  function loadLayer(level) {
+  function loadLayer(level, prime) {
     if (layers[level]) return Promise.resolve(layers[level]);
     ui.stage.classList.add('loading');
     loadsInFlight++; ui.stageLoading.hidden = false;
     return fetch(BASE + level + '.topo.json?v=' + (versions[level] || ''))
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (topo) {
+        var ready = prime && level === 'districts' ? prepareDistricts(topo) : Promise.resolve(null);
         var object = topo.objects[level];
         var fc = topojson.feature(topo, object);
         fc.features.forEach(function (f, i) { f.id = String(object.geometries[i].id); });
-        layers[level] = { topo: topo, object: object, features: fc.features };
-        return layers[level];
+        return ready.then(function (geometry) {
+          layers[level] = { topo: topo, object: object, features: fc.features, initial: geometry };
+          return layers[level];
+        });
       })
       .finally(function () { ui.stage.classList.remove('loading'); if (--loadsInFlight <= 0) { loadsInFlight = 0; ui.stageLoading.hidden = true; } });
   }
@@ -182,11 +216,13 @@
       if (seq !== refreshSeq) return;                       // a newer choice superseded this one
       var sub = filterFeatures(layer, level);
       current = { level: level, features: sub.features, object: sub.object, topo: layer.topo };
+      if (!region.state && !region.district) current.geometry = layer.initial;
+      layer.initial = null;
       allOptsCache = null;
       if (labelSizeAuto) ui.labelSize.value = suggestedLabelSize(sub.features.length);
       pendingFixes = []; assumed = []; lastMatch = null; reportMatch();
-      buildTable();
       render();
+      buildTable();
       save();
       // data typed for another level is matched again here, so switching levels keeps the map coloured
       if (!Object.keys(values[level]).length && ui.paste.value.trim() && !suppressRematch) applyRows(parseText(ui.paste.value), true);
@@ -727,9 +763,18 @@
   // ---------------------------------------------------------------------------
   //  Value table
   // ---------------------------------------------------------------------------
+  var valuesPanel = $('valuesSummary').closest('details');
+  valuesPanel.addEventListener('toggle', function () {
+    if (valuesPanel.open) buildTable();
+  });
+
   function buildTable() {
     var level = current.level;
     var vals = values[level];
+    syncUi();
+    var withData = current.features.filter(function (f) { return vals[f.id] != null && vals[f.id] !== ''; }).length;
+    $('valuesSummary').textContent = 'Values · ' + withData + ' of ' + current.features.length;
+    if (!valuesPanel.open) return;
     var q = compact(ui.tableSearch.value);
     var feats = current.features.slice().sort(function (a, b) { return a.properties.name.localeCompare(b.properties.name); });
     var showParent = !region.state && level !== 'states';
@@ -743,9 +788,6 @@
         '</td><td><input type="text" data-id="' + f.id + '" aria-label="Value for ' + escapeHtml(p.name) + '" value="' + (v == null ? '' : escapeHtml(v)) + '"></td></tr>';
     });
     ui.valueTable.innerHTML = html || '<tr><td colspan="2"><small>No regions</small></td></tr>';
-    syncUi();
-    var withData = current.features.filter(function (f) { return vals[f.id] != null && vals[f.id] !== ''; }).length;
-    $('valuesSummary').textContent = 'Values · ' + withData + ' of ' + current.features.length;
   }
 
   // Label size that suits the number of regions drawn, used until the user sets one.
@@ -1162,24 +1204,38 @@
     var fc = { type: 'FeatureCollection', features: drawFeats };
     var projection = d3.geoMercator();
     var path = d3.geoPath(projection);
+    var geometry;
     function fit() {
+      var key = geometryKey(meshKey, W, mapTop, mapBottom);
+      geometry = current.geometry;
+      if (geometry && geometry.key === key) {
+        projection.scale(geometry.scale).translate(geometry.translate);
+        return;
+      }
       projection.fitExtent([[pad, mapTop], [W - pad, mapBottom]], fc);
       if (view.k !== 1 || view.dx || view.dy) {
         var t = projection.translate(), cx = W / 2, cy = (mapTop + mapBottom) / 2;
         projection.scale(projection.scale() * view.k)
           .translate([cx + (t[0] - cx) * view.k + view.dx, cy + (t[1] - cy) * view.k + view.dy]);
       }
+      // Keep just the most recent projection. Colours and line widths can
+      // change without walking every vertex again.
+      geometry = current.geometry = {
+        key: key, scale: projection.scale(), translate: projection.translate(),
+        paths: [], outlines: {}
+      };
     }
     fit();
     lastLayout = { cx: W / 2, cy: (mapTop + mapBottom) / 2 };
     var boundsCache = null;
     function featureBoxes() {
       if (!boundsCache) {
-        boundsCache = drawFeats.map(function (f) {
+        boundsCache = geometry.boxes || drawFeats.map(function (f) {
           var b = path.bounds(f);
           return { x: b[0][0], y: b[0][1], w: b[1][0] - b[0][0], h: b[1][1] - b[0][1] };
         });
       }
+      geometry.boxes = boundsCache;
       return boundsCache;
     }
 
@@ -1260,7 +1316,10 @@
     var layer = mapG.append('g').attr('class', 'map-layer');
     layer.selectAll('path').data(drawFeats).enter().append('path')
       .attr('class', 'region')
-      .attr('d', path)
+      .attr('d', function (feature, i) {
+        if (geometry.paths[i] === undefined) geometry.paths[i] = path(feature);
+        return geometry.paths[i];
+      })
       .attr('data-id', function (d) { return d.id; })
       .attr('fill', function (d) {
         var v = vals[d.id];
@@ -1285,7 +1344,10 @@
     // --- boundary meshes ---
     function outline(key, filter, width) {
       if (!width) return;
-      layer.append('path').attr('d', path(cachedMesh(meshKey + '|' + key, drawObj, filter)))
+      if (geometry.outlines[key] === undefined) {
+        geometry.outlines[key] = path(cachedMesh(meshKey + '|' + key, drawObj, filter));
+      }
+      layer.append('path').attr('d', geometry.outlines[key])
         .attr('fill', 'none').attr('stroke', oc).attr('stroke-width', width).attr('stroke-linejoin', 'round')
         .attr('stroke-dasharray', outlineDash).attr('stroke-linecap', ui.outlineStyle.value === 'dotted' ? 'round' : null);
     }
@@ -1996,7 +2058,7 @@
     });
   })();
 
-  Promise.all([loadLayer('states'), loadLayer(ui.level.value)]).then(function (res) {
+  Promise.all([loadLayer('states'), loadLayer(ui.level.value, true)]).then(function (res) {
     populateStates(res[0]);
     ui.regionState.value = region.state;
     if (ui.regionState.value !== region.state) { region.state = ''; region.district = ''; }
