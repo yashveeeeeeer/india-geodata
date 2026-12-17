@@ -39,7 +39,9 @@ jobs:
       - uses: actions/jekyll-build-pages@v1
         with:
           source: docs
-          destination: ./_site
+          destination: ./_rendered
+      # The Jekyll container owns its output. Finalize a runner-owned copy.
+      - run: cp -R _rendered _site
       - run: python scripts/check-catalog-downloads.py _site/index.html
       - run: python scripts/llm_guide.py --check-site _site
       - run: python -m playwright install --with-deps --only-shell chromium
