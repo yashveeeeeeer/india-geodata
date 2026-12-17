@@ -10300,11 +10300,13 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/remote-sensing/nightlights-dmsp-viirs/nightlights_dmsp_viirs_district_panel.csv
   guide_label: "Earlier release & download"
 - name: nightlights-viirs
-  title: "District VIIRS nightlights, earlier release (2012–2024)"
+  title: District VIIRS nightlights, earlier release (2012–2024)
   description: Annual district-level nighttime light statistics for 641 Indian districts
     (2012-2024), derived from NOAA VIIRS DNB satellite imagery. Includes mean, median,
-    sum, min, max, standard deviation, and log-transformed radiance values.
-  category: "nightlights"
+    sum, min, max, standard deviation, and log-transformed radiance values. Cleaned
+    annual maps fix the Cuddalore ring and keep all 8,333 district-year observations.
+    Use one version per year.
+  category: nightlights
   level: district
   formats:
   - csv
@@ -10313,7 +10315,6 @@
   storage: both
   release_tag: remote-sensing/nightlights
   url: data/remote-sensing/nightlights
-  last_updated: "2026-03-08"
   sources:
   - name: NOAA VIIRS DNB Monthly Composites
     url: https://eogdata.mines.edu/products/vnl/
@@ -10328,14 +10329,16 @@
     spatial: India -- 641 districts, 35 states/UTs
     temporal: 2012–2024 (annual)
     admin_level: district (Census 2011 boundaries)
+  last_updated: '2026-12-17'
   license_url: https://opensource.org/licenses/MIT
   files:
   - name: nightlights_district_panel.csv
     format: csv
     size: 1.5 MB
     storage: repo
-    description: Panel dataset -- 8,334 rows (641 districts x 13 years) with nightlight
-      statistics
+    description: Annual panel of 641 districts over 13 years, excluding the header
+      from the row count
+    row_count: 8333
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/remote-sensing/nightlights/nightlights_district_panel.csv
   - name: india-nightlights-timelapse.gif
     format: gif
@@ -10348,80 +10351,249 @@
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2012 nightlight statistics
+    description: Original 2012 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28199375
+    sha256: edd9ddba14997a30afaf0b7cf427dfce6c24594391796ad32e313a7615035539
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2012.geojson
+  - name: cleaned-nightlights_districts_2012.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2012 district map with the Cuddalore ring repaired
+    size_bytes: 28195129
+    sha256: a2ff1091a943365669c82c58962928228024edba132eca0802967a0bafab85c6
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2012.geojson
   - name: nightlights_districts_2013.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2013 nightlight statistics
+    description: Original 2013 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28203819
+    sha256: 972e82a2807235d016c84f7af8696d8276db42e1a383a9bd06d616891ea44918
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2013.geojson
+  - name: cleaned-nightlights_districts_2013.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2013 district map with the Cuddalore ring repaired
+    size_bytes: 28199573
+    sha256: a85135fb8c3546fbd7b6324ce3e2c6a06ff0479c75c0a93a0fcfc0417e18f5d3
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2013.geojson
   - name: nightlights_districts_2014.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2014 nightlight statistics
+    description: Original 2014 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28204124
+    sha256: 167f7d772ef946cbc97f8fa92e698adef428a72cf8fa917f607345c792b56925
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2014.geojson
+  - name: cleaned-nightlights_districts_2014.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2014 district map with the Cuddalore ring repaired
+    size_bytes: 28199878
+    sha256: bc7be85131bf74e4b7afce1a72eaef77abbb57b58d90b7ee7b7560c0049f0b1a
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2014.geojson
   - name: nightlights_districts_2015.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2015 nightlight statistics
+    description: Original 2015 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28203949
+    sha256: 48115770ad764a150e87e32fd7c903caf5255b384e99f8bf49d9051000061309
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2015.geojson
+  - name: cleaned-nightlights_districts_2015.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2015 district map with the Cuddalore ring repaired
+    size_bytes: 28199703
+    sha256: 5234057804593d2d1172744f873f1ddc736a1975a835302eb497821a471f0783
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2015.geojson
   - name: nightlights_districts_2016.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2016 nightlight statistics
+    description: Original 2016 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28204523
+    sha256: 633560ea9a2aba098cb9071dd63d54581ddce980ba50579e3f5a1e60bbd30ab2
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2016.geojson
+  - name: cleaned-nightlights_districts_2016.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2016 district map with the Cuddalore ring repaired
+    size_bytes: 28200277
+    sha256: bc90b4ee1a67b6527a7414e7896c467ca68d60a95f31ec61d262910f20153169
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2016.geojson
   - name: nightlights_districts_2017.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2017 nightlight statistics
+    description: Original 2017 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28203455
+    sha256: 3d6d5a3fce1d108951e888c0678c274100f7a546c92a5816ebf120c5f95e5eb6
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2017.geojson
+  - name: cleaned-nightlights_districts_2017.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2017 district map with the Cuddalore ring repaired
+    size_bytes: 28199209
+    sha256: 113127ffb41f94ba8db99e5e4723cb6e887b7303555699458d277ce969834326
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2017.geojson
   - name: nightlights_districts_2018.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2018 nightlight statistics
+    description: Original 2018 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202408
+    sha256: 80fd7581283e536acf5b283ee7f663771d6148c935741828750ae96193661388
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2018.geojson
+  - name: cleaned-nightlights_districts_2018.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2018 district map with the Cuddalore ring repaired
+    size_bytes: 28198162
+    sha256: ab9b66d50831f1a008c2aa9f25b1d5ec3ff576ec68e569206dd32930b710b3b3
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2018.geojson
   - name: nightlights_districts_2019.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2019 nightlight statistics
+    description: Original 2019 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202339
+    sha256: 1d893b2a551b99a90baaff0085077a7ce743ec19ec91f263ecf978480baf0ece
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2019.geojson
+  - name: cleaned-nightlights_districts_2019.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2019 district map with the Cuddalore ring repaired
+    size_bytes: 28198093
+    sha256: b2298458bc71dd404f8e42aab8cd3001593a760b090054d5749288db50b70399
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2019.geojson
   - name: nightlights_districts_2020.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2020 nightlight statistics
+    description: Original 2020 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202844
+    sha256: f8ec44988cf29ef134203f4458ba2ef10b38f52c0d78331ff457a62bd1d78719
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2020.geojson
+  - name: cleaned-nightlights_districts_2020.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2020 district map with the Cuddalore ring repaired
+    size_bytes: 28198598
+    sha256: 0bf6e68bf45d3896fc4ee63b516ed68282ae74f307ffcd62faefc86b25de12c3
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2020.geojson
   - name: nightlights_districts_2021.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2021 nightlight statistics
+    description: Original 2021 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202831
+    sha256: d68d9ee002cea012f82847403252e7cd4421efa8d89acf73adc4242a15e0c64d
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2021.geojson
+  - name: cleaned-nightlights_districts_2021.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2021 district map with the Cuddalore ring repaired
+    size_bytes: 28198585
+    sha256: 9c3b02646646b918dd0af9a51913c44084e2e3fa5baadd90aa8e09133191c350
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2021.geojson
   - name: nightlights_districts_2022.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2022 nightlight statistics
+    description: Original 2022 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202556
+    sha256: cfac43bf0c59356ec0d46b2a8e0ef70ca11430d411bb3be54890a3eebe177b45
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2022.geojson
+  - name: cleaned-nightlights_districts_2022.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2022 district map with the Cuddalore ring repaired
+    size_bytes: 28198310
+    sha256: f53c806aa14c8696f1629307e8d9f0735888834939c37441df5c7e708f1a46c3
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2022.geojson
   - name: nightlights_districts_2023.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2023 nightlight statistics
+    description: Original 2023 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202190
+    sha256: 7fd4a779a1e0f9478a19c1819b86bfcd888f6dc18505f3fefc9dcd407aa32402
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2023.geojson
+  - name: cleaned-nightlights_districts_2023.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2023 district map with the Cuddalore ring repaired
+    size_bytes: 28197944
+    sha256: f3f1f1564a164830cffab4a42c6ffe62520c8701efe968bdb670673f6cb48092
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2023.geojson
   - name: nightlights_districts_2024.geojson
     format: geojson
     size: 27 MB
     storage: release
-    description: District polygons with 2024 nightlight statistics
+    description: Original 2024 district map, including the Cuddalore ring self-intersection
+    size_bytes: 28202030
+    sha256: 4621f3f021df641ecae2542becc0e798ff3290ec92403fccce72661320617b70
+    row_count: 641
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/nightlights_districts_2024.geojson
+  - name: cleaned-nightlights_districts_2024.geojson
+    format: geojson
+    size: 26.9 MB
+    storage: release
+    description: 2024 district map with the Cuddalore ring repaired
+    size_bytes: 28197784
+    sha256: 9de50d85d6a2cbe3108cd7e3caafe87e6b8013aeec44d83217dcd4f9781871ba
+    row_count: 641
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/remote-sensing/nightlights/cleaned-nightlights_districts_2024.geojson
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/remote-sensing/nightlights
 - name: population-density
   title: Gridded Population Density (WorldPop)
