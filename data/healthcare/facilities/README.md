@@ -38,3 +38,5 @@ Point features with properties including facility name, type (PHC, CHC, sub-cent
 ## Original NIC point-data licence
 
 [India Open Government License](https://www.data.gov.in/Godl)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/healthcare-facilities/)

@@ -44,3 +44,5 @@ python scripts/release_layers/mgnrega.py source output
 Ministry of Rural Development figures via bharatlas, GODL-India. District boundaries from LGD via Indian Open Maps.
 
 [Reuse terms](https://www.data.gov.in/government-open-data-license-india)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-mgnrega/)

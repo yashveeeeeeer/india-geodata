@@ -98,3 +98,5 @@ District boundaries: [DataMeet](https://github.com/datameet/maps), Census 2011.
 ## License
 
 CC BY 4.0, following the Li et al. data (CC BY 4.0). The Chen et al. data are CC0 1.0. District boundaries are CC BY 4.0 (DataMeet).
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/nightlights-dmsp-viirs/)

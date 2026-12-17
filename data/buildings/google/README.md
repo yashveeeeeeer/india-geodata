@@ -30,3 +30,5 @@ Sirko et al., Google Open Buildings -- see upstream documentation for full citat
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) -- Creative Commons Attribution 4.0 International
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/buildings-google/)

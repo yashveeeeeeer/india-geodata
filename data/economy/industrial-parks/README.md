@@ -47,3 +47,5 @@ python scripts/release_layers/parks.py source output
 GatiShakti industrial park data via Indian Open Maps. Reference boundaries from LGD, Indian Open Maps, Survey of India and DataMeet. Original source terms apply.
 
 [Reuse terms](https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-industrial-parks/)

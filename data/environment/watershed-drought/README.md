@@ -48,3 +48,5 @@ python scripts/release_layers/drought.py source output
 CoRE Stack drought data via bharatlas, CC BY 4.0. Changes include merging repeated watershed records, checking weekly classes and adding district references. Boundary checks use LGD, Indian Open Maps, Survey of India and DataMeet.
 
 [Reuse terms](https://creativecommons.org/licenses/by/4.0/)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-watershed-drought/)

@@ -25,3 +25,5 @@ python scripts/build-wfp-prices.py source out
 ```
 
 The three tables reconcile to all 216,151 source observations. Every observation ID matched the directory and all 164 market points matched their published coordinates.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-food-prices/)

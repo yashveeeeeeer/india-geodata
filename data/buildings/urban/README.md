@@ -27,3 +27,5 @@ Two downloads were restored from the upstream release on 14 December 2026. Files
 ## License
 
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) -- Public Domain
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/buildings-urban/)

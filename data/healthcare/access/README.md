@@ -25,3 +25,5 @@ python scripts/build-service-access.py source out
 ```
 
 Only ADM2 rows are used. The source national rows carry an inconsistent geographic label. The script checks names, keys, threshold sets, cumulative shares and totals, then converts metres to kilometres and seconds to minutes. The published files exclude boundary geometry. See the release manifest for input and output hashes.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/healthcare-access/)

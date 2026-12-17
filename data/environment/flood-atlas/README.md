@@ -39,3 +39,5 @@ sub-continental river basins, *Hydrology and Earth System Sciences*, 28,
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-flood-atlas/)

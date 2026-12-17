@@ -27,3 +27,5 @@ python scripts/build-fapar-india.py source out
 ```
 
 The builder checks archive integrity, grid alignment, dates, product versions and unique keys. Both tables were compared after reading them back. A separate point-in-polygon check reproduced the cell counts and means for every district on eight dates, including both provisional periods.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-vegetation-anomalies/)

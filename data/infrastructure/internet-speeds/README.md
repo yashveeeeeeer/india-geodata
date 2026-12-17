@@ -48,3 +48,5 @@ python scripts/release_layers/speedtest.py source output
 Speedtest® by Ookla® Global Fixed and Mobile Network Performance Maps, Q3 2026, accessed on 17 December 2026 via AWS. India Geodata selected Indian tiles and calculated district medians. CC BY-NC-SA 4.0. Boundary credits include Survey of India, DataMeet, LGD and Indian Open Maps.
 
 [Reuse terms](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/infrastructure-internet-speeds/)

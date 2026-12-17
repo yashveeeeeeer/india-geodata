@@ -17,3 +17,5 @@ python scripts/build-births-pregnancies.py source out
 ```
 
 The source notes and grid names agree on 2015. Both grids have identical transforms and valid values in all 640 districts. The minimum sample is 13 cells.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/health-births-pregnancies/)

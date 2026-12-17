@@ -35,3 +35,5 @@ See [sources](SOURCES.md) and [terms](TERMS.md). Checked 2026-11-28.
 [Download the GIS package](https://github.com/yashveeeeeeer/india-geodata/releases/download/electoral-gis-2026-11-28/eci-electoral-gis.zip) (3.3 MB). 542 reported constituencies mapped. Surat's uncontested result is absent from this source. Community boundaries are approximate.
 
 See [GIS usage, processing and component credits](GIS.md) and the [audit](gis-audit.json).
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-eci/)

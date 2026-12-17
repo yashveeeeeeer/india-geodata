@@ -37,3 +37,5 @@ gh release download census/2011 --repo yashveeeeeeer/india-geodata
 
 - SHRUG data: **CC-BY-NC-SA 4.0** (Development Data Lab)
 - All other data: **CC0** (Public Domain)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/census-2011/)

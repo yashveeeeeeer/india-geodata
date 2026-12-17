@@ -21,3 +21,5 @@ python scripts/build-flood-proxies.py source out
 ```
 
 Each derived raster matched the source grid and visibility mask pixel for pixel. The three original ZIP archives passed byte comparisons and integrity checks.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-flood-proxies/)

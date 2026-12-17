@@ -39,3 +39,5 @@ PDF outline maps of India (political and physical) along with a vector map shape
 ## License
 
 **CC BY 4.0** (Creative Commons Attribution 4.0 International)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/soi-reference/)

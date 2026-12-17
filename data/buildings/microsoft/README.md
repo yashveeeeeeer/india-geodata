@@ -28,3 +28,5 @@ For map display, use the two PMTiles files with `ms_buildings_india.mosaic.json`
 ## License
 
 [ODbL](https://opendatacommons.org/licenses/odbl/) -- Open Database License
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/buildings-microsoft/)

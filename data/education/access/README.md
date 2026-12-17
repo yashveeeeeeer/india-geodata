@@ -7,3 +7,5 @@ Use `school-access.csv` for total and school-age population counts and percentag
 Join `shapeID` to [2021 geoBoundaries districts](https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2_simplified.geojson). The source data and these tables carry CC BY-SA terms. Credit HeiGIT, OpenStreetMap contributors and WorldPop.
 
 [Shared methods, attribution and build instructions](https://github.com/yashveeeeeeer/india-geodata/tree/main/data/healthcare/access)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/education-access/)

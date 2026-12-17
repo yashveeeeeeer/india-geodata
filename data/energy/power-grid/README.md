@@ -14,3 +14,5 @@ OSM power=line, power=cable and power=minor_line ways and power=substation nodes
 Join formats using feature_id. The CSV has WKT geometry; the GeoPackage separates power_lines, substation_points and substation_polygons. Minor distribution lines use the minor_distribution_lines layer in GeoPackage and the layer/power fields in CSV and GeoJSON. Earlier editions remain available and do not contain minor distribution lines. Keep OpenStreetMap attribution and the ODbL licence with redistributed or derived databases.
 
 Downloads: https://yashveeeeeeer.github.io/india-geodata/grid-urban/#energy-power-grid
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/energy-power-grid/)

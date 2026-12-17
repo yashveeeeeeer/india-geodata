@@ -17,3 +17,5 @@ python scripts/build-built-up-surface.py source out
 ```
 
 All five epochs have valid cells in 640 districts. A separate extraction for Pune matched the valid cell counts and built-up area in all five years.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-built-up-surface/)

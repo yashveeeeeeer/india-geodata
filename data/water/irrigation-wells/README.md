@@ -46,3 +46,5 @@ python scripts/release_layers/wells.py source output
 Sixth Minor Irrigation Census, Minor Irrigation (Statistics) Wing, Ministry of Jal Shakti, via data.gov.in and bharatlas. GODL-India. District boundaries from LGD via Indian Open Maps.
 
 [Reuse terms](https://www.data.gov.in/government-open-data-license-india)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/water-irrigation-wells/)

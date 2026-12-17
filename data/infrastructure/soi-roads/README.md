@@ -51,3 +51,5 @@ gh release download infra/soi-roads --repo yashveeeeeeer/india-geodata
 ## License
 
 **CC0 1.0** (Public Domain)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-soi-roads/)

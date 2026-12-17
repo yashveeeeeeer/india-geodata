@@ -33,3 +33,5 @@ gh release download infra/ml-roads --repo yashveeeeeeer/india-geodata
 
 - **Microsoft Roads:** ODbL (Open Database License)
 - **Facebook Roads:** MIT License
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-ml-roads/)

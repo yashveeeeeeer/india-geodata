@@ -57,3 +57,5 @@ gh release download police/jurisdictions --repo yashveeeeeeer/india-geodata
 
 - **Jurisdictions:** CC0 (Public Domain)
 - **Stations:** See source repository for details
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/police-jurisdictions/)

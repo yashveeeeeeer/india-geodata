@@ -46,3 +46,5 @@ flood research. *Nat Hazards* 108, 619–633 (2021).
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-flood-inventory/)

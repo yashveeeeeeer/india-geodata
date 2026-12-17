@@ -17,3 +17,5 @@ python scripts/build-road-surfaces.py source out
 ```
 
 The source passed SQLite integrity checks. All 13,227,509 rows reconcile to the coverage tables. All exported lines are valid and have a class.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-road-surfaces/)

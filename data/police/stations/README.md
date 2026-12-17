@@ -19,3 +19,5 @@ Point features with properties including station name, district, and state.
 ## License
 
 See source repository for licensing details.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/police-stations/)

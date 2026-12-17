@@ -51,3 +51,5 @@ python scripts/release_layers/housing.py source output
 Housing figures from the Ministry of Housing and Urban Affairs. CityFinance and Swachh Bharat Mission boundaries via bharatlas. Reference boundaries from LGD, Indian Open Maps, Survey of India and DataMeet. Each source retains its terms.
 
 [Reuse terms](https://pmay-urban.gov.in/city-additional-details)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-urban-housing/)

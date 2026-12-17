@@ -13,3 +13,5 @@ This Repository contains
 **License**
 
 The dataset is created by the Pune chapter of the DataMeet Trust, Bangalore, India, and is shared under [Creative Commons Attribution-ShareAlike 2.5 India](http://creativecommons.org/licenses/by-sa/2.5/in/) license.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/kolkata-legacy-wards/)

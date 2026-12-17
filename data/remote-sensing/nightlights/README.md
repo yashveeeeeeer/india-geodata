@@ -89,3 +89,5 @@ gh release download remote-sensing/nightlights --repo yashveeeeeeer/india-geodat
 ## License
 
 MIT License (pipeline code). Satellite data governed by NOAA/EOG terms. District boundaries under CC BY 4.0 (DataMeet).
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/nightlights-viirs/)

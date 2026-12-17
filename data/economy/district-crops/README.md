@@ -17,3 +17,5 @@ python scripts/build-district-crops.py source out
 ```
 
 All 455,359 rows reconcile to the two tables. All 740 code pairs matched the LGD layer. Eight reference geometries needed repair and are flagged in the GeoPackage.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-district-crops/)

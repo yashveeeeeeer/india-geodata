@@ -19,3 +19,5 @@ python scripts/build-surface-water-change.py source out
 ```
 
 Both layers contained valid samples in all 640 districts. The build checks the two grids for alignment, allowed values, band order and NoData encoding.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/water-surface-change/)

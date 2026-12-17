@@ -44,3 +44,5 @@ Located in the `hyderabad/` subdirectory:
 ## License
 
 **[CC-BY-SA 2.5 India](https://creativecommons.org/licenses/by-sa/2.5/in/)** for the original Hyderabad files, as stated in their original README. Their boundary/source date is undocumented. OSM additions are separately licensed under ODbL 1.0.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-landuse/)

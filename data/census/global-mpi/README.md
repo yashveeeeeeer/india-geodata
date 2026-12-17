@@ -19,3 +19,5 @@ python scripts/build-global-mpi.py source out
 ```
 
 All five indicators match both source tables. The LGD checksum matches the published state release. Both map formats contain 36 valid geometries with unique state codes.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/population-global-mpi/)

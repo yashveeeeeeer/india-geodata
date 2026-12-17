@@ -43,3 +43,5 @@ python scripts/release_layers/products.py source output
 Products and sectors from DPIIT and Invest India. District boundaries from the Local Government Directory via Indian Open Maps. Original source terms apply.
 
 [Reuse terms](https://static.investindia.gov.in/s3fs-public/2026-02/odop_product_list.pdf)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-district-products/)

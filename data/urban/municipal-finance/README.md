@@ -45,3 +45,5 @@ python scripts/release_layers/cityfinance.py source output
 CityFinance accounts and Swachh Bharat Mission boundaries via bharatlas, GODL-India. District and country checks use LGD, Indian Open Maps, Survey of India and DataMeet.
 
 [Reuse terms](https://www.data.gov.in/government-open-data-license-india)
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-municipal-finance/)

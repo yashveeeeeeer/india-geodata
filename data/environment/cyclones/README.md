@@ -22,3 +22,5 @@ Install `requirements-constituency-data.txt` and decompress the source archive. 
 ```sh
 python scripts/build-india-storms.py ibtracs-ni-source.csv output docs/cyclones/tracks.json
 ```
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/cyclones/)

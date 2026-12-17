@@ -19,3 +19,5 @@ python scripts/build-district-terrain.py source out --workers 3
 ```
 
 All 391 raster checksums matched the inventory. A separate calculation on ten districts reproduced their sample counts, three elevation percentiles and median slopes.
+
+[Dataset guide, downloads and source terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-district-terrain/)
