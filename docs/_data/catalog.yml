@@ -5544,7 +5544,8 @@
   title: Inland Waterways
   description: Inland waterway routes, navigation canals, facilities (terminals, jetties,
     lighthouses, beacons), navigation locks, ferry routes, and steamer services from
-    WRIS and Survey of India.
+    WRIS and Survey of India. The cleaned ferry and steamer files omit 10 rows with
+    no usable line. Two ferry routes retain only their nonzero segments.
   category: infrastructure
   level: inland-waterways
   formats:
@@ -5555,7 +5556,6 @@
   storage: release
   release_tag: infra/inland-waterways
   url: data/infrastructure/inland-waterways
-  last_updated: "2026-03-15"
   sources:
   - name: Water Resources Information System (WRIS)
     url: https://indiawris.gov.in/
@@ -5570,6 +5570,7 @@
     spatial: India (national)
     temporal: '2024'
     admin_level: null
+  last_updated: '2026-03-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: SOI_Ferries.geojsonl.7z
@@ -5707,6 +5708,16 @@
     size: 23 KB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/inland-waterways/WRIS_Waterway_facilities.pmtiles
+  - name: cleaned-SOI_Ferries.parquet
+    format: parquet
+    size: 1.5 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/inland-waterways/cleaned-SOI_Ferries.parquet
+  - name: cleaned-SOI_Steamer_service.parquet
+    format: parquet
+    size: 218 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/inland-waterways/cleaned-SOI_Steamer_service.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/inland-waterways
 - name: infra-ml-roads
   title: ML Road Detections (Microsoft + Facebook)
@@ -6083,7 +6094,9 @@
   title: Indian Railways
   description: Comprehensive Indian railway data -- track lines, stations, level crossings,
     sidings, metros, dedicated freight corridors, goods sheds, railway lands, and
-    bridges from IR GeoPortal, Survey of India, GatiShakti, and Bhuvan.
+    bridges from IR GeoPortal, Survey of India, GatiShakti, and Bhuvan. The cleaned
+    metro file retains 17 of 19 features. The two excluded records each repeat a single
+    coordinate.
   category: infrastructure
   level: railways
   formats:
@@ -6118,7 +6131,7 @@
     spatial: India (national)
     temporal: '2024'
     admin_level: null
-  last_updated: "2026-03-15"
+  last_updated: '2026-03-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bhuvan_Railway_bridges.geojsonl.7z
@@ -6321,6 +6334,11 @@
     size: 6.0 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/railways/SOI_Railway_Tracks.pmtiles
+  - name: cleaned-SOI_Metros.parquet
+    format: parquet
+    size: 22 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/railways/cleaned-SOI_Metros.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/railways
 - name: infra-road-surfaces
   title: Road Surfaces (HeiGIT)
@@ -7146,7 +7164,8 @@
   title: SOI Roads and Transport Structures
   description: Road network and transport infrastructure from Survey of India topographic
     maps -- includes roads, tracks, bridges, tolls, mountain passes, causeways, culverts,
-    viaducts, fords, and glacier routes.
+    viaducts, fords, and glacier routes. The cleaned glacier routes file omits two
+    collapsed lines and retains the usable segment of route 243.
   category: infrastructure
   level: soi-roads
   formats:
@@ -7157,7 +7176,6 @@
   storage: release
   release_tag: infra/soi-roads
   url: data/infrastructure/soi-roads
-  last_updated: "2026-03-15"
   sources:
   - name: Survey of India (indiamaps.gov.in)
     url: https://indiamaps.gov.in/
@@ -7169,6 +7187,7 @@
     spatial: India (national)
     temporal: '2024'
     admin_level: null
+  last_updated: '2026-03-15'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: SOI_Bridges.geojsonl.7z
@@ -7316,6 +7335,11 @@
     size: 413 KB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/soi-roads/SOI_Viaducts.pmtiles
+  - name: cleaned-SOI_Routes_over_glaciers.parquet
+    format: parquet
+    size: 107 KB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/soi-roads/cleaned-SOI_Routes_over_glaciers.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/infra/soi-roads
 - name: infra-urban-roads
   title: Urban Roads

@@ -24,7 +24,18 @@ All files are distributed via GitHub Releases.
 
 Each dataset is available in Parquet, PMTiles, and GeoJSONL.7z formats.
 
-**Total:** ~500 MB
+## Line geometry checks
+
+The cleaned ferry and steamer files omit 10 rows with no usable line. Two ferry routes retain only their nonzero segments.
+
+| Original GeoParquet | Cleaned GeoParquet | Rows before and after |
+| --- | --- | ---: |
+| [SOI_Ferries.parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/inland-waterways/SOI_Ferries.parquet) | [cleaned-SOI_Ferries.parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/inland-waterways/cleaned-SOI_Ferries.parquet) | 9,517 to 9,509 |
+| [SOI_Steamer_service.parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/inland-waterways/SOI_Steamer_service.parquet) | [cleaned-SOI_Steamer_service.parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/inland-waterways/cleaned-SOI_Steamer_service.parquet) | 295 to 293 |
+
+A component with all vertices at one coordinate cannot describe a route. The separate line extracts keep all other vertices, their order and the original attributes. Record IDs are local to each layer.
+
+See the [affected IDs and build steps](../soi-line-checks.md). The GeoJSONL archives and vector tiles retain the original geometry.
 
 ## Download
 
