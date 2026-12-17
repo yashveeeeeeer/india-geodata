@@ -43,6 +43,9 @@
     <div class="container">
       <p>Site content is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Dataset terms vary by source; check each download.</p>
       <p>Built with open data from India's government portals and community projects.{% if site.data.chai %} &middot; {% include chai-link.html %}{% endif %}</p>
+      {% if jekyll.environment == "production" %}
+      <p>This site uses <a href="https://developers.cloudflare.com/web-analytics/about/">Cloudflare Web Analytics</a> to count page views and visits without tracking cookies.</p>
+      {% endif %}
     </div>
   </footer>
 
@@ -53,6 +56,9 @@
 
   {% if page.url == "/" %}
   <script src="{{ site.baseurl }}/assets/js/catalog.js?v=8"></script>
+  {% endif %}
+  {% if jekyll.environment == "production" %}
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f46d5ba63dc74ba48aa98ae71e386b0e"}'></script>
   {% endif %}
 </body>
 </html>
