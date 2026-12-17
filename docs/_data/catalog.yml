@@ -17015,3 +17015,81 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-watershed-drought-2026-12/raw-drought.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-watershed-drought-2026-12
+- name: education-colleges
+  title: Colleges by AISHE Code
+  description: 25,443 colleges in the 2020 NCOG directory. The map covers 19,959 colleges
+    whose coordinates match their reported state and district.
+  category: education
+  level: college
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: Source terms
+  storage: release
+  release_tag: india-colleges-2026-12
+  url: data/education/colleges
+  sources:
+  - name: NCOG college locations
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/education
+    authority: National Centre of Geo-informatics via Indian Open Maps
+  - name: AISHE survey reports
+    url: https://aishe.gov.in/document-category/aishe-final-reports/
+    authority: Ministry of Education
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: NCOG college records via Indian Open Maps. Boundary checks use LGD,
+    Indian Open Maps, Survey of India and DataMeet. Original source terms apply.
+  coverage:
+    spatial: 34 states and union territories
+    temporal: Survey year 2020
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-college-directory.csv
+    format: CSV
+    size: 5.1 MB
+    storage: release
+    description: Cleaned college directory
+    size_bytes: 5350910
+    sha256: 61071db9aa5358f6f8102dd5e358ceb9944769e6ddcc6f0bf2822fd1930b3be5
+    row_count: 25443
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-colleges-2026-12/cleaned-college-directory.csv
+  - name: cleaned-colleges.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 1.5 MB
+    storage: release
+    description: Cleaned colleges
+    size_bytes: 1591805
+    sha256: f19a964c8ca5df7700e664bbbdca65a6e425513b1360c238c8db8cefc2e40279
+    row_count: 19959
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-colleges-2026-12/cleaned-colleges.gpkg.zip
+  - name: cleaned-colleges.parquet
+    format: GeoParquet
+    size: 991 KB
+    storage: release
+    description: Cleaned colleges
+    size_bytes: 1014701
+    sha256: 5587e89f6297f315b2007a105e42fad840eeb0fb24249b44a33876506fc61124
+    row_count: 19959
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-colleges-2026-12/cleaned-colleges.parquet
+  - name: raw-colleges.parquet
+    format: GeoParquet
+    size: 3.3 MB
+    storage: release
+    description: Raw colleges
+    size_bytes: 3498077
+    sha256: 4769143a084d9ac742b08ec74294ec25181406f220c7f14ac1b6ed52f1b8be8c
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/education/NCOG_Colleges.parquet
+    row_count: 25443
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-colleges-2026-12/raw-colleges.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-colleges-2026-12
