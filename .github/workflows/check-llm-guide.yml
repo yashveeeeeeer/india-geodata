@@ -1,0 +1,31 @@
+name: Check LLM guide
+
+# Run on every PR so a required check can also complete on non-data changes.
+on:
+  pull_request:
+  merge_group:
+
+permissions:
+  contents: read
+
+jobs:
+  guide:
+    name: LLM guide coverage
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            /scripts/
+            /tests/
+            /docs/
+            /data/**/metadata.json
+            /data/**/*.md
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml
+      - run: python scripts/validate-metadata.py
+      - run: python -m unittest discover -s tests -p test_llm_guide.py

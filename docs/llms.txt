@@ -1,0 +1,177 @@
+# India Geodata
+
+> Find Indian geospatial data by question, geographic unit and reference period. Each subject below lists one JSON record per dataset with coverage, sources, terms and download options.
+
+Choose the geography your observations use. A district can keep its code after a split. For a 2011 Census table, use the Census 2011 district bundle even if every code also matches a newer boundary file.
+
+For a current map, choose the most recent verified edition that covers the requested area and unit. Start with `coverage.temporal`, then check file notes and any `guide_url`. The newest upload, `last_updated` and `checked_on` cannot establish the observation or boundary date. If the date is unverified, say so. Use earlier editions for matching historical questions or replication.
+
+For an election map, match the election, state and constituency level to the boundary registry. Read `vintage` and `caution` before joining votes. A polling station, an assembly constituency and a parliamentary constituency are different units.
+
+Read the linked metadata and any README before downloading. For new work, exclude superseded and archive-only files. Never use damaged files. Select the smallest complete set from `files[].download_url` or `bundles[].url`. Follow `external_url` for external datasets. Other files in a shared release may belong to a different dataset. If the required edition is missing, report the gap.
+
+Check size, geographic coverage and `format_counts` before choosing a format. Keep Shapefile components and split archive parts together. Verify supplied checksums. Preserve leading zeros in codes, check join cardinality and unmatched records on both sides, and verify the coordinate system before measuring distance or area.
+
+Report the dataset ID, source, edition, geographic unit, file URL, applicable terms and limitations. Distinguish missing observations from zero. For time series, identify changes in boundaries and partial periods.
+
+## Choosing an edition
+
+- [Complete Census 2001 and 2011 district Shapefiles](https://yashveeeeeeer.github.io/india-geodata/downloads/districts/)
+- [Historical state snapshots, approximations and unresolved geometry](https://yashveeeeeeer.github.io/india-geodata/historical-states/)
+- [Constituency editions by level, region, vintage and caution](https://yashveeeeeeer.github.io/india-geodata/electoral/editions.json)
+- [Election results by collection and unit of observation](https://yashveeeeeeer.github.io/india-geodata/electoral/results/catalog.json)
+- [Nightlights by boundary edition, sensor and reporting period](https://yashveeeeeeer.github.io/india-geodata/nightlights/)
+- [Station readings and air quality coverage](https://yashveeeeeeer.github.io/india-geodata/projects/air-quality/)
+
+## Administrative boundaries
+
+- [National outlines, island coverage and partial source files](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-country.json)
+- [State and union territory polygons by source](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-states.json)
+- [District polygons for Census years and other administrative editions](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-districts.json)
+- [Revenue divisions grouping districts in selected states](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-divisions.json)
+- [Tehsil, taluka and mandal boundaries](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-subdistricts.json)
+- [Community development block boundaries](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-blocks.json)
+- [Gram panchayat areas for local government](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-panchayats.json)
+- [Village polygons for area joins](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-villages.json)
+- [Settlement points, village blocks and built-up areas](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-habitations.json)
+- [Uttarakhand village renamings and provisional matches](https://yashveeeeeeer.github.io/india-geodata/datasets/uttarakhand-village-aliases-2026.json)
+
+## Population and census
+
+- [Census 2011 demographics and administrative geometries](https://yashveeeeeeer.github.io/india-geodata/datasets/census-2011.json)
+- [Historical district snapshots and approximated state polygons](https://yashveeeeeeer.github.io/india-geodata/datasets/census-historical.json)
+- [WorldPop estimates by age and sex on Census 2011 districts](https://yashveeeeeeer.github.io/india-geodata/datasets/population-age-sex.json)
+- [Modelled population per square kilometre on a grid](https://yashveeeeeeer.github.io/india-geodata/datasets/population-density.json)
+- [Displacement events, recommended figures and supporting reports](https://yashveeeeeeer.github.io/india-geodata/datasets/population-displacement.json)
+- [Multidimensional poverty indicators and comparable survey regions](https://yashveeeeeeer.github.io/india-geodata/datasets/population-global-mpi.json)
+- [SHRUG village and town socioeconomic data from the publisher](https://yashveeeeeeer.github.io/india-geodata/datasets/shrug.json)
+
+## Economy
+
+- [Mandi and cold storage locations](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-agricultural-markets.json)
+- [Bank branches, extension counters and self-service points](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-banking-outlets.json)
+- [Commuting zones and their overlap with Census 2011 districts](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-commuting-zones.json)
+- [Crop area, production and yield with seasonal rows separate from totals](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-district-crops.json)
+- [Monthly food prices by market, zone or national series](https://yashveeeeeeer.github.io/india-geodata/datasets/economy-food-prices.json)
+
+## Elections
+
+- [Assembly constituency (AC) polygons by election and state](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-ac.json)
+- [Parliamentary constituency (PC) polygons including Assam and Jammu and Kashmir revisions](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-pc.json)
+- [Archived 2024 Lok Sabha results and derived winners, excluding Surat](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-eci.json)
+- [Recent winners, candidates and by-elections](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-inrolls.json)
+- [Polling station locations and 2019 Lok Sabha votes](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-sage.json)
+- [Historical general and assembly election candidates from TCPD](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-tcpd.json)
+- [Historical election results and Bhavnani source files](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-bhavnani.json)
+
+## Environment and hazards
+
+- [Monitor counts and proximity by state and district](https://yashveeeeeeer.github.io/india-geodata/datasets/air-quality-monitor-coverage.json)
+- [Emissions from individual sources, areas and district sectors](https://yashveeeeeeer.github.io/india-geodata/datasets/env-emission-sources.json)
+- [Daily IMD gridded rainfall from the publisher](https://yashveeeeeeer.github.io/india-geodata/datasets/env-imd-rainfall.json)
+- [Annual flood extent and separate risk tables](https://yashveeeeeeer.github.io/india-geodata/datasets/env-flood-atlas.json)
+- [Reported flood events by affected district](https://yashveeeeeeer.github.io/india-geodata/datasets/env-flood-inventory.json)
+- [Satellite flood estimates with a superseded Haryana map](https://yashveeeeeeer.github.io/india-geodata/datasets/env-flood-proxies.json)
+- [Storm tracks and intersections with Census districts](https://yashveeeeeeer.github.io/india-geodata/datasets/env-cyclones.json)
+- [Recorded epicentres, magnitudes and depths from USGS](https://yashveeeeeeer.github.io/india-geodata/datasets/env-earthquakes.json)
+- [Historical earthquake damage and casualties from NOAA](https://yashveeeeeeer.github.io/india-geodata/datasets/env-earthquake-impacts.json)
+- [Seismic hazard zones from the publisher](https://yashveeeeeeer.github.io/india-geodata/datasets/env-seismic-zones.json)
+- [Reported tsunami heights and inland flooding](https://yashveeeeeeer.github.io/india-geodata/datasets/env-tsunami-observations.json)
+- [Landslide records including repeat locations](https://yashveeeeeeer.github.io/india-geodata/datasets/env-landslides.json)
+- [Coastal regulation zones and shorelines](https://yashveeeeeeer.github.io/india-geodata/datasets/env-coastal.json)
+- [ALOS digital surface elevation grids from the publisher](https://yashveeeeeeer.github.io/india-geodata/datasets/env-dem.json)
+- [SRTM elevation and slope summaries for Census 2011 districts](https://yashveeeeeeer.github.io/india-geodata/datasets/env-district-terrain.json)
+- [Soil classes and mapping units](https://yashveeeeeeer.github.io/india-geodata/datasets/env-soil.json)
+- [Modelled soil bulk density by depth and prediction interval](https://yashveeeeeeer.github.io/india-geodata/datasets/env-soil-bulk-density.json)
+- [Land use and park polygons by source edition](https://yashveeeeeeer.github.io/india-geodata/datasets/env-landuse.json)
+- [ESA WorldCover satellite land cover classes](https://yashveeeeeeer.github.io/india-geodata/datasets/env-worldcover.json)
+- [Forest administration, recorded forest area and protection zones](https://yashveeeeeeer.github.io/india-geodata/datasets/env-forests.json)
+- [Annual canopy loss by Census district](https://yashveeeeeeer.github.io/india-geodata/datasets/env-tree-cover-loss.json)
+- [Satellite fire detections with possible repeat observations](https://yashveeeeeeer.github.io/india-geodata/datasets/env-firms.json)
+- [Fortnightly NDVI vegetation composites from Bhuvan](https://yashveeeeeeer.github.io/india-geodata/datasets/rs-ndvi.json)
+- [Ten-day vegetation anomalies in grids and district means](https://yashveeeeeeer.github.io/india-geodata/datasets/env-vegetation-anomalies.json)
+- [Mining land visible in historical imagery](https://yashveeeeeeer.github.io/india-geodata/datasets/env-mining-footprints.json)
+- [Mining lease and block polygons with unverified reuse terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-ugi-mining-leases-blocks.json)
+
+## Water
+
+- [Basins, sub-basins and watersheds for catchment analysis](https://yashveeeeeeer.github.io/india-geodata/datasets/water-hydro-boundaries.json)
+- [River and stream lines and polygons](https://yashveeeeeeer.github.io/india-geodata/datasets/water-rivers.json)
+- [Field measurements of river water quality](https://yashveeeeeeer.github.io/india-geodata/datasets/water-river-surveys.json)
+- [District counts of groundwater assessment units by status](https://yashveeeeeeer.github.io/india-geodata/datasets/water-groundwater-assessment.json)
+- [Pre-monsoon and post-monsoon water chemistry](https://yashveeeeeeer.github.io/india-geodata/datasets/water-groundwater-quality.json)
+- [Dams, canals, wells and irrigation structures](https://yashveeeeeeer.github.io/india-geodata/datasets/water-irrigation.json)
+- [Springs, waterfalls, islands and geothermal features](https://yashveeeeeeer.github.io/india-geodata/datasets/water-natural.json)
+- [Seasonal and permanent water transitions in grids and district totals](https://yashveeeeeeer.github.io/india-geodata/datasets/water-surface-change.json)
+- [Drains, ghats and urban water infrastructure](https://yashveeeeeeer.github.io/india-geodata/datasets/water-urban-water.json)
+- [Lake, reservoir, tank and pond geometries](https://yashveeeeeeer.github.io/india-geodata/datasets/water-waterbodies.json)
+- [Water Body Census points with ownership, use and condition](https://yashveeeeeeer.github.io/india-geodata/datasets/water-waterbody-census.json)
+- [Wetland polygons and Ramsar sites](https://yashveeeeeeer.github.io/india-geodata/datasets/water-wetlands.json)
+- [Glacier outlines with source observation dates](https://yashveeeeeeer.github.io/india-geodata/datasets/water-glaciers.json)
+
+## Transport and communications
+
+- [National highways, toll plazas and logistics parks](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-national-highways.json)
+- [Bharatmaps national, state and district road lines](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-nic-roads.json)
+- [Survey of India roads, tracks, passes and crossing structures](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-soi-roads.json)
+- [State PMGSY Shapefiles for roads, proposals and habitations](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-rural-roads.json)
+- [National PMGSY layers separating existing roads, candidates, proposals and bridges](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-pmgsy-roads.json)
+- [City road centrelines, bridges and flyovers](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-urban-roads.json)
+- [Road detections from satellite imagery](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-ml-roads.json)
+- [Paved and unpaved classifications with coverage gaps](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-road-surfaces.json)
+- [Rail tracks, stations, crossings and freight infrastructure](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-railways.json)
+- [Delhi bus and metro routes, stops and dated GTFS calendars](https://yashveeeeeeer.github.io/india-geodata/datasets/delhi-transit-source-guide.json)
+- [Navigable routes, locks and inland waterway facilities](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-inland-waterways.json)
+- [Ferry terminals and port features](https://yashveeeeeeer.github.io/india-geodata/datasets/infra-ferry-terminals.json)
+- [Airport, aerodrome and helipad locations](https://yashveeeeeeer.github.io/india-geodata/datasets/transport-airports.json)
+- [Fibre links, Wi-Fi hotspots and cell towers](https://yashveeeeeeer.github.io/india-geodata/datasets/indian_communications.json)
+- [Uttar Pradesh tower programme coverage and unreported districts](https://yashveeeeeeer.github.io/india-geodata/datasets/up-dbn-2026-09-30.json)
+
+## Energy
+
+- [Transmission and distribution lines, cables and substations](https://yashveeeeeeer.github.io/india-geodata/datasets/energy-power-grid.json)
+- [Coal, diesel and hydro plant locations and installed capacity](https://yashveeeeeeer.github.io/india-geodata/datasets/energy-power-plants.json)
+- [WRI plant archive including wind, solar and selected generation data](https://yashveeeeeeer.github.io/india-geodata/datasets/energy-wri-plants.json)
+
+## Cities and buildings
+
+- [City limits, zones, wards and facilities by municipality](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-municipal.json)
+- [Municipal ward polygons and separate urban local body layers](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-wards.json)
+- [Legacy Kolkata wards 1 to 141, excluding Joka additions](https://yashveeeeeeer.github.io/india-geodata/datasets/kolkata-legacy-wards.json)
+- [Neighbourhood points and boundaries](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-localities.json)
+- [Slum boundaries for selected cities](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-slums.json)
+- [Modelled urban centres and smaller towns](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-settlement-extents.json)
+- [Places by state or category and national map tiles](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-overture-places.json)
+- [Public and community toilets and urinals](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-public-toilets.json)
+- [Waste processing, storage, transfer and disposal locations](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-solid-waste.json)
+- [Built-up area by historical epoch and Census district](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-built-up-surface.json)
+- [City building footprints from Indian mapping programmes](https://yashveeeeeeer.github.io/india-geodata/datasets/buildings-urban.json)
+- [Google building footprints in tiles crossing state borders](https://yashveeeeeeer.github.io/india-geodata/datasets/buildings-google.json)
+- [Microsoft footprints with partial GeoParquet coverage and wider multipart archives](https://yashveeeeeeer.github.io/india-geodata/datasets/buildings-microsoft.json)
+- [Annual building count, area and volume estimates by district or constituency](https://yashveeeeeeer.github.io/india-geodata/datasets/buildings-temporal.json)
+
+## Postal and police geography
+
+- [Approximate PIN code areas and representative points](https://yashveeeeeeer.github.io/india-geodata/datasets/postal-pincodes.json)
+- [Post office locations, delivery status and recorded PIN codes](https://yashveeeeeeer.github.io/india-geodata/datasets/postal-post-offices.json)
+- [Police station service areas for selected states](https://yashveeeeeeer.github.io/india-geodata/datasets/police-jurisdictions.json)
+- [Police station point locations](https://yashveeeeeeer.github.io/india-geodata/datasets/police-stations.json)
+
+## Health and education
+
+- [NFHS-5 health and nutrition indicators by survey district](https://yashveeeeeeer.github.io/india-geodata/datasets/health-nfhs5-districts.json)
+- [Modelled births and pregnancies by grid cell and Census district](https://yashveeeeeeer.github.io/india-geodata/datasets/health-births-pregnancies.json)
+- [Health facility locations and hospital or clinic boundaries](https://yashveeeeeeer.github.io/india-geodata/datasets/healthcare-facilities.json)
+- [Population within road travel times of hospitals and primary care](https://yashveeeeeeer.github.io/india-geodata/datasets/healthcare-access.json)
+- [School, college and university locations](https://yashveeeeeeer.github.io/india-geodata/datasets/education-facilities.json)
+- [Population within road distances of schools](https://yashveeeeeeer.github.io/india-geodata/datasets/education-access.json)
+
+## Nightlights
+
+- [Annual and partial-year nightlights on fixed district, AC and PC boundaries](https://yashveeeeeeer.github.io/india-geodata/datasets/nightlights-boundaries.json)
+- [Earlier harmonized district series for replication](https://yashveeeeeeer.github.io/india-geodata/datasets/nightlights-dmsp-viirs.json)
+- [Earlier annual district VIIRS series for replication](https://yashveeeeeeer.github.io/india-geodata/datasets/nightlights-viirs.json)
+
+## Reference maps
+
+- [Survey of India map sheets, outlines and reference boundaries](https://yashveeeeeeer.github.io/india-geodata/datasets/soi-reference.json)

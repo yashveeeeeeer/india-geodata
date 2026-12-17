@@ -8,6 +8,8 @@ Geographic data for India, collected in one place for research, analysis, and ma
 
 Start with the [dataset catalog](https://yashveeeeeeer.github.io/india-geodata/). Choose a dataset, read its coverage and source notes, and download the files you need.
 
+The [LLM guide](https://yashveeeeeeer.github.io/india-geodata/llms.txt) lists datasets by use and links to a JSON record for each one. Check the observation period and boundary edition before choosing a file.
+
 Small files are stored in the [data folders](https://github.com/yashveeeeeeer/india-geodata/tree/main/data). Larger files are available through GitHub Releases. Some datasets link to the original publisher.
 
 With the GitHub CLI, you can download a specific file. For example, to get LGD state boundaries:

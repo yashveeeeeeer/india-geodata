@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   {% seo %}
+  {%- if page.url == "/" %}
+  <link rel="describedby" href="{{ '/llms.txt' | relative_url }}">
+  {%- endif %}
   <meta name="keywords" content="India GIS data, India shapefile download, India district boundaries, India geospatial data, India administrative boundaries, census 2011 boundaries, India electoral map, India village boundaries, India tehsil map, VIIRS nightlights India, India open data, free India map data, GeoJSON India, Parquet India, PMTiles India, India block boundaries, India panchayat boundaries, India constituency map, India forest cover data, India pincode boundaries">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,7 +45,7 @@
   <footer class="site-footer">
     <div class="container">
       <p>Site content is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Dataset terms vary by source; check each download.</p>
-      <p>Built with open data from India's government portals and community projects.{% if site.data.chai %} &middot; {% include chai-link.html %}{% endif %}</p>
+      <p>Built with open data from India's government portals and community projects.{% if page.url == "/" %}<br><a href="{{ '/llms.txt' | relative_url }}">LLM guide</a>{% endif %}{% if site.data.chai %} &middot; {% include chai-link.html %}{% endif %}</p>
     </div>
   </footer>
 

@@ -46,7 +46,20 @@ Requirements for inclusion:
 3. Create a `metadata.json` following the schema used by existing datasets
 4. Create or update the directory `README.md`
 5. Run `python scripts/validate-metadata.py` to check your metadata
-6. Submit a pull request with a clear description of the dataset
+6. Update the catalogue and LLM guide as described below
+7. Submit a pull request with a clear description of the dataset
+
+### Dataset discovery
+
+Add one line under the relevant subject in [`docs/llms.txt`](docs/llms.txt) in the same PR as the dataset. Use the exact `name` from `metadata.json` for the filename. Write a short label that distinguishes the dataset from similar options.
+
+```markdown
+- [District polygons for Census years and other administrative editions](https://yashveeeeeeer.github.io/india-geodata/datasets/admin-districts.json)
+```
+
+Update the label when the recommended use changes. Replace links for renamed datasets and remove links for deleted datasets. Mark earlier editions that remain available for replication. Document the period or its uncertainty in `coverage.temporal`. Keep source terms, file details and limitations in the dataset record.
+
+Install PyYAML and run `python scripts/generate-catalog.py` with an authenticated GitHub CLI to refresh the catalogue. Review the catalogue diff for missing release assets before committing. Run `python scripts/llm_guide.py` to check coverage offline. The site build generates the JSON records from the catalogue and source metadata. Do not commit generated JSON records.
 
 ## Style guide
 
