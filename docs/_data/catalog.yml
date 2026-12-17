@@ -16915,3 +16915,92 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-district-products-2026-12/raw-odop-v33.pdf
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-district-products-2026-12
+- name: env-watershed-drought
+  title: Drought by Micro-watershed
+  description: Weeks with mild, moderate or severe drought in 47,225 micro-watersheds.
+    The table covers eight monsoons from 2017 to 2024. Coverage varies by year.
+  category: environment
+  level: micro-watershed and monsoon
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: CC-BY-4.0
+  storage: release
+  release_tag: india-watershed-drought-2026-12
+  url: data/environment/watershed-drought
+  sources:
+  - name: Drought by micro-watershed
+    url: https://bharatlas.com/view/core_mws_drought
+    authority: CoRE Stack via bharatlas
+  - name: CoRE Stack
+    url: https://core-stack.org/
+    authority: CoRE Stack
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: CoRE Stack drought data via bharatlas, CC BY 4.0. Changes include
+    merging repeated watershed records, checking weekly classes and adding district
+    references. Boundary checks use LGD, Indian Open Maps, Survey of India and DataMeet.
+  coverage:
+    spatial: Selected watersheds in 436 districts
+    temporal: 2017 to 2024, with fewer observations in 2023 and 2024
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  files:
+  - name: cleaned-drought-weeks.csv
+    format: CSV
+    size: 27.3 MB
+    storage: release
+    description: Cleaned drought weeks
+    size_bytes: 28668650
+    sha256: 840fb29f82fd161f3e3d35988247d64b3bfa4c41fed5567a6975aa3fa151bc75
+    row_count: 377800
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-watershed-drought-2026-12/cleaned-drought-weeks.csv
+  - name: cleaned-watershed-index.csv
+    format: CSV
+    size: 2.6 MB
+    storage: release
+    description: Cleaned watershed index
+    size_bytes: 2761475
+    sha256: f68e8d38c1ce3ddf7fa56d0b134fd120d300ea1303b1f61b6787485ce0e77af0
+    row_count: 58368
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-watershed-drought-2026-12/cleaned-watershed-index.csv
+  - name: cleaned-watersheds.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 143.0 MB
+    storage: release
+    description: Cleaned watersheds
+    size_bytes: 149986774
+    sha256: 0521346c95492e94d2e4e4afa5e7189b9883e98be9601f740c4e76be5aa7c6f7
+    row_count: 47225
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-watershed-drought-2026-12/cleaned-watersheds.gpkg.zip
+  - name: cleaned-watersheds.parquet
+    format: GeoParquet
+    size: 137.1 MB
+    storage: release
+    description: Cleaned watersheds
+    size_bytes: 143728988
+    sha256: c369fad05dc35f9c9f4290adc6c0f7c29ff7a63d6657533424cd48f03ef6697f
+    row_count: 47225
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-watershed-drought-2026-12/cleaned-watersheds.parquet
+  - name: raw-drought.parquet
+    format: GeoParquet
+    size: 173.1 MB
+    storage: release
+    description: Raw drought
+    size_bytes: 181513186
+    sha256: be2f150d7e66008be9b3b3cc5f7d1d9371911ce72d79875514742154e849e207
+    source_url: https://data.bharatlas.com/agriculture/core-mws-drought/CoRE_MWS_Drought.3ad35821.parquet
+    row_count: 58368
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-watershed-drought-2026-12/raw-drought.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-watershed-drought-2026-12
