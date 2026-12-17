@@ -1,0 +1,219 @@
+{
+  "name": "infrastructure-airport-traffic",
+  "category": "infrastructure",
+  "title": "Airport Passenger Traffic and Aircraft Movements",
+  "level": "airport and financial year",
+  "description": "Annual passenger and aircraft movements at 145 airports. In 2025-26 these airports reported 420,089,356 passenger movements and 2,906,241 aircraft movements.",
+  "coverage": {
+    "spatial": "145 reporting airports in India",
+    "temporal": "2024-25 and 2025-26, April to March"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "AAI source terms and public domain airport locations",
+    "url": "https://aai.aero/en/disclaimer"
+  },
+  "terms_summary": "Traffic figures from Airports Authority of India. The reports link to AAI. Airport locations and identifiers from OurAirports are in the public domain. Boundary checks use LGD, Indian Open Maps, Survey of India and DataMeet.",
+  "sources": [
+    {
+      "name": "Passenger traffic, March 2026",
+      "url": "https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex3_0.pdf",
+      "authority": "Airports Authority of India"
+    },
+    {
+      "name": "Aircraft movements, March 2026",
+      "url": "https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex2_0.pdf",
+      "authority": "Airports Authority of India"
+    },
+    {
+      "name": "Passenger traffic, March 2025",
+      "url": "https://www.aai.aero/sites/default/files/traffic-news/Mar2k25Annex3_0.pdf",
+      "authority": "Airports Authority of India"
+    },
+    {
+      "name": "Airport identifiers and coordinates",
+      "url": "https://ourairports.com/data/",
+      "authority": "OurAirports"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "PDF"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-airport-traffic-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-airport-traffic.csv",
+      "format": "CSV",
+      "size_bytes": 11295,
+      "size": "11 KB",
+      "description": "Cleaned airport traffic",
+      "storage": "release",
+      "release_tag": "india-airport-traffic-2026-12",
+      "sha256": "36f4fc9b3c1f3d2c7ce8e8b9f183dc24c3337ed32c5bfe4f3308be02b130e3d2",
+      "derived": true,
+      "row_count": 290
+    },
+    {
+      "filename": "cleaned-airports.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 16568,
+      "size": "16 KB",
+      "description": "Cleaned airports",
+      "storage": "release",
+      "release_tag": "india-airport-traffic-2026-12",
+      "sha256": "11064d7c9178c491d166c323f5413d4ca7f459c7b23f7a8e74dc899629f27af3",
+      "derived": true,
+      "row_count": 145
+    },
+    {
+      "filename": "cleaned-airports.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 24542,
+      "size": "24 KB",
+      "description": "Cleaned airports",
+      "storage": "release",
+      "release_tag": "india-airport-traffic-2026-12",
+      "sha256": "7b6ac5b75f45dbff613f3e55b67bfbba84239bdd91930d1a336a8b56d6b01ac9",
+      "derived": true,
+      "row_count": 145
+    },
+    {
+      "filename": "cleaned-passenger-revisions-2024-25.csv",
+      "format": "CSV",
+      "size_bytes": 3675,
+      "size": "4 KB",
+      "description": "Cleaned passenger revisions 2024 25",
+      "storage": "release",
+      "release_tag": "india-airport-traffic-2026-12",
+      "sha256": "0131e73099fed270345483481e1c52bf76193c28d90d5733afc666226308068d",
+      "derived": true,
+      "row_count": 146
+    },
+    {
+      "filename": "raw-airports.csv",
+      "format": "CSV",
+      "size_bytes": 12790372,
+      "size": "12.2 MB",
+      "description": "OurAirports worldwide airport directory",
+      "storage": "release",
+      "release_tag": "india-airport-traffic-2026-12",
+      "sha256": "b5fc2447cbf57fcf6ab90c8008ccfa7af33d0bd995d0cd0d17d0ab13e0fbb363",
+      "derived": false,
+      "source_url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "row_count": 86581
+    },
+    {
+      "filename": "raw-movements-2026.pdf",
+      "format": "PDF",
+      "size_bytes": 489212,
+      "size": "478 KB",
+      "description": "AAI aircraft movements, March 2026",
+      "storage": "publisher",
+      "sha256": "5dc24a51aec9fd2536abe418d948ef6738ac1bdfc9693b0f333ef34b2197a904",
+      "derived": false,
+      "source_url": "https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex2_0.pdf"
+    },
+    {
+      "filename": "raw-passengers-2025.pdf",
+      "format": "PDF",
+      "size_bytes": 387632,
+      "size": "379 KB",
+      "description": "AAI passenger traffic, March 2025",
+      "storage": "publisher",
+      "sha256": "3b1abb3d23cc77c38f4bf08013136fc090e6707e396943e322e11553087fd8c6",
+      "derived": false,
+      "source_url": "https://www.aai.aero/sites/default/files/traffic-news/Mar2k25Annex3_0.pdf"
+    },
+    {
+      "filename": "raw-passengers-2026.pdf",
+      "format": "PDF",
+      "size_bytes": 491192,
+      "size": "480 KB",
+      "description": "AAI passenger traffic, March 2026",
+      "storage": "publisher",
+      "sha256": "cf694f01fc623695298beb51aa09444f6131f6246792ee2a7e85c0b7f50e05b0",
+      "derived": false,
+      "source_url": "https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex3_0.pdf"
+    },
+    {
+      "filename": "raw-sources.csv",
+      "format": "CSV",
+      "size_bytes": 659,
+      "size": "659 B",
+      "description": "Publisher downloads and checksums",
+      "storage": "release",
+      "release_tag": "india-airport-traffic-2026-12",
+      "sha256": "d6f8cf81a53cfa9c5cdbcc7e2407d18887b48d6a9f0cf6cd219919e9cb4e5a3f",
+      "derived": false,
+      "row_count": 3
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-passengers-2026.pdf",
+      "url": "https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex3_0.pdf",
+      "size_bytes": 491192,
+      "sha256": "cf694f01fc623695298beb51aa09444f6131f6246792ee2a7e85c0b7f50e05b0",
+      "retrieved_at": "2026-12-17T03:13:32.232226+00:00"
+    },
+    {
+      "filename": "raw-passengers-2025.pdf",
+      "url": "https://www.aai.aero/sites/default/files/traffic-news/Mar2k25Annex3_0.pdf",
+      "size_bytes": 387632,
+      "sha256": "3b1abb3d23cc77c38f4bf08013136fc090e6707e396943e322e11553087fd8c6",
+      "retrieved_at": "2026-12-17T03:13:35.661872+00:00"
+    },
+    {
+      "filename": "raw-movements-2026.pdf",
+      "url": "https://www.aai.aero/sites/default/files/traffic-news/Mar2k26Annex2_0.pdf",
+      "size_bytes": 489212,
+      "sha256": "5dc24a51aec9fd2536abe418d948ef6738ac1bdfc9693b0f333ef34b2197a904",
+      "retrieved_at": "2026-12-17T03:13:35.463131+00:00"
+    },
+    {
+      "filename": "raw-airports.csv",
+      "url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "size_bytes": 12790372,
+      "sha256": "b5fc2447cbf57fcf6ab90c8008ccfa7af33d0bd995d0cd0d17d0ab13e0fbb363",
+      "retrieved_at": "2026-12-17T03:13:37.822664+00:00",
+      "row_count": 86581
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/airtraffic.py",
+  "join_guidance": "Join the map and annual table on ident, the OurAirports identifier. Keep the AAI reporting label for comparison with the annual tables. Each row combines domestic and international traffic. Passenger counts include arrivals and departures. The year in a map column is the starting year of the financial year.\n\nBoth years use the April to March columns of the March 2026 reports. The revision table compares the 2024-25 passenger figures in two releases. A blank means the label was absent from that release. The raw airport directory covers the world.",
+  "limitations": [
+    "The 145 labels match across Annexures II C and III C. Their totals agree with both years in the March 2026 reports. The March 2025 airport rows exceed that report's printed passenger total by 15,905. The later edition reduces Goa by 15,905 and increases Hyderabad by 317,164. Dabolim and Mopa, Mumbai and Navi Mumbai, and the two Kanpur airports have separate identifiers. Agatti retains its point with blank LGD codes because the district polygon did not give a unique match."
+  ],
+  "row_unit": "One reporting airport per point and one airport per financial year in the annual table."
+}
