@@ -9,7 +9,7 @@ image:
 permalink: /maps/
 ---
 
-<div class="maps-page" id="mapMaker" data-base="{{ site.baseurl }}/maps/data/" data-assets="{{ site.baseurl }}/assets/" data-v="{{ site.time | date: '%s' }}">
+<div class="maps-page" id="mapMaker" data-base="{{ site.baseurl }}/maps/data/" data-assets="{{ site.baseurl }}/assets/" data-versions="{{ site.data.asset_versions.maps | jsonify | escape }}" data-xlsx="{{ site.data.asset_versions.xlsx }}">
   <noscript><p class="status">The map maker needs JavaScript.</p></noscript>
 
   <div class="maps-intro">
@@ -363,7 +363,7 @@ permalink: /maps/
   ]
 }
 </script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" integrity="sha384-9dCJK6nh7skY14HrcvlLYlFga9/MehJjL9ONWRflmiXNRuf8p2jiF4Y5PR881PTq" crossorigin="anonymous"></script>
-<script src="{{ site.baseurl }}/assets/js/maps-core.js?v={{ site.time | date: '%s' }}"></script>
-<script src="{{ site.baseurl }}/assets/js/maps.js?v={{ site.time | date: '%s' }}"></script>
+<script defer src="{{ site.baseurl }}/assets/vendor/d3-7.9.0.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
+<script defer src="{{ site.baseurl }}/assets/vendor/topojson-3.0.2.min.js" integrity="sha384-9dCJK6nh7skY14HrcvlLYlFga9/MehJjL9ONWRflmiXNRuf8p2jiF4Y5PR881PTq" crossorigin="anonymous"></script>
+<script defer src="{{ site.baseurl }}/assets/js/maps-core.js?v={{ site.data.asset_versions.js['maps-core'] }}"></script>
+<script defer src="{{ site.baseurl }}/assets/js/maps.js?v={{ site.data.asset_versions.js['maps'] }}"></script>

@@ -6,6 +6,7 @@ permalink: /projects/air-quality/
 ---
 
 <div class="aq" id="aq"
+     data-versions="{{ site.data.asset_versions.maps | jsonify | escape }}"
      data-maps="{{ site.baseurl }}/maps/data/"
      data-data="{{ site.baseurl }}/projects/air-quality/data/">
 
@@ -180,7 +181,7 @@ permalink: /projects/air-quality/
 
 <div class="aq-tip" id="aqTip"></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" integrity="sha384-9dCJK6nh7skY14HrcvlLYlFga9/MehJjL9ONWRflmiXNRuf8p2jiF4Y5PR881PTq" crossorigin="anonymous"></script>
-<script src="{{ site.baseurl }}/assets/js/aq-data.js?v=1"></script>
-<script src="{{ site.baseurl }}/assets/js/aq.js?v={{ site.time | date: '%s' }}"></script>
+<script defer src="{{ site.baseurl }}/assets/vendor/d3-7.9.0.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
+<script defer src="{{ site.baseurl }}/assets/vendor/topojson-3.0.2.min.js" integrity="sha384-9dCJK6nh7skY14HrcvlLYlFga9/MehJjL9ONWRflmiXNRuf8p2jiF4Y5PR881PTq" crossorigin="anonymous"></script>
+<script defer src="{{ site.baseurl }}/assets/js/aq-data.js?v={{ site.data.asset_versions.js['aq-data'] }}"></script>
+<script defer src="{{ site.baseurl }}/assets/js/aq.js?v={{ site.data.asset_versions.js['aq'] }}"></script>

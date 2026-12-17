@@ -25,8 +25,8 @@
 
   var BASE = root.dataset.base;
   var ASSETS = root.dataset.assets || BASE.replace(/maps\/data\/$/, 'assets/');
-  var DATA_V = root.dataset.v ? '?v=' + encodeURIComponent(root.dataset.v) : '';
-  var XLSX_URL = ASSETS + 'vendor/xlsx.full.min.js' + DATA_V;
+  var versions = JSON.parse(root.dataset.versions || 'null') || {};
+  var XLSX_URL = ASSETS + 'vendor/xlsx.full.min.js?v=' + (root.dataset.xlsx || '');
   var JSPDF_URL = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
   var JSPDF_SRI = 'sha384-JcnsjUPPylna1s1fvi1u12X5qjY5OL56iySh75FdtrwhO/SWXgMjoVqcKyIIWOLk';
   var scriptLoads = {};
@@ -140,7 +140,7 @@
     if (layers[level]) return Promise.resolve(layers[level]);
     ui.stage.classList.add('loading');
     loadsInFlight++; ui.stageLoading.hidden = false;
-    return fetch(BASE + level + '.topo.json' + DATA_V)
+    return fetch(BASE + level + '.topo.json?v=' + (versions[level] || ''))
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (topo) {
         var object = topo.objects[level];

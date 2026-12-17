@@ -6,6 +6,7 @@ on:
     paths:
       - 'docs/**'
       - 'scripts/chai.py'
+      - 'scripts/asset_versions.py'
       - 'scripts/llm_guide.py'
       - 'tests/test_chai.py'
       - 'data/**/metadata.json'
@@ -68,6 +69,7 @@ jobs:
           CHAI_PAYEE_NAME: ${{ secrets.CHAI_PAYEE_NAME }}
           CHAI_QR_URI: ${{ secrets.CHAI_QR_URI }}
         run: python scripts/chai.py
+      - run: python scripts/asset_versions.py
       - uses: actions/jekyll-build-pages@v1
         with:
           source: docs
