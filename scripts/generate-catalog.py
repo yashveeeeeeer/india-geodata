@@ -23,6 +23,7 @@ import os
 import subprocess
 import sys
 from urllib.parse import quote
+from urllib.parse import urlsplit
 
 try:
     import yaml
@@ -246,6 +247,16 @@ def build_file_list(metadata, dataset_dir, dataset_rel_path):
                 entry["download_url"] = f"{RELEASE_BASE}/{file_release_tag}/{quote(fname)}"
             elif file_storage == "repo":
                 entry["download_url"] = f"{RAW_BASE}/{dataset_rel_path}/{fname}"
+            elif file_storage == "publisher":
+                # Link original workbooks and reports directly to their publishers.
+                url = f["source_url"]
+                parts = urlsplit(url)
+                if (parts.scheme != "https" or not parts.hostname or parts.username
+                        or not fname.startswith("raw-") or f.get("derived") is not False
+                        or not f.get("sha256") or not f.get("size_bytes")
+                        or any(c.isspace() or c in '<>"' for c in url)):
+                    raise ValueError(f"Invalid publisher download for {fname}")
+                entry["download_url"] = url
 
             result.append(entry)
         return result

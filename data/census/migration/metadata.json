@@ -1,0 +1,767 @@
+{
+  "name": "census-migration",
+  "category": "census",
+  "title": "Migration by District and Reason",
+  "level": "district",
+  "description": "Migrants by reason, sex and duration of residence in 640 districts. Census 2011 recorded 455,787,621 migrants, including people who moved within their district.",
+  "coverage": {
+    "spatial": "640 Census 2011 districts",
+    "temporal": "Census 2011"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Census of India and district boundary terms",
+    "url": "https://censusindia.gov.in/census.website/en/node/286"
+  },
+  "terms_summary": "Migration figures from Census of India 2011, D-03, Office of the Registrar General and Census Commissioner, India. The workbooks are served by Census of India. District boundaries retain their source terms.",
+  "sources": [
+    {
+      "name": "Census 2011 migration table D-03",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10840",
+      "authority": "Office of the Registrar General and Census Commissioner, India"
+    },
+    {
+      "name": "Census 2011 district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/districts",
+      "authority": "India Geodata"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "XLSX"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-migration-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-migration-duration.csv",
+      "format": "CSV",
+      "size_bytes": 453781,
+      "size": "443 KB",
+      "description": "Cleaned migration duration",
+      "storage": "release",
+      "release_tag": "india-migration-2026-12",
+      "sha256": "44b62085abc82741318ab348b41a2c47a4e609bf5cc95c662f8cdf37f9b3fed5",
+      "derived": true,
+      "row_count": 3200
+    },
+    {
+      "filename": "cleaned-migration.csv",
+      "format": "CSV",
+      "size_bytes": 112254,
+      "size": "110 KB",
+      "description": "Cleaned migration",
+      "storage": "release",
+      "release_tag": "india-migration-2026-12",
+      "sha256": "c022ce2cbd3a57a5e2ec4dc47d6dc26153820bf45972db5e5cd6d4606e975ed7",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "cleaned-migration.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 7099127,
+      "size": "6.8 MB",
+      "description": "Cleaned migration",
+      "storage": "release",
+      "release_tag": "india-migration-2026-12",
+      "sha256": "de96d845de3e61d936dd0a34ebb90cbc077c508bc8eee1cb1f8d223b75a2cb4e",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "cleaned-migration.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 8689321,
+      "size": "8.3 MB",
+      "description": "Cleaned migration",
+      "storage": "release",
+      "release_tag": "india-migration-2026-12",
+      "sha256": "bc868aceda320379dfcef5a9cc7ddfb80ecd0d0692ee93d3f957d900bffe00d9",
+      "derived": true,
+      "row_count": 640
+    },
+    {
+      "filename": "raw-00-india.xlsx",
+      "format": "XLSX",
+      "size_bytes": 11738350,
+      "size": "11.2 MB",
+      "description": "Census D-03, India",
+      "storage": "publisher",
+      "sha256": "121edbefaa4351689b3c1d792bf95ba3771ccd8aaf9f5b42e8aaf1f50cd3b177",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10840/download/13952/DS-0000-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-01-jammu-kashmir.xlsx",
+      "format": "XLSX",
+      "size_bytes": 5922237,
+      "size": "5.6 MB",
+      "description": "Census D-03, Jammu Kashmir",
+      "storage": "publisher",
+      "sha256": "76f72bc2360a753ddfae337c2ba92541ecae87d47f8178766d639584f4807498",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10855/download/13967/DS-0100-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-02-himachal-pradesh.xlsx",
+      "format": "XLSX",
+      "size_bytes": 3667404,
+      "size": "3.5 MB",
+      "description": "Census D-03, Himachal Pradesh",
+      "storage": "publisher",
+      "sha256": "3a4a1b124368b625a67c0d5afda28344517a90982afcbe8f5341c576424cdc2d",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10854/download/13966/DS-0200-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-03-punjab.xlsx",
+      "format": "XLSX",
+      "size_bytes": 6212636,
+      "size": "5.9 MB",
+      "description": "Census D-03, Punjab",
+      "storage": "publisher",
+      "sha256": "1b3a6067f988b95d47a7eedc854887f221cbb41b1744564d0be9fcf3ef7a1afa",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10868/download/13980/DS-0300-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-04-union-territory-chandigarh.xlsx",
+      "format": "XLSX",
+      "size_bytes": 613297,
+      "size": "599 KB",
+      "description": "Census D-03, Union Territory Chandigarh",
+      "storage": "publisher",
+      "sha256": "83211b680e5e9289d69045c306d94a5d30eba2147011812d7c2813ee7e3472e4",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10846/download/13958/DS-0400-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-05-uttarakhand.xlsx",
+      "format": "XLSX",
+      "size_bytes": 4025424,
+      "size": "3.8 MB",
+      "description": "Census D-03, Uttarakhand",
+      "storage": "publisher",
+      "sha256": "23b886b9862e79efdd8743aabe091ed96ee75cc3cf8cc795a4e9401c2978ea76",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10874/download/13986/DS-0500-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-06-haryana.xlsx",
+      "format": "XLSX",
+      "size_bytes": 6461476,
+      "size": "6.2 MB",
+      "description": "Census D-03, Haryana",
+      "storage": "publisher",
+      "sha256": "c3f33740706365d15e5bd60236418ab60ae207c28fc8ca3f2055e99df78bd248",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10853/download/13965/DS-0600-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-07-nct-of-delhi.xlsx",
+      "format": "XLSX",
+      "size_bytes": 2995574,
+      "size": "2.9 MB",
+      "description": "Census D-03, Nct Of Delhi",
+      "storage": "publisher",
+      "sha256": "4f281c29c8ea0a69a7e43f16086acd14c6daaf2d81460837fdff7594be508ea0",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10850/download/13962/DS-0700-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-08-rajasthan.xlsx",
+      "format": "XLSX",
+      "size_bytes": 9745611,
+      "size": "9.3 MB",
+      "description": "Census D-03, Rajasthan",
+      "storage": "publisher",
+      "sha256": "6b66663de5bbd4d09117bca26abe4f5d2ff32b54f9113c3ef97e22b2f8567839",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10869/download/13981/DS-0800-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-09-uttar-pradesh.xlsx",
+      "format": "XLSX",
+      "size_bytes": 20078208,
+      "size": "19.1 MB",
+      "description": "Census D-03, Uttar Pradesh",
+      "storage": "publisher",
+      "sha256": "6acc4d8cbcf7490bd8cf9ddad1e91ce4441a1cb42b7dc5df0d2a535bc6fa368a",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10873/download/13985/DS-0900-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-10-bihar.xlsx",
+      "format": "XLSX",
+      "size_bytes": 10619121,
+      "size": "10.1 MB",
+      "description": "Census D-03, Bihar",
+      "storage": "publisher",
+      "sha256": "aaa30774f5f93a7785d717e8536fc732a2fc377d0682316133fafda78724debf",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10845/download/13957/DS-1000-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-11-sikkim.xlsx",
+      "format": "XLSX",
+      "size_bytes": 1374427,
+      "size": "1.3 MB",
+      "description": "Census D-03, Sikkim",
+      "storage": "publisher",
+      "sha256": "57f8c3d9ecf327a02a2aa904095c897d06d4a3490d85661afd89ae6f0516f094",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10870/download/13982/DS-1100-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-12-arunachal-pradesh.xlsx",
+      "format": "XLSX",
+      "size_bytes": 4415384,
+      "size": "4.2 MB",
+      "description": "Census D-03, Arunachal Pradesh",
+      "storage": "publisher",
+      "sha256": "565f62cc4c92a8a38bd67fa23f7d2f263ebcb1192184810db6fc0eba02d2ad6f",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10843/download/13955/DS-1200-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-13-nagaland.xlsx",
+      "format": "XLSX",
+      "size_bytes": 3170204,
+      "size": "3.0 MB",
+      "description": "Census D-03, Nagaland",
+      "storage": "publisher",
+      "sha256": "a62d8175cdf352202a7402a1d899e4ced1a285102c7e4ffff1b38557314b71e0",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10865/download/13977/DS-1300-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-14-manipur.xlsx",
+      "format": "XLSX",
+      "size_bytes": 2553767,
+      "size": "2.4 MB",
+      "description": "Census D-03, Manipur",
+      "storage": "publisher",
+      "sha256": "50525bf5482c5ffc4bf6fd3b2cd664e1ccf4f549eecc2bada4cd35d3bfec85a0",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10862/download/13974/DS-1400-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-15-mizoram.xlsx",
+      "format": "XLSX",
+      "size_bytes": 2299544,
+      "size": "2.2 MB",
+      "description": "Census D-03, Mizoram",
+      "storage": "publisher",
+      "sha256": "84fce74c830b9086eb154c55d342f6cbe85cf518071baa84e5eba90d29a4077b",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10864/download/13976/DS-1500-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-16-tripura.xlsx",
+      "format": "XLSX",
+      "size_bytes": 1391102,
+      "size": "1.3 MB",
+      "description": "Census D-03, Tripura",
+      "storage": "publisher",
+      "sha256": "66a9f38f483f414b1642cfda4a4ce95e5a14e142a5a7fba09ef8bed53b94c21b",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10872/download/13984/DS-1600-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-17-meghalaya.xlsx",
+      "format": "XLSX",
+      "size_bytes": 2125371,
+      "size": "2.0 MB",
+      "description": "Census D-03, Meghalaya",
+      "storage": "publisher",
+      "sha256": "ab7b63cbdda636c5609f887d234cbcd978fe1e132202422df723595b0738417c",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10863/download/13975/DS-1700-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-18-assam.xlsx",
+      "format": "XLSX",
+      "size_bytes": 7720820,
+      "size": "7.4 MB",
+      "description": "Census D-03, Assam",
+      "storage": "publisher",
+      "sha256": "aac75f139c52aaa1e1468eacb9996d5fa1faf49410737f44ef7c21bd3ed71f13",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10844/download/13956/DS-1800-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-19-west-bengal.xlsx",
+      "format": "XLSX",
+      "size_bytes": 5921391,
+      "size": "5.6 MB",
+      "description": "Census D-03, West Bengal",
+      "storage": "publisher",
+      "sha256": "b621583290a7542a6c48a07485324dc17611f76b12560da4e435ac7515a0d744",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10875/download/13987/DS-1900-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-20-jharkhand.xlsx",
+      "format": "XLSX",
+      "size_bytes": 6898427,
+      "size": "6.6 MB",
+      "description": "Census D-03, Jharkhand",
+      "storage": "publisher",
+      "sha256": "a2502253a9d4dcd7b54e1ec3ef1ced6742a2d76b9a175b371da7dd2c3d849438",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10856/download/13968/DS-2000-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-21-odisha.xlsx",
+      "format": "XLSX",
+      "size_bytes": 8594283,
+      "size": "8.2 MB",
+      "description": "Census D-03, Odisha",
+      "storage": "publisher",
+      "sha256": "283c5767fa3590ed376b5e8b516ac87374cabffe165981ac73e3dec01ee13301",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10866/download/13978/DS-2100-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-22-chhattisgarh.xlsx",
+      "format": "XLSX",
+      "size_bytes": 5410106,
+      "size": "5.2 MB",
+      "description": "Census D-03, Chhattisgarh",
+      "storage": "publisher",
+      "sha256": "ab1732c00412bf097c9849c1e58956f542b20c72ef6d1051401922ee6595730a",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10847/download/13959/DS-2200-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-23-madhya-pradesh.xlsx",
+      "format": "XLSX",
+      "size_bytes": 14200482,
+      "size": "13.5 MB",
+      "description": "Census D-03, Madhya Pradesh",
+      "storage": "publisher",
+      "sha256": "97b81ebe9be5cc7a318d8b02030940d790ce68e2a7ebd35769c96dab48304ad9",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10860/download/13972/DS-2300-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-24-gujarat.xlsx",
+      "format": "XLSX",
+      "size_bytes": 7856382,
+      "size": "7.5 MB",
+      "description": "Census D-03, Gujarat",
+      "storage": "publisher",
+      "sha256": "fce0a633e83c50686818fd77ece698d793f465cc3ed0a6fb909190e7d313078e",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10852/download/13964/DS-2400-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-25-union-territory-daman-diu.xlsx",
+      "format": "XLSX",
+      "size_bytes": 823322,
+      "size": "804 KB",
+      "description": "Census D-03, Union Territory Daman Diu",
+      "storage": "publisher",
+      "sha256": "93ca08e3233fd54a94d897bf0343ba42a5332d432ac5887edc5a17e8c98578e2",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10849/download/13961/DS-2500-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-26-union-territory-dadra-nagar-haveli.xlsx",
+      "format": "XLSX",
+      "size_bytes": 585958,
+      "size": "572 KB",
+      "description": "Census D-03, Union Territory Dadra Nagar Haveli",
+      "storage": "publisher",
+      "sha256": "72a65b2a0e30ab33b58e2d43be5f1c43d225ce8d3d72b21908e9bff29b145a7c",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10848/download/13960/DS-2600-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-27-maharashtra.xlsx",
+      "format": "XLSX",
+      "size_bytes": 10642701,
+      "size": "10.1 MB",
+      "description": "Census D-03, Maharashtra",
+      "storage": "publisher",
+      "sha256": "ffa62fcfcadfb9196bd752faafac69e167270d9b408b14563542075d0f0f2a27",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10861/download/13973/DS-2700-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-28-andhra-pradesh.xlsx",
+      "format": "XLSX",
+      "size_bytes": 7005720,
+      "size": "6.7 MB",
+      "description": "Census D-03, Andhra Pradesh",
+      "storage": "publisher",
+      "sha256": "663004b3b531ab58a2208ebfcddf1843c3419491f2eb5e5495ad95a36b19495a",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10842/download/13954/DS-2800-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-29-karnataka.xlsx",
+      "format": "XLSX",
+      "size_bytes": 8851678,
+      "size": "8.4 MB",
+      "description": "Census D-03, Karnataka",
+      "storage": "publisher",
+      "sha256": "fdc4cb1023b81097e62cf93a56c6d50f1b93a4631da6bbe16d2eefd09809d145",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10857/download/13969/DS-2900-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-30-goa.xlsx",
+      "format": "XLSX",
+      "size_bytes": 936522,
+      "size": "915 KB",
+      "description": "Census D-03, Goa",
+      "storage": "publisher",
+      "sha256": "b648249d9ba539242631ca0b2ee34a283b9f5349da270c6765de10ffbedf9a35",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10851/download/13963/DS-3000-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-31-union-territory-lakshadweep.xlsx",
+      "format": "XLSX",
+      "size_bytes": 497457,
+      "size": "486 KB",
+      "description": "Census D-03, Union Territory Lakshadweep",
+      "storage": "publisher",
+      "sha256": "d2919d3a1767b74a753940f2d215685bd7cbc3555718840681d128b3fba5bbc0",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10859/download/13971/DS-3100-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-32-kerala.xlsx",
+      "format": "XLSX",
+      "size_bytes": 4448152,
+      "size": "4.2 MB",
+      "description": "Census D-03, Kerala",
+      "storage": "publisher",
+      "sha256": "8deaef3108a261e9e0228560621120ec25beb8b60c7b4afed15736320ac75336",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10858/download/13970/DS-3200-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-33-tamil-nadu.xlsx",
+      "format": "XLSX",
+      "size_bytes": 9359241,
+      "size": "8.9 MB",
+      "description": "Census D-03, Tamil Nadu",
+      "storage": "publisher",
+      "sha256": "a6c14d57d68945fb9a058617f72f2beb70bc219765043ea6f4655c5de68cbe08",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10871/download/13983/DS-3300-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-34-union-territory-puducherry.xlsx",
+      "format": "XLSX",
+      "size_bytes": 1329565,
+      "size": "1.3 MB",
+      "description": "Census D-03, Union Territory Puducherry",
+      "storage": "publisher",
+      "sha256": "ccb0cd9b714a8c388a607ab9055129757cdce557a73155742d1765ad6ff5a004",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10867/download/13979/DS-3400-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-35-union-territory-andaman-nicobar-islands.xlsx",
+      "format": "XLSX",
+      "size_bytes": 1097522,
+      "size": "1.0 MB",
+      "description": "Census D-03, Union Territory Andaman Nicobar Islands",
+      "storage": "publisher",
+      "sha256": "10fd8b37285611b393b2d73d9407b5ef64844eef832e3e85e989937c9c51afe0",
+      "derived": false,
+      "source_url": "https://censusindia.gov.in/nada/index.php/catalog/10841/download/13953/DS-3500-D03-MDDS.XLSX"
+    },
+    {
+      "filename": "raw-sources.csv",
+      "format": "CSV",
+      "size_bytes": 8168,
+      "size": "8 KB",
+      "description": "Publisher downloads and checksums",
+      "storage": "release",
+      "release_tag": "india-migration-2026-12",
+      "sha256": "5a95cb231f93959697742343196aca96960c01a23011bb7727f0e55354f9a4b8",
+      "derived": false,
+      "row_count": 36
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-00-india.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10840/download/13952/DS-0000-D03-MDDS.XLSX",
+      "size_bytes": 11738350,
+      "sha256": "121edbefaa4351689b3c1d792bf95ba3771ccd8aaf9f5b42e8aaf1f50cd3b177",
+      "retrieved_at": "2026-12-17T03:11:55.832709+00:00"
+    },
+    {
+      "filename": "raw-01-jammu-kashmir.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10855/download/13967/DS-0100-D03-MDDS.XLSX",
+      "size_bytes": 5922237,
+      "sha256": "76f72bc2360a753ddfae337c2ba92541ecae87d47f8178766d639584f4807498",
+      "retrieved_at": "2026-12-17T03:16:20.541832+00:00"
+    },
+    {
+      "filename": "raw-02-himachal-pradesh.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10854/download/13966/DS-0200-D03-MDDS.XLSX",
+      "size_bytes": 3667404,
+      "sha256": "3a4a1b124368b625a67c0d5afda28344517a90982afcbe8f5341c576424cdc2d",
+      "retrieved_at": "2026-12-17T03:16:15.765305+00:00"
+    },
+    {
+      "filename": "raw-03-punjab.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10868/download/13980/DS-0300-D03-MDDS.XLSX",
+      "size_bytes": 6212636,
+      "sha256": "1b3a6067f988b95d47a7eedc854887f221cbb41b1744564d0be9fcf3ef7a1afa",
+      "retrieved_at": "2026-12-17T03:17:24.060944+00:00"
+    },
+    {
+      "filename": "raw-04-union-territory-chandigarh.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10846/download/13958/DS-0400-D03-MDDS.XLSX",
+      "size_bytes": 613297,
+      "sha256": "83211b680e5e9289d69045c306d94a5d30eba2147011812d7c2813ee7e3472e4",
+      "retrieved_at": "2026-12-17T03:15:43.063301+00:00"
+    },
+    {
+      "filename": "raw-05-uttarakhand.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10874/download/13986/DS-0500-D03-MDDS.XLSX",
+      "size_bytes": 4025424,
+      "sha256": "23b886b9862e79efdd8743aabe091ed96ee75cc3cf8cc795a4e9401c2978ea76",
+      "retrieved_at": "2026-12-17T03:17:49.073963+00:00"
+    },
+    {
+      "filename": "raw-06-haryana.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10853/download/13965/DS-0600-D03-MDDS.XLSX",
+      "size_bytes": 6461476,
+      "sha256": "c3f33740706365d15e5bd60236418ab60ae207c28fc8ca3f2055e99df78bd248",
+      "retrieved_at": "2026-12-17T03:16:11.511738+00:00"
+    },
+    {
+      "filename": "raw-07-nct-of-delhi.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10850/download/13962/DS-0700-D03-MDDS.XLSX",
+      "size_bytes": 2995574,
+      "sha256": "4f281c29c8ea0a69a7e43f16086acd14c6daaf2d81460837fdff7594be508ea0",
+      "retrieved_at": "2026-12-17T03:15:56.778103+00:00"
+    },
+    {
+      "filename": "raw-08-rajasthan.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10869/download/13981/DS-0800-D03-MDDS.XLSX",
+      "size_bytes": 9745611,
+      "sha256": "6b66663de5bbd4d09117bca26abe4f5d2ff32b54f9113c3ef97e22b2f8567839",
+      "retrieved_at": "2026-12-17T03:17:30.622894+00:00"
+    },
+    {
+      "filename": "raw-09-uttar-pradesh.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10873/download/13985/DS-0900-D03-MDDS.XLSX",
+      "size_bytes": 20078208,
+      "sha256": "6acc4d8cbcf7490bd8cf9ddad1e91ce4441a1cb42b7dc5df0d2a535bc6fa368a",
+      "retrieved_at": "2026-12-17T03:11:57.784033+00:00"
+    },
+    {
+      "filename": "raw-10-bihar.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10845/download/13957/DS-1000-D03-MDDS.XLSX",
+      "size_bytes": 10619121,
+      "sha256": "aaa30774f5f93a7785d717e8536fc732a2fc377d0682316133fafda78724debf",
+      "retrieved_at": "2026-12-17T03:15:40.140179+00:00"
+    },
+    {
+      "filename": "raw-11-sikkim.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10870/download/13982/DS-1100-D03-MDDS.XLSX",
+      "size_bytes": 1374427,
+      "sha256": "57f8c3d9ecf327a02a2aa904095c897d06d4a3490d85661afd89ae6f0516f094",
+      "retrieved_at": "2026-12-17T03:17:33.805552+00:00"
+    },
+    {
+      "filename": "raw-12-arunachal-pradesh.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10843/download/13955/DS-1200-D03-MDDS.XLSX",
+      "size_bytes": 4415384,
+      "sha256": "565f62cc4c92a8a38bd67fa23f7d2f263ebcb1192184810db6fc0eba02d2ad6f",
+      "retrieved_at": "2026-12-17T03:15:27.149756+00:00"
+    },
+    {
+      "filename": "raw-13-nagaland.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10865/download/13977/DS-1300-D03-MDDS.XLSX",
+      "size_bytes": 3170204,
+      "sha256": "a62d8175cdf352202a7402a1d899e4ced1a285102c7e4ffff1b38557314b71e0",
+      "retrieved_at": "2026-12-17T03:17:09.579379+00:00"
+    },
+    {
+      "filename": "raw-14-manipur.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10862/download/13974/DS-1400-D03-MDDS.XLSX",
+      "size_bytes": 2553767,
+      "sha256": "50525bf5482c5ffc4bf6fd3b2cd664e1ccf4f549eecc2bada4cd35d3bfec85a0",
+      "retrieved_at": "2026-12-17T03:16:59.662585+00:00"
+    },
+    {
+      "filename": "raw-15-mizoram.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10864/download/13976/DS-1500-D03-MDDS.XLSX",
+      "size_bytes": 2299544,
+      "sha256": "84fce74c830b9086eb154c55d342f6cbe85cf518071baa84e5eba90d29a4077b",
+      "retrieved_at": "2026-12-17T03:17:06.205741+00:00"
+    },
+    {
+      "filename": "raw-16-tripura.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10872/download/13984/DS-1600-D03-MDDS.XLSX",
+      "size_bytes": 1391102,
+      "sha256": "66a9f38f483f414b1642cfda4a4ce95e5a14e142a5a7fba09ef8bed53b94c21b",
+      "retrieved_at": "2026-12-17T03:17:43.587202+00:00"
+    },
+    {
+      "filename": "raw-17-meghalaya.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10863/download/13975/DS-1700-D03-MDDS.XLSX",
+      "size_bytes": 2125371,
+      "sha256": "ab7b63cbdda636c5609f887d234cbcd978fe1e132202422df723595b0738417c",
+      "retrieved_at": "2026-12-17T03:17:02.808507+00:00"
+    },
+    {
+      "filename": "raw-18-assam.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10844/download/13956/DS-1800-D03-MDDS.XLSX",
+      "size_bytes": 7720820,
+      "sha256": "aac75f139c52aaa1e1468eacb9996d5fa1faf49410737f44ef7c21bd3ed71f13",
+      "retrieved_at": "2026-12-17T03:15:32.965301+00:00"
+    },
+    {
+      "filename": "raw-19-west-bengal.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10875/download/13987/DS-1900-D03-MDDS.XLSX",
+      "size_bytes": 5921391,
+      "sha256": "b621583290a7542a6c48a07485324dc17611f76b12560da4e435ac7515a0d744",
+      "retrieved_at": "2026-12-17T03:17:54.509781+00:00"
+    },
+    {
+      "filename": "raw-20-jharkhand.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10856/download/13968/DS-2000-D03-MDDS.XLSX",
+      "size_bytes": 6898427,
+      "sha256": "a2502253a9d4dcd7b54e1ec3ef1ced6742a2d76b9a175b371da7dd2c3d849438",
+      "retrieved_at": "2026-12-17T03:16:26.190681+00:00"
+    },
+    {
+      "filename": "raw-21-odisha.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10866/download/13978/DS-2100-D03-MDDS.XLSX",
+      "size_bytes": 8594283,
+      "sha256": "283c5767fa3590ed376b5e8b516ac87374cabffe165981ac73e3dec01ee13301",
+      "retrieved_at": "2026-12-17T03:17:16.145079+00:00"
+    },
+    {
+      "filename": "raw-22-chhattisgarh.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10847/download/13959/DS-2200-D03-MDDS.XLSX",
+      "size_bytes": 5410106,
+      "sha256": "ab1732c00412bf097c9849c1e58956f542b20c72ef6d1051401922ee6595730a",
+      "retrieved_at": "2026-12-17T03:15:47.325266+00:00"
+    },
+    {
+      "filename": "raw-23-madhya-pradesh.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10860/download/13972/DS-2300-D03-MDDS.XLSX",
+      "size_bytes": 14200482,
+      "sha256": "97b81ebe9be5cc7a318d8b02030940d790ce68e2a7ebd35769c96dab48304ad9",
+      "retrieved_at": "2026-12-17T03:16:48.706693+00:00"
+    },
+    {
+      "filename": "raw-24-gujarat.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10852/download/13964/DS-2400-D03-MDDS.XLSX",
+      "size_bytes": 7856382,
+      "sha256": "fce0a633e83c50686818fd77ece698d793f465cc3ed0a6fb909190e7d313078e",
+      "retrieved_at": "2026-12-17T03:16:06.449315+00:00"
+    },
+    {
+      "filename": "raw-25-union-territory-daman-diu.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10849/download/13961/DS-2500-D03-MDDS.XLSX",
+      "size_bytes": 823322,
+      "sha256": "93ca08e3233fd54a94d897bf0343ba42a5332d432ac5887edc5a17e8c98578e2",
+      "retrieved_at": "2026-12-17T03:15:53.076719+00:00"
+    },
+    {
+      "filename": "raw-26-union-territory-dadra-nagar-haveli.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10848/download/13960/DS-2600-D03-MDDS.XLSX",
+      "size_bytes": 585958,
+      "sha256": "72a65b2a0e30ab33b58e2d43be5f1c43d225ce8d3d72b21908e9bff29b145a7c",
+      "retrieved_at": "2026-12-17T03:15:50.056255+00:00"
+    },
+    {
+      "filename": "raw-27-maharashtra.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10861/download/13973/DS-2700-D03-MDDS.XLSX",
+      "size_bytes": 10642701,
+      "sha256": "ffa62fcfcadfb9196bd752faafac69e167270d9b408b14563542075d0f0f2a27",
+      "retrieved_at": "2026-12-17T03:16:55.984390+00:00"
+    },
+    {
+      "filename": "raw-28-andhra-pradesh.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10842/download/13954/DS-2800-D03-MDDS.XLSX",
+      "size_bytes": 7005720,
+      "sha256": "663004b3b531ab58a2208ebfcddf1843c3419491f2eb5e5495ad95a36b19495a",
+      "retrieved_at": "2026-12-17T03:15:23.018326+00:00"
+    },
+    {
+      "filename": "raw-29-karnataka.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10857/download/13969/DS-2900-D03-MDDS.XLSX",
+      "size_bytes": 8851678,
+      "sha256": "fdc4cb1023b81097e62cf93a56c6d50f1b93a4631da6bbe16d2eefd09809d145",
+      "retrieved_at": "2026-12-17T03:16:32.954208+00:00"
+    },
+    {
+      "filename": "raw-30-goa.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10851/download/13963/DS-3000-D03-MDDS.XLSX",
+      "size_bytes": 936522,
+      "sha256": "b648249d9ba539242631ca0b2ee34a283b9f5349da270c6765de10ffbedf9a35",
+      "retrieved_at": "2026-12-17T03:15:59.648873+00:00"
+    },
+    {
+      "filename": "raw-31-union-territory-lakshadweep.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10859/download/13971/DS-3100-D03-MDDS.XLSX",
+      "size_bytes": 497457,
+      "sha256": "d2919d3a1767b74a753940f2d215685bd7cbc3555718840681d128b3fba5bbc0",
+      "retrieved_at": "2026-12-17T03:16:39.959468+00:00"
+    },
+    {
+      "filename": "raw-32-kerala.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10858/download/13970/DS-3200-D03-MDDS.XLSX",
+      "size_bytes": 4448152,
+      "sha256": "8deaef3108a261e9e0228560621120ec25beb8b60c7b4afed15736320ac75336",
+      "retrieved_at": "2026-12-17T03:16:37.212376+00:00"
+    },
+    {
+      "filename": "raw-33-tamil-nadu.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10871/download/13983/DS-3300-D03-MDDS.XLSX",
+      "size_bytes": 9359241,
+      "sha256": "a6c14d57d68945fb9a058617f72f2beb70bc219765043ea6f4655c5de68cbe08",
+      "retrieved_at": "2026-12-17T03:17:40.055305+00:00"
+    },
+    {
+      "filename": "raw-34-union-territory-puducherry.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10867/download/13979/DS-3400-D03-MDDS.XLSX",
+      "size_bytes": 1329565,
+      "sha256": "ccb0cd9b714a8c388a607ab9055129757cdce557a73155742d1765ad6ff5a004",
+      "retrieved_at": "2026-12-17T03:17:19.157522+00:00"
+    },
+    {
+      "filename": "raw-35-union-territory-andaman-nicobar-islands.xlsx",
+      "url": "https://censusindia.gov.in/nada/index.php/catalog/10841/download/13953/DS-3500-D03-MDDS.XLSX",
+      "size_bytes": 1097522,
+      "sha256": "10fd8b37285611b393b2d73d9407b5ef64844eef832e3e85e989937c9c51afe0",
+      "retrieved_at": "2026-12-17T03:15:18.123167+00:00"
+    },
+    {
+      "filename": "cleaned-districts-census-2011.zip",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/cleaned-districts-census-2011.zip",
+      "sha256": "086a569865524b14cafd6ddc566cd40461eb1e1ac9b0cdb7feadf114643b675b",
+      "size_bytes": 7845125,
+      "retrieved_at": "2026-12-17T03:34:43.810455+00:00"
+    }
+  ],
+  "build_script": "scripts/release_layers/migration.py",
+  "join_guidance": "Each district is a place of enumeration. Join on state_code and district_code as text, keeping leading zeros. The map and district table contain all durations. The duration table splits each district into under one year, 1 to 4 years, 5 to 9 years, 10 years or more and unspecified duration.\n\nThe Census defines migration by place of last residence. These counts include moves before 2011. Each measure has a total and a male and female breakdown. Work includes employment. The other reasons are business, education, marriage, moving after birth, moving with the household and other reasons. Use the district total as the denominator for reason shares.",
+  "limitations": [
+    "The 35 state and territory workbooks match the national D-03 table across 24 count columns. District totals match all 35 parent totals. We calculated unspecified duration by subtracting the four stated bands from each all-duration count. The residual contains 72,744,662 people. The boundary record labelled Data Not Available has code 0 and is excluded."
+  ],
+  "row_unit": "One district in the map. Each duration row covers one district and one length of residence."
+}
