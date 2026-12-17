@@ -170,6 +170,42 @@
     }
   });
 
+  // Only paired releases use the raw- and cleaned- file naming convention.
+  cards.forEach(function (card) {
+    var wrap = card.querySelector('.file-table-wrap');
+    if (!wrap) return;
+    var rows = Array.from(wrap.querySelectorAll('tbody tr'));
+    var versions = rows.map(function (row) {
+      return row.cells[0].textContent.trim().split('-', 1)[0];
+    });
+    if (!versions.includes('raw') || !versions.includes('cleaned')) return;
+    if (versions.some(function (v) { return v !== 'raw' && v !== 'cleaned'; })) return;
+
+    var chooser = document.createElement('fieldset');
+    chooser.className = 'file-versions';
+    var legend = document.createElement('legend');
+    legend.className = 'sr-only';
+    legend.textContent = 'File version for ' + card.querySelector('.dataset-title').textContent;
+    chooser.appendChild(legend);
+    ['All files', 'Cleaned', 'Raw'].forEach(function (name, index) {
+      var label = document.createElement('label');
+      var input = document.createElement('input');
+      input.type = 'radio';
+      input.name = 'version-' + card.id;
+      input.value = index === 0 ? 'all' : name.toLowerCase();
+      input.checked = index === 0;
+      input.addEventListener('change', function () {
+        rows.forEach(function (row, i) {
+          row.hidden = input.value !== 'all' && versions[i] !== input.value;
+        });
+        wrap.scrollTop = 0;
+      });
+      label.append(input, name);
+      chooser.appendChild(label);
+    });
+    wrap.before(chooser);
+  });
+
   // --- Category navigation ---
   document.querySelectorAll('.category-group').forEach(function (group) {
     var heading = group.querySelector('.category-heading');
