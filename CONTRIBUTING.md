@@ -61,6 +61,12 @@ Update the label when the recommended use changes. Replace links for renamed dat
 
 Install PyYAML and run `python scripts/generate-catalog.py` with an authenticated GitHub CLI to refresh the catalogue. Review the catalogue diff for missing release assets before committing. Run `python scripts/llm_guide.py` to check coverage offline. The site build generates the JSON records from the catalogue and source metadata. Do not commit generated JSON records.
 
+### Air quality updates
+
+The hourly publisher and the daily and historical rebuilds also require **LLM guide coverage**. They push a candidate to a temporary `aq-check/` branch and wait for the same guide workflow to pass on that commit. A concurrent change to `main` requires a rebase and a new check. Only air quality outputs can use this publishing path.
+
+Local pushes trigger the check directly. Hosted jobs use `workflow_dispatch` because pushes made with the repository token do not start push workflows. If the check fails, inspect **Check LLM guide** in Actions. Resolve the reported problem before retrying publication.
+
 ## Style guide
 
 - Directory names: lowercase, hyphen-separated (`census-2011`, `rural-roads`)

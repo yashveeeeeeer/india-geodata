@@ -23,6 +23,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # Dispatch the guide check for the candidate commit.
 
 concurrency:
   group: aq-history
@@ -44,13 +45,15 @@ jobs:
       - name: Fetch the bulk archive
         env:
           AQI_KEY: ${{ secrets.AQI_KEY }}
+          START_YEAR: ${{ inputs.start }}
+          END_YEAR: ${{ inputs.end }}
         run: |
           if [ -z "${AQI_KEY}" ]; then
             echo "AQI_KEY is not set. Add it under Settings > Secrets and variables > Actions." >&2
             exit 1
           fi
           python scripts/fetch-aq-bulk.py \
-            --start "${{ inputs.start }}" --end "${{ inputs.end }}" \
+            --start "$START_YEAR" --end "$END_YEAR" \
             --cache .cache/aq-bulk
 
       - name: Rebuild the per-year files
@@ -58,6 +61,8 @@ jobs:
           python scripts/build-aq-hourly-files.py --cache .cache/aq-bulk
 
       - name: Commit what changed
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           git config user.name  "github-actions[bot]"
@@ -69,8 +74,4 @@ jobs:
             exit 0
           fi
           git commit -m "Air quality: rebuild the record from the bulk archive"
-          for attempt in 1 2 3; do
-            if git push; then exit 0; fi
-            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
-          done
-          exit 1
+          python scripts/aq_publish.py
