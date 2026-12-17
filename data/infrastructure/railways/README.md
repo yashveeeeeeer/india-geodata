@@ -29,7 +29,6 @@ All files are distributed via GitHub Releases.
 
 Each dataset (except the GeoJSON) is available in Parquet, PMTiles, and GeoJSONL.7z formats.
 
-**Total:** ~1.5 GB
 
 ### Repaired: IR_Track_POIs
 
@@ -42,6 +41,18 @@ the same kilometre. The other 10 have no position that could be checked, so
 they now have no geometry; their other columns are kept. Nothing else in the
 files changed. The fix is
 [`scripts/repair-points-outside-india.py`](../../../scripts/repair-points-outside-india.py).
+
+## Line geometry checks
+
+The cleaned metro file retains 17 of 19 features. The two excluded records each repeat a single coordinate.
+
+| Original GeoParquet | Cleaned GeoParquet | Rows before and after |
+| --- | --- | ---: |
+| [SOI_Metros.parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/railways/SOI_Metros.parquet) | [cleaned-SOI_Metros.parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/railways/cleaned-SOI_Metros.parquet) | 19 to 17 |
+
+A component with all vertices at one coordinate cannot describe a route. The separate line extracts keep all other vertices, their order and the original attributes. Record IDs are local to each layer.
+
+See the [affected IDs and build steps](../soi-line-checks.md). The GeoJSONL archives and vector tiles retain the original geometry.
 
 ## Download
 

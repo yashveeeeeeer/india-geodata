@@ -23,9 +23,19 @@ All files are distributed via GitHub Releases.
 | SOI_Fords | River ford crossings | Point |
 | SOI_Routes_over_glaciers | Routes traversing glaciers | LineString |
 
-Each dataset is available in Parquet, PMTiles, and GeoJSONL.7z formats.
+The fords layer has GeoJSONL.7z and PMTiles downloads. The other nine source layers also have Parquet files.
 
-**Total:** ~31 files, ~2.8 GB
+## Line geometry checks
+
+The cleaned glacier routes file omits two collapsed lines and retains the usable segment of route 243.
+
+| Original GeoParquet | Cleaned GeoParquet | Rows before and after |
+| --- | --- | ---: |
+| [SOI_Routes_over_glaciers.parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/soi-roads/SOI_Routes_over_glaciers.parquet) | [cleaned-SOI_Routes_over_glaciers.parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/infra/soi-roads/cleaned-SOI_Routes_over_glaciers.parquet) | 263 to 261 |
+
+A component with all vertices at one coordinate cannot describe a route. The separate line extracts keep all other vertices, their order and the original attributes. Record IDs are local to each layer.
+
+See the [affected IDs and build steps](../soi-line-checks.md). The GeoJSONL archives and vector tiles retain the original geometry.
 
 ## Download
 
