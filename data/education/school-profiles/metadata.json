@@ -1,0 +1,124 @@
+{
+  "name": "education-school-profiles",
+  "category": "education",
+  "title": "School Enrolment and Teachers",
+  "level": "school",
+  "description": "Locations, management, enrolment and teacher counts for 943,888 schools in 603 districts. The school year is unverified.",
+  "coverage": {
+    "spatial": "Matched schools in 30 states and union territories",
+    "temporal": "School year unverified. Source file updated 9 March 2026."
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Indian Open Maps and original provider terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "The raw files retain the original source terms. Credit DataMeet, Indian Open Maps and the original government agencies for the source layers.",
+  "sources": [
+    {
+      "name": "NCOG school extract",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/education",
+      "authority": "National Centre of Geo-Informatics and Indian Open Maps"
+    },
+    {
+      "name": "UDISE+",
+      "url": "https://udiseplus.gov.in/",
+      "authority": "Ministry of Education"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-school-profiles-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-school-districts.csv",
+      "format": "CSV",
+      "size_bytes": 41404,
+      "size": "40 KB",
+      "description": "Cleaned school districts",
+      "storage": "release",
+      "release_tag": "india-school-profiles-2026-12",
+      "sha256": "107227f30ef2aeeb2e0362b32f9218c10f6cafc0636fb43116fae43a2c498a5e",
+      "derived": true,
+      "row_count": 783
+    },
+    {
+      "filename": "cleaned-schools.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 60609433,
+      "size": "57.8 MB",
+      "description": "Cleaned schools",
+      "storage": "release",
+      "release_tag": "india-school-profiles-2026-12",
+      "sha256": "47e609988c0d186e5507ea1fe120f1f6eb60b92dd85f53092bc03f7ff8c2bd97",
+      "derived": true,
+      "row_count": 943888
+    },
+    {
+      "filename": "cleaned-schools.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 27715391,
+      "size": "26.4 MB",
+      "description": "Cleaned schools",
+      "storage": "release",
+      "release_tag": "india-school-profiles-2026-12",
+      "sha256": "ff9412fb68a3ad6024b55055b1fb9724e4c1013efbe589347f62cbb16eb35ef4",
+      "derived": true,
+      "row_count": 943888
+    },
+    {
+      "filename": "raw-udise.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 103932938,
+      "size": "99.1 MB",
+      "description": "Raw UDISE",
+      "storage": "release",
+      "release_tag": "india-school-profiles-2026-12",
+      "sha256": "3dadfd0380e8457b8d6d0c28d1be4208868600483debb15ea83ce944cf891b18",
+      "derived": false,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/education/NCOG_UDISE_Schools.parquet",
+      "row_count": 2940912
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-udise.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/education/NCOG_UDISE_Schools.parquet",
+      "sha256": "3dadfd0380e8457b8d6d0c28d1be4208868600483debb15ea83ce944cf891b18",
+      "size_bytes": 103932938,
+      "row_count": 2940912
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/schools.py"
+}

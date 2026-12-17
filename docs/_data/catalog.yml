@@ -15940,3 +15940,161 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-village-taps-2026-12/raw-jjm.zip
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-village-taps-2026-12
+- name: urban-municipal-finance
+  title: Municipal Income and Expenditure
+  description: Income and expenditure in rupees for 2,736 urban local bodies across
+    20 states. The accounts include 1,539 municipalities with figures for both financial
+    years.
+  category: urban
+  level: municipality
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: GODL-India
+  storage: release
+  release_tag: india-municipal-finance-2026-12
+  url: data/urban/municipal-finance
+  sources:
+  - name: CityFinance
+    url: https://www.cityfinance.in/home
+    authority: Ministry of Housing and Urban Affairs
+  - name: Municipal accounts and boundaries
+    url: https://bharatlas.com/view/cityfinance_ulbs
+    authority: bharatlas
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  terms_summary: CityFinance accounts and Swachh Bharat Mission boundaries via bharatlas,
+    GODL-India. District and country checks use LGD, Indian Open Maps, Survey of India
+    and DataMeet.
+  coverage:
+    spatial: 20 states
+    temporal: FY 2021-22 and 2022-23
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://www.data.gov.in/government-open-data-license-india
+  files:
+  - name: cleaned-municipal-accounts.csv
+    format: CSV
+    size: 366 KB
+    storage: release
+    description: Cleaned municipal accounts
+    size_bytes: 374435
+    sha256: 9cba8b8c3f3ca274452ffc4e97b297edb8258a65363d3191078bbb97c8727ba9
+    row_count: 4275
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-municipal-finance-2026-12/cleaned-municipal-accounts.csv
+  - name: cleaned-municipalities.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 15.2 MB
+    storage: release
+    description: Cleaned municipalities
+    size_bytes: 15921246
+    sha256: ee249b38e8b26f3d2a8211f89077366f31e46695abe7c83a6d5933282f52232f
+    row_count: 2736
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-municipal-finance-2026-12/cleaned-municipalities.gpkg.zip
+  - name: cleaned-municipalities.parquet
+    format: GeoParquet
+    size: 18.6 MB
+    storage: release
+    description: Cleaned municipalities
+    size_bytes: 19461676
+    sha256: e0fba94de05ef39c7976af5bcc7c61d108b6319603e8eb9dc4245c402e90f654
+    row_count: 2736
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-municipal-finance-2026-12/cleaned-municipalities.parquet
+  - name: raw-cityfinance.parquet
+    format: GeoParquet
+    size: 14.6 MB
+    storage: release
+    description: Raw cityfinance
+    size_bytes: 15265584
+    sha256: b999069a89e25a7360e3423d033ababa0db92ad732c86c2a8b01add096ffb55c
+    source_url: https://data.bharatlas.com/economy/cityfinance-ulbs/CityFinance_ULBs.parquet
+    row_count: 3368
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-municipal-finance-2026-12/raw-cityfinance.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-municipal-finance-2026-12
+- name: education-school-profiles
+  title: School Enrolment and Teachers
+  description: Locations, management, enrolment and teacher counts for 943,888 schools
+    in 603 districts. The school year is unverified.
+  category: education
+  level: school
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: Source terms
+  storage: release
+  release_tag: india-school-profiles-2026-12
+  url: data/education/school-profiles
+  sources:
+  - name: NCOG school extract
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/education
+    authority: National Centre of Geo-Informatics and Indian Open Maps
+  - name: UDISE+
+    url: https://udiseplus.gov.in/
+    authority: Ministry of Education
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  terms_summary: The raw files retain the original source terms. Credit DataMeet,
+    Indian Open Maps and the original government agencies for the source layers.
+  coverage:
+    spatial: Matched schools in 30 states and union territories
+    temporal: School year unverified. Source file updated 9 March 2026.
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-school-districts.csv
+    format: CSV
+    size: 40 KB
+    storage: release
+    description: Cleaned school districts
+    size_bytes: 41404
+    sha256: 107227f30ef2aeeb2e0362b32f9218c10f6cafc0636fb43116fae43a2c498a5e
+    row_count: 783
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-school-profiles-2026-12/cleaned-school-districts.csv
+  - name: cleaned-schools.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 57.8 MB
+    storage: release
+    description: Cleaned schools
+    size_bytes: 60609433
+    sha256: 47e609988c0d186e5507ea1fe120f1f6eb60b92dd85f53092bc03f7ff8c2bd97
+    row_count: 943888
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-school-profiles-2026-12/cleaned-schools.gpkg.zip
+  - name: cleaned-schools.parquet
+    format: GeoParquet
+    size: 26.4 MB
+    storage: release
+    description: Cleaned schools
+    size_bytes: 27715391
+    sha256: ff9412fb68a3ad6024b55055b1fb9724e4c1013efbe589347f62cbb16eb35ef4
+    row_count: 943888
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-school-profiles-2026-12/cleaned-schools.parquet
+  - name: raw-udise.parquet
+    format: GeoParquet
+    size: 99.1 MB
+    storage: release
+    description: Raw UDISE
+    size_bytes: 103932938
+    sha256: 3dadfd0380e8457b8d6d0c28d1be4208868600483debb15ea83ce944cf891b18
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/education/NCOG_UDISE_Schools.parquet
+    row_count: 2940912
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-school-profiles-2026-12/raw-udise.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-school-profiles-2026-12
