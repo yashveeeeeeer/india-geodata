@@ -1,0 +1,116 @@
+{
+  "name": "water-irrigation-wells",
+  "category": "water",
+  "title": "Irrigation Wells by District",
+  "level": "district",
+  "description": "Dug wells and shallow, medium and deep tube wells in the Sixth Minor Irrigation Census. The table covers 21,931,924 groundwater schemes. The map covers 592 districts.",
+  "coverage": {
+    "spatial": "India. The map covers 592 districts.",
+    "temporal": "Sixth Minor Irrigation Census, 2017-18"
+  },
+  "license": {
+    "id": "GODL-India",
+    "name": "Government Open Data License - India",
+    "url": "https://www.data.gov.in/government-open-data-license-india"
+  },
+  "terms_summary": "Sixth Minor Irrigation Census, Minor Irrigation (Statistics) Wing, Ministry of Jal Shakti, via data.gov.in and bharatlas. GODL-India. District boundaries from LGD via Indian Open Maps.",
+  "sources": [
+    {
+      "name": "Sixth Minor Irrigation Census, groundwater schemes",
+      "url": "https://bharatlas.com/view/mi6_wells_districts",
+      "authority": "Ministry of Jal Shakti via data.gov.in and bharatlas"
+    },
+    {
+      "name": "National totals by type",
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2041539&lang=2&reg=48",
+      "authority": "Ministry of Jal Shakti"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-irrigation-wells-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-irrigation-wells.csv",
+      "format": "CSV",
+      "size_bytes": 117226,
+      "size": "114 KB",
+      "description": "Cleaned irrigation wells",
+      "storage": "release",
+      "release_tag": "india-irrigation-wells-2026-12",
+      "sha256": "0dbc44f7b52879c9f21aff8964d0ef4f69bf62a03cbe30f07dfd1c12ead855ad",
+      "derived": true,
+      "row_count": 783
+    },
+    {
+      "filename": "cleaned-irrigation-wells.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 32199494,
+      "size": "30.7 MB",
+      "description": "Cleaned irrigation wells",
+      "storage": "release",
+      "release_tag": "india-irrigation-wells-2026-12",
+      "sha256": "8ee0b96cb45ae093f478d6179e59f388d587358ca485794bead9549bb7e906ca",
+      "derived": true,
+      "row_count": 592
+    },
+    {
+      "filename": "cleaned-irrigation-wells.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 38233529,
+      "size": "36.5 MB",
+      "description": "Cleaned irrigation wells",
+      "storage": "release",
+      "release_tag": "india-irrigation-wells-2026-12",
+      "sha256": "bf282a882c1e6d85074d9fb795f882d57fcc911b478f3c3142b635d6a55e0da9",
+      "derived": true,
+      "row_count": 592
+    },
+    {
+      "filename": "raw-irrigation-wells.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 24200442,
+      "size": "23.1 MB",
+      "description": "Raw irrigation wells",
+      "storage": "release",
+      "release_tag": "india-irrigation-wells-2026-12",
+      "sha256": "e7d1983afe20533678fa02be274f63d77d5913fd3315de4067c25f730f7248a1",
+      "derived": false,
+      "source_url": "https://data.bharatlas.com/water/mi6-wells-districts/MI6_Wells_Districts_2017_18.parquet",
+      "row_count": 785
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-irrigation-wells.parquet",
+      "url": "https://data.bharatlas.com/water/mi6-wells-districts/MI6_Wells_Districts_2017_18.parquet",
+      "size_bytes": 24200442,
+      "sha256": "e7d1983afe20533678fa02be274f63d77d5913fd3315de4067c25f730f7248a1",
+      "retrieved_at": "2026-12-17T00:36:44.342897+00:00",
+      "row_count": 785
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    }
+  ],
+  "build_script": "scripts/release_layers/wells.py",
+  "join_guidance": "Use the CSV for national totals. The map contains 570 district counts and 22 reported zeros. It covers 19,483,794 schemes. Another 2,448,130 schemes belong to 41 former districts. Their counts stay in the table under counts_pre_split. A new district has no separate count in this edition.\n\nJoin on state_lgd and dist_lgd. Blank figures denote missing or inapplicable counts. The four well types sum to total. The field in_use_pct_known divides wells in use by those with known operating status. It stays blank when the denominator is zero.",
+  "limitations": "The table retains 783 district codes. We excluded two source rows with code zero and no observations. Of the 150 blank totals, 57 are new districts, 76 have no wells listed and 17 were outside census coverage. The type totals match the ministry report for all four categories.\n\nTen districts have 33 wells with details unknown, including 15 in Thane. Counting these separately reconciles the status and depth totals. We used checked LGD polygons with the same district keys and verified the source shapes."
+}

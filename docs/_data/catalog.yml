@@ -17093,3 +17093,80 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-colleges-2026-12/raw-colleges.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-colleges-2026-12
+- name: water-irrigation-wells
+  title: Irrigation Wells by District
+  description: Dug wells and shallow, medium and deep tube wells in the Sixth Minor
+    Irrigation Census. The table covers 21,931,924 groundwater schemes. The map covers
+    592 districts.
+  category: water
+  level: district
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: GODL-India
+  storage: release
+  release_tag: india-irrigation-wells-2026-12
+  url: data/water/irrigation-wells
+  sources:
+  - name: Sixth Minor Irrigation Census, groundwater schemes
+    url: https://bharatlas.com/view/mi6_wells_districts
+    authority: Ministry of Jal Shakti via data.gov.in and bharatlas
+  - name: National totals by type
+    url: https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2041539&lang=2&reg=48
+    authority: Ministry of Jal Shakti
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  terms_summary: Sixth Minor Irrigation Census, Minor Irrigation (Statistics) Wing,
+    Ministry of Jal Shakti, via data.gov.in and bharatlas. GODL-India. District boundaries
+    from LGD via Indian Open Maps.
+  coverage:
+    spatial: India. The map covers 592 districts.
+    temporal: Sixth Minor Irrigation Census, 2017-18
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://www.data.gov.in/government-open-data-license-india
+  files:
+  - name: cleaned-irrigation-wells.csv
+    format: CSV
+    size: 114 KB
+    storage: release
+    description: Cleaned irrigation wells
+    size_bytes: 117226
+    sha256: 0dbc44f7b52879c9f21aff8964d0ef4f69bf62a03cbe30f07dfd1c12ead855ad
+    row_count: 783
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-irrigation-wells-2026-12/cleaned-irrigation-wells.csv
+  - name: cleaned-irrigation-wells.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 30.7 MB
+    storage: release
+    description: Cleaned irrigation wells
+    size_bytes: 32199494
+    sha256: 8ee0b96cb45ae093f478d6179e59f388d587358ca485794bead9549bb7e906ca
+    row_count: 592
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-irrigation-wells-2026-12/cleaned-irrigation-wells.gpkg.zip
+  - name: cleaned-irrigation-wells.parquet
+    format: GeoParquet
+    size: 36.5 MB
+    storage: release
+    description: Cleaned irrigation wells
+    size_bytes: 38233529
+    sha256: bf282a882c1e6d85074d9fb795f882d57fcc911b478f3c3142b635d6a55e0da9
+    row_count: 592
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-irrigation-wells-2026-12/cleaned-irrigation-wells.parquet
+  - name: raw-irrigation-wells.parquet
+    format: GeoParquet
+    size: 23.1 MB
+    storage: release
+    description: Raw irrigation wells
+    size_bytes: 24200442
+    sha256: e7d1983afe20533678fa02be274f63d77d5913fd3315de4067c25f730f7248a1
+    source_url: https://data.bharatlas.com/water/mi6-wells-districts/MI6_Wells_Districts_2017_18.parquet
+    row_count: 785
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-irrigation-wells-2026-12/raw-irrigation-wells.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-irrigation-wells-2026-12
