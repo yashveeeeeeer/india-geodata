@@ -123,3 +123,20 @@ census-migration:
   - census-2011
   - admin-districts
   - economy-commuting-zones
+education-training-institutes:
+  aliases:
+  - ITI
+  - ITIs
+  - DGT
+  - vocational training
+  advice: The directory includes institutes without a reliable map point. Use the annual table to look up grades by institute code.
+  picks:
+  - - cleaned-institutes.gpkg.zip
+    - Institute map
+  - - cleaned-iti-directory.csv
+    - Directory
+  - - cleaned-iti-grades.csv
+    - Annual grades
+  related:
+  - education-colleges
+  - education-school-profiles
