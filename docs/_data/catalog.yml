@@ -18121,3 +18121,121 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-airport-traffic-2026-12/raw-sources.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-airport-traffic-2026-12
+- name: economy-agricultural-regions
+  title: Agro-Climatic Zones and Agro-Ecological Regions
+  description: Maps of 15 agro-climatic zones and 20 agro-ecological regions. The
+    district table gives the area and share of each region within 783 districts.
+  category: economy
+  level: region and district
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-agricultural-regions-2026-12
+  url: data/economy/agricultural-regions
+  sources:
+  - name: Agro-climatic zones
+    url: https://bharatlas.com/view/agro_climatic_zones
+    authority: Planning Commission via bharatlas
+  - name: Agro-ecological regions
+    url: https://bharatlas.com/view/agro_ecological_zones
+    authority: ICAR-NBSS&LUP via bharatlas
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  terms_summary: Planning Commission and ICAR-NBSS&LUP layers via bharatlas, CC BY
+    4.0. Changes include corrected labels, exclusion of overlaps and recalculated
+    areas. District intersections use LGD via Indian Open Maps.
+  coverage:
+    spatial: India, with area shares for 783 LGD districts
+    temporal: Reference boundaries retrieved December 2026. Original mapping dates
+      unspecified
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  files:
+  - name: cleaned-agro-climatic.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 3.7 MB
+    storage: release
+    description: Cleaned agro climatic
+    size_bytes: 3865455
+    sha256: 564506bcfb3722f1aae785fa1818c8e01beafde9ccb988a4a5baea0c3c2194d4
+    row_count: 15
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-regions-2026-12/cleaned-agro-climatic.gpkg.zip
+  - name: cleaned-agro-climatic.parquet
+    format: GeoParquet
+    size: 4.6 MB
+    storage: release
+    description: Cleaned agro climatic
+    size_bytes: 4797931
+    sha256: 35bfad5271c4a3b64b2b682f3774a6f580eb85cebe5b5a7fead0b2d325b02e3f
+    row_count: 15
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-regions-2026-12/cleaned-agro-climatic.parquet
+  - name: cleaned-agro-ecological.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 3.4 MB
+    storage: release
+    description: Cleaned agro ecological
+    size_bytes: 3573584
+    sha256: f171caaec0d8b2544ac0e059c8906f2cb86df0cffa55ff1443c257bbfcce0961
+    row_count: 20
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-regions-2026-12/cleaned-agro-ecological.gpkg.zip
+  - name: cleaned-agro-ecological.parquet
+    format: GeoParquet
+    size: 4.3 MB
+    storage: release
+    description: Cleaned agro ecological
+    size_bytes: 4476154
+    sha256: bda13d021e0badb42fe7b870c1fc002e7a05d42f545c36dab5698af89e8258fc
+    row_count: 20
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-regions-2026-12/cleaned-agro-ecological.parquet
+  - name: cleaned-district-region-coverage.csv
+    format: CSV
+    size: 142 KB
+    storage: release
+    description: Cleaned district region coverage
+    size_bytes: 145907
+    sha256: 605281103ad1b24950e1cf36a61dde6662975428da0736f270ebfced2573fb74
+    row_count: 1566
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-regions-2026-12/cleaned-district-region-coverage.csv
+  - name: cleaned-district-region-shares.csv
+    format: CSV
+    size: 228 KB
+    storage: release
+    description: Cleaned district region shares
+    size_bytes: 233246
+    sha256: 81a8d714aff8708e90a1ea7ef7921b5ca1e83f7223b4a852bb55b1fe31a01e29
+    row_count: 2428
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-regions-2026-12/cleaned-district-region-shares.csv
+  - name: raw-agro-climatic.parquet
+    format: GeoParquet
+    size: 4.0 MB
+    storage: release
+    description: Raw agro climatic
+    size_bytes: 4227967
+    sha256: d74176d73bdd8f971e2df897c4ebc6b9ae31c84aa65dc1ce03570b74edca8763
+    source_url: https://data.bharatlas.com/agriculture/agro-climatic-zones/Agro_Climatic_Zones.parquet
+    row_count: 15
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-regions-2026-12/raw-agro-climatic.parquet
+  - name: raw-agro-ecological.parquet
+    format: GeoParquet
+    size: 3.7 MB
+    storage: release
+    description: Raw agro ecological
+    size_bytes: 3873774
+    sha256: 5f6f37e0a4455c39172976498758f0f40897e2068ea3b6f1374f4372570ba23d
+    source_url: https://data.bharatlas.com/agriculture/agro-ecological-zones/Agro_Ecological_Zones.parquet
+    row_count: 20
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-agricultural-regions-2026-12/raw-agro-ecological.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-agricultural-regions-2026-12
