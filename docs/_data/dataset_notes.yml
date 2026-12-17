@@ -105,3 +105,21 @@ env-ugi-mining-leases-blocks:
   related: [env-mining-footprints]
 env-mining-footprints:
   related: [env-ugi-mining-leases-blocks]
+census-migration:
+  aliases:
+  - D-03
+  - D03
+  - internal migration
+  - प्रवास
+  advice: Use the district table for all durations. The duration table separates five groups, including unspecified residence time.
+  picks:
+  - - cleaned-migration.gpkg.zip
+    - District map
+  - - cleaned-migration.csv
+    - District totals
+  - - cleaned-migration-duration.csv
+    - Duration groups
+  related:
+  - census-2011
+  - admin-districts
+  - economy-commuting-zones

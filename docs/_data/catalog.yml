@@ -17396,3 +17396,447 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-monuments-2026-12/raw-monuments.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-monuments-2026-12
+- name: census-migration
+  title: Migration by District and Reason
+  description: Migrants by reason, sex and duration of residence in 640 districts.
+    Census 2011 recorded 455,787,621 migrants, including people who moved within their
+    district.
+  category: census
+  level: district
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  - XLSX
+  license_id: Source terms
+  storage: release
+  release_tag: india-migration-2026-12
+  url: data/census/migration
+  sources:
+  - name: Census 2011 migration table D-03
+    url: https://censusindia.gov.in/nada/index.php/catalog/10840
+    authority: Office of the Registrar General and Census Commissioner, India
+  - name: Census 2011 district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/districts
+    authority: India Geodata
+  terms_summary: Migration figures from Census of India 2011, D-03, Office of the
+    Registrar General and Census Commissioner, India. The workbooks are served by
+    Census of India. District boundaries retain their source terms.
+  coverage:
+    spatial: 640 Census 2011 districts
+    temporal: Census 2011
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://censusindia.gov.in/census.website/en/node/286
+  files:
+  - name: cleaned-migration-duration.csv
+    format: CSV
+    size: 443 KB
+    storage: release
+    description: Cleaned migration duration
+    size_bytes: 453781
+    sha256: 44b62085abc82741318ab348b41a2c47a4e609bf5cc95c662f8cdf37f9b3fed5
+    row_count: 3200
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-migration-2026-12/cleaned-migration-duration.csv
+  - name: cleaned-migration.csv
+    format: CSV
+    size: 110 KB
+    storage: release
+    description: Cleaned migration
+    size_bytes: 112254
+    sha256: c022ce2cbd3a57a5e2ec4dc47d6dc26153820bf45972db5e5cd6d4606e975ed7
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-migration-2026-12/cleaned-migration.csv
+  - name: cleaned-migration.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 6.8 MB
+    storage: release
+    description: Cleaned migration
+    size_bytes: 7099127
+    sha256: de96d845de3e61d936dd0a34ebb90cbc077c508bc8eee1cb1f8d223b75a2cb4e
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-migration-2026-12/cleaned-migration.gpkg.zip
+  - name: cleaned-migration.parquet
+    format: GeoParquet
+    size: 8.3 MB
+    storage: release
+    description: Cleaned migration
+    size_bytes: 8689321
+    sha256: bc868aceda320379dfcef5a9cc7ddfb80ecd0d0692ee93d3f957d900bffe00d9
+    row_count: 640
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-migration-2026-12/cleaned-migration.parquet
+  - name: raw-00-india.xlsx
+    format: XLSX
+    size: 11.2 MB
+    storage: publisher
+    description: Census D-03, India
+    size_bytes: 11738350
+    sha256: 121edbefaa4351689b3c1d792bf95ba3771ccd8aaf9f5b42e8aaf1f50cd3b177
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10840/download/13952/DS-0000-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10840/download/13952/DS-0000-D03-MDDS.XLSX
+  - name: raw-01-jammu-kashmir.xlsx
+    format: XLSX
+    size: 5.6 MB
+    storage: publisher
+    description: Census D-03, Jammu Kashmir
+    size_bytes: 5922237
+    sha256: 76f72bc2360a753ddfae337c2ba92541ecae87d47f8178766d639584f4807498
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10855/download/13967/DS-0100-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10855/download/13967/DS-0100-D03-MDDS.XLSX
+  - name: raw-02-himachal-pradesh.xlsx
+    format: XLSX
+    size: 3.5 MB
+    storage: publisher
+    description: Census D-03, Himachal Pradesh
+    size_bytes: 3667404
+    sha256: 3a4a1b124368b625a67c0d5afda28344517a90982afcbe8f5341c576424cdc2d
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10854/download/13966/DS-0200-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10854/download/13966/DS-0200-D03-MDDS.XLSX
+  - name: raw-03-punjab.xlsx
+    format: XLSX
+    size: 5.9 MB
+    storage: publisher
+    description: Census D-03, Punjab
+    size_bytes: 6212636
+    sha256: 1b3a6067f988b95d47a7eedc854887f221cbb41b1744564d0be9fcf3ef7a1afa
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10868/download/13980/DS-0300-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10868/download/13980/DS-0300-D03-MDDS.XLSX
+  - name: raw-04-union-territory-chandigarh.xlsx
+    format: XLSX
+    size: 599 KB
+    storage: publisher
+    description: Census D-03, Union Territory Chandigarh
+    size_bytes: 613297
+    sha256: 83211b680e5e9289d69045c306d94a5d30eba2147011812d7c2813ee7e3472e4
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10846/download/13958/DS-0400-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10846/download/13958/DS-0400-D03-MDDS.XLSX
+  - name: raw-05-uttarakhand.xlsx
+    format: XLSX
+    size: 3.8 MB
+    storage: publisher
+    description: Census D-03, Uttarakhand
+    size_bytes: 4025424
+    sha256: 23b886b9862e79efdd8743aabe091ed96ee75cc3cf8cc795a4e9401c2978ea76
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10874/download/13986/DS-0500-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10874/download/13986/DS-0500-D03-MDDS.XLSX
+  - name: raw-06-haryana.xlsx
+    format: XLSX
+    size: 6.2 MB
+    storage: publisher
+    description: Census D-03, Haryana
+    size_bytes: 6461476
+    sha256: c3f33740706365d15e5bd60236418ab60ae207c28fc8ca3f2055e99df78bd248
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10853/download/13965/DS-0600-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10853/download/13965/DS-0600-D03-MDDS.XLSX
+  - name: raw-07-nct-of-delhi.xlsx
+    format: XLSX
+    size: 2.9 MB
+    storage: publisher
+    description: Census D-03, Nct Of Delhi
+    size_bytes: 2995574
+    sha256: 4f281c29c8ea0a69a7e43f16086acd14c6daaf2d81460837fdff7594be508ea0
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10850/download/13962/DS-0700-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10850/download/13962/DS-0700-D03-MDDS.XLSX
+  - name: raw-08-rajasthan.xlsx
+    format: XLSX
+    size: 9.3 MB
+    storage: publisher
+    description: Census D-03, Rajasthan
+    size_bytes: 9745611
+    sha256: 6b66663de5bbd4d09117bca26abe4f5d2ff32b54f9113c3ef97e22b2f8567839
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10869/download/13981/DS-0800-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10869/download/13981/DS-0800-D03-MDDS.XLSX
+  - name: raw-09-uttar-pradesh.xlsx
+    format: XLSX
+    size: 19.1 MB
+    storage: publisher
+    description: Census D-03, Uttar Pradesh
+    size_bytes: 20078208
+    sha256: 6acc4d8cbcf7490bd8cf9ddad1e91ce4441a1cb42b7dc5df0d2a535bc6fa368a
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10873/download/13985/DS-0900-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10873/download/13985/DS-0900-D03-MDDS.XLSX
+  - name: raw-10-bihar.xlsx
+    format: XLSX
+    size: 10.1 MB
+    storage: publisher
+    description: Census D-03, Bihar
+    size_bytes: 10619121
+    sha256: aaa30774f5f93a7785d717e8536fc732a2fc377d0682316133fafda78724debf
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10845/download/13957/DS-1000-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10845/download/13957/DS-1000-D03-MDDS.XLSX
+  - name: raw-11-sikkim.xlsx
+    format: XLSX
+    size: 1.3 MB
+    storage: publisher
+    description: Census D-03, Sikkim
+    size_bytes: 1374427
+    sha256: 57f8c3d9ecf327a02a2aa904095c897d06d4a3490d85661afd89ae6f0516f094
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10870/download/13982/DS-1100-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10870/download/13982/DS-1100-D03-MDDS.XLSX
+  - name: raw-12-arunachal-pradesh.xlsx
+    format: XLSX
+    size: 4.2 MB
+    storage: publisher
+    description: Census D-03, Arunachal Pradesh
+    size_bytes: 4415384
+    sha256: 565f62cc4c92a8a38bd67fa23f7d2f263ebcb1192184810db6fc0eba02d2ad6f
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10843/download/13955/DS-1200-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10843/download/13955/DS-1200-D03-MDDS.XLSX
+  - name: raw-13-nagaland.xlsx
+    format: XLSX
+    size: 3.0 MB
+    storage: publisher
+    description: Census D-03, Nagaland
+    size_bytes: 3170204
+    sha256: a62d8175cdf352202a7402a1d899e4ced1a285102c7e4ffff1b38557314b71e0
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10865/download/13977/DS-1300-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10865/download/13977/DS-1300-D03-MDDS.XLSX
+  - name: raw-14-manipur.xlsx
+    format: XLSX
+    size: 2.4 MB
+    storage: publisher
+    description: Census D-03, Manipur
+    size_bytes: 2553767
+    sha256: 50525bf5482c5ffc4bf6fd3b2cd664e1ccf4f549eecc2bada4cd35d3bfec85a0
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10862/download/13974/DS-1400-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10862/download/13974/DS-1400-D03-MDDS.XLSX
+  - name: raw-15-mizoram.xlsx
+    format: XLSX
+    size: 2.2 MB
+    storage: publisher
+    description: Census D-03, Mizoram
+    size_bytes: 2299544
+    sha256: 84fce74c830b9086eb154c55d342f6cbe85cf518071baa84e5eba90d29a4077b
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10864/download/13976/DS-1500-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10864/download/13976/DS-1500-D03-MDDS.XLSX
+  - name: raw-16-tripura.xlsx
+    format: XLSX
+    size: 1.3 MB
+    storage: publisher
+    description: Census D-03, Tripura
+    size_bytes: 1391102
+    sha256: 66a9f38f483f414b1642cfda4a4ce95e5a14e142a5a7fba09ef8bed53b94c21b
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10872/download/13984/DS-1600-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10872/download/13984/DS-1600-D03-MDDS.XLSX
+  - name: raw-17-meghalaya.xlsx
+    format: XLSX
+    size: 2.0 MB
+    storage: publisher
+    description: Census D-03, Meghalaya
+    size_bytes: 2125371
+    sha256: ab7b63cbdda636c5609f887d234cbcd978fe1e132202422df723595b0738417c
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10863/download/13975/DS-1700-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10863/download/13975/DS-1700-D03-MDDS.XLSX
+  - name: raw-18-assam.xlsx
+    format: XLSX
+    size: 7.4 MB
+    storage: publisher
+    description: Census D-03, Assam
+    size_bytes: 7720820
+    sha256: aac75f139c52aaa1e1468eacb9996d5fa1faf49410737f44ef7c21bd3ed71f13
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10844/download/13956/DS-1800-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10844/download/13956/DS-1800-D03-MDDS.XLSX
+  - name: raw-19-west-bengal.xlsx
+    format: XLSX
+    size: 5.6 MB
+    storage: publisher
+    description: Census D-03, West Bengal
+    size_bytes: 5921391
+    sha256: b621583290a7542a6c48a07485324dc17611f76b12560da4e435ac7515a0d744
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10875/download/13987/DS-1900-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10875/download/13987/DS-1900-D03-MDDS.XLSX
+  - name: raw-20-jharkhand.xlsx
+    format: XLSX
+    size: 6.6 MB
+    storage: publisher
+    description: Census D-03, Jharkhand
+    size_bytes: 6898427
+    sha256: a2502253a9d4dcd7b54e1ec3ef1ced6742a2d76b9a175b371da7dd2c3d849438
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10856/download/13968/DS-2000-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10856/download/13968/DS-2000-D03-MDDS.XLSX
+  - name: raw-21-odisha.xlsx
+    format: XLSX
+    size: 8.2 MB
+    storage: publisher
+    description: Census D-03, Odisha
+    size_bytes: 8594283
+    sha256: 283c5767fa3590ed376b5e8b516ac87374cabffe165981ac73e3dec01ee13301
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10866/download/13978/DS-2100-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10866/download/13978/DS-2100-D03-MDDS.XLSX
+  - name: raw-22-chhattisgarh.xlsx
+    format: XLSX
+    size: 5.2 MB
+    storage: publisher
+    description: Census D-03, Chhattisgarh
+    size_bytes: 5410106
+    sha256: ab1732c00412bf097c9849c1e58956f542b20c72ef6d1051401922ee6595730a
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10847/download/13959/DS-2200-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10847/download/13959/DS-2200-D03-MDDS.XLSX
+  - name: raw-23-madhya-pradesh.xlsx
+    format: XLSX
+    size: 13.5 MB
+    storage: publisher
+    description: Census D-03, Madhya Pradesh
+    size_bytes: 14200482
+    sha256: 97b81ebe9be5cc7a318d8b02030940d790ce68e2a7ebd35769c96dab48304ad9
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10860/download/13972/DS-2300-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10860/download/13972/DS-2300-D03-MDDS.XLSX
+  - name: raw-24-gujarat.xlsx
+    format: XLSX
+    size: 7.5 MB
+    storage: publisher
+    description: Census D-03, Gujarat
+    size_bytes: 7856382
+    sha256: fce0a633e83c50686818fd77ece698d793f465cc3ed0a6fb909190e7d313078e
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10852/download/13964/DS-2400-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10852/download/13964/DS-2400-D03-MDDS.XLSX
+  - name: raw-25-union-territory-daman-diu.xlsx
+    format: XLSX
+    size: 804 KB
+    storage: publisher
+    description: Census D-03, Union Territory Daman Diu
+    size_bytes: 823322
+    sha256: 93ca08e3233fd54a94d897bf0343ba42a5332d432ac5887edc5a17e8c98578e2
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10849/download/13961/DS-2500-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10849/download/13961/DS-2500-D03-MDDS.XLSX
+  - name: raw-26-union-territory-dadra-nagar-haveli.xlsx
+    format: XLSX
+    size: 572 KB
+    storage: publisher
+    description: Census D-03, Union Territory Dadra Nagar Haveli
+    size_bytes: 585958
+    sha256: 72a65b2a0e30ab33b58e2d43be5f1c43d225ce8d3d72b21908e9bff29b145a7c
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10848/download/13960/DS-2600-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10848/download/13960/DS-2600-D03-MDDS.XLSX
+  - name: raw-27-maharashtra.xlsx
+    format: XLSX
+    size: 10.1 MB
+    storage: publisher
+    description: Census D-03, Maharashtra
+    size_bytes: 10642701
+    sha256: ffa62fcfcadfb9196bd752faafac69e167270d9b408b14563542075d0f0f2a27
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10861/download/13973/DS-2700-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10861/download/13973/DS-2700-D03-MDDS.XLSX
+  - name: raw-28-andhra-pradesh.xlsx
+    format: XLSX
+    size: 6.7 MB
+    storage: publisher
+    description: Census D-03, Andhra Pradesh
+    size_bytes: 7005720
+    sha256: 663004b3b531ab58a2208ebfcddf1843c3419491f2eb5e5495ad95a36b19495a
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10842/download/13954/DS-2800-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10842/download/13954/DS-2800-D03-MDDS.XLSX
+  - name: raw-29-karnataka.xlsx
+    format: XLSX
+    size: 8.4 MB
+    storage: publisher
+    description: Census D-03, Karnataka
+    size_bytes: 8851678
+    sha256: fdc4cb1023b81097e62cf93a56c6d50f1b93a4631da6bbe16d2eefd09809d145
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10857/download/13969/DS-2900-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10857/download/13969/DS-2900-D03-MDDS.XLSX
+  - name: raw-30-goa.xlsx
+    format: XLSX
+    size: 915 KB
+    storage: publisher
+    description: Census D-03, Goa
+    size_bytes: 936522
+    sha256: b648249d9ba539242631ca0b2ee34a283b9f5349da270c6765de10ffbedf9a35
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10851/download/13963/DS-3000-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10851/download/13963/DS-3000-D03-MDDS.XLSX
+  - name: raw-31-union-territory-lakshadweep.xlsx
+    format: XLSX
+    size: 486 KB
+    storage: publisher
+    description: Census D-03, Union Territory Lakshadweep
+    size_bytes: 497457
+    sha256: d2919d3a1767b74a753940f2d215685bd7cbc3555718840681d128b3fba5bbc0
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10859/download/13971/DS-3100-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10859/download/13971/DS-3100-D03-MDDS.XLSX
+  - name: raw-32-kerala.xlsx
+    format: XLSX
+    size: 4.2 MB
+    storage: publisher
+    description: Census D-03, Kerala
+    size_bytes: 4448152
+    sha256: 8deaef3108a261e9e0228560621120ec25beb8b60c7b4afed15736320ac75336
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10858/download/13970/DS-3200-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10858/download/13970/DS-3200-D03-MDDS.XLSX
+  - name: raw-33-tamil-nadu.xlsx
+    format: XLSX
+    size: 8.9 MB
+    storage: publisher
+    description: Census D-03, Tamil Nadu
+    size_bytes: 9359241
+    sha256: a6c14d57d68945fb9a058617f72f2beb70bc219765043ea6f4655c5de68cbe08
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10871/download/13983/DS-3300-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10871/download/13983/DS-3300-D03-MDDS.XLSX
+  - name: raw-34-union-territory-puducherry.xlsx
+    format: XLSX
+    size: 1.3 MB
+    storage: publisher
+    description: Census D-03, Union Territory Puducherry
+    size_bytes: 1329565
+    sha256: ccb0cd9b714a8c388a607ab9055129757cdce557a73155742d1765ad6ff5a004
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10867/download/13979/DS-3400-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10867/download/13979/DS-3400-D03-MDDS.XLSX
+  - name: raw-35-union-territory-andaman-nicobar-islands.xlsx
+    format: XLSX
+    size: 1.0 MB
+    storage: publisher
+    description: Census D-03, Union Territory Andaman Nicobar Islands
+    size_bytes: 1097522
+    sha256: 10fd8b37285611b393b2d73d9407b5ef64844eef832e3e85e989937c9c51afe0
+    source_url: https://censusindia.gov.in/nada/index.php/catalog/10841/download/13953/DS-3500-D03-MDDS.XLSX
+    derived: false
+    download_url: https://censusindia.gov.in/nada/index.php/catalog/10841/download/13953/DS-3500-D03-MDDS.XLSX
+  - name: raw-sources.csv
+    format: CSV
+    size: 8 KB
+    storage: release
+    description: Publisher downloads and checksums
+    size_bytes: 8168
+    sha256: 5a95cb231f93959697742343196aca96960c01a23011bb7727f0e55354f9a4b8
+    row_count: 36
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-migration-2026-12/raw-sources.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-migration-2026-12
