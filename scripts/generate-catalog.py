@@ -162,17 +162,40 @@ def get_release_tag(metadata):
     return None
 
 
+def indexed_sizes(dataset_dir):
+    """Read Git byte counts for unchanged files, independent of checkout line endings."""
+    def paths(*args):
+        return subprocess.check_output(
+            ["git", "ls-files", "-z", *args, "--", "."], cwd=dataset_dir,
+            stderr=subprocess.DEVNULL,
+        ).decode("utf-8", errors="surrogateescape").split("\0")
+
+    try:
+        modified = set(paths("--modified"))
+        entries = paths("--format=%(objectsize)%x09%(path)")
+    except (OSError, subprocess.CalledProcessError):
+        # Standalone data directories and older Git versions can still build.
+        return {}
+    sizes = {}
+    for entry in entries:
+        size, _, path = entry.partition("\t")
+        if size.isdecimal() and path not in modified:
+            sizes[path] = int(size)
+    return sizes
+
+
 def scan_directory_files(dataset_dir, dataset_rel_path):
     """Scan a directory for data files and return file entries with URLs."""
     files = []
+    sizes = indexed_sizes(dataset_dir)
     for root, dirs, filenames in os.walk(dataset_dir):
         dirs.sort()
         for fname in sorted(filenames):
             if fname in SKIP_FILES or fname.lower().endswith(".sr.lock"):
                 continue
             fpath = os.path.join(root, fname)
-            size = os.path.getsize(fpath)
             rel = os.path.relpath(fpath, dataset_dir).replace("\\", "/")
+            size = sizes[rel] if rel in sizes else os.path.getsize(fpath)
             files.append({
                 "name": rel,
                 "format": get_format_from_filename(fname),
@@ -190,6 +213,7 @@ def build_file_list(metadata, dataset_dir, dataset_rel_path):
 
     if files_meta:
         result = []
+        sizes = None
         for f in files_meta:
             fname = f.get("filename", f.get("name", ""))
             file_storage = f.get("storage", "repo")
@@ -199,7 +223,9 @@ def build_file_list(metadata, dataset_dir, dataset_rel_path):
                 if byte_count is None and file_storage == "repo":
                     local_path = os.path.join(dataset_dir, fname)
                     if os.path.isfile(local_path):
-                        byte_count = os.path.getsize(local_path)
+                        if sizes is None:
+                            sizes = indexed_sizes(dataset_dir)
+                        byte_count = sizes[fname] if fname in sizes else os.path.getsize(local_path)
                 if byte_count is not None:
                     size = human_size(byte_count)
             entry = {
