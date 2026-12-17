@@ -1,0 +1,113 @@
+{
+  "name": "economy-mgnrega",
+  "category": "economy",
+  "title": "MGNREGA Employment by District",
+  "level": "district",
+  "description": "Households employed, days worked, wages and spending under MGNREGA in 739 districts. March 2026 figures are available for 719 districts.",
+  "coverage": {
+    "spatial": "739 districts",
+    "temporal": "FY 2025-26, reporting month varies by district"
+  },
+  "license": {
+    "id": "GODL-India",
+    "name": "Government Open Data License - India",
+    "url": "https://www.data.gov.in/government-open-data-license-india"
+  },
+  "terms_summary": "Ministry of Rural Development figures via bharatlas, GODL-India. District boundaries from LGD via Indian Open Maps.",
+  "sources": [
+    {
+      "name": "MGNREGA district statistics",
+      "url": "https://data.gov.in/resource/district-wise-mgnrega-data-glance",
+      "authority": "Ministry of Rural Development"
+    },
+    {
+      "name": "District extract",
+      "url": "https://bharatlas.com/view/mgnrega_districts",
+      "authority": "bharatlas"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-mgnrega-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-mgnrega-2025-26.csv",
+      "format": "CSV",
+      "size_bytes": 111721,
+      "size": "109 KB",
+      "description": "Cleaned MGNREGA 2025 26",
+      "storage": "release",
+      "release_tag": "india-mgnrega-2026-12",
+      "sha256": "a48df07461667a5a6a31c13eec9a345958ac56502ad487f57335b8b786e7c0f2",
+      "derived": true,
+      "row_count": 739
+    },
+    {
+      "filename": "cleaned-mgnrega-2025-26.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 38823880,
+      "size": "37.0 MB",
+      "description": "Cleaned MGNREGA 2025 26",
+      "storage": "release",
+      "release_tag": "india-mgnrega-2026-12",
+      "sha256": "e31e7f3a021fe5fbe1bc7fa525c711b4a7dc50e5b0ec19f1c6a6409ceb7e48c5",
+      "derived": true,
+      "row_count": 739
+    },
+    {
+      "filename": "cleaned-mgnrega-2025-26.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 46264851,
+      "size": "44.1 MB",
+      "description": "Cleaned MGNREGA 2025 26",
+      "storage": "release",
+      "release_tag": "india-mgnrega-2026-12",
+      "sha256": "58d0bc41cb855124f446108693fc1a4e4cbd43b24107d3c0761595c7bf3f3655",
+      "derived": true,
+      "row_count": 739
+    },
+    {
+      "filename": "raw-mgnrega-2025-26.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 24229000,
+      "size": "23.1 MB",
+      "description": "Raw MGNREGA 2025 26",
+      "storage": "release",
+      "release_tag": "india-mgnrega-2026-12",
+      "sha256": "37034c3a6c808d4f10b2961bc3c9cb37181c69ec7e9c499b68f91ce5ea28600f",
+      "derived": false,
+      "source_url": "https://data.bharatlas.com/economy/mgnrega-districts/MGNREGA_Districts_2025_26.parquet",
+      "row_count": 785
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-mgnrega-2025-26.parquet",
+      "url": "https://data.bharatlas.com/economy/mgnrega-districts/MGNREGA_Districts_2025_26.parquet",
+      "sha256": "37034c3a6c808d4f10b2961bc3c9cb37181c69ec7e9c499b68f91ce5ea28600f",
+      "size_bytes": 24229000,
+      "row_count": 785
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    }
+  ],
+  "build_script": "scripts/release_layers/mgnrega.py"
+}

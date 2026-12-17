@@ -10,6 +10,15 @@ import shutil
 from constituency_data import ROOT, digest
 
 
+def download_size(byte_count):
+    """Keep decimal MB labels unless rounding would hide a nonempty file."""
+    if byte_count < 1000:
+        return f"{byte_count} B"
+    if byte_count < 50_000:
+        return f"{byte_count / 1000:.1f} KB"
+    return f"{byte_count / 1e6:.1f} MB"
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--release", type=Path, required=True)
@@ -45,7 +54,7 @@ def main():
     for record in files:
         tag = record["url"].split("/releases/download/", 1)[1].rsplit("/", 1)[0]
         metadata["files"].append({"filename": record["file"], "format": record["file"].rsplit(".", 1)[1],
-                                  "size": f"{record['bytes']/1e6:.1f} MB", "size_bytes": record["bytes"], "storage": "release",
+                                  "size": download_size(record["bytes"]), "size_bytes": record["bytes"], "storage": "release",
                                   "release_tag": tag, "edition": record["boundary_edition"], "row_count": record["rows"],
                                   "description": record["boundary_edition"] + ": " + record["product"], "sha256": record["sha256"]})
     metadata_path.write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
