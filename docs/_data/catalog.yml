@@ -17840,3 +17840,147 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-migration-2026-12/raw-sources.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-migration-2026-12
+- name: education-training-institutes
+  title: Industrial Training Institutes and Annual Grades
+  description: Grades for 15,301 institute codes across four academic years. The location
+    file contains 13,202 distinct points for Industrial Training Institutes.
+  category: education
+  level: institute and academic year
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  - PDF
+  license_id: Source terms
+  storage: release
+  release_tag: india-training-institutes-2026-12
+  url: data/education/training-institutes
+  sources:
+  - name: ITI grading reports
+    url: https://dgt.gov.in/itigrading/
+    authority: Directorate General of Training
+  - name: Grading methodology
+    url: https://dgt.gov.in/en/guidelines-grading?page=0
+    authority: Directorate General of Training
+  - name: BharatMaps institute locations
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/education
+    authority: Gram Manchitra and Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Grades from the Directorate General of Training, Ministry of Skill
+    Development and Entrepreneurship. Reports link to DGT. Gram Manchitra locations
+    via BharatMaps and Indian Open Maps retain their source terms. Boundary checks
+    use LGD, Survey of India and DataMeet.
+  coverage:
+    spatial: India. Mapped locations in 675 LGD districts
+    temporal: Academic years 2023-24 to 2026-27. Locations from one directory edition
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://dgt.gov.in/en/copyright-policy-0
+  files:
+  - name: cleaned-institutes.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 810 KB
+    storage: release
+    description: Cleaned institutes
+    size_bytes: 829108
+    sha256: 83757e07a270fffc86a74a5176d428364336eb3707766cf518c23fee40e6a672
+    row_count: 13202
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-training-institutes-2026-12/cleaned-institutes.gpkg.zip
+  - name: cleaned-institutes.parquet
+    format: GeoParquet
+    size: 485 KB
+    storage: release
+    description: Cleaned institutes
+    size_bytes: 496423
+    sha256: 3d0e469a1aaca65d1cb8e51019402502f8a8f0a859f03e8bf2ca1eb2531e8032
+    row_count: 13202
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-training-institutes-2026-12/cleaned-institutes.parquet
+  - name: cleaned-iti-directory.csv
+    format: CSV
+    size: 1.2 MB
+    storage: release
+    description: Cleaned ITI directory
+    size_bytes: 1301252
+    sha256: 62bc949ffecc194fc9a6644f50ab2c7d0ed3fc97be4f40a47f3110534054a8e8
+    row_count: 14331
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-training-institutes-2026-12/cleaned-iti-directory.csv
+  - name: cleaned-iti-grades.csv
+    format: CSV
+    size: 4.4 MB
+    storage: release
+    description: Cleaned ITI grades
+    size_bytes: 4649689
+    sha256: 2a9f45d2a655823541acca837f4aaf1de0eeeccb5ec5dc82865256e4193aa3cf
+    row_count: 59273
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-training-institutes-2026-12/cleaned-iti-grades.csv
+  - name: raw-grades-2023.pdf
+    format: PDF
+    size: 2.1 MB
+    storage: publisher
+    description: DGT grades for academic year starting 2023
+    size_bytes: 2173929
+    sha256: 229d96a25155d9248f8d8309f0e740ebd13b32f4461c2c349530238f7b1ad018
+    source_url: https://dgt.gov.in/itigrading/img/GradingScoreofITIs2023-24.pdf
+    derived: false
+    download_url: https://dgt.gov.in/itigrading/img/GradingScoreofITIs2023-24.pdf
+  - name: raw-grades-2024.pdf
+    format: PDF
+    size: 1.4 MB
+    storage: publisher
+    description: DGT grades for academic year starting 2024
+    size_bytes: 1519113
+    sha256: cc2197227e425fde0ce16b3ba2a8ee3bc32c3c6c8a37d5394b4e8c014e6ce0cb
+    source_url: https://dgt.gov.in/sites/default/files/2024-08/Circular%20for%20Grading%20Scores%20for%20ITIs%20dated%2009-08-2024_0.pdf
+    derived: false
+    download_url: https://dgt.gov.in/sites/default/files/2024-08/Circular%20for%20Grading%20Scores%20for%20ITIs%20dated%2009-08-2024_0.pdf
+  - name: raw-grades-2025.pdf
+    format: PDF
+    size: 6.8 MB
+    storage: publisher
+    description: DGT grades for academic year starting 2025
+    size_bytes: 7114835
+    sha256: 53b2342dfca1993ecf853dd20579e1aa58925f2a87a8dc1c6f9056b34a61f228
+    source_url: https://www.dgt.gov.in/sites/default/files/2025-07/Circular-Publication-of-Scores-dated-17th-July-2025.pdf
+    derived: false
+    download_url: https://www.dgt.gov.in/sites/default/files/2025-07/Circular-Publication-of-Scores-dated-17th-July-2025.pdf
+  - name: raw-grades-2026.pdf
+    format: PDF
+    size: 1.2 MB
+    storage: publisher
+    description: DGT grades for academic year starting 2026
+    size_bytes: 1281793
+    sha256: 807d5a8cded7065949783b638985e009aeea187ab6614979ad697c2431602299
+    source_url: https://dgt.gov.in/sites/default/files/2026-06/Final-Circular-PublicationofScores-ITI-2026-27_0.pdf
+    derived: false
+    download_url: https://dgt.gov.in/sites/default/files/2026-06/Final-Circular-PublicationofScores-ITI-2026-27_0.pdf
+  - name: raw-institutes.parquet
+    format: GeoParquet
+    size: 1.5 MB
+    storage: release
+    description: Raw institutes
+    size_bytes: 1606652
+    sha256: 1a60287f21c2766bcc2f5f4d337e0a7766b2b6b212c1617f73a8a29a5dc9d50b
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/education/Bharatmaps_Grammanchitra_ITIs.parquet
+    row_count: 14331
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-training-institutes-2026-12/raw-institutes.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 948 B
+    storage: release
+    description: Publisher downloads and checksums
+    size_bytes: 948
+    sha256: b5a4caf346d5c2c0ffc763de3d1406227f75fd5f66b54214b949e6a837a29e08
+    row_count: 4
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-training-institutes-2026-12/raw-sources.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-training-institutes-2026-12
