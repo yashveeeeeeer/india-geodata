@@ -16433,3 +16433,135 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-urban-housing-2026-12/raw-pmay-districts.pdf
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-urban-housing-2026-12
+- name: water-groundwater-levels
+  title: Groundwater Levels
+  description: Groundwater depth in metres below ground level at 66,209 India-WRIS
+    stations. A separate table covers 5,352 Atal Bhujal well records before and after
+    the monsoon from 2015 to 2022.
+  category: water
+  level: station and well
+  formats:
+  - CSV
+  - GeoPackage · ZIP
+  - GeoParquet
+  license_id: Source terms / GODL-India
+  storage: release
+  release_tag: india-groundwater-levels-2026-12
+  url: data/water/groundwater-levels
+  sources:
+  - name: India-WRIS station summaries
+    url: https://bharatlas.com/view/wris_groundwater_levels
+    authority: India-WRIS via bharatlas
+  - name: Atal Bhujal monitoring wells
+    url: https://bharatlas.com/view/atal_bhujal_wells
+    authority: Ministry of Jal Shakti via data.gov.in and bharatlas
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: India-WRIS station summaries via bharatlas follow the source terms.
+    Atal Bhujal data from data.gov.in via bharatlas, GODL-India. Boundaries from LGD,
+    Indian Open Maps, Survey of India and DataMeet.
+  coverage:
+    spatial: India-WRIS in 32 states and union territories. Atal Bhujal in seven states.
+    temporal: India-WRIS readings through November 2024. Atal Bhujal seasons from
+      2015 to 2022.
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://cwc.gov.in/sites/default/files/hddp2013.pdf
+  files:
+  - name: cleaned-atal-checks.csv
+    format: CSV
+    size: 97 KB
+    storage: release
+    description: Cleaned atal checks
+    size_bytes: 99256
+    sha256: 6d2a03b4186b96558a56c77f887e81aa26117d698f98ee3293b8676609672876
+    row_count: 5490
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-atal-checks.csv
+  - name: cleaned-atal-levels.csv
+    format: CSV
+    size: 2.2 MB
+    storage: release
+    description: Cleaned atal levels
+    size_bytes: 2266774
+    sha256: 88f6275cd5a908529651f2ab7204a8b95d7f772788d751aed112b0bb6d6fde33
+    row_count: 85632
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-atal-levels.csv
+  - name: cleaned-atal-wells.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 320 KB
+    storage: release
+    description: Cleaned atal wells
+    size_bytes: 327361
+    sha256: 0801d1be87013ec29caf891688602e202f502260af3b155f7020d69b9aa1ea4a
+    row_count: 5352
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-atal-wells.gpkg.zip
+  - name: cleaned-atal-wells.parquet
+    format: GeoParquet
+    size: 207 KB
+    storage: release
+    description: Cleaned atal wells
+    size_bytes: 212095
+    sha256: 3aa2e6ad92a05485c51c86bc2025500de1c149bb631ec754b5d904af1023ce2d
+    row_count: 5352
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-atal-wells.parquet
+  - name: cleaned-wris-checks.csv
+    format: CSV
+    size: 2.2 MB
+    storage: release
+    description: Cleaned WRIS checks
+    size_bytes: 2309185
+    sha256: 3d31680707f4344e599ea946d9ecca9631db6ba7706e623f3d5153189c97bfcc
+    row_count: 92973
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-wris-checks.csv
+  - name: cleaned-wris-stations.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 4.3 MB
+    storage: release
+    description: Cleaned WRIS stations
+    size_bytes: 4487450
+    sha256: 9c4a6434cdf384fa0d523f161d61eed32b9d3c0efd9ffda03c2741d03e376d23
+    row_count: 66209
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-wris-stations.gpkg.zip
+  - name: cleaned-wris-stations.parquet
+    format: GeoParquet
+    size: 2.4 MB
+    storage: release
+    description: Cleaned WRIS stations
+    size_bytes: 2557971
+    sha256: 1f607e86f5b8c3ecf7c258abfc811f4e464e81adb37f0f29a5676fa2b37b140d
+    row_count: 66209
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/cleaned-wris-stations.parquet
+  - name: raw-atal-bhujal.parquet
+    format: GeoParquet
+    size: 430 KB
+    storage: release
+    description: Raw Atal Bhujal
+    size_bytes: 440394
+    sha256: 82dc6dc615cfef1b5253c0ebf43f4e0ee9ba14d5ed867ba5be296207487a779f
+    source_url: https://data.bharatlas.com/water/atal-bhujal-wells/Atal_Bhujal_Wells.50cac699.parquet
+    row_count: 5490
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/raw-atal-bhujal.parquet
+  - name: raw-wris.parquet
+    format: GeoParquet
+    size: 5.9 MB
+    storage: release
+    description: Raw WRIS
+    size_bytes: 6142383
+    sha256: bd285eae7632b948d755d693015a356bc04b1c7f99423991314d8831ec8a67b3
+    source_url: https://data.bharatlas.com/water/wris-groundwater-levels/WRIS_Groundwater_Levels.2728c74b.parquet
+    row_count: 92973
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/raw-wris.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-groundwater-levels-2026-12
