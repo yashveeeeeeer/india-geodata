@@ -1,0 +1,124 @@
+{
+  "name": "urban-municipal-finance",
+  "category": "urban",
+  "title": "Municipal Income and Expenditure",
+  "level": "municipality",
+  "description": "Income and expenditure in rupees for 2,736 urban local bodies across 20 states. The accounts include 1,539 municipalities with figures for both financial years.",
+  "coverage": {
+    "spatial": "20 states",
+    "temporal": "FY 2021-22 and 2022-23"
+  },
+  "license": {
+    "id": "GODL-India",
+    "name": "Government Open Data License - India",
+    "url": "https://www.data.gov.in/government-open-data-license-india"
+  },
+  "terms_summary": "CityFinance accounts and Swachh Bharat Mission boundaries via bharatlas, GODL-India. District and country checks use LGD, Indian Open Maps, Survey of India and DataMeet.",
+  "sources": [
+    {
+      "name": "CityFinance",
+      "url": "https://www.cityfinance.in/home",
+      "authority": "Ministry of Housing and Urban Affairs"
+    },
+    {
+      "name": "Municipal accounts and boundaries",
+      "url": "https://bharatlas.com/view/cityfinance_ulbs",
+      "authority": "bharatlas"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    }
+  ],
+  "formats": [
+    "CSV",
+    "GeoPackage · ZIP",
+    "GeoParquet"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-municipal-finance-2026-12"
+  },
+  "last_updated": "2026-12-17",
+  "checked_on": "2026-12-17",
+  "files": [
+    {
+      "filename": "cleaned-municipal-accounts.csv",
+      "format": "CSV",
+      "size_bytes": 374435,
+      "size": "366 KB",
+      "description": "Cleaned municipal accounts",
+      "storage": "release",
+      "release_tag": "india-municipal-finance-2026-12",
+      "sha256": "9cba8b8c3f3ca274452ffc4e97b297edb8258a65363d3191078bbb97c8727ba9",
+      "derived": true,
+      "row_count": 4275
+    },
+    {
+      "filename": "cleaned-municipalities.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 15921246,
+      "size": "15.2 MB",
+      "description": "Cleaned municipalities",
+      "storage": "release",
+      "release_tag": "india-municipal-finance-2026-12",
+      "sha256": "ee249b38e8b26f3d2a8211f89077366f31e46695abe7c83a6d5933282f52232f",
+      "derived": true,
+      "row_count": 2736
+    },
+    {
+      "filename": "cleaned-municipalities.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 19461676,
+      "size": "18.6 MB",
+      "description": "Cleaned municipalities",
+      "storage": "release",
+      "release_tag": "india-municipal-finance-2026-12",
+      "sha256": "e0fba94de05ef39c7976af5bcc7c61d108b6319603e8eb9dc4245c402e90f654",
+      "derived": true,
+      "row_count": 2736
+    },
+    {
+      "filename": "raw-cityfinance.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 15265584,
+      "size": "14.6 MB",
+      "description": "Raw cityfinance",
+      "storage": "release",
+      "release_tag": "india-municipal-finance-2026-12",
+      "sha256": "b999069a89e25a7360e3423d033ababa0db92ad732c86c2a8b01add096ffb55c",
+      "derived": false,
+      "source_url": "https://data.bharatlas.com/economy/cityfinance-ulbs/CityFinance_ULBs.parquet",
+      "row_count": 3368
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-cityfinance.parquet",
+      "url": "https://data.bharatlas.com/economy/cityfinance-ulbs/CityFinance_ULBs.parquet",
+      "sha256": "b999069a89e25a7360e3423d033ababa0db92ad732c86c2a8b01add096ffb55c",
+      "size_bytes": 15265584,
+      "row_count": 3368
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/cityfinance.py"
+}
