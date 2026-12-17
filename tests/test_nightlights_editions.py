@@ -1,6 +1,7 @@
 """Small counterexamples for the boundary and partial-year calculation rules."""
 
 import importlib.util
+import json
 from pathlib import Path
 import sys
 import unittest
@@ -30,6 +31,19 @@ require_table = module("package-nightlights-editions.py").require_table
 
 
 class EditionMethods(unittest.TestCase):
+    def test_nonempty_download_sizes(self):
+        size = module("sync-nightlights-extension.py").download_size
+        self.assertEqual(size(999), "999 B")
+        self.assertEqual(size(34_472), "34.5 KB")
+        self.assertEqual(size(50_000), "0.1 MB")
+        self.assertEqual(size(7_582_311), "7.6 MB")
+        folder = ROOT / "data/remote-sensing/nightlights-boundaries"
+        records = json.loads((ROOT / "docs/nightlights/downloads.json").read_bytes())
+        labels = {r["file"]: size(r["bytes"]) for r in records}
+        source = json.loads((folder / "metadata.json").read_bytes())
+        for file in source["files"]:
+            self.assertEqual(file["size"], labels[file["filename"]], file["filename"])
+
     def test_overlapping_fragments_count_pixels_once_per_seat(self):
         frame = gpd.GeoDataFrame({"state": ["S", "S"], "seat": [1, 1], "name": ["Alpha", "Alpha"],
                                   "geometry": [box(0, 0, 2, 2), box(1, 0, 3, 2)]}, crs=4326)
