@@ -26,7 +26,21 @@ Available under the GitHub release tag **`admin/states`**.
 | `bhuvan_states.pmtiles` | Bhuvan (ISRO) | PMTiles |
 | `bhuvan_states.geojsonl.7z` | Bhuvan (ISRO) | GeoJSONL (7z) |
 
+### Cleaned GeoParquet
+
+| Source layer | Rows | Repaired | Original | Cleaned |
+| --- | ---: | ---: | --- | --- |
+| SOI States | 40 | 11 | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/SOI_States.parquet) or [GeoJSONL archive](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/SOI_States.geojsonl.7z) | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet) |
+| LGD States | 36 | 3 | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/LGD_States.parquet) or [GeoJSONL archive](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/LGD_States.geojsonl.7z) | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-LGD_States.parquet) |
+| Bhuvan states | 37 | 2 | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/bhuvan_states.parquet) or [GeoJSONL archive](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/bhuvan_states.geojsonl.7z) | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-bhuvan_states.parquet) |
+
+The SOI file has 36 state or union territory rows and four disputed-area rows with code zero. The separate LGD and Bhuvan editions have 36 and 37 rows. Polygons can overlap, including 21 pairs in SOI.
+
+Use one version per layer. The cleaned GeoParquets preserve every record and repair polygon rings only. The PMTiles and archives still contain the original editions. See the [checks, row numbers and rebuild instructions](../geometry-checks/).
+
 ### Download
+
+The command below retrieves the whole release, including both versions. Use the table above for individual files.
 
 ```bash
 gh release download admin/states -R yashveeeeeeer/india-geodata

@@ -27,7 +27,21 @@ Available under the GitHub release tag **`admin/districts`**.
 | `bhuvan_districts.pmtiles` | Bhuvan (ISRO) | PMTiles |
 | `bhuvan_districts.geojsonl.7z` | Bhuvan (ISRO) | GeoJSONL (7z) |
 
+### Cleaned GeoParquet
+
+| Source layer | Rows | Repaired | Original | Cleaned |
+| --- | ---: | ---: | --- | --- |
+| SOI Districts | 742 | 70 | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/SOI_Districts.parquet) or [GeoJSONL archive](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/SOI_Districts.geojsonl.7z) | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/cleaned-SOI_Districts.parquet) |
+| LGD Districts | 785 | 10 | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet) or [GeoJSONL archive](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.geojsonl.7z) | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/cleaned-LGD_Districts.parquet) |
+| Bhuvan districts | 663 | 20 | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/bhuvan_districts.parquet) or [GeoJSONL archive](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/bhuvan_districts.geojsonl.7z) | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/cleaned-bhuvan_districts.parquet) |
+
+Do not sum these footprints as a mutually exclusive national partition. In LGD, Jalore contains Sanchor (about 4,833 km² of overlap). Bhuvan includes only West for Delhi. SOI retains 11 rows without a district code.
+
+Use one version per layer. The cleaned GeoParquets preserve every record and repair polygon rings only. The PMTiles and archives still contain the original editions. See the [checks, row numbers and rebuild instructions](../geometry-checks/).
+
 ### Download
+
+The command below retrieves the whole release, including both versions. Use the table above for individual files.
 
 ```bash
 gh release download admin/districts -R yashveeeeeeer/india-geodata
