@@ -16565,3 +16565,102 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-groundwater-levels-2026-12/raw-wris.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-groundwater-levels-2026-12
+- name: economy-industrial-parks
+  title: Industrial Parks and Estates
+  description: 2,775 industrial park footprints and 1,350 point records from GatiShakti.
+    Separate layers give the park name, type, sector and location.
+  category: economy
+  level: industrial site
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-industrial-parks-2026-12
+  url: data/economy/industrial-parks
+  sources:
+  - name: GatiShakti industrial parks
+    url: https://github.com/ramSeraph/indian_industries/releases/tag/general
+    authority: GatiShakti via Indian Open Maps
+  - name: District code comparison
+    url: https://mahavillages.mahabhumi.gov.in/all_list.php
+    authority: Government of Maharashtra
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: GatiShakti industrial park data via Indian Open Maps. Reference boundaries
+    from LGD, Indian Open Maps, Survey of India and DataMeet. Original source terms
+    apply.
+  coverage:
+    spatial: India
+    temporal: GatiShakti extract retrieved December 2026
+  last_updated: '2026-12-17'
+  checked_on: '2026-12-17'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-park-footprints.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 5.6 MB
+    storage: release
+    description: Cleaned park footprints
+    size_bytes: 5822941
+    sha256: 13e95584b59dfe5c237f7388b79eb39bc5362bf69255e2dc7c3c7803a858c23d
+    row_count: 2775
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/cleaned-park-footprints.gpkg.zip
+  - name: cleaned-park-footprints.parquet
+    format: GeoParquet
+    size: 6.6 MB
+    storage: release
+    description: Cleaned park footprints
+    size_bytes: 6901427
+    sha256: 8a5bc884bc306569aca4abc6afa4ec5f90f841bce9ae0e461d34b28655304190
+    row_count: 2775
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/cleaned-park-footprints.parquet
+  - name: cleaned-park-index.csv
+    format: CSV
+    size: 185 KB
+    storage: release
+    description: Cleaned park index
+    size_bytes: 189087
+    sha256: c7700215e3ae5a50c0a8e3b3e7820093165817eb41b976829e7b1c4a1e184f17
+    row_count: 4248
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/cleaned-park-index.csv
+  - name: cleaned-park-points.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 118 KB
+    storage: release
+    description: Cleaned park points
+    size_bytes: 120337
+    sha256: a927eee37e4eb9d40fe2d7363295d25cfec219252a9d4c6a19a42d0c1aeeeef9
+    row_count: 1350
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/cleaned-park-points.gpkg.zip
+  - name: cleaned-park-points.parquet
+    format: GeoParquet
+    size: 90 KB
+    storage: release
+    description: Cleaned park points
+    size_bytes: 92432
+    sha256: 21489a9437134e6bc68ddeab548d4a95552531c98caa213a4c573347f5a1c3d3
+    row_count: 1350
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/cleaned-park-points.parquet
+  - name: raw-industrial-parks.parquet
+    format: GeoParquet
+    size: 5.6 MB
+    storage: release
+    description: Raw industrial parks
+    size_bytes: 5914631
+    sha256: d45371da34898758f6c5456525abdc45f98ad671574f580a44eb87cd70a70b76
+    source_url: https://github.com/ramSeraph/indian_industries/releases/download/general/GatiShakti_Industrial_Parks.parquet
+    row_count: 4248
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-industrial-parks-2026-12/raw-industrial-parks.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-industrial-parks-2026-12
