@@ -124,6 +124,8 @@
     return getJSON(boundaryURL('states')).then(function (topo) {
       statesTopo = topo;
       statesFeat = topojson.feature(topo, topo.objects.states).features;
+      statesFeat.forEach(function (f, i) { f.id = String(topo.objects.states.geometries[i].id); });
+      layerCache.states = statesFeat;
     });
   }
 
@@ -398,12 +400,36 @@
   var spaceHeld = false;
   var pointerOverMap = false;
 
+  var readyToDraw = false;
+
   function render() {
-    if (!statesFeat.length || !cities.length) return;
+    if (!readyToDraw) return;
     var W = ui.map.clientWidth, H = ui.map.clientHeight;
     if (!W || !H) return;
 
-    var keep = view && view.t;                 // survive a re-render at the same zoom
+    var keep = view && view.t;
+    if (!view || view.W !== W || view.H !== H) {
+      if (view) view.svg.interrupt();
+      buildBase(W, H, keep);
+    }
+    var g = view.g;
+    g.selectAll('.aq-dots, .aq-units').remove();
+    var p = current.pollutant;
+    values = valuesFor(p);
+    view.r = null;
+    if (current.level === 'cities') {
+      view.r = drawCities(g, view.projection, p, W, H);
+    } else {
+      drawUnits(g, view.shape, p);
+    }
+    applyTransform(view.t);
+    markSelection();
+    drawScale();
+    drawCrumb();
+  }
+
+  // Boundaries, zoom handlers and hatching depend only on the viewport.
+  function buildBase(W, H, keep) {
     ui.map.innerHTML = '';
     var svg = d3.select(ui.map).append('svg')
       .attr('width', W).attr('height', H)
@@ -412,6 +438,11 @@
     var fc = { type: 'FeatureCollection', features: statesFeat };
     var projection = d3.geoMercator().fitExtent([[8, 8], [W - 8, H - 8]], fc);
     var path = d3.geoPath(projection);
+    var paths = new WeakMap();
+    function shape(feature) {
+      if (!paths.has(feature)) paths.set(feature, path(feature));
+      return paths.get(feature);
+    }
 
     // click the empty sea to go back out
     svg.append('rect').attr('width', W).attr('height', H).attr('fill', 'transparent')
@@ -423,7 +454,7 @@
     // reading -- but it gets a real edge, so the country reads as a shape.
     var ctx = g.append('g').attr('class', 'aq-states');
     ctx.selectAll('path').data(statesFeat).enter().append('path')
-      .attr('d', path)
+      .attr('d', shape)
       .attr('fill', '#f4f7fa')
       .attr('stroke', 'none')
       .style('cursor', 'pointer')
@@ -441,9 +472,6 @@
         .attr('stroke-linejoin', 'round').attr('pointer-events', 'none');
     }
 
-    var p = current.pollutant;
-    values = valuesFor(p);
-
     var defs = svg.append('defs');
     var hatch = defs.append('pattern').attr('id', 'aqHatch')
       .attr('width', 5).attr('height', 5).attr('patternUnits', 'userSpaceOnUse')
@@ -451,12 +479,11 @@
     hatch.append('line').attr('x1', 0).attr('y1', 0).attr('x2', 0).attr('y2', 5)
       .attr('stroke', '#ffffff').attr('stroke-width', 2);
 
-    if (current.level !== 'cities') {
-      drawUnits(g, path, p);
-      finishRender(svg, g, projection, path, W, H, keep);
-      return;
-    }
+    attachZoom(svg, g, projection, path, W, H, keep);
+    view.shape = shape;
+  }
 
+  function drawCities(g, projection, p, W, H) {
     var share = dayShare(p, 'city');
     var pts = [];
     cities.forEach(function (c) {
@@ -493,7 +520,7 @@
       .on('pointerleave', hideTip)
       .on('click', function (e, d) { e.stopPropagation(); selectCity(d.c); });
 
-    finishRender(svg, g, projection, path, W, H, keep, r);
+    return r;
   }
 
   // Units carry two things at once: the reading as colour, and how much of the
@@ -531,8 +558,7 @@
     // of somewhere rather than a loose tile.
     if (level === 'districts' && statesTopo) {
       layer.append('path')
-        .attr('d', path(topojson.mesh(statesTopo, statesTopo.objects.states,
-                                      function (a, b) { return a !== b; })))
+        .attr('d', g.select('.aq-inner').attr('d'))
         .attr('fill', 'none').attr('stroke', '#94a3b8').attr('stroke-width', 0.8)
         .attr('stroke-linejoin', 'round').attr('pointer-events', 'none');
     }
@@ -581,7 +607,7 @@
     placeTip(e);
   }
 
-  function finishRender(svg, g, projection, path, W, H, keep, r) {
+  function attachZoom(svg, g, projection, path, W, H, keep) {
     // Hold space and scroll. Ctrl+scroll is Chrome's own page zoom, so using it
     // here fights the browser. Drag and pinch need no modifier.
     var zoom = d3.zoom().scaleExtent([1, 40])
@@ -596,12 +622,9 @@
       .on('zoom', function (e) { applyTransform(e.transform); });
     svg.call(zoom).on('dblclick.zoom', null);
 
-    view = { svg: svg, g: g, path: path, projection: projection, r: r || null,
+    view = { svg: svg, g: g, path: path, projection: projection, r: null,
              zoom: zoom, W: W, H: H, t: d3.zoomIdentity };
     if (keep) svg.call(zoom.transform, keep);
-    markSelection();
-    drawScale();
-    drawCrumb();
   }
 
   // Symbols keep a constant screen size as you zoom, so a dense cluster such as
@@ -652,9 +675,7 @@
       current.city = null;
       current.range = null;
     }
-    // Redraw first, then animate. The other way round starts the zoom on an svg
-    // that render() is about to throw away, and the transition rides off on a
-    // node that is no longer in the document -- so nothing moves.
+    // Update the marks before animating towards the selected region.
     render();
     zoomToBounds(view.path.bounds(f));
     drawCrumb();
@@ -2067,7 +2088,7 @@
   }
 
   function setDay(day) {
-    var wasYear = current.day && current.day.slice(0, 4);
+    var seq = ++daySeq;  // even a cached day supersedes any pending fetch
     var year = day.slice(0, 4);
     current.day = day;
     // A brushed range belongs to the period you brushed it in, and carrying it
@@ -2082,8 +2103,8 @@
     // Also when the year is the same but its readings are not in hand -- after a
     // failed fetch, staying in that year would otherwise leave the map bare and
     // the apology on screen with nothing ever trying again.
-    if (year !== wasYear || !dailyCache[current.pollutant + '-' + year]) {
-      current.year = year;
+    current.year = year;
+    if (!dailyCache[current.pollutant + '-' + year]) {
       // the map reads a matrix per pollutant-year, so fetch it before drawing
       // Clear the map first. Until that year's file lands the dots on screen
       // belong to the day we just left, and the readout above them already says
@@ -2093,7 +2114,6 @@
       // not land in order: a fast first and a slow second used to let the first
       // declare the map empty and the second's day unmeasured while its own file
       // was still coming.
-      var seq = ++daySeq;
       dayLoading = true;
       dayFailed = false;
       updateHint();
@@ -2110,6 +2130,8 @@
         drawStrip();
       }
     } else {
+      dayLoading = dayFailed = false;
+      updateHint();
       render();
       drawStrip();
     }
@@ -2120,6 +2142,8 @@
   }
 
   function clearDay() {
+    ++daySeq;
+    dayLoading = dayFailed = false;
     stopPlay();
     current.day = null;
     current.range = null;
@@ -2221,7 +2245,10 @@
     var seen = 0;
     new ResizeObserver(function (entries) {
       var w = entries[0].contentRect.width;
-      if (w > 0 && w !== seen) { seen = w; redraw(); }
+      if (w > 0 && w !== seen) {
+        seen = w;
+        if (!view || Math.round(w) !== view.W) redraw();
+      }
     }).observe(ui.map);
 
     var seenRail = 0;
@@ -2357,28 +2384,23 @@
     if (open) drawChart(placeDoc());
   });
 
-  loadStates()
-    .then(loadCities)
-    .then(loadStations)
-    .then(loadSeriesIndex)
-    .then(loadCoverage)
-    .then(loadDailyIndex)
-    .then(loadNational)
-    .then(loadLatest)
+  // Launch the independent files together. Draw the live map before the
+  // historical series and never let a slow startup override a date selection.
+  Promise.all([loadStates(), loadCities(), loadStations(), loadSeriesIndex(),
+               loadCoverage(), loadDailyIndex(), loadLatest()])
     .then(function () {
+      if (!statesFeat.length || !cities.length) throw new Error('Missing map data');
+      readyToDraw = true;
       updateStamp();
       ui.stamp.classList.toggle('is-stale', !latest || !latest.updated);
       render();
-      refreshPlace();
-      // Open on the newest day we hold rather than on the live hour. The hour is
-      // a partial sweep -- mid-collection it covers a third of the network -- and
-      // it left the map describing one hour while the rail beside it described a
-      // period, with neither agreeing on how much of India was being measured.
-      //
-      // Only once that day's readings are in hand, though: the live hour is the
-      // honest thing to show under no date at all, and an empty map is not.
-      ensureDaily().then(function () {
-        if (dailySpan && dailySpan[1]) setDay(dailySpan[1]);
+      var initial = daySeq;
+      requestAnimationFrame(function () {
+        loadNational().then(drawStrip);
+        refreshPlace();
+        ensureDaily().then(function (matrix) {
+          if (initial === daySeq && matrix && dailySpan && dailySpan[1]) setDay(dailySpan[1]);
+        });
       });
     })
     .catch(function (err) {
