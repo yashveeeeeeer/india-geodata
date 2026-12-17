@@ -461,8 +461,9 @@
     download_url: https://github.com/yashveeeeeeer/india-geodata/raw/main/data/administrative/divisions/tamilnadu.topo.json
 - name: admin-habitations
   title: Habitations
-  description: Settlement points and built-up areas across India, including PMGSY
-    habitations, Survey of India village blocks and the 2023 Sentinel-2 built-up layer.
+  description: Settlement points and built-up areas, including PMGSY, SOI, GatiShakti
+    and Sentinel-2. Checked village blocks have 2,280 null shapes. Use both GatiShakti
+    parts, with 75 null shapes in total.
   category: administrative
   level: habitation
   formats:
@@ -489,9 +490,24 @@
     spatial: India (national)
     temporal: Source reference dates unverified; see individual files
     admin_level: 7
-  last_updated: '2024-08-15'
+  last_updated: '2026-12-17'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
+  - name: cleaned-GatiShakti_Settlement_Areas.00.parquet
+    format: parquet
+    size: 1.2 GB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/habitations/cleaned-GatiShakti_Settlement_Areas.00.parquet
+  - name: cleaned-GatiShakti_Settlement_Areas.01.parquet
+    format: parquet
+    size: 1.2 GB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/habitations/cleaned-GatiShakti_Settlement_Areas.01.parquet
+  - name: cleaned-SOI_HumanSettlements_VILLAGE_BLOCKS.parquet
+    format: parquet
+    size: 322.3 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/habitations/cleaned-SOI_HumanSettlements_VILLAGE_BLOCKS.parquet
   - name: ESRI_Sentinel2_10m_2023_Builtup_Area.geojsonl.7z
     format: geojsonl.7z
     size: 282.6 MB
@@ -640,8 +656,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/habitations
 - name: admin-panchayats
   title: Gram Panchayats
-  description: Polygon boundaries of gram panchayats -- India's village-level local
-    self-government units. Sourced from LGD, Bhuvan, and eGramSwaraj.
+  description: Gram panchayat boundaries from LGD and Bhuvan alongside eGramSwaraj
+    activities. The checked polygons retain 33 rows without usable geometry. Panchayat
+    codes can repeat.
   category: administrative
   level: panchayat
   formats:
@@ -652,7 +669,6 @@
   storage: release
   release_tag: admin/panchayats
   url: data/administrative/panchayats
-  last_updated: "2024-08-15"
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
@@ -665,8 +681,9 @@
     authority: Ministry of Panchayati Raj
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: 5
+  last_updated: '2026-12-17'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: bhuvan_panchayats.geojsonl.7z
@@ -684,6 +701,16 @@
     size: 328.1 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/panchayats/bhuvan_panchayats.pmtiles
+  - name: cleaned-bhuvan_panchayats.parquet
+    format: parquet
+    size: 735.7 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/panchayats/cleaned-bhuvan_panchayats.parquet
+  - name: cleaned-LGD_panchayats.parquet
+    format: parquet
+    size: 387.6 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/panchayats/cleaned-LGD_panchayats.parquet
   - name: egramswaraj_activities.geojsonl.7z
     format: geojsonl.7z
     size: 286.8 MB
@@ -909,8 +936,9 @@
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin/subdistricts
 - name: admin-villages
   title: Villages
-  description: Polygon boundaries for all census villages of India -- the smallest
-    administrative unit with defined boundaries. From LGD, Survey of India, and Bhuvan.
+  description: Village boundaries from SOI, LGD and Bhuvan. The checked copies retain
+    all source rows and withhold 49 uncertain geometries. Coverage and village codes
+    vary by source.
   category: administrative
   level: village
   formats:
@@ -921,7 +949,6 @@
   storage: release
   release_tag: admin/villages
   url: data/administrative/villages
-  last_updated: "2024-08-15"
   sources:
   - name: Local Government Directory
     url: https://lgdirectory.gov.in/
@@ -934,8 +961,9 @@
     authority: ISRO/NRSC
   coverage:
     spatial: India (national)
-    temporal: "Source reference dates unverified; see individual files"
+    temporal: Source reference dates unverified; see individual files
     admin_level: 6
+  last_updated: '2026-12-17'
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   files:
   - name: Bhuvan_JK_Villages.geojsonl.7z
@@ -968,6 +996,21 @@
     size: 444.0 MB
     storage: release
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/bhuvan_villages.pmtiles
+  - name: cleaned-bhuvan_villages.parquet
+    format: parquet
+    size: 884.0 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/cleaned-bhuvan_villages.parquet
+  - name: cleaned-LGD_Villages.parquet
+    format: parquet
+    size: 488.9 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/cleaned-LGD_Villages.parquet
+  - name: cleaned-SOI_villages.parquet
+    format: parquet
+    size: 644.7 MB
+    storage: release
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/cleaned-SOI_villages.parquet
   - name: LGD_Villages.geojsonl.7z
     format: geojsonl.7z
     size: 334.3 MB

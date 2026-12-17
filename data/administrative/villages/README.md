@@ -4,6 +4,22 @@
 
 Village-level administrative boundaries and point locations for India.
 
+## Checked polygons, 17 December 2026
+
+| Source layer | Rows | Repaired | Null geometry | Original | Cleaned |
+| --- | ---: | ---: | ---: | --- | --- |
+| SOI villages | 569,625 | 876 | 15 | [Parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/SOI_villages.parquet) | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/cleaned-SOI_villages.parquet) |
+| LGD villages | 584,615 | 967 | 12 | [Parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/LGD_Villages.parquet) | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/cleaned-LGD_Villages.parquet) |
+| Bhuvan villages | 566,959 | 596 | 22 | [Parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/bhuvan_villages.parquet) | [GeoParquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/villages/cleaned-bhuvan_villages.parquet) |
+
+Choose one version of each layer. The cleaned GeoParquets keep every original row and attribute. Use `source_row` for the original one-based position within each file. Check `geometry_status` before mapping. A null geometry means a usable footprint could not be verified. It does not mean zero area. Exclude these rows from spatial joins and area totals.
+
+The three sources describe different village editions. SOI retains 15 rows with null geometry, LGD 12 and Bhuvan 22. SOI village codes can repeat and 282,247 records lack a Vill_LGD value. The zero third coordinate on 18,699 SOI records is not a measured elevation. The village point layer and the Jammu and Kashmir layer are unchanged.
+
+Only the new GeoParquets contain the repairs. The original archives and tiles remain available. Source dates are unverified. Valid polygons can overlap, and original measurement fields are unchanged. Recalculate areas from the checked geometry for analysis.
+
+[Read the verification results and rebuild instructions](../rural-checks/).
+
 ## Files
 
 All files are distributed via GitHub Releases under the tag **`admin/villages`**.
@@ -26,9 +42,10 @@ All files are distributed via GitHub Releases under the tag **`admin/villages`**
 | `Bhuvan_JK_Villages.pmtiles` | Bhuvan (ISRO) | PMTiles |
 | `Bhuvan_JK_Villages.geojsonl.7z` | Bhuvan (ISRO) | GeoJSONL (7z) |
 
-**Total**: 15 files (~4.2 GB)
 
 ### Download
+
+The release command retrieves all files, including both versions.
 
 ```bash
 gh release download admin/villages -R yashveeeeeeer/india-geodata

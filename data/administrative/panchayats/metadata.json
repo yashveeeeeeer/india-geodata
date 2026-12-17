@@ -1,7 +1,7 @@
 {
   "name": "admin-panchayats",
   "title": "Gram Panchayats",
-  "description": "Polygon boundaries of gram panchayats -- India's village-level local self-government units. Sourced from LGD, Bhuvan, and eGramSwaraj.",
+  "description": "Gram panchayat boundaries from LGD and Bhuvan alongside eGramSwaraj activities. The checked polygons retain 33 rows without usable geometry. Panchayat codes can repeat.",
   "category": "administrative",
   "level": "panchayat",
   "coverage": {
@@ -41,5 +41,5 @@
     "repo_files": false,
     "release_tag": "admin/panchayats"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2026-12-17"
 }

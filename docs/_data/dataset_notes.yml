@@ -17,11 +17,11 @@ admin-states:
 admin-villages:
   title: Village boundaries in India
   aliases: [village polygons, village map, gram, gaon]
-  advice: Use polygons for area joins. Check state coverage and dates in the source before matching village codes. For a Census 2011 table, compare the Census collection. Habitation points and gram panchayats represent different geographic units.
+  advice: Use the checked polygons for area joins. Exclude rows with missing geometry. The checked LGD layer retains 12 such rows, Survey of India 15 and Bhuvan 22. Choose one source and edition before matching codes. For a Census 2011 table, compare the Census collection. Habitation points and gram panchayats represent different geographic units.
   related: [census-2011, admin-habitations, admin-panchayats, uttarakhand-village-aliases-2026]
   picks:
-    - [LGD_Villages.parquet, LGD village polygons]
-    - [bhuvan_villages.parquet, Bhuvan village polygons]
+    - [cleaned-LGD_Villages.parquet, Checked LGD village polygons]
+    - [cleaned-bhuvan_villages.parquet, Checked Bhuvan village polygons]
 admin-subdistricts:
   title: Tehsil, taluk and mandal boundaries in India
   aliases: [taluka, taluks, tehsils, tahsil, mandals, subdistrict, sub-district]

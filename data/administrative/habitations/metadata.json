@@ -1,7 +1,7 @@
 {
   "name": "admin-habitations",
   "title": "Habitations",
-  "description": "Settlement points and built-up areas across India, including PMGSY habitations, Survey of India village blocks and the 2023 Sentinel-2 built-up layer.",
+  "description": "Settlement points and built-up areas, including PMGSY, SOI, GatiShakti and Sentinel-2. Checked village blocks have 2,280 null shapes. Use both GatiShakti parts, with 75 null shapes in total.",
   "category": "administrative",
   "level": "habitation",
   "coverage": {
@@ -43,5 +43,5 @@
     "repo_files": false,
     "release_tag": "admin/habitations"
   },
-  "last_updated": "2024-08-15"
+  "last_updated": "2026-12-17"
 }
