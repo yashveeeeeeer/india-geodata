@@ -37,6 +37,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from aq_station_metadata import station_lookup
 from aqi_scale import check_covered, to_concentration   # noqa: E402
 
 CPCB_RSS = "https://airquality.cpcb.gov.in/caaqms/iit_rss_feed_with_coordinates"
@@ -212,14 +213,17 @@ def parse_cpcb(payload):
                     if not (-90 <= lat <= 90 and -180 <= lon <= 180):
                         raise ValueError("invalid station coordinates")
                     for pollutant in station["pollutants"]:
-                        identity = (state["stateId"], city["cityId"], name,
+                        site = station.get("siteId")
+                        if site is not None and (not isinstance(site, str) or not site.strip()):
+                            raise ValueError("invalid CPCB site ID")
+                        identity = (site or (state["stateId"], city["cityId"], name),
                                     pollutant["indexId"])
                         if identity in seen:
                             raise ValueError("duplicate station pollutant")
                         seen.add(identity)
                         rows.append({
                             "country": "India", "state": state["stateId"],
-                            "city": city["cityId"], "station": name,
+                            "city": city["cityId"], "station": name, "site_id": site,
                             "last_update": stamp, "latitude": lat, "longitude": lon,
                             "pollutant_id": pollutant["indexId"],
                             "min_value": pollutant["min"],
@@ -304,29 +308,9 @@ def _without_agency(v):
     return _norm((v or "").rsplit(" - ", 1)[0])
 
 
-def station_lookup(stations):
-    """The feed names a monitor ("Alipur, Delhi - DPCC") where our records carry an
-    id. Both come from CPCB's registry, so the names line up once punctuation and
-    spacing are stripped. Falls back to the name without its operator suffix, but
-    only where that is unambiguous."""
-    exact, loose, clash = {}, {}, set()
-    for st in stations:
-        name = st.get("name")
-        if not name:
-            continue
-        exact[_norm(name)] = st["id"]
-        b = _without_agency(name)
-        if b in loose and loose[b] != st["id"]:
-            clash.add(b)
-        loose[b] = st["id"]
-    for b in clash:
-        loose.pop(b, None)
-    return exact, loose
-
-
 def aggregate(rows, cities, stations=None):
     exact, bare = city_lookup(cities)
-    by_name, by_base = station_lookup(stations or [])
+    by_name, by_base, _ = station_lookup(stations or [])
     station_meta = {s['id']: s for s in (stations or [])}
     per_station = defaultdict(dict)
     unmatched_stations = set()
@@ -343,7 +327,11 @@ def aggregate(rows, cities, stations=None):
         if v is None:
             continue
         raw = r.get("station") or ""
-        sid = by_name.get(_norm(raw)) or by_base.get(_without_agency(raw))
+        # Never substitute a similar name for an unknown publisher ID.
+        if r.get("site_id"):
+            sid = r["site_id"] if r["site_id"] in station_meta else None
+        else:
+            sid = by_name.get(_norm(raw)) or by_base.get(_without_agency(raw))
         meta = station_meta.get(sid, {})
         city, state = meta.get('city', r.get('city', '')), meta.get('state', r.get('state', ''))
         cid = (exact.get(slug(f"{city}-{state}")) or bare.get(slug(city)))
@@ -352,7 +340,7 @@ def aggregate(rows, cities, stations=None):
                 unknown.add(f"{r.get('city')} ({r.get('state')})")
             continue
         acc[p][cid].append(v)
-        used.add(r.get("station", ""))
+        used.add(r.get("site_id") or raw)
         if sid:
             per_station[p][sid] = round(v, 2 if p == "CO" else 1)
         elif r.get("station"):
@@ -365,7 +353,7 @@ def aggregate(rows, cities, stations=None):
         dp = 2 if p == "CO" else 1          # CO sits near 1 mg/m³, so keep two
         pollutants[p] = {cid: round(sum(vs) / len(vs), dp) for cid, vs in byc.items()}
 
-    # the feed stamps every row with its own refresh time; the newest is the snapshot
+    # Only observations included above can advance the displayed time.
     updated = None
     if stamps:
         parsed = []
@@ -453,7 +441,7 @@ def main():
         print(f"    {p:<6s} {len(pollutants[p]):3d} cities")
     print(f"  {n_stations} stations, updated {updated}")
     matched = len({sid for p in per_station for sid in per_station[p]})
-    print(f"  {matched} monitors matched by name, {len(unmatched_st)} unmatched")
+    print(f"  {matched} monitors linked to registry, {len(unmatched_st)} unmatched")
     if unmatched_st:
         print("    e.g. " + "; ".join(unmatched_st[:3]))
     if unknown:
@@ -467,7 +455,7 @@ def main():
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     snap = os.path.join(snap_dir, f"aq-{stamp}.csv")
     cols = ["country", "state", "city", "station", "last_update", "latitude",
-            "longitude", "pollutant_id", "min_value", "max_value", "avg_value"]
+            "longitude", "pollutant_id", "min_value", "max_value", "avg_value", "site_id"]
     with open(snap, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")
         w.writeheader()

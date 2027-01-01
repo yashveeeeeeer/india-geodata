@@ -23,7 +23,7 @@ import pandas as pd
 
 IST = timezone(timedelta(hours=5, minutes=30))
 KEEP = ["state", "city", "station", "collected_at", "pollutant_id",
-        "min_value", "max_value", "avg_value", "latitude", "longitude"]
+        "min_value", "max_value", "avg_value", "latitude", "longitude", "site_id"]
 
 
 def read_snapshots(snap_dir):
@@ -32,17 +32,29 @@ def read_snapshots(snap_dir):
         return None, []
     frames = []
     for f in files:
-        try:
-            df = pd.read_csv(f)
-        except Exception as e:                      # a truncated snapshot must not stop the run
-            print(f"  ! skipping {os.path.basename(f)}: {e}")
-            continue
-        if not len(df):
-            continue
+        # The caller discards all snapshots after upload. A skipped file
+        # would lose observations that a future retry could recover.
+        df = pd.read_csv(f, dtype={"site_id": "string"})
+        if df.empty:
+            raise ValueError(f"Empty snapshot: {f}")
         frames.append(df)
     if not frames:
         return None, files
     return pd.concat(frames, ignore_index=True), files
+
+
+def deduplicate(df):
+    # Preserve distinct sites with the same label. Old observations have
+    # no site ID, so they retain their original name-based key.
+    has_id = df["site_id"].notna()
+    if has_id.any() and not has_id.all():
+        legacy_key = ["station", "pollutant_id", "collected_at"]
+        overlap = df.loc[has_id, legacy_key].merge(df.loc[~has_id, legacy_key], on=legacy_key)
+        if not overlap.empty:
+            raise ValueError("Both legacy and identified observations for the same station and time")
+    key = df["station"].where(~has_id, df["site_id"])
+    indexed = df.assign(_identified=has_id, _key=key)
+    return df.loc[~indexed.duplicated(["_identified", "_key", "pollutant_id", "collected_at"])]
 
 
 def normalise(df):
@@ -50,15 +62,16 @@ def normalise(df):
     for c in KEEP:
         if c not in df.columns:
             df[c] = pd.NA
-    df = df[KEEP]
+    df = df[KEEP].copy()
     df["collected_at"] = pd.to_datetime(df["collected_at"], format="%d-%m-%Y %H:%M:%S",
                                         errors="coerce")
     for c in ("min_value", "max_value", "avg_value", "latitude", "longitude"):
         df[c] = pd.to_numeric(df[c], errors="coerce")
-    df = df.dropna(subset=["collected_at", "station", "pollutant_id"])
+    if df[["collected_at", "station", "pollutant_id"]].isna().any().any():
+        raise ValueError("Incomplete observation key")
     # one reading per station, pollutant and timestamp: reruns and overlapping
     # snapshots must not inflate the archive
-    return df.drop_duplicates(subset=["station", "pollutant_id", "collected_at"])
+    return deduplicate(df)
 
 
 def main():
@@ -80,11 +93,11 @@ def main():
     fresh = normalise(fresh)
     print(f"  {len(files)} snapshot(s) -> {len(fresh)} rows")
 
-    if args.existing and os.path.exists(args.existing):
+    if args.existing:
         prior = pd.read_parquet(args.existing)
         before = len(prior)
         fresh = pd.concat([prior, fresh], ignore_index=True)
-        fresh = fresh.drop_duplicates(subset=["station", "pollutant_id", "collected_at"])
+        fresh = deduplicate(fresh)
         print(f"  merged with {before} existing rows -> {len(fresh)}")
 
     fresh = fresh.sort_values(["station", "pollutant_id", "collected_at"])
@@ -97,7 +110,7 @@ def main():
     # Snapshots are deliberately left in place. The caller deletes them only once
     # the Parquet has been published; dropping them here would lose the hour if
     # that upload failed. Re-folding the same snapshot is harmless -- the rows
-    # de-duplicate on (station, pollutant, timestamp).
+    # de-duplicate by site, pollutant and timestamp.
     return 0
 
 

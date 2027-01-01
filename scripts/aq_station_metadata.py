@@ -41,3 +41,22 @@ def build_cities(stations):
         if not n:
             city['coordinate_status'] = 'unverified'
     return sorted(cities.values(), key=lambda c: (-c['n'], c['name']))
+
+
+def station_lookup(stations):
+    """Only match names that identify one registry ID, with or without operator."""
+    exact, loose = {}, {}
+    for row in stations:
+        name = row.get("name")
+        if not name:
+            continue
+        for index, label in ((exact, name), (loose, name.rsplit(" - ", 1)[0])):
+            key = re.sub("[^a-z0-9]", "", label.lower())
+            if key:
+                index.setdefault(key, set()).add(row["id"])
+    ambiguous = {name: ids for name, ids in exact.items() if len(ids) > 1}
+
+    def unique(index):
+        return {key: next(iter(ids)) for key, ids in index.items() if len(ids) == 1}
+
+    return unique(exact), unique(loose), ambiguous
