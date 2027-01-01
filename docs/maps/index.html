@@ -273,12 +273,12 @@ permalink: /maps/
         <summary>Export</summary>
         <div class="panel-body">
           <div class="btn-row" id="exportRow">
-            <button class="btn-plain" data-export="png" data-scale="2" type="button" title="2000 px wide image">PNG</button>
-            <button class="btn-plain secondary" data-export="png" data-scale="4" type="button" title="4000 px wide image">PNG large</button>
-            <button class="btn-plain secondary" data-export="svg" type="button">SVG</button>
-            <button class="btn-plain secondary" data-export="pdf" type="button">PDF</button>
+            <button class="btn-plain" id="exportPng2" data-export="png" data-scale="2" type="button" title="2000 px wide image">PNG</button>
+            <button class="btn-plain secondary" id="exportPng4" data-export="png" data-scale="4" type="button" title="4000 px wide image">PNG large</button>
+            <button class="btn-plain secondary" id="exportSvg" data-export="svg" type="button">SVG</button>
+            <button class="btn-plain secondary" id="exportPdf" data-export="pdf" type="button">PDF</button>
             <button class="btn-plain secondary" data-export="copy" id="copyImage" type="button" hidden>Copy image</button>
-            <button class="btn-plain secondary" data-export="project" type="button" title="Save your map as a .mapmaker.json file; resume it with Open project">Save project</button>
+            <button class="btn-plain secondary" id="exportProject" data-export="project" type="button" title="Save your map as a .mapmaker.json file; resume it with Open project">Save project</button>
           </div>
           <p class="hint" id="saveNote" hidden>Saved in this browser</p>
           <p class="hint"><a id="reportLink" href="https://github.com/yashveeeeeeer/india-geodata/issues/new" target="_blank" rel="noopener">Report a problem</a></p>
@@ -366,5 +366,6 @@ permalink: /maps/
 <script defer src="{{ site.baseurl }}/assets/vendor/d3-7.9.0.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous"></script>
 <script defer src="{{ site.baseurl }}/assets/vendor/topojson-3.0.2.min.js" integrity="sha384-9dCJK6nh7skY14HrcvlLYlFga9/MehJjL9ONWRflmiXNRuf8p2jiF4Y5PR881PTq" crossorigin="anonymous"></script>
 <script defer src="{{ site.baseurl }}/assets/js/maps-worker.js?v={{ site.data.asset_versions.js['maps-worker'] }}"></script>
+<script defer src="{{ site.baseurl }}/assets/js/maps-pdf.js?v={{ site.data.asset_versions.js['maps-pdf'] }}"></script>
 <script defer src="{{ site.baseurl }}/assets/js/maps-core.js?v={{ site.data.asset_versions.js['maps-core'] }}"></script>
 <script defer src="{{ site.baseurl }}/assets/js/maps.js?v={{ site.data.asset_versions.js['maps'] }}"></script>

@@ -126,3 +126,47 @@ test('Open project uses its own JSON picker and supports reopening the same file
   }
   assert.deepEqual(opened, [file, file]);
 });
+
+const pdfSource = fs.readFileSync(path.join(__dirname, '../docs/assets/js/maps-pdf.js'), 'utf8');
+
+test('PDF export closes the worker and keeps the library off the page', async () => {
+  const pdf = new Blob(['example']);
+  let stopped = false;
+  class Worker {
+    constructor(url) { assert.equal(url, 'maps-pdf.js?v=1'); }
+    postMessage({width, height}) {
+      assert.equal(width, 800);
+      assert.equal(height, 1200);
+      this.onmessage({data: pdf});
+    }
+    terminate() { stopped = true; }
+  }
+  const scope = {Worker, document: {currentScript: {src: 'maps-pdf.js?v=1'}}, setTimeout, clearTimeout};
+  scope.window = scope;
+  vm.runInNewContext(pdfSource, scope);
+  assert.equal(await scope.makeMapPdf(new Blob(), 800, 1200, assert.fail), pdf);
+  assert.ok(stopped);
+});
+
+test('a blocked worker falls back to integrity-checked PDF export at the requested size', async () => {
+  const calls = [];
+  const scope = {
+    Worker: class { constructor() { throw new Error('blocked'); } },
+    document: {currentScript: {src: 'maps-pdf.js'}}, setTimeout, clearTimeout
+  };
+  scope.window = scope.self = scope;
+  vm.runInNewContext(pdfSource, scope);
+  const result = await scope.makeMapPdf(new Blob(['png']), 1200, 800, (url, integrity) => {
+    assert.match(url, /jspdf\.umd\.min\.js$/);
+    assert.match(integrity, /^sha384-/);
+    scope.jspdf = {jsPDF: class {
+      constructor(options) { calls.push(options.orientation); }
+      addImage(bytes, format, x, y, width, height) {
+        calls.push(bytes.byteLength, format, x, y, width, height);
+      }
+      output(type) { return type; }
+    }};
+  });
+  assert.equal(result, 'blob');
+  assert.deepEqual(calls, ['landscape', 3, 'PNG', 0, 0, 1200, 800]);
+});
