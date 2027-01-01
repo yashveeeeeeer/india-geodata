@@ -19532,3 +19532,129 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-map-sheets-2027-01/raw-sources.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-map-sheets-2027-01
+- name: env-coastal-sheets
+  title: Coastal Zone Management Plan Sheet Indexes
+  description: Footprints and download links for 1,007 coastal plan sheets at 1:25,000
+    and 254 sheets of the Goa 2019 plan at 1:4,000.
+  category: environment
+  level: map sheet
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-coastal-sheets-2027-01
+  url: data/environment/coastal-sheets
+  sources:
+  - name: Coastal Zone Management Plan Sheet Indexes source files
+    url: https://github.com/ramSeraph/india_topo_maps/releases/tag/25k-czmp-georef
+    authority: Coastal Zone Management Plan authorities and NCESS via Indian Open
+      Maps
+  - name: CZMP 2019 Goa 4k index
+    url: https://github.com/ramSeraph/india_topo_maps/releases/tag/4k-goa-2019-czmp-georef
+    authority: Coastal Zone Management Plan authorities and NCESS via Indian Open
+      Maps
+  terms_summary: Coastal Zone Management Plan authorities and NCESS via Indian Open
+    Maps. Credit to the DataMeet community. The maps remain with the publisher. Check
+    the original provider’s terms before reusing imagery.
+  coverage:
+    spatial: Indian coastal areas, with a separate series for Goa
+    temporal: Goa 2019 plan. Other editions vary by state
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-coastal-plan-lookup.csv
+    format: CSV
+    size: 258 KB
+    storage: release
+    description: Coastal plan lookup
+    size_bytes: 264455
+    sha256: 0a39aa62dbf5c82bd8e81e119ddf950e3f4dd687b0707c25084a760a9ce002e5
+    row_count: 1007
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coastal-sheets-2027-01/cleaned-coastal-plan-lookup.csv
+  - name: cleaned-coastal-plan.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 173 KB
+    storage: release
+    description: Coastal plan
+    size_bytes: 177050
+    sha256: 2d07d646ec4d2f9dd3c13a1ec487838409b9ed4a74f622b660619251f705b33e
+    row_count: 1007
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coastal-sheets-2027-01/cleaned-coastal-plan.gpkg.zip
+  - name: cleaned-coastal-plan.parquet
+    format: GeoParquet
+    size: 165 KB
+    storage: release
+    description: Coastal plan
+    size_bytes: 168948
+    sha256: 04d9a931318e8961de5e0364c833a7b4e29acd008a64e355677a4d2d73814c4d
+    row_count: 1007
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coastal-sheets-2027-01/cleaned-coastal-plan.parquet
+  - name: cleaned-goa-plan-lookup.csv
+    format: CSV
+    size: 64 KB
+    storage: release
+    description: Goa plan lookup
+    size_bytes: 66038
+    sha256: 4542d9bf992559690eb90abb52f500efe7c3f70298cff8394d87476d1b188547
+    row_count: 254
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coastal-sheets-2027-01/cleaned-goa-plan-lookup.csv
+  - name: cleaned-goa-plan.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 24 KB
+    storage: release
+    description: Goa plan
+    size_bytes: 24422
+    sha256: 3c2b8cecb77e3a499124ad5f5047a7325f3022dc2205cf95d6c10d72763f005a
+    row_count: 254
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coastal-sheets-2027-01/cleaned-goa-plan.gpkg.zip
+  - name: cleaned-goa-plan.parquet
+    format: GeoParquet
+    size: 21 KB
+    storage: release
+    description: Goa plan
+    size_bytes: 21219
+    sha256: f7c8b4017e491de4d508a874cc40472b9f0e3ce2887d62784b9a23ee5f8dd871
+    row_count: 254
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coastal-sheets-2027-01/cleaned-goa-plan.parquet
+  - name: raw-coastal-plan.parquet
+    format: GeoParquet
+    size: 327 KB
+    storage: publisher
+    description: Original coastal plan layer
+    size_bytes: 335077
+    sha256: f724b0c5b2e12aba302a98b3cdc57e9f33f63acb02409e2d8d966e110bcde39d
+    source_url: https://github.com/ramSeraph/india_topo_maps/releases/download/25k-czmp-georef/CZMP_25k.stac.parquet
+    row_count: 1007
+    derived: false
+    download_url: https://github.com/ramSeraph/india_topo_maps/releases/download/25k-czmp-georef/CZMP_25k.stac.parquet
+  - name: raw-goa-plan.parquet
+    format: GeoParquet
+    size: 77 KB
+    storage: publisher
+    description: Original goa plan layer
+    size_bytes: 79139
+    sha256: 284988cbe1333f7eda64d694579bb6fc005c335a4492daf15646e1871fa39851
+    source_url: https://github.com/ramSeraph/india_topo_maps/releases/download/4k-goa-2019-czmp-georef/CZMP_2019_Goa_4k.stac.parquet
+    row_count: 254
+    derived: false
+    download_url: https://github.com/ramSeraph/india_topo_maps/releases/download/4k-goa-2019-czmp-georef/CZMP_2019_Goa_4k.stac.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 536 bytes
+    storage: release
+    description: Original file URLs, sizes and checksums
+    size_bytes: 536
+    sha256: 72cfd92a69ebf31e3b9b5311b5baadfeecac172b49128c39fe87a78c3c8330c8
+    row_count: 2
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coastal-sheets-2027-01/raw-sources.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-coastal-sheets-2027-01

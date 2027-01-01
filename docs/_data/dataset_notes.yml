@@ -336,3 +336,18 @@ reference-map-sheets:
   related:
   - soi-reference
   - env-flood-atlas
+env-coastal-sheets:
+  aliases:
+  - coastal maps
+  - CZMP
+  - Goa 2019
+  - NCESS
+  advice: Use the sheet index to find scans. For mapped regulation lines, use the Coastal Regulation Zone dataset.
+  picks:
+  - - cleaned-coastal-plan.gpkg.zip
+    - Coastal plans
+  - - cleaned-goa-plan.gpkg.zip
+    - Goa 2019
+  related:
+  - env-coastal
+  - reference-map-sheets

@@ -1,0 +1,175 @@
+{
+  "name": "env-coastal-sheets",
+  "category": "environment",
+  "title": "Coastal Zone Management Plan Sheet Indexes",
+  "level": "map sheet",
+  "description": "Footprints and download links for 1,007 coastal plan sheets at 1:25,000 and 254 sheets of the Goa 2019 plan at 1:4,000.",
+  "coverage": {
+    "spatial": "Indian coastal areas, with a separate series for Goa",
+    "temporal": "Goa 2019 plan. Other editions vary by state"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Coastal Zone Management Plan authorities and NCESS via Indian Open Maps. Credit to the DataMeet community. The maps remain with the publisher. Check the original provider’s terms before reusing imagery.",
+  "sources": [
+    {
+      "name": "Coastal Zone Management Plan Sheet Indexes source files",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/tag/25k-czmp-georef",
+      "authority": "Coastal Zone Management Plan authorities and NCESS via Indian Open Maps"
+    },
+    {
+      "name": "CZMP 2019 Goa 4k index",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/tag/4k-goa-2019-czmp-georef",
+      "authority": "Coastal Zone Management Plan authorities and NCESS via Indian Open Maps"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-coastal-sheets-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-coastal-plan-lookup.csv",
+      "format": "CSV",
+      "size_bytes": 264455,
+      "size": "258 KB",
+      "description": "Coastal plan lookup",
+      "storage": "release",
+      "release_tag": "india-coastal-sheets-2027-01",
+      "sha256": "0a39aa62dbf5c82bd8e81e119ddf950e3f4dd687b0707c25084a760a9ce002e5",
+      "derived": true,
+      "row_count": 1007
+    },
+    {
+      "filename": "cleaned-coastal-plan.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 177050,
+      "size": "173 KB",
+      "description": "Coastal plan",
+      "storage": "release",
+      "release_tag": "india-coastal-sheets-2027-01",
+      "sha256": "2d07d646ec4d2f9dd3c13a1ec487838409b9ed4a74f622b660619251f705b33e",
+      "derived": true,
+      "row_count": 1007
+    },
+    {
+      "filename": "cleaned-coastal-plan.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 168948,
+      "size": "165 KB",
+      "description": "Coastal plan",
+      "storage": "release",
+      "release_tag": "india-coastal-sheets-2027-01",
+      "sha256": "04d9a931318e8961de5e0364c833a7b4e29acd008a64e355677a4d2d73814c4d",
+      "derived": true,
+      "row_count": 1007
+    },
+    {
+      "filename": "cleaned-goa-plan-lookup.csv",
+      "format": "CSV",
+      "size_bytes": 66038,
+      "size": "64 KB",
+      "description": "Goa plan lookup",
+      "storage": "release",
+      "release_tag": "india-coastal-sheets-2027-01",
+      "sha256": "4542d9bf992559690eb90abb52f500efe7c3f70298cff8394d87476d1b188547",
+      "derived": true,
+      "row_count": 254
+    },
+    {
+      "filename": "cleaned-goa-plan.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 24422,
+      "size": "24 KB",
+      "description": "Goa plan",
+      "storage": "release",
+      "release_tag": "india-coastal-sheets-2027-01",
+      "sha256": "3c2b8cecb77e3a499124ad5f5047a7325f3022dc2205cf95d6c10d72763f005a",
+      "derived": true,
+      "row_count": 254
+    },
+    {
+      "filename": "cleaned-goa-plan.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 21219,
+      "size": "21 KB",
+      "description": "Goa plan",
+      "storage": "release",
+      "release_tag": "india-coastal-sheets-2027-01",
+      "sha256": "f7c8b4017e491de4d508a874cc40472b9f0e3ce2887d62784b9a23ee5f8dd871",
+      "derived": true,
+      "row_count": 254
+    },
+    {
+      "filename": "raw-coastal-plan.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 335077,
+      "size": "327 KB",
+      "description": "Original coastal plan layer",
+      "storage": "publisher",
+      "sha256": "f724b0c5b2e12aba302a98b3cdc57e9f33f63acb02409e2d8d966e110bcde39d",
+      "derived": false,
+      "row_count": 1007,
+      "source_url": "https://github.com/ramSeraph/india_topo_maps/releases/download/25k-czmp-georef/CZMP_25k.stac.parquet"
+    },
+    {
+      "filename": "raw-goa-plan.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 79139,
+      "size": "77 KB",
+      "description": "Original goa plan layer",
+      "storage": "publisher",
+      "sha256": "284988cbe1333f7eda64d694579bb6fc005c335a4492daf15646e1871fa39851",
+      "derived": false,
+      "row_count": 254,
+      "source_url": "https://github.com/ramSeraph/india_topo_maps/releases/download/4k-goa-2019-czmp-georef/CZMP_2019_Goa_4k.stac.parquet"
+    },
+    {
+      "filename": "raw-sources.csv",
+      "format": "CSV",
+      "size_bytes": 536,
+      "size": "536 bytes",
+      "description": "Original file URLs, sizes and checksums",
+      "storage": "release",
+      "release_tag": "india-coastal-sheets-2027-01",
+      "sha256": "72cfd92a69ebf31e3b9b5311b5baadfeecac172b49128c39fe87a78c3c8330c8",
+      "derived": false,
+      "row_count": 2
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-coastal-plan.parquet",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/download/25k-czmp-georef/CZMP_25k.stac.parquet",
+      "size_bytes": 335077,
+      "sha256": "f724b0c5b2e12aba302a98b3cdc57e9f33f63acb02409e2d8d966e110bcde39d",
+      "retrieved_at": "2027-01-01T23:29:33.020220+00:00",
+      "row_count": 1007
+    },
+    {
+      "filename": "raw-goa-plan.parquet",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/download/4k-goa-2019-czmp-georef/CZMP_2019_Goa_4k.stac.parquet",
+      "size_bytes": 79139,
+      "sha256": "284988cbe1333f7eda64d694579bb6fc005c335a4492daf15646e1871fa39851",
+      "retrieved_at": "2027-01-01T23:29:33.970179+00:00",
+      "row_count": 254
+    }
+  ],
+  "build_script": "scripts/release_layers/coastal_sheets.py",
+  "join_guidance": "Use series and item_id together. Each footprint links to a scan and a georeferenced raster. Sheet outlines can extend offshore. Consult the issuing authority for the applicable plan and legal boundaries.",
+  "limitations": [
+    "The 1:25,000 series has 969 distinct Open Series codes. State and district editions can have the same code and cover different parts of a sheet. Each edition keeps its own footprint and links."
+  ],
+  "row_unit": "One footprint per catalogue item. The CSV lists the bounding coordinates of each footprint."
+}
