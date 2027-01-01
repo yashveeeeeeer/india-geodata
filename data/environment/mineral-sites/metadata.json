@@ -1,0 +1,244 @@
+{
+  "name": "env-mineral-sites",
+  "category": "environment",
+  "title": "Mineral Occurrences and Critical Minerals",
+  "level": "mineral occurrence",
+  "description": "Three maps cover 329 critical mineral records, 2,554 mineral map records and 430 metallogenic points. The series overlap.",
+  "coverage": {
+    "spatial": "India. Coverage differs by geological series",
+    "temporal": "Files archived in March 2026. Survey years vary or are unavailable"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "National Geoscience Data Repository and National Centre of Geo-Informatics via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Mineral Occurrences and Critical Minerals source files",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/mining",
+      "authority": "National Geoscience Data Repository and National Centre of Geo-Informatics via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-mineral-sites-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-critical-minerals-index.csv",
+      "format": "CSV",
+      "size_bytes": 69906,
+      "size": "68 KB",
+      "description": "Critical minerals index",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "ea96b36bf566633edeeabb8f2f421d9cf450a1c37fd6a1b9e1bf23ed0e870d44",
+      "derived": true,
+      "row_count": 590
+    },
+    {
+      "filename": "cleaned-critical-minerals.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 28364,
+      "size": "28 KB",
+      "description": "Critical minerals",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "8ca859f05af063516c5c0a970d71883d75fa75f5352d941a6c26cdb76c7e279b",
+      "derived": true,
+      "row_count": 329
+    },
+    {
+      "filename": "cleaned-critical-minerals.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 27932,
+      "size": "27 KB",
+      "description": "Critical minerals",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "902c611908f5aca202b406925f41805ba9c250e00d02f141207c95fb8664f8a0",
+      "derived": true,
+      "row_count": 329
+    },
+    {
+      "filename": "cleaned-metallogenic-index.csv",
+      "format": "CSV",
+      "size_bytes": 73171,
+      "size": "71 KB",
+      "description": "Metallogenic index",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "ff160f3f29355d94c48a9b992beb31f4ff7d01754efe7b33870dbae647764275",
+      "derived": true,
+      "row_count": 491
+    },
+    {
+      "filename": "cleaned-metallogenic.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 33204,
+      "size": "32 KB",
+      "description": "Metallogenic",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "22c864b5da7c65f9262f4a4d3da232be767b13aa5af1ec827ea9f3c5dc057151",
+      "derived": true,
+      "row_count": 430
+    },
+    {
+      "filename": "cleaned-metallogenic.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 30760,
+      "size": "30 KB",
+      "description": "Metallogenic",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "4c432e5a69d39c38db7b434b0dd746ac46e1086b63f2ddb71e5da018f5119e91",
+      "derived": true,
+      "row_count": 430
+    },
+    {
+      "filename": "cleaned-mineral-map-index.csv",
+      "format": "CSV",
+      "size_bytes": 713538,
+      "size": "697 KB",
+      "description": "Mineral map index",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "f2e618879689ea1dc0bdc727fe3f970a80d8991ae9b5c7a2eb08533a7496c27c",
+      "derived": true,
+      "row_count": 5476
+    },
+    {
+      "filename": "cleaned-mineral-map.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 179891,
+      "size": "176 KB",
+      "description": "Mineral map",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "41a70d7f42e62fb433fe1dc3378121bfcc272c2202af34b5fe2ab725909587f5",
+      "derived": true,
+      "row_count": 2554
+    },
+    {
+      "filename": "cleaned-mineral-map.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 114544,
+      "size": "112 KB",
+      "description": "Mineral map",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "b1fcb1981633c3b889eadc23fb905c4a6af912b42af7b2393790eae9691f45e8",
+      "derived": true,
+      "row_count": 2554
+    },
+    {
+      "filename": "raw-critical-minerals.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 52464,
+      "size": "51 KB",
+      "description": "Original critical minerals layer",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "036858114cba9404a9c3a2f30c2d6a041f2d502b1d903ef37d8e79122cf52765",
+      "derived": false,
+      "row_count": 590,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Critical_Minerals.parquet"
+    },
+    {
+      "filename": "raw-metallogenic.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 51448,
+      "size": "50 KB",
+      "description": "Original metallogenic layer",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "ec81fc33054a6e5e5d591a984b4734c8f96018334e51df0e4ac5d9dbe80f8148",
+      "derived": false,
+      "row_count": 491,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGSR_Metallozenic_Points.parquet"
+    },
+    {
+      "filename": "raw-mineral-map.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 344908,
+      "size": "337 KB",
+      "description": "Original mineral map layer",
+      "storage": "release",
+      "release_tag": "india-mineral-sites-2027-01",
+      "sha256": "08849b4abb2149cb7e4a298c7ad6a26ff7baed66e278657faa2018dc7af79227",
+      "derived": false,
+      "row_count": 5476,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NCOG_NGDR_Mineral_Map.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-critical-minerals.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Critical_Minerals.parquet",
+      "size_bytes": 52464,
+      "sha256": "036858114cba9404a9c3a2f30c2d6a041f2d502b1d903ef37d8e79122cf52765",
+      "retrieved_at": "2027-01-01T22:56:22.165589+00:00",
+      "row_count": 590
+    },
+    {
+      "filename": "raw-mineral-map.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NCOG_NGDR_Mineral_Map.parquet",
+      "size_bytes": 344908,
+      "sha256": "08849b4abb2149cb7e4a298c7ad6a26ff7baed66e278657faa2018dc7af79227",
+      "retrieved_at": "2027-01-01T22:56:22.192067+00:00",
+      "row_count": 5476
+    },
+    {
+      "filename": "raw-metallogenic.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGSR_Metallozenic_Points.parquet",
+      "size_bytes": 51448,
+      "sha256": "ec81fc33054a6e5e5d591a984b4734c8f96018334e51df0e4ac5d9dbe80f8148",
+      "retrieved_at": "2027-01-01T22:56:23.457377+00:00",
+      "row_count": 491
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/mineral_sites.py",
+  "join_guidance": "Join map_row in each index to source_row in the matching map. The first source row is 1. Repeated records keep their locality names in the index. State spellings are compared after normalization. A source state of Leh requires a match in Leh district, Ladakh.",
+  "limitations": [
+    "The maps collapse 2,551 repeated mineral and position pairs within the three series. They exclude 446 coordinate conflicts, 135 unconfirmed states, 86 missing mineral labels and 26 outline or district conflicts. Source positions can represent broad deposits. Reserve and grade fields lack comparable units."
+  ],
+  "row_unit": "One mineral label per position within each series. Every source entry appears in an index."
+}

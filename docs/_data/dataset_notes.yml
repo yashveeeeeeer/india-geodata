@@ -366,3 +366,20 @@ reference-indian-atlas:
   related:
   - reference-map-sheets
   - census-historical
+env-mineral-sites:
+  aliases:
+  - NGDR
+  - critical minerals
+  - mineral deposits
+  - metallogenic belts
+  advice: Use the critical minerals layer for selected commodities. An occurrence gives no measure of extractable reserves.
+  picks:
+  - - cleaned-critical-minerals.gpkg.zip
+    - Critical minerals
+  - - cleaned-mineral-map.gpkg.zip
+    - Mineral map
+  - - cleaned-metallogenic.gpkg.zip
+    - Metallogenic points
+  related:
+  - env-mining-footprints
+  - env-ugi-mining-leases-blocks
