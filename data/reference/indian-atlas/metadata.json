@@ -1,0 +1,114 @@
+{
+  "name": "reference-indian-atlas",
+  "category": "reference",
+  "title": "Indian Atlas Sheet Editions",
+  "level": "map sheet",
+  "description": "The Indian Atlas index covers 998 editions of 124 sheets at four miles to the inch. Each record links to a scan and a georeferenced copy.",
+  "coverage": {
+    "spatial": "Historical Indian subcontinent, including areas beyond present Indian borders",
+    "temporal": "1827 to 1924, including later additions. 45 editions are undated"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "East India Company and Survey of India via Indian Open Maps. Credit to the DataMeet community. The maps remain with the publisher. Check the original provider’s terms before reusing imagery.",
+  "sources": [
+    {
+      "name": "Indian Atlas 253k index",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/tag/253k-indian-atlas-georef",
+      "authority": "East India Company and Survey of India via Indian Open Maps"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-indian-atlas-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-indian-atlas-lookup.csv",
+      "format": "CSV",
+      "size_bytes": 451726,
+      "size": "441 KB",
+      "description": "Indian atlas lookup",
+      "storage": "release",
+      "release_tag": "india-indian-atlas-2027-01",
+      "sha256": "2092a13c6d5b88d25272bd38c12d91f5e34afdd045f33f066ff7ebe1dc9ad3d8",
+      "derived": true,
+      "row_count": 998
+    },
+    {
+      "filename": "cleaned-indian-atlas.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 8784273,
+      "size": "8.4 MB",
+      "description": "Indian atlas",
+      "storage": "release",
+      "release_tag": "india-indian-atlas-2027-01",
+      "sha256": "e19dd8d81e12519fb0276db19a907c99d23341417ff803cdf48a4faa0bf09896",
+      "derived": true,
+      "row_count": 998
+    },
+    {
+      "filename": "cleaned-indian-atlas.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 7303225,
+      "size": "7.0 MB",
+      "description": "Indian atlas",
+      "storage": "release",
+      "release_tag": "india-indian-atlas-2027-01",
+      "sha256": "ecfab610b853b50292fd547e5f021bb63a4825ec9a5a499a2e34b7a9989a561f",
+      "derived": true,
+      "row_count": 998
+    },
+    {
+      "filename": "raw-indian-atlas.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 12306907,
+      "size": "11.7 MB",
+      "description": "Original indian atlas layer",
+      "storage": "publisher",
+      "sha256": "bcac2c8f8a2202c16fc2526a4c5e8f2491e2c2efc96b285472c9aed11bb41cac",
+      "derived": false,
+      "row_count": 998,
+      "source_url": "https://github.com/ramSeraph/india_topo_maps/releases/download/253k-indian-atlas-georef/Indian_Atlas_253k.stac.parquet"
+    },
+    {
+      "filename": "raw-sources.csv",
+      "format": "CSV",
+      "size_bytes": 309,
+      "size": "309 bytes",
+      "description": "Original file URLs, sizes and checksums",
+      "storage": "release",
+      "release_tag": "india-indian-atlas-2027-01",
+      "sha256": "4ce3802e25053cf26e54e545e20e64942fc080d6c97ff9b764bf45e4fa446e80",
+      "derived": false,
+      "row_count": 1
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-indian-atlas.parquet",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/download/253k-indian-atlas-georef/Indian_Atlas_253k.stac.parquet",
+      "size_bytes": 12306907,
+      "sha256": "bcac2c8f8a2202c16fc2526a4c5e8f2491e2c2efc96b285472c9aed11bb41cac",
+      "retrieved_at": "2027-01-01T23:29:35.424626+00:00",
+      "row_count": 998
+    }
+  ],
+  "build_script": "scripts/release_layers/indian_atlas.py",
+  "join_guidance": "The date_label field includes later additions where recorded. Use publication_year to select original publication dates. A footprint approximates the visible area. Historical survey positions can differ from present locations.",
+  "limitations": [
+    "The index contains 936 distinct scan links. Several frames can come from the same scan. Two editions of sheet 088 share a footprint. Both remain identifiable by edition and date. Undated copies have a blank publication year."
+  ],
+  "row_unit": "One footprint per catalogue item. The CSV lists the bounding coordinates of each footprint."
+}
