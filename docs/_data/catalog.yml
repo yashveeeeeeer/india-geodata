@@ -19363,3 +19363,172 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fuel-plants-2027-01/raw-refineries.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-fuel-plants-2027-01
+- name: reference-map-sheets
+  title: Topographic Map Sheet Indexes
+  description: Find 4,524 Open Series sheets at 1:50,000, 4,582 National Hydrology
+    Project flood risk sheets at 1:25,000 and 1,430 coalfield sheets at 1:5,000.
+  category: reference
+  level: map sheet
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-map-sheets-2027-01
+  url: data/reference/map-sheets
+  sources:
+  - name: Topographic Map Sheet Indexes source files
+    url: https://github.com/ramSeraph/india_topo_maps/releases/tag/50k-osm-georef
+    authority: Survey of India and CMPDI via Indian Open Maps
+  - name: SOI NHP 25k index
+    url: https://github.com/ramSeraph/india_topo_maps/releases/tag/25k-nhp-georef
+    authority: Survey of India and CMPDI via Indian Open Maps
+  - name: CMPDI-5k-masked index
+    url: https://github.com/ramSeraph/india_topo_maps/releases/tag/5k-cmpdi-georef
+    authority: Survey of India and CMPDI via Indian Open Maps
+  terms_summary: Survey of India and CMPDI via Indian Open Maps. Credit to the DataMeet
+    community. The maps remain with the publisher. Check the original provider’s terms
+    before reusing imagery.
+  coverage:
+    spatial: India. Flood risk areas and 12 coalfields have separate series
+    temporal: Open Series year labels from 2006 to 2022 where recorded. Survey dates
+      are unknown
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-coalfields-lookup.csv
+    format: CSV
+    size: 385 KB
+    storage: release
+    description: Coalfields lookup
+    size_bytes: 394309
+    sha256: 05ee333049622122d500dc8f19d5190675e6a21438fc20f74f1755d5225a1e2b
+    row_count: 1430
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-map-sheets-2027-01/cleaned-coalfields-lookup.csv
+  - name: cleaned-coalfields.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 173 KB
+    storage: release
+    description: Coalfields
+    size_bytes: 177290
+    sha256: 64849addb88ae3520dd779513c1459a572b98471cbbfa2ff75e3503005361b64
+    row_count: 1430
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-map-sheets-2027-01/cleaned-coalfields.gpkg.zip
+  - name: cleaned-coalfields.parquet
+    format: GeoParquet
+    size: 149 KB
+    storage: release
+    description: Coalfields
+    size_bytes: 152723
+    sha256: 3289af0f494d24cc91d092161ba5e21a3891d878283acadc548705f7e90f6733
+    row_count: 1430
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-map-sheets-2027-01/cleaned-coalfields.parquet
+  - name: cleaned-flood-risk-lookup.csv
+    format: CSV
+    size: 1.1 MB
+    storage: release
+    description: Flood risk lookup
+    size_bytes: 1173297
+    sha256: 81cd68565492bc73bae4d86a31c9d3d892d28d33b26e44f243ab1529b1a69898
+    row_count: 4582
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-map-sheets-2027-01/cleaned-flood-risk-lookup.csv
+  - name: cleaned-flood-risk.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 217 KB
+    storage: release
+    description: Flood risk
+    size_bytes: 222092
+    sha256: 4417edd37cda51251752c4b1842980aeb562cecb930027086aaf91b6b00ee0ce
+    row_count: 4582
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-map-sheets-2027-01/cleaned-flood-risk.gpkg.zip
+  - name: cleaned-flood-risk.parquet
+    format: GeoParquet
+    size: 117 KB
+    storage: release
+    description: Flood risk
+    size_bytes: 120114
+    sha256: cda28fc65a9c562958cfab8ff856cf32473f0cfdbb406ca939b39700c541227d
+    row_count: 4582
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-map-sheets-2027-01/cleaned-flood-risk.parquet
+  - name: cleaned-open-series-lookup.csv
+    format: CSV
+    size: 1.1 MB
+    storage: release
+    description: Open series lookup
+    size_bytes: 1113443
+    sha256: 44ef4b560a785369c8c2540b74bc9877a51365f01eacbab69a65b49a3a131037
+    row_count: 4524
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-map-sheets-2027-01/cleaned-open-series-lookup.csv
+  - name: cleaned-open-series.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 231 KB
+    storage: release
+    description: Open series
+    size_bytes: 236271
+    sha256: e4d643305d1b7b6533dae608c9337c5f241c449f12cc26fa7f234e2fd3dfffba
+    row_count: 4524
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-map-sheets-2027-01/cleaned-open-series.gpkg.zip
+  - name: cleaned-open-series.parquet
+    format: GeoParquet
+    size: 126 KB
+    storage: release
+    description: Open series
+    size_bytes: 128686
+    sha256: 6ce0d40f25408d08de6c4f9e3c25180561d936bcbd2f5b2748bd727aad56fdfa
+    row_count: 4524
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-map-sheets-2027-01/cleaned-open-series.parquet
+  - name: raw-coalfields.parquet
+    format: GeoParquet
+    size: 388 KB
+    storage: publisher
+    description: Original coalfields layer
+    size_bytes: 396999
+    sha256: e0e4cb306fce58f726c9fbc242e7eff302725bec99da0870c379bb246df52aee
+    source_url: https://github.com/ramSeraph/india_topo_maps/releases/download/5k-cmpdi-georef/CMPDI-5k-masked.stac.parquet
+    row_count: 1430
+    derived: false
+    download_url: https://github.com/ramSeraph/india_topo_maps/releases/download/5k-cmpdi-georef/CMPDI-5k-masked.stac.parquet
+  - name: raw-flood-risk.parquet
+    format: GeoParquet
+    size: 837 KB
+    storage: publisher
+    description: Original flood risk layer
+    size_bytes: 856840
+    sha256: 305a337dae5238f12b99bfcd079de4890d1b4baadf18a27499f43759ba111c65
+    source_url: https://github.com/ramSeraph/india_topo_maps/releases/download/25k-nhp-georef/SOI_NHP_25k.stac.parquet
+    row_count: 4582
+    derived: false
+    download_url: https://github.com/ramSeraph/india_topo_maps/releases/download/25k-nhp-georef/SOI_NHP_25k.stac.parquet
+  - name: raw-open-series.parquet
+    format: GeoParquet
+    size: 943 KB
+    storage: publisher
+    description: Original open series layer
+    size_bytes: 965763
+    sha256: 42f5d3ea94947cb7fad51916f441c07f69cd36eeebcba6a92a1e120f44aecaa8
+    source_url: https://github.com/ramSeraph/india_topo_maps/releases/download/50k-osm-georef/SOI_OSM_50k.stac.parquet
+    row_count: 4524
+    derived: false
+    download_url: https://github.com/ramSeraph/india_topo_maps/releases/download/50k-osm-georef/SOI_OSM_50k.stac.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 768 bytes
+    storage: release
+    description: Original file URLs, sizes and checksums
+    size_bytes: 768
+    sha256: 7fe8d93e5a5c066d7c280234aa904ab9abcadbeba05f1de32b18cd802a094d8f
+    row_count: 3
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-map-sheets-2027-01/raw-sources.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-map-sheets-2027-01

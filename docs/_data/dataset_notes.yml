@@ -317,3 +317,22 @@ energy-fuel-plants:
   related:
   - energy-power-plants
   - energy-wri-plants
+reference-map-sheets:
+  aliases:
+  - Open Series Maps
+  - SOI
+  - CMPDI
+  - National Hydrology Project
+  - NHP
+  - toposheets
+  advice: Select sheets by footprint. Each record links to the original scan and the georeferenced raster.
+  picks:
+  - - cleaned-open-series.gpkg.zip
+    - Open Series
+  - - cleaned-flood-risk.gpkg.zip
+    - Flood risk
+  - - cleaned-coalfields.gpkg.zip
+    - Coalfields
+  related:
+  - soi-reference
+  - env-flood-atlas

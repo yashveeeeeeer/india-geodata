@@ -1,0 +1,236 @@
+{
+  "name": "reference-map-sheets",
+  "category": "reference",
+  "title": "Topographic Map Sheet Indexes",
+  "level": "map sheet",
+  "description": "Find 4,524 Open Series sheets at 1:50,000, 4,582 National Hydrology Project flood risk sheets at 1:25,000 and 1,430 coalfield sheets at 1:5,000.",
+  "coverage": {
+    "spatial": "India. Flood risk areas and 12 coalfields have separate series",
+    "temporal": "Open Series year labels from 2006 to 2022 where recorded. Survey dates are unknown"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Survey of India and CMPDI via Indian Open Maps. Credit to the DataMeet community. The maps remain with the publisher. Check the original provider’s terms before reusing imagery.",
+  "sources": [
+    {
+      "name": "Topographic Map Sheet Indexes source files",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/tag/50k-osm-georef",
+      "authority": "Survey of India and CMPDI via Indian Open Maps"
+    },
+    {
+      "name": "SOI NHP 25k index",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/tag/25k-nhp-georef",
+      "authority": "Survey of India and CMPDI via Indian Open Maps"
+    },
+    {
+      "name": "CMPDI-5k-masked index",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/tag/5k-cmpdi-georef",
+      "authority": "Survey of India and CMPDI via Indian Open Maps"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-map-sheets-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-coalfields-lookup.csv",
+      "format": "CSV",
+      "size_bytes": 394309,
+      "size": "385 KB",
+      "description": "Coalfields lookup",
+      "storage": "release",
+      "release_tag": "india-map-sheets-2027-01",
+      "sha256": "05ee333049622122d500dc8f19d5190675e6a21438fc20f74f1755d5225a1e2b",
+      "derived": true,
+      "row_count": 1430
+    },
+    {
+      "filename": "cleaned-coalfields.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 177290,
+      "size": "173 KB",
+      "description": "Coalfields",
+      "storage": "release",
+      "release_tag": "india-map-sheets-2027-01",
+      "sha256": "64849addb88ae3520dd779513c1459a572b98471cbbfa2ff75e3503005361b64",
+      "derived": true,
+      "row_count": 1430
+    },
+    {
+      "filename": "cleaned-coalfields.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 152723,
+      "size": "149 KB",
+      "description": "Coalfields",
+      "storage": "release",
+      "release_tag": "india-map-sheets-2027-01",
+      "sha256": "3289af0f494d24cc91d092161ba5e21a3891d878283acadc548705f7e90f6733",
+      "derived": true,
+      "row_count": 1430
+    },
+    {
+      "filename": "cleaned-flood-risk-lookup.csv",
+      "format": "CSV",
+      "size_bytes": 1173297,
+      "size": "1.1 MB",
+      "description": "Flood risk lookup",
+      "storage": "release",
+      "release_tag": "india-map-sheets-2027-01",
+      "sha256": "81cd68565492bc73bae4d86a31c9d3d892d28d33b26e44f243ab1529b1a69898",
+      "derived": true,
+      "row_count": 4582
+    },
+    {
+      "filename": "cleaned-flood-risk.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 222092,
+      "size": "217 KB",
+      "description": "Flood risk",
+      "storage": "release",
+      "release_tag": "india-map-sheets-2027-01",
+      "sha256": "4417edd37cda51251752c4b1842980aeb562cecb930027086aaf91b6b00ee0ce",
+      "derived": true,
+      "row_count": 4582
+    },
+    {
+      "filename": "cleaned-flood-risk.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 120114,
+      "size": "117 KB",
+      "description": "Flood risk",
+      "storage": "release",
+      "release_tag": "india-map-sheets-2027-01",
+      "sha256": "cda28fc65a9c562958cfab8ff856cf32473f0cfdbb406ca939b39700c541227d",
+      "derived": true,
+      "row_count": 4582
+    },
+    {
+      "filename": "cleaned-open-series-lookup.csv",
+      "format": "CSV",
+      "size_bytes": 1113443,
+      "size": "1.1 MB",
+      "description": "Open series lookup",
+      "storage": "release",
+      "release_tag": "india-map-sheets-2027-01",
+      "sha256": "44ef4b560a785369c8c2540b74bc9877a51365f01eacbab69a65b49a3a131037",
+      "derived": true,
+      "row_count": 4524
+    },
+    {
+      "filename": "cleaned-open-series.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 236271,
+      "size": "231 KB",
+      "description": "Open series",
+      "storage": "release",
+      "release_tag": "india-map-sheets-2027-01",
+      "sha256": "e4d643305d1b7b6533dae608c9337c5f241c449f12cc26fa7f234e2fd3dfffba",
+      "derived": true,
+      "row_count": 4524
+    },
+    {
+      "filename": "cleaned-open-series.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 128686,
+      "size": "126 KB",
+      "description": "Open series",
+      "storage": "release",
+      "release_tag": "india-map-sheets-2027-01",
+      "sha256": "6ce0d40f25408d08de6c4f9e3c25180561d936bcbd2f5b2748bd727aad56fdfa",
+      "derived": true,
+      "row_count": 4524
+    },
+    {
+      "filename": "raw-coalfields.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 396999,
+      "size": "388 KB",
+      "description": "Original coalfields layer",
+      "storage": "publisher",
+      "sha256": "e0e4cb306fce58f726c9fbc242e7eff302725bec99da0870c379bb246df52aee",
+      "derived": false,
+      "row_count": 1430,
+      "source_url": "https://github.com/ramSeraph/india_topo_maps/releases/download/5k-cmpdi-georef/CMPDI-5k-masked.stac.parquet"
+    },
+    {
+      "filename": "raw-flood-risk.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 856840,
+      "size": "837 KB",
+      "description": "Original flood risk layer",
+      "storage": "publisher",
+      "sha256": "305a337dae5238f12b99bfcd079de4890d1b4baadf18a27499f43759ba111c65",
+      "derived": false,
+      "row_count": 4582,
+      "source_url": "https://github.com/ramSeraph/india_topo_maps/releases/download/25k-nhp-georef/SOI_NHP_25k.stac.parquet"
+    },
+    {
+      "filename": "raw-open-series.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 965763,
+      "size": "943 KB",
+      "description": "Original open series layer",
+      "storage": "publisher",
+      "sha256": "42f5d3ea94947cb7fad51916f441c07f69cd36eeebcba6a92a1e120f44aecaa8",
+      "derived": false,
+      "row_count": 4524,
+      "source_url": "https://github.com/ramSeraph/india_topo_maps/releases/download/50k-osm-georef/SOI_OSM_50k.stac.parquet"
+    },
+    {
+      "filename": "raw-sources.csv",
+      "format": "CSV",
+      "size_bytes": 768,
+      "size": "768 bytes",
+      "description": "Original file URLs, sizes and checksums",
+      "storage": "release",
+      "release_tag": "india-map-sheets-2027-01",
+      "sha256": "7fe8d93e5a5c066d7c280234aa904ab9abcadbeba05f1de32b18cd802a094d8f",
+      "derived": false,
+      "row_count": 3
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-open-series.parquet",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/download/50k-osm-georef/SOI_OSM_50k.stac.parquet",
+      "size_bytes": 965763,
+      "sha256": "42f5d3ea94947cb7fad51916f441c07f69cd36eeebcba6a92a1e120f44aecaa8",
+      "retrieved_at": "2027-01-01T23:29:33.195541+00:00",
+      "row_count": 4524
+    },
+    {
+      "filename": "raw-flood-risk.parquet",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/download/25k-nhp-georef/SOI_NHP_25k.stac.parquet",
+      "size_bytes": 856840,
+      "sha256": "305a337dae5238f12b99bfcd079de4890d1b4baadf18a27499f43759ba111c65",
+      "retrieved_at": "2027-01-01T23:29:33.162063+00:00",
+      "row_count": 4582
+    },
+    {
+      "filename": "raw-coalfields.parquet",
+      "url": "https://github.com/ramSeraph/india_topo_maps/releases/download/5k-cmpdi-georef/CMPDI-5k-masked.stac.parquet",
+      "size_bytes": 396999,
+      "sha256": "e0e4cb306fce58f726c9fbc242e7eff302725bec99da0870c379bb246df52aee",
+      "retrieved_at": "2027-01-01T23:29:33.071559+00:00",
+      "row_count": 1430
+    }
+  ],
+  "build_script": "scripts/release_layers/map_sheets.py",
+  "join_guidance": "Join on series and item_id. The CSV bounds give a quick search area. Use the polygon for clipped coalfield sheets. Flood risk footprints locate maps and do not measure inundation.",
+  "limitations": [
+    "The Open Series file lacks a usable year for 120 sheets and an edition for 119. These fields stay blank. Sheet 87D_13 falls outside the reference land outline. The index preserves the full map series, including offshore and border areas."
+  ],
+  "row_unit": "One footprint per catalogue item. The CSV lists the bounding coordinates of each footprint."
+}
