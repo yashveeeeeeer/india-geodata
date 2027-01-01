@@ -222,3 +222,20 @@ education-school-programmes:
   related:
   - education-school-profiles
   - education-access
+economy-textiles:
+  aliases:
+  - cotton
+  - textiles
+  - APMC
+  - ginning and pressing
+  advice: Use the market list for Cotton Corporation of India locations. The factory list covers ginning and pressing sites.
+  picks:
+  - - cleaned-textile-parks.gpkg.zip
+    - Parks
+  - - cleaned-cotton-markets.gpkg.zip
+    - Markets
+  - - cleaned-cotton-factories.gpkg.zip
+    - Factories
+  related:
+  - economy-industrial-parks
+  - economy-agricultural-markets
