@@ -351,3 +351,18 @@ env-coastal-sheets:
   related:
   - env-coastal
   - reference-map-sheets
+reference-indian-atlas:
+  aliases:
+  - historical maps
+  - Indian Atlas
+  - map scans
+  - East India Company
+  advice: Use edition_id to distinguish copies. Keep sheet numbers as text to preserve leading zeros.
+  picks:
+  - - cleaned-indian-atlas.gpkg.zip
+    - Footprints
+  - - cleaned-indian-atlas-lookup.csv
+    - Edition list
+  related:
+  - reference-map-sheets
+  - census-historical
