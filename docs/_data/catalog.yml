@@ -20339,3 +20339,122 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lineaments-2027-01/raw-lineaments.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-lineaments-2027-01
+- name: urban-bengal-sanitation
+  title: West Bengal Community Toilets and Waste Collection Points
+  description: The two maps locate 1,842 community toilets and 7,030 waste collection
+    points in West Bengal.
+  category: urban
+  level: service point
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-bengal-sanitation-2027-01
+  url: data/urban/bengal-sanitation
+  sources:
+  - name: West Bengal Community Toilets and Waste Collection Points source files
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/urban-sanitation
+    authority: West Bengal AMRUT via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: West Bengal AMRUT via Indian Open Maps. Credit to the DataMeet community.
+    Boundary checks use LGD and Survey of India. Original source terms apply.
+  coverage:
+    spatial: Selected West Bengal towns. Coverage varies by service
+    temporal: Files archived in March 2026. Survey dates are unknown
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-community-toilets-index.csv
+    format: CSV
+    size: 209 KB
+    storage: release
+    description: Community toilets index
+    size_bytes: 214151
+    sha256: 626c9e2955d18e31f34c14b8ed1136767e2236311b7fb0da3923ac89f0ded88d
+    row_count: 1943
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-community-toilets-index.csv
+  - name: cleaned-community-toilets.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 102 KB
+    storage: release
+    description: Community toilets
+    size_bytes: 104432
+    sha256: e1eff9c31bfdac9747004e0a5ff07950499296e90161959bce03ea3a091da314
+    row_count: 1842
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-community-toilets.gpkg.zip
+  - name: cleaned-community-toilets.parquet
+    format: GeoParquet
+    size: 58 KB
+    storage: release
+    description: Community toilets
+    size_bytes: 59707
+    sha256: 0194c9b84a7864303f2c07088a6217d87588d8ee8aca09c2eb4a4efc734a81b1
+    row_count: 1842
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-community-toilets.parquet
+  - name: cleaned-waste-collection-index.csv
+    format: CSV
+    size: 791 KB
+    storage: release
+    description: Waste collection index
+    size_bytes: 810251
+    sha256: fd200c5ca82dc674fae40e56852d16e537267843843bf7a442fda6c0d7a8123d
+    row_count: 7451
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-waste-collection-index.csv
+  - name: cleaned-waste-collection.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 349 KB
+    storage: release
+    description: Waste collection
+    size_bytes: 357628
+    sha256: 92a142ba71707d8349721603e6e961fc881e94c37c7bac135bebf5655bcbc17b
+    row_count: 7030
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-waste-collection.gpkg.zip
+  - name: cleaned-waste-collection.parquet
+    format: GeoParquet
+    size: 181 KB
+    storage: release
+    description: Waste collection
+    size_bytes: 185289
+    sha256: 1442cf2241a7e048032f44073989bae8ff4dd3d967200264ae626b5b08aafa1a
+    row_count: 7030
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-waste-collection.parquet
+  - name: raw-community-toilets.parquet
+    format: GeoParquet
+    size: 117 KB
+    storage: release
+    description: Original community toilets layer
+    size_bytes: 120220
+    sha256: 067bde43d61613454b6c3af631da13fbe206ad698dc2eaed240533949d9e5a45
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Community_toilets.parquet
+    row_count: 1943
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/raw-community-toilets.parquet
+  - name: raw-waste-collection.parquet
+    format: GeoParquet
+    size: 436 KB
+    storage: release
+    description: Original waste collection layer
+    size_bytes: 446281
+    sha256: d0956c11debc1fc2533fc8b59d316fb6f8da0993ac91344aa0e2419eecf2fbae
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Garbage_Collection_points.parquet
+    row_count: 7451
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/raw-waste-collection.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-bengal-sanitation-2027-01

@@ -459,3 +459,18 @@ env-lineaments:
   related:
   - env-mineral-sites
   - env-seismic-zones
+urban-bengal-sanitation:
+  aliases:
+  - AMRUT
+  - garbage collection
+  - sanitation
+  - West Bengal
+  advice: Use ulb_code as text. Some local body codes contain letters. The files cannot establish current availability.
+  picks:
+  - - cleaned-community-toilets.gpkg.zip
+    - Toilets
+  - - cleaned-waste-collection.gpkg.zip
+    - Waste collection
+  related:
+  - urban-solid-waste
+  - urban-public-toilets
