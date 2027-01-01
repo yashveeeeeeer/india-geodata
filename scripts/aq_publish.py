@@ -19,32 +19,52 @@ DATA = "docs/projects/air-quality/data/"
 OUTPUTS = ("docs/_data/air_quality.json", DATA + "latest.json")
 
 
-def run(*args, check=True):
-    return subprocess.run(args, check=check, stdout=subprocess.PIPE, text=True,
+def run(*args, check=True, env=None):
+    return subprocess.run(args, check=check, env=env, stdout=subprocess.PIPE, text=True,
                           encoding="utf-8", errors="replace",
                           timeout=60, creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
 
 
-def wait_for_guide(branch, sha, hosted):
-    if hosted:
-        run("gh", "workflow", "run", GUIDE, "--repo", REPO, "--ref", branch)
-    event = "workflow_dispatch" if hosted else "push"
+def push_candidate(ref, sha, hosted):
+    args = ["push", "--quiet", f"--force-with-lease={ref}:", "origin", f"{sha}:{ref}"]
+    if not hosted:
+        run("git", *args)
+        return
+    # The checkout token suppresses push events. Override its HTTP header only
+    # for this temporary ref. Keep credentials out of argv and git config.
+    token = os.environ.get("AQ_CHECK_PUSH_TOKEN")
+    if not token or token == os.environ.get("GH_TOKEN"):
+        raise RuntimeError("AQ_CHECK_PUSH_TOKEN must allow push-triggered checks")
+    run("git", "-c", "http.https://github.com/.extraheader=",
+        "-c", "credential.helper=", "-c", "credential.helper=!gh auth git-credential",
+        *args, env={**os.environ, "GH_TOKEN": token})
+
+
+def wait_for_guide(branch, sha):
     endpoint = (f"repos/{REPO}/actions/workflows/{GUIDE}/runs"
-                f"?branch={branch}&head_sha={sha}&event={event}&per_page=1")
+                f"?branch={branch}&head_sha={sha}&event=push&per_page=1")
     deadline = time.monotonic() + WAIT_SECONDS
     while time.monotonic() < deadline:
         response = run("gh", "api", endpoint, check=False)
         if response.returncode == 0:
             for job in json.loads(response.stdout)["workflow_runs"]:
-                if job["head_sha"] != sha or job["head_branch"] != branch:
+                if (job["head_sha"], job["head_branch"], job["event"], job["status"]) != (
+                        sha, branch, "push", "completed"):
                     continue
-                if job["status"] == "completed":
-                    print(f"Guide check {job['conclusion']}: {job['html_url']}", flush=True)
-                    if job["conclusion"] != "success":
-                        raise RuntimeError("Guide check did not pass")
+                if job["conclusion"] != "success":
+                    raise RuntimeError(f"Guide check did not pass: {job['html_url']}")
+                suite = job["check_suite_id"]
+                checks = run("gh", "api", f"repos/{REPO}/check-suites/{suite}/check-runs")
+                matches = [c for c in json.loads(checks.stdout)["check_runs"]
+                           if c["name"] == "LLM guide coverage" and c["app"]["id"] == 15368
+                           and c["head_sha"] == sha and c["check_suite"]["id"] == suite]
+                if len(matches) == 1 and matches[0]["status"] == "completed":
+                    if matches[0]["conclusion"] != "success":
+                        raise RuntimeError(f"Required check did not pass: {job['html_url']}")
+                    print(f"Guide check success: {job['html_url']}", flush=True)
                     return
         time.sleep(5)
-    raise RuntimeError(f"Timed out waiting for the guide check on {sha}")
+    raise RuntimeError(f"Timed out waiting for LLM guide coverage on push to {branch} ({sha})")
 
 
 def publish_once(target, hosted):
@@ -64,11 +84,16 @@ def publish_once(target, hosted):
     branch = "aq-check/" + uuid.uuid4().hex
     ref = f"refs/heads/{branch}"
     print(f"Checking {sha} on {branch}", flush=True)
-    run("git", "push", "--quiet", f"--force-with-lease={ref}:", "origin", f"{sha}:{ref}")
+    push_candidate(ref, sha, hosted)
     try:
-        wait_for_guide(branch, sha, hosted)
+        wait_for_guide(branch, sha)
         result = run("git", "push", "--quiet", "origin", f"{sha}:{dest}", check=False)
-        return result.returncode == 0
+        tip = run("git", "ls-remote", "--exit-code", "origin", dest).stdout.split()[0]
+        if tip == sha:
+            return True
+        if tip == remote or result.returncode == 0:
+            raise RuntimeError(f"Cannot confirm publication of {sha} to {dest}, remote is {tip}")
+        return False  # Only a changed parent warrants another check after a rebase.
     finally:
         # Only delete our own temporary ref, and only if it has not moved.
         try:
@@ -83,6 +108,8 @@ def main():
     args = parser.parse_args()
     hosted = os.environ.get("GITHUB_ACTIONS") == "true"
     target = os.environ["GITHUB_REF_NAME"] if hosted else "main"
+    if hosted and (target != "main" or os.environ.get("GITHUB_REPOSITORY") != REPO):
+        raise RuntimeError("Hosted publication requires the upstream main branch")
     for attempt in range(3):
         if publish_once(target, hosted):
             return 0

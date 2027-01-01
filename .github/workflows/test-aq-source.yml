@@ -3,13 +3,9 @@ name: Test air quality source
 on:
   pull_request:
     paths:
-      - 'scripts/fetch-aq-latest.py'
-      - 'scripts/aqi_scale.py'
-      - 'tests/test_aq_source.py'
       - 'scripts/*aq*.py'
-      - '.github/workflows/aq-hourly.yml'
-      - '.github/workflows/aq-daily-rebuild.yml'
-      - '.github/workflows/aq-history-rebuild.yml'
+      - '.github/workflows/aq-*.yml'
+      - '.github/workflows/check-llm-guide.yml'
       - 'tests/*aq*'
       - 'data/air-quality/**'
       - 'docs/projects/air-quality/**'
@@ -18,13 +14,9 @@ on:
   push:
     branches: [main]
     paths:
-      - 'scripts/fetch-aq-latest.py'
-      - 'scripts/aqi_scale.py'
-      - 'tests/test_aq_source.py'
       - 'scripts/*aq*.py'
-      - '.github/workflows/aq-hourly.yml'
-      - '.github/workflows/aq-daily-rebuild.yml'
-      - '.github/workflows/aq-history-rebuild.yml'
+      - '.github/workflows/aq-*.yml'
+      - '.github/workflows/check-llm-guide.yml'
       - 'tests/*aq*'
       - 'data/air-quality/**'
       - 'docs/projects/air-quality/**'
@@ -42,7 +34,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install geopandas pandas
+      - run: pip install geopandas pandas pyarrow
       - run: python -m unittest discover -s tests -p 'test_aq*.py'
       - uses: actions/setup-node@v4
         with:

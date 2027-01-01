@@ -210,7 +210,8 @@ def publish_archive(clone, dry_run):
              "--notes", "Hourly CPCB readings, one Parquet file per day. Rebuilt by "
              ".github/workflows/aq-hourly.yml or scripts/aq-hourly-local.py."], cwd=clone)
     run(["gh", "release", "upload", RELEASE, built, "--repo", REPO, "--clobber"], cwd=clone, timeout=600)
-    # only now is the hour safe on GitHub
+    run([sys.executable, "scripts/aq_check_archive.py", "--uploaded", built], cwd=clone)
+    # Only discard the snapshots after downloading and checking the bytes.
     for f in glob.glob(os.path.join(clone, ".aq-snapshots", "aq-*.csv")):
         os.remove(f)
     os.remove(built)

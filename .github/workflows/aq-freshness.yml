@@ -1,120 +1,15 @@
 name: Air quality freshness
 
-# The hourly job can fail quietly -- a revoked key, a changed endpoint. The page
-# would keep rendering plausible but frozen numbers. This notices instead, and
-# opens an issue so it cannot pass unseen.
-#
-# This comment used to claim the job also counts as repository activity, and so
-# keeps GitHub from disabling the scheduled workflows after 60 days of quiet.
-# It does not. The job holds contents: read and never pushes anything; all it
-# produces is issues, and GitHub's documentation says only that schedules are
-# disabled "when no repository activity has occurred in 60 days" without ever
-# saying that an issue is repository activity. What actually keeps this
-# repository awake is the hourly job's own commits, which stop precisely when
-# something is wrong -- so the claim was not merely unproven, it was backwards.
-#
-# Rather than argue about what counts, aq-watchdog.yml asks GitHub whether the
-# hourly workflow is still active, and says so if it is not.
-
 on:
   schedule:
-    # Hourly. GitHub honours only a fraction of any cron, so a sparse schedule
-    # gets checked far less often than it reads: the six-hourly cron this used to
-    # carry was dispatched about once in five tries and once went 17h between
-    # runs, which meant the eight-hour age threshold below was really only tested
-    # every seventeen. Asking every hour buys enough honoured runs to make that
-    # threshold bite. The issue step below keeps its own six-hour quiet period,
-    # so the extra frequency does not turn one stale spell into a wall of
-    # identical comments.
     - cron: '40 * * * *'
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
   issues: write
 
 jobs:
   check:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: Check how stale the feed is
-        id: check
-        run: |
-          set +e
-          # stderr too: a crash writes nothing to stdout, and an issue
-          # whose body reads FRESH is worse than no issue at all
-          # Eight hours, not six. The hourly schedule is meant to publish every
-          # hour and GitHub actually runs it every three to ten, so six hours is
-          # inside the ordinary spread and opens issues about nothing.
-          out=$(python scripts/check-aq-freshness.py --max-age-hours 8 2>&1)
-          code=$?
-          delim="status-$RANDOM-$RANDOM"          # a status line reading EOF would close it early
-          echo "status<<$delim" >> "$GITHUB_OUTPUT"
-          echo "$out" >> "$GITHUB_OUTPUT"
-          echo "$delim" >> "$GITHUB_OUTPUT"
-          echo "code=$code" >> "$GITHUB_OUTPUT"
-          echo "$out"
-          exit 0
-
-      - name: Open or update an issue when stale
-        if: steps.check.outputs.code != '0'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          STATUS: ${{ steps.check.outputs.status }}
-        run: |
-          set -euo pipefail
-          title="Air quality data is stale"
-          body=$(printf '%s\n\n%s\n%s\n%s\n\n%s\n' \
-            "One of the air quality checks came back unhappy." \
-            '```' "$STATUS" '```' \
-            "Checked by .github/workflows/aq-freshness.yml. This says the data is old; it does not say why, because age alone cannot tell. If \"Air quality hourly has stopped running\" is open as well, that is the reason, and this will clear when it does. If it is not, the runs are happening and coming back with nothing: usually a missing or revoked DATA_GOV_IN_KEY, or a change at data.gov.in. A stale record or strip points at \"Air quality daily rebuild\" instead, where the feed is fine but nothing is folding it into the published data.")
-          existing=$(gh issue list --state open --search "$title in:title" \
-                       --json number --jq '.[0].number // empty')
-          if [ -z "$existing" ]; then
-            gh issue create --title "$title" --body "$body" --label "data" || \
-              gh issue create --title "$title" --body "$body"
-            exit 0
-          fi
-          # Say it again, but not every hour. Now that this runs hourly, a stale
-          # spell nobody has got to yet does not need a fresh comment every hour
-          # until it clears. Six hours is about noise, not about noticing: the
-          # issue is already open, and its first comment already said so.
-          last=$(gh issue view "$existing" --json createdAt,comments \
-                   --jq '(.comments[-1].createdAt) // .createdAt')
-          # A timestamp that is missing, will not parse, or is somehow in the
-          # future falls through and comments. Erring towards saying it twice
-          # beats a date bug that silences a real staleness -- and date reads an
-          # empty string as the present moment, which would do exactly that.
-          said=0
-          if [ -n "$last" ]; then
-            said=$(date -u -d "$last" +%s 2>/dev/null || echo 0)
-          fi
-          since=$(( $(date -u +%s) - said ))
-          if [ "$said" -gt 0 ] && [ "$since" -ge 0 ] && [ "$since" -lt 21600 ]; then
-            echo "issue #$existing already says so, $((since / 60))m ago; not repeating"
-            exit 0
-          fi
-          gh issue comment "$existing" --body "$body"
-
-      - name: Close the issue once the feed recovers
-        if: steps.check.outputs.code == '0'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          STATUS: ${{ steps.check.outputs.status }}
-        run: |
-          set -euo pipefail
-          title="Air quality data is stale"
-          existing=$(gh issue list --state open --search "$title in:title" \
-                       --json number --jq '.[0].number // empty')
-          if [ -n "$existing" ]; then
-            comment=$(printf '%s\n\n%s\n%s\n%s\n' \
-              "All three checks are happy again." \
-              '```' "$STATUS" '```')
-            gh issue close "$existing" --comment "$comment"
-          fi
+    uses: ./.github/workflows/aq-watchdog.yml

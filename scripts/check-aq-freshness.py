@@ -34,6 +34,8 @@ Usage:
 
 import argparse
 import json
+import math
+import re
 import os
 import sys
 from datetime import datetime, timedelta, timezone
@@ -47,9 +49,14 @@ def load(path):
     if not os.path.exists(path):
         return None, "has never been published"
     try:
-        return json.load(open(path, encoding="utf-8")), None
+        with open(path, encoding="utf-8") as stream:
+            return json.load(stream), None
     except (OSError, ValueError) as e:
         return None, str(e)
+
+
+def reading(value):
+    return type(value) in (int, float) and math.isfinite(value) and value >= 0
 
 
 def check_record(data_dir, max_days):
@@ -60,8 +67,8 @@ def check_record(data_dir, max_days):
     if problem:
         print(f"UNREADABLE record: daily/index.json {problem}")
         return 2, None
-    newest = doc.get("to")
-    if not newest:
+    newest = doc.get("to") if isinstance(doc, dict) else None
+    if not isinstance(newest, str) or not newest:
         print("UNREADABLE record: daily/index.json carries no end date")
         return 2, None
     try:
@@ -72,8 +79,41 @@ def check_record(data_dir, max_days):
 
     behind = (datetime.now(timezone.utc) - last) / timedelta(days=1)
     summary = f"newest day {newest}, {behind:.1f} days back"
+    if behind < -5.5 / 24:
+        print(f"UNREADABLE record: future date {newest}")
+        return 2, newest
     if behind > max_days:
         print(f"STALE record: {summary}")
+        return 1, newest
+    # The date picker uses the index, but the map reads the matrices.
+    # Require an actual station observation at the claimed end of the series.
+    pollutants = doc.get("pollutants")
+    if not isinstance(pollutants, dict) or not pollutants:
+        print("UNREADABLE record: no pollutant list")
+        return 2, newest
+    observed = False
+    year = newest[:4]
+    for key, years in pollutants.items():
+        if not re.fullmatch(r"[A-Za-z0-9.]+", key) or not isinstance(years, list):
+            print("UNREADABLE record: malformed pollutant index")
+            return 2, newest
+        if year not in years:
+            continue
+        matrix, problem = load(os.path.join(data_dir, "daily", f"{key}-{year}.json"))
+        if problem or not isinstance(matrix, dict):
+            print(f"UNREADABLE record: {key} {year} {problem or 'missing matrix'}")
+            return 2, newest
+        dates, values, stations = (matrix.get(k) for k in ("t", "v", "stations"))
+        if (not all(isinstance(v, list) and v for v in (dates, values, stations))
+                or len(dates) != len(values) or not isinstance(values[-1], list)
+                or len(values[-1]) != len(stations) or not isinstance(dates[-1], str)
+                or dates[-1] > newest):
+            print(f"UNREADABLE record: inconsistent matrix for {key} {year}")
+            return 2, newest
+        if dates[-1] == newest and any(reading(v) for v in values[-1]):
+            observed = True
+    if not observed:
+        print(f"STALE record: no station observations for {newest}")
         return 1, newest
     print(f"FRESH record: {summary}")
     return 0, newest
@@ -92,10 +132,8 @@ def check_index(data_dir):
     except Exception as e:
         print(f"UNREADABLE marks: cannot rebuild from series: {e}")
         return 2
-    if not isinstance(doc, dict) or doc.get("cities") != want["cities"]:
-        got = len((doc or {}).get("cities") or []) if isinstance(doc, dict) else 0
-        print(f"STALE marks: series/index.json lists {got} cities, "
-              f"the series folder holds {len(want['cities'])}")
+    if not isinstance(doc, dict) or any(doc.get(k) != want[k] for k in ("cities", "places")):
+        print("STALE marks: series/index.json disagrees with the city or place folders")
         return 1
     print(f"FRESH marks: {len(want['cities'])} cities, {len(want['places'])} places")
     return 0
@@ -220,13 +258,14 @@ def main():
         print("MISSING feed: latest.json has never been published")
         return worst if args.report_only else max(worst, 2)
     try:
-        doc = json.load(open(path, encoding="utf-8"))
+        with open(path, encoding="utf-8") as source:
+            doc = json.load(source)
     except (OSError, ValueError) as e:
         print(f"UNREADABLE feed: {e}")
         return max(worst, 2)
 
-    stamp = doc.get("updated") or doc.get("fetched")
-    if not stamp:
+    stamp = doc.get("updated") if isinstance(doc, dict) else None
+    if not isinstance(stamp, str) or not stamp:
         print("UNREADABLE feed: no timestamp")
         return max(worst, 2)
     try:
@@ -235,10 +274,13 @@ def main():
         print(f"UNREADABLE feed: cannot parse timestamp {stamp!r}")
         return max(worst, 2)
     if when.tzinfo is None:
-        when = when.replace(tzinfo=timezone.utc)
+        print("UNREADABLE feed: observation time lacks a time zone")
+        return max(worst, 2)
 
     age = (datetime.now(timezone.utc) - when).total_seconds() / 3600
-    pollutants = len(doc.get("pollutants") or {})
+    values = doc.get("pollutants")
+    pollutants = sum(isinstance(cities, dict) and any(map(reading, cities.values()))
+                     for cities in values.values()) if isinstance(values, dict) else 0
     stations = doc.get("stations", "?")
     summary = (f"age {age:.1f}h, {stations} monitors, {pollutants} pollutants, "
                f"updated {stamp}")
@@ -248,6 +290,9 @@ def main():
         # under a threshold picked to never trigger is worse than saying nothing.
         print(f"feed: {summary}")
         return worst
+    if age < -0.25 or not pollutants or type(stations) is not int or stations <= 0:
+        print(f"UNREADABLE feed: {summary}")
+        return max(worst, 2)
     if age > args.max_age_hours:
         print(f"STALE feed: {summary}")
         return max(worst, 1)

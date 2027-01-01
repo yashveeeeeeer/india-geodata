@@ -15,7 +15,8 @@ on:
 
 permissions:
   contents: write
-  actions: write  # Dispatch the guide check for the candidate commit.
+  actions: read
+  checks: read
 
 concurrency:
   group: aq-rebuild
@@ -23,6 +24,7 @@ concurrency:
 
 jobs:
   rebuild:
+    if: github.ref == 'refs/heads/main' && github.repository == 'yashveeeeeeer/india-geodata'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -39,17 +41,15 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p .aq-archive
-          if ! gh release view aq-live >/dev/null 2>&1; then
-            echo "no archive release yet, nothing to fold in"
-            exit 0
-          fi
           gh release download aq-live --pattern "aq-*.parquet" --dir .aq-archive --clobber
+          python scripts/aq_check_archive.py --download .aq-archive
 
       - name: Fold it into the page's data
         run: python scripts/rebuild-aq-from-archive.py --archive-dir .aq-archive
 
       - name: Commit what changed
         env:
+          AQ_CHECK_PUSH_TOKEN: ${{ secrets.AQ_CHECK_PUSH_TOKEN }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
