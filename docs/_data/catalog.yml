@@ -20266,3 +20266,76 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-cartodem-index-2027-01/raw-sources.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-cartodem-index-2027-01
+- name: env-lineaments
+  title: Geological and Geomorphic Lineaments
+  description: The 1:250,000 map shows 34,937 lineaments in 11 classes, including
+    fractures, faults, dykes and drainage alignments.
+  category: environment
+  level: line feature
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-lineaments-2027-01
+  url: data/environment/lineaments
+  sources:
+  - name: NGDR Lineament at 250k
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/geomorphology
+    authority: National Geoscience Data Repository via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: National Geoscience Data Repository via Indian Open Maps. Credit
+    to the DataMeet community. Outline check uses Survey of India. Original source
+    terms apply.
+  coverage:
+    spatial: India, with some lines extending across borders
+    temporal: Archived in March 2026. Mapping dates are unknown
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-lineaments-records.csv
+    format: CSV
+    size: 2.0 MB
+    storage: release
+    description: Lineaments records
+    size_bytes: 2128824
+    sha256: 3b34dde2f2a0af0e7f92d59f8a51a52738774a1fe4c258389a1bf0114c2fce40
+    row_count: 35330
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lineaments-2027-01/cleaned-lineaments-records.csv
+  - name: cleaned-lineaments.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 7.6 MB
+    storage: release
+    description: Lineaments
+    size_bytes: 7993752
+    sha256: 234a56d4aa5240e7e248d4a3aa3b1a3a61f8292cf9fba7e3f7198beb5f7a499a
+    row_count: 34937
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lineaments-2027-01/cleaned-lineaments.gpkg.zip
+  - name: cleaned-lineaments.parquet
+    format: GeoParquet
+    size: 7.0 MB
+    storage: release
+    description: Lineaments
+    size_bytes: 7319500
+    sha256: 28ed841add97418f3a6f4cdfac210729f077d7966bd5a7d32c1a2ee1767be36e
+    row_count: 34937
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lineaments-2027-01/cleaned-lineaments.parquet
+  - name: raw-lineaments.parquet
+    format: GeoParquet
+    size: 7.8 MB
+    storage: release
+    description: Original lineaments layer
+    size_bytes: 8156834
+    sha256: e5ff280228b243aa4949d65b3c34b016a2fca3d63437cc1bdc6da7081fa04138
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/geomorphology/NGDR_Lineament_250k.parquet
+    row_count: 35330
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lineaments-2027-01/raw-lineaments.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-lineaments-2027-01
