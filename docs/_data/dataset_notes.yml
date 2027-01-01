@@ -443,3 +443,19 @@ env-cartodem-index:
   related:
   - env-dem
   - env-district-terrain
+env-lineaments:
+  aliases:
+  - NGDR
+  - geology
+  - lineament
+  - faults
+  - fractures
+  advice: Use family to separate structural and geomorphic features. The scale supports regional comparisons only.
+  picks:
+  - - cleaned-lineaments.gpkg.zip
+    - Lineaments
+  - - cleaned-lineaments-records.csv
+    - Record index
+  related:
+  - env-mineral-sites
+  - env-seismic-zones
