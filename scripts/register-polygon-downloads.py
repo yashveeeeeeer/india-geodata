@@ -58,7 +58,7 @@ def main():
         "title": "Healthcare facility points (NIC)", "version": "Existing edition; date undocumented", "snapshot_date": None,
         "coverage_note": "NIC facility point locations.", "source_url": "https://healthgis.in/",
         "credit": "NIC HealthGIS / National Health Mission", "license": "India-OGL",
-        "license_url": "https://data.gov.in/government-open-data-license-india", "feature_count": len(nic["features"]),
+        "license_url": "https://www.data.gov.in/Godl", "feature_count": len(nic["features"]),
         "downloads": [{"format": "GeoJSON", "filename": "INDIA_HEALTH_FACILITIES_NIC.geojson",
             "url": origin + "/releases/download/healthcare/facilities/INDIA_HEALTH_FACILITIES_NIC.geojson",
             "bytes": args.nic_file.stat().st_size, "sha256": digest(args.nic_file)}]})
