@@ -301,3 +301,19 @@ infrastructure-service-centres:
   related:
   - indian_communications
   - economy-digital-banking
+energy-fuel-plants:
+  aliases:
+  - biofuel
+  - distilleries
+  - oil refinery
+  - ethanol
+  - VEDAS
+  advice: Use location_row to group entries at the same named site. The directory cannot establish present capacity or operating status.
+  picks:
+  - - cleaned-ethanol.gpkg.zip
+    - Ethanol plants
+  - - cleaned-refineries.gpkg.zip
+    - Refineries
+  related:
+  - energy-power-plants
+  - energy-wri-plants

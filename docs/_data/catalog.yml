@@ -19243,3 +19243,123 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-service-centres-2027-01/raw-sources.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-service-centres-2027-01
+- name: energy-fuel-plants
+  title: Ethanol Plants and Oil Refineries
+  description: Locations of 304 ethanol plants and 22 oil refinery sites in the VEDAS
+    energy directory.
+  category: energy
+  level: plant location
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-fuel-plants-2027-01
+  url: data/energy/fuel-plants
+  sources:
+  - name: Ethanol Plants and Oil Refineries source files
+    url: https://github.com/ramSeraph/indian_power_infra/releases/tag/power-sources
+    authority: VEDAS, Space Applications Centre, ISRO via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: VEDAS, Space Applications Centre, ISRO via Indian Open Maps. Credit
+    to the DataMeet community. Boundary checks use LGD and Survey of India. Original
+    source terms apply.
+  coverage:
+    spatial: India. Ethanol plants in 126 districts and refineries in 20
+    temporal: Directory archived in March 2026. Observation dates are unknown
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-ethanol-index.csv
+    format: CSV
+    size: 34 KB
+    storage: release
+    description: Ethanol index
+    size_bytes: 35019
+    sha256: 94215942fc065a5fd776daf115a4df1388cfd6beec9d796bb190e151319aef2f
+    row_count: 320
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fuel-plants-2027-01/cleaned-ethanol-index.csv
+  - name: cleaned-ethanol.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 26 KB
+    storage: release
+    description: Ethanol
+    size_bytes: 26390
+    sha256: e7514bbcea703b76abe6843c910716f31f5d56fcfe46d3c48ba8e2d8e2adf49c
+    row_count: 304
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fuel-plants-2027-01/cleaned-ethanol.gpkg.zip
+  - name: cleaned-ethanol.parquet
+    format: GeoParquet
+    size: 27 KB
+    storage: release
+    description: Ethanol
+    size_bytes: 27197
+    sha256: dfe337cf9259fc14b9226d397400eefb52dca114978d40d82f78819515004d5f
+    row_count: 304
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fuel-plants-2027-01/cleaned-ethanol.parquet
+  - name: cleaned-refineries-index.csv
+    format: CSV
+    size: 3 KB
+    storage: release
+    description: Refineries index
+    size_bytes: 2991
+    sha256: 80bbc19caa3eb51ee0d7b989986456c7801c73bd2ee885ebc84db016f81b7f8c
+    row_count: 23
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fuel-plants-2027-01/cleaned-refineries-index.csv
+  - name: cleaned-refineries.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 6 KB
+    storage: release
+    description: Refineries
+    size_bytes: 5750
+    sha256: d31665ff3f7daceead1c8d4af47ef1ce4cdc1dd535994a1729c17c114a77be47
+    row_count: 22
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fuel-plants-2027-01/cleaned-refineries.gpkg.zip
+  - name: cleaned-refineries.parquet
+    format: GeoParquet
+    size: 14 KB
+    storage: release
+    description: Refineries
+    size_bytes: 14395
+    sha256: 880e7db24d89a35067b3402cf180d65846394d30efb2ab2cc84391ea15cc3930
+    row_count: 22
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fuel-plants-2027-01/cleaned-refineries.parquet
+  - name: raw-ethanol.parquet
+    format: GeoParquet
+    size: 27 KB
+    storage: release
+    description: Original ethanol layer
+    size_bytes: 27964
+    sha256: 6cc0f04da5b92b74df609d17a4657080a06ddeccbd4d97774efd0c08c20d0d25
+    source_url: https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Ethanol_Plants.parquet
+    row_count: 320
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fuel-plants-2027-01/raw-ethanol.parquet
+  - name: raw-refineries.parquet
+    format: GeoParquet
+    size: 4 KB
+    storage: release
+    description: Original refineries layer
+    size_bytes: 4036
+    sha256: 8358d1969a7637801665e616636ba41dd75349ceebab2fa931236b69994ba6f8
+    source_url: https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Oil_Refineries.parquet
+    row_count: 23
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fuel-plants-2027-01/raw-refineries.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-fuel-plants-2027-01
