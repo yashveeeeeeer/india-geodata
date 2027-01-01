@@ -189,3 +189,18 @@ energy-solar-footprints:
   related:
   - energy-wri-plants
   - energy-power-grid
+reference-cors:
+  aliases:
+  - CORS
+  - GNSS
+  - GPS
+  - continuously operating reference stations
+  advice: Use the station ID to join files. Two different stations are named Mandal.
+  picks:
+  - - cleaned-cors.gpkg.zip
+    - Map
+  - - cleaned-cors-index.csv
+    - Record index
+  related:
+  - soi-reference
+  - admin-districts

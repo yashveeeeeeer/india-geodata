@@ -1,0 +1,146 @@
+{
+  "name": "reference-cors",
+  "category": "reference",
+  "title": "Survey of India GNSS Reference Stations",
+  "level": "station",
+  "description": "Locations of 1,030 satellite positioning reference stations. The directory lists 1,035 station IDs.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Directory snapshot archived in March 2026. Survey dates are unavailable"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Survey of India via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Survey Of India Continuously Operating Reference Stations",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/misc",
+      "authority": "Survey of India via Indian Open Maps"
+    },
+    {
+      "name": "CORS station map",
+      "url": "https://corswebmap.surveyofindia.gov.in/",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-cors-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-cors-index.csv",
+      "format": "CSV",
+      "size_bytes": 106641,
+      "size": "104 KB",
+      "description": "Cors index",
+      "storage": "release",
+      "release_tag": "india-cors-2027-01",
+      "sha256": "6e10bea1f5242a76cd6b78f091c63beb49ea8bf9bcb009e34c57177aea3ffed9",
+      "derived": true,
+      "row_count": 1035
+    },
+    {
+      "filename": "cleaned-cors.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 73140,
+      "size": "71 KB",
+      "description": "Cors",
+      "storage": "release",
+      "release_tag": "india-cors-2027-01",
+      "sha256": "731ee581fcecc16853db832da71b2c7ae85676f79fcc90e25c359108c3e2f7e9",
+      "derived": true,
+      "row_count": 1030
+    },
+    {
+      "filename": "cleaned-cors.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 51130,
+      "size": "50 KB",
+      "description": "Cors",
+      "storage": "release",
+      "release_tag": "india-cors-2027-01",
+      "sha256": "3d5d01e43cc3da04055ef848d4661a5153b6eba57f5cbdd1eab0d2b0085d552c",
+      "derived": true,
+      "row_count": 1030
+    },
+    {
+      "filename": "raw-cors.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 81289,
+      "size": "79 KB",
+      "description": "Original cors layer",
+      "storage": "publisher",
+      "sha256": "5298b2a3c5a2798f390e544acc85c5bd196fbe392055214d7e6c0d4ca187c1b1",
+      "derived": false,
+      "row_count": 1035,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/misc/SOI_CORS_locations.parquet"
+    },
+    {
+      "filename": "raw-sources.csv",
+      "format": "CSV",
+      "size_bytes": 277,
+      "size": "277 bytes",
+      "description": "Original file URLs, sizes and checksums",
+      "storage": "release",
+      "release_tag": "india-cors-2027-01",
+      "sha256": "8d4d05ed8414a7e5a1a489ad19c8e044f730fddebff94465eab7326daa4b4c83",
+      "derived": false,
+      "row_count": 1
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-cors.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/misc/SOI_CORS_locations.parquet",
+      "size_bytes": 81289,
+      "sha256": "5298b2a3c5a2798f390e544acc85c5bd196fbe392055214d7e6c0d4ca187c1b1",
+      "retrieved_at": "2027-01-01T22:56:07.450453+00:00",
+      "row_count": 1035
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/cors.py",
+  "join_guidance": "The map uses the state and district containing the station. The index keeps the directory label in source_state. Coordinates describe station locations and have no survey epoch or height. Use Survey of India for positioning services and operational status.",
+  "limitations": [
+    "The district and state boundaries place Kavaratti in Lakshadweep, Puducherry in Puducherry and Ranikor in Meghalaya. The directory lists Kerala, Tamil Nadu and Arunachal Pradesh respectively. Four other stations lack a unique district match and one falls outside the reference outline. All five remain in the index without coordinates."
+  ],
+  "row_unit": "One continuously operating reference station (CORS) per station ID."
+}
