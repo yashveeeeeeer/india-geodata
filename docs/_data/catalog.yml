@@ -20094,3 +20094,78 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coalfields-2027-01/raw-coal-blocks.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-coalfields-2027-01
+- name: urban-delhi-land-use
+  title: Delhi Land Use Plan Archive
+  description: The archived Delhi Development Authority map contains 10 land use classes.
+    The checked layer includes 4,638 polygons.
+  category: urban
+  level: plan polygon
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-delhi-land-use-2027-01
+  url: data/urban/delhi-land-use
+  sources:
+  - name: DDA Delhi Land Use Plan
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/urban-land-use
+    authority: Delhi Development Authority via Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Delhi Development Authority via Indian Open Maps. Credit to the DataMeet
+    community. Boundary checks use Survey of India. Original source terms apply.
+  coverage:
+    spatial: Delhi
+    temporal: MPD41 layer archived in October 2026. Plan status is unverified
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-delhi-land-use-records.csv
+    format: CSV
+    size: 336 KB
+    storage: release
+    description: Delhi land use records
+    size_bytes: 343651
+    sha256: a66a610787ef4394bdfe83d465afa40a5be78d8cf72ee04256b9788b48c00433
+    row_count: 4722
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-delhi-land-use-2027-01/cleaned-delhi-land-use-records.csv
+  - name: cleaned-delhi-land-use.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 2.6 MB
+    storage: release
+    description: Delhi land use
+    size_bytes: 2729950
+    sha256: 59e2a206c196e16e785d946289dab003c15fff66ddf26d34cae84d11bade0152
+    row_count: 4638
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-delhi-land-use-2027-01/cleaned-delhi-land-use.gpkg.zip
+  - name: cleaned-delhi-land-use.parquet
+    format: GeoParquet
+    size: 2.7 MB
+    storage: release
+    description: Delhi land use
+    size_bytes: 2851493
+    sha256: ca3455e66aeebb08e207018e4ac4dc5daf0099b268d92b78d8d70419e8f1aafa
+    row_count: 4638
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-delhi-land-use-2027-01/cleaned-delhi-land-use.parquet
+  - name: raw-delhi-land-use.parquet
+    format: GeoParquet
+    size: 2.1 MB
+    storage: release
+    description: Original delhi land use layer
+    size_bytes: 2154019
+    sha256: 3df73e3809c7a6df19ba7a99c5db2607cddf7b1657489e3ca75ea04c8c117a78
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/DDA_Delhi_Master_Plan.parquet
+    row_count: 4722
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-delhi-land-use-2027-01/raw-delhi-land-use.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-delhi-land-use-2027-01

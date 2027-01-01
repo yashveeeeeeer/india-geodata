@@ -1,0 +1,119 @@
+{
+  "name": "urban-delhi-land-use",
+  "category": "urban",
+  "title": "Delhi Land Use Plan Archive",
+  "level": "plan polygon",
+  "description": "The archived Delhi Development Authority map contains 10 land use classes. The checked layer includes 4,638 polygons.",
+  "coverage": {
+    "spatial": "Delhi",
+    "temporal": "MPD41 layer archived in October 2026. Plan status is unverified"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Delhi Development Authority via Indian Open Maps. Credit to the DataMeet community. Boundary checks use Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "DDA Delhi Land Use Plan",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/urban-land-use",
+      "authority": "Delhi Development Authority via Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-delhi-land-use-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-delhi-land-use-records.csv",
+      "format": "CSV",
+      "size_bytes": 343651,
+      "size": "336 KB",
+      "description": "Delhi land use records",
+      "storage": "release",
+      "release_tag": "india-delhi-land-use-2027-01",
+      "sha256": "a66a610787ef4394bdfe83d465afa40a5be78d8cf72ee04256b9788b48c00433",
+      "derived": true,
+      "row_count": 4722
+    },
+    {
+      "filename": "cleaned-delhi-land-use.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 2729950,
+      "size": "2.6 MB",
+      "description": "Delhi land use",
+      "storage": "release",
+      "release_tag": "india-delhi-land-use-2027-01",
+      "sha256": "59e2a206c196e16e785d946289dab003c15fff66ddf26d34cae84d11bade0152",
+      "derived": true,
+      "row_count": 4638
+    },
+    {
+      "filename": "cleaned-delhi-land-use.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 2851493,
+      "size": "2.7 MB",
+      "description": "Delhi land use",
+      "storage": "release",
+      "release_tag": "india-delhi-land-use-2027-01",
+      "sha256": "ca3455e66aeebb08e207018e4ac4dc5daf0099b268d92b78d8d70419e8f1aafa",
+      "derived": true,
+      "row_count": 4638
+    },
+    {
+      "filename": "raw-delhi-land-use.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 2154019,
+      "size": "2.1 MB",
+      "description": "Original delhi land use layer",
+      "storage": "release",
+      "release_tag": "india-delhi-land-use-2027-01",
+      "sha256": "3df73e3809c7a6df19ba7a99c5db2607cddf7b1657489e3ca75ea04c8c117a78",
+      "derived": false,
+      "row_count": 4722,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/DDA_Delhi_Master_Plan.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-delhi-land-use.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/DDA_Delhi_Master_Plan.parquet",
+      "size_bytes": 2154019,
+      "sha256": "3df73e3809c7a6df19ba7a99c5db2607cddf7b1657489e3ca75ea04c8c117a78",
+      "retrieved_at": "2027-01-01T22:56:42.880954+00:00",
+      "row_count": 4722
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/delhi_land_use.py",
+  "join_guidance": "The land_use field comes from luse2041 in the MPD41_LANDUSE layer. Join plan_id to the original fid. Areas in square metres use EPSG:6933. The index keeps the source issue and the reason for any exclusion. The archive cannot establish which proposals took effect.",
+  "limitations": [
+    "Eight self-intersections were repaired. Each area changed by less than 0.0001%. The map excludes 66 features flagged by the source, 16 with an interior point outside the Delhi reference boundary and two with conflicting uses over the same 226 square metres."
+  ],
+  "row_unit": "One land use feature per plan_id. The index includes all 4,722 source features."
+}

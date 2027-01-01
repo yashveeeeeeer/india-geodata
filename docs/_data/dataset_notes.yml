@@ -413,3 +413,18 @@ energy-coalfields:
   related:
   - env-ugi-mining-leases-blocks
   - reference-map-sheets
+urban-delhi-land-use:
+  aliases:
+  - DDA
+  - MPD41
+  - Delhi master plan
+  - land use
+  advice: Use this edition for historical comparison. Confirm current zoning and permissions with the Delhi Development Authority.
+  picks:
+  - - cleaned-delhi-land-use.gpkg.zip
+    - Plan polygons
+  - - cleaned-delhi-land-use-records.csv
+    - Record index
+  related:
+  - urban-localities
+  - urban-built-up-surface
