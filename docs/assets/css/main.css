@@ -184,6 +184,7 @@ main { flex: 1; }
 .catalog-controls .category-select { min-width: 0; margin-bottom: 0; }
 .catalog-controls .category-select:only-child { grid-column: 1 / -1; }
 .catalog-section [hidden] { display: none; }
+@media (scripting: none) { #searchLabel { display: none; } }
 .catalog-shortcuts { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 12px 0 20px; font-size: 14px; }
 .catalog-shortcuts a, .catalog-guide { text-decoration: underline; text-underline-offset: 3px; }
 .catalog-guide { grid-column: 1 / -1; font-size: 14px; padding-top: 6px; }
@@ -218,6 +219,7 @@ main { flex: 1; }
 .category-heading h2 { display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: 20px; font-weight: 600; line-height: 1.4; }
 .category-heading svg { flex-shrink: 0; color: var(--color-primary); transition: transform 220ms ease; }
 .category-group[open] > .category-heading svg { transform: rotate(180deg); }
+.category-jump > .category-heading svg { transition: none; }
 .category-heading:hover { color: var(--color-primary); }
 .category-content { min-height: 0; overflow: hidden; }
 .category-content :focus-visible { outline-offset: -2px; }
@@ -226,10 +228,17 @@ main { flex: 1; }
   .category-group::details-content { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 220ms ease, content-visibility 220ms allow-discrete; }
   .category-group[open]::details-content { grid-template-rows: 1fr; }
   .category-group.category-jump::details-content { transition: none; }
+  .searching .category-group.category-jump::details-content { display: block; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .category-heading svg, .category-group::details-content { transition: none; }
+}
+
+/* Skip distant results during broad searches. Direct links use normal layout. */
+.searching .category-content {
+  content-visibility: auto;
+  contain-intrinsic-block-size: auto 900px;
 }
 
 /* --- Dataset Cards --- */

@@ -40,11 +40,27 @@ def check(site, browser, width, captures):
     for query, target in [("mandal", "admin-subdistricts"), ("pin code", "postal-pincodes"),
                           ("district shapefile", "admin-districts")]:
         search.fill(query)
-        assert page.locator("#" + target).is_visible(), query
+        page.locator("#" + target).wait_for(state="visible")
     search.fill("doesnotmatchanydataset")
+    page.get_by_text("No matching datasets.", exact=False).wait_for()
     assert page.locator(".dataset-card:visible").count() == 0
     search.press("Escape")
     assert page.locator(".category-group[open]").count() == 0
+    page.select_option("#categorySelect", "administrative")
+    page.locator("#administrative[open]").wait_for()
+    search.fill("pin code")
+    page.locator("#postal-pincodes").wait_for(state="visible")
+    search.press("Escape")
+    assert page.locator(".category-group[open]").evaluate_all("els => els.map(e => e.id)") == ["administrative"]
+    page.evaluate("""() => {
+      catalogSearch.value = 'no-such-dataset';
+      catalogSearch.dispatchEvent(new Event('input'));
+      categorySelect.value = 'electoral';
+      categorySelect.dispatchEvent(new Event('change'));
+    }""")
+    page.wait_for_function("document.activeElement === document.querySelector('#electoral summary')")
+    page.evaluate("() => new Promise(done => requestAnimationFrame(() => setTimeout(done, 0)))")
+    assert search.input_value() == "" and not page.locator("#searchStatus").is_visible()
     page.select_option("#categorySelect", "administrative")
     page.locator("#admin-districts .expand-card-btn").first.click()
     inspect("card")
