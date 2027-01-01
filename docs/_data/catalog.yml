@@ -18611,3 +18611,174 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-school-programmes-2027-01/raw-tribal-welfare.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-school-programmes-2027-01
+- name: economy-textiles
+  title: Textile Parks, Cotton Markets and Ginning Factories
+  description: Locations of 73 textile parks, 535 cotton markets and 2,096 ginning
+    and pressing factories. Each list includes a separate record index.
+  category: economy
+  level: site
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-textiles-2027-01
+  url: data/economy/textiles
+  sources:
+  - name: Textile Parks, Cotton Markets and Ginning Factories source files
+    url: https://github.com/ramSeraph/indian_industries/releases/tag/textiles
+    authority: Ministry of Textiles through PM GatiShakti via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Ministry of Textiles through PM GatiShakti via Indian Open Maps.
+    Credit to the DataMeet community. Boundary checks use LGD and Survey of India.
+    Original source terms apply.
+  coverage:
+    spatial: Selected sites in India
+    temporal: Files archived in March 2026. Facility dates are unverified
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-cotton-factories-index.csv
+    format: CSV
+    size: 243 KB
+    storage: release
+    description: Cotton factories index
+    size_bytes: 248827
+    sha256: 2151c69700071bb810e1b0ad39b26db01767dee27309c72cc6caa9ab3c5e0c66
+    row_count: 2466
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-textiles-2027-01/cleaned-cotton-factories-index.csv
+  - name: cleaned-cotton-factories.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 132 KB
+    storage: release
+    description: Cotton factories
+    size_bytes: 134937
+    sha256: b7c1dc3ccfde3b3603666f26662814364988970637645627d894993a91786def
+    row_count: 2096
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-textiles-2027-01/cleaned-cotton-factories.gpkg.zip
+  - name: cleaned-cotton-factories.parquet
+    format: GeoParquet
+    size: 86 KB
+    storage: release
+    description: Cotton factories
+    size_bytes: 88429
+    sha256: 18133e8628e11580c38a0e23f63fe72371902693eb12d55c29d97bfde1f0ec68
+    row_count: 2096
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-textiles-2027-01/cleaned-cotton-factories.parquet
+  - name: cleaned-cotton-markets-index.csv
+    format: CSV
+    size: 55 KB
+    storage: release
+    description: Cotton markets index
+    size_bytes: 56226
+    sha256: 05b77295693dac1f29f69f9c1ea26faf026937851d55860b079c03f389582b15
+    row_count: 692
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-textiles-2027-01/cleaned-cotton-markets-index.csv
+  - name: cleaned-cotton-markets.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 39 KB
+    storage: release
+    description: Cotton markets
+    size_bytes: 39730
+    sha256: 2555baaa85ed87d31e6cbc2909fc68f37792393044aee66da95619d4d686db68
+    row_count: 535
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-textiles-2027-01/cleaned-cotton-markets.gpkg.zip
+  - name: cleaned-cotton-markets.parquet
+    format: GeoParquet
+    size: 32 KB
+    storage: release
+    description: Cotton markets
+    size_bytes: 32362
+    sha256: 33ac9523f4978c0757fccc3678c06ee08efceac2e987d9362f54618788b66007
+    row_count: 535
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-textiles-2027-01/cleaned-cotton-markets.parquet
+  - name: cleaned-textile-parks-index.csv
+    format: CSV
+    size: 11 KB
+    storage: release
+    description: Textile parks index
+    size_bytes: 10758
+    sha256: 051d8f7a1dd18f3f9b0e968569f3835b35e3146316a0eb7e293c559dfa997d57
+    row_count: 76
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-textiles-2027-01/cleaned-textile-parks-index.csv
+  - name: cleaned-textile-parks.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 10 KB
+    storage: release
+    description: Textile parks
+    size_bytes: 9739
+    sha256: 5be0c2312ca8d7cc6c66b3e93629ea940583088399fa294dfbdc6239d5b1781f
+    row_count: 73
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-textiles-2027-01/cleaned-textile-parks.gpkg.zip
+  - name: cleaned-textile-parks.parquet
+    format: GeoParquet
+    size: 17 KB
+    storage: release
+    description: Textile parks
+    size_bytes: 17192
+    sha256: c5e2c8cf7577200c9595cca66f53aed0d1bb79a6bba38a9fc94eacfe47aadb3a
+    row_count: 73
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-textiles-2027-01/cleaned-textile-parks.parquet
+  - name: raw-cotton-factories.parquet
+    format: GeoParquet
+    size: 287 KB
+    storage: publisher
+    description: Original cotton factories layer
+    size_bytes: 294169
+    sha256: 32cbd10c2a0f8e2406c4474b171ec787fe3d19455f7a1ce8d539e667bf0c1853
+    source_url: https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_Ginning_and_Pressing_Factories.parquet
+    row_count: 2466
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_Ginning_and_Pressing_Factories.parquet
+  - name: raw-cotton-markets.parquet
+    format: GeoParquet
+    size: 102 KB
+    storage: publisher
+    description: Original cotton markets layer
+    size_bytes: 104081
+    sha256: 8021ce622558fedecebaa591cdfc1c17cd7ddaff29879ca42295a3b752c9504c
+    source_url: https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_CCI_APMCs.parquet
+    row_count: 692
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_CCI_APMCs.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 796 bytes
+    storage: release
+    description: Original file URLs, sizes and checksums
+    size_bytes: 796
+    sha256: 6b2b6a236cc66ba2ecf1c9703f3d8aba5066b6b0c50aab3fe6ec1c38879d4aa6
+    row_count: 3
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-textiles-2027-01/raw-sources.csv
+  - name: raw-textile-parks.parquet
+    format: GeoParquet
+    size: 45 KB
+    storage: publisher
+    description: Original textile parks layer
+    size_bytes: 45935
+    sha256: 90d58049e5420d6b651b88ead3b7d32ff71516c4011e9919f15ff8f8c10c09f8
+    source_url: https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_Textile_Parks.parquet
+    row_count: 76
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_Textile_Parks.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-textiles-2027-01

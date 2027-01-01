@@ -1,0 +1,253 @@
+{
+  "name": "economy-textiles",
+  "category": "economy",
+  "title": "Textile Parks, Cotton Markets and Ginning Factories",
+  "level": "site",
+  "description": "Locations of 73 textile parks, 535 cotton markets and 2,096 ginning and pressing factories. Each list includes a separate record index.",
+  "coverage": {
+    "spatial": "Selected sites in India",
+    "temporal": "Files archived in March 2026. Facility dates are unverified"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Ministry of Textiles through PM GatiShakti via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Textile Parks, Cotton Markets and Ginning Factories source files",
+      "url": "https://github.com/ramSeraph/indian_industries/releases/tag/textiles",
+      "authority": "Ministry of Textiles through PM GatiShakti via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-textiles-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-cotton-factories-index.csv",
+      "format": "CSV",
+      "size_bytes": 248827,
+      "size": "243 KB",
+      "description": "Cotton factories index",
+      "storage": "release",
+      "release_tag": "india-textiles-2027-01",
+      "sha256": "2151c69700071bb810e1b0ad39b26db01767dee27309c72cc6caa9ab3c5e0c66",
+      "derived": true,
+      "row_count": 2466
+    },
+    {
+      "filename": "cleaned-cotton-factories.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 134937,
+      "size": "132 KB",
+      "description": "Cotton factories",
+      "storage": "release",
+      "release_tag": "india-textiles-2027-01",
+      "sha256": "b7c1dc3ccfde3b3603666f26662814364988970637645627d894993a91786def",
+      "derived": true,
+      "row_count": 2096
+    },
+    {
+      "filename": "cleaned-cotton-factories.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 88429,
+      "size": "86 KB",
+      "description": "Cotton factories",
+      "storage": "release",
+      "release_tag": "india-textiles-2027-01",
+      "sha256": "18133e8628e11580c38a0e23f63fe72371902693eb12d55c29d97bfde1f0ec68",
+      "derived": true,
+      "row_count": 2096
+    },
+    {
+      "filename": "cleaned-cotton-markets-index.csv",
+      "format": "CSV",
+      "size_bytes": 56226,
+      "size": "55 KB",
+      "description": "Cotton markets index",
+      "storage": "release",
+      "release_tag": "india-textiles-2027-01",
+      "sha256": "05b77295693dac1f29f69f9c1ea26faf026937851d55860b079c03f389582b15",
+      "derived": true,
+      "row_count": 692
+    },
+    {
+      "filename": "cleaned-cotton-markets.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 39730,
+      "size": "39 KB",
+      "description": "Cotton markets",
+      "storage": "release",
+      "release_tag": "india-textiles-2027-01",
+      "sha256": "2555baaa85ed87d31e6cbc2909fc68f37792393044aee66da95619d4d686db68",
+      "derived": true,
+      "row_count": 535
+    },
+    {
+      "filename": "cleaned-cotton-markets.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 32362,
+      "size": "32 KB",
+      "description": "Cotton markets",
+      "storage": "release",
+      "release_tag": "india-textiles-2027-01",
+      "sha256": "33ac9523f4978c0757fccc3678c06ee08efceac2e987d9362f54618788b66007",
+      "derived": true,
+      "row_count": 535
+    },
+    {
+      "filename": "cleaned-textile-parks-index.csv",
+      "format": "CSV",
+      "size_bytes": 10758,
+      "size": "11 KB",
+      "description": "Textile parks index",
+      "storage": "release",
+      "release_tag": "india-textiles-2027-01",
+      "sha256": "051d8f7a1dd18f3f9b0e968569f3835b35e3146316a0eb7e293c559dfa997d57",
+      "derived": true,
+      "row_count": 76
+    },
+    {
+      "filename": "cleaned-textile-parks.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 9739,
+      "size": "10 KB",
+      "description": "Textile parks",
+      "storage": "release",
+      "release_tag": "india-textiles-2027-01",
+      "sha256": "5be0c2312ca8d7cc6c66b3e93629ea940583088399fa294dfbdc6239d5b1781f",
+      "derived": true,
+      "row_count": 73
+    },
+    {
+      "filename": "cleaned-textile-parks.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 17192,
+      "size": "17 KB",
+      "description": "Textile parks",
+      "storage": "release",
+      "release_tag": "india-textiles-2027-01",
+      "sha256": "c5e2c8cf7577200c9595cca66f53aed0d1bb79a6bba38a9fc94eacfe47aadb3a",
+      "derived": true,
+      "row_count": 73
+    },
+    {
+      "filename": "raw-cotton-factories.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 294169,
+      "size": "287 KB",
+      "description": "Original cotton factories layer",
+      "storage": "publisher",
+      "sha256": "32cbd10c2a0f8e2406c4474b171ec787fe3d19455f7a1ce8d539e667bf0c1853",
+      "derived": false,
+      "row_count": 2466,
+      "source_url": "https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_Ginning_and_Pressing_Factories.parquet"
+    },
+    {
+      "filename": "raw-cotton-markets.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 104081,
+      "size": "102 KB",
+      "description": "Original cotton markets layer",
+      "storage": "publisher",
+      "sha256": "8021ce622558fedecebaa591cdfc1c17cd7ddaff29879ca42295a3b752c9504c",
+      "derived": false,
+      "row_count": 692,
+      "source_url": "https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_CCI_APMCs.parquet"
+    },
+    {
+      "filename": "raw-sources.csv",
+      "format": "CSV",
+      "size_bytes": 796,
+      "size": "796 bytes",
+      "description": "Original file URLs, sizes and checksums",
+      "storage": "release",
+      "release_tag": "india-textiles-2027-01",
+      "sha256": "6b2b6a236cc66ba2ecf1c9703f3d8aba5066b6b0c50aab3fe6ec1c38879d4aa6",
+      "derived": false,
+      "row_count": 3
+    },
+    {
+      "filename": "raw-textile-parks.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 45935,
+      "size": "45 KB",
+      "description": "Original textile parks layer",
+      "storage": "publisher",
+      "sha256": "90d58049e5420d6b651b88ead3b7d32ff71516c4011e9919f15ff8f8c10c09f8",
+      "derived": false,
+      "row_count": 76,
+      "source_url": "https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_Textile_Parks.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-textile-parks.parquet",
+      "url": "https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_Textile_Parks.parquet",
+      "size_bytes": 45935,
+      "sha256": "90d58049e5420d6b651b88ead3b7d32ff71516c4011e9919f15ff8f8c10c09f8",
+      "retrieved_at": "2027-01-01T22:56:19.244973+00:00",
+      "row_count": 76
+    },
+    {
+      "filename": "raw-cotton-markets.parquet",
+      "url": "https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_CCI_APMCs.parquet",
+      "size_bytes": 104081,
+      "sha256": "8021ce622558fedecebaa591cdfc1c17cd7ddaff29879ca42295a3b752c9504c",
+      "retrieved_at": "2027-01-01T22:56:19.866525+00:00",
+      "row_count": 692
+    },
+    {
+      "filename": "raw-cotton-factories.parquet",
+      "url": "https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_Ginning_and_Pressing_Factories.parquet",
+      "size_bytes": 294169,
+      "sha256": "32cbd10c2a0f8e2406c4474b171ec787fe3d19455f7a1ce8d539e667bf0c1853",
+      "retrieved_at": "2027-01-01T22:56:20.085275+00:00",
+      "row_count": 2466
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/textiles.py",
+  "join_guidance": "Join source_row within a list. The first source row is 1. The district fields describe the point and may differ from older directory labels. A site in two lists may serve more than one purpose. Market arrivals and factory capacities lack confirmed units and are omitted.",
+  "limitations": [
+    "Three park locations disagree with their reported states. One factory record repeats in full. The maps exclude 157 market records and 365 factory records at shared coordinates. Four more factory points fail the outline or district check. The indexes retain these rows without mapped coordinates."
+  ],
+  "row_unit": "One entry per source row in each index. Maps contain distinct checked points within each list."
+}
