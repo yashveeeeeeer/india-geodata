@@ -39,6 +39,7 @@ import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from aq_national import write_national, write_series_index, write_summary                 # noqa: E402
+from aq_station_metadata import station_lookup
 from aqi_scale import check_covered, to_concentration   # noqa: E402
 
 POLLUTANTS = ["PM2.5", "PM10", "NO2", "CO", "OZONE", "NH3"]
@@ -53,36 +54,14 @@ def without_agency(v):
     return norm(str(v or "").rsplit(" - ", 1)[0])
 
 
-def station_lookup(stations):
-    """The archive names monitors; our files key them by id. The two sources
-    disagree about the operator suffix, so fall back to the name without it."""
-    exact, loose, clash = {}, {}, set()
-    for st in stations:
-        name = st.get("name")
-        if not name:
-            continue
-        exact[norm(name)] = st["id"]
-        b = without_agency(name)
-        if b in loose and loose[b] != st["id"]:
-            clash.add(b)
-        loose[b] = st["id"]
-    for b in clash:
-        loose.pop(b, None)
-    return exact, loose
-
-
 def read_archive(archive_dir):
     files = sorted(glob.glob(os.path.join(archive_dir, "aq-*.parquet")))
     if not files:
-        return None
-    frames = []
-    for f in files:
-        try:
-            frames.append(pd.read_parquet(f))
-        except Exception as e:
-            print(f"  ! skipping {os.path.basename(f)}: {e}")
-    if not frames:
-        return None
+        raise ValueError("No archive files found")
+    # Never publish a partial rebuild after a failed read.
+    frames = [pd.read_parquet(f) for f in files]
+    if any(frame.empty for frame in frames):
+        raise ValueError("Empty archive file")
     df = pd.concat(frames, ignore_index=True)
     print(f"  {len(files)} archive day(s), {len(df)} rows")
     return df
@@ -90,32 +69,50 @@ def read_archive(archive_dir):
 
 def station_daily(df, stations):
     """One mean per monitor, pollutant and day."""
-    exact, loose = station_lookup(stations)
+    exact, loose, ambiguous = station_lookup(stations)
 
     def to_id(name):
         return exact.get(norm(name)) or loose.get(without_agency(name))
 
     df = df.copy()
-    df["station_id"] = df["station"].map(to_id)
-    df["pollutant_id"] = df["pollutant_id"].str.upper().replace({"OZONE": "OZONE"})
+    names = df["station"].dropna().unique()
+    df["station_id"] = df["station"].map({name: to_id(name) for name in names})
+    if "site_id" in df:
+        supplied = df["site_id"].notna()
+        known = df["site_id"].isin({s["id"] for s in stations})
+        df["station_id"] = df["station_id"].where(~supplied, df["site_id"].where(known))
+    df["pollutant_id"] = df["pollutant_id"].str.upper()
     df = df[df["pollutant_id"].isin(POLLUTANTS)]
-    df = df.dropna(subset=["station_id", "avg_value", "collected_at"])
+    df = df.dropna(subset=["avg_value", "collected_at"])
+    df["day"] = pd.to_datetime(df["collected_at"]).dt.strftime("%Y-%m-%d")
+    # Older builds retained the last ID for a repeated name. Remove those
+    # cells only for keys supported by the archive, including on replay.
+    withheld = defaultdict(set)
+    unknown = df[df["station_id"].isna()]
+    legacy = unknown if "site_id" not in unknown else unknown[unknown["site_id"].isna()]
+    labels = legacy[["station", "pollutant_id", "day"]].drop_duplicates()
+    for name, p, day in labels.itertuples(index=False, name=None):
+        ids = ambiguous.get(norm(name))
+        if ids:
+            withheld[p, day].update(ids)
+    print(f"  {len(unknown)} unmatched or ambiguous readings excluded")
+    df = df.dropna(subset=["station_id"])
     # sub-index -> concentration, per reading, before anything is averaged
     df["avg_value"] = [to_concentration(p, v)
                        for p, v in zip(df["pollutant_id"], df["avg_value"])]
     df = df.dropna(subset=["avg_value"])
-    df["day"] = pd.to_datetime(df["collected_at"]).dt.strftime("%Y-%m-%d")
     out = (df.groupby(["pollutant_id", "day", "station_id"], observed=True)["avg_value"]
              .mean().reset_index())
     print(f"  {out['station_id'].nunique()} monitors matched, "
           f"{out['day'].nunique()} day(s), {len(out)} monitor-days")
-    return out
+    return out, withheld
 
 
-def merge_daily_matrix(path, pollutant, year, rows):
+def merge_daily_matrix(path, pollutant, year, rows, withheld):
     """rows: {day: {station_id: value}} for this pollutant and year."""
     if os.path.exists(path):
-        doc = json.load(open(path, encoding="utf-8"))
+        with open(path, encoding="utf-8") as source:
+            doc = json.load(source)
     else:
         doc = {"pollutant": pollutant, "year": year, "stations": [], "t": [], "v": []}
 
@@ -123,6 +120,9 @@ def merge_daily_matrix(path, pollutant, year, rows):
     for i, day in enumerate(doc["t"]):
         table[day] = {sid: doc["v"][i][j] for j, sid in enumerate(doc["stations"])
                       if doc["v"][i][j] is not None}
+    for day, values in table.items():
+        for sid in withheld.get((pollutant, day), ()):
+            values.pop(sid, None)
     for day, by_station in rows.items():
         table.setdefault(day, {}).update(by_station)
 
@@ -162,7 +162,11 @@ def merge_series(series_dir, name, key, rows):
         for p, days in pols.items():
             cur = doc.get(p) or {"t": [], "v": [], "n": []}
             merged = {t: (cur["v"][i], cur["n"][i]) for i, t in enumerate(cur["t"])}
-            merged.update(days)
+            for day, value in days.items():
+                if value is None:
+                    merged.pop(day, None)
+                else:
+                    merged[day] = value
             t = sorted(merged)
             dp = 2 if p == "CO" else 1
             doc[p] = {"t": t,
@@ -205,14 +209,9 @@ def main():
     city_name = {c["id"]: c for c in cities}
 
     df = read_archive(os.path.join(root, args.archive_dir))
-    if df is None:
-        print("  nothing in the archive yet")
-        return 0
-
-    sd = station_daily(df, stations)
+    sd, withheld = station_daily(df, stations)
     if sd.empty:
-        print("  no usable readings")
-        return 0
+        raise ValueError("No usable readings")
 
     # --- per-monitor matrices, the ones the map and download read ---
     by_py = defaultdict(lambda: defaultdict(dict))
@@ -220,7 +219,7 @@ def main():
         by_py[(p, day[:4])][day][sid] = round(float(v), 2 if p == "CO" else 1)
     for (p, year), rows in sorted(by_py.items()):
         path = os.path.join(daily_dir, f"{p}-{year}.json")
-        n_days, n_ids = merge_daily_matrix(path, p, year, rows)
+        n_days, n_ids = merge_daily_matrix(path, p, year, rows, withheld)
         print(f"  daily/{p}-{year}.json -> {n_days} days x {n_ids} monitors")
 
     index_path = os.path.join(daily_dir, "index.json")
@@ -254,6 +253,12 @@ def main():
         u = unit_of.get(sid) or {}
         if u.get("city"):
             per_city[(p, day, u["city"])].append(float(v))
+
+    for (p, day), ids in withheld.items():
+        for sid in ids:
+            cid = (unit_of.get(sid) or {}).get("city")
+            if cid and (p, day, cid) not in per_city:
+                city_rows[cid][p][day] = None
 
     for (p, day, cid), vals in per_city.items():
         mean = sum(vals) / len(vals)

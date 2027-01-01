@@ -21,8 +21,17 @@ test('real Delhi and Haryana downloads use the map grouping, including Aya Nagar
     assert.equal(row[3], map[id].monitors);
     assert.equal(row[4], map[id].cities);
   }
-  assert.equal(map['7'].monitors, 38);
-  assert.equal(map['6'].monitors, 30); // Chamarajanagar is assigned to Karnataka.
+  assert.equal(values.site_108, 148.3);
+  // Pusa DPCC and Sector 11 each have two registry IDs on this name-only day.
+  for (const id of ['site_107', 'site_1563', 'site_263', 'site_5342']) {
+    assert.equal(values[id] ?? null, null);
+  }
+  assert.equal(map['7'].monitors, 37);
+  assert.equal(map['6'].monitors, 29);
+  for (const id of ['7', '6']) {
+    const series = read('series/state-' + id + '/2026.json')['PM2.5'];
+    assert.equal(series.n[series.t.indexOf(day)], map[id].monitors);
+  }
 });
 
 test('Hisar and Karnataka charts and downloads use corrected membership on real dates', () => {
