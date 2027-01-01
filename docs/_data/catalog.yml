@@ -18941,3 +18941,174 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-digital-banking-2027-01/raw-digital-banking.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-digital-banking-2027-01
+- name: healthcare-health-directories
+  title: Health Facilities, Hospitals and Blood Banks
+  description: Historical maps of 134,069 health facilities, 4,501 hospital directory
+    entries and 877 blood bank records. The facility and hospital lists overlap.
+  category: healthcare
+  level: facility
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: GODL-India
+  storage: release
+  release_tag: india-health-directories-2027-01
+  url: data/healthcare/health-directories
+  sources:
+  - name: Health Facilities, Hospitals and Blood Banks source files
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/health
+    authority: National Health Portal via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: National Health Portal via data.gov.in and Indian Open Maps. Government
+    Open Data License - India. Credit to the DataMeet community. Boundary checks use
+    LGD and Survey of India.
+  coverage:
+    spatial: India. Partial coverage varies by register
+    temporal: 2025 facility and hospital files. 2015 blood bank file
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://www.data.gov.in/Godl
+  files:
+  - name: cleaned-blood-banks-index.csv
+    format: CSV
+    size: 100 KB
+    storage: release
+    description: Blood banks index
+    size_bytes: 102002
+    sha256: 7fbacb4513b64787e36004c3aea8ac70ff5ef006c795ae0c2b6a764c8b6696af
+    row_count: 897
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-health-directories-2027-01/cleaned-blood-banks-index.csv
+  - name: cleaned-blood-banks.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 65 KB
+    storage: release
+    description: Blood banks
+    size_bytes: 66557
+    sha256: 90ec6f35a09848283c891dd80c96ccfe88d1b5563b02aa7f258efb1e6299dcd5
+    row_count: 877
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-health-directories-2027-01/cleaned-blood-banks.gpkg.zip
+  - name: cleaned-blood-banks.parquet
+    format: GeoParquet
+    size: 51 KB
+    storage: release
+    description: Blood banks
+    size_bytes: 52418
+    sha256: f6c9aa84450eabdf771a61a4efd0773c8e705a16785003421297c64f76255223
+    row_count: 877
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-health-directories-2027-01/cleaned-blood-banks.parquet
+  - name: cleaned-nhp-hospitals-index.csv
+    format: CSV
+    size: 991 KB
+    storage: release
+    description: Nhp hospitals index
+    size_bytes: 1014307
+    sha256: 0742198728d35b2415f51d453b295ffbd33017a63988aa0b34152fc06e00a05c
+    row_count: 10843
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-health-directories-2027-01/cleaned-nhp-hospitals-index.csv
+  - name: cleaned-nhp-hospitals.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 280 KB
+    storage: release
+    description: Nhp hospitals
+    size_bytes: 286692
+    sha256: a0d311120e5eb7ace7aac4308b6801d72243d0b6d0634f1a73188eb7c70a933a
+    row_count: 4501
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-health-directories-2027-01/cleaned-nhp-hospitals.gpkg.zip
+  - name: cleaned-nhp-hospitals.parquet
+    format: GeoParquet
+    size: 173 KB
+    storage: release
+    description: Nhp hospitals
+    size_bytes: 177615
+    sha256: d0bd16c5101913e654e8e06e81f807182f738922c8cb0908ff92525cff712783
+    row_count: 4501
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-health-directories-2027-01/cleaned-nhp-hospitals.parquet
+  - name: cleaned-nin-facilities-index.csv
+    format: CSV
+    size: 16.8 MB
+    storage: release
+    description: Nin facilities index
+    size_bytes: 17603278
+    sha256: 7f817b5c0cc5734fd44c6d7cc3a84fbde27053adc01b9b3ca2f2c33356de3f31
+    row_count: 166462
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-health-directories-2027-01/cleaned-nin-facilities-index.csv
+  - name: cleaned-nin-facilities.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 7.2 MB
+    storage: release
+    description: Nin facilities
+    size_bytes: 7559423
+    sha256: 3d7acfd52d2908e4d8d1c3e027e2da5fd755f3d1882c3210b49054b848decda0
+    row_count: 134069
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-health-directories-2027-01/cleaned-nin-facilities.gpkg.zip
+  - name: cleaned-nin-facilities.parquet
+    format: GeoParquet
+    size: 3.9 MB
+    storage: release
+    description: Nin facilities
+    size_bytes: 4070822
+    sha256: 8f8dd356ec1125f2e4c5dc9a8ab2f0e3893f119863fb37be1efb82bf29e5e760
+    row_count: 134069
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-health-directories-2027-01/cleaned-nin-facilities.parquet
+  - name: raw-blood-banks.parquet
+    format: GeoParquet
+    size: 93 KB
+    storage: publisher
+    description: Original blood banks layer
+    size_bytes: 95314
+    sha256: d589c0f4b183ce765a1b1396c79f80366baa2a5911b86ce91173a2094c1cb9a5
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/health/Datagov_NHP_Blood_Banks_2015.parquet
+    row_count: 897
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/health/Datagov_NHP_Blood_Banks_2015.parquet
+  - name: raw-nhp-hospitals.parquet
+    format: GeoParquet
+    size: 841 KB
+    storage: publisher
+    description: Original nhp hospitals layer
+    size_bytes: 861329
+    sha256: 7356f0e2a672c726f62b552db3c362035cee47b8fae332f432b89c83258513e7
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/health/NHP_Hospital_Directory_2025.parquet
+    row_count: 10843
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/health/NHP_Hospital_Directory_2025.parquet
+  - name: raw-nin-facilities.parquet
+    format: GeoParquet
+    size: 11.5 MB
+    storage: publisher
+    description: Original nin facilities layer
+    size_bytes: 12029536
+    sha256: 6fa8bc3f711de426ab0ffc023280a1f260d54a1179f44e7612e3624b49362c70
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/health/Datagov_NIN_Health_Facilties_2025.parquet
+    row_count: 166462
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/health/Datagov_NIN_Health_Facilties_2025.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 795 bytes
+    storage: release
+    description: Original file URLs, sizes and checksums
+    size_bytes: 795
+    sha256: abd60e3907e041c035a5bae04a2d63550f297cbe9ea152eca4da82fefec93e06
+    row_count: 3
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-health-directories-2027-01/raw-sources.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-health-directories-2027-01

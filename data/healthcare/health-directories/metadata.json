@@ -1,0 +1,253 @@
+{
+  "name": "healthcare-health-directories",
+  "category": "healthcare",
+  "title": "Health Facilities, Hospitals and Blood Banks",
+  "level": "facility",
+  "description": "Historical maps of 134,069 health facilities, 4,501 hospital directory entries and 877 blood bank records. The facility and hospital lists overlap.",
+  "coverage": {
+    "spatial": "India. Partial coverage varies by register",
+    "temporal": "2025 facility and hospital files. 2015 blood bank file"
+  },
+  "license": {
+    "id": "GODL-India",
+    "name": "Government Open Data License - India",
+    "url": "https://www.data.gov.in/Godl"
+  },
+  "terms_summary": "National Health Portal via data.gov.in and Indian Open Maps. Government Open Data License - India. Credit to the DataMeet community. Boundary checks use LGD and Survey of India.",
+  "sources": [
+    {
+      "name": "Health Facilities, Hospitals and Blood Banks source files",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/health",
+      "authority": "National Health Portal via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-health-directories-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-blood-banks-index.csv",
+      "format": "CSV",
+      "size_bytes": 102002,
+      "size": "100 KB",
+      "description": "Blood banks index",
+      "storage": "release",
+      "release_tag": "india-health-directories-2027-01",
+      "sha256": "7fbacb4513b64787e36004c3aea8ac70ff5ef006c795ae0c2b6a764c8b6696af",
+      "derived": true,
+      "row_count": 897
+    },
+    {
+      "filename": "cleaned-blood-banks.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 66557,
+      "size": "65 KB",
+      "description": "Blood banks",
+      "storage": "release",
+      "release_tag": "india-health-directories-2027-01",
+      "sha256": "90ec6f35a09848283c891dd80c96ccfe88d1b5563b02aa7f258efb1e6299dcd5",
+      "derived": true,
+      "row_count": 877
+    },
+    {
+      "filename": "cleaned-blood-banks.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 52418,
+      "size": "51 KB",
+      "description": "Blood banks",
+      "storage": "release",
+      "release_tag": "india-health-directories-2027-01",
+      "sha256": "f6c9aa84450eabdf771a61a4efd0773c8e705a16785003421297c64f76255223",
+      "derived": true,
+      "row_count": 877
+    },
+    {
+      "filename": "cleaned-nhp-hospitals-index.csv",
+      "format": "CSV",
+      "size_bytes": 1014307,
+      "size": "991 KB",
+      "description": "Nhp hospitals index",
+      "storage": "release",
+      "release_tag": "india-health-directories-2027-01",
+      "sha256": "0742198728d35b2415f51d453b295ffbd33017a63988aa0b34152fc06e00a05c",
+      "derived": true,
+      "row_count": 10843
+    },
+    {
+      "filename": "cleaned-nhp-hospitals.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 286692,
+      "size": "280 KB",
+      "description": "Nhp hospitals",
+      "storage": "release",
+      "release_tag": "india-health-directories-2027-01",
+      "sha256": "a0d311120e5eb7ace7aac4308b6801d72243d0b6d0634f1a73188eb7c70a933a",
+      "derived": true,
+      "row_count": 4501
+    },
+    {
+      "filename": "cleaned-nhp-hospitals.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 177615,
+      "size": "173 KB",
+      "description": "Nhp hospitals",
+      "storage": "release",
+      "release_tag": "india-health-directories-2027-01",
+      "sha256": "d0bd16c5101913e654e8e06e81f807182f738922c8cb0908ff92525cff712783",
+      "derived": true,
+      "row_count": 4501
+    },
+    {
+      "filename": "cleaned-nin-facilities-index.csv",
+      "format": "CSV",
+      "size_bytes": 17603278,
+      "size": "16.8 MB",
+      "description": "Nin facilities index",
+      "storage": "release",
+      "release_tag": "india-health-directories-2027-01",
+      "sha256": "7f817b5c0cc5734fd44c6d7cc3a84fbde27053adc01b9b3ca2f2c33356de3f31",
+      "derived": true,
+      "row_count": 166462
+    },
+    {
+      "filename": "cleaned-nin-facilities.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 7559423,
+      "size": "7.2 MB",
+      "description": "Nin facilities",
+      "storage": "release",
+      "release_tag": "india-health-directories-2027-01",
+      "sha256": "3d7acfd52d2908e4d8d1c3e027e2da5fd755f3d1882c3210b49054b848decda0",
+      "derived": true,
+      "row_count": 134069
+    },
+    {
+      "filename": "cleaned-nin-facilities.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 4070822,
+      "size": "3.9 MB",
+      "description": "Nin facilities",
+      "storage": "release",
+      "release_tag": "india-health-directories-2027-01",
+      "sha256": "8f8dd356ec1125f2e4c5dc9a8ab2f0e3893f119863fb37be1efb82bf29e5e760",
+      "derived": true,
+      "row_count": 134069
+    },
+    {
+      "filename": "raw-blood-banks.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 95314,
+      "size": "93 KB",
+      "description": "Original blood banks layer",
+      "storage": "publisher",
+      "sha256": "d589c0f4b183ce765a1b1396c79f80366baa2a5911b86ce91173a2094c1cb9a5",
+      "derived": false,
+      "row_count": 897,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/health/Datagov_NHP_Blood_Banks_2015.parquet"
+    },
+    {
+      "filename": "raw-nhp-hospitals.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 861329,
+      "size": "841 KB",
+      "description": "Original nhp hospitals layer",
+      "storage": "publisher",
+      "sha256": "7356f0e2a672c726f62b552db3c362035cee47b8fae332f432b89c83258513e7",
+      "derived": false,
+      "row_count": 10843,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/health/NHP_Hospital_Directory_2025.parquet"
+    },
+    {
+      "filename": "raw-nin-facilities.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 12029536,
+      "size": "11.5 MB",
+      "description": "Original nin facilities layer",
+      "storage": "publisher",
+      "sha256": "6fa8bc3f711de426ab0ffc023280a1f260d54a1179f44e7612e3624b49362c70",
+      "derived": false,
+      "row_count": 166462,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/health/Datagov_NIN_Health_Facilties_2025.parquet"
+    },
+    {
+      "filename": "raw-sources.csv",
+      "format": "CSV",
+      "size_bytes": 795,
+      "size": "795 bytes",
+      "description": "Original file URLs, sizes and checksums",
+      "storage": "release",
+      "release_tag": "india-health-directories-2027-01",
+      "sha256": "abd60e3907e041c035a5bae04a2d63550f297cbe9ea152eca4da82fefec93e06",
+      "derived": false,
+      "row_count": 3
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-nin-facilities.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/health/Datagov_NIN_Health_Facilties_2025.parquet",
+      "size_bytes": 12029536,
+      "sha256": "6fa8bc3f711de426ab0ffc023280a1f260d54a1179f44e7612e3624b49362c70",
+      "retrieved_at": "2027-01-01T22:56:15.062020+00:00",
+      "row_count": 166462
+    },
+    {
+      "filename": "raw-nhp-hospitals.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/health/NHP_Hospital_Directory_2025.parquet",
+      "size_bytes": 861329,
+      "sha256": "7356f0e2a672c726f62b552db3c362035cee47b8fae332f432b89c83258513e7",
+      "retrieved_at": "2027-01-01T22:56:10.994181+00:00",
+      "row_count": 10843
+    },
+    {
+      "filename": "raw-blood-banks.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/health/Datagov_NHP_Blood_Banks_2015.parquet",
+      "size_bytes": 95314,
+      "sha256": "d589c0f4b183ce765a1b1396c79f80366baa2a5911b86ce91173a2094c1cb9a5",
+      "retrieved_at": "2027-01-01T22:56:09.532436+00:00",
+      "row_count": 897
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/health_directories.py",
+  "join_guidance": "Read serial as text within one register. Each index retains every row from the corresponding spatial file. The hospital and blood bank extracts cover only records with coordinates in the source archive. Neither is a complete national list. The maps omit phone numbers and addresses.",
+  "limitations": [
+    "Records sharing coordinates stay in the index without map positions. Other exclusions include missing names and boundary conflicts. Unknown categories marked 0 or NA are blank. Two 2015 entries under Jammu and Kashmir now fall in Ladakh. Both keep the original state label alongside the geographic state."
+  ],
+  "row_unit": "One directory entry per serial within each file."
+}
