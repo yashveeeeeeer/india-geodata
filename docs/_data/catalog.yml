@@ -18862,3 +18862,82 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-economic-zones-2027-01/raw-economic-zones.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-economic-zones-2027-01
+- name: economy-digital-banking
+  title: Digital Banking Units
+  description: Locations and opening dates for 111 digital banking units operated
+    by 27 banks in the RBI directory.
+  category: economy
+  level: banking unit
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-digital-banking-2027-01
+  url: data/economy/digital-banking
+  sources:
+  - name: RBI Banks Digital Banking Units
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/banking
+    authority: Reserve Bank of India via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Reserve Bank of India via Indian Open Maps. Credit to the DataMeet
+    community. Boundary checks use LGD and Survey of India. Original source terms
+    apply.
+  coverage:
+    spatial: India. Locations in 101 districts
+    temporal: 2025 directory. Recorded opening dates from June 2022 to March 2025
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-digital-banking-index.csv
+    format: CSV
+    size: 20 KB
+    storage: release
+    description: Digital banking index
+    size_bytes: 20914
+    sha256: 669cde6286c15385c36258ea9f3ebae2b763291c48bfc42c953fec46c01ae8f3
+    row_count: 111
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-digital-banking-2027-01/cleaned-digital-banking-index.csv
+  - name: cleaned-digital-banking.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 15 KB
+    storage: release
+    description: Digital banking
+    size_bytes: 15252
+    sha256: f9c3c21a22ee3c009a526b7d37467eeeb738cbaaea8c4dfbab47a52c5f5ba713
+    row_count: 111
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-digital-banking-2027-01/cleaned-digital-banking.gpkg.zip
+  - name: cleaned-digital-banking.parquet
+    format: GeoParquet
+    size: 23 KB
+    storage: release
+    description: Digital banking
+    size_bytes: 23677
+    sha256: e088a83dcb83a1cb8caf1f019cc4429f43fbed1d21f7c22b9a58ddba8e2a6768
+    row_count: 111
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-digital-banking-2027-01/cleaned-digital-banking.parquet
+  - name: raw-digital-banking.parquet
+    format: GeoParquet
+    size: 25 KB
+    storage: release
+    description: Original digital banking layer
+    size_bytes: 25792
+    sha256: 305d2d909a6fb1217d83b8ebbc318098f33c957944daecd3649bfe014514803a
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/banking/RBI_Banks_DBU_2025.parquet
+    row_count: 111
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-digital-banking-2027-01/raw-digital-banking.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-digital-banking-2027-01

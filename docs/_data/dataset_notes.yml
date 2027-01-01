@@ -253,3 +253,18 @@ economy-economic-zones:
   related:
   - economy-industrial-parks
   - economy-textiles
+economy-digital-banking:
+  aliases:
+  - DBU
+  - DBUs
+  - RBI
+  - digital banking
+  advice: Use unit_code as text to keep leading zeros. The opening dates use Indian Standard Time.
+  picks:
+  - - cleaned-digital-banking.gpkg.zip
+    - Map
+  - - cleaned-digital-banking-index.csv
+    - Record index
+  related:
+  - economy-banking-outlets
+  - postal-post-offices
