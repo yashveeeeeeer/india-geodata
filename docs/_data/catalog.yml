@@ -19901,3 +19901,82 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/raw-mineral-map.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-mineral-sites-2027-01
+- name: reference-sacred-places
+  title: Sacred Groves, Water Bodies and Other Sites
+  description: Locations of 956 sacred places in six Bhuvan categories, including
+    groves, water bodies, caves and mountains.
+  category: reference
+  level: site
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-sacred-places-2027-01
+  url: data/reference/sacred-places
+  sources:
+  - name: Bhuvan ENVIS Sacred Places
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/cultural
+    authority: Environmental Information System through Bhuvan via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Environmental Information System through Bhuvan via Indian Open Maps.
+    Credit to the DataMeet community. Boundary checks use LGD and Survey of India.
+    Original source terms apply.
+  coverage:
+    spatial: Selected locations in 293 Indian districts
+    temporal: Directory archived in March 2026. Observation dates are unknown
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-sacred-places-index.csv
+    format: CSV
+    size: 141 KB
+    storage: release
+    description: Sacred places index
+    size_bytes: 144648
+    sha256: de3a6300de7238ba5bf815547ec57e47dade147610e0c74d159cc7edaf790c79
+    row_count: 1008
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-sacred-places-2027-01/cleaned-sacred-places-index.csv
+  - name: cleaned-sacred-places.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 69 KB
+    storage: release
+    description: Sacred places
+    size_bytes: 71038
+    sha256: caa446c26b7dd181d3250effc12a52e9a772391a29b9d19c75e7955d73056f61
+    row_count: 956
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-sacred-places-2027-01/cleaned-sacred-places.gpkg.zip
+  - name: cleaned-sacred-places.parquet
+    format: GeoParquet
+    size: 52 KB
+    storage: release
+    description: Sacred places
+    size_bytes: 53043
+    sha256: 66f77872461a5b21e098b9d85d0150640df2a0e4e0250d338832238454608997
+    row_count: 956
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-sacred-places-2027-01/cleaned-sacred-places.parquet
+  - name: raw-sacred-places.parquet
+    format: GeoParquet
+    size: 103 KB
+    storage: release
+    description: Original sacred places layer
+    size_bytes: 105817
+    sha256: 050f1bdeb6b632510165b4476deb8596c6ac11a39dcecbf83a537ca437481a2e
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/cultural/Bhuvan_ENVIS_SacredPlaces.parquet
+    row_count: 1008
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-sacred-places-2027-01/raw-sacred-places.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-sacred-places-2027-01

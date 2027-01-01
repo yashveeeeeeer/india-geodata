@@ -383,3 +383,18 @@ env-mineral-sites:
   related:
   - env-mining-footprints
   - env-ugi-mining-leases-blocks
+reference-sacred-places:
+  aliases:
+  - ENVIS
+  - sacred landscapes
+  - sacred groves
+  - temple tanks
+  advice: Use the category field to separate groves and water bodies. For unnamed locations, check the tank, temple and settlement fields.
+  picks:
+  - - cleaned-sacred-places.gpkg.zip
+    - Map
+  - - cleaned-sacred-places-index.csv
+    - Record index
+  related:
+  - reference-monuments
+  - env-forests

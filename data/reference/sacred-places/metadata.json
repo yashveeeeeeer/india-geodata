@@ -1,0 +1,130 @@
+{
+  "name": "reference-sacred-places",
+  "category": "reference",
+  "title": "Sacred Groves, Water Bodies and Other Sites",
+  "level": "site",
+  "description": "Locations of 956 sacred places in six Bhuvan categories, including groves, water bodies, caves and mountains.",
+  "coverage": {
+    "spatial": "Selected locations in 293 Indian districts",
+    "temporal": "Directory archived in March 2026. Observation dates are unknown"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Environmental Information System through Bhuvan via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Bhuvan ENVIS Sacred Places",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/cultural",
+      "authority": "Environmental Information System through Bhuvan via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-sacred-places-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-sacred-places-index.csv",
+      "format": "CSV",
+      "size_bytes": 144648,
+      "size": "141 KB",
+      "description": "Sacred places index",
+      "storage": "release",
+      "release_tag": "india-sacred-places-2027-01",
+      "sha256": "de3a6300de7238ba5bf815547ec57e47dade147610e0c74d159cc7edaf790c79",
+      "derived": true,
+      "row_count": 1008
+    },
+    {
+      "filename": "cleaned-sacred-places.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 71038,
+      "size": "69 KB",
+      "description": "Sacred places",
+      "storage": "release",
+      "release_tag": "india-sacred-places-2027-01",
+      "sha256": "caa446c26b7dd181d3250effc12a52e9a772391a29b9d19c75e7955d73056f61",
+      "derived": true,
+      "row_count": 956
+    },
+    {
+      "filename": "cleaned-sacred-places.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 53043,
+      "size": "52 KB",
+      "description": "Sacred places",
+      "storage": "release",
+      "release_tag": "india-sacred-places-2027-01",
+      "sha256": "66f77872461a5b21e098b9d85d0150640df2a0e4e0250d338832238454608997",
+      "derived": true,
+      "row_count": 956
+    },
+    {
+      "filename": "raw-sacred-places.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 105817,
+      "size": "103 KB",
+      "description": "Original sacred places layer",
+      "storage": "release",
+      "release_tag": "india-sacred-places-2027-01",
+      "sha256": "050f1bdeb6b632510165b4476deb8596c6ac11a39dcecbf83a537ca437481a2e",
+      "derived": false,
+      "row_count": 1008,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/cultural/Bhuvan_ENVIS_SacredPlaces.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-sacred-places.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/cultural/Bhuvan_ENVIS_SacredPlaces.parquet",
+      "size_bytes": 105817,
+      "sha256": "050f1bdeb6b632510165b4476deb8596c6ac11a39dcecbf83a537ca437481a2e",
+      "retrieved_at": "2027-01-01T22:56:16.077308+00:00",
+      "row_count": 1008
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/sacred_places.py",
+  "join_guidance": "Use record_id within this edition or source_row for the original row number, starting at 1. A point can represent a larger landscape. The directory gives no site boundaries, access rights or protection status.",
+  "limitations": [
+    "Source coordinate columns agree with all 1,008 geometries. The map omits 25 entries with shared coordinates, 21 whose state labels differ from the geographic state, four outside the outline and two with uncertain districts. The index retains these entries without mapped coordinates."
+  ],
+  "row_unit": "One source location per map point. The index includes all 1,008 entries."
+}
