@@ -239,3 +239,17 @@ economy-textiles:
   related:
   - economy-industrial-parks
   - economy-agricultural-markets
+economy-economic-zones:
+  aliases:
+  - SEZ
+  - SEZs
+  - special economic zones
+  advice: Use serial to join the index. Different sectors can share one location.
+  picks:
+  - - cleaned-economic-zones.gpkg.zip
+    - Map
+  - - cleaned-economic-zones-index.csv
+    - Record index
+  related:
+  - economy-industrial-parks
+  - economy-textiles

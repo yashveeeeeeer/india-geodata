@@ -18782,3 +18782,83 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_industries/releases/download/textiles/GatiShakti_Textile_Parks.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-textiles-2027-01
+- name: economy-economic-zones
+  title: Special Economic Zone Locations
+  description: The directory lists 376 Special Economic Zone records by name, sector
+    and location. The map contains 350 points.
+  category: economy
+  level: zone record
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-economic-zones-2027-01
+  url: data/economy/economic-zones
+  sources:
+  - name: GatiShakti SEZ Parks
+    url: https://github.com/ramSeraph/indian_industries/releases/tag/general
+    authority: Ministry of Commerce and Industry through PM GatiShakti via Indian
+      Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Ministry of Commerce and Industry through PM GatiShakti via Indian
+    Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey
+    of India. Original source terms apply.
+  coverage:
+    spatial: India. Mapped records in 92 districts
+    temporal: Directory archived in March 2026. Operating dates are unverified
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-economic-zones-index.csv
+    format: CSV
+    size: 83 KB
+    storage: release
+    description: Economic zones index
+    size_bytes: 84563
+    sha256: c9bec3fd603daa0357b6381915a3506b8fdd28f1bfe3fb648eaceb83cffbe5c9
+    row_count: 376
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-economic-zones-2027-01/cleaned-economic-zones-index.csv
+  - name: cleaned-economic-zones.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 39 KB
+    storage: release
+    description: Economic zones
+    size_bytes: 39669
+    sha256: 5cd50d3388b9b66b8b3f9adec98e0cb152a2bd186a7b84c0318cb625f31c8abc
+    row_count: 350
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-economic-zones-2027-01/cleaned-economic-zones.gpkg.zip
+  - name: cleaned-economic-zones.parquet
+    format: GeoParquet
+    size: 38 KB
+    storage: release
+    description: Economic zones
+    size_bytes: 38862
+    sha256: d828f82c8a390e42580fe91669de786e6a815ebe34b2ae055f82dc15259e4c8a
+    row_count: 350
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-economic-zones-2027-01/cleaned-economic-zones.parquet
+  - name: raw-economic-zones.parquet
+    format: GeoParquet
+    size: 71 KB
+    storage: release
+    description: Original economic zones layer
+    size_bytes: 73171
+    sha256: dca473c79bd2a871dddcfc99368375dfa7d3cc595b46b1b3c93ac25c39002b3a
+    source_url: https://github.com/ramSeraph/indian_industries/releases/download/general/GatiShakti_SEZ_Parks.parquet
+    row_count: 376
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-economic-zones-2027-01/raw-economic-zones.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-economic-zones-2027-01
