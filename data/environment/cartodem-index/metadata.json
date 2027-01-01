@@ -1,0 +1,144 @@
+{
+  "name": "env-cartodem-index",
+  "category": "environment",
+  "title": "CartoDEM Elevation Tile Index",
+  "level": "elevation tile",
+  "description": "Find 373 CartoDEM tiles by grid code or footprint. Each entry links to the original file and an elevation raster adjusted to EGM2008.",
+  "coverage": {
+    "spatial": "One-degree tiles intersecting the India reference outline",
+    "temporal": "CartoDEM version 3 release 1. Acquisition dates are unavailable"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "ISRO and NRSC through Bhuvan. Adjusted tiles and index by Indian Open Maps using Copernicus GLO-30 masks. Credit to the DataMeet community. Outline check uses Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "CartoDEM Elevation Tile Index source files",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/cartodem-30m-v3r1",
+      "authority": "ISRO and NRSC through Bhuvan via Indian Open Maps"
+    },
+    {
+      "name": "Bhuvan CartoDEM 30m v3r1 Grid",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/cartodem-30m-v3r1-orig",
+      "authority": "ISRO and NRSC through Bhuvan via Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-cartodem-index-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-cartodem-lookup.csv",
+      "format": "CSV",
+      "size_bytes": 105897,
+      "size": "103 KB",
+      "description": "Cartodem lookup",
+      "storage": "release",
+      "release_tag": "india-cartodem-index-2027-01",
+      "sha256": "d25e6f9d3b0cd6edce3f6bb55ffa1044d0a4b323fb4640fbb868a28f27440b79",
+      "derived": true,
+      "row_count": 373
+    },
+    {
+      "filename": "cleaned-cartodem.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 23922,
+      "size": "23 KB",
+      "description": "Cartodem",
+      "storage": "release",
+      "release_tag": "india-cartodem-index-2027-01",
+      "sha256": "b91045fb57d9b984b4a02242623de9dd3e5e6b0bf66448cd3b541d8a845d4ee7",
+      "derived": true,
+      "row_count": 373
+    },
+    {
+      "filename": "cleaned-cartodem.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 19783,
+      "size": "19 KB",
+      "description": "Cartodem",
+      "storage": "release",
+      "release_tag": "india-cartodem-index-2027-01",
+      "sha256": "bb60b609db56829507728f2dc6485583846d8abfde34f5d55ec0bc2a8f029699",
+      "derived": true,
+      "row_count": 373
+    },
+    {
+      "filename": "raw-cartodem.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 48619,
+      "size": "47 KB",
+      "description": "Original cartodem layer",
+      "storage": "publisher",
+      "sha256": "88d0ca55ff13e132f2c695a2a100ffce36b812c34a2734e334d93a9fbf8fb4c2",
+      "derived": false,
+      "row_count": 543,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/cartodem-30m-v3r1/Bhuvan_CartoDEM_v3r1_EGM2008.stac.parquet"
+    },
+    {
+      "filename": "raw-grid.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 15210,
+      "size": "15 KB",
+      "description": "Original grid layer",
+      "storage": "publisher",
+      "sha256": "adf0e9e3d296fcc57a016129b06cb89b374dd685ffeb518189d0e18a32540fa0",
+      "derived": false,
+      "row_count": 543,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/cartodem-30m-v3r1-orig/Bhuvan_CartoDEM_v3r1_grid.parquet"
+    },
+    {
+      "filename": "raw-sources.csv",
+      "format": "CSV",
+      "size_bytes": 561,
+      "size": "561 bytes",
+      "description": "Original file URLs, sizes and checksums",
+      "storage": "release",
+      "release_tag": "india-cartodem-index-2027-01",
+      "sha256": "a74470603179f72f80d9210b08d21ece90989609a77029de466380335ada8065",
+      "derived": false,
+      "row_count": 2
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-cartodem.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/cartodem-30m-v3r1/Bhuvan_CartoDEM_v3r1_EGM2008.stac.parquet",
+      "size_bytes": 48619,
+      "sha256": "88d0ca55ff13e132f2c695a2a100ffce36b812c34a2734e334d93a9fbf8fb4c2",
+      "retrieved_at": "2027-01-01T23:29:34.091010+00:00",
+      "row_count": 543
+    },
+    {
+      "filename": "raw-grid.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/cartodem-30m-v3r1-orig/Bhuvan_CartoDEM_v3r1_grid.parquet",
+      "size_bytes": 15210,
+      "sha256": "adf0e9e3d296fcc57a016129b06cb89b374dd685ffeb518189d0e18a32540fa0",
+      "retrieved_at": "2027-01-01T23:35:05.454271+00:00",
+      "row_count": 543
+    }
+  ],
+  "build_script": "scripts/release_layers/cartodem_index.py",
+  "join_guidance": "The footprints follow the adjusted raster edges. These are half a pixel west and north of the nominal grid. Each raster has 3,600 rows and columns at one arc-second spacing. Coverage can include masked cells or extend beyond the national boundary.",
+  "limitations": [
+    "All 543 grid references matched a raster. The two sets of footprints select the same 373 tiles against the reference outline. The other 170 remain in the raw indexes. The adjusted rasters use Copernicus GLO-30 masks. Their river elevations are experimental."
+  ],
+  "row_unit": "One footprint per elevation tile. The lookup gives the west, south, east and north bounds in degrees."
+}

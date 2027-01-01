@@ -428,3 +428,18 @@ urban-delhi-land-use:
   related:
   - urban-localities
   - urban-built-up-surface
+env-cartodem-index:
+  aliases:
+  - Cartosat
+  - CartoDEM
+  - Bhuvan
+  - EGM2008
+  advice: Use original_url for the Bhuvan tile. The raster_url version includes ocean masking and experimental river flattening.
+  picks:
+  - - cleaned-cartodem.gpkg.zip
+    - Tile footprints
+  - - cleaned-cartodem-lookup.csv
+    - Tile links
+  related:
+  - env-dem
+  - env-district-terrain
