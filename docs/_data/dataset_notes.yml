@@ -398,3 +398,18 @@ reference-sacred-places:
   related:
   - reference-monuments
   - env-forests
+energy-coalfields:
+  aliases:
+  - coalfields
+  - coal blocks
+  - Gondwana
+  - NGDR
+  advice: Use block_id and basin_id within their own files. Block names can repeat.
+  picks:
+  - - cleaned-coal-blocks.gpkg.zip
+    - Coal blocks
+  - - cleaned-coal-basins.gpkg.zip
+    - Basins
+  related:
+  - env-ugi-mining-leases-blocks
+  - reference-map-sheets
