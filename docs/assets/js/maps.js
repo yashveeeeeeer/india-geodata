@@ -27,8 +27,6 @@
   var ASSETS = root.dataset.assets || BASE.replace(/maps\/data\/$/, 'assets/');
   var versions = JSON.parse(root.dataset.versions || 'null') || {};
   var XLSX_URL = ASSETS + 'vendor/xlsx.full.min.js?v=' + (root.dataset.xlsx || '');
-  var JSPDF_URL = 'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
-  var JSPDF_SRI = 'sha384-JcnsjUPPylna1s1fvi1u12X5qjY5OL56iySh75FdtrwhO/SWXgMjoVqcKyIIWOLk';
   var scriptLoads = {};
   function loadScript(url, sriHash) {
     if (scriptLoads[url]) return scriptLoads[url];
@@ -136,7 +134,7 @@
   //  Data loading
   // ---------------------------------------------------------------------------
   function geometryKey(mesh, width, top, bottom) {
-    return [mesh, width, top, bottom, view.k, view.dx, view.dy].join('|');
+    return [mesh, width, top, bottom].join('|');
   }
 
   // Prime one layout alongside the initial layer load. A blocked worker, a
@@ -1202,13 +1200,6 @@
         return;
       }
       projection.fitExtent([[pad, mapTop], [W - pad, mapBottom]], fc);
-      if (view.k !== 1 || view.dx || view.dy) {
-        var t = projection.translate(), cx = W / 2, cy = (mapTop + mapBottom) / 2;
-        projection.scale(projection.scale() * view.k)
-          .translate([cx + (t[0] - cx) * view.k + view.dx, cy + (t[1] - cy) * view.k + view.dy]);
-      }
-      // Keep just the most recent projection. Colours and line widths can
-      // change without walking every vertex again.
       geometry = current.geometry = {
         key: key, scale: projection.scale(), translate: projection.translate(),
         paths: [], outlines: {}
@@ -1216,15 +1207,23 @@
     }
     fit();
     lastLayout = { cx: W / 2, cy: (mapTop + mapBottom) / 2 };
-    var boundsCache = null;
+    // Fit once per extent. Apply the same affine transform to boundaries,
+    // collision boxes and label anchors, leaving text and line sizes fixed.
+    var k = view.k, boundsCache = null;
+    function tx(x) { return x * k + (1 - k) * W / 2 + view.dx; }
+    function ty(y) { return y * k + (1 - k) * (mapTop + mapBottom) / 2 + view.dy; }
     function featureBoxes() {
-      if (!boundsCache) {
-        boundsCache = geometry.boxes || drawFeats.map(function (f) {
+      if (!geometry.boxes) {
+        geometry.boxes = drawFeats.map(function (f) {
           var b = path.bounds(f);
           return { x: b[0][0], y: b[0][1], w: b[1][0] - b[0][0], h: b[1][1] - b[0][1] };
         });
       }
-      geometry.boxes = boundsCache;
+      if (!boundsCache) {
+        boundsCache = geometry.boxes.map(function (b) {
+          return { x: tx(b.x), y: ty(b.y), w: b.w * k, h: b.h * k };
+        });
+      }
       return boundsCache;
     }
 
@@ -1299,17 +1298,29 @@
       if (style === 'dotted') return '0.1 ' + (w * 2);
       return null;
     }
-    var borderDash = dash(ui.borderStyle.value, Math.max(bw, 0.5));
-    var outlineDash = dash(ui.outlineStyle.value, Math.max(ow, 0.5));
+    var borderDash = dash(ui.borderStyle.value, Math.max(bw, 0.5) / k);
+    var outlineDash = dash(ui.outlineStyle.value, Math.max(ow, 0.5) / k);
 
     var layer = mapG.append('g').attr('class', 'map-layer');
-    layer.selectAll('path').data(drawFeats).enter().append('path')
-      .attr('class', 'region')
-      .attr('d', function (feature, i) {
-        if (geometry.paths[i] === undefined) geometry.paths[i] = path(feature);
-        return geometry.paths[i];
-      })
-      .attr('data-id', function (d) { return d.id; })
+    var shapes = geometry.shapes;
+    if (!shapes) {
+      shapes = geometry.shapes = layer.append('g');
+      shapes.selectAll('path').data(drawFeats).enter().append('path')
+        .attr('class', 'region')
+        .attr('d', function (feature, i) {
+          if (geometry.paths[i] === undefined) geometry.paths[i] = path(feature);
+          return geometry.paths[i];
+        })
+        .attr('data-id', function (d) { return d.id; });
+    } else {
+      layer.node().appendChild(shapes.node());
+      shapes.selectAll('path:not(.region)').remove();
+    }
+    var moved = k !== 1 || view.dx || view.dy;
+    shapes.attr('transform', moved ? 'translate(' + tx(0) + ',' + ty(0) + ') scale(' + k + ')' : null);
+    if (moved) defs.select('#hatch').attr('patternTransform',
+      'scale(' + (1 / k) + ') translate(' + (-tx(0)) + ',' + (-ty(0)) + ') rotate(45)');
+    shapes.selectAll('.region')
       .attr('fill', function (d) {
         var v = vals[d.id];
         var c = colour && has(v) ? colour.scale(v) : null;
@@ -1318,9 +1329,13 @@
         if (noData === 'none') return 'none';
         return noData;
       })
-      .attr('stroke', bc).attr('stroke-width', bw).attr('stroke-linejoin', 'round')
-      .attr('stroke-dasharray', borderDash).attr('stroke-linecap', ui.borderStyle.value === 'dotted' ? 'round' : null)
-      .on('pointermove pointerdown', function (e, d) {
+      .attr('stroke', bc).attr('stroke-width', bw / k).attr('stroke-linejoin', 'round')
+      .attr('stroke-dasharray', borderDash).attr('stroke-linecap', ui.borderStyle.value === 'dotted' ? 'round' : null);
+
+    layer
+      .on('pointermove pointerdown', function (e) {
+        if (!e.target.classList.contains('region')) return;
+        var d = e.target.__data__;
         var p = d.properties;
         var label = p.name + (current.level !== 'states' && parentOf(p) ? ', ' + parentOf(p) : '');
         var v = vals[d.id];
@@ -1328,7 +1343,7 @@
         ui.tip.style.display = 'block';
         ui.tip.style.left = e.clientX + 'px'; ui.tip.style.top = (e.pointerType === 'touch' ? e.clientY - 36 : e.clientY) + 'px';
       })
-      .on('pointerleave pointercancel', function (e) { if (e.pointerType !== 'touch') ui.tip.style.display = 'none'; });
+      .on('pointerout pointercancel', function (e) { if (e.pointerType !== 'touch') ui.tip.style.display = 'none'; });
 
     // --- boundary meshes ---
     function outline(key, filter, width) {
@@ -1336,8 +1351,8 @@
       if (geometry.outlines[key] === undefined) {
         geometry.outlines[key] = path(cachedMesh(meshKey + '|' + key, drawObj, filter));
       }
-      layer.append('path').attr('d', geometry.outlines[key])
-        .attr('fill', 'none').attr('stroke', oc).attr('stroke-width', width).attr('stroke-linejoin', 'round')
+      shapes.append('path').attr('d', geometry.outlines[key])
+        .attr('fill', 'none').attr('stroke', oc).attr('stroke-width', width / k).attr('stroke-linejoin', 'round')
         .attr('stroke-dasharray', outlineDash).attr('stroke-linecap', ui.outlineStyle.value === 'dotted' ? 'round' : null);
     }
     if (hasDistrictParent() && !region.district) {
@@ -1395,7 +1410,9 @@
         var widest = textW(lines), lh = ls * 1.2 * lines.length;
         if (lines.length > 1 && (b.w < widest || b.h < lh)) { lines = lines.slice(0, 1); widest = textW(lines); lh = ls * 1.2; }   // drop the value before the name
         if (b.w < widest || b.h < lh) return;
-        var c = path.centroid(d);
+        if (!geometry.centres) geometry.centres = [];
+        var centre = geometry.centres[i] || (geometry.centres[i] = path.centroid(d));
+        var c = [tx(centre[0]), ty(centre[1])];
         if (isNaN(c[0])) return;
         var lb = { x: c[0] - widest / 2, y: c[1] - lh / 2, w: widest, h: lh };
         if (placed.hit(lb)) return;
@@ -1652,8 +1669,7 @@
     return s || 'map';
   }
 
-  function svgString() {
-    var clone = svgNode.cloneNode(true);
+  function svgString(clone) {
     clone.querySelectorAll('.sel-box').forEach(function (el) { el.parentNode.removeChild(el); });
     clone.querySelectorAll('[data-id], [data-key], [class], [style], [tabindex], [role]').forEach(function (el) {
       ['data-id', 'data-key', 'class', 'style', 'tabindex', 'role'].forEach(function (a) { el.removeAttribute(a); });
@@ -1681,21 +1697,46 @@
     setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 60000);
   }
 
+  // Take a snapshot at click time, then paint the busy state before doing
+  // the more expensive XML serialization and bitmap work.
+  function exportSnapshot() {
+    var clone = svgNode.cloneNode(true);
+    return new Promise(function (resolve) {
+      requestAnimationFrame(function () { setTimeout(function () { resolve(clone); }, 0); });
+    });
+  }
+
   function rasterize(scale) {
+    return exportSnapshot().then(function (clone) {
+      var W = +clone.getAttribute('width'), H = +clone.getAttribute('height');
+      var url = URL.createObjectURL(new Blob([svgString(clone)], { type: 'image/svg+xml;charset=utf-8' }));
+      return drawBitmap(url, Math.round(W * scale), Math.round(H * scale));
+    });
+  }
+
+  function drawBitmap(url, width, height) {
     return new Promise(function (resolve, reject) {
-      var W = +svgNode.getAttribute('width'), H = +svgNode.getAttribute('height');
-      var url = URL.createObjectURL(new Blob([svgString()], { type: 'image/svg+xml;charset=utf-8' }));
       var img = new Image();
       img.onload = function () {
-        var c = document.createElement('canvas');
-        c.width = Math.round(W * scale); c.height = Math.round(H * scale);
-        var ctx = c.getContext('2d');
-        ctx.drawImage(img, 0, 0, c.width, c.height);
-        URL.revokeObjectURL(url);
-        resolve(c);
+        try {
+          var c = document.createElement('canvas');
+          c.width = width; c.height = height;
+          c.getContext('2d').drawImage(img, 0, 0, width, height);
+          resolve(c);
+        } catch (err) { reject(err); }
+        finally { URL.revokeObjectURL(url); }
       };
       img.onerror = function () { URL.revokeObjectURL(url); reject(new Error('Could not render image')); };
       img.src = url;
+    });
+  }
+
+  function pngBlob(canvas) {
+    return new Promise(function (resolve, reject) {
+      canvas.toBlob(function (blob) {
+        if (blob) resolve(blob);
+        else reject(new Error('image too large for this browser'));
+      }, 'image/png');
     });
   }
 
@@ -1710,13 +1751,18 @@
     var W = +svgNode.getAttribute('width'), H = +svgNode.getAttribute('height');
     var cap = Math.sqrt((TOUCH ? 16e6 : 64e6) / (W * H));           // stay under the browser's canvas area limit
     var used = Math.min(scale, Math.floor(cap * 4) / 4);
+    var name = slug() + (used > 1 ? '@' + used + 'x' : '') + '.png';
+    var transparent = ui.background.value === 'transparent';
     setBusy(true);
     rasterize(used).then(function (c) {
-      if (ui.background.value !== 'transparent') {
+      if (!transparent) {
         var px = c.getContext('2d').getImageData(Math.floor(c.width / 2), Math.floor(c.height / 2), 1, 1).data;
         if (px[3] === 0) throw new Error('the image came out blank, try a smaller size');
       }
-      c.toBlob(function (b) { setBusy(false); if (!b) return exportFailed(new Error('image too large for this browser')); download(b, slug() + (used > 1 ? '@' + used + 'x' : '') + '.png'); }, 'image/png');
+      return pngBlob(c);
+    }).then(function (blob) {
+      setBusy(false);
+      download(blob, name);
     }).catch(exportFailed);
   }
 
@@ -1726,25 +1772,30 @@
     var W = +svgNode.getAttribute('width'), H = +svgNode.getAttribute('height');
     var used = Math.min(2, Math.floor(Math.sqrt(16e6 / (W * H)) * 4) / 4);
     // Safari needs the promise handed to ClipboardItem up front
-    var blobPromise = rasterize(used).then(function (c) { return new Promise(function (res, rej) { c.toBlob(function (b) { b ? res(b) : rej(new Error('image too large')); }, 'image/png'); }); });
+    var blobPromise = rasterize(used).then(pngBlob);
     navigator.clipboard.write([new ClipboardItem({ 'image/png': blobPromise })])
       .then(function () { setBusy(false); setStatus('Image copied'); setTimeout(function () { if (ui.matchStatus.textContent === 'Image copied') { setStatus(''); if (lastMatch) reportMatch(); } }, 2000); })
       .catch(exportFailed);
   }
 
   function exportPdf() {
-    if (!window.jspdf) {
-      setBusy(true); setStatus('Loading PDF support…');
-      loadScript(JSPDF_URL, JSPDF_SRI).then(function () { setStatus(''); setBusy(false); exportPdf(); }, exportFailed);
-      return;
-    }
+    var name = slug() + '.pdf';
+    var width = +svgNode.getAttribute('width'), height = +svgNode.getAttribute('height');
     setBusy(true);
-    rasterize(3).then(function (c) {
-      var W = +svgNode.getAttribute('width'), H = +svgNode.getAttribute('height');
-      var doc = new window.jspdf.jsPDF({ orientation: W >= H ? 'landscape' : 'portrait', unit: 'px', format: [W, H], hotfixes: ['px_scaling'], compress: true });
-      doc.addImage(c.toDataURL('image/png'), 'PNG', 0, 0, W, H, undefined, 'FAST');   // deflate the bitmap, else a plain map is tens of MB
+    rasterize(3).then(pngBlob).then(function (blob) {
+      return window.makeMapPdf(blob, width, height, loadScript);
+    })
+      .then(function (pdf) { setBusy(false); download(pdf, name); })
+      .catch(exportFailed);
+  }
+
+  function exportSvg() {
+    var name = slug() + '.svg';
+    setBusy(true);
+    exportSnapshot().then(function (clone) {
+      var blob = new Blob([svgString(clone)], { type: 'image/svg+xml' });
       setBusy(false);
-      download(doc.output('blob'), slug() + '.pdf');
+      download(blob, name);
     }).catch(exportFailed);
   }
 
@@ -1792,7 +1843,7 @@
       if (kind === 'png') exportPng(+btn.dataset.scale || 1);
       else if (kind === 'copy') copyImage();
       else if (kind === 'project') exportProject();
-      else if (kind === 'svg') download(new Blob([svgString()], { type: 'image/svg+xml' }), slug() + '.svg');
+      else if (kind === 'svg') exportSvg();
       else if (kind === 'pdf') exportPdf();
     });
   });
