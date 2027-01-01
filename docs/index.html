@@ -25,8 +25,8 @@ description: "Download Indian district, village, PIN code and electoral boundari
       {% endfor %}
     </select>
   </label>
-  <label class="category-select" id="searchLabel" hidden>Search datasets
-    <input id="catalogSearch" type="search" autocomplete="off" aria-controls="datasetList" placeholder="Districts, tehsils, PIN codes…">
+  <label class="category-select" id="searchLabel">Search datasets
+    <input id="catalogSearch" type="search" disabled autocomplete="off" aria-controls="datasetList" placeholder="Districts, tehsils, PIN codes…">
   </label>
   </div>
   <p class="catalog-shortcuts">{% assign popular = "admin-districts,admin-states,admin-villages,postal-pincodes,electoral-ac,nightlights-boundaries" | split: "," %}{% assign labels = "Districts,States,Villages,PIN codes,Assembly constituencies,Nightlights" | split: "," %}{% for key in popular %}<a href="{{ site.data.discovery.entries[key].route | relative_url }}">{{ labels[forloop.index0] }}</a>{% endfor %}</p>

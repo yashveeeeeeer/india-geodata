@@ -215,6 +215,7 @@
     var content = group.querySelector('.category-content');
     content.inert = !group.open;
     heading.addEventListener('click', function () {
+      group.classList.remove('category-jump');
       // Closed content must leave the tab order while its animation finishes.
       content.inert = group.open;
     });
@@ -231,8 +232,6 @@
     group.open = true;
     group.querySelector('.category-content').inert = false;
     if (categorySelect) categorySelect.value = group.id;
-    group.getBoundingClientRect();
-    requestAnimationFrame(function () { group.classList.remove('category-jump'); });
   }
 
   function jumpToCategory(category) {
@@ -247,7 +246,10 @@
   }
 
   if (categorySelect) {
-    categorySelect.addEventListener('change', function () { jumpToCategory(categorySelect.value); });
+    categorySelect.addEventListener('change', function () {
+      var category = categorySelect.value;
+      afterInput(function () { jumpToCategory(category); });
+    });
   }
 
   // All URLs come from the same validated list as the static dataset page.
@@ -333,28 +335,56 @@
   var status = document.getElementById('searchStatus');
   var groups = Array.from(document.querySelectorAll('.category-group'));
   var previous = null;
+  var list = document.getElementById('datasetList');
   function normalize(text) {
     return text.toLowerCase().replace(/[-_/]/g, ' ').trim();
   }
-  var words = Array.from(cards, function (card) {
-    return normalize([card.id, card.dataset.aliases, card.querySelector('.dataset-header').textContent,
-      card.querySelector('.dataset-sources').textContent].join(' '));
+  var sections = groups.map(function (group) {
+    var entries = Array.from(group.querySelectorAll('.dataset-card'), function (card) {
+      var words = normalize([card.id, card.dataset.aliases, card.querySelector('.dataset-header').textContent,
+        card.querySelector('.dataset-sources').textContent].join(' '));
+      return { card: card, words: words };
+    });
+    return { group: group, content: group.querySelector('.category-content'), entries: entries };
   });
+  // Paint typed text or a selection before laying out results. Only the
+  // latest action should run, including when Escape or a deep link wins.
+  var inputFrame, inputTimer;
+  function cancelInput() {
+    cancelAnimationFrame(inputFrame);
+    clearTimeout(inputTimer);
+  }
+  function afterInput(action) {
+    cancelInput();
+    inputFrame = requestAnimationFrame(function () {
+      inputTimer = setTimeout(action, 0);
+    });
+  }
+
   function filterCards() {
     var query = normalize(search.value);
     var terms = query.split(/\s+/);
     var matches = 0;
-    if (query && !previous) previous = groups.filter(function (group) { return group.open; });
-    cards.forEach(function (card, i) {
-      var match = terms.every(function (term) { return words[i].includes(term); });
-      card.hidden = !match;
-      if (match) matches++;
-    });
-    groups.forEach(function (group) {
-      group.hidden = !!query && !group.querySelector('.dataset-card:not([hidden])');
-      if (query || previous) {
-        group.open = query ? !group.hidden : previous.includes(group);
-        group.querySelector('.category-content').inert = !group.open;
+    if (!query && !previous) return;
+    if (!previous) previous = groups.filter(function (group) { return group.open; });
+    list.classList.toggle('searching', !!query);
+    sections.forEach(function (section) {
+      var found = 0;
+      section.entries.forEach(function (entry) {
+        var match = !query || terms.every(function (term) { return entry.words.includes(term); });
+        var hide = !match;
+        if (entry.card.hidden !== hide) entry.card.hidden = hide;
+        if (match) found++;
+      });
+      matches += found;
+      var group = section.group;
+      var hidden = !!query && !found;
+      var open = query ? !hidden : previous.includes(group);
+      if (group.hidden !== hidden) group.hidden = hidden;
+      if (group.open !== open) {
+        group.classList.add('category-jump');
+        group.open = open;
+        section.content.inert = !open;
       }
     });
     if (!query) previous = null;
@@ -363,13 +393,14 @@
       'No matching datasets. Try a shorter name or a different spelling.';
   }
   function clearSearch() {
+    cancelInput();
     if (search.value || previous) {
       search.value = '';
       filterCards();
     }
   }
-  document.getElementById('searchLabel').hidden = false;
-  search.addEventListener('input', filterCards);
+  search.disabled = false;
+  search.addEventListener('input', function () { afterInput(filterCards); });
   search.addEventListener('keydown', function (event) {
     if (event.key === 'Escape') clearSearch();
   });
