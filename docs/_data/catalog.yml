@@ -19112,3 +19112,134 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-health-directories-2027-01/raw-sources.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-health-directories-2027-01
+- name: infrastructure-service-centres
+  title: Common Service Centres and Aadhaar Locations
+  description: Separate maps of 389,222 Common Service Centres and 78,095 Aadhaar
+    directory entries. The two services can share a location.
+  category: infrastructure
+  level: service centre
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-service-centres-2027-01
+  url: data/infrastructure/service-centres
+  sources:
+  - name: Common Service Centres and Aadhaar Locations source files
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/govt-services
+    authority: BharatMaps, MeitY and Gram Manchitra via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: BharatMaps, MeitY and Gram Manchitra via Indian Open Maps. Credit
+    to the DataMeet community. Boundary checks use LGD and Survey of India. Original
+    source terms apply.
+  coverage:
+    spatial: India. Mapped centres in 724 districts for the CSC file and 777 for Aadhaar
+    temporal: Common Service Centres in 2022. Aadhaar directory archived in March
+      2026, observation date unverified
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-aadhaar-index.csv
+    format: CSV
+    size: 7.5 MB
+    storage: release
+    description: Aadhaar index
+    size_bytes: 7871774
+    sha256: f816b6105c1b0f37000a531710f61d0c4ca35a028a2ae7ec4286ae8efa0ff0b2
+    row_count: 79023
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-service-centres-2027-01/cleaned-aadhaar-index.csv
+  - name: cleaned-aadhaar.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 3.6 MB
+    storage: release
+    description: Aadhaar
+    size_bytes: 3826287
+    sha256: 1221e6d397d5a02132b8db50815bce348f4bd84fb69fc9bc4a6a35ee32de6dba
+    row_count: 78095
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-service-centres-2027-01/cleaned-aadhaar.gpkg.zip
+  - name: cleaned-aadhaar.parquet
+    format: GeoParquet
+    size: 1.9 MB
+    storage: release
+    description: Aadhaar
+    size_bytes: 1993965
+    sha256: 26b76abd9eaf0edb32cb3c44e39db3f76a1a088a3ed9e1dcfcf2960c90d03edc
+    row_count: 78095
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-service-centres-2027-01/cleaned-aadhaar.parquet
+  - name: cleaned-common-service-index.csv
+    format: CSV
+    size: 38.7 MB
+    storage: release
+    description: Common service index
+    size_bytes: 40611872
+    sha256: 38cf9bfb11ca6d38d08127c6a0c53825eaa5aa26f68e659e33579945ef83bf58
+    row_count: 401268
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-service-centres-2027-01/cleaned-common-service-index.csv
+  - name: cleaned-common-service.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 17.7 MB
+    storage: release
+    description: Common service
+    size_bytes: 18575088
+    sha256: 35ef0ca4259e5c9478ef508c44814a4ea835ebce97402a88dd29d1057cb1c4ca
+    row_count: 389222
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-service-centres-2027-01/cleaned-common-service.gpkg.zip
+  - name: cleaned-common-service.parquet
+    format: GeoParquet
+    size: 7.9 MB
+    storage: release
+    description: Common service
+    size_bytes: 8307230
+    sha256: 0c3b908afb10dd5ffa5691f0af23f4fc72b078a643036ff2ed3dc4fda10e76d1
+    row_count: 389222
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-service-centres-2027-01/cleaned-common-service.parquet
+  - name: raw-aadhaar.parquet
+    format: GeoParquet
+    size: 8.5 MB
+    storage: publisher
+    description: Original aadhaar layer
+    size_bytes: 8961833
+    sha256: 0b9969865d0381c8c5ce647865d62ef49560738c593cf7aacda74f84a4ec538f
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_Grammanchitra_Aadhar_Centers.parquet
+    row_count: 79023
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_Grammanchitra_Aadhar_Centers.parquet
+  - name: raw-common-service.parquet
+    format: GeoParquet
+    size: 35.4 MB
+    storage: publisher
+    description: Original common service layer
+    size_bytes: 37073773
+    sha256: 3b2befbe79bc1677326ac882801c6a8a128fe3dcca508e1132a16462e991ff45
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_MeitY_CSCs_2022.parquet
+    row_count: 401268
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_MeitY_CSCs_2022.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 568 bytes
+    storage: release
+    description: Original file URLs, sizes and checksums
+    size_bytes: 568
+    sha256: b0e3fc4b8a6fdf5e9818406e00e4a6be1d4401725ca5795038a024e1c87e54df
+    row_count: 2
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-service-centres-2027-01/raw-sources.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-service-centres-2027-01

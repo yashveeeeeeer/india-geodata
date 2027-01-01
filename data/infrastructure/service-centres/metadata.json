@@ -1,0 +1,197 @@
+{
+  "name": "infrastructure-service-centres",
+  "category": "infrastructure",
+  "title": "Common Service Centres and Aadhaar Locations",
+  "level": "service centre",
+  "description": "Separate maps of 389,222 Common Service Centres and 78,095 Aadhaar directory entries. The two services can share a location.",
+  "coverage": {
+    "spatial": "India. Mapped centres in 724 districts for the CSC file and 777 for Aadhaar",
+    "temporal": "Common Service Centres in 2022. Aadhaar directory archived in March 2026, observation date unverified"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "BharatMaps, MeitY and Gram Manchitra via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Common Service Centres and Aadhaar Locations source files",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/govt-services",
+      "authority": "BharatMaps, MeitY and Gram Manchitra via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-service-centres-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-aadhaar-index.csv",
+      "format": "CSV",
+      "size_bytes": 7871774,
+      "size": "7.5 MB",
+      "description": "Aadhaar index",
+      "storage": "release",
+      "release_tag": "india-service-centres-2027-01",
+      "sha256": "f816b6105c1b0f37000a531710f61d0c4ca35a028a2ae7ec4286ae8efa0ff0b2",
+      "derived": true,
+      "row_count": 79023
+    },
+    {
+      "filename": "cleaned-aadhaar.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 3826287,
+      "size": "3.6 MB",
+      "description": "Aadhaar",
+      "storage": "release",
+      "release_tag": "india-service-centres-2027-01",
+      "sha256": "1221e6d397d5a02132b8db50815bce348f4bd84fb69fc9bc4a6a35ee32de6dba",
+      "derived": true,
+      "row_count": 78095
+    },
+    {
+      "filename": "cleaned-aadhaar.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1993965,
+      "size": "1.9 MB",
+      "description": "Aadhaar",
+      "storage": "release",
+      "release_tag": "india-service-centres-2027-01",
+      "sha256": "26b76abd9eaf0edb32cb3c44e39db3f76a1a088a3ed9e1dcfcf2960c90d03edc",
+      "derived": true,
+      "row_count": 78095
+    },
+    {
+      "filename": "cleaned-common-service-index.csv",
+      "format": "CSV",
+      "size_bytes": 40611872,
+      "size": "38.7 MB",
+      "description": "Common service index",
+      "storage": "release",
+      "release_tag": "india-service-centres-2027-01",
+      "sha256": "38cf9bfb11ca6d38d08127c6a0c53825eaa5aa26f68e659e33579945ef83bf58",
+      "derived": true,
+      "row_count": 401268
+    },
+    {
+      "filename": "cleaned-common-service.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 18575088,
+      "size": "17.7 MB",
+      "description": "Common service",
+      "storage": "release",
+      "release_tag": "india-service-centres-2027-01",
+      "sha256": "35ef0ca4259e5c9478ef508c44814a4ea835ebce97402a88dd29d1057cb1c4ca",
+      "derived": true,
+      "row_count": 389222
+    },
+    {
+      "filename": "cleaned-common-service.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 8307230,
+      "size": "7.9 MB",
+      "description": "Common service",
+      "storage": "release",
+      "release_tag": "india-service-centres-2027-01",
+      "sha256": "0c3b908afb10dd5ffa5691f0af23f4fc72b078a643036ff2ed3dc4fda10e76d1",
+      "derived": true,
+      "row_count": 389222
+    },
+    {
+      "filename": "raw-aadhaar.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 8961833,
+      "size": "8.5 MB",
+      "description": "Original aadhaar layer",
+      "storage": "publisher",
+      "sha256": "0b9969865d0381c8c5ce647865d62ef49560738c593cf7aacda74f84a4ec538f",
+      "derived": false,
+      "row_count": 79023,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_Grammanchitra_Aadhar_Centers.parquet"
+    },
+    {
+      "filename": "raw-common-service.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 37073773,
+      "size": "35.4 MB",
+      "description": "Original common service layer",
+      "storage": "publisher",
+      "sha256": "3b2befbe79bc1677326ac882801c6a8a128fe3dcca508e1132a16462e991ff45",
+      "derived": false,
+      "row_count": 401268,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_MeitY_CSCs_2022.parquet"
+    },
+    {
+      "filename": "raw-sources.csv",
+      "format": "CSV",
+      "size_bytes": 568,
+      "size": "568 bytes",
+      "description": "Original file URLs, sizes and checksums",
+      "storage": "release",
+      "release_tag": "india-service-centres-2027-01",
+      "sha256": "b0e3fc4b8a6fdf5e9818406e00e4a6be1d4401725ca5795038a024e1c87e54df",
+      "derived": false,
+      "row_count": 2
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-common-service.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_MeitY_CSCs_2022.parquet",
+      "size_bytes": 37073773,
+      "sha256": "3b2befbe79bc1677326ac882801c6a8a128fe3dcca508e1132a16462e991ff45",
+      "retrieved_at": "2027-01-01T23:01:28.588513+00:00",
+      "row_count": 401268
+    },
+    {
+      "filename": "raw-aadhaar.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_Grammanchitra_Aadhar_Centers.parquet",
+      "size_bytes": 8961833,
+      "sha256": "0b9969865d0381c8c5ce647865d62ef49560738c593cf7aacda74f84a4ec538f",
+      "retrieved_at": "2027-01-01T23:01:39.580579+00:00",
+      "row_count": 79023
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/service_centres.py",
+  "join_guidance": "Join the CSC map to its index on centre_id and source_row. Use record_id within the Aadhaar directory. Device is the source equipment code. The maps omit operator names, street addresses and contact details. The lists cover different dates.",
+  "limitations": [
+    "Two repeated CSC records were removed from the map. The index retains them along with 11,195 records whose district code differs from the geographic match. Both maps exclude shared coordinates, state conflicts and uncertain locations. Blank map fields indicate a withheld match."
+  ],
+  "row_unit": "One source entry per index row. Each map shows distinct positions within one directory."
+}
