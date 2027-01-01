@@ -1,0 +1,130 @@
+{
+  "name": "economy-economic-zones",
+  "category": "economy",
+  "title": "Special Economic Zone Locations",
+  "level": "zone record",
+  "description": "The directory lists 376 Special Economic Zone records by name, sector and location. The map contains 350 points.",
+  "coverage": {
+    "spatial": "India. Mapped records in 92 districts",
+    "temporal": "Directory archived in March 2026. Operating dates are unverified"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Ministry of Commerce and Industry through PM GatiShakti via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "GatiShakti SEZ Parks",
+      "url": "https://github.com/ramSeraph/indian_industries/releases/tag/general",
+      "authority": "Ministry of Commerce and Industry through PM GatiShakti via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-economic-zones-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-economic-zones-index.csv",
+      "format": "CSV",
+      "size_bytes": 84563,
+      "size": "83 KB",
+      "description": "Economic zones index",
+      "storage": "release",
+      "release_tag": "india-economic-zones-2027-01",
+      "sha256": "c9bec3fd603daa0357b6381915a3506b8fdd28f1bfe3fb648eaceb83cffbe5c9",
+      "derived": true,
+      "row_count": 376
+    },
+    {
+      "filename": "cleaned-economic-zones.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 39669,
+      "size": "39 KB",
+      "description": "Economic zones",
+      "storage": "release",
+      "release_tag": "india-economic-zones-2027-01",
+      "sha256": "5cd50d3388b9b66b8b3f9adec98e0cb152a2bd186a7b84c0318cb625f31c8abc",
+      "derived": true,
+      "row_count": 350
+    },
+    {
+      "filename": "cleaned-economic-zones.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 38862,
+      "size": "38 KB",
+      "description": "Economic zones",
+      "storage": "release",
+      "release_tag": "india-economic-zones-2027-01",
+      "sha256": "d828f82c8a390e42580fe91669de786e6a815ebe34b2ae055f82dc15259e4c8a",
+      "derived": true,
+      "row_count": 350
+    },
+    {
+      "filename": "raw-economic-zones.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 73171,
+      "size": "71 KB",
+      "description": "Original economic zones layer",
+      "storage": "release",
+      "release_tag": "india-economic-zones-2027-01",
+      "sha256": "dca473c79bd2a871dddcfc99368375dfa7d3cc595b46b1b3c93ac25c39002b3a",
+      "derived": false,
+      "row_count": 376,
+      "source_url": "https://github.com/ramSeraph/indian_industries/releases/download/general/GatiShakti_SEZ_Parks.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-economic-zones.parquet",
+      "url": "https://github.com/ramSeraph/indian_industries/releases/download/general/GatiShakti_SEZ_Parks.parquet",
+      "size_bytes": 73171,
+      "sha256": "dca473c79bd2a871dddcfc99368375dfa7d3cc595b46b1b3c93ac25c39002b3a",
+      "retrieved_at": "2027-01-01T22:56:20.525675+00:00",
+      "row_count": 376
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/economic_zones.py",
+  "join_guidance": "The map locates directory entries. It does not show legal boundaries or operating status. The shared_point field marks coordinates used by more than one source record. The index keeps the source state, name and serial even where map fields are blank.",
+  "limitations": [
+    "For 24 records, the latitude or longitude differs from the mapped point by more than one millionth of a degree. Two further points disagree with their source states. All 26 stay in the index without coordinates. Records sharing a point have distinct names, locations or sectors."
+  ],
+  "row_unit": "One zone record per serial in the source directory."
+}
