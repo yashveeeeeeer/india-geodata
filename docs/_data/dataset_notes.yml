@@ -268,3 +268,21 @@ economy-digital-banking:
   related:
   - economy-banking-outlets
   - postal-post-offices
+healthcare-health-directories:
+  aliases:
+  - health centres
+  - NIN
+  - NHP
+  - blood banks
+  - subcentres
+  advice: Use the facility list for subcentres and primary care. The 2015 blood bank map cannot establish present services or availability.
+  picks:
+  - - cleaned-nin-facilities.gpkg.zip
+    - Health facilities
+  - - cleaned-nhp-hospitals.gpkg.zip
+    - Hospitals
+  - - cleaned-blood-banks.gpkg.zip
+    - Blood banks (2015)
+  related:
+  - healthcare-access
+  - healthcare-facilities
