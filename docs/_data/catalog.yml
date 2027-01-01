@@ -19739,3 +19739,165 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-indian-atlas-2027-01/raw-sources.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-indian-atlas-2027-01
+- name: env-mineral-sites
+  title: Mineral Occurrences and Critical Minerals
+  description: Three maps cover 329 critical mineral records, 2,554 mineral map records
+    and 430 metallogenic points. The series overlap.
+  category: environment
+  level: mineral occurrence
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-mineral-sites-2027-01
+  url: data/environment/mineral-sites
+  sources:
+  - name: Mineral Occurrences and Critical Minerals source files
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/mining
+    authority: National Geoscience Data Repository and National Centre of Geo-Informatics
+      via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: National Geoscience Data Repository and National Centre of Geo-Informatics
+    via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD
+    and Survey of India. Original source terms apply.
+  coverage:
+    spatial: India. Coverage differs by geological series
+    temporal: Files archived in March 2026. Survey years vary or are unavailable
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-critical-minerals-index.csv
+    format: CSV
+    size: 68 KB
+    storage: release
+    description: Critical minerals index
+    size_bytes: 69906
+    sha256: ea96b36bf566633edeeabb8f2f421d9cf450a1c37fd6a1b9e1bf23ed0e870d44
+    row_count: 590
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/cleaned-critical-minerals-index.csv
+  - name: cleaned-critical-minerals.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 28 KB
+    storage: release
+    description: Critical minerals
+    size_bytes: 28364
+    sha256: 8ca859f05af063516c5c0a970d71883d75fa75f5352d941a6c26cdb76c7e279b
+    row_count: 329
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/cleaned-critical-minerals.gpkg.zip
+  - name: cleaned-critical-minerals.parquet
+    format: GeoParquet
+    size: 27 KB
+    storage: release
+    description: Critical minerals
+    size_bytes: 27932
+    sha256: 902c611908f5aca202b406925f41805ba9c250e00d02f141207c95fb8664f8a0
+    row_count: 329
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/cleaned-critical-minerals.parquet
+  - name: cleaned-metallogenic-index.csv
+    format: CSV
+    size: 71 KB
+    storage: release
+    description: Metallogenic index
+    size_bytes: 73171
+    sha256: ff160f3f29355d94c48a9b992beb31f4ff7d01754efe7b33870dbae647764275
+    row_count: 491
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/cleaned-metallogenic-index.csv
+  - name: cleaned-metallogenic.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 32 KB
+    storage: release
+    description: Metallogenic
+    size_bytes: 33204
+    sha256: 22c864b5da7c65f9262f4a4d3da232be767b13aa5af1ec827ea9f3c5dc057151
+    row_count: 430
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/cleaned-metallogenic.gpkg.zip
+  - name: cleaned-metallogenic.parquet
+    format: GeoParquet
+    size: 30 KB
+    storage: release
+    description: Metallogenic
+    size_bytes: 30760
+    sha256: 4c432e5a69d39c38db7b434b0dd746ac46e1086b63f2ddb71e5da018f5119e91
+    row_count: 430
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/cleaned-metallogenic.parquet
+  - name: cleaned-mineral-map-index.csv
+    format: CSV
+    size: 697 KB
+    storage: release
+    description: Mineral map index
+    size_bytes: 713538
+    sha256: f2e618879689ea1dc0bdc727fe3f970a80d8991ae9b5c7a2eb08533a7496c27c
+    row_count: 5476
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/cleaned-mineral-map-index.csv
+  - name: cleaned-mineral-map.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 176 KB
+    storage: release
+    description: Mineral map
+    size_bytes: 179891
+    sha256: 41a70d7f42e62fb433fe1dc3378121bfcc272c2202af34b5fe2ab725909587f5
+    row_count: 2554
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/cleaned-mineral-map.gpkg.zip
+  - name: cleaned-mineral-map.parquet
+    format: GeoParquet
+    size: 112 KB
+    storage: release
+    description: Mineral map
+    size_bytes: 114544
+    sha256: b1fcb1981633c3b889eadc23fb905c4a6af912b42af7b2393790eae9691f45e8
+    row_count: 2554
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/cleaned-mineral-map.parquet
+  - name: raw-critical-minerals.parquet
+    format: GeoParquet
+    size: 51 KB
+    storage: release
+    description: Original critical minerals layer
+    size_bytes: 52464
+    sha256: 036858114cba9404a9c3a2f30c2d6a041f2d502b1d903ef37d8e79122cf52765
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Critical_Minerals.parquet
+    row_count: 590
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/raw-critical-minerals.parquet
+  - name: raw-metallogenic.parquet
+    format: GeoParquet
+    size: 50 KB
+    storage: release
+    description: Original metallogenic layer
+    size_bytes: 51448
+    sha256: ec81fc33054a6e5e5d591a984b4734c8f96018334e51df0e4ac5d9dbe80f8148
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGSR_Metallozenic_Points.parquet
+    row_count: 491
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/raw-metallogenic.parquet
+  - name: raw-mineral-map.parquet
+    format: GeoParquet
+    size: 337 KB
+    storage: release
+    description: Original mineral map layer
+    size_bytes: 344908
+    sha256: 08849b4abb2149cb7e4a298c7ad6a26ff7baed66e278657faa2018dc7af79227
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NCOG_NGDR_Mineral_Map.parquet
+    row_count: 5476
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-mineral-sites-2027-01/raw-mineral-map.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-mineral-sites-2027-01
