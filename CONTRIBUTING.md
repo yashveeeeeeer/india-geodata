@@ -65,7 +65,7 @@ Install PyYAML and run `python scripts/generate-catalog.py` with an authenticate
 
 The hourly publisher and the daily and historical rebuilds also require **LLM guide coverage**. They push a candidate to a temporary `aq-check/` branch and wait for the same guide workflow to pass on that commit. A concurrent change to `main` requires a rebase and a new check. Only air quality outputs can use this publishing path.
 
-Local pushes trigger the check directly. Hosted jobs use `workflow_dispatch` because pushes made with the repository token do not start push workflows. If the check fails, inspect **Check LLM guide** in Actions. Resolve the reported problem before retrying publication.
+Local and hosted publishers both need a real push event. A hosted run uses the repository secret `AQ_CHECK_PUSH_TOKEN` only to create the temporary branch. Use a dedicated, expiring credential scoped to this repository with Contents write access and no bypass privileges. The checkout token still makes the ordinary fast-forward to `main`. Provisioning or rotating the secret requires maintainer approval. See the [publication and recovery checks](data/air-quality/operations.md) before enabling this path.
 
 ## Dataset pages and search
 

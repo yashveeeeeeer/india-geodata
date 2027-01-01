@@ -23,7 +23,8 @@ on:
 
 permissions:
   contents: write
-  actions: write  # Dispatch the guide check for the candidate commit.
+  actions: read
+  checks: read
 
 concurrency:
   group: aq-history
@@ -31,6 +32,7 @@ concurrency:
 
 jobs:
   rebuild:
+    if: github.ref == 'refs/heads/main' && github.repository == 'yashveeeeeeer/india-geodata'
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
@@ -62,6 +64,7 @@ jobs:
 
       - name: Commit what changed
         env:
+          AQ_CHECK_PUSH_TOKEN: ${{ secrets.AQ_CHECK_PUSH_TOKEN }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail

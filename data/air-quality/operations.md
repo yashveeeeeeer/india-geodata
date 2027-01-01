@@ -1,0 +1,26 @@
+# Publishing and monitoring air quality
+
+## Required check
+
+[Daily rebuild 104](https://github.com/yashveeeeeeer/india-geodata/actions/runs/53065772312) folded 52 assets and 3,355,221 records. All three attempts to publish `fe8378e48355ee4224cee37bca86ea2697f7121e` failed with GH006. The [first](https://github.com/yashveeeeeeer/india-geodata/actions/runs/53065900454), [second](https://github.com/yashveeeeeeer/india-geodata/actions/runs/53065951506) and [third](https://github.com/yashveeeeeeer/india-geodata/actions/runs/53065998483) runs each reported a successful `LLM guide coverage` check from GitHub Actions on the right SHA. Their event was `workflow_dispatch`. The required check expected an eligible trigger. Compare the [push run](https://github.com/yashveeeeeeer/india-geodata/actions/runs/52736837383) on the accepted commit.
+
+GitHub documents [which events qualify](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks) and [why the default token suppresses push workflows](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow). Keep the required context, app and strict protection unchanged. Never post a substitute success.
+
+1. After review and approval, configure the dedicated repository credential described in [CONTRIBUTING](../../CONTRIBUTING.md#air-quality-updates). Only trusted upstream jobs on main should receive it. Treat the ability to push content as sensitive. Do not expose it to pull requests, logs or local configuration.
+2. The publisher checks paths and the expected parent. It creates a unique temporary `aq-check/*` ref and waits for a successful **push** run of Check LLM guide and the named job in that suite on the exact commit, from Actions app 15368. Only the temporary creation uses the separate credential. The normal checkout credential pushes main and cleans up the temporary ref if it still points to the candidate.
+3. A changed parent requires a new check after rebasing. A declined push on an unchanged parent stops the job. Inspect the rejection and the newest check suite before retrying. Never relax protection. Check for a leftover temporary branch after an interrupted runner.
+4. For an authorized live test, record the successful push event, check suite and check-run IDs. Compare the published SHA with main and the deployed Pages build. Check the archive and the actual JSON on Pages before declaring recovery. Observe the next **scheduled** success too. A manual run cannot establish that cron is working.
+
+## Distinguish a missing observation from a missing run
+
+The hourly source is CPCB by default. A timeout may end with a successful workflow and no publication. Check the source log, the observation timestamp in `latest.json` and the corresponding `aq-live` asset. The optional data.gov.in key applies only to that alternative source. For an authorized local fallback, first inspect the existing scheduler and publisher log on the publishing host. Use a single active archive writer. Two simultaneous read-modify-upload cycles can lose a snapshot. Keep a verified local copy until you have read the uploaded asset back.
+
+The daily job checks the complete downloaded set against the release digests before folding observations by their source date. The hourly publishers read the new file back and compare it with the local bytes before updating the feed. On a hosted runner, a failed job still loses its temporary workspace. Check missing dates against the archive. Never fill them from the latest observation. Compare the daily index and national series with the map, chart and download. A new commit time or a new fetch time cannot make an old observation current.
+
+The hourly freshness schedule, independent six-hour schedule and completion events share a serialized check on main. It checks both pipelines. The limits are eight hours since the latest observation and three days for the daily record. The silence limits are 24 hours for hourly starts and 96 hours for daily starts. One unsuccessful scheduled daily rebuild or three consecutive unsuccessful hourly runs trigger an alert. Disabled workflows are reported directly. Pages gets a 30-minute deployment window measured from the last relevant data change.
+
+Reports are managed only for the corresponding automation account, identifying marker or exact legacy title and signature. A changed set of conditions updates the description. Repeated observations add no comments. Recovery requires a completed successful schedule, a clean local check and matching public content for that pipeline. Unknown schedule state, an incomplete check or an unreachable site fails monitoring and cannot confirm recovery. Watch the watchdog workflows themselves. No in-repository schedule can detect a simultaneous shutdown of every Actions workflow.
+
+## Local checks
+
+Run `python -m unittest discover -s tests -p 'test_aq*.py'`, `node --test tests/aq-aggregation.test.js` and `python scripts/check-aq-freshness.py --max-age-hours 8`. Run the freshness check against current data. Archived test results age out. The health reconciler can write issues when authenticated, so use its mocked tests for local simulations.

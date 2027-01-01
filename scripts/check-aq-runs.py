@@ -1,46 +1,9 @@
 #!/usr/bin/env python3
-"""Ask GitHub whether the hourly workflow is still being run.
+"""Check scheduled starts separately from ingestion and publication.
 
-Every other check here infers "the pipeline is alive" from how old the
-published data is. That reading cannot tell two very different faults apart --
-the source refusing to answer, and the schedule not firing at all -- and it is
-blind to the second by construction. When GitHub stops dispatching a scheduled
-workflow, or disables it outright, the data merely ages, and the stale-data
-issue goes on blaming a feed that nothing ever asked for.
-
-So ask the Actions API instead. It answers two questions:
-
-  the state   whether the workflow is still active, and if not, why GitHub
-              turned it off. A field with the answer in it: no threshold, no
-              inference, no clock.
-  the runs    whether scheduled runs are still starting, and whether the ones
-              that start are finishing.
-
-Between them they separate the causes. Runs are starting and succeeding, but
-the data is old: the fetch is coming back empty, so look at data.gov.in and at
-DATA_GOV_IN_KEY. Runs are not starting at all: look at GitHub, not at the data.
-
-The quiet window is measured rather than guessed. Over this repository's
-history the gaps between scheduled starts of the hourly workflow were 2.1, 2.4,
-2.7, 2.7, 3.2, 3.4, 3.6, 5.1 and 5.5 hours -- a cron of '20 * * * *' that GitHub
-honours perhaps a third of the time. The gaps between successful *publishes*
-run wider still, out to about ten hours, because a run that fetches nothing
-publishes nothing; that is the number the data-age checks have to survive, and
-it is why they keep being retuned. Starts are the tighter signal, and the
-default of 24 hours sits at more than four times the widest one seen. It can
-afford to be loose, because the check that catches the failure everyone is
-actually afraid of is the state field, which is not a clock at all.
-
-Prints a line per check. Exits 0 when the schedule is alive and its runs are
-succeeding, 1 when something is wrong and a person should hear about it, and 2
-when the API could not be read, which says nothing either way. Meant for a
-scheduled workflow that opens an issue on 1 and lets the run go red on 2, so a
-GitHub outage does not open issues about this repository.
-
-Usage:
-    python scripts/check-aq-runs.py [--repo owner/name]
-                                    [--workflow aq-hourly.yml]
-                                    [--quiet-hours 24] [--failures 3]
+Only completed scheduled successes confirm recovery. Exit 1 for persistent
+failures, silence or disabled workflows and 2 for monitor errors. A pending
+run or a short failure streak does not open or close an incident.
 """
 
 import argparse
@@ -179,9 +142,10 @@ def check_runs(runs, workflow, quiet_hours, failures):
     somebody was watching, not that the schedule is alive, and letting one
     stand in for the other is how a dead cron stays hidden for a month."""
     now = datetime.now(timezone.utc)
+    runs = [r for r in runs if r.get("event") == "schedule"]
     dated = sorted((r for r in runs if started(r)), key=started, reverse=True)
-    if runs and not dated:
-        return 2, "UNREADABLE runs: no run carries a start time this can read"
+    if len(runs) != len(dated) or any(started(r) > now + timedelta(minutes=5) for r in dated):
+        return 2, "UNREADABLE runs: invalid scheduled start time"
 
     if not dated:
         # Nothing yet. On a workflow GitHub only learned about this morning
@@ -205,13 +169,15 @@ def check_runs(runs, workflow, quiet_hours, failures):
     # workflow stopped going red over a refused fetch, a failure here means the
     # machinery around the fetch broke, which no amount of waiting will mend.
     done = [r for r in dated if r.get("status") == "completed"]
+    if any(not r.get("conclusion") for r in done):
+        return 2, "UNREADABLE runs: completed run without a conclusion"
     bad = list(itertools.takewhile(lambda r: r.get("conclusion") != "success", done))
     if len(bad) >= failures:
-        how = ", ".join(str(r.get("conclusion") or "no conclusion") for r in bad)
-        where = bad[0].get("html_url") or ""
-        tail = f" -- {where}" if where else ""
-        return 1, (f"FAILING runs: the last {len(bad)} scheduled runs ended {how}; "
-                   f"the schedule is firing but the job is not finishing{tail}")
+        return 1, (f"FAILING runs: {len(bad)} consecutive unsuccessful scheduled runs. "
+                   f"Latest {bad[0].get('conclusion')} {bad[0].get('html_url', '')}")
+
+    if bad or newest.get("status") != "completed":
+        return 0, "PENDING schedule: awaiting a successful scheduled run"
 
     good = sum(1 for r in done if r.get("conclusion") == "success")
     return 0, (f"RUNNING schedule: last scheduled run {started(newest).isoformat()}, "

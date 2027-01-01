@@ -11,9 +11,8 @@ name: Air quality hourly
 # (Linux, Windows and macOS all time out or are refused), so this job runs and
 # publishes nothing. The hour is published instead by scripts/aq-hourly-local.py,
 # run hourly on a computer in India (scripts/install-aq-hourly-task.ps1). This
-# job stays on: if the block lifts it publishes again by itself. If both publish
-# in the same hour, the archive step de-duplicates the readings, and whichever
-# pushes latest.json second gives way to the first.
+# job can publish again as soon as connectivity returns. Keep a single
+# archive writer. Concurrent read-modify-upload cycles can lose observations.
 #
 # The archive is a Release asset, not a committed file: an hourly commit of a
 # growing data file would put gigabytes into git history within a year.
@@ -22,14 +21,8 @@ name: Air quality hourly
 # temporarily, and the page carries on showing the hour before. So a failed
 # fetch publishes nothing, skips the rest of the run, and says so.
 #
-# It does not decide whether that matters. Judging it here would mean a
-# threshold on how old the feed is, and GitHub runs this schedule every three
-# hours or so rather than every hour, so any threshold tight enough to catch a
-# real outage also fires on an ordinary gap. That judgement is made elsewhere,
-# on its own schedule: aq-freshness.yml asks whether the published data has
-# stopped moving, and aq-watchdog.yml asks whether this workflow is still being
-# run at all. Two questions, not two opinions on the same one -- and between
-# them they say which of the two it is.
+# The shared watchdog checks both the schedule and the age of the
+# observations on main and Pages. A green run can still leave stale data.
 
 on:
   schedule:
@@ -38,7 +31,8 @@ on:
 
 permissions:
   contents: write
-  actions: write  # Dispatch the guide check for the candidate commit.
+  actions: read
+  checks: read
 
 concurrency:
   group: aq-hourly
@@ -46,6 +40,7 @@ concurrency:
 
 jobs:
   fetch:
+    if: github.ref == 'refs/heads/main' && github.repository == 'yashveeeeeeer/india-geodata'
     runs-on: ubuntu-latest
     # A backstop only. The fetch keeps its own ten-minute deadline and exits
     # quietly when it runs out, which is what should normally happen; this is
@@ -99,11 +94,8 @@ jobs:
           # Distinguish "no archive yet" from "the download failed". Treating a
           # failed download as an empty day would make the upload below clobber
           # the whole day's accumulated readings with just this hour's.
-          if ! gh release view aq-live >/dev/null 2>&1; then
-            echo "release aq-live does not exist yet"
-            echo "existing=" >> "$GITHUB_ENV"
-          elif gh release view aq-live --json assets \
-                 --jq '.assets[].name' | grep -qx "aq-$day.parquet"; then
+          names=$(gh release view aq-live --json assets --jq '.assets[].name')
+          if grep -qxF "aq-$day.parquet" <<< "$names"; then
             echo "archive for $day exists; it must download cleanly before we rewrite it"
             gh release download aq-live --pattern "aq-$day.parquet" --dir .aq-archive --clobber
             echo "existing=.aq-archive/aq-$day.parquet" >> "$GITHUB_ENV"
@@ -127,10 +119,8 @@ jobs:
         run: |
           set -euo pipefail
           day=$(TZ=Asia/Kolkata date +%F)
-          gh release view aq-live >/dev/null 2>&1 || \
-            gh release create aq-live --title "Air quality, live archive" --notes \
-              "Hourly CPCB readings, one Parquet file per day. Rebuilt by .github/workflows/aq-hourly.yml."
           gh release upload aq-live ".aq-archive/aq-$day.parquet" --clobber
+          python scripts/aq_check_archive.py --uploaded ".aq-archive/aq-$day.parquet"
           # Only now are the snapshots safe to drop. Deleting them earlier would
           # lose the hour outright if this upload failed.
           rm -f .aq-snapshots/aq-*.csv
@@ -138,6 +128,7 @@ jobs:
       - name: Commit the refreshed feed
         if: steps.fetch.outputs.ok == 'true'
         env:
+          AQ_CHECK_PUSH_TOKEN: ${{ secrets.AQ_CHECK_PUSH_TOKEN }}
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail

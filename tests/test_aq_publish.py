@@ -2,6 +2,7 @@
 
 from contextlib import chdir
 import json
+import os
 from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
@@ -17,6 +18,10 @@ def git(*args):
 
 class PublishTests(unittest.TestCase):
     def setUp(self):
+        # Local bare remotes need no network credentials.
+        token = patch.object(os, "environ", dict(os.environ, AQ_CHECK_PUSH_TOKEN="test"))
+        token.start()
+        self.addCleanup(token.stop)
         tmp = TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.enterContext(chdir(tmp.name))
@@ -41,9 +46,8 @@ class PublishTests(unittest.TestCase):
         sha = self.commit(self.latest, "refresh")
         for hosted in (True, False):
             with self.subTest(hosted=hosted):
-                def check(branch, candidate, on_actions):
+                def check(branch, candidate):
                     self.assertEqual(sha, candidate)
-                    self.assertEqual(hosted, on_actions)
                     self.assertEqual(git("ls-remote", "origin", branch).split()[0], sha)
                     self.assertEqual(git("ls-remote", "origin", "main").split()[0], self.base)
                 with patch.object(publisher, "wait_for_guide", side_effect=check) as wait:
@@ -80,33 +84,46 @@ class PublishTests(unittest.TestCase):
 
 
 class WorkflowTests(unittest.TestCase):
-    def response(self, sha="candidate", result="success"):
+    def response(self, sha="candidate", result="success", event="push"):
         run = {"head_sha": sha, "head_branch": "aq-check/test", "status": "completed",
-               "conclusion": result, "html_url": "https://example.org/run"}
+               "event": event, "check_suite_id": 42, "conclusion": result, "html_url": "run"}
         return subprocess.CompletedProcess([], 0, json.dumps({"workflow_runs": [run]}))
 
+    def checks(self, **overrides):
+        check = {"name": "LLM guide coverage", "app": {"id": 15368}, "check_suite": {"id": 42},
+                 "head_sha": "candidate", "status": "completed", "conclusion": "success"}
+        return subprocess.CompletedProcess([], 0, json.dumps({"check_runs": [check | overrides]}))
+
     @patch.object(publisher.time, "sleep")
-    def test_dispatch_only_for_hosted_jobs_and_ignore_other_commits(self, sleep):
-        for hosted in (True, False):
-            results = [self.response("other"), self.response()]
-            if hosted:
-                results.insert(0, None)
-            with patch.object(publisher, "run", side_effect=results) as run:
-                publisher.wait_for_guide("aq-check/test", "candidate", hosted)
-                first = run.call_args_list[0].args
-                self.assertEqual(first[:3] == ("gh", "workflow", "run"), hosted)
-                self.assertIn("head_sha=candidate", run.call_args.args[-1])
-                self.assertIn("workflow_dispatch" if hosted else "event=push", run.call_args.args[-1])
-                sleep.assert_called_once()
-                sleep.reset_mock()
+    def test_require_push_and_context_on_same_sha_app_and_suite(self, sleep):
+        results = [self.response("other"), self.response(event="workflow_dispatch")]
+        for wrong in ({"app": {"id": 1}}, {"name": "other"}, {"check_suite": {"id": 1}},
+                      {"head_sha": "other"}, {"status": "queued"}, {}):
+            results += [self.response(), self.checks(**wrong)]
+        with patch.object(publisher, "run", side_effect=results) as run:
+            publisher.wait_for_guide("aq-check/test", "candidate")
+            self.assertEqual(sleep.call_count, 7)
+            self.assertIn("event=push", run.call_args_list[0].args[-1])
+            self.assertIn("check-suites/42/check-runs", run.call_args.args[-1])
 
     def test_failed_cancelled_or_skipped_runs_stop_publication(self):
         for result in ("failure", "cancelled", "skipped"):
             with patch.object(publisher, "run", return_value=self.response(result=result)):
                 with self.assertRaisesRegex(RuntimeError, "did not pass"):
-                    publisher.wait_for_guide("aq-check/test", "candidate", False)
+                    publisher.wait_for_guide("aq-check/test", "candidate")
+        with patch.object(publisher, "run", side_effect=[self.response(), self.checks(conclusion="skipped")]):
+            with self.assertRaisesRegex(RuntimeError, "did not pass"):
+                publisher.wait_for_guide("aq-check/test", "candidate")
 
     def test_no_result_times_out(self):
         with patch.object(publisher, "WAIT_SECONDS", 0):
             with self.assertRaisesRegex(RuntimeError, "Timed out"):
-                publisher.wait_for_guide("aq-check/test", "candidate", False)
+                publisher.wait_for_guide("aq-check/test", "candidate")
+
+    def test_missing_or_default_hosted_token_stops_before_push(self):
+        for token in ("", "checkout"):
+            with patch.object(os, "environ", dict(os.environ, AQ_CHECK_PUSH_TOKEN=token, GH_TOKEN="checkout")):
+                with patch.object(publisher, "run") as run:
+                    with self.assertRaisesRegex(RuntimeError, "AQ_CHECK_PUSH_TOKEN"):
+                        publisher.push_candidate("refs/heads/aq-check/test", "candidate", True)
+                    run.assert_not_called()
