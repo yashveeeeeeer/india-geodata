@@ -1,0 +1,244 @@
+{
+  "name": "education-school-programmes",
+  "category": "education",
+  "title": "Atal Tinkering Labs and Tribal Welfare Schools",
+  "level": "school",
+  "description": "Three school maps cover 3,004 Atal Tinkering Lab sites, 95 Eklavya model residential schools and 37,122 schools in the Tribal Welfare Department list.",
+  "coverage": {
+    "spatial": "India. Coverage varies by programme",
+    "temporal": "School years unverified. Files archived in March 2026"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "BharatMaps via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Atal Tinkering Labs and Tribal Welfare Schools source files",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/education",
+      "authority": "BharatMaps via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-school-programmes-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-eklavya-index.csv",
+      "format": "CSV",
+      "size_bytes": 18046,
+      "size": "18 KB",
+      "description": "Eklavya index",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "e3366cfa5a86847c959a289970298025203e5c03837f291d56e2eb696ae7e25d",
+      "derived": true,
+      "row_count": 95
+    },
+    {
+      "filename": "cleaned-eklavya.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 13140,
+      "size": "13 KB",
+      "description": "Eklavya",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "5d4adfb8b29f0bd160441f8695ec47d1a5c76c4afd06665657e6037ce8375b8c",
+      "derived": true,
+      "row_count": 95
+    },
+    {
+      "filename": "cleaned-eklavya.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 20103,
+      "size": "20 KB",
+      "description": "Eklavya",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "7dd6ece67ed1364003b2e6dac974c77a855a88a742e5ea0a309ef2a2b5a70f06",
+      "derived": true,
+      "row_count": 95
+    },
+    {
+      "filename": "cleaned-tinkering-labs-index.csv",
+      "format": "CSV",
+      "size_bytes": 468651,
+      "size": "458 KB",
+      "description": "Tinkering labs index",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "1a50ad2580510d8fccdca9aeff2514007558681b4279525b54b31935c57b1967",
+      "derived": true,
+      "row_count": 3074
+    },
+    {
+      "filename": "cleaned-tinkering-labs.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 231311,
+      "size": "226 KB",
+      "description": "Tinkering labs",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "6ef0c3e5b5153da3785317d3f0fb6a0b5dfc69c733da81d6e32480bb83b476a5",
+      "derived": true,
+      "row_count": 3004
+    },
+    {
+      "filename": "cleaned-tinkering-labs.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 150474,
+      "size": "147 KB",
+      "description": "Tinkering labs",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "8a89740c04f24eaf32bbccdadbad644efb84ef1b7da04798524917870fccde06",
+      "derived": true,
+      "row_count": 3004
+    },
+    {
+      "filename": "cleaned-tribal-welfare-index.csv",
+      "format": "CSV",
+      "size_bytes": 5816199,
+      "size": "5.5 MB",
+      "description": "Tribal welfare index",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "98f67cce2dde6db6be6ac63d3f2a69da0e8b0b3c5990186ba623981909ef118b",
+      "derived": true,
+      "row_count": 38171
+    },
+    {
+      "filename": "cleaned-tribal-welfare.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 2204514,
+      "size": "2.1 MB",
+      "description": "Tribal welfare",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "778390a6cfe320e88a70fa4320d3f17d9d4d89e234404b1026810889c8257e12",
+      "derived": true,
+      "row_count": 37122
+    },
+    {
+      "filename": "cleaned-tribal-welfare.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1235790,
+      "size": "1.2 MB",
+      "description": "Tribal welfare",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "3274b94f908973f7b1d507bdd84bce11a34961eb83efb2fdd2aafd983cdff4d9",
+      "derived": true,
+      "row_count": 37122
+    },
+    {
+      "filename": "raw-eklavya.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 14115,
+      "size": "14 KB",
+      "description": "Original eklavya layer",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "c70cadef6e7cde352e1fca6b97be24a04e04387624ab30e9ac0288b03c3d64e6",
+      "derived": false,
+      "row_count": 95,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/education/Bharatmaps_Ekalabya_Model_Residential_Schools.parquet"
+    },
+    {
+      "filename": "raw-tinkering-labs.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 267204,
+      "size": "261 KB",
+      "description": "Original tinkering labs layer",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "70f6c3c65d907e724ae6f960e19255d088253a9ee5cb1ac1a0607bbf666b09c7",
+      "derived": false,
+      "row_count": 3074,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/education/Bharatmaps_AtalTinkeringLabs.parquet"
+    },
+    {
+      "filename": "raw-tribal-welfare.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 2550617,
+      "size": "2.4 MB",
+      "description": "Original tribal welfare layer",
+      "storage": "release",
+      "release_tag": "india-school-programmes-2027-01",
+      "sha256": "d4cce3b5d5f021b11ec9e92e44c93f87e663228a6a1e69a7ef297ffe9356ef52",
+      "derived": false,
+      "row_count": 38171,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/education/Bharatmaps_Tribal_Welfare_Schools.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-tinkering-labs.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/education/Bharatmaps_AtalTinkeringLabs.parquet",
+      "size_bytes": 267204,
+      "sha256": "70f6c3c65d907e724ae6f960e19255d088253a9ee5cb1ac1a0607bbf666b09c7",
+      "retrieved_at": "2027-01-01T22:56:07.525851+00:00",
+      "row_count": 3074
+    },
+    {
+      "filename": "raw-eklavya.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/education/Bharatmaps_Ekalabya_Model_Residential_Schools.parquet",
+      "size_bytes": 14115,
+      "sha256": "c70cadef6e7cde352e1fca6b97be24a04e04387624ab30e9ac0288b03c3d64e6",
+      "retrieved_at": "2027-01-01T22:56:08.792149+00:00",
+      "row_count": 95
+    },
+    {
+      "filename": "raw-tribal-welfare.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/education/Bharatmaps_Tribal_Welfare_Schools.parquet",
+      "size_bytes": 2550617,
+      "sha256": "d4cce3b5d5f021b11ec9e92e44c93f87e663228a6a1e69a7ef297ffe9356ef52",
+      "retrieved_at": "2027-01-01T22:56:47.461087+00:00",
+      "row_count": 38171
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/school_programmes.py",
+  "join_guidance": "Use school_code within each list. Preserve leading zeros. The three lists overlap and do not measure current programme participation. Source_row gives the position in the original file, starting at one. The index records why a location was withheld. State and district codes describe the mapped point.",
+  "limitations": [
+    "The lab list contains 21 repeated rows and eight codes with conflicting locations. The maps exclude shared points, ambiguous districts and state mismatches. Nineteen tribal welfare records have coordinates that disagree with their geometry. All remain in the index without mapped coordinates."
+  ],
+  "row_unit": "One school code per mapped record within each list. Each index keeps all source rows."
+}
