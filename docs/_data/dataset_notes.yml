@@ -286,3 +286,18 @@ healthcare-health-directories:
   related:
   - healthcare-access
   - healthcare-facilities
+infrastructure-service-centres:
+  aliases:
+  - CSC
+  - MeitY
+  - Aadhar
+  - Aadhaar enrolment
+  advice: Keep the 12-digit CSC identifier as text. These files cannot establish which centres are open today.
+  picks:
+  - - cleaned-common-service.gpkg.zip
+    - Common Service Centres
+  - - cleaned-aadhaar.gpkg.zip
+    - Aadhaar locations
+  related:
+  - indian_communications
+  - economy-digital-banking
