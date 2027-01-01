@@ -204,3 +204,21 @@ reference-cors:
   related:
   - soi-reference
   - admin-districts
+education-school-programmes:
+  aliases:
+  - ATL
+  - Atal Tinkering Lab
+  - EMRS
+  - Eklavya
+  - tribal schools
+  advice: Keep the 11-digit school code as text. The Eklavya and tribal welfare lists share 84 school codes.
+  picks:
+  - - cleaned-tinkering-labs.gpkg.zip
+    - Atal labs
+  - - cleaned-eklavya.gpkg.zip
+    - Eklavya schools
+  - - cleaned-tribal-welfare.gpkg.zip
+    - Tribal welfare schools
+  related:
+  - education-school-profiles
+  - education-access
