@@ -1,0 +1,130 @@
+{
+  "name": "economy-digital-banking",
+  "category": "economy",
+  "title": "Digital Banking Units",
+  "level": "banking unit",
+  "description": "Locations and opening dates for 111 digital banking units operated by 27 banks in the RBI directory.",
+  "coverage": {
+    "spatial": "India. Locations in 101 districts",
+    "temporal": "2025 directory. Recorded opening dates from June 2022 to March 2025"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Reserve Bank of India via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "RBI Banks Digital Banking Units",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/banking",
+      "authority": "Reserve Bank of India via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-digital-banking-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-digital-banking-index.csv",
+      "format": "CSV",
+      "size_bytes": 20914,
+      "size": "20 KB",
+      "description": "Digital banking index",
+      "storage": "release",
+      "release_tag": "india-digital-banking-2027-01",
+      "sha256": "669cde6286c15385c36258ea9f3ebae2b763291c48bfc42c953fec46c01ae8f3",
+      "derived": true,
+      "row_count": 111
+    },
+    {
+      "filename": "cleaned-digital-banking.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 15252,
+      "size": "15 KB",
+      "description": "Digital banking",
+      "storage": "release",
+      "release_tag": "india-digital-banking-2027-01",
+      "sha256": "f9c3c21a22ee3c009a526b7d37467eeeb738cbaaea8c4dfbab47a52c5f5ba713",
+      "derived": true,
+      "row_count": 111
+    },
+    {
+      "filename": "cleaned-digital-banking.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 23677,
+      "size": "23 KB",
+      "description": "Digital banking",
+      "storage": "release",
+      "release_tag": "india-digital-banking-2027-01",
+      "sha256": "e088a83dcb83a1cb8caf1f019cc4429f43fbed1d21f7c22b9a58ddba8e2a6768",
+      "derived": true,
+      "row_count": 111
+    },
+    {
+      "filename": "raw-digital-banking.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 25792,
+      "size": "25 KB",
+      "description": "Original digital banking layer",
+      "storage": "release",
+      "release_tag": "india-digital-banking-2027-01",
+      "sha256": "305d2d909a6fb1217d83b8ebbc318098f33c957944daecd3649bfe014514803a",
+      "derived": false,
+      "row_count": 111,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/banking/RBI_Banks_DBU_2025.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-digital-banking.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/banking/RBI_Banks_DBU_2025.parquet",
+      "size_bytes": 25792,
+      "sha256": "305d2d909a6fb1217d83b8ebbc318098f33c957944daecd3649bfe014514803a",
+      "retrieved_at": "2027-01-01T22:56:18.774884+00:00",
+      "row_count": 111
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/digital_banking.py",
+  "join_guidance": "The map and index use the same unit code. The RBI population group describes the centre. The mapped district comes from the point and can differ from the district recorded by the bank. The directory is a snapshot and cannot establish current operating status.",
+  "limitations": [
+    "All 111 codes and locations are distinct. Opening dates come from actualOpenDate, recorded in milliseconds. Converting to Indian time before taking the calendar date preserves midnight openings. The file contains 82 openings in 2022, 11 in 2023, 12 in 2024 and six in 2025."
+  ],
+  "row_unit": "One digital banking unit per RBI part 1 code."
+}
