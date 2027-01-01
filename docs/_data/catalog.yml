@@ -20169,3 +20169,100 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-delhi-land-use-2027-01/raw-delhi-land-use.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-delhi-land-use-2027-01
+- name: env-cartodem-index
+  title: CartoDEM Elevation Tile Index
+  description: Find 373 CartoDEM tiles by grid code or footprint. Each entry links
+    to the original file and an elevation raster adjusted to EGM2008.
+  category: environment
+  level: elevation tile
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-cartodem-index-2027-01
+  url: data/environment/cartodem-index
+  sources:
+  - name: CartoDEM Elevation Tile Index source files
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/cartodem-30m-v3r1
+    authority: ISRO and NRSC through Bhuvan via Indian Open Maps
+  - name: Bhuvan CartoDEM 30m v3r1 Grid
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/cartodem-30m-v3r1-orig
+    authority: ISRO and NRSC through Bhuvan via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: ISRO and NRSC through Bhuvan. Adjusted tiles and index by Indian
+    Open Maps using Copernicus GLO-30 masks. Credit to the DataMeet community. Outline
+    check uses Survey of India. Original source terms apply.
+  coverage:
+    spatial: One-degree tiles intersecting the India reference outline
+    temporal: CartoDEM version 3 release 1. Acquisition dates are unavailable
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-cartodem-lookup.csv
+    format: CSV
+    size: 103 KB
+    storage: release
+    description: Cartodem lookup
+    size_bytes: 105897
+    sha256: d25e6f9d3b0cd6edce3f6bb55ffa1044d0a4b323fb4640fbb868a28f27440b79
+    row_count: 373
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-cartodem-index-2027-01/cleaned-cartodem-lookup.csv
+  - name: cleaned-cartodem.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 23 KB
+    storage: release
+    description: Cartodem
+    size_bytes: 23922
+    sha256: b91045fb57d9b984b4a02242623de9dd3e5e6b0bf66448cd3b541d8a845d4ee7
+    row_count: 373
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-cartodem-index-2027-01/cleaned-cartodem.gpkg.zip
+  - name: cleaned-cartodem.parquet
+    format: GeoParquet
+    size: 19 KB
+    storage: release
+    description: Cartodem
+    size_bytes: 19783
+    sha256: bb60b609db56829507728f2dc6485583846d8abfde34f5d55ec0bc2a8f029699
+    row_count: 373
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-cartodem-index-2027-01/cleaned-cartodem.parquet
+  - name: raw-cartodem.parquet
+    format: GeoParquet
+    size: 47 KB
+    storage: publisher
+    description: Original cartodem layer
+    size_bytes: 48619
+    sha256: 88d0ca55ff13e132f2c695a2a100ffce36b812c34a2734e334d93a9fbf8fb4c2
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/cartodem-30m-v3r1/Bhuvan_CartoDEM_v3r1_EGM2008.stac.parquet
+    row_count: 543
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/cartodem-30m-v3r1/Bhuvan_CartoDEM_v3r1_EGM2008.stac.parquet
+  - name: raw-grid.parquet
+    format: GeoParquet
+    size: 15 KB
+    storage: publisher
+    description: Original grid layer
+    size_bytes: 15210
+    sha256: adf0e9e3d296fcc57a016129b06cb89b374dd685ffeb518189d0e18a32540fa0
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/cartodem-30m-v3r1-orig/Bhuvan_CartoDEM_v3r1_grid.parquet
+    row_count: 543
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/cartodem-30m-v3r1-orig/Bhuvan_CartoDEM_v3r1_grid.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 561 bytes
+    storage: release
+    description: Original file URLs, sizes and checksums
+    size_bytes: 561
+    sha256: a74470603179f72f80d9210b08d21ece90989609a77029de466380335ada8065
+    row_count: 2
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-cartodem-index-2027-01/raw-sources.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-cartodem-index-2027-01
