@@ -1,0 +1,165 @@
+{
+  "name": "energy-coalfields",
+  "category": "energy",
+  "title": "Coal Blocks and Coalfield Basins",
+  "level": "coal block or basin",
+  "description": "Boundaries of 1,060 coal blocks and 62 coalfield basinal areas. The block file includes exploration categories.",
+  "coverage": {
+    "spatial": "India. Coverage varies by coalfield",
+    "temporal": "Archived in March 2026. Exploration dates are unknown"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "National Geoscience Data Repository via Indian Open Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Coal Blocks and Coalfield Basins source files",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/mining",
+      "authority": "National Geoscience Data Repository via Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-coalfields-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-coal-basins-records.csv",
+      "format": "CSV",
+      "size_bytes": 4194,
+      "size": "4 KB",
+      "description": "Coal basins records",
+      "storage": "release",
+      "release_tag": "india-coalfields-2027-01",
+      "sha256": "ffa857397af247534923ad8ad420e00010325a50e35390de09e9538e50148702",
+      "derived": true,
+      "row_count": 62
+    },
+    {
+      "filename": "cleaned-coal-basins.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 879914,
+      "size": "859 KB",
+      "description": "Coal basins",
+      "storage": "release",
+      "release_tag": "india-coalfields-2027-01",
+      "sha256": "34046617fb8dcf545f3773f5aaab64963b6c4e0a8fe46ca340c7d3a4c24b3dc8",
+      "derived": true,
+      "row_count": 62
+    },
+    {
+      "filename": "cleaned-coal-basins.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1046333,
+      "size": "1022 KB",
+      "description": "Coal basins",
+      "storage": "release",
+      "release_tag": "india-coalfields-2027-01",
+      "sha256": "c470b6026a6a5595609d96647d47e82c199f96477a4a8410ae1044b1a86f624c",
+      "derived": true,
+      "row_count": 62
+    },
+    {
+      "filename": "cleaned-coal-blocks-records.csv",
+      "format": "CSV",
+      "size_bytes": 94280,
+      "size": "92 KB",
+      "description": "Coal blocks records",
+      "storage": "release",
+      "release_tag": "india-coalfields-2027-01",
+      "sha256": "162d04187386ddbe73d0ff5b00928f5b8178a15067f3e0b9194b64abb3939d4b",
+      "derived": true,
+      "row_count": 1060
+    },
+    {
+      "filename": "cleaned-coal-blocks.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 2560947,
+      "size": "2.4 MB",
+      "description": "Coal blocks",
+      "storage": "release",
+      "release_tag": "india-coalfields-2027-01",
+      "sha256": "146658a9451e60440adabde2127abc642104629d0488aac7188809c53effdba1",
+      "derived": true,
+      "row_count": 1060
+    },
+    {
+      "filename": "cleaned-coal-blocks.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 3056975,
+      "size": "2.9 MB",
+      "description": "Coal blocks",
+      "storage": "release",
+      "release_tag": "india-coalfields-2027-01",
+      "sha256": "1f7c1d17add49dd4dc7dadd21f8d514705d01b9e9aa6447102e93f082e3b6ebe",
+      "derived": true,
+      "row_count": 1060
+    },
+    {
+      "filename": "raw-coal-basins.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1034599,
+      "size": "1010 KB",
+      "description": "Original coal basins layer",
+      "storage": "release",
+      "release_tag": "india-coalfields-2027-01",
+      "sha256": "029d4df286f905d6892dcdc855e06fdc42f7ea1daad8e87c232d29e465ab952d",
+      "derived": false,
+      "row_count": 62,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Coalfields_Basinal_Area.parquet"
+    },
+    {
+      "filename": "raw-coal-blocks.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 2737703,
+      "size": "2.6 MB",
+      "description": "Original coal blocks layer",
+      "storage": "release",
+      "release_tag": "india-coalfields-2027-01",
+      "sha256": "98775e9e9d1d1f23deb2f75d893cf312901287c441ef9fcb81abd45ca567b9ed",
+      "derived": false,
+      "row_count": 1060,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Coal_Blocks.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-coal-blocks.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Coal_Blocks.parquet",
+      "size_bytes": 2737703,
+      "sha256": "98775e9e9d1d1f23deb2f75d893cf312901287c441ef9fcb81abd45ca567b9ed",
+      "retrieved_at": "2027-01-01T22:56:28.122836+00:00",
+      "row_count": 1060
+    },
+    {
+      "filename": "raw-coal-basins.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Coalfields_Basinal_Area.parquet",
+      "size_bytes": 1034599,
+      "sha256": "029d4df286f905d6892dcdc855e06fdc42f7ea1daad8e87c232d29e465ab952d",
+      "retrieved_at": "2027-01-01T22:56:28.400272+00:00",
+      "row_count": 62
+    }
+  ],
+  "build_script": "scripts/release_layers/coalfields.py",
+  "join_guidance": "The area_m2 field gives each feature’s area in square metres using EPSG:6933. The overlap field marks features sharing more than one square metre with another feature in the same layer. Dissolve overlaps before measuring combined coverage. The files cannot establish current mining rights or coal production.",
+  "limitations": [
+    "Repairs to 15 block geometries and five basin geometries changed each area by less than 0.0001%. The checks found 281 overlapping pairs of blocks and five pairs of basins above one square metre. The shapes retain those overlaps."
+  ],
+  "row_unit": "One exploration block or basinal area per source polygon record."
+}

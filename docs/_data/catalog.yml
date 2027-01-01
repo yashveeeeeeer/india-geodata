@@ -19980,3 +19980,117 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-sacred-places-2027-01/raw-sacred-places.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-sacred-places-2027-01
+- name: energy-coalfields
+  title: Coal Blocks and Coalfield Basins
+  description: Boundaries of 1,060 coal blocks and 62 coalfield basinal areas. The
+    block file includes exploration categories.
+  category: energy
+  level: coal block or basin
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-coalfields-2027-01
+  url: data/energy/coalfields
+  sources:
+  - name: Coal Blocks and Coalfield Basins source files
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/mining
+    authority: National Geoscience Data Repository via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: National Geoscience Data Repository via Indian Open Maps. Credit
+    to the DataMeet community. Outline check uses Survey of India. Original source
+    terms apply.
+  coverage:
+    spatial: India. Coverage varies by coalfield
+    temporal: Archived in March 2026. Exploration dates are unknown
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-coal-basins-records.csv
+    format: CSV
+    size: 4 KB
+    storage: release
+    description: Coal basins records
+    size_bytes: 4194
+    sha256: ffa857397af247534923ad8ad420e00010325a50e35390de09e9538e50148702
+    row_count: 62
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coalfields-2027-01/cleaned-coal-basins-records.csv
+  - name: cleaned-coal-basins.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 859 KB
+    storage: release
+    description: Coal basins
+    size_bytes: 879914
+    sha256: 34046617fb8dcf545f3773f5aaab64963b6c4e0a8fe46ca340c7d3a4c24b3dc8
+    row_count: 62
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coalfields-2027-01/cleaned-coal-basins.gpkg.zip
+  - name: cleaned-coal-basins.parquet
+    format: GeoParquet
+    size: 1022 KB
+    storage: release
+    description: Coal basins
+    size_bytes: 1046333
+    sha256: c470b6026a6a5595609d96647d47e82c199f96477a4a8410ae1044b1a86f624c
+    row_count: 62
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coalfields-2027-01/cleaned-coal-basins.parquet
+  - name: cleaned-coal-blocks-records.csv
+    format: CSV
+    size: 92 KB
+    storage: release
+    description: Coal blocks records
+    size_bytes: 94280
+    sha256: 162d04187386ddbe73d0ff5b00928f5b8178a15067f3e0b9194b64abb3939d4b
+    row_count: 1060
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coalfields-2027-01/cleaned-coal-blocks-records.csv
+  - name: cleaned-coal-blocks.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 2.4 MB
+    storage: release
+    description: Coal blocks
+    size_bytes: 2560947
+    sha256: 146658a9451e60440adabde2127abc642104629d0488aac7188809c53effdba1
+    row_count: 1060
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coalfields-2027-01/cleaned-coal-blocks.gpkg.zip
+  - name: cleaned-coal-blocks.parquet
+    format: GeoParquet
+    size: 2.9 MB
+    storage: release
+    description: Coal blocks
+    size_bytes: 3056975
+    sha256: 1f7c1d17add49dd4dc7dadd21f8d514705d01b9e9aa6447102e93f082e3b6ebe
+    row_count: 1060
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coalfields-2027-01/cleaned-coal-blocks.parquet
+  - name: raw-coal-basins.parquet
+    format: GeoParquet
+    size: 1010 KB
+    storage: release
+    description: Original coal basins layer
+    size_bytes: 1034599
+    sha256: 029d4df286f905d6892dcdc855e06fdc42f7ea1daad8e87c232d29e465ab952d
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Coalfields_Basinal_Area.parquet
+    row_count: 62
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coalfields-2027-01/raw-coal-basins.parquet
+  - name: raw-coal-blocks.parquet
+    format: GeoParquet
+    size: 2.6 MB
+    storage: release
+    description: Original coal blocks layer
+    size_bytes: 2737703
+    sha256: 98775e9e9d1d1f23deb2f75d893cf312901287c441ef9fcb81abd45ca567b9ed
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Coal_Blocks.parquet
+    row_count: 1060
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coalfields-2027-01/raw-coal-blocks.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-coalfields-2027-01
