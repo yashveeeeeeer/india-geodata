@@ -18359,3 +18359,94 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-solar-footprints-2026-12/raw-solar-2023.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-solar-footprints-2026-12
+- name: reference-cors
+  title: Survey of India GNSS Reference Stations
+  description: Locations of 1,030 satellite positioning reference stations. The directory
+    lists 1,035 station IDs.
+  category: reference
+  level: station
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-cors-2027-01
+  url: data/reference/cors
+  sources:
+  - name: Survey Of India Continuously Operating Reference Stations
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/misc
+    authority: Survey of India via Indian Open Maps
+  - name: CORS station map
+    url: https://corswebmap.surveyofindia.gov.in/
+    authority: Survey of India
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Survey of India via Indian Open Maps. Credit to the DataMeet community.
+    Boundary checks use LGD and Survey of India. Original source terms apply.
+  coverage:
+    spatial: India
+    temporal: Directory snapshot archived in March 2026. Survey dates are unavailable
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-cors-index.csv
+    format: CSV
+    size: 104 KB
+    storage: release
+    description: Cors index
+    size_bytes: 106641
+    sha256: 6e10bea1f5242a76cd6b78f091c63beb49ea8bf9bcb009e34c57177aea3ffed9
+    row_count: 1035
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-cors-2027-01/cleaned-cors-index.csv
+  - name: cleaned-cors.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 71 KB
+    storage: release
+    description: Cors
+    size_bytes: 73140
+    sha256: 731ee581fcecc16853db832da71b2c7ae85676f79fcc90e25c359108c3e2f7e9
+    row_count: 1030
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-cors-2027-01/cleaned-cors.gpkg.zip
+  - name: cleaned-cors.parquet
+    format: GeoParquet
+    size: 50 KB
+    storage: release
+    description: Cors
+    size_bytes: 51130
+    sha256: 3d5d01e43cc3da04055ef848d4661a5153b6eba57f5cbdd1eab0d2b0085d552c
+    row_count: 1030
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-cors-2027-01/cleaned-cors.parquet
+  - name: raw-cors.parquet
+    format: GeoParquet
+    size: 79 KB
+    storage: publisher
+    description: Original cors layer
+    size_bytes: 81289
+    sha256: 5298b2a3c5a2798f390e544acc85c5bd196fbe392055214d7e6c0d4ca187c1b1
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/misc/SOI_CORS_locations.parquet
+    row_count: 1035
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/misc/SOI_CORS_locations.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 277 bytes
+    storage: release
+    description: Original file URLs, sizes and checksums
+    size_bytes: 277
+    sha256: 8d4d05ed8414a7e5a1a489ad19c8e044f730fddebff94465eab7326daa4b4c83
+    row_count: 1
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-cors-2027-01/raw-sources.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-cors-2027-01
