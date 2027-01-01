@@ -1,0 +1,187 @@
+{
+  "name": "energy-fuel-plants",
+  "category": "energy",
+  "title": "Ethanol Plants and Oil Refineries",
+  "level": "plant location",
+  "description": "Locations of 304 ethanol plants and 22 oil refinery sites in the VEDAS energy directory.",
+  "coverage": {
+    "spatial": "India. Ethanol plants in 126 districts and refineries in 20",
+    "temporal": "Directory archived in March 2026. Observation dates are unknown"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "VEDAS, Space Applications Centre, ISRO via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Ethanol Plants and Oil Refineries source files",
+      "url": "https://github.com/ramSeraph/indian_power_infra/releases/tag/power-sources",
+      "authority": "VEDAS, Space Applications Centre, ISRO via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-fuel-plants-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-ethanol-index.csv",
+      "format": "CSV",
+      "size_bytes": 35019,
+      "size": "34 KB",
+      "description": "Ethanol index",
+      "storage": "release",
+      "release_tag": "india-fuel-plants-2027-01",
+      "sha256": "94215942fc065a5fd776daf115a4df1388cfd6beec9d796bb190e151319aef2f",
+      "derived": true,
+      "row_count": 320
+    },
+    {
+      "filename": "cleaned-ethanol.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 26390,
+      "size": "26 KB",
+      "description": "Ethanol",
+      "storage": "release",
+      "release_tag": "india-fuel-plants-2027-01",
+      "sha256": "e7514bbcea703b76abe6843c910716f31f5d56fcfe46d3c48ba8e2d8e2adf49c",
+      "derived": true,
+      "row_count": 304
+    },
+    {
+      "filename": "cleaned-ethanol.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 27197,
+      "size": "27 KB",
+      "description": "Ethanol",
+      "storage": "release",
+      "release_tag": "india-fuel-plants-2027-01",
+      "sha256": "dfe337cf9259fc14b9226d397400eefb52dca114978d40d82f78819515004d5f",
+      "derived": true,
+      "row_count": 304
+    },
+    {
+      "filename": "cleaned-refineries-index.csv",
+      "format": "CSV",
+      "size_bytes": 2991,
+      "size": "3 KB",
+      "description": "Refineries index",
+      "storage": "release",
+      "release_tag": "india-fuel-plants-2027-01",
+      "sha256": "80bbc19caa3eb51ee0d7b989986456c7801c73bd2ee885ebc84db016f81b7f8c",
+      "derived": true,
+      "row_count": 23
+    },
+    {
+      "filename": "cleaned-refineries.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 5750,
+      "size": "6 KB",
+      "description": "Refineries",
+      "storage": "release",
+      "release_tag": "india-fuel-plants-2027-01",
+      "sha256": "d31665ff3f7daceead1c8d4af47ef1ce4cdc1dd535994a1729c17c114a77be47",
+      "derived": true,
+      "row_count": 22
+    },
+    {
+      "filename": "cleaned-refineries.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 14395,
+      "size": "14 KB",
+      "description": "Refineries",
+      "storage": "release",
+      "release_tag": "india-fuel-plants-2027-01",
+      "sha256": "880e7db24d89a35067b3402cf180d65846394d30efb2ab2cc84391ea15cc3930",
+      "derived": true,
+      "row_count": 22
+    },
+    {
+      "filename": "raw-ethanol.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 27964,
+      "size": "27 KB",
+      "description": "Original ethanol layer",
+      "storage": "release",
+      "release_tag": "india-fuel-plants-2027-01",
+      "sha256": "6cc0f04da5b92b74df609d17a4657080a06ddeccbd4d97774efd0c08c20d0d25",
+      "derived": false,
+      "row_count": 320,
+      "source_url": "https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Ethanol_Plants.parquet"
+    },
+    {
+      "filename": "raw-refineries.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 4036,
+      "size": "4 KB",
+      "description": "Original refineries layer",
+      "storage": "release",
+      "release_tag": "india-fuel-plants-2027-01",
+      "sha256": "8358d1969a7637801665e616636ba41dd75349ceebab2fa931236b69994ba6f8",
+      "derived": false,
+      "row_count": 23,
+      "source_url": "https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Oil_Refineries.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-ethanol.parquet",
+      "url": "https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Ethanol_Plants.parquet",
+      "size_bytes": 27964,
+      "sha256": "6cc0f04da5b92b74df609d17a4657080a06ddeccbd4d97774efd0c08c20d0d25",
+      "retrieved_at": "2027-01-01T22:56:16.119058+00:00",
+      "row_count": 320
+    },
+    {
+      "filename": "raw-refineries.parquet",
+      "url": "https://github.com/ramSeraph/indian_power_infra/releases/download/power-sources/Vedas_Oil_Refineries.parquet",
+      "size_bytes": 4036,
+      "sha256": "8358d1969a7637801665e616636ba41dd75349ceebab2fa931236b69994ba6f8",
+      "retrieved_at": "2027-01-01T22:56:16.300494+00:00",
+      "row_count": 23
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/fuel_plants.py",
+  "join_guidance": "Within each list, source_row starts at 1. A repeated location points to the first matching entry in location_row. The district and state describe the mapped position. The refinery index keeps the original district label. Capacity fields lack verified units and are omitted.",
+  "limitations": [
+    "Six ethanol entries repeat a name and position. Six others share three points under different names, three disagree with their states and one falls outside the outline. The index keeps all 320 entries. Two of the 23 refinery entries describe the same company and point at Motikhavdi. The map shows that location once."
+  ],
+  "row_unit": "One named location per map point. One source entry per index row."
+}
