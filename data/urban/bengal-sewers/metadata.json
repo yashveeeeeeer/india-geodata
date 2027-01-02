@@ -52,36 +52,36 @@
     {
       "filename": "cleaned-sewer-lines-records.csv",
       "format": "CSV",
-      "size_bytes": 909172,
-      "size": "888 KB",
+      "size_bytes": 908082,
+      "size": "887 KB",
       "description": "Sewer lines records",
       "storage": "release",
       "release_tag": "india-bengal-sewers-2027-01",
-      "sha256": "d77c657f8de920e262276612e7fd028b1a85b6afb51fb523bf00d336ff589cd2",
+      "sha256": "eef4a008a726c18705c71c1a1747c1b8f3843d734520b5b292715f0085e1e117",
       "derived": true,
       "row_count": 14199
     },
     {
       "filename": "cleaned-sewer-lines.gpkg.zip",
       "format": "GeoPackage · ZIP",
-      "size_bytes": 2694487,
+      "size_bytes": 2694335,
       "size": "2.6 MB",
       "description": "Sewer lines",
       "storage": "release",
       "release_tag": "india-bengal-sewers-2027-01",
-      "sha256": "727b8d269418ce0f14af98da9d4a0b534be237389415e25862d0446b96540815",
+      "sha256": "c93234f6d0c0a07f6e67e77e524f294b7c8ff43a5d0488199d370de3f66a8ed9",
       "derived": true,
       "row_count": 14009
     },
     {
       "filename": "cleaned-sewer-lines.parquet",
       "format": "GeoParquet",
-      "size_bytes": 2561412,
+      "size_bytes": 2561439,
       "size": "2.4 MB",
       "description": "Sewer lines",
       "storage": "release",
       "release_tag": "india-bengal-sewers-2027-01",
-      "sha256": "f9d4a55e0a0a85e22c5ec50f1fb9d98981c31563f3c4a6ec7fc8ceae7ef4553b",
+      "sha256": "ed65abe08e9de1689f2c6b10a8a32f74817db4b212a80cee91833eb32da0b465",
       "derived": true,
       "row_count": 14009
     },
@@ -181,7 +181,7 @@
   "build_script": "scripts/release_layers/bengal_sewers.py",
   "join_guidance": "Keep ulb_code as text and join each map to its own index using source_row. The two files cover different towns. They contain no verified flow directions. Depth, diameter and capacity fields lack confirmed units and are omitted.",
   "limitations": [
-    "The maps exclude 100 repeated line records and 52 repeated point records. Another 58 lines and seven points share geometry with different IDs. The index also flags 32 lines with self-intersections or other non-simple geometry."
+    "The maps exclude 100 repeated line records and 52 repeated point records. Another 58 lines and seven points share geometry with different IDs. The index also flags 32 lines with self-intersections or other non-simple geometry. The source marks 545 sewer line localities as NA. These fields are blank in the cleaned files."
   ],
   "row_unit": "One sewer feature per map record. Each index keeps every source row in its layer."
 }

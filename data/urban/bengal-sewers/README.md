@@ -10,7 +10,7 @@ Files starting with raw- are unchanged source downloads. Files starting with cle
 
 | File | Records | Format | Size |
 | --- | ---: | --- | ---: |
-| [cleaned-sewer-lines-records.csv](https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-lines-records.csv) | 14,199 | CSV | 888 KB |
+| [cleaned-sewer-lines-records.csv](https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-lines-records.csv) | 14,199 | CSV | 887 KB |
 | [cleaned-sewer-lines.gpkg.zip](https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-lines.gpkg.zip) | 14,009 | GeoPackage · ZIP | 2.6 MB |
 | [cleaned-sewer-lines.parquet](https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-lines.parquet) | 14,009 | GeoParquet | 2.4 MB |
 | [cleaned-sewer-points-index.csv](https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-points-index.csv) | 6,178 | CSV | 663 KB |
@@ -27,7 +27,7 @@ Keep ulb_code as text and join each map to its own index using source_row. The t
 
 ## Checks
 
-The maps exclude 100 repeated line records and 52 repeated point records. Another 58 lines and seven points share geometry with different IDs. The index also flags 32 lines with self-intersections or other non-simple geometry.
+The maps exclude 100 repeated line records and 52 repeated point records. Another 58 lines and seven points share geometry with different IDs. The index also flags 32 lines with self-intersections or other non-simple geometry. The source marks 545 sewer line localities as NA. These fields are blank in the cleaned files.
 
 [File sizes and SHA-256 checksums](metadata.json)
 

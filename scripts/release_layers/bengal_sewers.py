@@ -24,6 +24,11 @@ def features(source, stem, code):
 def build(source, out):
     limits = boundaries(source)
     lines, repeated, shared = features(source, "sewer-lines", "SW_Line_ID")
+    # The source uses NA for missing locality names.
+    missing = lines.locality.eq("NA").fillna(False)
+    assert missing.sum() == 545
+    lines.loc[missing, "locality"] = None
+    assert lines.loc[missing, "locality"].isna().all()
     assert lines.geom_type.eq("MultiLineString").all() and lines.is_valid.all()
     bengal = limits[2].loc[limits[2].key.eq(19)].geometry.union_all()
     sh.prepare(bengal)
