@@ -21210,3 +21210,90 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Hydrocarbon_Blocks.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-hydrocarbon-blocks-2027-01
+- name: energy-coal-mines
+  title: Coal and Lignite Mines, 2019-20
+  description: Locations for 451 of the 459 coal and lignite mine records compiled
+    by Pai, Zerriffi and Kaluarachchi. The index distinguishes approximate locations
+    from those marked exact.
+  category: energy
+  level: mine record
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-coal-mines-2027-01
+  url: data/energy/coal-mines
+  sources:
+  - name: Mining
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/mining
+    authority: S. Pai, H. Zerriffi and S. Kaluarachchi, Harvard Dataverse via Indian
+      Open Maps
+  - name: Indian coal mine location and production, December 2020
+    url: https://doi.org/10.7910/DVN/TDEK8O
+    authority: S. Pai, H. Zerriffi and S. Kaluarachchi
+  - name: Provisional Coal Statistics 2019-20
+    url: https://www.coalcontroller.gov.in/files/provisional_coal_statistics_document/provisionalcoalstatistics2019_20.pdf
+    authority: Coal Controller’s Organisation
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: S. Pai, H. Zerriffi and S. Kaluarachchi, Harvard Dataverse via Indian
+    Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey
+    of India. Original source terms apply.
+  coverage:
+    spatial: India
+    temporal: Production in 2019-20. December 2020 inventory
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-coal-mines-index.csv
+    format: CSV
+    size: 50 KB
+    storage: release
+    description: Record index
+    size_bytes: 51341
+    sha256: 10a4a429068c28ac0388bc3ac703cb72d4c8c9bd3adaabd6d37a563bad43ccbe
+    row_count: 459
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coal-mines-2027-01/cleaned-coal-mines-index.csv
+  - name: cleaned-coal-mines.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 33 KB
+    storage: release
+    description: Coal and Lignite Mines, 2019-20
+    size_bytes: 33609
+    sha256: 22c0b523c35d223caf9d95b21a2f57a2c74e260e0a75ca872ba9083adac0d5bd
+    row_count: 451
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coal-mines-2027-01/cleaned-coal-mines.gpkg.zip
+  - name: cleaned-coal-mines.parquet
+    format: GeoParquet
+    size: 30 KB
+    storage: release
+    description: Coal and Lignite Mines, 2019-20
+    size_bytes: 30496
+    sha256: 2a0a7770e8553e84c7689f460adde040aba46a2b6e9032d89773c49d2a566676
+    row_count: 451
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-coal-mines-2027-01/cleaned-coal-mines.parquet
+  - name: raw-coal-mines.parquet
+    format: GeoParquet
+    size: 57 KB
+    storage: publisher
+    description: Original mine record layer
+    size_bytes: 58821
+    sha256: 609303087ed6bf5fdd40435012ccf461d98e705b1a8c351c088a277acbe020c6
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/Indian_Coal_Mines_dataset.parquet
+    row_count: 459
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/Indian_Coal_Mines_dataset.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-coal-mines-2027-01

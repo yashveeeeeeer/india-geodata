@@ -1,0 +1,145 @@
+{
+  "name": "energy-coal-mines",
+  "category": "energy",
+  "title": "Coal and Lignite Mines, 2019-20",
+  "level": "mine record",
+  "description": "Locations for 451 of the 459 coal and lignite mine records compiled by Pai, Zerriffi and Kaluarachchi. The index distinguishes approximate locations from those marked exact.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Production in 2019-20. December 2020 inventory"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "S. Pai, H. Zerriffi and S. Kaluarachchi, Harvard Dataverse via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Mining",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/mining",
+      "authority": "S. Pai, H. Zerriffi and S. Kaluarachchi, Harvard Dataverse via Indian Open Maps"
+    },
+    {
+      "name": "Indian coal mine location and production, December 2020",
+      "url": "https://doi.org/10.7910/DVN/TDEK8O",
+      "authority": "S. Pai, H. Zerriffi and S. Kaluarachchi"
+    },
+    {
+      "name": "Provisional Coal Statistics 2019-20",
+      "url": "https://www.coalcontroller.gov.in/files/provisional_coal_statistics_document/provisionalcoalstatistics2019_20.pdf",
+      "authority": "Coal Controller’s Organisation"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-coal-mines-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-coal-mines-index.csv",
+      "format": "CSV",
+      "size_bytes": 51341,
+      "size": "50 KB",
+      "description": "Record index",
+      "storage": "release",
+      "release_tag": "india-coal-mines-2027-01",
+      "sha256": "10a4a429068c28ac0388bc3ac703cb72d4c8c9bd3adaabd6d37a563bad43ccbe",
+      "derived": true,
+      "row_count": 459
+    },
+    {
+      "filename": "cleaned-coal-mines.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 33609,
+      "size": "33 KB",
+      "description": "Coal and Lignite Mines, 2019-20",
+      "storage": "release",
+      "release_tag": "india-coal-mines-2027-01",
+      "sha256": "22c0b523c35d223caf9d95b21a2f57a2c74e260e0a75ca872ba9083adac0d5bd",
+      "derived": true,
+      "row_count": 451
+    },
+    {
+      "filename": "cleaned-coal-mines.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 30496,
+      "size": "30 KB",
+      "description": "Coal and Lignite Mines, 2019-20",
+      "storage": "release",
+      "release_tag": "india-coal-mines-2027-01",
+      "sha256": "2a0a7770e8553e84c7689f460adde040aba46a2b6e9032d89773c49d2a566676",
+      "derived": true,
+      "row_count": 451
+    },
+    {
+      "filename": "raw-coal-mines.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 58821,
+      "size": "57 KB",
+      "description": "Original mine record layer",
+      "storage": "publisher",
+      "sha256": "609303087ed6bf5fdd40435012ccf461d98e705b1a8c351c088a277acbe020c6",
+      "derived": false,
+      "row_count": 459,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/Indian_Coal_Mines_dataset.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-coal-mines.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/Indian_Coal_Mines_dataset.parquet",
+      "size_bytes": 58821,
+      "sha256": "609303087ed6bf5fdd40435012ccf461d98e705b1a8c351c088a277acbe020c6",
+      "row_count": 459,
+      "retrieved_at": "2027-01-02T11:56:54.751720+00:00"
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/coal_mines.py",
+  "join_guidance": "Join on mine_no. The reported_mt column preserves the original production figures labelled MT. Their sum differs from national statistics. Use the figures only to trace the original records. Coordinates marked approximate may represent nearby landmarks.",
+  "limitations": [
+    "The source marks 324 locations exact and 135 approximate. Five points disagree with their reported state, two lie outside the outline and one lacks a unique district match. All eight stay in the index without coordinates. Two named mines share the same approximate point."
+  ],
+  "row_unit": "One mine record per source serial number."
+}

@@ -611,3 +611,17 @@ energy-hydrocarbon-blocks:
   related:
   - energy-fuel-plants
   - energy-coalfields
+energy-coal-mines:
+  aliases:
+  - coal mining
+  - lignite
+  - opencast
+  advice: Join on mine_no.
+  picks:
+  - - cleaned-coal-mines.gpkg.zip
+    - Map
+  - - cleaned-coal-mines-index.csv
+    - Record index
+  related:
+  - energy-coalfields
+  - energy-wri-plants
