@@ -52,36 +52,36 @@
     {
       "filename": "cleaned-blood-banks-index.csv",
       "format": "CSV",
-      "size_bytes": 102002,
+      "size_bytes": 101952,
       "size": "100 KB",
       "description": "Blood banks index",
       "storage": "release",
       "release_tag": "india-health-directories-2027-01",
-      "sha256": "7fbacb4513b64787e36004c3aea8ac70ff5ef006c795ae0c2b6a764c8b6696af",
+      "sha256": "aa69bdffd221f68d70bac442f0ce77e63b029c6cf11c2a85a060d5b17d923185",
       "derived": true,
       "row_count": 897
     },
     {
       "filename": "cleaned-blood-banks.gpkg.zip",
       "format": "GeoPackage · ZIP",
-      "size_bytes": 66557,
+      "size_bytes": 66539,
       "size": "65 KB",
       "description": "Blood banks",
       "storage": "release",
       "release_tag": "india-health-directories-2027-01",
-      "sha256": "90ec6f35a09848283c891dd80c96ccfe88d1b5563b02aa7f258efb1e6299dcd5",
+      "sha256": "abecba17031c40148de3f46bfb3d78bce7fe225dcfc5876ad2f415fbd32d1cb3",
       "derived": true,
       "row_count": 877
     },
     {
       "filename": "cleaned-blood-banks.parquet",
       "format": "GeoParquet",
-      "size_bytes": 52418,
+      "size_bytes": 52438,
       "size": "51 KB",
       "description": "Blood banks",
       "storage": "release",
       "release_tag": "india-health-directories-2027-01",
-      "sha256": "f6c9aa84450eabdf771a61a4efd0773c8e705a16785003421297c64f76255223",
+      "sha256": "d2436ba84eaa4c4d9b104126c21d711434cd58a9c0f1503857fb78f72fe8c0dc",
       "derived": true,
       "row_count": 877
     },
@@ -124,12 +124,12 @@
     {
       "filename": "cleaned-nin-facilities-index.csv",
       "format": "CSV",
-      "size_bytes": 17603278,
+      "size_bytes": 17603273,
       "size": "16.8 MB",
       "description": "Nin facilities index",
       "storage": "release",
       "release_tag": "india-health-directories-2027-01",
-      "sha256": "7f817b5c0cc5734fd44c6d7cc3a84fbde27053adc01b9b3ca2f2c33356de3f31",
+      "sha256": "411c849ae8015e139fc3d4d45a3e59f3382d76bd87848ff28791f3a7dfab69df",
       "derived": true,
       "row_count": 166462
     },
@@ -247,7 +247,7 @@
   "build_script": "scripts/release_layers/health_directories.py",
   "join_guidance": "Read serial as text within one register. Each index retains every row from the corresponding spatial file. The hospital and blood bank extracts cover only records with coordinates in the source archive. Neither is a complete national list. The maps omit phone numbers and addresses.",
   "limitations": [
-    "Records sharing coordinates stay in the index without map positions. Other exclusions include missing names and boundary conflicts. Unknown categories marked 0 or NA are blank. Two 2015 entries under Jammu and Kashmir now fall in Ladakh. Both keep the original state label alongside the geographic state."
+    "Records sharing coordinates stay in the index without map positions. Other exclusions include missing names and boundary conflicts. Unknown categories marked 0 or NA are blank. Two 2015 entries under Jammu and Kashmir now fall in Ladakh. Both keep the original state label alongside the geographic state. The cleaned files leave 25 missing blood bank districts blank. The facility index also leaves one missing district and one missing facility name blank."
   ],
   "row_unit": "One directory entry per serial within each file."
 }

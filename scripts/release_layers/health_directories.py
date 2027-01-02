@@ -13,8 +13,8 @@ FIELDS = {
                     "state": "source_state", "district": "source_district"},
 }
 COUNTS = {
-    "nin-facilities": {"mapped": 134069, "shared_point": 29372, "state_mismatch": 2242,
-                      "outside_outline": 582, "district_unclear": 179, "name_missing": 12, "state_unclear": 6},
+    "nin-facilities": {"mapped": 134069, "shared_point": 29371, "state_mismatch": 2242,
+                      "outside_outline": 582, "district_unclear": 179, "name_missing": 13, "state_unclear": 6},
     "nhp-hospitals": {"shared_point": 5425, "mapped": 4501, "state_mismatch": 679, "outside_outline": 233,
                      "district_unclear": 5},
     "blood-banks": {"mapped": 877, "shared_point": 16, "state_mismatch": 3, "outside_outline": 1},
@@ -29,7 +29,16 @@ def build(source, out):
         if "category" in frame:
             # Unknown categories occur as 0 in one list and NA in the other.
             frame["category"] = frame.category.mask(frame.category.isin(["0", "NA"]))
-        frame["facility"] = frame.facility.mask(frame.facility.isin(["0", "-", "NA"]))
+        # Match exact markers. Nan is a facility in Hapur.
+        frame["facility"] = frame.facility.mask(frame.facility.isin(["0", "-", "NA", "N/A"]))
+        frame["source_district"] = frame.source_district.mask(frame.source_district.isin(["NA", r"\N"]))
+        if stem == "nin-facilities":
+            assert {140174, 118744, 67523}.issubset(frame.serial)
+            assert frame.loc[frame.serial.eq(140174), "facility"].item() == "Nan"
+            assert frame.loc[frame.serial.eq(118744), "facility"].isna().all()
+            assert frame.loc[frame.serial.eq(67523), "source_district"].isna().all()
+        if stem == "blood-banks":
+            assert frame.source_district.isna().sum() == 25
         sites = place(frame, limits)
         check_state(sites)
         if stem == "blood-banks":
