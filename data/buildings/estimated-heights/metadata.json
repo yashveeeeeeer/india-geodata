@@ -1,0 +1,256 @@
+{
+  "name": "buildings-estimated-heights",
+  "category": "urban",
+  "title": "Estimated Building Heights, 2020",
+  "level": "building footprint",
+  "description": "Estimated heights in metres for 27,859,449 building footprints in the Indian extract of 3D-GloBFP. The estimates describe the model year 2020.",
+  "coverage": {
+    "spatial": "India, partial building coverage",
+    "temporal": "2020 model estimates"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Yangzi Che and co-authors via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "3d globfp india",
+      "url": "https://github.com/ramSeraph/essd_copernicus_building_heights_india/releases/tag/3d-globfp-india",
+      "authority": "Yangzi Che and co-authors via Indian Open Maps"
+    },
+    {
+      "name": "3D-GloBFP, 2024 data description",
+      "authority": "Yangzi Che and co-authors",
+      "url": "https://essd.copernicus.org/articles/16/5357/2024/"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-estimated-heights-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-estimated-heights-01.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 872542379,
+      "size": "832.1 MB",
+      "description": "Estimated heights 01",
+      "storage": "release",
+      "release_tag": "india-estimated-heights-2027-01",
+      "sha256": "99c25fda5d25e178fce87327eecf0097f3dc94b58eda94873fed75741071080a",
+      "derived": true,
+      "row_count": 7458038
+    },
+    {
+      "filename": "cleaned-estimated-heights-01.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 680252729,
+      "size": "648.7 MB",
+      "description": "Estimated heights 01",
+      "storage": "release",
+      "release_tag": "india-estimated-heights-2027-01",
+      "sha256": "c37c699873aa736b27f4189927b99a7ec93120e46960a0a0d726266486c7e84f",
+      "derived": true,
+      "row_count": 7458038
+    },
+    {
+      "filename": "cleaned-estimated-heights-02.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 873342057,
+      "size": "832.9 MB",
+      "description": "Estimated heights 02",
+      "storage": "release",
+      "release_tag": "india-estimated-heights-2027-01",
+      "sha256": "41c1b3a384e68565f2a87eec5ab801bd3f2dab2ff1d7f20e890bf9dec245f146",
+      "derived": true,
+      "row_count": 7151555
+    },
+    {
+      "filename": "cleaned-estimated-heights-02.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 691926890,
+      "size": "659.9 MB",
+      "description": "Estimated heights 02",
+      "storage": "release",
+      "release_tag": "india-estimated-heights-2027-01",
+      "sha256": "960a321dd7c322dacc09889bfd1a2ec968133a21056fea160054ddc4014f6b59",
+      "derived": true,
+      "row_count": 7151555
+    },
+    {
+      "filename": "cleaned-estimated-heights-03.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 876124136,
+      "size": "835.5 MB",
+      "description": "Estimated heights 03",
+      "storage": "release",
+      "release_tag": "india-estimated-heights-2027-01",
+      "sha256": "76e8de38c784be125b1e2a0dc4cc6644366f3df842fc233da5e14c87a570dd9a",
+      "derived": true,
+      "row_count": 7565033
+    },
+    {
+      "filename": "cleaned-estimated-heights-03.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 678038851,
+      "size": "646.6 MB",
+      "description": "Estimated heights 03",
+      "storage": "release",
+      "release_tag": "india-estimated-heights-2027-01",
+      "sha256": "b1027619d6fd3fc593603d40c5855a97a5b0b279b7548c49159cb49ae91b8fe6",
+      "derived": true,
+      "row_count": 7565033
+    },
+    {
+      "filename": "cleaned-estimated-heights-04.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 626749374,
+      "size": "597.7 MB",
+      "description": "Estimated heights 04",
+      "storage": "release",
+      "release_tag": "india-estimated-heights-2027-01",
+      "sha256": "6dbfc753ee1e1aeebf70a1a92c2cd0ced158393a132b0b0b3efe8a06dd8a8f53",
+      "derived": true,
+      "row_count": 5675440
+    },
+    {
+      "filename": "cleaned-estimated-heights-04.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 479113507,
+      "size": "456.9 MB",
+      "description": "Estimated heights 04",
+      "storage": "release",
+      "release_tag": "india-estimated-heights-2027-01",
+      "sha256": "aee55433f0ec4f4a1300d8a48c348947b5b8428b805410b579aeedb673d48a5b",
+      "derived": true,
+      "row_count": 5675440
+    },
+    {
+      "filename": "cleaned-estimated-heights-05.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 1044414,
+      "size": "1020 KB",
+      "description": "Estimated heights 05",
+      "storage": "release",
+      "release_tag": "india-estimated-heights-2027-01",
+      "sha256": "87b447d81fd8baafe2b0ad9bc54e9852d7f832e0b66e73b19c5a43609b169594",
+      "derived": true,
+      "row_count": 9383
+    },
+    {
+      "filename": "cleaned-estimated-heights-05.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 812973,
+      "size": "794 KB",
+      "description": "Estimated heights 05",
+      "storage": "release",
+      "release_tag": "india-estimated-heights-2027-01",
+      "sha256": "0228f8f7c2abfdbaac60bf2f576e99ed5138646f28a20cba80930924413369c0",
+      "derived": true,
+      "row_count": 9383
+    },
+    {
+      "filename": "cleaned-estimated-heights-index.csv",
+      "format": "CSV",
+      "size_bytes": 547,
+      "size": "547 B",
+      "description": "Source counts for estimated heights",
+      "storage": "release",
+      "release_tag": "india-estimated-heights-2027-01",
+      "sha256": "ab1e73b5e34b8496db5355cc45d88cbee0808bf10687dad16ef9e5bb251ae61e",
+      "derived": true,
+      "row_count": 9
+    },
+    {
+      "filename": "raw-3D-GloBFP-India.00.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1511457203,
+      "size": "1.4 GB",
+      "description": "Original 3D-GloBFP-India.00",
+      "storage": "publisher",
+      "sha256": "a446f4d1f327fcb34c243949353f35074926c82cde30e9ba208fbf3acff0a9cb",
+      "derived": false,
+      "row_count": 13812339,
+      "source_url": "https://github.com/ramSeraph/essd_copernicus_building_heights_india/releases/download/3d-globfp-india/3D-GloBFP-India.00.parquet"
+    },
+    {
+      "filename": "raw-3D-GloBFP-India.01.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1445780055,
+      "size": "1.3 GB",
+      "description": "Original 3D-GloBFP-India.01",
+      "storage": "publisher",
+      "sha256": "04a4ebfe8284dda57ca625b5d30d0b0cbffc4bcd0adfdb109fc80eb3cb6de40f",
+      "derived": false,
+      "row_count": 14086661,
+      "source_url": "https://github.com/ramSeraph/essd_copernicus_building_heights_india/releases/download/3d-globfp-india/3D-GloBFP-India.01.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-3D-GloBFP-India.00.parquet",
+      "url": "https://github.com/ramSeraph/essd_copernicus_building_heights_india/releases/download/3d-globfp-india/3D-GloBFP-India.00.parquet",
+      "size_bytes": 1511457203,
+      "sha256": "a446f4d1f327fcb34c243949353f35074926c82cde30e9ba208fbf3acff0a9cb",
+      "row_count": 13812339,
+      "retrieved_at": "2027-01-02T12:47:45.774397+00:00"
+    },
+    {
+      "filename": "raw-3D-GloBFP-India.01.parquet",
+      "url": "https://github.com/ramSeraph/essd_copernicus_building_heights_india/releases/download/3d-globfp-india/3D-GloBFP-India.01.parquet",
+      "size_bytes": 1445780055,
+      "sha256": "04a4ebfe8284dda57ca625b5d30d0b0cbffc4bcd0adfdb109fc80eb3cb6de40f",
+      "row_count": 14086661,
+      "retrieved_at": "2027-01-02T12:45:16.546678+00:00"
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/estimated_heights.py",
+  "join_guidance": "Use source_file and source_row to find the original record. Row numbers start at 1. Use height_m for metres. The original FID repeats. Part 05 contains 9,383 footprints beyond the national outline that fall within both a state and a matching LGD district.",
+  "limitations": [
+    "The map excludes 39,551 of 27,899,000 records (66 records with conflicting heights, 35,885 repeated shapes, 3,565 without boundary confirmation and 35 unresolved shapes). Repairs to 1,302 mapped polygons changed area by at most 1% in EPSG:6933. The 1,384 features marked crosses_outline retain their full source extent."
+  ],
+  "row_unit": "Each footprint has a modelled height. Coverage is much denser in parts of northern India. Gaps in the source outlines do not establish an absence of buildings."
+}
