@@ -22015,3 +22015,84 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_facilities/releases/download/health/GatiShakti_ICDS_Anganvadis.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-anganwadis-2027-01
+- name: economy-bank-mitras
+  title: Bank Mitras by District, 2022
+  description: The map counts 1,568,459 banking correspondent records at 1,413,489
+    distinct positions in 751 districts. The public-field extract contains only the
+    two geography codes supplied for each record.
+  category: economy
+  level: district
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-bank-mitras-2027-01
+  url: data/economy/bank-mitras
+  sources:
+  - name: Department of Financial Services
+    url: https://financialservices.gov.in/
+    authority: Department of Financial Services, Ministry of Finance
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Department of Financial Services via BharatMaps via Indian Open Maps.
+    Credit to the DataMeet community. Boundary checks use LGD and Survey of India.
+    Original source terms apply.
+  coverage:
+    spatial: 751 Indian districts with verified positions
+    temporal: 2022 source edition. LGD boundary reference date unverified
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-bank-mitras-index.csv
+    format: CSV
+    size: 17 KB
+    storage: release
+    description: Record index
+    size_bytes: 17207
+    sha256: 946da922b2432b8d8e2c6e6ed08da82f2cd7ff6e99d94fcfdc8af3cb627aa4aa
+    row_count: 759
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bank-mitras-2027-01/cleaned-bank-mitras-index.csv
+  - name: cleaned-bank-mitras.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 35.7 MB
+    storage: release
+    description: Bank Mitras by District, 2022
+    size_bytes: 37408143
+    sha256: 5d9f5b0b6cae362c581f4fc5e0a94544ab0edff66b31a01535ccbf9507e68e07
+    row_count: 751
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bank-mitras-2027-01/cleaned-bank-mitras.gpkg.zip
+  - name: cleaned-bank-mitras.parquet
+    format: GeoParquet
+    size: 42.2 MB
+    storage: release
+    description: Bank Mitras by District, 2022
+    size_bytes: 44238022
+    sha256: 0f756f898661508a208a02f656aa38fa4178263c282890ff4b1c0927568c9967
+    row_count: 751
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bank-mitras-2027-01/cleaned-bank-mitras.parquet
+  - name: raw-bank-mitras-public-fields.csv
+    format: CSV
+    size: 10.8 MB
+    storage: release
+    description: Two original geography columns only. Personal details and exact coordinates
+      excluded.
+    label: Public-field extract, geography codes only
+    size_bytes: 11373638
+    sha256: f39e852c289206d49935a69c31d1639919e9fa0acd632e11e8c738681d2be03c
+    row_count: 1629663
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bank-mitras-2027-01/raw-bank-mitras-public-fields.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-bank-mitras-2027-01
