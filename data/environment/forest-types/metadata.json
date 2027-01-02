@@ -1,0 +1,161 @@
+{
+  "name": "env-forest-types",
+  "category": "environment",
+  "title": "Forest Type Map",
+  "level": "mapped unit",
+  "description": "The PARIVESH map contains 3,320,743 polygons classified by forest type. The source also identifies trees outside forests and plantations.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Source survey dates unverified"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "PARIVESH via BharatMaps via Indian Open Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Forests",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/forests",
+      "authority": "PARIVESH via BharatMaps via Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-forest-types-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-forest-types-01.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 611395146,
+      "size": "583.1 MB",
+      "description": "Forest types 01",
+      "storage": "release",
+      "release_tag": "india-forest-types-2027-01",
+      "sha256": "469a404494a029586e81a2bae490d72689705bea17c12bb3c853cd5b6f8cb0a1",
+      "derived": true,
+      "row_count": 1274192
+    },
+    {
+      "filename": "cleaned-forest-types-01.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 623112218,
+      "size": "594.2 MB",
+      "description": "Forest types 01",
+      "storage": "release",
+      "release_tag": "india-forest-types-2027-01",
+      "sha256": "397db0614eecaa18c01a1c8091b6d5b5d562f6144be1bd160441e4cfcf55ea5a",
+      "derived": true,
+      "row_count": 1274192
+    },
+    {
+      "filename": "cleaned-forest-types-02.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 596363530,
+      "size": "568.7 MB",
+      "description": "Forest types 02",
+      "storage": "release",
+      "release_tag": "india-forest-types-2027-01",
+      "sha256": "eab4382574b08e0ce6483c277d28fbe238ec5030332a8287f7baabe74f5f2f6c",
+      "derived": true,
+      "row_count": 1449467
+    },
+    {
+      "filename": "cleaned-forest-types-02.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 591388189,
+      "size": "564.0 MB",
+      "description": "Forest types 02",
+      "storage": "release",
+      "release_tag": "india-forest-types-2027-01",
+      "sha256": "dadf7744f2de8edd1c955e8d295df7aaa525678b97f1a24d90748de4ab655479",
+      "derived": true,
+      "row_count": 1449467
+    },
+    {
+      "filename": "cleaned-forest-types-03.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 291615725,
+      "size": "278.1 MB",
+      "description": "Forest types 03",
+      "storage": "release",
+      "release_tag": "india-forest-types-2027-01",
+      "sha256": "b6d4ae073933263db0aa3065a24b1727ebd05ac9e615a12927cdb5719767da11",
+      "derived": true,
+      "row_count": 597084
+    },
+    {
+      "filename": "cleaned-forest-types-03.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 287655713,
+      "size": "274.3 MB",
+      "description": "Forest types 03",
+      "storage": "release",
+      "release_tag": "india-forest-types-2027-01",
+      "sha256": "e953a4d4637934729c00361c720a725f5f5c5cf455d0a8d83b860e22374a6475",
+      "derived": true,
+      "row_count": 597084
+    },
+    {
+      "filename": "cleaned-forest-types-index.csv",
+      "format": "CSV",
+      "size_bytes": 207,
+      "size": "207 B",
+      "description": "Source counts for forest types",
+      "storage": "release",
+      "release_tag": "india-forest-types-2027-01",
+      "sha256": "76c1c7295c316ad25500b5dc34c37667d39d4b20168e0e75e8becc6a1ed1933d",
+      "derived": true,
+      "row_count": 3
+    },
+    {
+      "filename": "raw-forest-types.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1517564652,
+      "size": "1.4 GB",
+      "description": "Original mapped unit layer",
+      "storage": "publisher",
+      "sha256": "007234247f4a78b96b2bf090944b7664085399b7a289ec2662a2f35b6f6ed655",
+      "derived": false,
+      "row_count": 3323271,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/forests/Bharatmaps_Parivesh_Forest_Type_Mapping.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-forest-types.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/forests/Bharatmaps_Parivesh_Forest_Type_Mapping.parquet",
+      "size_bytes": 1517564652,
+      "sha256": "007234247f4a78b96b2bf090944b7664085399b7a289ec2662a2f35b6f6ed655",
+      "row_count": 3323271,
+      "retrieved_at": "2027-01-02T12:40:11.315877+00:00"
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/forest_types.py",
+  "join_guidance": "Use source_file and source_row to find the original record. Row numbers start at 1. Use class_code with forest_type. Code 201 combines trees outside forests and plantations. The original score has no verified scale and is left out of the cleaned map.",
+  "limitations": [
+    "The map excludes 2,528 of 3,323,271 records (2,513 outside the India outline and 15 unresolved shapes). Repairs to 494,898 mapped polygons changed area by at most 1% in EPSG:6933. The 14,057 features marked crosses_outline retain their full source extent."
+  ],
+  "row_unit": "One retained polygon per footprint. A forest type label does not establish legal forest status."
+}
