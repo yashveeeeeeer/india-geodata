@@ -521,3 +521,19 @@ env-flood-extent:
   related:
   - env-flood-atlas
   - env-flood-inventory
+urban-bengal-sewers:
+  aliases:
+  - sewerage
+  - sewage
+  - manholes
+  - AMRUT
+  - West Bengal
+  advice: Use kind to distinguish branch, service, main and pumping lines. A point near a line does not establish a network connection.
+  picks:
+  - - cleaned-sewer-lines.gpkg.zip
+    - Sewer lines
+  - - cleaned-sewer-points.gpkg.zip
+    - Manholes and facilities
+  related:
+  - urban-bengal-sanitation
+  - urban-solid-waste

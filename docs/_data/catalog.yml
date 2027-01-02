@@ -20716,3 +20716,122 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-extent-2027-01/raw-flood-extent.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-flood-extent-2027-01
+- name: urban-bengal-sewers
+  title: West Bengal Sewer Lines and Manholes
+  description: The maps contain 14,009 sewer lines across 15 local bodies and 6,119
+    manholes and related facilities across 10 local bodies.
+  category: urban
+  level: sewer feature
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-bengal-sewers-2027-01
+  url: data/urban/bengal-sewers
+  sources:
+  - name: West Bengal Sewer Lines and Manholes source files
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/urban-sanitation
+    authority: West Bengal AMRUT via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: West Bengal AMRUT via Indian Open Maps. Credit to the DataMeet community.
+    Boundary checks use LGD and Survey of India. Original source terms apply.
+  coverage:
+    spatial: Selected West Bengal towns. Nine local body codes occur in both files
+    temporal: Files archived in March 2026. Survey dates are unknown
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-sewer-lines-records.csv
+    format: CSV
+    size: 888 KB
+    storage: release
+    description: Sewer lines records
+    size_bytes: 909172
+    sha256: d77c657f8de920e262276612e7fd028b1a85b6afb51fb523bf00d336ff589cd2
+    row_count: 14199
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-lines-records.csv
+  - name: cleaned-sewer-lines.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 2.6 MB
+    storage: release
+    description: Sewer lines
+    size_bytes: 2694487
+    sha256: 727b8d269418ce0f14af98da9d4a0b534be237389415e25862d0446b96540815
+    row_count: 14009
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-lines.gpkg.zip
+  - name: cleaned-sewer-lines.parquet
+    format: GeoParquet
+    size: 2.4 MB
+    storage: release
+    description: Sewer lines
+    size_bytes: 2561412
+    sha256: f9d4a55e0a0a85e22c5ec50f1fb9d98981c31563f3c4a6ec7fc8ceae7ef4553b
+    row_count: 14009
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-lines.parquet
+  - name: cleaned-sewer-points-index.csv
+    format: CSV
+    size: 663 KB
+    storage: release
+    description: Sewer points index
+    size_bytes: 678626
+    sha256: c5c8928c3bd0cd083581ce3c518b3bafeaa4c9e391eb0abc412aa6b34df8cfc0
+    row_count: 6178
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-points-index.csv
+  - name: cleaned-sewer-points.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 266 KB
+    storage: release
+    description: Sewer points
+    size_bytes: 272861
+    sha256: 62648343c8b0d05d345c418a6d5783c12f55e915b64b94ccfed6912412df4658
+    row_count: 6119
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-points.gpkg.zip
+  - name: cleaned-sewer-points.parquet
+    format: GeoParquet
+    size: 146 KB
+    storage: release
+    description: Sewer points
+    size_bytes: 149246
+    sha256: 690070dc8245b15084bbd7450118a33fa5511bf0623e1cf03f0999cfdd34004e
+    row_count: 6119
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-points.parquet
+  - name: raw-sewer-lines.parquet
+    format: GeoParquet
+    size: 2.7 MB
+    storage: release
+    description: Original sewer lines layer
+    size_bytes: 2859235
+    sha256: a562be15d6230559b94c621eaaa1e7e658ad1220544540533c3b3777888697c1
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Sewage_lines.parquet
+    row_count: 14199
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/raw-sewer-lines.parquet
+  - name: raw-sewer-points.parquet
+    format: GeoParquet
+    size: 301 KB
+    storage: release
+    description: Original sewer points layer
+    size_bytes: 307989
+    sha256: b7701c4bad4a6c17686c61d2a40cd563a5047bafd8d065482752f54895d5a2ef
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Sewage_manholes.parquet
+    row_count: 6178
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/raw-sewer-points.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-bengal-sewers-2027-01
