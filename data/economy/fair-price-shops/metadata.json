@@ -1,0 +1,135 @@
+{
+  "name": "economy-fair-price-shops",
+  "category": "economy",
+  "title": "Fair Price Shops, 2023",
+  "level": "shop record",
+  "description": "The map locates 423,204 public distribution system records. State coverage varies sharply. Several shops can share coordinates.",
+  "coverage": {
+    "spatial": "Selected locations in India. State coverage is uneven",
+    "temporal": "2023 source edition"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Department of Food and Public Distribution via BharatMaps via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Govt services",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/govt-services",
+      "authority": "Department of Food and Public Distribution via BharatMaps via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-fair-price-shops-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-fair-price-shops-index.csv",
+      "format": "CSV",
+      "size_bytes": 37431125,
+      "size": "35.7 MB",
+      "description": "Record index",
+      "storage": "release",
+      "release_tag": "india-fair-price-shops-2027-01",
+      "sha256": "75cfe4de23854e7d12bdb4ecd15301c9d462cd6af67dde9650405772ceb1b4e0",
+      "derived": true,
+      "row_count": 423738
+    },
+    {
+      "filename": "cleaned-fair-price-shops.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 19484266,
+      "size": "18.6 MB",
+      "description": "Fair Price Shops, 2023",
+      "storage": "release",
+      "release_tag": "india-fair-price-shops-2027-01",
+      "sha256": "5634989f0b24258535249fc6901ff4d95a7659de27747dcfac946ec729357a80",
+      "derived": true,
+      "row_count": 423204
+    },
+    {
+      "filename": "cleaned-fair-price-shops.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 9301485,
+      "size": "8.9 MB",
+      "description": "Fair Price Shops, 2023",
+      "storage": "release",
+      "release_tag": "india-fair-price-shops-2027-01",
+      "sha256": "a4771d00884cb07084e0a011fe2b237fae5d9630a0df2abc37eaccdcb659257a",
+      "derived": true,
+      "row_count": 423204
+    },
+    {
+      "filename": "raw-fair-price-shops.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 25012085,
+      "size": "23.9 MB",
+      "description": "Original shop record layer",
+      "storage": "publisher",
+      "sha256": "a4aa01ba4545fdb337b8bb4e9a3e711e760b1b872869f9d1af5e0ecc64031815",
+      "derived": false,
+      "row_count": 423738,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_DoFD_PDS_2023.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-fair-price-shops.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_DoFD_PDS_2023.parquet",
+      "size_bytes": 25012085,
+      "sha256": "a4aa01ba4545fdb337b8bb4e9a3e711e760b1b872869f9d1af5e0ecc64031815",
+      "row_count": 423738,
+      "retrieved_at": "2027-01-02T11:57:09.867047+00:00"
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/fair_price_shops.py",
+  "join_guidance": "Read shop_code and source_state_code as text. Join on source_row. District names and codes describe the checked location. Counts describe this extract only.",
+  "limitations": [
+    "Source latitude and longitude fields divided by 100 agree with every point to within 0.00000051 degrees. The map keeps the original point precision. Of 423,738 rows, 532 fail location checks. Two rows share a shop key but disagree on village. Both are withheld from the map."
+  ],
+  "row_unit": "One shop record per source state code and shop code on the map."
+}
