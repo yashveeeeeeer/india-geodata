@@ -20987,3 +20987,82 @@
     derived: false
     download_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/earthquakes/NGDR_Earthquake_CMT_Beachballs.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-focal-mechanisms-2027-01
+- name: env-boreholes
+  title: Mineral Exploration Boreholes
+  description: The map locates 6,898 drilling records. The index retains 6,904 records,
+    including 4,189 with a reported length in metres.
+  category: environment
+  level: drilling record
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-boreholes-2027-01
+  url: data/environment/boreholes
+  sources:
+  - name: Mining
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/mining
+    authority: National Geoscience Data Repository via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: National Geoscience Data Repository via Indian Open Maps. Credit
+    to the DataMeet community. Boundary checks use LGD and Survey of India. Original
+    source terms apply.
+  coverage:
+    spatial: India
+    temporal: Reported drilling dates where available. No common survey year
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-boreholes-index.csv
+    format: CSV
+    size: 964 KB
+    storage: release
+    description: Record index
+    size_bytes: 987577
+    sha256: df80594de6b45dc5382f2fd9a9d7fa2413f7e809023116cea25eaf41affe507c
+    row_count: 6904
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-boreholes-2027-01/cleaned-boreholes-index.csv
+  - name: cleaned-boreholes.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 399 KB
+    storage: release
+    description: Mineral Exploration Boreholes
+    size_bytes: 408242
+    sha256: 8e856483cd1b7183b28775d85b1cdd02a07d3441898d44ae3fdb74ddb447923e
+    row_count: 6898
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-boreholes-2027-01/cleaned-boreholes.gpkg.zip
+  - name: cleaned-boreholes.parquet
+    format: GeoParquet
+    size: 257 KB
+    storage: release
+    description: Mineral Exploration Boreholes
+    size_bytes: 263675
+    sha256: d1630f4771f9b89376c6ed5cc391e2e965e5c92998e46120677c5a9979b183ac
+    row_count: 6898
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-boreholes-2027-01/cleaned-boreholes.parquet
+  - name: raw-boreholes.parquet
+    format: GeoParquet
+    size: 565 KB
+    storage: publisher
+    description: Original drilling record layer
+    size_bytes: 578153
+    sha256: b88d0fecf564e999d052ba397992405a0ec253cf764efd7426cd2e888303afda
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Mining_Exploration_Drilling_Boreholes.parquet
+    row_count: 6904
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Mining_Exploration_Drilling_Boreholes.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-boreholes-2027-01

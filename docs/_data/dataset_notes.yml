@@ -568,3 +568,17 @@ env-focal-mechanisms:
   related:
   - env-earthquakes
   - env-earthquake-impacts
+env-boreholes:
+  aliases:
+  - drilling
+  - borehole logs
+  - NGDR
+  advice: Join the map to the index on source_row.
+  picks:
+  - - cleaned-boreholes.gpkg.zip
+    - Map
+  - - cleaned-boreholes-index.csv
+    - Record index
+  related:
+  - env-mineral-sites
+  - env-ugi-mining-leases-blocks

@@ -1,0 +1,135 @@
+{
+  "name": "env-boreholes",
+  "category": "environment",
+  "title": "Mineral Exploration Boreholes",
+  "level": "drilling record",
+  "description": "The map locates 6,898 drilling records. The index retains 6,904 records, including 4,189 with a reported length in metres.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Reported drilling dates where available. No common survey year"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "National Geoscience Data Repository via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Mining",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/mining",
+      "authority": "National Geoscience Data Repository via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-boreholes-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-boreholes-index.csv",
+      "format": "CSV",
+      "size_bytes": 987577,
+      "size": "964 KB",
+      "description": "Record index",
+      "storage": "release",
+      "release_tag": "india-boreholes-2027-01",
+      "sha256": "df80594de6b45dc5382f2fd9a9d7fa2413f7e809023116cea25eaf41affe507c",
+      "derived": true,
+      "row_count": 6904
+    },
+    {
+      "filename": "cleaned-boreholes.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 408242,
+      "size": "399 KB",
+      "description": "Mineral Exploration Boreholes",
+      "storage": "release",
+      "release_tag": "india-boreholes-2027-01",
+      "sha256": "8e856483cd1b7183b28775d85b1cdd02a07d3441898d44ae3fdb74ddb447923e",
+      "derived": true,
+      "row_count": 6898
+    },
+    {
+      "filename": "cleaned-boreholes.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 263675,
+      "size": "257 KB",
+      "description": "Mineral Exploration Boreholes",
+      "storage": "release",
+      "release_tag": "india-boreholes-2027-01",
+      "sha256": "d1630f4771f9b89376c6ed5cc391e2e965e5c92998e46120677c5a9979b183ac",
+      "derived": true,
+      "row_count": 6898
+    },
+    {
+      "filename": "raw-boreholes.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 578153,
+      "size": "565 KB",
+      "description": "Original drilling record layer",
+      "storage": "publisher",
+      "sha256": "b88d0fecf564e999d052ba397992405a0ec253cf764efd7426cd2e888303afda",
+      "derived": false,
+      "row_count": 6904,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Mining_Exploration_Drilling_Boreholes.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-boreholes.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Mining_Exploration_Drilling_Boreholes.parquet",
+      "size_bytes": 578153,
+      "sha256": "b88d0fecf564e999d052ba397992405a0ec253cf764efd7426cd2e888303afda",
+      "row_count": 6904,
+      "retrieved_at": "2027-01-02T11:56:55.194494+00:00"
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/boreholes.py",
+  "join_guidance": "Join the map to the index on source_row. Use record_id when borehole_id is missing. District names and codes refer to the boundary files used for the location check.",
+  "limitations": [
+    "Five points fall outside the outline and one has no unique district match. The index flags 46 records at shared coordinates. Seven records have malformed, future or reversed dates. Uncertain dates are blank. All coordinates agree with the source decimal degrees."
+  ],
+  "row_unit": "One NGDR drilling record per record_id. Different records can share a coordinate."
+}
