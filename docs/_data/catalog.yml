@@ -20914,3 +20914,76 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-substation-projects-2027-01/raw-substation-projects.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-substation-projects-2027-01
+- name: env-focal-mechanisms
+  title: Earthquake Focal Mechanisms, 1977 to 2019
+  description: Strike, dip and rake for 127 earthquake mechanisms with reported coordinates
+    inside the India outline. The map uses the location recorded for each mechanism.
+  category: environment
+  level: mechanism
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-focal-mechanisms-2027-01
+  url: data/environment/focal-mechanisms
+  sources:
+  - name: Earthquakes
+    url: https://github.com/ramSeraph/india_natural_disasters/releases/tag/earthquakes
+    authority: National Geoscience Data Repository via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: National Geoscience Data Repository via Indian Open Maps. Credit
+    to the DataMeet community. Outline check uses Survey of India. Original source
+    terms apply.
+  coverage:
+    spatial: India
+    temporal: 1977 to 2019
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-focal-mechanisms-index.csv
+    format: CSV
+    size: 38 KB
+    storage: release
+    description: Record index
+    size_bytes: 38750
+    sha256: b620d677a66d62c5ff1c5254323c0e23667f8174a353b871a0beef504f4f1b76
+    row_count: 2497
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-focal-mechanisms-2027-01/cleaned-focal-mechanisms-index.csv
+  - name: cleaned-focal-mechanisms.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 12 KB
+    storage: release
+    description: Earthquake Focal Mechanisms, 1977 to 2019
+    size_bytes: 12130
+    sha256: 990e3ce9c328c83ec28c831cee6bf55f66bf00c3712d6690ac28c34c8421f211
+    row_count: 127
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-focal-mechanisms-2027-01/cleaned-focal-mechanisms.gpkg.zip
+  - name: cleaned-focal-mechanisms.parquet
+    format: GeoParquet
+    size: 19 KB
+    storage: release
+    description: Earthquake Focal Mechanisms, 1977 to 2019
+    size_bytes: 19676
+    sha256: 4b83cb5d22f3dd83bc47e3833ece2efdb16ad64d77dc32e54373dd363d994346
+    row_count: 127
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-focal-mechanisms-2027-01/cleaned-focal-mechanisms.parquet
+  - name: raw-focal-mechanisms.parquet
+    format: GeoParquet
+    size: 6.1 MB
+    storage: publisher
+    description: Original mechanism layer
+    size_bytes: 6349217
+    sha256: a8ec28f0ebbdc33174400176172d5389d9fb662bf768d369a7ea6a153d02e4fe
+    source_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/earthquakes/NGDR_Earthquake_CMT_Beachballs.parquet
+    row_count: 4994
+    derived: false
+    download_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/earthquakes/NGDR_Earthquake_CMT_Beachballs.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-focal-mechanisms-2027-01

@@ -553,3 +553,18 @@ energy-substation-projects:
   related:
   - energy-power-grid
   - energy-power-plants
+env-focal-mechanisms:
+  aliases:
+  - CMT
+  - focal mechanism
+  - strike dip rake
+  - NGDR
+  advice: Use source_row and other_row to locate the two polarity symbols in the original file.
+  picks:
+  - - cleaned-focal-mechanisms.gpkg.zip
+    - Map
+  - - cleaned-focal-mechanisms-index.csv
+    - Record index
+  related:
+  - env-earthquakes
+  - env-earthquake-impacts
