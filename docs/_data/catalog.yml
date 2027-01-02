@@ -20835,3 +20835,82 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/raw-sewer-points.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-bengal-sewers-2027-01
+- name: energy-substation-projects
+  title: REC Substation Projects
+  description: The REC directory lists 8,879 substation project records across five
+    scheme labels. The map shows 8,260 distinct positions.
+  category: energy
+  level: project record
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-substation-projects-2027-01
+  url: data/energy/substation-projects
+  sources:
+  - name: REC Power Sub Stations
+    url: https://github.com/ramSeraph/indian_power_infra/releases/tag/power-stations
+    authority: REC Limited through BharatMaps via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: REC Limited through BharatMaps via Indian Open Maps. Credit to the
+    DataMeet community. Boundary checks use LGD and Survey of India. Original source
+    terms apply.
+  coverage:
+    spatial: Selected projects in 607 Indian districts
+    temporal: Records updated between February 2022 and June 2023
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-substation-projects-index.csv
+    format: CSV
+    size: 1.0 MB
+    storage: release
+    description: Substation projects index
+    size_bytes: 1089119
+    sha256: 63c89e7548fcc644e982ee71d77fcf3f727b86ae158fa37cedc1f7e44184a079
+    row_count: 8879
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-substation-projects-2027-01/cleaned-substation-projects-index.csv
+  - name: cleaned-substation-projects.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 515 KB
+    storage: release
+    description: Substation projects
+    size_bytes: 527630
+    sha256: fe9339d73c831cec29ad33893df50b36587701774d258bf4677796379da9002f
+    row_count: 8260
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-substation-projects-2027-01/cleaned-substation-projects.gpkg.zip
+  - name: cleaned-substation-projects.parquet
+    format: GeoParquet
+    size: 290 KB
+    storage: release
+    description: Substation projects
+    size_bytes: 296636
+    sha256: 53ec772722bcdfee3a2fb983b81910588816aa052c9d89fbfb2b6fe13d6c620c
+    row_count: 8260
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-substation-projects-2027-01/cleaned-substation-projects.parquet
+  - name: raw-substation-projects.parquet
+    format: GeoParquet
+    size: 870 KB
+    storage: release
+    description: Original substation projects layer
+    size_bytes: 891242
+    sha256: 13ac13783279757069598482df462b613628b9e8fce2de2a5572a03e3b94ece8
+    source_url: https://github.com/ramSeraph/indian_power_infra/releases/download/power-stations/Bharatmaps_REC_Power_Sub_Stations.parquet
+    row_count: 8879
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-substation-projects-2027-01/raw-substation-projects.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-substation-projects-2027-01
