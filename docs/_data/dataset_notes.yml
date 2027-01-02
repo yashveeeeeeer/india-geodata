@@ -684,3 +684,17 @@ healthcare-anganwadis:
   related:
   - healthcare-health-directories
   - education-facilities
+economy-bank-mitras:
+  aliases:
+  - banking correspondent
+  - financial inclusion
+  - DFS
+  advice: Use state_lgd and dist_lgd together.
+  picks:
+  - - cleaned-bank-mitras.gpkg.zip
+    - Map
+  - - cleaned-bank-mitras-index.csv
+    - Record index
+  related:
+  - economy-banking-outlets
+  - economy-digital-banking

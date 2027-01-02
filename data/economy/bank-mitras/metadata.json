@@ -1,0 +1,128 @@
+{
+  "name": "economy-bank-mitras",
+  "category": "economy",
+  "title": "Bank Mitras by District, 2022",
+  "level": "district",
+  "description": "The map counts 1,568,459 banking correspondent records at 1,413,489 distinct positions in 751 districts. The public-field extract contains only the two geography codes supplied for each record.",
+  "coverage": {
+    "spatial": "751 Indian districts with verified positions",
+    "temporal": "2022 source edition. LGD boundary reference date unverified"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Department of Financial Services via BharatMaps via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Department of Financial Services",
+      "url": "https://financialservices.gov.in/",
+      "authority": "Department of Financial Services, Ministry of Finance"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-bank-mitras-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-bank-mitras-index.csv",
+      "format": "CSV",
+      "size_bytes": 17207,
+      "size": "17 KB",
+      "description": "Record index",
+      "storage": "release",
+      "release_tag": "india-bank-mitras-2027-01",
+      "sha256": "946da922b2432b8d8e2c6e6ed08da82f2cd7ff6e99d94fcfdc8af3cb627aa4aa",
+      "derived": true,
+      "row_count": 759
+    },
+    {
+      "filename": "cleaned-bank-mitras.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 37408143,
+      "size": "35.7 MB",
+      "description": "Bank Mitras by District, 2022",
+      "storage": "release",
+      "release_tag": "india-bank-mitras-2027-01",
+      "sha256": "5d9f5b0b6cae362c581f4fc5e0a94544ab0edff66b31a01535ccbf9507e68e07",
+      "derived": true,
+      "row_count": 751
+    },
+    {
+      "filename": "cleaned-bank-mitras.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 44238022,
+      "size": "42.2 MB",
+      "description": "Bank Mitras by District, 2022",
+      "storage": "release",
+      "release_tag": "india-bank-mitras-2027-01",
+      "sha256": "0f756f898661508a208a02f656aa38fa4178263c282890ff4b1c0927568c9967",
+      "derived": true,
+      "row_count": 751
+    },
+    {
+      "filename": "raw-bank-mitras-public-fields.csv",
+      "format": "CSV",
+      "size_bytes": 11373638,
+      "size": "10.8 MB",
+      "description": "Two original geography columns only. Personal details and exact coordinates excluded.",
+      "storage": "release",
+      "release_tag": "india-bank-mitras-2027-01",
+      "sha256": "f39e852c289206d49935a69c31d1639919e9fa0acd632e11e8c738681d2be03c",
+      "derived": false,
+      "row_count": 1629663,
+      "label": "Public-field extract, geography codes only"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/bank_mitras.py",
+  "join_guidance": "Use state_lgd and dist_lgd together. Read stcode11 and dtcode11 in the public extract as reported strings. They do not establish a Census boundary edition. Districts without checked positions have no mapped value.",
+  "limitations": [
+    "Of 1,629,663 records, 61,204 fail coordinate, state or boundary checks. The index counts exclusions by reason. The public extract omits personal data and exact locations. Its rows are sorted by the two codes. District counts cannot be reconstructed from those codes alone."
+  ],
+  "row_unit": "One district with checked locations. Records, unique positions and individual agents are different measures."
+}
