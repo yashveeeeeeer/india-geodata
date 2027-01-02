@@ -20643,3 +20643,76 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-polling-2017-2027-01/raw-sources.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-polling-2017-2027-01
+- name: env-flood-extent
+  title: Aggregate Flood Inundation, 1998 to 2022
+  description: The NDEM map shows 122,292 inundation polygons from a combined 25-year
+    footprint. It has no individual flood dates, frequencies or depths.
+  category: environment
+  level: inundation polygon
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-flood-extent-2027-01
+  url: data/environment/flood-extent
+  sources:
+  - name: NDEM All India aggregate flood inundation 1998 to 2022
+    url: https://github.com/ramSeraph/india_natural_disasters/releases/tag/floods
+    authority: NDEM, National Remote Sensing Centre via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: NDEM, National Remote Sensing Centre, via Indian Open Maps. Credit
+    to the DataMeet community. Outline check uses Survey of India. Original source
+    terms apply.
+  coverage:
+    spatial: India. Observed coverage varies over the period
+    temporal: 1998 to 2022 combined
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-flood-extent-records.csv
+    format: CSV
+    size: 4.4 MB
+    storage: release
+    description: Flood extent records
+    size_bytes: 4627044
+    sha256: f6b7dee4f7ee3849d9454dceb33ac35d3ac5f6cc6368e384da259b9d199cccb9
+    row_count: 122388
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-extent-2027-01/cleaned-flood-extent-records.csv
+  - name: cleaned-flood-extent.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 30.4 MB
+    storage: release
+    description: Flood extent
+    size_bytes: 31862189
+    sha256: e8f5b4340041283465d4708ccfe9d0e2a1add132db71ea6df2e353e42cd991d1
+    row_count: 122292
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-extent-2027-01/cleaned-flood-extent.gpkg.zip
+  - name: cleaned-flood-extent.parquet
+    format: GeoParquet
+    size: 28.6 MB
+    storage: release
+    description: Flood extent
+    size_bytes: 29994004
+    sha256: e5b231438de218886e8e8694d4c4a78a7be871f3c16abf8423848cd429cfd4c6
+    row_count: 122292
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-extent-2027-01/cleaned-flood-extent.parquet
+  - name: raw-flood-extent.parquet
+    format: GeoParquet
+    size: 27.0 MB
+    storage: release
+    description: Original flood extent layer
+    size_bytes: 28310056
+    sha256: e7c68443cc2fb3b6d164f835a75b9672198ead1e793b436a3d495fc6942378be
+    source_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_All_India_Flood_Innundation_1998_to_2022.parquet
+    row_count: 122388
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-extent-2027-01/raw-flood-extent.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-flood-extent-2027-01

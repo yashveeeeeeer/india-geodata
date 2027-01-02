@@ -1,0 +1,108 @@
+{
+  "name": "env-flood-extent",
+  "category": "environment",
+  "title": "Aggregate Flood Inundation, 1998 to 2022",
+  "level": "inundation polygon",
+  "description": "The NDEM map shows 122,292 inundation polygons from a combined 25-year footprint. It has no individual flood dates, frequencies or depths.",
+  "coverage": {
+    "spatial": "India. Observed coverage varies over the period",
+    "temporal": "1998 to 2022 combined"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "NDEM, National Remote Sensing Centre, via Indian Open Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "NDEM All India aggregate flood inundation 1998 to 2022",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/tag/floods",
+      "authority": "NDEM, National Remote Sensing Centre via Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-flood-extent-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-flood-extent-records.csv",
+      "format": "CSV",
+      "size_bytes": 4627044,
+      "size": "4.4 MB",
+      "description": "Flood extent records",
+      "storage": "release",
+      "release_tag": "india-flood-extent-2027-01",
+      "sha256": "f6b7dee4f7ee3849d9454dceb33ac35d3ac5f6cc6368e384da259b9d199cccb9",
+      "derived": true,
+      "row_count": 122388
+    },
+    {
+      "filename": "cleaned-flood-extent.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 31862189,
+      "size": "30.4 MB",
+      "description": "Flood extent",
+      "storage": "release",
+      "release_tag": "india-flood-extent-2027-01",
+      "sha256": "e8f5b4340041283465d4708ccfe9d0e2a1add132db71ea6df2e353e42cd991d1",
+      "derived": true,
+      "row_count": 122292
+    },
+    {
+      "filename": "cleaned-flood-extent.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 29994004,
+      "size": "28.6 MB",
+      "description": "Flood extent",
+      "storage": "release",
+      "release_tag": "india-flood-extent-2027-01",
+      "sha256": "e5b231438de218886e8e8694d4c4a78a7be871f3c16abf8423848cd429cfd4c6",
+      "derived": true,
+      "row_count": 122292
+    },
+    {
+      "filename": "raw-flood-extent.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 28310056,
+      "size": "27.0 MB",
+      "description": "Original flood extent layer",
+      "storage": "release",
+      "release_tag": "india-flood-extent-2027-01",
+      "sha256": "e7c68443cc2fb3b6d164f835a75b9672198ead1e793b436a3d495fc6942378be",
+      "derived": false,
+      "row_count": 122388,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_All_India_Flood_Innundation_1998_to_2022.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-flood-extent.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_All_India_Flood_Innundation_1998_to_2022.parquet",
+      "size_bytes": 28310056,
+      "sha256": "e7c68443cc2fb3b6d164f835a75b9672198ead1e793b436a3d495fc6942378be",
+      "retrieved_at": "2027-01-01T22:57:10.795730+00:00",
+      "row_count": 122388
+    }
+  ],
+  "build_script": "scripts/release_layers/flood_extent.py",
+  "join_guidance": "Join polygon_id to the record index. The area_m2 field uses EPSG:6933 and covers only polygons entirely inside the reference outline. The absence of a mapped footprint does not rule out flooding. The source gives no confirmed working scale.",
+  "limitations": [
+    "All 122,388 source geometries are valid and distinct. The map excludes 96 polygons outside the reference outline. Another 411 touch or cross it and retain their original shapes with blank areas. The index records the boundary check for every source row."
+  ],
+  "row_unit": "One inundation polygon record in the combined footprint. A single record can have several parts."
+}
