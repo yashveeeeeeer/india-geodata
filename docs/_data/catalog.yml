@@ -20266,3 +20266,651 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-cartodem-index-2027-01/raw-sources.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-cartodem-index-2027-01
+- name: env-lineaments
+  title: Geological and Geomorphic Lineaments
+  description: The 1:250,000 map shows 34,937 lineaments in 11 classes, including
+    fractures, faults, dykes and drainage alignments.
+  category: environment
+  level: line feature
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-lineaments-2027-01
+  url: data/environment/lineaments
+  sources:
+  - name: NGDR Lineament at 250k
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/geomorphology
+    authority: National Geoscience Data Repository via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: National Geoscience Data Repository via Indian Open Maps. Credit
+    to the DataMeet community. Outline check uses Survey of India. Original source
+    terms apply.
+  coverage:
+    spatial: India, with some lines extending across borders
+    temporal: Archived in March 2026. Mapping dates are unknown
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-lineaments-records.csv
+    format: CSV
+    size: 2.0 MB
+    storage: release
+    description: Lineaments records
+    size_bytes: 2128824
+    sha256: 3b34dde2f2a0af0e7f92d59f8a51a52738774a1fe4c258389a1bf0114c2fce40
+    row_count: 35330
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lineaments-2027-01/cleaned-lineaments-records.csv
+  - name: cleaned-lineaments.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 7.6 MB
+    storage: release
+    description: Lineaments
+    size_bytes: 7993752
+    sha256: 234a56d4aa5240e7e248d4a3aa3b1a3a61f8292cf9fba7e3f7198beb5f7a499a
+    row_count: 34937
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lineaments-2027-01/cleaned-lineaments.gpkg.zip
+  - name: cleaned-lineaments.parquet
+    format: GeoParquet
+    size: 7.0 MB
+    storage: release
+    description: Lineaments
+    size_bytes: 7319500
+    sha256: 28ed841add97418f3a6f4cdfac210729f077d7966bd5a7d32c1a2ee1767be36e
+    row_count: 34937
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lineaments-2027-01/cleaned-lineaments.parquet
+  - name: raw-lineaments.parquet
+    format: GeoParquet
+    size: 7.8 MB
+    storage: release
+    description: Original lineaments layer
+    size_bytes: 8156834
+    sha256: e5ff280228b243aa4949d65b3c34b016a2fca3d63437cc1bdc6da7081fa04138
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/geomorphology/NGDR_Lineament_250k.parquet
+    row_count: 35330
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lineaments-2027-01/raw-lineaments.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-lineaments-2027-01
+- name: urban-bengal-sanitation
+  title: West Bengal Community Toilets and Waste Collection Points
+  description: The two maps locate 1,842 community toilets and 7,030 waste collection
+    points in West Bengal.
+  category: urban
+  level: service point
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-bengal-sanitation-2027-01
+  url: data/urban/bengal-sanitation
+  sources:
+  - name: West Bengal Community Toilets and Waste Collection Points source files
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/urban-sanitation
+    authority: West Bengal AMRUT via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: West Bengal AMRUT via Indian Open Maps. Credit to the DataMeet community.
+    Boundary checks use LGD and Survey of India. Original source terms apply.
+  coverage:
+    spatial: Selected West Bengal towns. Coverage varies by service
+    temporal: Files archived in March 2026. Survey dates are unknown
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-community-toilets-index.csv
+    format: CSV
+    size: 209 KB
+    storage: release
+    description: Community toilets index
+    size_bytes: 214151
+    sha256: 626c9e2955d18e31f34c14b8ed1136767e2236311b7fb0da3923ac89f0ded88d
+    row_count: 1943
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-community-toilets-index.csv
+  - name: cleaned-community-toilets.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 102 KB
+    storage: release
+    description: Community toilets
+    size_bytes: 104432
+    sha256: e1eff9c31bfdac9747004e0a5ff07950499296e90161959bce03ea3a091da314
+    row_count: 1842
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-community-toilets.gpkg.zip
+  - name: cleaned-community-toilets.parquet
+    format: GeoParquet
+    size: 58 KB
+    storage: release
+    description: Community toilets
+    size_bytes: 59707
+    sha256: 0194c9b84a7864303f2c07088a6217d87588d8ee8aca09c2eb4a4efc734a81b1
+    row_count: 1842
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-community-toilets.parquet
+  - name: cleaned-waste-collection-index.csv
+    format: CSV
+    size: 791 KB
+    storage: release
+    description: Waste collection index
+    size_bytes: 810251
+    sha256: fd200c5ca82dc674fae40e56852d16e537267843843bf7a442fda6c0d7a8123d
+    row_count: 7451
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-waste-collection-index.csv
+  - name: cleaned-waste-collection.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 349 KB
+    storage: release
+    description: Waste collection
+    size_bytes: 357628
+    sha256: 92a142ba71707d8349721603e6e961fc881e94c37c7bac135bebf5655bcbc17b
+    row_count: 7030
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-waste-collection.gpkg.zip
+  - name: cleaned-waste-collection.parquet
+    format: GeoParquet
+    size: 181 KB
+    storage: release
+    description: Waste collection
+    size_bytes: 185289
+    sha256: 1442cf2241a7e048032f44073989bae8ff4dd3d967200264ae626b5b08aafa1a
+    row_count: 7030
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/cleaned-waste-collection.parquet
+  - name: raw-community-toilets.parquet
+    format: GeoParquet
+    size: 117 KB
+    storage: release
+    description: Original community toilets layer
+    size_bytes: 120220
+    sha256: 067bde43d61613454b6c3af631da13fbe206ad698dc2eaed240533949d9e5a45
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Community_toilets.parquet
+    row_count: 1943
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/raw-community-toilets.parquet
+  - name: raw-waste-collection.parquet
+    format: GeoParquet
+    size: 436 KB
+    storage: release
+    description: Original waste collection layer
+    size_bytes: 446281
+    sha256: d0956c11debc1fc2533fc8b59d316fb6f8da0993ac91344aa0e2419eecf2fbae
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Garbage_Collection_points.parquet
+    row_count: 7451
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/raw-waste-collection.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-bengal-sanitation-2027-01
+- name: water-sources
+  title: Rural Water Source Locations
+  description: The Jal Jeevan Mission file contains 596,037 water source entries.
+    The map locates 326,317 of them in villages with matching codes and boundaries.
+  category: water
+  level: water source
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-water-sources-2027-01
+  url: data/water/water-sources
+  sources:
+  - name: JJM Facilities
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/jjm-facilities
+    authority: Jal Jeevan Mission via Indian Open Maps
+  - name: Village polygons and codes
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-village-taps-2026-12
+    authority: Jal Jeevan Mission and Local Government Directory
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Jal Jeevan Mission via Indian Open Maps. Credit to the DataMeet community.
+    Village checks use the India Geodata village tap connection release. Boundary
+    checks use LGD and Survey of India. Original source terms apply.
+  coverage:
+    spatial: Partial coverage of 123,781 villages in 548 districts
+    temporal: Facility archive from March 2026. Village reference from the May 2024
+      JJM tables
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-water-sources-index.csv
+    format: CSV
+    size: 46.2 MB
+    storage: release
+    description: Water sources index
+    size_bytes: 48412836
+    sha256: 88e87e629c0d96794f67d6a9e4802ced0222fb2ce0c1676942de34067ff770e0
+    row_count: 596037
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-water-sources-2027-01/cleaned-water-sources-index.csv
+  - name: cleaned-water-sources.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 14.6 MB
+    storage: release
+    description: Water sources
+    size_bytes: 15302122
+    sha256: fcbead66a0680d011452df4d50bab70a46131acdc5c963e91f3c0a977d0e9dbd
+    row_count: 326317
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-water-sources-2027-01/cleaned-water-sources.gpkg.zip
+  - name: cleaned-water-sources.parquet
+    format: GeoParquet
+    size: 7.4 MB
+    storage: release
+    description: Water sources
+    size_bytes: 7746816
+    sha256: 9ff61c9aac4dab0832e5a8ca33ef53f6a8d41e1096c630e1c4489b3a534af1d5
+    row_count: 326317
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-water-sources-2027-01/cleaned-water-sources.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 298 bytes
+    storage: release
+    description: Original file URLs, sizes and checksums
+    size_bytes: 298
+    sha256: be0682df4847100e52e11f9c0b5f89a74cac4eae5fc2bce7e20c7d99dd3a9f95
+    row_count: 1
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-water-sources-2027-01/raw-sources.csv
+  - name: raw-water-sources.parquet
+    format: GeoParquet
+    size: 87.7 MB
+    storage: publisher
+    description: Original water sources layer
+    size_bytes: 91914691
+    sha256: 8b1a491b70ba4e7eae1b160b1dce0ed65113d544809d6cb405756d66ffd4ec29
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/jjm-facilities/JJM_facilities.parquet
+    row_count: 1431977
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/jjm-facilities/JJM_facilities.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-water-sources-2027-01
+- name: electoral-polling-2017
+  title: Polling Station Locations, April 2017
+  description: The map includes 497,794 polling station locations checked against
+    the April 2017 archive. The index lists all 905,217 records in the spatial file.
+  category: electoral
+  level: polling station
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-polling-2017-2027-01
+  url: data/electoral/polling-2017
+  sources:
+  - name: ECI Polling Stations 2017
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/elections
+    authority: Election Commission of India via Aaron Rudkin via Indian Open Maps
+  - name: April 2017 polling station archive
+    url: https://github.com/aaronrudkin/IndianPollingStations
+    authority: Aaron Rudkin
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Election Commission of India. April 2017 archive by Aaron Rudkin.
+    Spatial extract via Indian Open Maps. Credit to the DataMeet community. Boundary
+    checks use LGD and Survey of India. Original source terms apply.
+  coverage:
+    spatial: Partial coverage across 31 historical state and union territory codes
+    temporal: 14 and 15 April 2017
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-polling-2017-index.csv
+    format: CSV
+    size: 75.4 MB
+    storage: release
+    description: Polling 2017 index
+    size_bytes: 79050095
+    sha256: 56e2f2a5bcfb5936a1217d0cbf99d1d7d699f3cf40cb4e3e4dbd9445a4738b39
+    row_count: 905217
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-polling-2017-2027-01/cleaned-polling-2017-index.csv
+  - name: cleaned-polling-2017.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 22.8 MB
+    storage: release
+    description: Polling 2017
+    size_bytes: 23883372
+    sha256: bb92874cce2fb881a4459d5c10ef687ee832338ece2c41deac2de179c70241f5
+    row_count: 497794
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-polling-2017-2027-01/cleaned-polling-2017.gpkg.zip
+  - name: cleaned-polling-2017.parquet
+    format: GeoParquet
+    size: 8.2 MB
+    storage: release
+    description: Polling 2017
+    size_bytes: 8600643
+    sha256: c7cbe390e46799d8cdce1b5dc4190e230d27d850e8d3774a136122e90d9bf091
+    row_count: 497794
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-polling-2017-2027-01/cleaned-polling-2017.parquet
+  - name: raw-polling-2017.parquet
+    format: GeoParquet
+    size: 35.8 MB
+    storage: publisher
+    description: Original polling 2017 layer
+    size_bytes: 37532874
+    sha256: cdb688846a9362b59d484f9e33a360b0f14ad5a5f6e423fce089e7347c9774da
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/elections/ECI_PollingStations_2017.parquet
+    row_count: 905217
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/elections/ECI_PollingStations_2017.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 301 bytes
+    storage: release
+    description: Original file URLs, sizes and checksums
+    size_bytes: 301
+    sha256: ce74a491a2ac3a13230a5c63303c2fdace1a9c3b00e4a296a83491bec4028c31
+    row_count: 1
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-polling-2017-2027-01/raw-sources.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-polling-2017-2027-01
+- name: env-flood-extent
+  title: Aggregate Flood Inundation, 1998 to 2022
+  description: The NDEM map shows 122,292 inundation polygons from a combined 25-year
+    footprint. It has no individual flood dates, frequencies or depths.
+  category: environment
+  level: inundation polygon
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-flood-extent-2027-01
+  url: data/environment/flood-extent
+  sources:
+  - name: NDEM All India aggregate flood inundation 1998 to 2022
+    url: https://github.com/ramSeraph/india_natural_disasters/releases/tag/floods
+    authority: NDEM, National Remote Sensing Centre via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: NDEM, National Remote Sensing Centre, via Indian Open Maps. Credit
+    to the DataMeet community. Outline check uses Survey of India. Original source
+    terms apply.
+  coverage:
+    spatial: India. Observed coverage varies over the period
+    temporal: 1998 to 2022 combined
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-flood-extent-records.csv
+    format: CSV
+    size: 4.4 MB
+    storage: release
+    description: Flood extent records
+    size_bytes: 4627044
+    sha256: f6b7dee4f7ee3849d9454dceb33ac35d3ac5f6cc6368e384da259b9d199cccb9
+    row_count: 122388
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-extent-2027-01/cleaned-flood-extent-records.csv
+  - name: cleaned-flood-extent.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 30.4 MB
+    storage: release
+    description: Flood extent
+    size_bytes: 31862189
+    sha256: e8f5b4340041283465d4708ccfe9d0e2a1add132db71ea6df2e353e42cd991d1
+    row_count: 122292
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-extent-2027-01/cleaned-flood-extent.gpkg.zip
+  - name: cleaned-flood-extent.parquet
+    format: GeoParquet
+    size: 28.6 MB
+    storage: release
+    description: Flood extent
+    size_bytes: 29994004
+    sha256: e5b231438de218886e8e8694d4c4a78a7be871f3c16abf8423848cd429cfd4c6
+    row_count: 122292
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-extent-2027-01/cleaned-flood-extent.parquet
+  - name: raw-flood-extent.parquet
+    format: GeoParquet
+    size: 27.0 MB
+    storage: release
+    description: Original flood extent layer
+    size_bytes: 28310056
+    sha256: e7c68443cc2fb3b6d164f835a75b9672198ead1e793b436a3d495fc6942378be
+    source_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_All_India_Flood_Innundation_1998_to_2022.parquet
+    row_count: 122388
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-flood-extent-2027-01/raw-flood-extent.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-flood-extent-2027-01
+- name: urban-bengal-sewers
+  title: West Bengal Sewer Lines and Manholes
+  description: The maps contain 14,009 sewer lines across 15 local bodies and 6,119
+    manholes and related facilities across 10 local bodies.
+  category: urban
+  level: sewer feature
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-bengal-sewers-2027-01
+  url: data/urban/bengal-sewers
+  sources:
+  - name: West Bengal Sewer Lines and Manholes source files
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/urban-sanitation
+    authority: West Bengal AMRUT via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: West Bengal AMRUT via Indian Open Maps. Credit to the DataMeet community.
+    Boundary checks use LGD and Survey of India. Original source terms apply.
+  coverage:
+    spatial: Selected West Bengal towns. Nine local body codes occur in both files
+    temporal: Files archived in March 2026. Survey dates are unknown
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-sewer-lines-records.csv
+    format: CSV
+    size: 888 KB
+    storage: release
+    description: Sewer lines records
+    size_bytes: 909172
+    sha256: d77c657f8de920e262276612e7fd028b1a85b6afb51fb523bf00d336ff589cd2
+    row_count: 14199
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-lines-records.csv
+  - name: cleaned-sewer-lines.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 2.6 MB
+    storage: release
+    description: Sewer lines
+    size_bytes: 2694487
+    sha256: 727b8d269418ce0f14af98da9d4a0b534be237389415e25862d0446b96540815
+    row_count: 14009
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-lines.gpkg.zip
+  - name: cleaned-sewer-lines.parquet
+    format: GeoParquet
+    size: 2.4 MB
+    storage: release
+    description: Sewer lines
+    size_bytes: 2561412
+    sha256: f9d4a55e0a0a85e22c5ec50f1fb9d98981c31563f3c4a6ec7fc8ceae7ef4553b
+    row_count: 14009
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-lines.parquet
+  - name: cleaned-sewer-points-index.csv
+    format: CSV
+    size: 663 KB
+    storage: release
+    description: Sewer points index
+    size_bytes: 678626
+    sha256: c5c8928c3bd0cd083581ce3c518b3bafeaa4c9e391eb0abc412aa6b34df8cfc0
+    row_count: 6178
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-points-index.csv
+  - name: cleaned-sewer-points.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 266 KB
+    storage: release
+    description: Sewer points
+    size_bytes: 272861
+    sha256: 62648343c8b0d05d345c418a6d5783c12f55e915b64b94ccfed6912412df4658
+    row_count: 6119
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-points.gpkg.zip
+  - name: cleaned-sewer-points.parquet
+    format: GeoParquet
+    size: 146 KB
+    storage: release
+    description: Sewer points
+    size_bytes: 149246
+    sha256: 690070dc8245b15084bbd7450118a33fa5511bf0623e1cf03f0999cfdd34004e
+    row_count: 6119
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/cleaned-sewer-points.parquet
+  - name: raw-sewer-lines.parquet
+    format: GeoParquet
+    size: 2.7 MB
+    storage: release
+    description: Original sewer lines layer
+    size_bytes: 2859235
+    sha256: a562be15d6230559b94c621eaaa1e7e658ad1220544540533c3b3777888697c1
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Sewage_lines.parquet
+    row_count: 14199
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/raw-sewer-lines.parquet
+  - name: raw-sewer-points.parquet
+    format: GeoParquet
+    size: 301 KB
+    storage: release
+    description: Original sewer points layer
+    size_bytes: 307989
+    sha256: b7701c4bad4a6c17686c61d2a40cd563a5047bafd8d065482752f54895d5a2ef
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Sewage_manholes.parquet
+    row_count: 6178
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sewers-2027-01/raw-sewer-points.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-bengal-sewers-2027-01
+- name: energy-substation-projects
+  title: REC Substation Projects
+  description: The REC directory lists 8,879 substation project records across five
+    scheme labels. The map shows 8,260 distinct positions.
+  category: energy
+  level: project record
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-substation-projects-2027-01
+  url: data/energy/substation-projects
+  sources:
+  - name: REC Power Sub Stations
+    url: https://github.com/ramSeraph/indian_power_infra/releases/tag/power-stations
+    authority: REC Limited through BharatMaps via Indian Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: REC Limited through BharatMaps via Indian Open Maps. Credit to the
+    DataMeet community. Boundary checks use LGD and Survey of India. Original source
+    terms apply.
+  coverage:
+    spatial: Selected projects in 607 Indian districts
+    temporal: Records updated between February 2022 and June 2023
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-substation-projects-index.csv
+    format: CSV
+    size: 1.0 MB
+    storage: release
+    description: Substation projects index
+    size_bytes: 1089119
+    sha256: 63c89e7548fcc644e982ee71d77fcf3f727b86ae158fa37cedc1f7e44184a079
+    row_count: 8879
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-substation-projects-2027-01/cleaned-substation-projects-index.csv
+  - name: cleaned-substation-projects.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 515 KB
+    storage: release
+    description: Substation projects
+    size_bytes: 527630
+    sha256: fe9339d73c831cec29ad33893df50b36587701774d258bf4677796379da9002f
+    row_count: 8260
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-substation-projects-2027-01/cleaned-substation-projects.gpkg.zip
+  - name: cleaned-substation-projects.parquet
+    format: GeoParquet
+    size: 290 KB
+    storage: release
+    description: Substation projects
+    size_bytes: 296636
+    sha256: 53ec772722bcdfee3a2fb983b81910588816aa052c9d89fbfb2b6fe13d6c620c
+    row_count: 8260
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-substation-projects-2027-01/cleaned-substation-projects.parquet
+  - name: raw-substation-projects.parquet
+    format: GeoParquet
+    size: 870 KB
+    storage: release
+    description: Original substation projects layer
+    size_bytes: 891242
+    sha256: 13ac13783279757069598482df462b613628b9e8fce2de2a5572a03e3b94ece8
+    source_url: https://github.com/ramSeraph/indian_power_infra/releases/download/power-stations/Bharatmaps_REC_Power_Sub_Stations.parquet
+    row_count: 8879
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-substation-projects-2027-01/raw-substation-projects.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-substation-projects-2027-01

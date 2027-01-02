@@ -443,3 +443,113 @@ env-cartodem-index:
   related:
   - env-dem
   - env-district-terrain
+env-lineaments:
+  aliases:
+  - NGDR
+  - geology
+  - lineament
+  - faults
+  - fractures
+  advice: Use family to separate structural and geomorphic features. The scale supports regional comparisons only.
+  picks:
+  - - cleaned-lineaments.gpkg.zip
+    - Lineaments
+  - - cleaned-lineaments-records.csv
+    - Record index
+  related:
+  - env-mineral-sites
+  - env-seismic-zones
+urban-bengal-sanitation:
+  aliases:
+  - AMRUT
+  - garbage collection
+  - sanitation
+  - West Bengal
+  advice: Use ulb_code as text. Some local body codes contain letters. The files cannot establish current availability.
+  picks:
+  - - cleaned-community-toilets.gpkg.zip
+    - Toilets
+  - - cleaned-waste-collection.gpkg.zip
+    - Waste collection
+  related:
+  - urban-solid-waste
+  - urban-public-toilets
+water-sources:
+  aliases:
+  - Jal Jeevan Mission
+  - JJM
+  - water sources
+  - groundwater
+  advice: Use source_type to distinguish groundwater, surface water and other sources. The map cannot measure village service coverage
+    or water quality.
+  picks:
+  - - cleaned-water-sources.gpkg.zip
+    - Map
+  - - cleaned-water-sources-index.csv
+    - Record index
+  related:
+  - water-village-taps
+  - water-groundwater-quality
+electoral-polling-2017:
+  aliases:
+  - ECI
+  - polling booths
+  - polling stations
+  - April 2017
+  advice: Use the 2017 state, assembly and station codes together. These files cannot locate current polling stations or give station
+    totals.
+  picks:
+  - - cleaned-polling-2017.gpkg.zip
+    - Map
+  - - cleaned-polling-2017-index.csv
+    - Record index
+  related:
+  - electoral-ac
+  - electoral-results-sage
+env-flood-extent:
+  aliases:
+  - NDEM
+  - NRSC
+  - inundation
+  - flood extent
+  advice: Use this layer to locate mapped inundation over the full period. For annual figures by district, see India Flood Atlas.
+  picks:
+  - - cleaned-flood-extent.gpkg.zip
+    - Flood extent
+  - - cleaned-flood-extent-records.csv
+    - Record index
+  related:
+  - env-flood-atlas
+  - env-flood-inventory
+urban-bengal-sewers:
+  aliases:
+  - sewerage
+  - sewage
+  - manholes
+  - AMRUT
+  - West Bengal
+  advice: Use kind to distinguish branch, service, main and pumping lines. A point near a line does not establish a network connection.
+  picks:
+  - - cleaned-sewer-lines.gpkg.zip
+    - Sewer lines
+  - - cleaned-sewer-points.gpkg.zip
+    - Manholes and facilities
+  related:
+  - urban-bengal-sanitation
+  - urban-solid-waste
+energy-substation-projects:
+  aliases:
+  - REC
+  - substations
+  - DDUGJY
+  - IPDS
+  - Saubhagya
+  advice: Join on scheme and record_id together. Update dates describe the directory entries and cannot establish commissioning dates.
+  picks:
+  - - cleaned-substation-projects.gpkg.zip
+    - Map
+  - - cleaned-substation-projects-index.csv
+    - Record index
+  related:
+  - energy-power-grid
+  - energy-power-plants

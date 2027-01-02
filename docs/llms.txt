@@ -84,6 +84,7 @@ For a confirmed gap, automatically open one public [dataset request](https://git
 ## Elections
 
 - [Assembly constituency (AC) polygons by election and state](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-ac.json)
+- [April 2017 polling station directory with checked coordinates and historical assembly codes](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-polling-2017.json)
 - [Parliamentary constituency (PC) polygons including Assam and Jammu and Kashmir revisions](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-pc.json)
 - [Archived 2024 Lok Sabha results and derived winners, excluding Surat](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-eci.json)
 - [Recent winners, candidates and by-elections](https://yashveeeeeeer.github.io/india-geodata/datasets/electoral-results-inrolls.json)
@@ -98,6 +99,7 @@ For a confirmed gap, automatically open one public [dataset request](https://git
 - [Daily IMD gridded rainfall from the publisher](https://yashveeeeeeer.github.io/india-geodata/datasets/env-imd-rainfall.json)
 - [Monsoon drought weeks by micro-watershed from 2017 to 2024 with varying coverage](https://yashveeeeeeer.github.io/india-geodata/datasets/env-watershed-drought.json)
 - [Annual flood extent and separate risk tables](https://yashveeeeeeer.github.io/india-geodata/datasets/env-flood-atlas.json)
+- [NDEM aggregate inundation polygons for 1998 to 2022](https://yashveeeeeeer.github.io/india-geodata/datasets/env-flood-extent.json)
 - [Reported flood events by affected district](https://yashveeeeeeer.github.io/india-geodata/datasets/env-flood-inventory.json)
 - [Satellite flood estimates with a superseded Haryana map](https://yashveeeeeeer.github.io/india-geodata/datasets/env-flood-proxies.json)
 - [Storm tracks and intersections with Census districts](https://yashveeeeeeer.github.io/india-geodata/datasets/env-cyclones.json)
@@ -122,6 +124,7 @@ For a confirmed gap, automatically open one public [dataset request](https://git
 - [Ten-day vegetation anomalies in grids and district means](https://yashveeeeeeer.github.io/india-geodata/datasets/env-vegetation-anomalies.json)
 - [Mining land visible in historical imagery](https://yashveeeeeeer.github.io/india-geodata/datasets/env-mining-footprints.json)
 - [Critical minerals, mineral map locations and metallogenic points by commodity](https://yashveeeeeeer.github.io/india-geodata/datasets/env-mineral-sites.json)
+- [Regional lineaments at 1:250,000 by structural and geomorphic class](https://yashveeeeeeer.github.io/india-geodata/datasets/env-lineaments.json)
 - [Mining lease and block polygons with unverified reuse terms](https://yashveeeeeeer.github.io/india-geodata/datasets/env-ugi-mining-leases-blocks.json)
 
 ## Water
@@ -140,6 +143,7 @@ For a confirmed gap, automatically open one public [dataset request](https://git
 - [Lake, reservoir, tank and pond geometries](https://yashveeeeeeer.github.io/india-geodata/datasets/water-waterbodies.json)
 - [Water Body Census points with ownership, use and condition](https://yashveeeeeeer.github.io/india-geodata/datasets/water-waterbody-census.json)
 - [Village household tap connections and coverage from Jal Jeevan Mission](https://yashveeeeeeer.github.io/india-geodata/datasets/water-village-taps.json)
+- [Jal Jeevan Mission water sources checked against village polygons and district codes](https://yashveeeeeeer.github.io/india-geodata/datasets/water-sources.json)
 - [Wetland polygons and Ramsar sites](https://yashveeeeeeer.github.io/india-geodata/datasets/water-wetlands.json)
 - [Glacier outlines with source observation dates](https://yashveeeeeeer.github.io/india-geodata/datasets/water-glaciers.json)
 
@@ -168,6 +172,7 @@ For a confirmed gap, automatically open one public [dataset request](https://git
 ## Energy
 
 - [Transmission and distribution lines, cables and substations](https://yashveeeeeeer.github.io/india-geodata/datasets/energy-power-grid.json)
+- [REC substation project locations by scheme and district, with record update dates](https://yashveeeeeeer.github.io/india-geodata/datasets/energy-substation-projects.json)
 - [Coal, diesel and hydro plant locations and installed capacity](https://yashveeeeeeer.github.io/india-geodata/datasets/energy-power-plants.json)
 - [Coal exploration blocks and basinal areas by coalfield](https://yashveeeeeeer.github.io/india-geodata/datasets/energy-coalfields.json)
 - [VEDAS ethanol plant and oil refinery locations by district](https://yashveeeeeeer.github.io/india-geodata/datasets/energy-fuel-plants.json)
@@ -188,6 +193,8 @@ For a confirmed gap, automatically open one public [dataset request](https://git
 - [Places by state or category and national map tiles](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-overture-places.json)
 - [Public and community toilets and urinals](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-public-toilets.json)
 - [Waste processing, storage, transfer and disposal locations](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-solid-waste.json)
+- [AMRUT community toilets and waste collection points in selected West Bengal towns](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-bengal-sanitation.json)
+- [AMRUT sewer lines, manholes and pumping facilities in West Bengal](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-bengal-sewers.json)
 - [Built-up area by historical epoch and Census district](https://yashveeeeeeer.github.io/india-geodata/datasets/urban-built-up-surface.json)
 - [City building footprints from Indian mapping programmes](https://yashveeeeeeer.github.io/india-geodata/datasets/buildings-urban.json)
 - [Google building footprints in tiles crossing state borders](https://yashveeeeeeer.github.io/india-geodata/datasets/buildings-google.json)
