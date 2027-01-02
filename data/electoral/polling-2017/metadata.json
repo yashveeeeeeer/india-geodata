@@ -1,0 +1,153 @@
+{
+  "name": "electoral-polling-2017",
+  "category": "electoral",
+  "title": "Polling Station Locations, April 2017",
+  "level": "polling station",
+  "description": "The map includes 497,794 polling station locations checked against the April 2017 archive. The index lists all 905,217 records in the spatial file.",
+  "coverage": {
+    "spatial": "Partial coverage across 31 historical state and union territory codes",
+    "temporal": "14 and 15 April 2017"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Election Commission of India. April 2017 archive by Aaron Rudkin. Spatial extract via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "ECI Polling Stations 2017",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/elections",
+      "authority": "Election Commission of India via Aaron Rudkin via Indian Open Maps"
+    },
+    {
+      "name": "April 2017 polling station archive",
+      "url": "https://github.com/aaronrudkin/IndianPollingStations",
+      "authority": "Aaron Rudkin"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-polling-2017-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-polling-2017-index.csv",
+      "format": "CSV",
+      "size_bytes": 79050095,
+      "size": "75.4 MB",
+      "description": "Polling 2017 index",
+      "storage": "release",
+      "release_tag": "india-polling-2017-2027-01",
+      "sha256": "56e2f2a5bcfb5936a1217d0cbf99d1d7d699f3cf40cb4e3e4dbd9445a4738b39",
+      "derived": true,
+      "row_count": 905217
+    },
+    {
+      "filename": "cleaned-polling-2017.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 23883372,
+      "size": "22.8 MB",
+      "description": "Polling 2017",
+      "storage": "release",
+      "release_tag": "india-polling-2017-2027-01",
+      "sha256": "bb92874cce2fb881a4459d5c10ef687ee832338ece2c41deac2de179c70241f5",
+      "derived": true,
+      "row_count": 497794
+    },
+    {
+      "filename": "cleaned-polling-2017.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 8600643,
+      "size": "8.2 MB",
+      "description": "Polling 2017",
+      "storage": "release",
+      "release_tag": "india-polling-2017-2027-01",
+      "sha256": "c7cbe390e46799d8cdce1b5dc4190e230d27d850e8d3774a136122e90d9bf091",
+      "derived": true,
+      "row_count": 497794
+    },
+    {
+      "filename": "raw-polling-2017.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 37532874,
+      "size": "35.8 MB",
+      "description": "Original polling 2017 layer",
+      "storage": "publisher",
+      "sha256": "cdb688846a9362b59d484f9e33a360b0f14ad5a5f6e423fce089e7347c9774da",
+      "derived": false,
+      "row_count": 905217,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/elections/ECI_PollingStations_2017.parquet"
+    },
+    {
+      "filename": "raw-sources.csv",
+      "format": "CSV",
+      "size_bytes": 301,
+      "size": "301 bytes",
+      "description": "Original file URLs, sizes and checksums",
+      "storage": "release",
+      "release_tag": "india-polling-2017-2027-01",
+      "sha256": "ce74a491a2ac3a13230a5c63303c2fdace1a9c3b00e4a296a83491bec4028c31",
+      "derived": false,
+      "row_count": 1
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-polling-2017.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/elections/ECI_PollingStations_2017.parquet",
+      "size_bytes": 37532874,
+      "sha256": "cdb688846a9362b59d484f9e33a360b0f14ad5a5f6e423fce089e7347c9774da",
+      "retrieved_at": "2027-01-01T23:02:33.420266+00:00",
+      "row_count": 905217
+    },
+    {
+      "filename": "stations-2017.zip",
+      "url": "https://raw.githubusercontent.com/aaronrudkin/IndianPollingStations/master/out.zip",
+      "size_bytes": 18874285,
+      "sha256": "0d21ea14aaa852cf38b5791b31b0ef3e69d69c9de5424a0f16acaf5ccfb2c976",
+      "retrieved_at": "2027-01-01T23:48:44.178427+00:00"
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/polling_2017.py",
+  "join_guidance": "The station key combines state_code, assembly_code and station_number. Preserve codes as text. The district comes from the point and can differ from the 2017 label. The map excludes shared positions, including all Daman and Diu entries. Several stations can occupy the same building.",
+  "limitations": [
+    "The original CSV contains 905,315 rows, 98 more than the spatial file. For 53,181 Bihar entries the CSV reverses latitude and longitude. The check accepts the reversed pair only if it matches the spatial file and passes the state check. The index marks ambiguous codes, nonnumeric station numbers, shared locations and geographic conflicts."
+  ],
+  "row_unit": "One station per mapped point. The index keeps every row of the spatial extract."
+}
