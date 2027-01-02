@@ -1,0 +1,113 @@
+{
+  "name": "env-focal-mechanisms",
+  "category": "environment",
+  "title": "Earthquake Focal Mechanisms, 1977 to 2019",
+  "level": "mechanism",
+  "description": "Strike, dip and rake for 127 earthquake mechanisms with reported coordinates inside the India outline. The map uses the location recorded for each mechanism.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "1977 to 2019"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "National Geoscience Data Repository via Indian Open Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Earthquakes",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/tag/earthquakes",
+      "authority": "National Geoscience Data Repository via Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-focal-mechanisms-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-focal-mechanisms-index.csv",
+      "format": "CSV",
+      "size_bytes": 38750,
+      "size": "38 KB",
+      "description": "Record index",
+      "storage": "release",
+      "release_tag": "india-focal-mechanisms-2027-01",
+      "sha256": "b620d677a66d62c5ff1c5254323c0e23667f8174a353b871a0beef504f4f1b76",
+      "derived": true,
+      "row_count": 2497
+    },
+    {
+      "filename": "cleaned-focal-mechanisms.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 12130,
+      "size": "12 KB",
+      "description": "Earthquake Focal Mechanisms, 1977 to 2019",
+      "storage": "release",
+      "release_tag": "india-focal-mechanisms-2027-01",
+      "sha256": "990e3ce9c328c83ec28c831cee6bf55f66bf00c3712d6690ac28c34c8421f211",
+      "derived": true,
+      "row_count": 127
+    },
+    {
+      "filename": "cleaned-focal-mechanisms.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 19676,
+      "size": "19 KB",
+      "description": "Earthquake Focal Mechanisms, 1977 to 2019",
+      "storage": "release",
+      "release_tag": "india-focal-mechanisms-2027-01",
+      "sha256": "4b83cb5d22f3dd83bc47e3833ece2efdb16ad64d77dc32e54373dd363d994346",
+      "derived": true,
+      "row_count": 127
+    },
+    {
+      "filename": "raw-focal-mechanisms.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 6349217,
+      "size": "6.1 MB",
+      "description": "Original mechanism layer",
+      "storage": "publisher",
+      "sha256": "a8ec28f0ebbdc33174400176172d5389d9fb662bf768d369a7ea6a153d02e4fe",
+      "derived": false,
+      "row_count": 4994,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/earthquakes/NGDR_Earthquake_CMT_Beachballs.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-focal-mechanisms.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/earthquakes/NGDR_Earthquake_CMT_Beachballs.parquet",
+      "size_bytes": 6349217,
+      "sha256": "a8ec28f0ebbdc33174400176172d5389d9fb662bf768d369a7ea6a153d02e4fe",
+      "row_count": 4994,
+      "retrieved_at": "2027-01-02T11:56:58.906235+00:00"
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/focal_mechanisms.py",
+  "join_guidance": "Use source_row and other_row to locate the two polarity symbols in the original file. Angles are in degrees and depth is in kilometres. The time standard and magnitude scale are unspecified.",
+  "limitations": [
+    "The 4,994 polygons are parts of 2,497 symbols. Each pair agrees on time, coordinates and mechanism parameters. The index flags the 127 locations inside the outline. Locations describe the reported mechanism and may differ from the epicentre. The data do not measure rupture area."
+  ],
+  "row_unit": "One reported mechanism per origin time in this extract."
+}
