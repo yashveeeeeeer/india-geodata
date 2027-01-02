@@ -640,3 +640,18 @@ env-clearance-applications:
   related:
   - env-forests
   - env-ugi-mining-leases-blocks
+economy-fair-price-shops:
+  aliases:
+  - ration shop
+  - PDS
+  - FPS
+  - food security
+  advice: Read shop_code and source_state_code as text.
+  picks:
+  - - cleaned-fair-price-shops.gpkg.zip
+    - Map
+  - - cleaned-fair-price-shops-index.csv
+    - Record index
+  related:
+  - economy-food-prices
+  - economy-agricultural-markets

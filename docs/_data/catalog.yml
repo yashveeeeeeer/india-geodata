@@ -21760,3 +21760,83 @@
     derived: false
     download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_19.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-clearance-applications-2027-01
+- name: economy-fair-price-shops
+  title: Fair Price Shops, 2023
+  description: The map locates 423,204 public distribution system records. State coverage
+    varies sharply. Several shops can share coordinates.
+  category: economy
+  level: shop record
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-fair-price-shops-2027-01
+  url: data/economy/fair-price-shops
+  sources:
+  - name: Govt services
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/govt-services
+    authority: Department of Food and Public Distribution via BharatMaps via Indian
+      Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Department of Food and Public Distribution via BharatMaps via Indian
+    Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey
+    of India. Original source terms apply.
+  coverage:
+    spatial: Selected locations in India. State coverage is uneven
+    temporal: 2023 source edition
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-fair-price-shops-index.csv
+    format: CSV
+    size: 35.7 MB
+    storage: release
+    description: Record index
+    size_bytes: 37431125
+    sha256: 75cfe4de23854e7d12bdb4ecd15301c9d462cd6af67dde9650405772ceb1b4e0
+    row_count: 423738
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fair-price-shops-2027-01/cleaned-fair-price-shops-index.csv
+  - name: cleaned-fair-price-shops.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 18.6 MB
+    storage: release
+    description: Fair Price Shops, 2023
+    size_bytes: 19484266
+    sha256: 5634989f0b24258535249fc6901ff4d95a7659de27747dcfac946ec729357a80
+    row_count: 423204
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fair-price-shops-2027-01/cleaned-fair-price-shops.gpkg.zip
+  - name: cleaned-fair-price-shops.parquet
+    format: GeoParquet
+    size: 8.9 MB
+    storage: release
+    description: Fair Price Shops, 2023
+    size_bytes: 9301485
+    sha256: a4771d00884cb07084e0a011fe2b237fae5d9630a0df2abc37eaccdcb659257a
+    row_count: 423204
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-fair-price-shops-2027-01/cleaned-fair-price-shops.parquet
+  - name: raw-fair-price-shops.parquet
+    format: GeoParquet
+    size: 23.9 MB
+    storage: publisher
+    description: Original shop record layer
+    size_bytes: 25012085
+    sha256: a4aa01ba4545fdb337b8bb4e9a3e711e760b1b872869f9d1af5e0ecc64031815
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_DoFD_PDS_2023.parquet
+    row_count: 423738
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_DoFD_PDS_2023.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-fair-price-shops-2027-01
