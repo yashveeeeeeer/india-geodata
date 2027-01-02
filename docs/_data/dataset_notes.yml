@@ -506,3 +506,18 @@ electoral-polling-2017:
   related:
   - electoral-ac
   - electoral-results-sage
+env-flood-extent:
+  aliases:
+  - NDEM
+  - NRSC
+  - inundation
+  - flood extent
+  advice: Use this layer to locate mapped inundation over the full period. For annual figures by district, see India Flood Atlas.
+  picks:
+  - - cleaned-flood-extent.gpkg.zip
+    - Flood extent
+  - - cleaned-flood-extent-records.csv
+    - Record index
+  related:
+  - env-flood-atlas
+  - env-flood-inventory
