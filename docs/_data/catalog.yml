@@ -21840,3 +21840,98 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_facilities/releases/download/govt-services/Bharatmaps_DoFD_PDS_2023.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-fair-price-shops-2027-01
+- name: env-landslide-footprints
+  title: Landslide Footprints
+  description: Three inventories contain 193,936 distinct landslide footprints. The
+    index links each shape to its Bhuvan, NDEM or NGDR records.
+  category: environment
+  level: mapped footprint
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-landslide-footprints-2027-01
+  url: data/environment/landslide-footprints
+  sources:
+  - name: Landslides
+    url: https://github.com/ramSeraph/india_natural_disasters/releases/tag/landslides
+    authority: NRSC and the National Geoscience Data Repository via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: NRSC and the National Geoscience Data Repository via Indian Open
+    Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original
+    source terms apply.
+  coverage:
+    spatial: India
+    temporal: Observation dates vary across the three inventories
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-landslide-footprints-index.csv
+    format: CSV
+    size: 9.3 MB
+    storage: release
+    description: Record index
+    size_bytes: 9786211
+    sha256: f2cb5ec946db77fc1beb20c2bce1232cc891419d1261b2b17d1419dfbddd3d85
+    row_count: 202968
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-landslide-footprints-2027-01/cleaned-landslide-footprints-index.csv
+  - name: cleaned-landslide-footprints.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 62.0 MB
+    storage: release
+    description: Landslide Footprints
+    size_bytes: 65041341
+    sha256: f3b3ef52b30c91e0c25da9d05658f22537a505a4574cd10c6148042d94d5c554
+    row_count: 193936
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-landslide-footprints-2027-01/cleaned-landslide-footprints.gpkg.zip
+  - name: cleaned-landslide-footprints.parquet
+    format: GeoParquet
+    size: 66.2 MB
+    storage: release
+    description: Landslide Footprints
+    size_bytes: 69434936
+    sha256: a3bc3c699f57f06e18f0959b5cce04dab1e125d0be9cbe819112d71abe57d41a
+    row_count: 193936
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-landslide-footprints-2027-01/cleaned-landslide-footprints.parquet
+  - name: raw-NGDR_Landslide_Polygons.parquet
+    format: GeoParquet
+    size: 81.9 MB
+    storage: publisher
+    description: Original NGDR_Landslide_Polygons
+    size_bytes: 85903355
+    sha256: 8cebe56b00b44cfcdd167e5cfda83a83d9bcbdd93f91cdbdba9c6ef9086fe34b
+    source_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/NGDR_Landslide_Polygons.parquet
+    row_count: 61049
+    derived: false
+    download_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/NGDR_Landslide_Polygons.parquet
+  - name: raw-NDEM_Landslides.parquet
+    format: GeoParquet
+    size: 14.9 MB
+    storage: publisher
+    description: Original NDEM_Landslides
+    size_bytes: 15649404
+    sha256: b6de8bccf16799265d07e3026e799dad87b1b83d10d2b320e8b325e6ac5fc08a
+    source_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/NDEM_Landslides.parquet
+    row_count: 66846
+    derived: false
+    download_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/NDEM_Landslides.parquet
+  - name: raw-Bhuvan_Landslides.parquet
+    format: GeoParquet
+    size: 14.5 MB
+    storage: publisher
+    description: Original Bhuvan_Landslides
+    size_bytes: 15252827
+    sha256: 14db76fc6e771f352cfde1579a7b7fc6e4dc8a71b5b7e1db8759f77f25882df9
+    source_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/Bhuvan_Landslides.parquet
+    row_count: 75073
+    derived: false
+    download_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/Bhuvan_Landslides.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-landslide-footprints-2027-01

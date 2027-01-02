@@ -1,0 +1,153 @@
+{
+  "name": "env-landslide-footprints",
+  "category": "environment",
+  "title": "Landslide Footprints",
+  "level": "mapped footprint",
+  "description": "Three inventories contain 193,936 distinct landslide footprints. The index links each shape to its Bhuvan, NDEM or NGDR records.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Observation dates vary across the three inventories"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "NRSC and the National Geoscience Data Repository via Indian Open Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Landslides",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/tag/landslides",
+      "authority": "NRSC and the National Geoscience Data Repository via Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-landslide-footprints-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-landslide-footprints-index.csv",
+      "format": "CSV",
+      "size_bytes": 9786211,
+      "size": "9.3 MB",
+      "description": "Record index",
+      "storage": "release",
+      "release_tag": "india-landslide-footprints-2027-01",
+      "sha256": "f2cb5ec946db77fc1beb20c2bce1232cc891419d1261b2b17d1419dfbddd3d85",
+      "derived": true,
+      "row_count": 202968
+    },
+    {
+      "filename": "cleaned-landslide-footprints.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 65041341,
+      "size": "62.0 MB",
+      "description": "Landslide Footprints",
+      "storage": "release",
+      "release_tag": "india-landslide-footprints-2027-01",
+      "sha256": "f3b3ef52b30c91e0c25da9d05658f22537a505a4574cd10c6148042d94d5c554",
+      "derived": true,
+      "row_count": 193936
+    },
+    {
+      "filename": "cleaned-landslide-footprints.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 69434936,
+      "size": "66.2 MB",
+      "description": "Landslide Footprints",
+      "storage": "release",
+      "release_tag": "india-landslide-footprints-2027-01",
+      "sha256": "a3bc3c699f57f06e18f0959b5cce04dab1e125d0be9cbe819112d71abe57d41a",
+      "derived": true,
+      "row_count": 193936
+    },
+    {
+      "filename": "raw-NGDR_Landslide_Polygons.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 85903355,
+      "size": "81.9 MB",
+      "description": "Original NGDR_Landslide_Polygons",
+      "storage": "publisher",
+      "sha256": "8cebe56b00b44cfcdd167e5cfda83a83d9bcbdd93f91cdbdba9c6ef9086fe34b",
+      "derived": false,
+      "row_count": 61049,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/NGDR_Landslide_Polygons.parquet"
+    },
+    {
+      "filename": "raw-NDEM_Landslides.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 15649404,
+      "size": "14.9 MB",
+      "description": "Original NDEM_Landslides",
+      "storage": "publisher",
+      "sha256": "b6de8bccf16799265d07e3026e799dad87b1b83d10d2b320e8b325e6ac5fc08a",
+      "derived": false,
+      "row_count": 66846,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/NDEM_Landslides.parquet"
+    },
+    {
+      "filename": "raw-Bhuvan_Landslides.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 15252827,
+      "size": "14.5 MB",
+      "description": "Original Bhuvan_Landslides",
+      "storage": "publisher",
+      "sha256": "14db76fc6e771f352cfde1579a7b7fc6e4dc8a71b5b7e1db8759f77f25882df9",
+      "derived": false,
+      "row_count": 75073,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/Bhuvan_Landslides.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-NGDR_Landslide_Polygons.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/NGDR_Landslide_Polygons.parquet",
+      "size_bytes": 85903355,
+      "sha256": "8cebe56b00b44cfcdd167e5cfda83a83d9bcbdd93f91cdbdba9c6ef9086fe34b",
+      "row_count": 61049,
+      "retrieved_at": "2027-01-02T11:57:48.982218+00:00"
+    },
+    {
+      "filename": "raw-NDEM_Landslides.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/NDEM_Landslides.parquet",
+      "size_bytes": 15649404,
+      "sha256": "b6de8bccf16799265d07e3026e799dad87b1b83d10d2b320e8b325e6ac5fc08a",
+      "row_count": 66846,
+      "retrieved_at": "2027-01-02T11:57:15.392702+00:00"
+    },
+    {
+      "filename": "raw-Bhuvan_Landslides.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/Bhuvan_Landslides.parquet",
+      "size_bytes": 15252827,
+      "sha256": "14db76fc6e771f352cfde1579a7b7fc6e4dc8a71b5b7e1db8759f77f25882df9",
+      "row_count": 75073,
+      "retrieved_at": "2027-01-02T11:57:02.880599+00:00"
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/landslide_footprints.py",
+  "join_guidance": "Join on footprint and use inventory with source_row to find the original record. Identical shapes count once after ring and part ordering. Overlaps remain, so adding areas would overstate the affected land.",
+  "limitations": [
+    "The source files contain 202,968 records. The index keeps 1,949 points and 23 polygons outside the outline off the map. The build repaired 58 invalid shapes and grouped 7,060 repeated footprints. Twenty shapes cross the outline and have blank areas. Other areas use EPSG:6933."
+  ],
+  "row_unit": "One distinct polygon geometry per footprint. Several shapes can describe one landslide."
+}
