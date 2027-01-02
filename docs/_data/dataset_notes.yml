@@ -655,3 +655,18 @@ economy-fair-price-shops:
   related:
   - economy-food-prices
   - economy-agricultural-markets
+env-landslide-footprints:
+  aliases:
+  - NGDR
+  - NDEM
+  - Bhuvan
+  - landslide polygons
+  advice: Join on footprint and use inventory with source_row to find the original record.
+  picks:
+  - - cleaned-landslide-footprints.gpkg.zip
+    - Map
+  - - cleaned-landslide-footprints-index.csv
+    - Record index
+  related:
+  - env-landslides
+  - env-flood-extent
