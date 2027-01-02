@@ -23594,3 +23594,176 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/UP_AMRUT_ULU.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-amrut-land-use-2027-01
+- name: buildings-estimated-heights
+  title: Estimated Building Heights, 2020
+  description: Estimated heights in metres for 27,859,449 building footprints in the
+    Indian extract of 3D-GloBFP. The estimates describe the model year 2020.
+  category: urban
+  level: building footprint
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-estimated-heights-2027-01
+  url: data/buildings/estimated-heights
+  sources:
+  - name: 3d globfp india
+    url: https://github.com/ramSeraph/essd_copernicus_building_heights_india/releases/tag/3d-globfp-india
+    authority: Yangzi Che and co-authors via Indian Open Maps
+  - name: 3D-GloBFP, 2024 data description
+    authority: Yangzi Che and co-authors
+    url: https://essd.copernicus.org/articles/16/5357/2024/
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Yangzi Che and co-authors via Indian Open Maps. Credit to the DataMeet
+    community. Boundary checks use LGD and Survey of India. Original source terms
+    apply.
+  coverage:
+    spatial: India, partial building coverage
+    temporal: 2020 model estimates
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-estimated-heights-01.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 832.1 MB
+    storage: release
+    description: Estimated heights 01
+    size_bytes: 872542379
+    sha256: 99c25fda5d25e178fce87327eecf0097f3dc94b58eda94873fed75741071080a
+    row_count: 7458038
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-estimated-heights-2027-01/cleaned-estimated-heights-01.gpkg.zip
+  - name: cleaned-estimated-heights-01.parquet
+    format: GeoParquet
+    size: 648.7 MB
+    storage: release
+    description: Estimated heights 01
+    size_bytes: 680252729
+    sha256: c37c699873aa736b27f4189927b99a7ec93120e46960a0a0d726266486c7e84f
+    row_count: 7458038
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-estimated-heights-2027-01/cleaned-estimated-heights-01.parquet
+  - name: cleaned-estimated-heights-02.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 832.9 MB
+    storage: release
+    description: Estimated heights 02
+    size_bytes: 873342057
+    sha256: 41c1b3a384e68565f2a87eec5ab801bd3f2dab2ff1d7f20e890bf9dec245f146
+    row_count: 7151555
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-estimated-heights-2027-01/cleaned-estimated-heights-02.gpkg.zip
+  - name: cleaned-estimated-heights-02.parquet
+    format: GeoParquet
+    size: 659.9 MB
+    storage: release
+    description: Estimated heights 02
+    size_bytes: 691926890
+    sha256: 960a321dd7c322dacc09889bfd1a2ec968133a21056fea160054ddc4014f6b59
+    row_count: 7151555
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-estimated-heights-2027-01/cleaned-estimated-heights-02.parquet
+  - name: cleaned-estimated-heights-03.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 835.5 MB
+    storage: release
+    description: Estimated heights 03
+    size_bytes: 876124136
+    sha256: 76e8de38c784be125b1e2a0dc4cc6644366f3df842fc233da5e14c87a570dd9a
+    row_count: 7565033
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-estimated-heights-2027-01/cleaned-estimated-heights-03.gpkg.zip
+  - name: cleaned-estimated-heights-03.parquet
+    format: GeoParquet
+    size: 646.6 MB
+    storage: release
+    description: Estimated heights 03
+    size_bytes: 678038851
+    sha256: b1027619d6fd3fc593603d40c5855a97a5b0b279b7548c49159cb49ae91b8fe6
+    row_count: 7565033
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-estimated-heights-2027-01/cleaned-estimated-heights-03.parquet
+  - name: cleaned-estimated-heights-04.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 597.7 MB
+    storage: release
+    description: Estimated heights 04
+    size_bytes: 626749374
+    sha256: 6dbfc753ee1e1aeebf70a1a92c2cd0ced158393a132b0b0b3efe8a06dd8a8f53
+    row_count: 5675440
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-estimated-heights-2027-01/cleaned-estimated-heights-04.gpkg.zip
+  - name: cleaned-estimated-heights-04.parquet
+    format: GeoParquet
+    size: 456.9 MB
+    storage: release
+    description: Estimated heights 04
+    size_bytes: 479113507
+    sha256: aee55433f0ec4f4a1300d8a48c348947b5b8428b805410b579aeedb673d48a5b
+    row_count: 5675440
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-estimated-heights-2027-01/cleaned-estimated-heights-04.parquet
+  - name: cleaned-estimated-heights-05.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 1020 KB
+    storage: release
+    description: Estimated heights 05
+    size_bytes: 1044414
+    sha256: 87b447d81fd8baafe2b0ad9bc54e9852d7f832e0b66e73b19c5a43609b169594
+    row_count: 9383
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-estimated-heights-2027-01/cleaned-estimated-heights-05.gpkg.zip
+  - name: cleaned-estimated-heights-05.parquet
+    format: GeoParquet
+    size: 794 KB
+    storage: release
+    description: Estimated heights 05
+    size_bytes: 812973
+    sha256: 0228f8f7c2abfdbaac60bf2f576e99ed5138646f28a20cba80930924413369c0
+    row_count: 9383
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-estimated-heights-2027-01/cleaned-estimated-heights-05.parquet
+  - name: cleaned-estimated-heights-index.csv
+    format: CSV
+    size: 547 B
+    storage: release
+    description: Source counts for estimated heights
+    size_bytes: 547
+    sha256: ab1e73b5e34b8496db5355cc45d88cbee0808bf10687dad16ef9e5bb251ae61e
+    row_count: 9
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-estimated-heights-2027-01/cleaned-estimated-heights-index.csv
+  - name: raw-3D-GloBFP-India.00.parquet
+    format: GeoParquet
+    size: 1.4 GB
+    storage: publisher
+    description: Original 3D-GloBFP-India.00
+    size_bytes: 1511457203
+    sha256: a446f4d1f327fcb34c243949353f35074926c82cde30e9ba208fbf3acff0a9cb
+    source_url: https://github.com/ramSeraph/essd_copernicus_building_heights_india/releases/download/3d-globfp-india/3D-GloBFP-India.00.parquet
+    row_count: 13812339
+    derived: false
+    download_url: https://github.com/ramSeraph/essd_copernicus_building_heights_india/releases/download/3d-globfp-india/3D-GloBFP-India.00.parquet
+  - name: raw-3D-GloBFP-India.01.parquet
+    format: GeoParquet
+    size: 1.3 GB
+    storage: publisher
+    description: Original 3D-GloBFP-India.01
+    size_bytes: 1445780055
+    sha256: 04a4ebfe8284dda57ca625b5d30d0b0cbffc4bcd0adfdb109fc80eb3cb6de40f
+    source_url: https://github.com/ramSeraph/essd_copernicus_building_heights_india/releases/download/3d-globfp-india/3D-GloBFP-India.01.parquet
+    row_count: 14086661
+    derived: false
+    download_url: https://github.com/ramSeraph/essd_copernicus_building_heights_india/releases/download/3d-globfp-india/3D-GloBFP-India.01.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-estimated-heights-2027-01

@@ -802,3 +802,17 @@ urban-amrut-land-use:
   related:
   - urban-delhi-land-use
   - urban-wards
+buildings-estimated-heights:
+  aliases:
+  - building height
+  - 3D-GloBFP
+  - footprints
+  advice: Use source_file and source_row to find the original record.
+  picks:
+  - - cleaned-estimated-heights-01.gpkg.zip
+    - Map, part 1
+  - - cleaned-estimated-heights-index.csv
+    - Source counts
+  related:
+  - buildings-google
+  - buildings-microsoft
