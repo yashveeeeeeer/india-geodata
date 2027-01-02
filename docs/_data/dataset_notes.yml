@@ -788,3 +788,17 @@ env-flood-observations:
   related:
   - env-flood-inventory
   - env-flood-extent
+urban-amrut-land-use:
+  aliases:
+  - AMRUT
+  - urban land use
+  - municipal land use
+  advice: Use source_file and source_row to find the original record.
+  picks:
+  - - cleaned-amrut-land-use-01.gpkg.zip
+    - Map, part 1
+  - - cleaned-amrut-land-use-index.csv
+    - Source counts
+  related:
+  - urban-delhi-land-use
+  - urban-wards
