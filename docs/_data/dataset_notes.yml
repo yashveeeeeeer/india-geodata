@@ -625,3 +625,18 @@ energy-coal-mines:
   related:
   - energy-coalfields
   - energy-wri-plants
+env-clearance-applications:
+  aliases:
+  - PARIVESH
+  - environmental clearance
+  - forest clearance
+  - proposal number
+  advice: Use the index for application counts.
+  picks:
+  - - cleaned-clearance-applications.gpkg.zip
+    - Map
+  - - cleaned-clearance-applications-index.csv
+    - Record index
+  related:
+  - env-forests
+  - env-ugi-mining-leases-blocks
