@@ -21066,3 +21066,77 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Mining_Exploration_Drilling_Boreholes.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-boreholes-2027-01
+- name: env-exploration-blocks
+  title: Mineral Exploration Blocks
+  description: The map covers 7,335 mineral exploration records with commodity, exploration
+    stage and reported years. Several reports can cover the same ground.
+  category: environment
+  level: exploration record
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-exploration-blocks-2027-01
+  url: data/environment/exploration-blocks
+  sources:
+  - name: Mining
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/mining
+    authority: National Geoscience Data Repository via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: National Geoscience Data Repository via Indian Open Maps. Credit
+    to the DataMeet community. Outline check uses Survey of India. Original source
+    terms apply.
+  coverage:
+    spatial: India
+    temporal: Reported prospecting years from 1922 to 2024, with one undated block
+      record
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-exploration-blocks-index.csv
+    format: CSV
+    size: 1.0 MB
+    storage: release
+    description: Record index
+    size_bytes: 1065279
+    sha256: d21c8eed32285498407699b4e76aae975dd4759d8053224329ffb5bce84890bd
+    row_count: 18231
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-exploration-blocks-2027-01/cleaned-exploration-blocks-index.csv
+  - name: cleaned-exploration-blocks.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 753 KB
+    storage: release
+    description: Mineral Exploration Blocks
+    size_bytes: 771207
+    sha256: 3f07a2b7cce7f4ec6ac5a575e85c87a1388e0cbf786a4fda6416f84cc92dd8b4
+    row_count: 7335
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-exploration-blocks-2027-01/cleaned-exploration-blocks.gpkg.zip
+  - name: cleaned-exploration-blocks.parquet
+    format: GeoParquet
+    size: 534 KB
+    storage: release
+    description: Mineral Exploration Blocks
+    size_bytes: 546744
+    sha256: 30b9476ada34323ad27e9e2755ae0e1d9c469ba77ee7cb57d07ec3a6b913e61d
+    row_count: 7335
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-exploration-blocks-2027-01/cleaned-exploration-blocks.parquet
+  - name: raw-exploration-blocks.parquet
+    format: GeoParquet
+    size: 3.0 MB
+    storage: publisher
+    description: Original exploration record layer
+    size_bytes: 3179058
+    sha256: 77978494a222ff026dc03bcccb083d5b72c04df705987fe8a6850439fc0fb0ba
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Mining_Exploration_Blocks.parquet
+    row_count: 18231
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Mining_Exploration_Blocks.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-exploration-blocks-2027-01

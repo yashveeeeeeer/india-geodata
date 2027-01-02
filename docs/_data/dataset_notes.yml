@@ -582,3 +582,17 @@ env-boreholes:
   related:
   - env-mineral-sites
   - env-ugi-mining-leases-blocks
+env-exploration-blocks:
+  aliases:
+  - NGDR
+  - prospecting
+  - exploration stage
+  advice: Use block_record to join the map to the index.
+  picks:
+  - - cleaned-exploration-blocks.gpkg.zip
+    - Map
+  - - cleaned-exploration-blocks-index.csv
+    - Record index
+  related:
+  - env-mineral-sites
+  - env-ugi-mining-leases-blocks
