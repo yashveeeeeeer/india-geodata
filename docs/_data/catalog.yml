@@ -20551,3 +20551,95 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_facilities/releases/download/jjm-facilities/JJM_facilities.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-water-sources-2027-01
+- name: electoral-polling-2017
+  title: Polling Station Locations, April 2017
+  description: The map includes 497,794 polling station locations checked against
+    the April 2017 archive. The index lists all 905,217 records in the spatial file.
+  category: electoral
+  level: polling station
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-polling-2017-2027-01
+  url: data/electoral/polling-2017
+  sources:
+  - name: ECI Polling Stations 2017
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/elections
+    authority: Election Commission of India via Aaron Rudkin via Indian Open Maps
+  - name: April 2017 polling station archive
+    url: https://github.com/aaronrudkin/IndianPollingStations
+    authority: Aaron Rudkin
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Election Commission of India. April 2017 archive by Aaron Rudkin.
+    Spatial extract via Indian Open Maps. Credit to the DataMeet community. Boundary
+    checks use LGD and Survey of India. Original source terms apply.
+  coverage:
+    spatial: Partial coverage across 31 historical state and union territory codes
+    temporal: 14 and 15 April 2017
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-polling-2017-index.csv
+    format: CSV
+    size: 75.4 MB
+    storage: release
+    description: Polling 2017 index
+    size_bytes: 79050095
+    sha256: 56e2f2a5bcfb5936a1217d0cbf99d1d7d699f3cf40cb4e3e4dbd9445a4738b39
+    row_count: 905217
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-polling-2017-2027-01/cleaned-polling-2017-index.csv
+  - name: cleaned-polling-2017.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 22.8 MB
+    storage: release
+    description: Polling 2017
+    size_bytes: 23883372
+    sha256: bb92874cce2fb881a4459d5c10ef687ee832338ece2c41deac2de179c70241f5
+    row_count: 497794
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-polling-2017-2027-01/cleaned-polling-2017.gpkg.zip
+  - name: cleaned-polling-2017.parquet
+    format: GeoParquet
+    size: 8.2 MB
+    storage: release
+    description: Polling 2017
+    size_bytes: 8600643
+    sha256: c7cbe390e46799d8cdce1b5dc4190e230d27d850e8d3774a136122e90d9bf091
+    row_count: 497794
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-polling-2017-2027-01/cleaned-polling-2017.parquet
+  - name: raw-polling-2017.parquet
+    format: GeoParquet
+    size: 35.8 MB
+    storage: publisher
+    description: Original polling 2017 layer
+    size_bytes: 37532874
+    sha256: cdb688846a9362b59d484f9e33a360b0f14ad5a5f6e423fce089e7347c9774da
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/elections/ECI_PollingStations_2017.parquet
+    row_count: 905217
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/elections/ECI_PollingStations_2017.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 301 bytes
+    storage: release
+    description: Original file URLs, sizes and checksums
+    size_bytes: 301
+    sha256: ce74a491a2ac3a13230a5c63303c2fdace1a9c3b00e4a296a83491bec4028c31
+    row_count: 1
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-polling-2017-2027-01/raw-sources.csv
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-polling-2017-2027-01

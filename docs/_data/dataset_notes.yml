@@ -490,3 +490,19 @@ water-sources:
   related:
   - water-village-taps
   - water-groundwater-quality
+electoral-polling-2017:
+  aliases:
+  - ECI
+  - polling booths
+  - polling stations
+  - April 2017
+  advice: Use the 2017 state, assembly and station codes together. These files cannot locate current polling stations or give station
+    totals.
+  picks:
+  - - cleaned-polling-2017.gpkg.zip
+    - Map
+  - - cleaned-polling-2017-index.csv
+    - Record index
+  related:
+  - electoral-ac
+  - electoral-results-sage
