@@ -537,3 +537,19 @@ urban-bengal-sewers:
   related:
   - urban-bengal-sanitation
   - urban-solid-waste
+energy-substation-projects:
+  aliases:
+  - REC
+  - substations
+  - DDUGJY
+  - IPDS
+  - Saubhagya
+  advice: Join on scheme and record_id together. Update dates describe the directory entries and cannot establish commissioning dates.
+  picks:
+  - - cleaned-substation-projects.gpkg.zip
+    - Map
+  - - cleaned-substation-projects-index.csv
+    - Record index
+  related:
+  - energy-power-grid
+  - energy-power-plants
