@@ -20458,3 +20458,96 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bengal-sanitation-2027-01/raw-waste-collection.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-bengal-sanitation-2027-01
+- name: water-sources
+  title: Rural Water Source Locations
+  description: The Jal Jeevan Mission file contains 596,037 water source entries.
+    The map locates 326,317 of them in villages with matching codes and boundaries.
+  category: water
+  level: water source
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-water-sources-2027-01
+  url: data/water/water-sources
+  sources:
+  - name: JJM Facilities
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/jjm-facilities
+    authority: Jal Jeevan Mission via Indian Open Maps
+  - name: Village polygons and codes
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-village-taps-2026-12
+    authority: Jal Jeevan Mission and Local Government Directory
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Jal Jeevan Mission via Indian Open Maps. Credit to the DataMeet community.
+    Village checks use the India Geodata village tap connection release. Boundary
+    checks use LGD and Survey of India. Original source terms apply.
+  coverage:
+    spatial: Partial coverage of 123,781 villages in 548 districts
+    temporal: Facility archive from March 2026. Village reference from the May 2024
+      JJM tables
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-water-sources-index.csv
+    format: CSV
+    size: 46.2 MB
+    storage: release
+    description: Water sources index
+    size_bytes: 48412836
+    sha256: 88e87e629c0d96794f67d6a9e4802ced0222fb2ce0c1676942de34067ff770e0
+    row_count: 596037
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-water-sources-2027-01/cleaned-water-sources-index.csv
+  - name: cleaned-water-sources.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 14.6 MB
+    storage: release
+    description: Water sources
+    size_bytes: 15302122
+    sha256: fcbead66a0680d011452df4d50bab70a46131acdc5c963e91f3c0a977d0e9dbd
+    row_count: 326317
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-water-sources-2027-01/cleaned-water-sources.gpkg.zip
+  - name: cleaned-water-sources.parquet
+    format: GeoParquet
+    size: 7.4 MB
+    storage: release
+    description: Water sources
+    size_bytes: 7746816
+    sha256: 9ff61c9aac4dab0832e5a8ca33ef53f6a8d41e1096c630e1c4489b3a534af1d5
+    row_count: 326317
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-water-sources-2027-01/cleaned-water-sources.parquet
+  - name: raw-sources.csv
+    format: CSV
+    size: 298 bytes
+    storage: release
+    description: Original file URLs, sizes and checksums
+    size_bytes: 298
+    sha256: be0682df4847100e52e11f9c0b5f89a74cac4eae5fc2bce7e20c7d99dd3a9f95
+    row_count: 1
+    derived: false
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-water-sources-2027-01/raw-sources.csv
+  - name: raw-water-sources.parquet
+    format: GeoParquet
+    size: 87.7 MB
+    storage: publisher
+    description: Original water sources layer
+    size_bytes: 91914691
+    sha256: 8b1a491b70ba4e7eae1b160b1dce0ed65113d544809d6cb405756d66ffd4ec29
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/jjm-facilities/JJM_facilities.parquet
+    row_count: 1431977
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/jjm-facilities/JJM_facilities.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-water-sources-2027-01
