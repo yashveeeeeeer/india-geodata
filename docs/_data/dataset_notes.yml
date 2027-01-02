@@ -474,3 +474,19 @@ urban-bengal-sanitation:
   related:
   - urban-solid-waste
   - urban-public-toilets
+water-sources:
+  aliases:
+  - Jal Jeevan Mission
+  - JJM
+  - water sources
+  - groundwater
+  advice: Use source_type to distinguish groundwater, surface water and other sources. The map cannot measure village service coverage
+    or water quality.
+  picks:
+  - - cleaned-water-sources.gpkg.zip
+    - Map
+  - - cleaned-water-sources-index.csv
+    - Record index
+  related:
+  - water-village-taps
+  - water-groundwater-quality
