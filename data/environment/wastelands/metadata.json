@@ -1,0 +1,206 @@
+{
+  "name": "env-wastelands",
+  "category": "environment",
+  "title": "Wasteland Classes, 2005 and 2008-09",
+  "level": "mapped area",
+  "description": "Two Bhuvan maps contain 1,305,182 polygons across scrub, degraded forest, saline land and other wasteland classes. Coverage and class definitions differ between editions.",
+  "coverage": {
+    "spatial": "India, mapped areas in each edition",
+    "temporal": "2005 source file and 2008-09 survey"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "National Remote Sensing Centre, ISRO, via Bhuvan via Indian Open Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Degradation",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/degradation",
+      "authority": "National Remote Sensing Centre, ISRO, via Bhuvan via Indian Open Maps"
+    },
+    {
+      "name": "Wastelands Atlas",
+      "authority": "National Remote Sensing Centre",
+      "url": "https://www.nrsc.gov.in/nrscnew/resources_atlas_wastelands.php?lang_code=en"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-wastelands-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-wastelands-01.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 845061979,
+      "size": "805.9 MB",
+      "description": "Wastelands 01",
+      "storage": "release",
+      "release_tag": "india-wastelands-2027-01",
+      "sha256": "a9ab15c31cd5364e3a17c7491655d42e88c6e9bf7b6a64dceae3b7937f916dd7",
+      "derived": true,
+      "row_count": 573406
+    },
+    {
+      "filename": "cleaned-wastelands-01.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 958204694,
+      "size": "913.8 MB",
+      "description": "Wastelands 01",
+      "storage": "release",
+      "release_tag": "india-wastelands-2027-01",
+      "sha256": "b7fe3abec402b2e73e8351b93b90bdf0954dfe62d0719bd7f8bfc8de7976a188",
+      "derived": true,
+      "row_count": 573406
+    },
+    {
+      "filename": "cleaned-wastelands-02.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 844898841,
+      "size": "805.8 MB",
+      "description": "Wastelands 02",
+      "storage": "release",
+      "release_tag": "india-wastelands-2027-01",
+      "sha256": "40d950ffa1ba5cc9296fc890c9a4ece3aea0cf2443825e66e023c979c5447ef1",
+      "derived": true,
+      "row_count": 476207
+    },
+    {
+      "filename": "cleaned-wastelands-02.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 971437329,
+      "size": "926.4 MB",
+      "description": "Wastelands 02",
+      "storage": "release",
+      "release_tag": "india-wastelands-2027-01",
+      "sha256": "6a1ec3a3a68392603004fbfd27a9836637108c86a1bb1a9fe1a0e90fb7956ce7",
+      "derived": true,
+      "row_count": 476207
+    },
+    {
+      "filename": "cleaned-wastelands-03.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 291646339,
+      "size": "278.1 MB",
+      "description": "Wastelands 03",
+      "storage": "release",
+      "release_tag": "india-wastelands-2027-01",
+      "sha256": "3b8dc8cce3f57c0781ebe9a464f4e5e1e9086d6f4a4206f6b83b79437b2fd365",
+      "derived": true,
+      "row_count": 255569
+    },
+    {
+      "filename": "cleaned-wastelands-03.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 327345814,
+      "size": "312.2 MB",
+      "description": "Wastelands 03",
+      "storage": "release",
+      "release_tag": "india-wastelands-2027-01",
+      "sha256": "18580766534f88aafab441ad5dafb4240e8c3c2a7dd77d914e6bbea715a21c75",
+      "derived": true,
+      "row_count": 255569
+    },
+    {
+      "filename": "cleaned-wastelands-index.csv",
+      "format": "CSV",
+      "size_bytes": 931,
+      "size": "931 B",
+      "description": "Source counts for wastelands",
+      "storage": "release",
+      "release_tag": "india-wastelands-2027-01",
+      "sha256": "4fdfd10e6f5dc78292f88277968d5e6969038655f4ad0aa054d6aad492187b3b",
+      "derived": true,
+      "row_count": 14
+    },
+    {
+      "filename": "raw-Bhuvan_Wastelands_2005.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 927435700,
+      "size": "884.5 MB",
+      "description": "Original Bhuvan_Wastelands_2005",
+      "storage": "publisher",
+      "sha256": "9a6af119e2b86770f41597cb5d8549fb218e87cd8a97c02a68e7327df3acd260",
+      "derived": false,
+      "row_count": 612624,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_2005.parquet"
+    },
+    {
+      "filename": "raw-Bhuvan_Wastelands_50K_0809.00.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1318047193,
+      "size": "1.2 GB",
+      "description": "Original Bhuvan_Wastelands_50K_0809.00",
+      "storage": "publisher",
+      "sha256": "3d941a47c81597167a7f0688c633b91b40b1ec2228b09b3ebb90412f43eaf2a8",
+      "derived": false,
+      "row_count": 414694,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_50K_0809.00.parquet"
+    },
+    {
+      "filename": "raw-Bhuvan_Wastelands_50K_0809.01.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 903692046,
+      "size": "861.8 MB",
+      "description": "Original Bhuvan_Wastelands_50K_0809.01",
+      "storage": "publisher",
+      "sha256": "5510f5ec5d2449a95110f6c5fcdde5476c7b09d2c98b12dc188e5e65c709344a",
+      "derived": false,
+      "row_count": 415924,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_50K_0809.01.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-Bhuvan_Wastelands_2005.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_2005.parquet",
+      "size_bytes": 927435700,
+      "sha256": "9a6af119e2b86770f41597cb5d8549fb218e87cd8a97c02a68e7327df3acd260",
+      "row_count": 612624,
+      "retrieved_at": "2027-01-02T12:33:39.845301+00:00"
+    },
+    {
+      "filename": "raw-Bhuvan_Wastelands_50K_0809.00.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_50K_0809.00.parquet",
+      "size_bytes": 1318047193,
+      "sha256": "3d941a47c81597167a7f0688c633b91b40b1ec2228b09b3ebb90412f43eaf2a8",
+      "row_count": 414694,
+      "retrieved_at": "2027-01-02T12:39:19.930406+00:00"
+    },
+    {
+      "filename": "raw-Bhuvan_Wastelands_50K_0809.01.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_50K_0809.01.parquet",
+      "size_bytes": 903692046,
+      "sha256": "5510f5ec5d2449a95110f6c5fcdde5476c7b09d2c98b12dc188e5e65c709344a",
+      "row_count": 415924,
+      "retrieved_at": "2027-01-02T12:38:06.287430+00:00"
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/wastelands.py",
+  "join_guidance": "Use source_file and source_row to find the original record. Row numbers start at 1. Read class_code as text to keep leading zeroes. Six code fields and seven label fields in the 2005 file are combined into one pair. The editions do not support a direct comparison of class totals.",
+  "limitations": [
+    "The map excludes 138,060 of 1,443,242 records (878 records with conflicting labels, 24,679 repeated shapes, 111,437 non-wasteland reference areas, 1,027 outside the India outline and 39 unresolved shapes). Repairs to 2,295 mapped polygons changed area by at most 1% in EPSG:6933. The 2,447 features marked crosses_outline retain their full source extent."
+  ],
+  "row_unit": "One footprint per edition and classification. The 2005 file uses the year in the source filename. The National Remote Sensing Centre identifies the later survey as 2008-09."
+}

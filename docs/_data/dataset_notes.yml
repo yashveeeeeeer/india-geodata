@@ -743,3 +743,18 @@ water-groundwater-prospects:
   related:
   - water-groundwater-assessment
   - water-groundwater-levels
+env-wastelands:
+  aliases:
+  - wasteland
+  - scrub land
+  - degraded forest
+  - salinity
+  advice: Use source_file and source_row to find the original record.
+  picks:
+  - - cleaned-wastelands-01.gpkg.zip
+    - Map, part 1
+  - - cleaned-wastelands-index.csv
+    - Source counts
+  related:
+  - env-landuse
+  - env-soil

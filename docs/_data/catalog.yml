@@ -22449,3 +22449,142 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_land_features/releases/download/groundwater-prospects/Bhuvan_Groundwater_Prospects_STRU.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-groundwater-prospects-2027-01
+- name: env-wastelands
+  title: Wasteland Classes, 2005 and 2008-09
+  description: Two Bhuvan maps contain 1,305,182 polygons across scrub, degraded forest,
+    saline land and other wasteland classes. Coverage and class definitions differ
+    between editions.
+  category: environment
+  level: mapped area
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-wastelands-2027-01
+  url: data/environment/wastelands
+  sources:
+  - name: Degradation
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/degradation
+    authority: National Remote Sensing Centre, ISRO, via Bhuvan via Indian Open Maps
+  - name: Wastelands Atlas
+    authority: National Remote Sensing Centre
+    url: https://www.nrsc.gov.in/nrscnew/resources_atlas_wastelands.php?lang_code=en
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: National Remote Sensing Centre, ISRO, via Bhuvan via Indian Open
+    Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original
+    source terms apply.
+  coverage:
+    spatial: India, mapped areas in each edition
+    temporal: 2005 source file and 2008-09 survey
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-wastelands-01.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 805.9 MB
+    storage: release
+    description: Wastelands 01
+    size_bytes: 845061979
+    sha256: a9ab15c31cd5364e3a17c7491655d42e88c6e9bf7b6a64dceae3b7937f916dd7
+    row_count: 573406
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-wastelands-2027-01/cleaned-wastelands-01.gpkg.zip
+  - name: cleaned-wastelands-01.parquet
+    format: GeoParquet
+    size: 913.8 MB
+    storage: release
+    description: Wastelands 01
+    size_bytes: 958204694
+    sha256: b7fe3abec402b2e73e8351b93b90bdf0954dfe62d0719bd7f8bfc8de7976a188
+    row_count: 573406
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-wastelands-2027-01/cleaned-wastelands-01.parquet
+  - name: cleaned-wastelands-02.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 805.8 MB
+    storage: release
+    description: Wastelands 02
+    size_bytes: 844898841
+    sha256: 40d950ffa1ba5cc9296fc890c9a4ece3aea0cf2443825e66e023c979c5447ef1
+    row_count: 476207
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-wastelands-2027-01/cleaned-wastelands-02.gpkg.zip
+  - name: cleaned-wastelands-02.parquet
+    format: GeoParquet
+    size: 926.4 MB
+    storage: release
+    description: Wastelands 02
+    size_bytes: 971437329
+    sha256: 6a1ec3a3a68392603004fbfd27a9836637108c86a1bb1a9fe1a0e90fb7956ce7
+    row_count: 476207
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-wastelands-2027-01/cleaned-wastelands-02.parquet
+  - name: cleaned-wastelands-03.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 278.1 MB
+    storage: release
+    description: Wastelands 03
+    size_bytes: 291646339
+    sha256: 3b8dc8cce3f57c0781ebe9a464f4e5e1e9086d6f4a4206f6b83b79437b2fd365
+    row_count: 255569
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-wastelands-2027-01/cleaned-wastelands-03.gpkg.zip
+  - name: cleaned-wastelands-03.parquet
+    format: GeoParquet
+    size: 312.2 MB
+    storage: release
+    description: Wastelands 03
+    size_bytes: 327345814
+    sha256: 18580766534f88aafab441ad5dafb4240e8c3c2a7dd77d914e6bbea715a21c75
+    row_count: 255569
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-wastelands-2027-01/cleaned-wastelands-03.parquet
+  - name: cleaned-wastelands-index.csv
+    format: CSV
+    size: 931 B
+    storage: release
+    description: Source counts for wastelands
+    size_bytes: 931
+    sha256: 4fdfd10e6f5dc78292f88277968d5e6969038655f4ad0aa054d6aad492187b3b
+    row_count: 14
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-wastelands-2027-01/cleaned-wastelands-index.csv
+  - name: raw-Bhuvan_Wastelands_2005.parquet
+    format: GeoParquet
+    size: 884.5 MB
+    storage: publisher
+    description: Original Bhuvan_Wastelands_2005
+    size_bytes: 927435700
+    sha256: 9a6af119e2b86770f41597cb5d8549fb218e87cd8a97c02a68e7327df3acd260
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_2005.parquet
+    row_count: 612624
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_2005.parquet
+  - name: raw-Bhuvan_Wastelands_50K_0809.00.parquet
+    format: GeoParquet
+    size: 1.2 GB
+    storage: publisher
+    description: Original Bhuvan_Wastelands_50K_0809.00
+    size_bytes: 1318047193
+    sha256: 3d941a47c81597167a7f0688c633b91b40b1ec2228b09b3ebb90412f43eaf2a8
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_50K_0809.00.parquet
+    row_count: 414694
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_50K_0809.00.parquet
+  - name: raw-Bhuvan_Wastelands_50K_0809.01.parquet
+    format: GeoParquet
+    size: 861.8 MB
+    storage: publisher
+    description: Original Bhuvan_Wastelands_50K_0809.01
+    size_bytes: 903692046
+    sha256: 5510f5ec5d2449a95110f6c5fcdde5476c7b09d2c98b12dc188e5e65c709344a
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_50K_0809.01.parquet
+    row_count: 415924
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_50K_0809.01.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-wastelands-2027-01
