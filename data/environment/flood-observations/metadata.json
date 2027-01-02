@@ -1,0 +1,737 @@
+{
+  "name": "env-flood-observations",
+  "category": "environment",
+  "title": "Flood Inundation Observations, 1998 to 2024",
+  "level": "observation",
+  "description": "12,239,902 inundation polygons from dated National Database for Emergency Management maps. Observation dates and coverage vary by region.",
+  "coverage": {
+    "spatial": "India, selected regions and observation dates",
+    "temporal": "1998 to 2024, intermittent observations"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "National Database for Emergency Management, NRSC via Indian Open Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Floods",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/tag/floods",
+      "authority": "National Database for Emergency Management, NRSC via Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-flood-observations-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-flood-observations-01.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 529366027,
+      "size": "504.8 MB",
+      "description": "Flood observations 01",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "506dc25775660eb86f5bb69ad26fcb7de5c06c7b902127b8ebd349de9146b59f",
+      "derived": true,
+      "row_count": 1756817
+    },
+    {
+      "filename": "cleaned-flood-observations-01.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 442342548,
+      "size": "421.9 MB",
+      "description": "Flood observations 01",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "7f26b7b1ba1fd45bb9d7494195863c3f5cc02bef9e619f4fd77a7b83a5a18a09",
+      "derived": true,
+      "row_count": 1756817
+    },
+    {
+      "filename": "cleaned-flood-observations-02.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 495523061,
+      "size": "472.6 MB",
+      "description": "Flood observations 02",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "8e0056407e34ff0c165863a3b8a618b7ec208c9f394626ef94e337d7eef080d1",
+      "derived": true,
+      "row_count": 1446424
+    },
+    {
+      "filename": "cleaned-flood-observations-02.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 416159934,
+      "size": "396.9 MB",
+      "description": "Flood observations 02",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "f003c764e09a4faf320c28ea77667b2f398f102c7a35f43c6c75fde92cf0863b",
+      "derived": true,
+      "row_count": 1446424
+    },
+    {
+      "filename": "cleaned-flood-observations-03.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 614303748,
+      "size": "585.8 MB",
+      "description": "Flood observations 03",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "3cd266a65d7022a6a3e33cc31e9db66dc34e66da0e46f17ad8baefd3ef675801",
+      "derived": true,
+      "row_count": 1671527
+    },
+    {
+      "filename": "cleaned-flood-observations-03.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 556282920,
+      "size": "530.5 MB",
+      "description": "Flood observations 03",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "9debac10a83a0cdad3e41aac49887c2022a46deff24682b459401e91cb3b2cfd",
+      "derived": true,
+      "row_count": 1671527
+    },
+    {
+      "filename": "cleaned-flood-observations-04.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 670961641,
+      "size": "639.9 MB",
+      "description": "Flood observations 04",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "d1faf619a5c26a82af984dd6bad75b3a450aa09814f207942e3045cd9ade6fa6",
+      "derived": true,
+      "row_count": 1854757
+    },
+    {
+      "filename": "cleaned-flood-observations-04.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 614777726,
+      "size": "586.3 MB",
+      "description": "Flood observations 04",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "b932cfb498fdd48e3901aab77e6a0828d4cfdda5df4eea4ae01e83f10907467b",
+      "derived": true,
+      "row_count": 1854757
+    },
+    {
+      "filename": "cleaned-flood-observations-05.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 576376885,
+      "size": "549.7 MB",
+      "description": "Flood observations 05",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "8adb547618d9e536685ab1d35e734e7d70f413b2f83ad6ee4f7ab90f19648b2f",
+      "derived": true,
+      "row_count": 1551954
+    },
+    {
+      "filename": "cleaned-flood-observations-05.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 527801909,
+      "size": "503.4 MB",
+      "description": "Flood observations 05",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "ac5883a8b4067b98385f4d246fe5fcc8d7a2363d86e105584eea8243a484f77d",
+      "derived": true,
+      "row_count": 1551954
+    },
+    {
+      "filename": "cleaned-flood-observations-06.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 696526889,
+      "size": "664.3 MB",
+      "description": "Flood observations 06",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "ca3b31815817149ccf93608da4f84aee3eb36d5330bfc6bb3d090284237dbdc4",
+      "derived": true,
+      "row_count": 2969575
+    },
+    {
+      "filename": "cleaned-flood-observations-06.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 608295547,
+      "size": "580.1 MB",
+      "description": "Flood observations 06",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "bf659273d5dfa0a91872aef0bebc0bb5f4511cbfa788c4f4c9c842f517488d12",
+      "derived": true,
+      "row_count": 2969575
+    },
+    {
+      "filename": "cleaned-flood-observations-07.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 324315710,
+      "size": "309.3 MB",
+      "description": "Flood observations 07",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "1147c9456a8212b439cd32f7332dd87ff42ecc3265e13d641f79b2f4e14a92d7",
+      "derived": true,
+      "row_count": 988848
+    },
+    {
+      "filename": "cleaned-flood-observations-07.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 290444796,
+      "size": "277.0 MB",
+      "description": "Flood observations 07",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "2a883bb4755b21f9c9d84a24fd56cdee88f67f410acc3e474d948173ac1b384e",
+      "derived": true,
+      "row_count": 988848
+    },
+    {
+      "filename": "cleaned-flood-observations-index.csv",
+      "format": "CSV",
+      "size_bytes": 4830,
+      "size": "5 KB",
+      "description": "Source counts for flood observations",
+      "storage": "release",
+      "release_tag": "india-flood-observations-2027-01",
+      "sha256": "0151f66d9e90689c43da2e4b9e54cb285c4725f0a558df35d59f315140ac35c6",
+      "derived": true,
+      "row_count": 82
+    },
+    {
+      "filename": "raw-NDEM_AP_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 60671925,
+      "size": "57.9 MB",
+      "description": "Original NDEM_AP_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "96bfe7163bd1f4ca988a063aa866682369e19f0a87c12c60f6b0178a2f2860e1",
+      "derived": false,
+      "row_count": 389957,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_AP_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_AR_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 408578,
+      "size": "399 KB",
+      "description": "Original NDEM_AR_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "8c6f362d108c2f1879030a60da40073fa9116113f0138b10b1925329b8d4180a",
+      "derived": false,
+      "row_count": 10684,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_AR_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_AS_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1080497785,
+      "size": "1.0 GB",
+      "description": "Original NDEM_AS_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "5fcbee25667074387ad43025eca2f28235b3cbb35f4f09a81da26bc8c72e66b7",
+      "derived": false,
+      "row_count": 5849374,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_AS_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_BR_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1366962215,
+      "size": "1.3 GB",
+      "description": "Original NDEM_BR_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "dca31c19de4bb2f7bd856678344dae7736a88b42af9e2ea5c64814fe8f3d9867",
+      "derived": false,
+      "row_count": 5559399,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_BR_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_CG_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1676109,
+      "size": "1.6 MB",
+      "description": "Original NDEM_CG_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "561c361efac3510456c874a1e3e63dca1f23e5be16ce04e8f79d3c8f3dccf7ec",
+      "derived": false,
+      "row_count": 19876,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_CG_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_DL_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 16017439,
+      "size": "15.3 MB",
+      "description": "Original NDEM_DL_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "60b6ef1237f3367455e507d4e44bdd36bef38b625f1bbeb51f5d26d4fd1873f5",
+      "derived": false,
+      "row_count": 134055,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_DL_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_GA_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 5676,
+      "size": "6 KB",
+      "description": "Original NDEM_GA_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "8a1941664cb5dea4c85b8907503c03b7c82b2c095bd290a013bb31ae2b946145",
+      "derived": false,
+      "row_count": 18,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_GA_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_GJ_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 51658546,
+      "size": "49.3 MB",
+      "description": "Original NDEM_GJ_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "135d4312e886e3fee03abc2c6c1d0220df187a0caf783df9febf5e0010c980a8",
+      "derived": false,
+      "row_count": 206093,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_GJ_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_HR_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 8782867,
+      "size": "8.4 MB",
+      "description": "Original NDEM_HR_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "16ed99f95b1f392a14562baa5be42cf85fe3e9dfb79ff2f5333432c6bd3b27c5",
+      "derived": false,
+      "row_count": 34946,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_HR_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_JH_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 50498,
+      "size": "49 KB",
+      "description": "Original NDEM_JH_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "9121b336a18a99ae32c819102693752f9524c5ae6fbc99770ba9f5e68e92805e",
+      "derived": false,
+      "row_count": 482,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_JH_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_JK_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 7883766,
+      "size": "7.5 MB",
+      "description": "Original NDEM_JK_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "0c8b26f8fa73bb1c940d4241016657cb814c90e4966c905963a0aadfe70261bc",
+      "derived": false,
+      "row_count": 80826,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_JK_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_KA_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 34542176,
+      "size": "32.9 MB",
+      "description": "Original NDEM_KA_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "f6366cd57bc0c076a992eb148dd1f20a1aab1e4b187ad82dec4013ff3e3c63a2",
+      "derived": false,
+      "row_count": 249267,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_KA_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_KL_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 42007773,
+      "size": "40.1 MB",
+      "description": "Original NDEM_KL_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "775c9b8aa1b15517ebc8671f78598fe08144602fd7589da0471d5f8d7ba9a463",
+      "derived": false,
+      "row_count": 158770,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_KL_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_MH_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 13530715,
+      "size": "12.9 MB",
+      "description": "Original NDEM_MH_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "b2cdde4c7cf13b3fd27ce80784438d958786a7692671c6cfe39b4c871b3c92b6",
+      "derived": false,
+      "row_count": 75764,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_MH_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_ML_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 955949,
+      "size": "934 KB",
+      "description": "Original NDEM_ML_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "1afedebdbeb6925ae11f0c4645e89b1a27b41abd363204d18f2ff099c41a0143",
+      "derived": false,
+      "row_count": 5945,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_ML_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_MN_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 4359320,
+      "size": "4.2 MB",
+      "description": "Original NDEM_MN_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "13b9c7e06d67fd51f382675d44e48f3366197d5264f841b2edf78915b9eda441",
+      "derived": false,
+      "row_count": 21751,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_MN_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_MP_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 3045455,
+      "size": "2.9 MB",
+      "description": "Original NDEM_MP_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "58e6840f22441b41e876b811477d2cd5087f13ae4bd9a2fc0b6f6fe795afbdc0",
+      "derived": false,
+      "row_count": 26916,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_MP_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_OD_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 257759314,
+      "size": "245.8 MB",
+      "description": "Original NDEM_OD_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "1ce9db79d88ab277459c2ce3d22dc838383590f44c105ef264ca942e228a847a",
+      "derived": false,
+      "row_count": 1158180,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_OD_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_PB_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 28168600,
+      "size": "26.9 MB",
+      "description": "Original NDEM_PB_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "43690b5f7f8fea28b39c427307104208c434c3a83490bca2f0a264ba7df3103f",
+      "derived": false,
+      "row_count": 179325,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_PB_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_RJ_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 463341,
+      "size": "452 KB",
+      "description": "Original NDEM_RJ_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "3f179f0cdceceada1c64c9d9f5b1c216cde07a544e5d2b4c1486c497344a93e6",
+      "derived": false,
+      "row_count": 2421,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_RJ_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_TN_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 28560138,
+      "size": "27.2 MB",
+      "description": "Original NDEM_TN_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "e6779d068bc317f25ca696131afcb5c125ee0b58a69a06e861021221b7e9a236",
+      "derived": false,
+      "row_count": 81123,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_TN_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_TR_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1904283,
+      "size": "1.8 MB",
+      "description": "Original NDEM_TR_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "bc0b617787b4097ebe850a5108d1e085724c87d586885aa89dc376a6b678bf38",
+      "derived": false,
+      "row_count": 11795,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_TR_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_TS_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 6870442,
+      "size": "6.6 MB",
+      "description": "Original NDEM_TS_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "7a16b9b17a0487f7543be63ce1507d472fe898d27bbd699f5204d6f281f3fd8a",
+      "derived": false,
+      "row_count": 38526,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_TS_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_UP_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 650889103,
+      "size": "620.7 MB",
+      "description": "Original NDEM_UP_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "bd75ff509050c1b16426b12682e5c5896e144600cd96bd11353a98babba377d0",
+      "derived": false,
+      "row_count": 3294822,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_UP_Floods_Inundation.parquet"
+    },
+    {
+      "filename": "raw-NDEM_WB_Floods_Inundation.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 165219092,
+      "size": "157.6 MB",
+      "description": "Original NDEM_WB_Floods_Inundation",
+      "storage": "publisher",
+      "sha256": "efacf68c88dd8d6b3f9263622719de723698b8644e883de710e388dced5bb5c3",
+      "derived": false,
+      "row_count": 519334,
+      "source_url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_WB_Floods_Inundation.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-NDEM_AP_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_AP_Floods_Inundation.parquet",
+      "size_bytes": 60671925,
+      "sha256": "96bfe7163bd1f4ca988a063aa866682369e19f0a87c12c60f6b0178a2f2860e1",
+      "row_count": 389957,
+      "retrieved_at": "2027-01-02T12:01:22.364513+00:00"
+    },
+    {
+      "filename": "raw-NDEM_AR_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_AR_Floods_Inundation.parquet",
+      "size_bytes": 408578,
+      "sha256": "8c6f362d108c2f1879030a60da40073fa9116113f0138b10b1925329b8d4180a",
+      "row_count": 10684,
+      "retrieved_at": "2027-01-02T11:57:10.832195+00:00"
+    },
+    {
+      "filename": "raw-NDEM_AS_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_AS_Floods_Inundation.parquet",
+      "size_bytes": 1080497785,
+      "sha256": "5fcbee25667074387ad43025eca2f28235b3cbb35f4f09a81da26bc8c72e66b7",
+      "row_count": 5849374,
+      "retrieved_at": "2027-01-02T12:42:35.360189+00:00"
+    },
+    {
+      "filename": "raw-NDEM_BR_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_BR_Floods_Inundation.parquet",
+      "size_bytes": 1366962215,
+      "sha256": "dca31c19de4bb2f7bd856678344dae7736a88b42af9e2ea5c64814fe8f3d9867",
+      "row_count": 5559399,
+      "retrieved_at": "2027-01-02T12:44:45.408963+00:00"
+    },
+    {
+      "filename": "raw-NDEM_CG_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_CG_Floods_Inundation.parquet",
+      "size_bytes": 1676109,
+      "sha256": "561c361efac3510456c874a1e3e63dca1f23e5be16ce04e8f79d3c8f3dccf7ec",
+      "row_count": 19876,
+      "retrieved_at": "2027-01-02T11:57:14.905033+00:00"
+    },
+    {
+      "filename": "raw-NDEM_DL_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_DL_Floods_Inundation.parquet",
+      "size_bytes": 16017439,
+      "sha256": "60b6ef1237f3367455e507d4e44bdd36bef38b625f1bbeb51f5d26d4fd1873f5",
+      "row_count": 134055,
+      "retrieved_at": "2027-01-02T11:58:19.825040+00:00"
+    },
+    {
+      "filename": "raw-NDEM_GA_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_GA_Floods_Inundation.parquet",
+      "size_bytes": 5676,
+      "sha256": "8a1941664cb5dea4c85b8907503c03b7c82b2c095bd290a013bb31ae2b946145",
+      "row_count": 18,
+      "retrieved_at": "2027-01-02T11:57:09.657306+00:00"
+    },
+    {
+      "filename": "raw-NDEM_GJ_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_GJ_Floods_Inundation.parquet",
+      "size_bytes": 51658546,
+      "sha256": "135d4312e886e3fee03abc2c6c1d0220df187a0caf783df9febf5e0010c980a8",
+      "row_count": 206093,
+      "retrieved_at": "2027-01-02T12:01:17.022796+00:00"
+    },
+    {
+      "filename": "raw-NDEM_HR_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_HR_Floods_Inundation.parquet",
+      "size_bytes": 8782867,
+      "sha256": "16ed99f95b1f392a14562baa5be42cf85fe3e9dfb79ff2f5333432c6bd3b27c5",
+      "row_count": 34946,
+      "retrieved_at": "2027-01-02T11:57:46.958894+00:00"
+    },
+    {
+      "filename": "raw-NDEM_JH_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_JH_Floods_Inundation.parquet",
+      "size_bytes": 50498,
+      "sha256": "9121b336a18a99ae32c819102693752f9524c5ae6fbc99770ba9f5e68e92805e",
+      "row_count": 482,
+      "retrieved_at": "2027-01-02T11:57:09.707980+00:00"
+    },
+    {
+      "filename": "raw-NDEM_JK_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_JK_Floods_Inundation.parquet",
+      "size_bytes": 7883766,
+      "sha256": "0c8b26f8fa73bb1c940d4241016657cb814c90e4966c905963a0aadfe70261bc",
+      "row_count": 80826,
+      "retrieved_at": "2027-01-02T11:57:47.348737+00:00"
+    },
+    {
+      "filename": "raw-NDEM_KA_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_KA_Floods_Inundation.parquet",
+      "size_bytes": 34542176,
+      "sha256": "f6366cd57bc0c076a992eb148dd1f20a1aab1e4b187ad82dec4013ff3e3c63a2",
+      "row_count": 249267,
+      "retrieved_at": "2027-01-02T11:59:31.175094+00:00"
+    },
+    {
+      "filename": "raw-NDEM_KL_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_KL_Floods_Inundation.parquet",
+      "size_bytes": 42007773,
+      "sha256": "775c9b8aa1b15517ebc8671f78598fe08144602fd7589da0471d5f8d7ba9a463",
+      "row_count": 158770,
+      "retrieved_at": "2027-01-02T12:02:39.372744+00:00"
+    },
+    {
+      "filename": "raw-NDEM_MH_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_MH_Floods_Inundation.parquet",
+      "size_bytes": 13530715,
+      "sha256": "b2cdde4c7cf13b3fd27ce80784438d958786a7692671c6cfe39b4c871b3c92b6",
+      "row_count": 75764,
+      "retrieved_at": "2027-01-02T11:58:10.600420+00:00"
+    },
+    {
+      "filename": "raw-NDEM_ML_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_ML_Floods_Inundation.parquet",
+      "size_bytes": 955949,
+      "sha256": "1afedebdbeb6925ae11f0c4645e89b1a27b41abd363204d18f2ff099c41a0143",
+      "row_count": 5945,
+      "retrieved_at": "2027-01-02T11:57:12.760628+00:00"
+    },
+    {
+      "filename": "raw-NDEM_MN_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_MN_Floods_Inundation.parquet",
+      "size_bytes": 4359320,
+      "sha256": "13b9c7e06d67fd51f382675d44e48f3366197d5264f841b2edf78915b9eda441",
+      "row_count": 21751,
+      "retrieved_at": "2027-01-02T11:57:39.399485+00:00"
+    },
+    {
+      "filename": "raw-NDEM_MP_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_MP_Floods_Inundation.parquet",
+      "size_bytes": 3045455,
+      "sha256": "58e6840f22441b41e876b811477d2cd5087f13ae4bd9a2fc0b6f6fe795afbdc0",
+      "row_count": 26916,
+      "retrieved_at": "2027-01-02T11:57:17.973895+00:00"
+    },
+    {
+      "filename": "raw-NDEM_OD_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_OD_Floods_Inundation.parquet",
+      "size_bytes": 257759314,
+      "sha256": "1ce9db79d88ab277459c2ce3d22dc838383590f44c105ef264ca942e228a847a",
+      "row_count": 1158180,
+      "retrieved_at": "2027-01-02T12:25:35.763128+00:00"
+    },
+    {
+      "filename": "raw-NDEM_PB_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_PB_Floods_Inundation.parquet",
+      "size_bytes": 28168600,
+      "sha256": "43690b5f7f8fea28b39c427307104208c434c3a83490bca2f0a264ba7df3103f",
+      "row_count": 179325,
+      "retrieved_at": "2027-01-02T11:58:49.015159+00:00"
+    },
+    {
+      "filename": "raw-NDEM_RJ_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_RJ_Floods_Inundation.parquet",
+      "size_bytes": 463341,
+      "sha256": "3f179f0cdceceada1c64c9d9f5b1c216cde07a544e5d2b4c1486c497344a93e6",
+      "row_count": 2421,
+      "retrieved_at": "2027-01-02T11:57:11.736329+00:00"
+    },
+    {
+      "filename": "raw-NDEM_TN_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_TN_Floods_Inundation.parquet",
+      "size_bytes": 28560138,
+      "sha256": "e6779d068bc317f25ca696131afcb5c125ee0b58a69a06e861021221b7e9a236",
+      "row_count": 81123,
+      "retrieved_at": "2027-01-02T11:58:53.527878+00:00"
+    },
+    {
+      "filename": "raw-NDEM_TR_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_TR_Floods_Inundation.parquet",
+      "size_bytes": 1904283,
+      "sha256": "bc0b617787b4097ebe850a5108d1e085724c87d586885aa89dc376a6b678bf38",
+      "row_count": 11795,
+      "retrieved_at": "2027-01-02T11:57:16.398240+00:00"
+    },
+    {
+      "filename": "raw-NDEM_TS_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_TS_Floods_Inundation.parquet",
+      "size_bytes": 6870442,
+      "sha256": "7a16b9b17a0487f7543be63ce1507d472fe898d27bbd699f5204d6f281f3fd8a",
+      "row_count": 38526,
+      "retrieved_at": "2027-01-02T11:57:39.410511+00:00"
+    },
+    {
+      "filename": "raw-NDEM_UP_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_UP_Floods_Inundation.parquet",
+      "size_bytes": 650889103,
+      "sha256": "bd75ff509050c1b16426b12682e5c5896e144600cd96bd11353a98babba377d0",
+      "row_count": 3294822,
+      "retrieved_at": "2027-01-02T12:17:46.930388+00:00"
+    },
+    {
+      "filename": "raw-NDEM_WB_Floods_Inundation.parquet",
+      "url": "https://github.com/ramSeraph/india_natural_disasters/releases/download/floods/NDEM_WB_Floods_Inundation.parquet",
+      "size_bytes": 165219092,
+      "sha256": "efacf68c88dd8d6b3f9263622719de723698b8644e883de710e388dced5bb5c3",
+      "row_count": 519334,
+      "retrieved_at": "2027-01-02T12:17:09.787766+00:00"
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/flood_observations.py",
+  "join_guidance": "Use source_file and source_row to find the original record. Row numbers start at 1. Only records with a map value of 1 and ordered dates enter the map. The source_region field identifies the file. Gaps in coverage do not imply dry conditions. This series excludes the annual composites.",
+  "limitations": [
+    "The map excludes 5,869,747 of 18,109,649 records (4,903,849 repeated shapes, 48,914 records without a map value, 727,513 with other map values, 32,917 outside the India outline and 156,554 records with reversed dates). The 7,824 features marked crosses_outline retain their full source extent."
+  ],
+  "row_unit": "Each row represents a distinct footprint within an observation interval. Several polygons or overlapping intervals can describe the same flood. The timestamps follow the source clock. A time zone is not specified."
+}

@@ -773,3 +773,18 @@ env-forest-types:
   related:
   - env-forests
   - env-worldcover
+env-flood-observations:
+  aliases:
+  - historical floods
+  - inundation
+  - NDEM
+  - flood extent
+  advice: Use source_file and source_row to find the original record.
+  picks:
+  - - cleaned-flood-observations-01.gpkg.zip
+    - Map, part 1
+  - - cleaned-flood-observations-index.csv
+    - Source counts
+  related:
+  - env-flood-inventory
+  - env-flood-extent
