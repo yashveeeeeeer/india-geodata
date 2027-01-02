@@ -22096,3 +22096,76 @@
     derived: false
     download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-bank-mitras-2027-01/raw-bank-mitras-public-fields.csv
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-bank-mitras-2027-01
+- name: env-lithology
+  title: Lithology of India, 1:50,000
+  description: Rock types, geological ages, formations and sheet references for 358,812
+    mapped units from the National Geoscience Data Repository.
+  category: environment
+  level: rock unit
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-lithology-2027-01
+  url: data/environment/lithology
+  sources:
+  - name: Geology
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/geology
+    authority: National Geoscience Data Repository via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: National Geoscience Data Repository via Indian Open Maps. Credit
+    to the DataMeet community. Outline check uses Survey of India. Original source
+    terms apply.
+  coverage:
+    spatial: India
+    temporal: Source map sheet dates unverified
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-lithology-index.csv
+    format: CSV
+    size: 25.6 MB
+    storage: release
+    description: Record index
+    size_bytes: 26800235
+    sha256: eb8bab74dd12aafe87561c95f31f5812cbbc14ca312b6d322b50478172823557
+    row_count: 360622
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lithology-2027-01/cleaned-lithology-index.csv
+  - name: cleaned-lithology.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 680.1 MB
+    storage: release
+    description: Lithology of India, 1:50,000
+    size_bytes: 713138531
+    sha256: 72a2fa7847a61fa1e67b1e8b7c4eebbe05282af8e472c66124ab27b58b553117
+    row_count: 358812
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lithology-2027-01/cleaned-lithology.gpkg.zip
+  - name: cleaned-lithology.parquet
+    format: GeoParquet
+    size: 767.7 MB
+    storage: release
+    description: Lithology of India, 1:50,000
+    size_bytes: 805043620
+    sha256: 290a376a5052349ed4514532a5c5969f8532d57303c06f067a7a5af7f81d18d7
+    row_count: 358812
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-lithology-2027-01/cleaned-lithology.parquet
+  - name: raw-lithology.parquet
+    format: GeoParquet
+    size: 587.0 MB
+    storage: publisher
+    description: Original rock unit layer
+    size_bytes: 615562945
+    sha256: 8df26351e08332e23612dbcdbf92301116a0ec09306bb7b5897b2af978b98ed7
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/geology/NGDR_Lithology_50k.parquet
+    row_count: 3966842
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/geology/NGDR_Lithology_50k.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-lithology-2027-01

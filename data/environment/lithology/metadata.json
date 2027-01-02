@@ -1,0 +1,113 @@
+{
+  "name": "env-lithology",
+  "category": "environment",
+  "title": "Lithology of India, 1:50,000",
+  "level": "rock unit",
+  "description": "Rock types, geological ages, formations and sheet references for 358,812 mapped units from the National Geoscience Data Repository.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Source map sheet dates unverified"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "National Geoscience Data Repository via Indian Open Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Geology",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/geology",
+      "authority": "National Geoscience Data Repository via Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-lithology-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-lithology-index.csv",
+      "format": "CSV",
+      "size_bytes": 26800235,
+      "size": "25.6 MB",
+      "description": "Record index",
+      "storage": "release",
+      "release_tag": "india-lithology-2027-01",
+      "sha256": "eb8bab74dd12aafe87561c95f31f5812cbbc14ca312b6d322b50478172823557",
+      "derived": true,
+      "row_count": 360622
+    },
+    {
+      "filename": "cleaned-lithology.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 713138531,
+      "size": "680.1 MB",
+      "description": "Lithology of India, 1:50,000",
+      "storage": "release",
+      "release_tag": "india-lithology-2027-01",
+      "sha256": "72a2fa7847a61fa1e67b1e8b7c4eebbe05282af8e472c66124ab27b58b553117",
+      "derived": true,
+      "row_count": 358812
+    },
+    {
+      "filename": "cleaned-lithology.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 805043620,
+      "size": "767.7 MB",
+      "description": "Lithology of India, 1:50,000",
+      "storage": "release",
+      "release_tag": "india-lithology-2027-01",
+      "sha256": "290a376a5052349ed4514532a5c5969f8532d57303c06f067a7a5af7f81d18d7",
+      "derived": true,
+      "row_count": 358812
+    },
+    {
+      "filename": "raw-lithology.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 615562945,
+      "size": "587.0 MB",
+      "description": "Original rock unit layer",
+      "storage": "publisher",
+      "sha256": "8df26351e08332e23612dbcdbf92301116a0ec09306bb7b5897b2af978b98ed7",
+      "derived": false,
+      "row_count": 3966842,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/geology/NGDR_Lithology_50k.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-lithology.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/geology/NGDR_Lithology_50k.parquet",
+      "size_bytes": 615562945,
+      "sha256": "8df26351e08332e23612dbcdbf92301116a0ec09306bb7b5897b2af978b98ed7",
+      "row_count": 3966842,
+      "retrieved_at": "2027-01-02T12:18:31.370356+00:00"
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/lithology.py",
+  "join_guidance": "Join on gid. The index links to the first occurrence of each record in the source. The 1:50,000 map describes surface geology. Adjacent and overlapping sheets are not a seamless survey.",
+  "limitations": [
+    "The source repeats 360,622 records across eleven styles. The index excludes 365 repeated footprints, 336 records with conflicting labels, one without a rock type, 265 with unresolved geometry and 843 outside the outline. Another 4,271 cross the outline and retain their source extent."
+  ],
+  "row_unit": "One retained rock unit per polygon record. The same footprint can appear under several source identifiers."
+}

@@ -698,3 +698,18 @@ economy-bank-mitras:
   related:
   - economy-banking-outlets
   - economy-digital-banking
+env-lithology:
+  aliases:
+  - geology
+  - lithology
+  - rock type
+  - NGDR
+  advice: Join on gid.
+  picks:
+  - - cleaned-lithology.gpkg.zip
+    - Map
+  - - cleaned-lithology-index.csv
+    - Record index
+  related:
+  - env-lineaments
+  - env-mineral-sites
