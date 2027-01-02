@@ -22588,3 +22588,115 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_land_features/releases/download/degradation/Bhuvan_Wastelands_50K_0809.01.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-wastelands-2027-01
+- name: env-forest-types
+  title: Forest Type Map
+  description: The PARIVESH map contains 3,320,743 polygons classified by forest type.
+    The source also identifies trees outside forests and plantations.
+  category: environment
+  level: mapped unit
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-forest-types-2027-01
+  url: data/environment/forest-types
+  sources:
+  - name: Forests
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/forests
+    authority: PARIVESH via BharatMaps via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: PARIVESH via BharatMaps via Indian Open Maps. Credit to the DataMeet
+    community. Outline check uses Survey of India. Original source terms apply.
+  coverage:
+    spatial: India
+    temporal: Source survey dates unverified
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-forest-types-01.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 583.1 MB
+    storage: release
+    description: Forest types 01
+    size_bytes: 611395146
+    sha256: 469a404494a029586e81a2bae490d72689705bea17c12bb3c853cd5b6f8cb0a1
+    row_count: 1274192
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-forest-types-2027-01/cleaned-forest-types-01.gpkg.zip
+  - name: cleaned-forest-types-01.parquet
+    format: GeoParquet
+    size: 594.2 MB
+    storage: release
+    description: Forest types 01
+    size_bytes: 623112218
+    sha256: 397db0614eecaa18c01a1c8091b6d5b5d562f6144be1bd160441e4cfcf55ea5a
+    row_count: 1274192
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-forest-types-2027-01/cleaned-forest-types-01.parquet
+  - name: cleaned-forest-types-02.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 568.7 MB
+    storage: release
+    description: Forest types 02
+    size_bytes: 596363530
+    sha256: eab4382574b08e0ce6483c277d28fbe238ec5030332a8287f7baabe74f5f2f6c
+    row_count: 1449467
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-forest-types-2027-01/cleaned-forest-types-02.gpkg.zip
+  - name: cleaned-forest-types-02.parquet
+    format: GeoParquet
+    size: 564.0 MB
+    storage: release
+    description: Forest types 02
+    size_bytes: 591388189
+    sha256: dadf7744f2de8edd1c955e8d295df7aaa525678b97f1a24d90748de4ab655479
+    row_count: 1449467
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-forest-types-2027-01/cleaned-forest-types-02.parquet
+  - name: cleaned-forest-types-03.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 278.1 MB
+    storage: release
+    description: Forest types 03
+    size_bytes: 291615725
+    sha256: b6d4ae073933263db0aa3065a24b1727ebd05ac9e615a12927cdb5719767da11
+    row_count: 597084
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-forest-types-2027-01/cleaned-forest-types-03.gpkg.zip
+  - name: cleaned-forest-types-03.parquet
+    format: GeoParquet
+    size: 274.3 MB
+    storage: release
+    description: Forest types 03
+    size_bytes: 287655713
+    sha256: e953a4d4637934729c00361c720a725f5f5c5cf455d0a8d83b860e22374a6475
+    row_count: 597084
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-forest-types-2027-01/cleaned-forest-types-03.parquet
+  - name: cleaned-forest-types-index.csv
+    format: CSV
+    size: 207 B
+    storage: release
+    description: Source counts for forest types
+    size_bytes: 207
+    sha256: 76c1c7295c316ad25500b5dc34c37667d39d4b20168e0e75e8becc6a1ed1933d
+    row_count: 3
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-forest-types-2027-01/cleaned-forest-types-index.csv
+  - name: raw-forest-types.parquet
+    format: GeoParquet
+    size: 1.4 GB
+    storage: publisher
+    description: Original mapped unit layer
+    size_bytes: 1517564652
+    sha256: 007234247f4a78b96b2bf090944b7664085399b7a289ec2662a2f35b6f6ed655
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/forests/Bharatmaps_Parivesh_Forest_Type_Mapping.parquet
+    row_count: 3323271
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/forests/Bharatmaps_Parivesh_Forest_Type_Mapping.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-forest-types-2027-01

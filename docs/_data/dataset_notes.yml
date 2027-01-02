@@ -758,3 +758,18 @@ env-wastelands:
   related:
   - env-landuse
   - env-soil
+env-forest-types:
+  aliases:
+  - forest type
+  - TOF
+  - plantations
+  - vegetation
+  advice: Use source_file and source_row to find the original record.
+  picks:
+  - - cleaned-forest-types-01.gpkg.zip
+    - Map, part 1
+  - - cleaned-forest-types-index.csv
+    - Source counts
+  related:
+  - env-forests
+  - env-worldcover
