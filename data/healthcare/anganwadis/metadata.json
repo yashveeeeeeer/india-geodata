@@ -1,0 +1,135 @@
+{
+  "name": "healthcare-anganwadis",
+  "category": "healthcare",
+  "title": "Anganwadi Centres",
+  "level": "centre record",
+  "description": "The map shows 755,880 named Anganwadi centres with a distinct source code and a checked location. Coverage differs by state.",
+  "coverage": {
+    "spatial": "Selected centres in India",
+    "temporal": "Reference date unverified"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Ministry of Women and Child Development via PM GatiShakti via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Health",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/health",
+      "authority": "Ministry of Women and Child Development via PM GatiShakti via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-anganwadis-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-anganwadis-index.csv",
+      "format": "CSV",
+      "size_bytes": 173318298,
+      "size": "165.3 MB",
+      "description": "Record index",
+      "storage": "release",
+      "release_tag": "india-anganwadis-2027-01",
+      "sha256": "07e28dd5572f23d9cb5d694ae64535aff157cc7369ab0629d0896ccb8dc06b60",
+      "derived": true,
+      "row_count": 1224038
+    },
+    {
+      "filename": "cleaned-anganwadis.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 45089734,
+      "size": "43.0 MB",
+      "description": "Anganwadi Centres",
+      "storage": "release",
+      "release_tag": "india-anganwadis-2027-01",
+      "sha256": "ede083b3755322c015fce8e3c932104159c92c4b4810ca3f11fc3aae78f0d9fe",
+      "derived": true,
+      "row_count": 755880
+    },
+    {
+      "filename": "cleaned-anganwadis.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 21260330,
+      "size": "20.3 MB",
+      "description": "Anganwadi Centres",
+      "storage": "release",
+      "release_tag": "india-anganwadis-2027-01",
+      "sha256": "d772b29d8ca800cfa37ea796aea40eb8c12ad746a323eb73cd0ad482045f589c",
+      "derived": true,
+      "row_count": 755880
+    },
+    {
+      "filename": "raw-anganwadis.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 84842192,
+      "size": "80.9 MB",
+      "description": "Original centre record layer",
+      "storage": "publisher",
+      "sha256": "b6d9f03b50692f30f045c324eee793ed94af32f6ef721a35ebca4ede3f55e7de",
+      "derived": false,
+      "row_count": 1224038,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/health/GatiShakti_ICDS_Anganvadis.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-anganwadis.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/health/GatiShakti_ICDS_Anganvadis.parquet",
+      "size_bytes": 84842192,
+      "sha256": "b6d9f03b50692f30f045c324eee793ed94af32f6ef721a35ebca4ede3f55e7de",
+      "row_count": 1224038,
+      "retrieved_at": "2027-01-02T11:58:02.165838+00:00"
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/anganwadis.py",
+  "join_guidance": "Join on source_row. Treat source_code as the publisher’s text. Decimal formatting prevents reliable joins to external centre registers. A shared point does not establish a shared building.",
+  "limitations": [
+    "Of 1,224,038 records, 462,464 lack a usable centre name after location checks and 3,297 have no usable code. Two more share a code. Another 2,395 fail location or state checks. The index records the first reason for each exclusion. No national total can be inferred."
+  ],
+  "row_unit": "One named centre record per retained source code."
+}

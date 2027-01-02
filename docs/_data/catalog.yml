@@ -21935,3 +21935,83 @@
     derived: false
     download_url: https://github.com/ramSeraph/india_natural_disasters/releases/download/landslides/Bhuvan_Landslides.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-landslide-footprints-2027-01
+- name: healthcare-anganwadis
+  title: Anganwadi Centres
+  description: The map shows 755,880 named Anganwadi centres with a distinct source
+    code and a checked location. Coverage differs by state.
+  category: healthcare
+  level: centre record
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-anganwadis-2027-01
+  url: data/healthcare/anganwadis
+  sources:
+  - name: Health
+    url: https://github.com/ramSeraph/indian_facilities/releases/tag/health
+    authority: Ministry of Women and Child Development via PM GatiShakti via Indian
+      Open Maps
+  - name: LGD district boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts
+    authority: Local Government Directory and Indian Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: Ministry of Women and Child Development via PM GatiShakti via Indian
+    Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey
+    of India. Original source terms apply.
+  coverage:
+    spatial: Selected centres in India
+    temporal: Reference date unverified
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-anganwadis-index.csv
+    format: CSV
+    size: 165.3 MB
+    storage: release
+    description: Record index
+    size_bytes: 173318298
+    sha256: 07e28dd5572f23d9cb5d694ae64535aff157cc7369ab0629d0896ccb8dc06b60
+    row_count: 1224038
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-anganwadis-2027-01/cleaned-anganwadis-index.csv
+  - name: cleaned-anganwadis.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 43.0 MB
+    storage: release
+    description: Anganwadi Centres
+    size_bytes: 45089734
+    sha256: ede083b3755322c015fce8e3c932104159c92c4b4810ca3f11fc3aae78f0d9fe
+    row_count: 755880
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-anganwadis-2027-01/cleaned-anganwadis.gpkg.zip
+  - name: cleaned-anganwadis.parquet
+    format: GeoParquet
+    size: 20.3 MB
+    storage: release
+    description: Anganwadi Centres
+    size_bytes: 21260330
+    sha256: d772b29d8ca800cfa37ea796aea40eb8c12ad746a323eb73cd0ad482045f589c
+    row_count: 755880
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-anganwadis-2027-01/cleaned-anganwadis.parquet
+  - name: raw-anganwadis.parquet
+    format: GeoParquet
+    size: 80.9 MB
+    storage: publisher
+    description: Original centre record layer
+    size_bytes: 84842192
+    sha256: b6d9f03b50692f30f045c324eee793ed94af32f6ef721a35ebca4ede3f55e7de
+    source_url: https://github.com/ramSeraph/indian_facilities/releases/download/health/GatiShakti_ICDS_Anganvadis.parquet
+    row_count: 1224038
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_facilities/releases/download/health/GatiShakti_ICDS_Anganvadis.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-anganwadis-2027-01
