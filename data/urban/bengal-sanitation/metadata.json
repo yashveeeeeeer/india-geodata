@@ -1,0 +1,187 @@
+{
+  "name": "urban-bengal-sanitation",
+  "category": "urban",
+  "title": "West Bengal Community Toilets and Waste Collection Points",
+  "level": "service point",
+  "description": "The two maps locate 1,842 community toilets and 7,030 waste collection points in West Bengal.",
+  "coverage": {
+    "spatial": "Selected West Bengal towns. Coverage varies by service",
+    "temporal": "Files archived in March 2026. Survey dates are unknown"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "West Bengal AMRUT via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "West Bengal Community Toilets and Waste Collection Points source files",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/tag/urban-sanitation",
+      "authority": "West Bengal AMRUT via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-bengal-sanitation-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-community-toilets-index.csv",
+      "format": "CSV",
+      "size_bytes": 214151,
+      "size": "209 KB",
+      "description": "Community toilets index",
+      "storage": "release",
+      "release_tag": "india-bengal-sanitation-2027-01",
+      "sha256": "626c9e2955d18e31f34c14b8ed1136767e2236311b7fb0da3923ac89f0ded88d",
+      "derived": true,
+      "row_count": 1943
+    },
+    {
+      "filename": "cleaned-community-toilets.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 104432,
+      "size": "102 KB",
+      "description": "Community toilets",
+      "storage": "release",
+      "release_tag": "india-bengal-sanitation-2027-01",
+      "sha256": "e1eff9c31bfdac9747004e0a5ff07950499296e90161959bce03ea3a091da314",
+      "derived": true,
+      "row_count": 1842
+    },
+    {
+      "filename": "cleaned-community-toilets.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 59707,
+      "size": "58 KB",
+      "description": "Community toilets",
+      "storage": "release",
+      "release_tag": "india-bengal-sanitation-2027-01",
+      "sha256": "0194c9b84a7864303f2c07088a6217d87588d8ee8aca09c2eb4a4efc734a81b1",
+      "derived": true,
+      "row_count": 1842
+    },
+    {
+      "filename": "cleaned-waste-collection-index.csv",
+      "format": "CSV",
+      "size_bytes": 810251,
+      "size": "791 KB",
+      "description": "Waste collection index",
+      "storage": "release",
+      "release_tag": "india-bengal-sanitation-2027-01",
+      "sha256": "fd200c5ca82dc674fae40e56852d16e537267843843bf7a442fda6c0d7a8123d",
+      "derived": true,
+      "row_count": 7451
+    },
+    {
+      "filename": "cleaned-waste-collection.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 357628,
+      "size": "349 KB",
+      "description": "Waste collection",
+      "storage": "release",
+      "release_tag": "india-bengal-sanitation-2027-01",
+      "sha256": "92a142ba71707d8349721603e6e961fc881e94c37c7bac135bebf5655bcbc17b",
+      "derived": true,
+      "row_count": 7030
+    },
+    {
+      "filename": "cleaned-waste-collection.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 185289,
+      "size": "181 KB",
+      "description": "Waste collection",
+      "storage": "release",
+      "release_tag": "india-bengal-sanitation-2027-01",
+      "sha256": "1442cf2241a7e048032f44073989bae8ff4dd3d967200264ae626b5b08aafa1a",
+      "derived": true,
+      "row_count": 7030
+    },
+    {
+      "filename": "raw-community-toilets.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 120220,
+      "size": "117 KB",
+      "description": "Original community toilets layer",
+      "storage": "release",
+      "release_tag": "india-bengal-sanitation-2027-01",
+      "sha256": "067bde43d61613454b6c3af631da13fbe206ad698dc2eaed240533949d9e5a45",
+      "derived": false,
+      "row_count": 1943,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Community_toilets.parquet"
+    },
+    {
+      "filename": "raw-waste-collection.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 446281,
+      "size": "436 KB",
+      "description": "Original waste collection layer",
+      "storage": "release",
+      "release_tag": "india-bengal-sanitation-2027-01",
+      "sha256": "d0956c11debc1fc2533fc8b59d316fb6f8da0993ac91344aa0e2419eecf2fbae",
+      "derived": false,
+      "row_count": 7451,
+      "source_url": "https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Garbage_Collection_points.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-community-toilets.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Community_toilets.parquet",
+      "size_bytes": 120220,
+      "sha256": "067bde43d61613454b6c3af631da13fbe206ad698dc2eaed240533949d9e5a45",
+      "retrieved_at": "2027-01-01T22:56:30.509944+00:00",
+      "row_count": 1943
+    },
+    {
+      "filename": "raw-waste-collection.parquet",
+      "url": "https://github.com/ramSeraph/indian_facilities/releases/download/urban-sanitation/WB_AMRUT_Garbage_Collection_points.parquet",
+      "size_bytes": 446281,
+      "sha256": "d0956c11debc1fc2533fc8b59d316fb6f8da0993ac91344aa0e2419eecf2fbae",
+      "retrieved_at": "2027-01-01T22:56:30.721255+00:00",
+      "row_count": 7451
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    }
+  ],
+  "build_script": "scripts/release_layers/bengal_sanitation.py",
+  "join_guidance": "Join source_row within one directory. The first row is 1. The material field describes waste type. Entries marked temporary or permanent in that field and zero ward numbers are blank. Operating status and seat counts are omitted.",
+  "limitations": [
+    "The maps collapse 94 repeated toilet records and 100 repeated waste records. They exclude 325 entries at shared positions, two outside West Bengal and one with an uncertain district. Each original geometry contains a single point."
+  ],
+  "row_unit": "One point per checked location within each service directory."
+}
