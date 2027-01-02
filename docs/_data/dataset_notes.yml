@@ -728,3 +728,18 @@ env-geomorphology:
   related:
   - env-lithology
   - env-district-terrain
+water-groundwater-prospects:
+  aliases:
+  - groundwater prospects
+  - hydrogeology
+  - fractures
+  - aquifer
+  advice: Use source_file and source_row to find the original record.
+  picks:
+  - - cleaned-groundwater-prospects-01.gpkg.zip
+    - Map, part 1
+  - - cleaned-groundwater-prospects-index.csv
+    - Source counts
+  related:
+  - water-groundwater-assessment
+  - water-groundwater-levels

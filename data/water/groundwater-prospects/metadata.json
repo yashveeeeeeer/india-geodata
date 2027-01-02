@@ -1,0 +1,261 @@
+{
+  "name": "water-groundwater-prospects",
+  "category": "water",
+  "title": "Groundwater Prospects and Geological Structures",
+  "level": "map unit and line",
+  "description": "Bhuvan maps 819,687 groundwater prospect units and 831,215 structural lines. The separate layers describe terrain, geology and features such as faults and fractures.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Source survey dates unverified"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "National Remote Sensing Centre, ISRO, via Bhuvan via Indian Open Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Groundwater prospects",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/groundwater-prospects",
+      "authority": "National Remote Sensing Centre, ISRO, via Bhuvan via Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-groundwater-prospects-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-groundwater-prospects-01.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 801953420,
+      "size": "764.8 MB",
+      "description": "Groundwater prospects 01",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "23c9e8c9a9905c5c6b58bc525ff6c8fbd8a5ea6417986dac9f45031ea3f41e39",
+      "derived": true,
+      "row_count": 174848
+    },
+    {
+      "filename": "cleaned-groundwater-prospects-01.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 915949374,
+      "size": "873.5 MB",
+      "description": "Groundwater prospects 01",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "e8add3cad9a867ef5768d70767358fcdd7c4b3a6f4ea5c6ced3e6d02e8605528",
+      "derived": true,
+      "row_count": 174848
+    },
+    {
+      "filename": "cleaned-groundwater-prospects-02.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 796890473,
+      "size": "760.0 MB",
+      "description": "Groundwater prospects 02",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "e66cd225489ebf4f4bc8bfdbb1fe2b57ed505ddd1f8b886b7e309aa0c74d204a",
+      "derived": true,
+      "row_count": 174955
+    },
+    {
+      "filename": "cleaned-groundwater-prospects-02.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 927565652,
+      "size": "884.6 MB",
+      "description": "Groundwater prospects 02",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "8115c9ab63008306d73619aa2cb4d0414771944dd734f499481cd5c2b7ac9108",
+      "derived": true,
+      "row_count": 174955
+    },
+    {
+      "filename": "cleaned-groundwater-prospects-03.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 775787136,
+      "size": "739.8 MB",
+      "description": "Groundwater prospects 03",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "32befb34924608cc805d73a86afa30f485949cce66c1ddd6300444c16f3b1552",
+      "derived": true,
+      "row_count": 358227
+    },
+    {
+      "filename": "cleaned-groundwater-prospects-03.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 845903060,
+      "size": "806.7 MB",
+      "description": "Groundwater prospects 03",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "51d3ed4e18b14a6effb7b65fe1413bd0ab6446d57dbf67b12803837ea8b1f892",
+      "derived": true,
+      "row_count": 358227
+    },
+    {
+      "filename": "cleaned-groundwater-prospects-04.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 360143393,
+      "size": "343.5 MB",
+      "description": "Groundwater prospects 04",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "5f2c66c43fae073676d97d09cd4490947cf1dccda96476046babecc12f26b922",
+      "derived": true,
+      "row_count": 111657
+    },
+    {
+      "filename": "cleaned-groundwater-prospects-04.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 404156624,
+      "size": "385.4 MB",
+      "description": "Groundwater prospects 04",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "af5e8d9456ad30f0140dfae41d6108331fabbf61c09539efeb6b4b44cb952091",
+      "derived": true,
+      "row_count": 111657
+    },
+    {
+      "filename": "cleaned-groundwater-prospects-index.csv",
+      "format": "CSV",
+      "size_bytes": 707,
+      "size": "707 B",
+      "description": "Source counts for groundwater prospects",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "1ce357c7ae0a2f9aa9481793bf1937beb97f6c586e664bd71eef0c50924f6011",
+      "derived": true,
+      "row_count": 9
+    },
+    {
+      "filename": "cleaned-groundwater-structures-01.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 75297013,
+      "size": "71.8 MB",
+      "description": "Groundwater structures 01",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "374d1f16efc512c36fa4f7a4aa7a8facfe3676bdc95df6aadd8138286a714238",
+      "derived": true,
+      "row_count": 831215
+    },
+    {
+      "filename": "cleaned-groundwater-structures-01.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 47512652,
+      "size": "45.3 MB",
+      "description": "Groundwater structures 01",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "b54e953707758c87fa0dbe965404ba787f0f0e1b46d86600b66d31790016574e",
+      "derived": true,
+      "row_count": 831215
+    },
+    {
+      "filename": "cleaned-groundwater-structures-index.csv",
+      "format": "CSV",
+      "size_bytes": 470,
+      "size": "470 B",
+      "description": "Source counts for groundwater structures",
+      "storage": "release",
+      "release_tag": "india-groundwater-prospects-2027-01",
+      "sha256": "681a3a94695fc19d73156ee740dfbecf4f99e8b64136e3ddc646cfabc19bf23d",
+      "derived": true,
+      "row_count": 6
+    },
+    {
+      "filename": "raw-Bhuvan_Groundwater_Prospects_LGEOM.00.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1790167761,
+      "size": "1.7 GB",
+      "description": "Original Bhuvan_Groundwater_Prospects_LGEOM.00",
+      "storage": "publisher",
+      "sha256": "aa5290439e38a2ffce2e31b311773331427a2cc632340611aebcde7a41721321",
+      "derived": false,
+      "row_count": 408657,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/groundwater-prospects/Bhuvan_Groundwater_Prospects_LGEOM.00.parquet"
+    },
+    {
+      "filename": "raw-Bhuvan_Groundwater_Prospects_LGEOM.01.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 909980556,
+      "size": "867.8 MB",
+      "description": "Original Bhuvan_Groundwater_Prospects_LGEOM.01",
+      "storage": "publisher",
+      "sha256": "15514dcf07e7394ac8ec3e03247bb6065fdcf83734232ae49bb824380553e022",
+      "derived": false,
+      "row_count": 411895,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/groundwater-prospects/Bhuvan_Groundwater_Prospects_LGEOM.01.parquet"
+    },
+    {
+      "filename": "raw-Bhuvan_Groundwater_Prospects_STRU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 71943780,
+      "size": "68.6 MB",
+      "description": "Original Bhuvan_Groundwater_Prospects_STRU",
+      "storage": "publisher",
+      "sha256": "6edda6a0bfc66f25bc55cd9f3cf3828e1f361be701da6c47da69d65ccfecd620",
+      "derived": false,
+      "row_count": 859695,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/groundwater-prospects/Bhuvan_Groundwater_Prospects_STRU.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-Bhuvan_Groundwater_Prospects_LGEOM.00.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/groundwater-prospects/Bhuvan_Groundwater_Prospects_LGEOM.00.parquet",
+      "size_bytes": 1790167761,
+      "sha256": "aa5290439e38a2ffce2e31b311773331427a2cc632340611aebcde7a41721321",
+      "row_count": 408657,
+      "retrieved_at": "2027-01-02T12:40:25.547177+00:00"
+    },
+    {
+      "filename": "raw-Bhuvan_Groundwater_Prospects_LGEOM.01.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/groundwater-prospects/Bhuvan_Groundwater_Prospects_LGEOM.01.parquet",
+      "size_bytes": 909980556,
+      "sha256": "15514dcf07e7394ac8ec3e03247bb6065fdcf83734232ae49bb824380553e022",
+      "row_count": 411895,
+      "retrieved_at": "2027-01-02T12:37:50.816279+00:00"
+    },
+    {
+      "filename": "raw-Bhuvan_Groundwater_Prospects_STRU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/groundwater-prospects/Bhuvan_Groundwater_Prospects_STRU.parquet",
+      "size_bytes": 71943780,
+      "sha256": "6edda6a0bfc66f25bc55cd9f3cf3828e1f361be701da6c47da69d65ccfecd620",
+      "row_count": 859695,
+      "retrieved_at": "2027-01-02T12:02:12.780941+00:00"
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/groundwater_prospects.py",
+  "join_guidance": "Use source_file and source_row to find the original record. Row numbers start at 1. Treat the lg fields as reported text. Dashes used for blanks are removed. The line layer distinguishes inferred structures where labelled. These maps cannot predict yield at a well site.",
+  "limitations": [
+    "The map excludes 29,345 of 1,680,247 records (645 records with conflicting labels, 28,001 repeated shapes, 2 records with invalid coordinates, 693 outside the India outline and 4 unresolved shapes). Repairs to 202 mapped polygons changed area by at most 1% in EPSG:6933. The 5,193 features marked crosses_outline retain their full source extent."
+  ],
+  "row_unit": "One mapped polygon or structural line. The symbol and lg fields follow the source legend. Well depth and yield text can use different units across states."
+}
