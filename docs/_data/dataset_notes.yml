@@ -713,3 +713,18 @@ env-lithology:
   related:
   - env-lineaments
   - env-mineral-sites
+env-geomorphology:
+  aliases:
+  - geomorphology
+  - landforms
+  - flood plain
+  - NGDR
+  advice: Join on gid.
+  picks:
+  - - cleaned-geomorphology-01.gpkg.zip
+    - Map, part 1
+  - - cleaned-geomorphology-index.csv
+    - Source counts
+  related:
+  - env-lithology
+  - env-district-terrain

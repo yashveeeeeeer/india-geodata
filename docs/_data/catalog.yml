@@ -22169,3 +22169,97 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_land_features/releases/download/geology/NGDR_Lithology_50k.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-lithology-2027-01
+- name: env-geomorphology
+  title: Geomorphology of India, 1:250,000
+  description: Landforms and water bodies from the National Geoscience Data Repository.
+    The map contains 489,439 polygons with a detailed description and a shorter legend
+    class.
+  category: environment
+  level: landform
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-geomorphology-2027-01
+  url: data/environment/geomorphology
+  sources:
+  - name: Geomorphology
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/geomorphology
+    authority: National Geoscience Data Repository via Indian Open Maps
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: National Geoscience Data Repository via Indian Open Maps. Credit
+    to the DataMeet community. Outline check uses Survey of India. Original source
+    terms apply.
+  coverage:
+    spatial: India
+    temporal: Source survey dates unverified
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-geomorphology-01.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 814.8 MB
+    storage: release
+    description: Geomorphology 01
+    size_bytes: 854393949
+    sha256: 0b958c6830702a1f18125c1d9b4a83231a3ce6e7e513cba2cdc420375d7ec448
+    row_count: 274910
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-geomorphology-2027-01/cleaned-geomorphology-01.gpkg.zip
+  - name: cleaned-geomorphology-01.parquet
+    format: GeoParquet
+    size: 948.8 MB
+    storage: release
+    description: Geomorphology 01
+    size_bytes: 994854002
+    sha256: 4c41add9102e1062dda74d62985d1b4499fd6977110cfd605f7e84058f807df9
+    row_count: 274910
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-geomorphology-2027-01/cleaned-geomorphology-01.parquet
+  - name: cleaned-geomorphology-02.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 556.6 MB
+    storage: release
+    description: Geomorphology 02
+    size_bytes: 583599603
+    sha256: f90164c5e0a6153d8cfb3b4c390a5f37600466578ce396a656ad7c068b867ab5
+    row_count: 214529
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-geomorphology-2027-01/cleaned-geomorphology-02.gpkg.zip
+  - name: cleaned-geomorphology-02.parquet
+    format: GeoParquet
+    size: 640.5 MB
+    storage: release
+    description: Geomorphology 02
+    size_bytes: 671646590
+    sha256: c912ff41c3da3b898242db03870ced3804202719b394dc145e3775516218368c
+    row_count: 214529
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-geomorphology-2027-01/cleaned-geomorphology-02.parquet
+  - name: cleaned-geomorphology-index.csv
+    format: CSV
+    size: 151 B
+    storage: release
+    description: Source counts for geomorphology
+    size_bytes: 151
+    sha256: f0846d52190734bd433b92daf585b8d42c2801bbb4ca45f89bd7f1674b81a376
+    row_count: 2
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-geomorphology-2027-01/cleaned-geomorphology-index.csv
+  - name: raw-geomorphology.parquet
+    format: GeoParquet
+    size: 1.4 GB
+    storage: publisher
+    description: Original landform layer
+    size_bytes: 1508138187
+    sha256: 58fb25449b6cfea86456b92c3b79c5179870e34e278087d5bb8b701074425ed7
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/geomorphology/NGDR_Geomorphology_250k.parquet
+    row_count: 489593
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/geomorphology/NGDR_Geomorphology_250k.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-geomorphology-2027-01
