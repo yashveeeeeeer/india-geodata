@@ -596,3 +596,18 @@ env-exploration-blocks:
   related:
   - env-mineral-sites
   - env-ugi-mining-leases-blocks
+energy-hydrocarbon-blocks:
+  aliases:
+  - DGH
+  - petroleum
+  - oil and gas
+  - coal bed methane
+  advice: Use id across the six series.
+  picks:
+  - - cleaned-hydrocarbon-blocks.gpkg.zip
+    - Map
+  - - cleaned-hydrocarbon-blocks-index.csv
+    - Record index
+  related:
+  - energy-fuel-plants
+  - energy-coalfields

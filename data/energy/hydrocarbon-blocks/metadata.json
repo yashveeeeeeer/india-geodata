@@ -1,0 +1,102 @@
+{
+  "name": "energy-hydrocarbon-blocks",
+  "category": "energy",
+  "title": "Hydrocarbon Blocks and Fields",
+  "level": "block or field",
+  "description": "Six series from the Directorate General of Hydrocarbons cover 810 block and field records on land and offshore. The map retains the basin and series for each record.",
+  "coverage": {
+    "spatial": "India, including offshore blocks",
+    "temporal": "Reference dates vary by source series and are unverified"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "Directorate General of Hydrocarbons via NGDR via Indian Open Maps. Credit to the DataMeet community. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Mining",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/mining",
+      "authority": "Directorate General of Hydrocarbons via NGDR via Indian Open Maps"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-hydrocarbon-blocks-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-hydrocarbon-blocks-index.csv",
+      "format": "CSV",
+      "size_bytes": 59840,
+      "size": "58 KB",
+      "description": "Record index",
+      "storage": "release",
+      "release_tag": "india-hydrocarbon-blocks-2027-01",
+      "sha256": "ac8efa0136635c693ba7056b89a191cd3970caaac6d698e9b1a6c4ae865d872e",
+      "derived": true,
+      "row_count": 810
+    },
+    {
+      "filename": "cleaned-hydrocarbon-blocks.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 316136,
+      "size": "309 KB",
+      "description": "Hydrocarbon Blocks and Fields",
+      "storage": "release",
+      "release_tag": "india-hydrocarbon-blocks-2027-01",
+      "sha256": "390085b876479f4ef5e428b63b943c82246778d51785c39bfec098a2b929526f",
+      "derived": true,
+      "row_count": 810
+    },
+    {
+      "filename": "cleaned-hydrocarbon-blocks.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 292644,
+      "size": "286 KB",
+      "description": "Hydrocarbon Blocks and Fields",
+      "storage": "release",
+      "release_tag": "india-hydrocarbon-blocks-2027-01",
+      "sha256": "35858e00ed1ee3c61ca06eb0eebc4aa6e25cd241c95e62de587d71812a79394b",
+      "derived": true,
+      "row_count": 810
+    },
+    {
+      "filename": "raw-hydrocarbon-blocks.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 305994,
+      "size": "299 KB",
+      "description": "Original block or field layer",
+      "storage": "publisher",
+      "sha256": "84ff421351afab948de0d407d4dab428fbaab20ee52dc56044328b067411bc9f",
+      "derived": false,
+      "row_count": 810,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Hydrocarbon_Blocks.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-hydrocarbon-blocks.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Hydrocarbon_Blocks.parquet",
+      "size_bytes": 305994,
+      "sha256": "84ff421351afab948de0d407d4dab428fbaab20ee52dc56044328b067411bc9f",
+      "row_count": 810,
+      "retrieved_at": "2027-01-02T11:56:54.865862+00:00"
+    }
+  ],
+  "build_script": "scripts/release_layers/hydrocarbon_blocks.py",
+  "join_guidance": "Use id across the six series. A block name can recur. Offshore features are retained. The source does not establish current operating rights or production.",
+  "limitations": [
+    "Three invalid geometries were repaired. Each repair changed projected area by less than 1%. All 810 geometries are distinct. The series overlap and cannot be added to measure total acreage."
+  ],
+  "row_unit": "One polygon record per source id. Each record may contain several parts."
+}

@@ -21140,3 +21140,73 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Mining_Exploration_Blocks.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-exploration-blocks-2027-01
+- name: energy-hydrocarbon-blocks
+  title: Hydrocarbon Blocks and Fields
+  description: Six series from the Directorate General of Hydrocarbons cover 810 block
+    and field records on land and offshore. The map retains the basin and series for
+    each record.
+  category: energy
+  level: block or field
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-hydrocarbon-blocks-2027-01
+  url: data/energy/hydrocarbon-blocks
+  sources:
+  - name: Mining
+    url: https://github.com/ramSeraph/indian_land_features/releases/tag/mining
+    authority: Directorate General of Hydrocarbons via NGDR via Indian Open Maps
+  terms_summary: Directorate General of Hydrocarbons via NGDR via Indian Open Maps.
+    Credit to the DataMeet community. Original source terms apply.
+  coverage:
+    spatial: India, including offshore blocks
+    temporal: Reference dates vary by source series and are unverified
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-hydrocarbon-blocks-index.csv
+    format: CSV
+    size: 58 KB
+    storage: release
+    description: Record index
+    size_bytes: 59840
+    sha256: ac8efa0136635c693ba7056b89a191cd3970caaac6d698e9b1a6c4ae865d872e
+    row_count: 810
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-hydrocarbon-blocks-2027-01/cleaned-hydrocarbon-blocks-index.csv
+  - name: cleaned-hydrocarbon-blocks.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 309 KB
+    storage: release
+    description: Hydrocarbon Blocks and Fields
+    size_bytes: 316136
+    sha256: 390085b876479f4ef5e428b63b943c82246778d51785c39bfec098a2b929526f
+    row_count: 810
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-hydrocarbon-blocks-2027-01/cleaned-hydrocarbon-blocks.gpkg.zip
+  - name: cleaned-hydrocarbon-blocks.parquet
+    format: GeoParquet
+    size: 286 KB
+    storage: release
+    description: Hydrocarbon Blocks and Fields
+    size_bytes: 292644
+    sha256: 35858e00ed1ee3c61ca06eb0eebc4aa6e25cd241c95e62de587d71812a79394b
+    row_count: 810
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-hydrocarbon-blocks-2027-01/cleaned-hydrocarbon-blocks.parquet
+  - name: raw-hydrocarbon-blocks.parquet
+    format: GeoParquet
+    size: 299 KB
+    storage: publisher
+    description: Original block or field layer
+    size_bytes: 305994
+    sha256: 84ff421351afab948de0d407d4dab428fbaab20ee52dc56044328b067411bc9f
+    source_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Hydrocarbon_Blocks.parquet
+    row_count: 810
+    derived: false
+    download_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Hydrocarbon_Blocks.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-hydrocarbon-blocks-2027-01
