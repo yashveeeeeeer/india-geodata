@@ -670,3 +670,17 @@ env-landslide-footprints:
   related:
   - env-landslides
   - env-flood-extent
+healthcare-anganwadis:
+  aliases:
+  - ICDS
+  - Anganwadi
+  - AWC
+  advice: Join on source_row.
+  picks:
+  - - cleaned-anganwadis.gpkg.zip
+    - Map
+  - - cleaned-anganwadis-index.csv
+    - Record index
+  related:
+  - healthcare-health-directories
+  - education-facilities
