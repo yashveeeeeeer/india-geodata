@@ -1,0 +1,113 @@
+{
+  "name": "env-exploration-blocks",
+  "category": "environment",
+  "title": "Mineral Exploration Blocks",
+  "level": "exploration record",
+  "description": "The map covers 7,335 mineral exploration records with commodity, exploration stage and reported years. Several reports can cover the same ground.",
+  "coverage": {
+    "spatial": "India",
+    "temporal": "Reported prospecting years from 1922 to 2024, with one undated block record"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "National Geoscience Data Repository via Indian Open Maps. Credit to the DataMeet community. Outline check uses Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Mining",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/mining",
+      "authority": "National Geoscience Data Repository via Indian Open Maps"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-exploration-blocks-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-exploration-blocks-index.csv",
+      "format": "CSV",
+      "size_bytes": 1065279,
+      "size": "1.0 MB",
+      "description": "Record index",
+      "storage": "release",
+      "release_tag": "india-exploration-blocks-2027-01",
+      "sha256": "d21c8eed32285498407699b4e76aae975dd4759d8053224329ffb5bce84890bd",
+      "derived": true,
+      "row_count": 18231
+    },
+    {
+      "filename": "cleaned-exploration-blocks.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 771207,
+      "size": "753 KB",
+      "description": "Mineral Exploration Blocks",
+      "storage": "release",
+      "release_tag": "india-exploration-blocks-2027-01",
+      "sha256": "3f07a2b7cce7f4ec6ac5a575e85c87a1388e0cbf786a4fda6416f84cc92dd8b4",
+      "derived": true,
+      "row_count": 7335
+    },
+    {
+      "filename": "cleaned-exploration-blocks.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 546744,
+      "size": "534 KB",
+      "description": "Mineral Exploration Blocks",
+      "storage": "release",
+      "release_tag": "india-exploration-blocks-2027-01",
+      "sha256": "30b9476ada34323ad27e9e2755ae0e1d9c469ba77ee7cb57d07ec3a6b913e61d",
+      "derived": true,
+      "row_count": 7335
+    },
+    {
+      "filename": "raw-exploration-blocks.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 3179058,
+      "size": "3.0 MB",
+      "description": "Original exploration record layer",
+      "storage": "publisher",
+      "sha256": "77978494a222ff026dc03bcccb083d5b72c04df705987fe8a6850439fc0fb0ba",
+      "derived": false,
+      "row_count": 18231,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Mining_Exploration_Blocks.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-exploration-blocks.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/mining/NGDR_Mining_Exploration_Blocks.parquet",
+      "size_bytes": 3179058,
+      "sha256": "77978494a222ff026dc03bcccb083d5b72c04df705987fe8a6850439fc0fb0ba",
+      "row_count": 18231,
+      "retrieved_at": "2027-01-02T11:56:55.468266+00:00"
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/exploration_blocks.py",
+  "join_guidance": "Use block_record to join the map to the index. Each input_row links to the retained source_row. Count reports by report_id. Exploration records do not establish mining rights or production.",
+  "limitations": [
+    "All fields match within each repeated record. Collapsing 10,893 repeats leaves 7,338 records. Three lie outside the outline and 264 cross it. Overlapping areas cannot be added. Block 704 lists 0004 for both years. Both fields are blank in the cleaned files."
+  ],
+  "row_unit": "One distinct block record per source subid."
+}
