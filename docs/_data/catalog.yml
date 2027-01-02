@@ -21297,3 +21297,466 @@
     derived: false
     download_url: https://github.com/ramSeraph/indian_land_features/releases/download/mining/Indian_Coal_Mines_dataset.parquet
   release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-coal-mines-2027-01
+- name: env-clearance-applications
+  title: Environmental Clearance Applications, 2022 to 2026
+  description: The index covers 152,972 PARIVESH applications with submitted map features.
+    The map shows 84,771 applications with a single polygon record inside the reported
+    state.
+  category: environment
+  level: application
+  formats:
+  - GeoPackage · ZIP
+  - GeoParquet
+  - CSV
+  license_id: Source terms
+  storage: release
+  release_tag: india-clearance-applications-2027-01
+  url: data/environment/clearance-applications
+  sources:
+  - name: Environmental clearance applications
+    url: https://github.com/ramSeraph/india-environmental-approvals/releases/tag/datasets-2026-05
+    authority: PARIVESH, Ministry of Environment, Forest and Climate Change via Indian
+      Open Maps
+  - name: State boundaries
+    url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates
+    authority: Survey of India
+  - name: India outline
+    url: https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country
+    authority: Survey of India and DataMeet
+  terms_summary: PARIVESH, Ministry of Environment, Forest and Climate Change via
+    Indian Open Maps. Credit to the DataMeet community. Outline check uses Survey
+    of India. Original source terms apply.
+  coverage:
+    spatial: India
+    temporal: 5 September 2022 to 28 May 2026. Partial first and last years
+  last_updated: '2027-01-02'
+  checked_on: '2027-01-02'
+  license_url: https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md
+  files:
+  - name: cleaned-clearance-applications-index.csv
+    format: CSV
+    size: 15.6 MB
+    storage: release
+    description: Record index
+    size_bytes: 16312612
+    sha256: 064d17cc9b97f3391b37d91466fdbeb34605b8041b2fd3d5b5a1f3ebe311b142
+    row_count: 152972
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-clearance-applications-2027-01/cleaned-clearance-applications-index.csv
+  - name: cleaned-clearance-applications.gpkg.zip
+    format: GeoPackage · ZIP
+    size: 25.2 MB
+    storage: release
+    description: Environmental Clearance Applications, 2022 to 2026
+    size_bytes: 26419963
+    sha256: 5e6d147113770c33604fac52da14dd8a98dbf5dffe4c328b95ebf5c794ad179c
+    row_count: 84771
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-clearance-applications-2027-01/cleaned-clearance-applications.gpkg.zip
+  - name: cleaned-clearance-applications.parquet
+    format: GeoParquet
+    size: 21.7 MB
+    storage: release
+    description: Environmental Clearance Applications, 2022 to 2026
+    size_bytes: 22732643
+    sha256: 3c80524b492cd3c41a28c2a8b920b631c021f1c3ccacae46e7ee88e8563c27ec
+    row_count: 84771
+    derived: true
+    download_url: https://github.com/yashveeeeeeer/india-geodata/releases/download/india-clearance-applications-2027-01/cleaned-clearance-applications.parquet
+  - name: raw-Projects_35.parquet
+    format: GeoParquet
+    size: 931 KB
+    storage: publisher
+    description: Original Projects_35
+    size_bytes: 952844
+    sha256: f079d54e2d635284c721d137e4a25fe5bd03f05dafe829914d826be9a9a0693c
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_35.parquet
+    row_count: 2746
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_35.parquet
+  - name: raw-Projects_28.parquet
+    format: GeoParquet
+    size: 15.8 MB
+    storage: publisher
+    description: Original Projects_28
+    size_bytes: 16555429
+    sha256: 39195332e9be913d7467765d690c9e3b5d07df262d03034addd45dd8e977c9e4
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_28.parquet
+    row_count: 79144
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_28.parquet
+  - name: raw-Projects_12.parquet
+    format: GeoParquet
+    size: 13.3 MB
+    storage: publisher
+    description: Original Projects_12
+    size_bytes: 13927109
+    sha256: 2e6fce50f00592f345611e5fe4793302bc50a0d8fcfcf2476d32706e1ea7e83e
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_12.parquet
+    row_count: 34449
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_12.parquet
+  - name: raw-Projects_18.parquet
+    format: GeoParquet
+    size: 6.2 MB
+    storage: publisher
+    description: Original Projects_18
+    size_bytes: 6536098
+    sha256: f0b450ee4c98fbdcc998796a62a9d7bf7f184c5660ce0feb7688d8175c2a4928
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_18.parquet
+    row_count: 59856
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_18.parquet
+  - name: raw-Projects_10.parquet
+    format: GeoParquet
+    size: 25.2 MB
+    storage: publisher
+    description: Original Projects_10
+    size_bytes: 26401071
+    sha256: e0ff9ceb976710704e0201b8ea9a1e77a08ff95d9987ab06f13e92b392a59c87
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_10.parquet
+    row_count: 143973
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_10.parquet
+  - name: raw-Projects_4.parquet
+    format: GeoParquet
+    size: 58 KB
+    storage: publisher
+    description: Original Projects_4
+    size_bytes: 59838
+    sha256: 9c3e4514cdfb95ff94e1e91b7702114103a976827053949ab186e989dc8d9e25
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_4.parquet
+    row_count: 234
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_4.parquet
+  - name: raw-Projects_22.parquet
+    format: GeoParquet
+    size: 23.6 MB
+    storage: publisher
+    description: Original Projects_22
+    size_bytes: 24767161
+    sha256: b47ea58631ae7ace7b89e51c0e906a6a69dda2b60195449e638323c94f41c4f8
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_22.parquet
+    row_count: 322206
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_22.parquet
+  - name: raw-Projects_7.parquet
+    format: GeoParquet
+    size: 3.2 MB
+    storage: publisher
+    description: Original Projects_7
+    size_bytes: 3378652
+    sha256: 36dce68d393e89ad480600bd73ffe9f79f3c56e8c8b9ac7b9fb3f2e8c086578c
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_7.parquet
+    row_count: 11679
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_7.parquet
+  - name: raw-Projects_30.parquet
+    format: GeoParquet
+    size: 1.2 MB
+    storage: publisher
+    description: Original Projects_30
+    size_bytes: 1240669
+    sha256: 55e0bbe2e2c8c0910207b198d59a76b89346100137e0eb3f2f3d688fbb684c11
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_30.parquet
+    row_count: 24273
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_30.parquet
+  - name: raw-Projects_24.parquet
+    format: GeoParquet
+    size: 54.7 MB
+    storage: publisher
+    description: Original Projects_24
+    size_bytes: 57353512
+    sha256: 4e20dd433ca71d8561530ef035923691adb0c5b342beb5f49d5cc593483f4b1e
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_24.parquet
+    row_count: 211187
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_24.parquet
+  - name: raw-Projects_6.parquet
+    format: GeoParquet
+    size: 10.5 MB
+    storage: publisher
+    description: Original Projects_6
+    size_bytes: 10972784
+    sha256: 10bf39418eda155d8dcfb198a7d427403f8c0064ada859afd0fc2d628ce89c35
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_6.parquet
+    row_count: 77808
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_6.parquet
+  - name: raw-Projects_2.parquet
+    format: GeoParquet
+    size: 17.2 MB
+    storage: publisher
+    description: Original Projects_2
+    size_bytes: 17991132
+    sha256: abb830fbd17a51977ced14b19a1c988065091488c67543ca973afb5b29f4485f
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_2.parquet
+    row_count: 29112
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_2.parquet
+  - name: raw-Projects_1.parquet
+    format: GeoParquet
+    size: 13.8 MB
+    storage: publisher
+    description: Original Projects_1
+    size_bytes: 14439418
+    sha256: 8253120f24374ca3e2f5b2f6223df74ffee597e4d7f20a46b3183a97243fb1dd
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_1.parquet
+    row_count: 60455
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_1.parquet
+  - name: raw-Projects_20.parquet
+    format: GeoParquet
+    size: 24.7 MB
+    storage: publisher
+    description: Original Projects_20
+    size_bytes: 25902846
+    sha256: 2951e36e5e6eef49dc6f0714c6acc853f95a110e7674aa8fc1f909241588f5f2
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_20.parquet
+    row_count: 204908
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_20.parquet
+  - name: raw-Projects_29.parquet
+    format: GeoParquet
+    size: 91.1 MB
+    storage: publisher
+    description: Original Projects_29
+    size_bytes: 95509030
+    sha256: b7ffca157fbbacdef3337f9fb374d57b32168c7903a035e5c9419f6f4a9a4227
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_29.parquet
+    row_count: 573241
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_29.parquet
+  - name: raw-Projects_32.parquet
+    format: GeoParquet
+    size: 13.7 MB
+    storage: publisher
+    description: Original Projects_32
+    size_bytes: 14363104
+    sha256: a4a5dcbf0197831b8718e932d20c492d71509853b2a6e65447e508384709a3f1
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_32.parquet
+    row_count: 82744
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_32.parquet
+  - name: raw-Projects_37.parquet
+    format: GeoParquet
+    size: 4.0 MB
+    storage: publisher
+    description: Original Projects_37
+    size_bytes: 4202103
+    sha256: 72d02f09f6a40fc2ddd2cc9f86228f74a95608c50db0f86d19aa17226ca2c6d7
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_37.parquet
+    row_count: 6807
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_37.parquet
+  - name: raw-Projects_31.parquet
+    format: GeoParquet
+    size: 976 KB
+    storage: publisher
+    description: Original Projects_31
+    size_bytes: 999074
+    sha256: abd944da772376bbccaf99bee68a3791b3f307d0c792868ffb531fcd7e7bcb29
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_31.parquet
+    row_count: 9604
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_31.parquet
+  - name: raw-Projects_23.parquet
+    format: GeoParquet
+    size: 117.2 MB
+    storage: publisher
+    description: Original Projects_23
+    size_bytes: 122944995
+    sha256: 66c30fe6830945b12075b54913cedf1be912c17a98b7ad83498464b8d92434a5
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_23.parquet
+    row_count: 451621
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_23.parquet
+  - name: raw-Projects_27.parquet
+    format: GeoParquet
+    size: 101.1 MB
+    storage: publisher
+    description: Original Projects_27
+    size_bytes: 106000950
+    sha256: d42321142a571d47cc21f5c5e5ff25590e114ebb7fd4c6a6d5ce3001a34bd823
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_27.parquet
+    row_count: 767819
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_27.parquet
+  - name: raw-Projects_14.parquet
+    format: GeoParquet
+    size: 2.9 MB
+    storage: publisher
+    description: Original Projects_14
+    size_bytes: 3087416
+    sha256: 60bb8b656adb870b7bc670527b99da5f16659b4b8b1a6e32cf87a91727913e3c
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_14.parquet
+    row_count: 4929
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_14.parquet
+  - name: raw-Projects_17.parquet
+    format: GeoParquet
+    size: 3.7 MB
+    storage: publisher
+    description: Original Projects_17
+    size_bytes: 3904443
+    sha256: f1ea71c5db1dfa369385011fc26be60f9a744212e636b6abe5c00c6222702803
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_17.parquet
+    row_count: 28613
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_17.parquet
+  - name: raw-Projects_15.parquet
+    format: GeoParquet
+    size: 3.1 MB
+    storage: publisher
+    description: Original Projects_15
+    size_bytes: 3199706
+    sha256: 56290b935888d700509fab8bbe05d8640671781ac8ed989d552487a0fe59695b
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_15.parquet
+    row_count: 5502
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_15.parquet
+  - name: raw-Projects_13.parquet
+    format: GeoParquet
+    size: 25 KB
+    storage: publisher
+    description: Original Projects_13
+    size_bytes: 25665
+    sha256: 3487e36755b3f4a0adc7cbb67af4b8d08a7de427edea42e60eff4291e3fc5247
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_13.parquet
+    row_count: 10
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_13.parquet
+  - name: raw-Projects_21.parquet
+    format: GeoParquet
+    size: 22.6 MB
+    storage: publisher
+    description: Original Projects_21
+    size_bytes: 23712286
+    sha256: 59baa2fb4beeb67388a2252bc8a680fd5383d03e30709d6fef2950cc88525704
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_21.parquet
+    row_count: 156558
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_21.parquet
+  - name: raw-Projects_34.parquet
+    format: GeoParquet
+    size: 63 KB
+    storage: publisher
+    description: Original Projects_34
+    size_bytes: 64166
+    sha256: 8ffb6c55b81a2e510027e84bb32398e1a0e51bcea1450e1e7b3d1f6d55e8f4ec
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_34.parquet
+    row_count: 95
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_34.parquet
+  - name: raw-Projects_3.parquet
+    format: GeoParquet
+    size: 2.3 MB
+    storage: publisher
+    description: Original Projects_3
+    size_bytes: 2405383
+    sha256: 420bad74ed9b0a1f35640dcdcbe2208a5c33491daea2f8b8a147b129fc2ae88d
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_3.parquet
+    row_count: 25741
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_3.parquet
+  - name: raw-Projects_8.parquet
+    format: GeoParquet
+    size: 80.8 MB
+    storage: publisher
+    description: Original Projects_8
+    size_bytes: 84700306
+    sha256: 7224479ed151ecaf94405ced8a32dbe145e3b7a8c9ad34b83f0a00bcbe32ba38
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_8.parquet
+    row_count: 433551
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_8.parquet
+  - name: raw-Projects_11.parquet
+    format: GeoParquet
+    size: 2.8 MB
+    storage: publisher
+    description: Original Projects_11
+    size_bytes: 2892301
+    sha256: d368ff0c064081a57f390e05a51ac6abf1988956b2d84f19e7462de354622229
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_11.parquet
+    row_count: 2700
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_11.parquet
+  - name: raw-Projects_33.parquet
+    format: GeoParquet
+    size: 11.4 MB
+    storage: publisher
+    description: Original Projects_33
+    size_bytes: 11972741
+    sha256: 8785f56f011fbaf70b52229336aa127d24612d2c239d1c5c62fe461bf2f9faa8
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_33.parquet
+    row_count: 53671
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_33.parquet
+  - name: raw-Projects_36.parquet
+    format: GeoParquet
+    size: 9.8 MB
+    storage: publisher
+    description: Original Projects_36
+    size_bytes: 10313273
+    sha256: c858942cd33e7bffc6941bbdf0b2b62c067f14aec1a700aa650f038de8eeb8e4
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_36.parquet
+    row_count: 41120
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_36.parquet
+  - name: raw-Projects_38.parquet
+    format: GeoParquet
+    size: 1.5 MB
+    storage: publisher
+    description: Original Projects_38
+    size_bytes: 1623858
+    sha256: a063245cf5ac70a819baa2d0f55c348f67382aeb2377c95c9b68d82811b0f3a4
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_38.parquet
+    row_count: 3971
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_38.parquet
+  - name: raw-Projects_16.parquet
+    format: GeoParquet
+    size: 7.0 MB
+    storage: publisher
+    description: Original Projects_16
+    size_bytes: 7346240
+    sha256: f5bfee49329c0914963e7ab24d8fa79b782925d87ab82f22276f0988379e7fb2
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_16.parquet
+    row_count: 9804
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_16.parquet
+  - name: raw-Projects_5.parquet
+    format: GeoParquet
+    size: 33.5 MB
+    storage: publisher
+    description: Original Projects_5
+    size_bytes: 35127711
+    sha256: cfb860cf8474fb5dd3ad3af3c76d0b54087c28ebe919470fe25d8eb36f3a8df6
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_5.parquet
+    row_count: 79842
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_5.parquet
+  - name: raw-Projects_9.parquet
+    format: GeoParquet
+    size: 46.3 MB
+    storage: publisher
+    description: Original Projects_9
+    size_bytes: 48516843
+    sha256: bc287e51fdddcd0520858f9acb0bf23496714821eab1ce97d6edc0e000e22d3f
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_9.parquet
+    row_count: 454461
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_9.parquet
+  - name: raw-Projects_19.parquet
+    format: GeoParquet
+    size: 9.1 MB
+    storage: publisher
+    description: Original Projects_19
+    size_bytes: 9531713
+    sha256: 2350449748c864847ecbaa229452015b7f0a6b556ca3167f0d48aaf7f3d86789
+    source_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_19.parquet
+    row_count: 71137
+    derived: false
+    download_url: https://github.com/ramSeraph/india-environmental-approvals/releases/download/datasets-2026-05/Projects_19.parquet
+  release_url: https://github.com/yashveeeeeeer/india-geodata/releases/tag/india-clearance-applications-2027-01
