@@ -1,0 +1,688 @@
+{
+  "name": "urban-amrut-land-use",
+  "category": "urban",
+  "title": "AMRUT Urban Land Use",
+  "level": "urban land use unit",
+  "description": "Land use classes and subclasses for 23,914,591 polygons in selected AMRUT cities. The original codes and city tags vary between the 19 source files.",
+  "coverage": {
+    "spatial": "Selected Indian cities",
+    "temporal": "Source survey dates unverified"
+  },
+  "license": {
+    "id": "Source terms",
+    "name": "Original provider and Indian Open Maps terms",
+    "url": "https://github.com/ramSeraph/indianopenmaps/blob/main/DATA_LICENSE.md"
+  },
+  "terms_summary": "AMRUT and participating state agencies via Indian Open Maps. Credit to the DataMeet community. Boundary checks use LGD and Survey of India. Original source terms apply.",
+  "sources": [
+    {
+      "name": "Urban land use",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/tag/urban-land-use",
+      "authority": "AMRUT and participating state agencies via Indian Open Maps"
+    },
+    {
+      "name": "LGD district boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fdistricts",
+      "authority": "Local Government Directory and Indian Open Maps"
+    },
+    {
+      "name": "State boundaries",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/tag/admin%2Fstates",
+      "authority": "Survey of India"
+    },
+    {
+      "name": "India outline",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/tree/main/data/administrative/country",
+      "authority": "Survey of India and DataMeet"
+    }
+  ],
+  "formats": [
+    "GeoPackage · ZIP",
+    "GeoParquet",
+    "CSV"
+  ],
+  "coordinate_system": "EPSG:4326",
+  "storage": {
+    "repo_files": false,
+    "release_tag": "india-amrut-land-use-2027-01"
+  },
+  "last_updated": "2027-01-02",
+  "checked_on": "2027-01-02",
+  "files": [
+    {
+      "filename": "cleaned-amrut-land-use-01.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 653235459,
+      "size": "623.0 MB",
+      "description": "Amrut land use 01",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "27215f42f5524a327747b00edf6dd61fb4380cc522ce85473944177625a07b33",
+      "derived": true,
+      "row_count": 2991623
+    },
+    {
+      "filename": "cleaned-amrut-land-use-01.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 588790492,
+      "size": "561.5 MB",
+      "description": "Amrut land use 01",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "2d2fef2932ae06825ea6bba10e9cdd0fff4eb8176cd62ccf603bfc12824057de",
+      "derived": true,
+      "row_count": 2991623
+    },
+    {
+      "filename": "cleaned-amrut-land-use-02.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 646259201,
+      "size": "616.3 MB",
+      "description": "Amrut land use 02",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "3edf93ab42435dc5ffa179e426135cede075877e9d8d81ea95c0fd3151cc010b",
+      "derived": true,
+      "row_count": 3078742
+    },
+    {
+      "filename": "cleaned-amrut-land-use-02.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 569423140,
+      "size": "543.0 MB",
+      "description": "Amrut land use 02",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "da5aeb40f7b1b722b4003d336c2478e6f9ed232c5b9aa818c8e02d76bc79129e",
+      "derived": true,
+      "row_count": 3078742
+    },
+    {
+      "filename": "cleaned-amrut-land-use-03.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 638457485,
+      "size": "608.9 MB",
+      "description": "Amrut land use 03",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "30e6282ca8cead136e7c83112ddde736aa4c4cdbd99967209a7c8956c425b192",
+      "derived": true,
+      "row_count": 3619500
+    },
+    {
+      "filename": "cleaned-amrut-land-use-03.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 541040979,
+      "size": "516.0 MB",
+      "description": "Amrut land use 03",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "555563a0501aa7379108ca981d98eb31a137ae0dad79ee04ef53b12b9b01f6b5",
+      "derived": true,
+      "row_count": 3619500
+    },
+    {
+      "filename": "cleaned-amrut-land-use-04.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 665654357,
+      "size": "634.8 MB",
+      "description": "Amrut land use 04",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "7bcc583ff4b3be454aa6627abe8a75a46f514fef5ef359a772179808748125cb",
+      "derived": true,
+      "row_count": 3291709
+    },
+    {
+      "filename": "cleaned-amrut-land-use-04.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 595046383,
+      "size": "567.5 MB",
+      "description": "Amrut land use 04",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "4cd989dc7ab88bb188df61f0768aebcc37ab4878ed14043c2a71fa651784d053",
+      "derived": true,
+      "row_count": 3291709
+    },
+    {
+      "filename": "cleaned-amrut-land-use-05.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 653346044,
+      "size": "623.1 MB",
+      "description": "Amrut land use 05",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "17525224520c597ef7652f780a2a7ab4f30ae96d98c31033a91da4764c031555",
+      "derived": true,
+      "row_count": 3527203
+    },
+    {
+      "filename": "cleaned-amrut-land-use-05.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 565331941,
+      "size": "539.1 MB",
+      "description": "Amrut land use 05",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "de050165423d59016d1c487314adae133817cebc974d0774c8eeff332d2a2c70",
+      "derived": true,
+      "row_count": 3527203
+    },
+    {
+      "filename": "cleaned-amrut-land-use-06.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 640608032,
+      "size": "610.9 MB",
+      "description": "Amrut land use 06",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "1a1cf8487f5226e63bd496fb71238f561f68b38b63725ff2d9d3bddfc3b972c6",
+      "derived": true,
+      "row_count": 3649388
+    },
+    {
+      "filename": "cleaned-amrut-land-use-06.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 535610769,
+      "size": "510.8 MB",
+      "description": "Amrut land use 06",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "26a8413d7ad78de8d766e0ac873f92525f0d546c7dc144d93e693157b9135895",
+      "derived": true,
+      "row_count": 3649388
+    },
+    {
+      "filename": "cleaned-amrut-land-use-07.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 661499785,
+      "size": "630.9 MB",
+      "description": "Amrut land use 07",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "315d7a96c483be699771cf6ab8da06d560a46022404511b658d4833f652cb426",
+      "derived": true,
+      "row_count": 3429704
+    },
+    {
+      "filename": "cleaned-amrut-land-use-07.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 582625374,
+      "size": "555.6 MB",
+      "description": "Amrut land use 07",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "19f2c8f9ba9e963a972b4b0aa88effd89371bfa4fa2bbeae5f36fd8b455940ac",
+      "derived": true,
+      "row_count": 3429704
+    },
+    {
+      "filename": "cleaned-amrut-land-use-08.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 118355485,
+      "size": "112.9 MB",
+      "description": "Amrut land use 08",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "8c416ea5006bde0b267043dbd122e00b4efd92f74484b639f92577f7e8a893a2",
+      "derived": true,
+      "row_count": 292706
+    },
+    {
+      "filename": "cleaned-amrut-land-use-08.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 121336645,
+      "size": "115.7 MB",
+      "description": "Amrut land use 08",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "d8b72be3deef85452cd299c50a86b7d62e050ec406ed8b150d4ddc086ab0ae3c",
+      "derived": true,
+      "row_count": 292706
+    },
+    {
+      "filename": "cleaned-amrut-land-use-09.gpkg.zip",
+      "format": "GeoPackage · ZIP",
+      "size_bytes": 4856980,
+      "size": "4.6 MB",
+      "description": "Amrut land use 09",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "bd3cddf0a184aeb4fb6a78ca8c1ee7e74f9ce28099953de727f643f9ec99abf8",
+      "derived": true,
+      "row_count": 34016
+    },
+    {
+      "filename": "cleaned-amrut-land-use-09.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 3829444,
+      "size": "3.7 MB",
+      "description": "Amrut land use 09",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "f815bf3a7812e72324d06a44e89388f8e76f5e4c2e236b6862aff6a7aab1c07e",
+      "derived": true,
+      "row_count": 34016
+    },
+    {
+      "filename": "cleaned-amrut-land-use-index.csv",
+      "format": "CSV",
+      "size_bytes": 2740,
+      "size": "3 KB",
+      "description": "Source counts for amrut land use",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "8700c5b8301cad1613bcfa03e5d101fe260a1dda15b5063c476394f0499c9b23",
+      "derived": true,
+      "row_count": 56
+    },
+    {
+      "filename": "raw-WB-AMRUT-public-fields.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 147299478,
+      "size": "140.5 MB",
+      "description": "Public-field extract for West Bengal, without names or remarks",
+      "storage": "release",
+      "release_tag": "india-amrut-land-use-2027-01",
+      "sha256": "068108e7d0789a597f6585dc3bf9bf42f4b8e18c853060c98e8642a5dcd400b5",
+      "derived": false,
+      "row_count": 322764,
+      "label": "West Bengal, public fields only"
+    },
+    {
+      "filename": "raw-AN_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 30271292,
+      "size": "28.9 MB",
+      "description": "Original AN_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "25dbc68aec8dcef6e3789d07d11ea7f57a1b54f68ec8c32150b667333f139a03",
+      "derived": false,
+      "row_count": 115439,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/AN_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-AR_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 13979468,
+      "size": "13.3 MB",
+      "description": "Original AR_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "d1eb072808b6bbe21f7cdc6e36bba320d834f12d33eb41fd659fb23941e9687f",
+      "derived": false,
+      "row_count": 49477,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/AR_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-GA_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 11526602,
+      "size": "11.0 MB",
+      "description": "Original GA_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "5ebf691cbe4446109968280f283cad8d821df1fb5ed2050cba8c273233a7c2a5",
+      "derived": false,
+      "row_count": 45567,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/GA_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-HP_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 48610595,
+      "size": "46.4 MB",
+      "description": "Original HP_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "d1768742b15042e94ca8d3e02dd5c850d6a370f4e5e6073a3576ef064b073b3d",
+      "derived": false,
+      "row_count": 110683,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/HP_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-JK_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 149484465,
+      "size": "142.6 MB",
+      "description": "Original JK_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "54670e74a97b538cd5423d3090f4c59e08f619110bee116dac92e414e5f42620",
+      "derived": false,
+      "row_count": 551068,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/JK_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-KR_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 274016262,
+      "size": "261.3 MB",
+      "description": "Original KR_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "dcb5ec5dd44807470a4c2baaedb189cdb85e6559c1ab10138b66c5b350e84e67",
+      "derived": false,
+      "row_count": 1212114,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/KR_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-MN_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 50881395,
+      "size": "48.5 MB",
+      "description": "Original MN_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "ba3995202e1e7551eef4f4df175f9a46edc14e3d414d104cd731ca739bfb95ad",
+      "derived": false,
+      "row_count": 214353,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/MN_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-MP_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 552921244,
+      "size": "527.3 MB",
+      "description": "Original MP_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "6ad82c0e848757eded70471867f21d4aa123499120187631983a9eef3e2ae86b",
+      "derived": false,
+      "row_count": 2973498,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/MP_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-MZ_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 19789214,
+      "size": "18.9 MB",
+      "description": "Original MZ_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "b0c82c9582a229a478b24263ba7d173b3f8f84df948c5c3a3d37c98e15724a3e",
+      "derived": false,
+      "row_count": 62684,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/MZ_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-PB_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 470928276,
+      "size": "449.1 MB",
+      "description": "Original PB_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "d2fb01e289560448c3a08b7ae73baf5518d1f5046e0d0699e2ace6afedd7b39a",
+      "derived": false,
+      "row_count": 2695184,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/PB_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-PD_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 39807238,
+      "size": "38.0 MB",
+      "description": "Original PD_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "1122f4bec28ff0d320db8aa2f66f3542b12bb42ccc4b1c63c162021caca3bc97",
+      "derived": false,
+      "row_count": 124239,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/PD_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-SK_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 8325274,
+      "size": "7.9 MB",
+      "description": "Original SK_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "6ed78323a43f53781507c47ad08243909375c43fe8a8330058aa607c228fba10",
+      "derived": false,
+      "row_count": 10792,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/SK_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-TN_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 533848047,
+      "size": "509.1 MB",
+      "description": "Original TN_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "e1cd381515f460032da3d511f782d41e0feeceb19d98b9a6480d92e20c8081dd",
+      "derived": false,
+      "row_count": 2548537,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/TN_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-TS_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 91092034,
+      "size": "86.9 MB",
+      "description": "Original TS_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "e4243e3b38c0422ec59733c9688598408a84ebf9a75274f4acb3ac6664f72d03",
+      "derived": false,
+      "row_count": 378353,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/TS_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-UK_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 143617024,
+      "size": "137.0 MB",
+      "description": "Original UK_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "027ef4ae3ddf819c668c28621587a412f86898b6516903095705e8012afa0bd8",
+      "derived": false,
+      "row_count": 752695,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/UK_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-AS_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 133548011,
+      "size": "127.4 MB",
+      "description": "Original AS_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "606d298f3dd39ec62a9501d1627b1ae33f6229579136ba690a6a51f6bb0e4bb3",
+      "derived": false,
+      "row_count": 760140,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/AS_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-CG_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 274578691,
+      "size": "261.9 MB",
+      "description": "Original CG_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "d219affede07c4d8eaaf0297dbe3fbc514a39b925f16f1d7f762aec5f9cfe3b7",
+      "derived": false,
+      "row_count": 1313520,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/CG_AMRUT_ULU.parquet"
+    },
+    {
+      "filename": "raw-UP_AMRUT_ULU.parquet",
+      "format": "GeoParquet",
+      "size_bytes": 1843094748,
+      "size": "1.7 GB",
+      "description": "Original UP_AMRUT_ULU",
+      "storage": "publisher",
+      "sha256": "2bd8f28724bc3b6e8b552ff1d96f69aad85f05cf6f642bcee533a3981b9e7cf5",
+      "derived": false,
+      "row_count": 9856470,
+      "source_url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/UP_AMRUT_ULU.parquet"
+    }
+  ],
+  "source_files": [
+    {
+      "filename": "raw-WB-AMRUT-public-fields.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/india-amrut-land-use-2027-01/raw-WB-AMRUT-public-fields.parquet",
+      "size_bytes": 147299478,
+      "sha256": "068108e7d0789a597f6585dc3bf9bf42f4b8e18c853060c98e8642a5dcd400b5",
+      "row_count": 322764,
+      "retrieved_at": "2027-01-02T12:52:55.187105+00:00"
+    },
+    {
+      "filename": "raw-AN_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/AN_AMRUT_ULU.parquet",
+      "size_bytes": 30271292,
+      "sha256": "25dbc68aec8dcef6e3789d07d11ea7f57a1b54f68ec8c32150b667333f139a03",
+      "row_count": 115439,
+      "retrieved_at": "2027-01-02T11:59:07.233253+00:00"
+    },
+    {
+      "filename": "raw-AR_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/AR_AMRUT_ULU.parquet",
+      "size_bytes": 13979468,
+      "sha256": "d1eb072808b6bbe21f7cdc6e36bba320d834f12d33eb41fd659fb23941e9687f",
+      "row_count": 49477,
+      "retrieved_at": "2027-01-02T11:58:11.251626+00:00"
+    },
+    {
+      "filename": "raw-GA_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/GA_AMRUT_ULU.parquet",
+      "size_bytes": 11526602,
+      "sha256": "5ebf691cbe4446109968280f283cad8d821df1fb5ed2050cba8c273233a7c2a5",
+      "row_count": 45567,
+      "retrieved_at": "2027-01-02T11:57:58.235322+00:00"
+    },
+    {
+      "filename": "raw-HP_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/HP_AMRUT_ULU.parquet",
+      "size_bytes": 48610595,
+      "sha256": "d1768742b15042e94ca8d3e02dd5c850d6a370f4e5e6073a3576ef064b073b3d",
+      "row_count": 110683,
+      "retrieved_at": "2027-01-02T12:00:00.375004+00:00"
+    },
+    {
+      "filename": "raw-JK_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/JK_AMRUT_ULU.parquet",
+      "size_bytes": 149484465,
+      "sha256": "54670e74a97b538cd5423d3090f4c59e08f619110bee116dac92e414e5f42620",
+      "row_count": 551068,
+      "retrieved_at": "2027-01-02T12:13:47.812860+00:00"
+    },
+    {
+      "filename": "raw-KR_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/KR_AMRUT_ULU.parquet",
+      "size_bytes": 274016262,
+      "sha256": "dcb5ec5dd44807470a4c2baaedb189cdb85e6559c1ab10138b66c5b350e84e67",
+      "row_count": 1212114,
+      "retrieved_at": "2027-01-02T12:26:27.476362+00:00"
+    },
+    {
+      "filename": "raw-MN_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/MN_AMRUT_ULU.parquet",
+      "size_bytes": 50881395,
+      "sha256": "ba3995202e1e7551eef4f4df175f9a46edc14e3d414d104cd731ca739bfb95ad",
+      "row_count": 214353,
+      "retrieved_at": "2027-01-02T12:00:23.642411+00:00"
+    },
+    {
+      "filename": "raw-MP_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/MP_AMRUT_ULU.parquet",
+      "size_bytes": 552921244,
+      "sha256": "6ad82c0e848757eded70471867f21d4aa123499120187631983a9eef3e2ae86b",
+      "row_count": 2973498,
+      "retrieved_at": "2027-01-02T12:42:22.679908+00:00"
+    },
+    {
+      "filename": "raw-MZ_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/MZ_AMRUT_ULU.parquet",
+      "size_bytes": 19789214,
+      "sha256": "b0c82c9582a229a478b24263ba7d173b3f8f84df948c5c3a3d37c98e15724a3e",
+      "row_count": 62684,
+      "retrieved_at": "2027-01-02T11:58:32.989345+00:00"
+    },
+    {
+      "filename": "raw-PB_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/PB_AMRUT_ULU.parquet",
+      "size_bytes": 470928276,
+      "sha256": "d2fb01e289560448c3a08b7ae73baf5518d1f5046e0d0699e2ace6afedd7b39a",
+      "row_count": 2695184,
+      "retrieved_at": "2027-01-02T12:41:30.917897+00:00"
+    },
+    {
+      "filename": "raw-PD_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/PD_AMRUT_ULU.parquet",
+      "size_bytes": 39807238,
+      "sha256": "1122f4bec28ff0d320db8aa2f66f3542b12bb42ccc4b1c63c162021caca3bc97",
+      "row_count": 124239,
+      "retrieved_at": "2027-01-02T11:59:58.930246+00:00"
+    },
+    {
+      "filename": "raw-SK_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/SK_AMRUT_ULU.parquet",
+      "size_bytes": 8325274,
+      "sha256": "6ed78323a43f53781507c47ad08243909375c43fe8a8330058aa607c228fba10",
+      "row_count": 10792,
+      "retrieved_at": "2027-01-02T11:57:45.508982+00:00"
+    },
+    {
+      "filename": "raw-TN_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/TN_AMRUT_ULU.parquet",
+      "size_bytes": 533848047,
+      "sha256": "e1cd381515f460032da3d511f782d41e0feeceb19d98b9a6480d92e20c8081dd",
+      "row_count": 2548537,
+      "retrieved_at": "2027-01-02T12:42:11.616313+00:00"
+    },
+    {
+      "filename": "raw-TS_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/TS_AMRUT_ULU.parquet",
+      "size_bytes": 91092034,
+      "sha256": "e4243e3b38c0422ec59733c9688598408a84ebf9a75274f4acb3ac6664f72d03",
+      "row_count": 378353,
+      "retrieved_at": "2027-01-02T12:04:14.774529+00:00"
+    },
+    {
+      "filename": "raw-UK_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/UK_AMRUT_ULU.parquet",
+      "size_bytes": 143617024,
+      "sha256": "027ef4ae3ddf819c668c28621587a412f86898b6516903095705e8012afa0bd8",
+      "row_count": 752695,
+      "retrieved_at": "2027-01-02T12:10:37.642221+00:00"
+    },
+    {
+      "filename": "raw-AS_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/AS_AMRUT_ULU.parquet",
+      "size_bytes": 133548011,
+      "sha256": "606d298f3dd39ec62a9501d1627b1ae33f6229579136ba690a6a51f6bb0e4bb3",
+      "row_count": 760140,
+      "retrieved_at": "2027-01-02T12:07:40.880049+00:00"
+    },
+    {
+      "filename": "raw-CG_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/CG_AMRUT_ULU.parquet",
+      "size_bytes": 274578691,
+      "sha256": "d219affede07c4d8eaaf0297dbe3fbc514a39b925f16f1d7f762aec5f9cfe3b7",
+      "row_count": 1313520,
+      "retrieved_at": "2027-01-02T12:24:13.665369+00:00"
+    },
+    {
+      "filename": "raw-UP_AMRUT_ULU.parquet",
+      "url": "https://github.com/ramSeraph/indian_land_features/releases/download/urban-land-use/UP_AMRUT_ULU.parquet",
+      "size_bytes": 1843094748,
+      "sha256": "2bd8f28724bc3b6e8b552ff1d96f69aad85f05cf6f642bcee533a3981b9e7cf5",
+      "row_count": 9856470,
+      "retrieved_at": "2027-01-02T12:48:44.546278+00:00"
+    },
+    {
+      "filename": "LGD_Districts.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/districts/LGD_Districts.parquet",
+      "sha256": "c205da56ce0538b33b2f66838a4032cef79be7585543686892c8a85a5d21aebc",
+      "size_bytes": 22178335
+    },
+    {
+      "filename": "cleaned-SOI_States.parquet",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/releases/download/admin/states/cleaned-SOI_States.parquet",
+      "sha256": "4c4cd5183accef9c58adf2e7312820a7de8a9cfe251509e2ef7f6f17342e139e",
+      "size_bytes": 11100181
+    },
+    {
+      "filename": "india-soi.geojson",
+      "url": "https://github.com/yashveeeeeeer/india-geodata/raw/ebf7b2b962883be71521ed61a8fd93b253e3e1e5/data/administrative/country/india-soi.geojson",
+      "sha256": "e5321e2010d060c0bffa3b51a1e691af8fbf6063b848c02c123d61d4084cf820",
+      "size_bytes": 12330591
+    }
+  ],
+  "build_script": "scripts/release_layers/amrut_land_use.py",
+  "join_guidance": "Use source_file and source_row to find the original record. Row numbers start at 1. The city_or_ulb field is a municipal code in West Bengal and a city tag elsewhere. Part 09 restores 34,016 polygons outside the national outline. Each lies within the reported state and a matching LGD district. The map excludes records that fail those boundary checks. Class definitions vary by city.",
+  "limitations": [
+    "The map excludes 182,986 of 24,097,577 records (49,182 records with conflicting labels, 131,495 repeated shapes, 1,233 without boundary confirmation, 24 records without a class and 1,052 unresolved shapes). Repairs to 774 mapped polygons changed area by at most 1% in EPSG:6933. The 4,105 features marked crosses_outline retain their full source extent."
+  ],
+  "row_unit": "One polygon per retained footprint. The West Bengal public-field extract keeps all 322,764 rows and omits the Name and Remarks columns. City labels and codes follow the source."
+}
