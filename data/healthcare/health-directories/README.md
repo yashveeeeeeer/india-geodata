@@ -32,7 +32,7 @@ Read serial as text within one register. Each index retains every row from the c
 
 ## Checks
 
-Records sharing coordinates stay in the index without map positions. Other exclusions include missing names and boundary conflicts. Unknown categories marked 0 or NA are blank. Two 2015 entries under Jammu and Kashmir now fall in Ladakh. Both keep the original state label alongside the geographic state.
+Records sharing coordinates stay in the index without map positions. Other exclusions include missing names and boundary conflicts. Unknown categories marked 0 or NA are blank. Two 2015 entries under Jammu and Kashmir now fall in Ladakh. Both keep the original state label alongside the geographic state. The cleaned files leave 25 missing blood bank districts blank. The facility index also leaves one missing district and one missing facility name blank.
 
 [File sizes and SHA-256 checksums](metadata.json)
 
